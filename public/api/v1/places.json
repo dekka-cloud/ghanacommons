@@ -4,8 +4,8 @@
   "license": "CC BY-SA 4.0 / CC0 (see individual record sources)",
   "version": "v1",
   "collection": "places",
-  "count": 203,
-  "generatedAt": "2026-12-21T06:55:00.111Z",
+  "count": 210,
+  "generatedAt": "2026-12-21T06:58:07.718Z",
   "data": [
     {
       "id": "plc-larabanga",
@@ -382,7 +382,10 @@
       "architecturalNotes": "Low weathered stone and earth ramparts sheltered under trees on the outskirts of Nalerigu.",
       "relatedIds": [
         "ppl-mole-dagbani",
-        "plc-gwollu-wall"
+        "plc-gwollu-wall",
+        "plc-gambaga",
+        "plc-birimi",
+        "plc-gingana-rock-art"
       ],
       "sources": [
         {
@@ -2754,7 +2757,10 @@
         "plc-nalerigu-wall",
         "plc-naa-gbewaa-shrine",
         "fest-damba",
-        "fest-bugum"
+        "fest-bugum",
+        "plc-gambaga",
+        "plc-birimi",
+        "plc-gingana-rock-art"
       ],
       "sources": [
         {
@@ -4123,7 +4129,9 @@
       "relatedIds": [
         "plc-abetifi-bosumpra",
         "plc-daboya",
-        "plc-begho"
+        "plc-begho",
+        "plc-birimi",
+        "plc-kintampo-waterfalls"
       ],
       "sources": [
         {
@@ -5606,7 +5614,8 @@
         "plc-national-museum",
         "plc-kintampo",
         "plc-krobo-mountain",
-        "plc-begho"
+        "plc-begho",
+        "plc-koma-land-yikpabongo"
       ],
       "sources": [
         {
@@ -7211,6 +7220,226 @@
           "title": "Umbrella Rock",
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Umbrella_Rock",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-koma-land-yikpabongo",
+      "catalogCode": "GH-PLC-204",
+      "name": "Koma Land figurine mounds",
+      "town": "Yikpabongo, west of Yagaba",
+      "coordinates": "10.2454° N, 1.5675° W",
+      "era": "6th to 14th centuries AD",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-north-east"
+      ],
+      "peopleIds": [
+        "ppl-koma"
+      ],
+      "summary": "Villagers at Yikpabongo digging clay for their houses kept turning up small clay figures of people and animals, some of them riders, which they called kronkronbua, olden days children in the Koma language. Traders carried many away in the 1960s before a Ghanaian archaeologist excavated in 1985, and a larger team returned more than twenty years later. The makers were iron-using farmers with no known link to the people living there now. Radiocarbon and thermoluminescence dates put the mounds between the 6th and 14th centuries AD.",
+      "architecturalNotes": "The figures come from earth mounds, some ringed or capped with stones. They were first read as graves and are now thought to be shrines where ritually powerful objects were laid to rest. The Museum of Archaeology at the University of Ghana in Legon shows finds from the Koma Land excavations.",
+      "relatedIds": [
+        "plc-birimi",
+        "plc-legon-archaeology-museum"
+      ],
+      "sources": [
+        {
+          "title": "Ancient Koma Figurines",
+          "institution": "Ghana's North East Region",
+          "url": "https://northeastghana.com/ancient-koma-figurines/"
+        },
+        {
+          "title": "Archaeological Sites and other sites of historical-cultural relevance to Ghana",
+          "institution": "Ghana Museums and Monuments Board",
+          "url": "https://gmmb.gov.gh/archaeological-sites-and-other-sites-of-historical-cultural-relevance-to-ghana/"
+        }
+      ]
+    },
+    {
+      "id": "plc-birimi",
+      "catalogCode": "GH-PLC-205",
+      "name": "Birimi archaeological site",
+      "town": "Near Nalerigu, on the Gambaga Escarpment",
+      "coordinates": "10.549° N, 0.392° W",
+      "era": "Middle Stone Age to Iron Age; Kintampo village about 3500 to 3000 years ago",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-north-east"
+      ],
+      "peopleIds": [],
+      "summary": "Birimi lies about three and a half kilometres north-west of Nalerigu, between Nalerigu and Gambaga, and was first excavated in 1987 by Francois Kense. Its best-studied layer is a village of the Kintampo culture from about 3500 to 3000 years ago, where charred grains of domesticated pearl millet were found, among the earliest evidence of farming in West Africa south of the Sahel. Older stone tools lie beneath, and iron slag mounds and furnaces lie in the western part of the site.",
+      "architecturalNotes": "Burnt daub shows that the Kintampo villagers built in wattle and daub, in structures of several sizes. The finds lie along seasonal stream channels, where stone artefacts cover the ground.",
+      "relatedIds": [
+        "plc-kintampo",
+        "plc-nayiri-palace",
+        "plc-gingana-rock-art"
+      ],
+      "sources": [
+        {
+          "title": "Birimi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Birimi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Ghana's Prehistoric Birimi Site",
+          "institution": "Ghana's North East Region",
+          "url": "https://northeastghana.com/ghanas-prehistoric-birimi-site/"
+        }
+      ]
+    },
+    {
+      "id": "plc-gingana-rock-art",
+      "catalogCode": "GH-PLC-206",
+      "name": "Gingana Mountain rock art",
+      "town": "Gingana, north of Nalerigu",
+      "coordinates": "10.6147° N, 0.3423° W",
+      "era": "Undated; paintings first recorded in 2004",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-north-east"
+      ],
+      "peopleIds": [
+        "ppl-mamprusi"
+      ],
+      "summary": "Gingana is a point on the Gambaga Escarpment where the White Volta, flowing south, meets the cliffs and turns west. In a sheltered crevice on the trail down the cliff are simple shapes and lines painted in red ochre, first recorded in 2004 by the British archaeologist Timothy Insoll. In 2019 a boy climbing the boulders found circles carved into the top of a rock more than three metres high near the cliff edge, which have not yet been studied.",
+      "architecturalNotes": "A path runs from the top through a rocky crevice and down about 300 metres to the forest and the river, some two kilometres away.",
+      "relatedIds": [
+        "plc-kpatiritinga-rock-art",
+        "plc-jilik-rock-paintings",
+        "plc-birimi"
+      ],
+      "sources": [
+        {
+          "title": "Gingana Mountain & Rock Art",
+          "institution": "Ghana's North East Region",
+          "url": "https://northeastghana.com/gingana-mountain/"
+        }
+      ]
+    },
+    {
+      "id": "plc-kpatiritinga-rock-art",
+      "catalogCode": "GH-PLC-207",
+      "name": "Kpatiritinga rock art and granaries",
+      "town": "Kpatiritinga, near Sakogu",
+      "coordinates": "10.6136° N, 0.2501° W",
+      "era": "Undated; recorded in 2017",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-north-east"
+      ],
+      "peopleIds": [
+        "ppl-mamprusi"
+      ],
+      "summary": "About three kilometres north of Kpatiritinga, whose name means baboon land in Mampruli, eleven small adobe structures stand hidden in a ravine under a rock shelter on the Gambaga Escarpment. Half a kilometre away are two places with ochre paintings, a balanced boulder marked with lines like arrows and crosses, and a shelter still used by farmers whose walls show animals and men on horseback. The photographer William Haun recorded the site in 2017 and the Ghana Museums and Monuments Board sent a team in 2018.",
+      "architecturalNotes": "The structures look like granaries and face north-west, which has kept off the rain. People in the village say their forefathers found them already there, and one idea is that grain was hidden here from slave raiders. Soot from fires covers part of the paintings.",
+      "relatedIds": [
+        "plc-gingana-rock-art",
+        "plc-jilik-rock-paintings"
+      ],
+      "sources": [
+        {
+          "title": "Kpatiritinga Rock Art & Granaries",
+          "institution": "Ghana's North East Region",
+          "url": "https://northeastghana.com/kpatiritinga-rock-art-granaries/"
+        }
+      ]
+    },
+    {
+      "id": "plc-jilik-rock-paintings",
+      "catalogCode": "GH-PLC-209",
+      "name": "Tanfiok-Naamaa rock paintings",
+      "town": "Jilik, between Nakpanduri and Bunkpurugu",
+      "coordinates": "10.5378° N, 0.0386° E",
+      "era": "Undated; suggested 18th century, perhaps far older",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-north-east"
+      ],
+      "peopleIds": [],
+      "summary": "Under an overhang on a rock outcrop above the village of Jilik are paintings of people, animals, houses and geometric shapes, among them two men with spears attacking a crocodile and a hunter spearing an antelope. They were once dated to the 18th century, but archaeological work now under way suggests they may go back to the Middle or Late Stone Age.",
+      "architecturalNotes": "A farmers' path leaves the Nakpanduri to Bunkpurugu road on the north side as it enters Jilik and climbs a ridge to the outcrop. Children have added chalk drawings beside the old paintings.",
+      "relatedIds": [
+        "plc-kpatiritinga-rock-art",
+        "plc-gingana-rock-art"
+      ],
+      "sources": [
+        {
+          "title": "Tanfiok-Naamaa Rock Paintings",
+          "institution": "Ghana's North East Region",
+          "url": "https://northeastghana.com/tanfiok-naamaa-rock-paintings-jilik-ghana/"
+        }
+      ]
+    },
+    {
+      "id": "plc-gambaga",
+      "catalogCode": "GH-PLC-210",
+      "name": "Gambaga",
+      "town": "Gambaga",
+      "coordinates": "10.5306° N, 0.4422° W",
+      "era": "Mamprusi royal town; British headquarters of the Northern Territories from 1897 to 1907",
+      "category": "Royal Palace & Craft Centre",
+      "regionIds": [
+        "reg-north-east"
+      ],
+      "peopleIds": [
+        "ppl-mamprusi",
+        "ppl-mole-dagbani"
+      ],
+      "summary": "Gambaga sits on the Gambaga Escarpment above the White Volta valley and was once a residence of the Mamprusi kings, and several old graves of Mossi chiefs are in the town. From 1897 to 1907 the British ran the Northern Territories from here, choosing its high ground, before moving to Tamale, and remains of their buildings still stand. Today it is the capital of East Mamprusi Municipal. The town also has a camp for women accused of witchcraft, the subject of Yaba Badoe's 2011 film The Witches of Gambaga.",
+      "architecturalNotes": "A trail north of the town leads down the escarpment to the White Volta rapids at the Achenga fishing settlement.",
+      "relatedIds": [
+        "plc-nayiri-palace",
+        "plc-nalerigu-wall",
+        "plc-birimi",
+        "plc-gingana-rock-art"
+      ],
+      "sources": [
+        {
+          "title": "Gambaga",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gambaga",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Gambaga",
+          "institution": "Wikivoyage",
+          "url": "https://en.wikivoyage.org/wiki/Gambaga",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Gambaga Escarpment",
+          "institution": "Ghana's North East Region",
+          "url": "https://northeastghana.com/gambaga-escarpment/"
+        }
+      ]
+    },
+    {
+      "id": "plc-kintampo-waterfalls",
+      "catalogCode": "GH-PLC-211",
+      "name": "Kintampo Waterfalls",
+      "town": "Kintampo",
+      "coordinates": "8.0897° N, 1.6974° W",
+      "era": "Tourist site since 1992",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-bono-east"
+      ],
+      "peopleIds": [],
+      "summary": "The Pumpum River, a tributary of the Black Volta, falls about 70 metres through forest some four kilometres north of Kintampo on the Kumasi to Tamale road. In colonial times the falls were called Sanders Falls. They were made a tourist site in 1992. On 20 March 2017 a tree brought down by a storm killed 18 people at the falls, which closed and reopened in 2019 with a canopy walkway.",
+      "architecturalNotes": "The water drops in three main stages, the longest about 25 metres, with steps and cascades between them. The third stage is reached by about 173 steps down and 151 back up. The flow is strongest from May to October.",
+      "relatedIds": [
+        "plc-kintampo",
+        "plc-boabeng-fiema",
+        "plc-buoyem"
+      ],
+      "sources": [
+        {
+          "title": "Kintampo waterfalls",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kintampo_waterfalls",
           "license": "CC BY-SA 4.0"
         }
       ]
