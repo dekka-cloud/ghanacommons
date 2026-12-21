@@ -287,6 +287,7 @@ function Tilt({ children }: { children: ReactNode }) {
         width: "100%",
         height: "100%",
         display: "grid",
+        gridTemplate: "minmax(0, 1fr) / minmax(0, 1fr)",
         placeItems: "center",
       }}
       onPointerMove={(e) => {
