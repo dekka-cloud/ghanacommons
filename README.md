@@ -57,7 +57,7 @@ npx tsx scripts/merge-additions.ts proverbs
 
 ## Fetching media and sources
 
-`npm run fetch:cc0` refreshes the public-domain objects from the Cleveland Museum of Art, and `npm run crawl` runs the Firecrawl extraction (`npm run crawl -- --target=unesco` for one target). The research scripts read their keys from `.env`, and `.env.example` lists the names they expect.
+`npm run fetch:cc0` refreshes the public-domain objects from the Cleveland Museum of Art, and `npm run crawl` runs the Firecrawl extraction (`npm run crawl -- --target=unesco` for one target). The research scripts read their keys from a `.env` file, under the names `FIRECRAWL_API_KEY`, `EXA_API_KEY`, `PARALLEL_API_KEY` and `TINYFISH_API_KEY`.
 
 ## Licence
 

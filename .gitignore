@@ -19,10 +19,8 @@ skills-lock.json
 .DS_Store
 *.log
 
-# Design sketches, discarded prototype and review captures
-.impeccable/mocks/
-.impeccable/discarded-prototype/
-.impeccable/review/
+# Design working files
+.impeccable/
 
 # Build caches
 tsconfig.tsbuildinfo
