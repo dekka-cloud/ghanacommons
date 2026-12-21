@@ -40,6 +40,10 @@ npm run build:api   # public/api/v1/*.json
 npm run build:og    # public/og/*.png, the cards shown when a page is shared
 ```
 
+## Hosting
+
+The site runs on [Dekka](https://dekka.cloud). `dekka.toml` tells it to run `npm run build` and serve `out/`, and any host that serves a folder of static files can do the same.
+
 ## Adding records
 
 The data lives in `data/*.json`, one file to a collection, and `src/lib/schema.ts` says what a record must contain. To add records in bulk, put them in `data/additions/<collection>.json` and run the two scripts below. The first reports schema errors, broken cross-links and ids that are already taken, and the second moves clean additions into the collection.
