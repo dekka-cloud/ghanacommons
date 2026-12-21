@@ -55,7 +55,7 @@ export function Connected({ entries, title = "Connected records" }: { entries: U
             <span className="c8">
               <LinkCap count={list.length}>
               {list.map((e) => (
-                <Link key={e.id} href={hrefFor(e.id)} className="row-title link" style={{ fontSize: "clamp(18px, 1.6vw, 22px)" }}>
+                <Link key={e.id} href={hrefFor(e.id)} className="row-title link">
                   {e.kind === "proverb" ? e.title.replace(/\.$/, "") : e.title.replace(/\s*\(.*\)$/, "")}
                 </Link>
               ))}

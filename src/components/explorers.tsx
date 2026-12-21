@@ -127,7 +127,7 @@ export function NamesTool({ days, buildDay, buildDate }: { days: Array<{ name: s
               <span
                 className="c5 row-title"
                 style={{
-                  fontSize: "clamp(26px, 3.2vw, 46px)",
+                  fontSize: "var(--fs-sub)",
                   letterSpacing: "-0.04em",
                   lineHeight: 1.05,
                 }}
@@ -137,7 +137,7 @@ export function NamesTool({ days, buildDay, buildDate }: { days: Array<{ name: s
               <span
                 className="c5 row-title"
                 style={{
-                  fontSize: "clamp(26px, 3.2vw, 46px)",
+                  fontSize: "var(--fs-sub)",
                   letterSpacing: "-0.04em",
                   lineHeight: 1.05,
                   color: "var(--accent)",
@@ -350,11 +350,11 @@ export function PeoplesExplorer({ peoples, regions, groups }: { peoples: PeopleV
       <div className="a5 sticky" style={{ display: "grid", gap: 20 }}>
         <div>
           {hello ? (
-            <p className="t-title t-native" lang={p.lang} style={{ fontSize: "clamp(36px, 4.4vw, 68px)" }}>
+            <p className="t-title t-native" lang={p.lang} style={{ fontSize: "var(--fs-title)" }}>
               {hello.phrase}
             </p>
           ) : (
-            <p className="t-title" style={{ fontSize: "clamp(36px, 4.4vw, 68px)" }}>
+            <p className="t-title" style={{ fontSize: "var(--fs-title)" }}>
               {p.autonym ?? p.name}
             </p>
           )}
@@ -517,7 +517,7 @@ export function PlacesAtlas({ places, pins, regions, c = "places" }: { places: P
           <div className="a7">
             <Cap cap={8} more="Show more places" className="rows" onPointerLeave={() => setOn(null)}>
               {shown.map((p) => (
-                <Link key={p.id} href={p.href} className="row place-row" onPointerEnter={() => setOn(p.id)} onFocus={() => setOn(p.id)} style={on === p.id ? { borderTopColor: "var(--ink)" } : undefined}>
+                <Link key={p.id} href={p.href} className="row place-row" onPointerEnter={() => setOn(p.id)} onFocus={() => setOn(p.id)}>
                   <span className="row-title with-picto">
                     <Picto kind={p.kind} size={24} className={on === p.id ? "on" : ""} />
                     <span>
@@ -714,7 +714,7 @@ function Named({ text }: { text: string }) {
           <small
             key={i}
             style={{
-              fontSize: "0.42em",
+              fontSize: "var(--fs-small)",
               letterSpacing: 0,
               color: "var(--mute)",
               whiteSpace: "nowrap",
