@@ -15,16 +15,42 @@ export interface RhythmView extends GridRhythm {
   href: string;
   people: string;
   occasion: string;
+  /** The branch of peoples the rhythm belongs to, for narrowing a long row of names. */
+  group?: string;
 }
 
 export function RhythmExplorer({ rhythms, more = true }: { rhythms: RhythmView[]; more?: boolean }) {
   const [id, setId] = useState(rhythms[0].id);
   const rhythm = rhythms.find((r) => r.id === id) ?? rhythms[0];
+  // With many rhythms, the names are shown a people at a time, starting with the people of the first one.
+  const groups = rhythms.length > 12 ? Array.from(new Set(rhythms.map((r) => r.group ?? "").filter(Boolean))) : [];
+  const [group, setGroup] = useState(groups.length > 1 ? (rhythms[0].group ?? "") : "");
+  const named = group ? rhythms.filter((r) => r.group === group) : rhythms;
   return (
     <div data-c="rhythms">
+      {groups.length > 1 && (
+        <div className="picks minor" role="group" aria-label="People" style={{ marginBottom: 10 }}>
+          {groups.map((g) => (
+            <button
+              key={g}
+              type="button"
+              className="pick"
+              aria-pressed={group === g}
+              onClick={() => {
+                if (g === group) return;
+                stop();
+                setGroup(g);
+                setId(rhythms.find((r) => r.group === g)?.id ?? rhythms[0].id);
+              }}
+            >
+              {g}
+            </button>
+          ))}
+        </div>
+      )}
       {rhythms.length > 1 && (
-        <div className="picks" role="group" aria-label="Rhythm" style={{ marginBottom: 44 }}>
-          {rhythms.map((r) => (
+        <div className="picks swap" role="group" aria-label="Rhythm" style={{ marginBottom: 44 }} key={group}>
+          {named.map((r) => (
             <button
               key={r.id}
               type="button"
@@ -153,6 +179,8 @@ export function NamesTool({ days, buildDay, buildDate }: { days: Array<{ name: s
 export interface NameRule {
   id: string;
   tradition: string;
+  /** The language branch, for grouping many traditions. */
+  branch?: string;
   kind: string;
   trigger: string;
   first: string;
@@ -172,6 +200,10 @@ const RULE_KINDS: Array<[string, string]> = [
 export function NameRules({ rules }: { rules: NameRule[] }) {
   const traditions = Array.from(new Set(rules.map((r) => r.tradition)));
   const [tradition, setTradition] = useState(traditions[0]);
+  const branchOfTradition = (t: string) => rules.find((r) => r.tradition === t)?.branch ?? "";
+  const branches = traditions.length > 12 ? Array.from(new Set(traditions.map(branchOfTradition))).filter(Boolean).sort((a, b) => Number(a === "Others") - Number(b === "Others")) : [];
+  const branch = branchOfTradition(tradition);
+  const listed = branches.length > 1 ? traditions.filter((t) => branchOfTradition(t) === branch) : traditions;
   const [kind, setKind] = useState("");
   useEffect(() => {
     const open = () => {
@@ -192,8 +224,17 @@ export function NameRules({ rules }: { rules: NameRule[] }) {
   const shown = mine.filter((r) => r.kind === on);
   return (
     <>
-      <div className="picks" role="group" aria-label="People" style={{ marginBottom: 24 }}>
-        {traditions.map((t) => (
+      {branches.length > 1 && (
+        <div className="picks minor" role="group" aria-label="Branch of languages" style={{ marginBottom: 10 }}>
+          {branches.map((b) => (
+            <button key={b} type="button" className="pick" aria-pressed={branch === b} onClick={() => b !== branch && setTradition(traditions.find((t) => branchOfTradition(t) === b) ?? tradition)}>
+              {b}
+            </button>
+          ))}
+        </div>
+      )}
+      <div className="picks swap" role="group" aria-label="People" style={{ marginBottom: 24 }} key={branch}>
+        {listed.map((t) => (
           <button key={t} type="button" className="pick" aria-pressed={tradition === t} onClick={() => setTradition(t)}>
             {t}
           </button>
@@ -295,7 +336,7 @@ export function PeoplesExplorer({ peoples, regions, groups }: { peoples: PeopleV
             </button>
           ))}
         </div>
-        <Cap cap={8} noun="peoples" className="rows swap" key={group}>
+        <Cap cap={8} desk={14} noun="peoples" className="rows swap" key={group}>
           {peoples
             .filter((x) => x.group === group)
             .map((x) => (
@@ -597,7 +638,7 @@ function hang<T extends { photo: PlacePhoto }>(tiles: T[], wide: number): Array<
 
 /* -------------------------------------------------------------- filters */
 
-export function Filtered({ items, label, className = "rows", all = true, cap, noun }: { items: Array<{ id: string; group: string; node: React.ReactNode }>; label: string; className?: string; all?: boolean; cap?: number; noun?: string }) {
+export function Filtered({ items, label, className = "rows", all = true, cap, desk, noun }: { items: Array<{ id: string; group: string; node: React.ReactNode }>; label: string; className?: string; all?: boolean; cap?: number; desk?: number; noun?: string }) {
   const groups = Array.from(new Set(items.map((i) => i.group)));
   const [group, setGroup] = useState(all ? "" : (groups[0] ?? ""));
   // A link to a record in another group opens that group.
@@ -628,7 +669,7 @@ export function Filtered({ items, label, className = "rows", all = true, cap, no
           </button>
         ))}
       </div>
-      <Cap cap={cap} noun={noun} className={`${className} swap`} key={group}>
+      <Cap cap={cap} desk={desk} noun={noun} className={`${className} swap`} key={group}>
         {shown.map((i) => (
           <div key={i.id} style={{ display: "contents" }}>
             {i.node}

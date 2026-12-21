@@ -8,9 +8,11 @@ import {
   peoples,
   places,
   proverbs,
+  recordings,
   regions,
   rhythms,
   stats,
+  stories,
   writings,
   type EntryKind,
   type UnifiedEntry,
@@ -23,10 +25,12 @@ export type CollectionKey =
   | "rhythms"
   | "festivals"
   | "proverbs"
+  | "stories"
   | "objects"
   | "symbols"
   | "food"
   | "places"
+  | "recordings"
   | "archives"
   | "reading";
 
@@ -47,20 +51,26 @@ export const symbols = artifacts.filter((a) => a.medium === "Symbol");
 export const madeObjects = artifacts.filter((a) => a.medium !== "Symbol");
 const SYMBOL_IDS = new Set(symbols.map((s) => s.id));
 
-export const collections: Collection[] = [
+const every: Collection[] = [
   { key: "regions", title: "Regions", count: regions.length, hue: 149, api: "regions", blurb: "Sixteen regions, each linked to its capital, languages, peoples, festivals and food." },
   { key: "peoples", title: "Peoples", count: peoples.length, hue: 18, api: "peoples", blurb: "The peoples of Ghana, with their languages, greetings and the regions they live in." },
   { key: "names", title: "Names", count: naming.length, hue: 280, api: "naming", blurb: "How a child is named by day of birth, birth order and circumstance among the Akan, Ga, Ewe, Dagomba, Nzema and others." },
   { key: "rhythms", title: "Rhythms", count: rhythms.length, hue: 215, api: "rhythms", blurb: "Bell patterns and drum parts you can play in the browser, with the dances and occasions they belong to." },
   { key: "festivals", title: "Festivals", count: festivals.length, hue: 345, api: "festivals", blurb: "Festivals around the year, with their towns, rites and the months they fall in." },
-  { key: "proverbs", title: "Proverbs", count: proverbs.length, hue: 313, api: "proverbs", blurb: "Proverbs in fifteen languages, from Twi and Ga to Gonja and Kasem, each with its literal wording and the sense people take from it." },
+  { key: "proverbs", title: "Proverbs", count: proverbs.length, hue: 313, api: "proverbs", blurb: "Proverbs in nineteen languages, from Twi and Ga to Dagbani, Buli and Nzema, each with its literal wording and the sense people take from it." },
+  { key: "stories", title: "Stories", count: stories.length, hue: 35, api: "stories", blurb: "Ananse tales, origin stories and legends as they were told and written down. The ones printed long enough ago to be out of copyright are here in full." },
   { key: "objects", title: "Objects", count: madeObjects.length, hue: 84, api: "artifacts", blurb: "Goldweights, cloth, stools and regalia photographed by the museums that hold them, with what each kind of object is for." },
   { key: "symbols", title: "Symbols", count: symbols.length, hue: 0, api: "symbols", blurb: "Adinkra and the symbols of the Ewe, Ga and Dagomba, each with its meaning and a drawing where an open one exists." },
   { key: "food", title: "Food", count: food.length, hue: 116, api: "food", blurb: "Dishes and ingredients, with the regions and festivals they belong to." },
   { key: "places", title: "Places", count: places.length, hue: 247, api: "places", blurb: "Forts, palaces, mosques and shrines, from Larabanga in the north to the castles on the coast." },
+  { key: "recordings", title: "Recordings", count: recordings.length, hue: 198, api: "recordings", blurb: "Songs, drumming, speeches and newsreels from the Gold Coast and Ghana. Each is linked to the archive that holds it, and plays here where its licence allows." },
   { key: "archives", title: "Archives", count: directory.length, hue: 182, api: "directory", blurb: "Outside archives, museums and datasets worth knowing, each one checked and linked." },
   { key: "reading", title: "Reading", count: writings.length, hue: 51, api: "writings", blurb: "Books, journals and essays on Ghanaian history and culture. The ones out of copyright open here to read page by page, and the others link to a copy you can read or borrow." },
 ];
+
+
+/** The collections with records in them. One that is still being gathered stays out of the menus, the pages and the API until it has some. */
+export const collections: Collection[] = every.filter((c) => c.count > 0);
 
 export const totalRecords = stats.totalRecords;
 
@@ -78,6 +88,8 @@ export const KIND_TO_COLLECTION: Record<EntryKind, CollectionKey> = {
   proverb: "proverbs",
   food: "food",
   place: "places",
+  story: "stories",
+  recording: "recordings",
 };
 
 const PREFIX: Array<[string, CollectionKey, boolean]> = [
@@ -92,6 +104,8 @@ const PREFIX: Array<[string, CollectionKey, boolean]> = [
   ["nam-", "names", false],
   ["dir-", "archives", false],
   ["wri-", "reading", true],
+  ["sto-", "stories", true],
+  ["rec-", "recordings", true],
 ];
 
 /** The collection a record is shown in. */

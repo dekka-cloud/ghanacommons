@@ -10,6 +10,8 @@ import {
   PeopleSchema,
   PlaceSchema,
   ProverbSchema,
+  RecordingSchema,
+  StorySchema,
   RegionSchema,
   RhythmSchema,
   WritingSchema,
@@ -34,6 +36,8 @@ const collections = [
   { name: "places", file: "places.json", schema: z.array(PlaceSchema) },
   { name: "directory", file: "directory.json", schema: z.array(DirectoryResourceSchema) },
   { name: "writings", file: "writings.json", schema: z.array(WritingSchema) },
+  { name: "stories", file: "stories.json", schema: z.array(StorySchema) },
+  { name: "recordings", file: "recordings.json", schema: z.array(RecordingSchema) },
 ] as const;
 
 let hasErrors = false;

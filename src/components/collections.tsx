@@ -1,10 +1,12 @@
 import { Cap } from "./Cap";
 import Link from "next/link";
-import { directory, festivals, food, naming, peoples, places, proverbs, writings } from "@/lib/data";
+import { directory, festivals, food, naming, peoples, places, proverbs, recordings, stories, writings } from "@/lib/data";
+import { branchFor, countedOrder, dateWords, decadeOf, mediumWord, minutes, playsHere, recordingsByDate, sharedOpening, shelvedStories, storyKind, tellers } from "@/lib/tales";
 import { objectPictures, photosOf } from "@/lib/media";
 import { hrefFor, langCode, madeObjects, MONTHS, peopleName, plainCase, regionName, symbols, type CollectionKey } from "@/lib/site";
 import { bellName, BRANCHES, branchOf, dayNames, glossOf, isoDate, gridRhythm, mapRegions, monthFestivals, orderedRhythms, placeKind, placePins, sentenceList, shortTown, spines } from "@/lib/view";
 import { FestivalYear, Filtered, Fold, FoodAtlas, NameRules, NamesTool, Tabs, PeoplesExplorer, PlacesAtlas, Library, RegionsAtlas, RhythmExplorer, type RhythmView } from "./explorers";
+import { Faceted } from "./Faceted";
 import { Gloss } from "./instruments";
 import { PageHead } from "./parts";
 
@@ -15,6 +17,7 @@ export const rhythmViews: RhythmView[] = orderedRhythms.map((r) => ({
   href: hrefFor(r.id),
   people: `The ${sentenceList(r.peopleIds.map(peopleName))}`,
   occasion: r.occasion,
+  group: branchFor(r.peopleIds),
 }));
 
 function Regions() {
@@ -66,6 +69,7 @@ function Names() {
             rules={naming.map((n) => ({
               id: n.id,
               tradition: n.tradition,
+              branch: nameBranch(n.tradition),
               kind: n.category,
               trigger: n.trigger,
               first: n.unisex ?? n.male ?? "",
@@ -87,19 +91,26 @@ function Rhythms() {
       <div className="wrap">
         <RhythmExplorer rhythms={rhythmViews} />
         <section className="part" data-c="rhythms">
-          <h2 className="t-h2">Every rhythm</h2>
-          <Cap cap={5} noun="rhythms" className="rows">
-            {orderedRhythms.map((r) => (
-              <Link className="row" key={r.id} href={hrefFor(r.id)}>
-                <span className="c3 row-title">{r.name}</span>
-                <span className="c2">{sentenceList(r.peopleIds.map(peopleName))}</span>
-                <span className="c2 t-mute">
-                  {r.meter}, {bellName(r).toLowerCase()}
-                </span>
-                <span className="c5 t-mute">{r.occasion}</span>
-              </Link>
-            ))}
-          </Cap>
+          <h2 className="t-h2" style={{ marginBottom: 24 }}>Every rhythm</h2>
+          <Faceted
+            noun="rhythms"
+            page={10}
+            facets={[{ label: "People", values: BRANCHES.filter((b) => orderedRhythms.some((r) => branchFor(r.peopleIds) === b)) }]}
+            items={orderedRhythms.map((r) => ({
+              id: r.id,
+              tags: [branchFor(r.peopleIds)],
+              node: (
+                <Link className="row" href={hrefFor(r.id)}>
+                  <span className="c3 row-title">{r.name}</span>
+                  <span className="c2">{sentenceList(r.peopleIds.map(peopleName))}</span>
+                  <span className="c2 t-mute">
+                    {r.meter}, {bellName(r).toLowerCase()}
+                  </span>
+                  <span className="c5 t-mute">{r.occasion}</span>
+                </Link>
+              ),
+            }))}
+          />
         </section>
       </div>
     </>
@@ -127,6 +138,19 @@ function Festivals() {
   );
 }
 
+/** The language branch of a naming tradition, matched on the first word of its name, so the Names page can group more than forty traditions. */
+const NAME_BRANCH: Array<[string, RegExp]> = [
+  ["Akan", /^(Akan|Akuapem|Akyem|Asante|Bono|Denkyira|Fante|Kwahu|Nzema|Ahanta|Wassa|Sefwi)/],
+  ["Ga-Dangme", /^(Ga|Dangme|Krobo|Ada|Shai)\b/],
+  ["Ewe", /^Ewe/],
+  ["Mole-Dagbani", /^(Dagomba|Mamprusi|Nanumba|Dagaare|Dagara|Dagaaba|Buli|Builsa|Kusaal|Farefari|Frafra|Gurenɛ|Nankani|Talen|Waali|Wala|Bɩrfor|Birifor)/],
+  ["Grusi", /^(Kasem|Kasena|Sisaala|Sisaali|Nuni|Chakali|Tampulma|Vagla)/],
+  ["Gurma", /^(Bassari|Konkomba|Likpakpaln|Moba|Bimoba|Chokosi|Anufo)/],
+];
+function nameBranch(tradition: string): string {
+  return NAME_BRANCH.find(([, re]) => re.test(tradition))?.[0] ?? "Others";
+}
+
 function Proverbs() {
   return (
     <>
@@ -136,6 +160,7 @@ function Proverbs() {
           label="Language"
           all={false}
           cap={8}
+          desk={12}
           noun="proverbs"
           items={proverbs.map((p) => ({
             id: p.id,
@@ -146,6 +171,91 @@ function Proverbs() {
                   <Gloss {...glossOf(p)} className="t-h2" />
                 </span>
                 <span className="c5">{p.meaning}</span>
+              </Link>
+            ),
+          }))}
+        />
+      </div>
+    </>
+  );
+}
+
+function Stories() {
+  const opening = sharedOpening();
+  const source = opening?.from.sources[0];
+  return (
+    <>
+      <PageHead k="stories">
+        Tales told in the evening, written down by the people who heard them: Ananse the spider and his schemes, how the leopard got his spots, how a people came to the land they live on. A story printed long enough ago to be out of copyright can be read here in full, and the others are told in summary with the book to find them in.
+      </PageHead>
+      <div className="wrap" data-c="stories">
+        {opening && source ? (
+          <figure className="epigraph">
+            <blockquote>{opening.words}</blockquote>
+            <figcaption className="t-small t-mute">
+              How {tellers(opening.from.peopleIds) ? `an ${tellers(opening.from.peopleIds)} storyteller` : "the storyteller"} begins, as {opening.from.collector} wrote it down in{" "}
+              <a className="link" href={source.url} rel="noreferrer">
+                {source.title.split(",")[0]}
+              </a>
+              {source.year ? ` (${source.year})` : ""}.
+            </figcaption>
+          </figure>
+        ) : null}
+        <Faceted
+          noun="stories"
+          facets={[
+            { label: "Kind of story", values: countedOrder(stories.map(storyKind)) },
+            { label: "Whose story", values: BRANCHES.filter((b) => stories.some((t) => branchFor(t.peopleIds) === b)) },
+          ]}
+          items={shelvedStories().map((t) => ({
+            id: t.id,
+            tags: [storyKind(t), branchFor(t.peopleIds)],
+            node: (
+              <Link className="row tale-row" href={hrefFor(t.id)}>
+                <span className="c7 row-title">{t.title}</span>
+                <span className="c3 t-mute tale-who">
+                  {tellers(t.peopleIds) ? <b>{tellers(t.peopleIds)}</b> : null}
+                  {t.characters.length ? <span>{sentenceList(t.characters.slice(0, 3))}</span> : null}
+                </span>
+                <span className="c2 t-mute tale-len">{t.text ? `${minutes(t.text)} min to read` : "In summary"}</span>
+              </Link>
+            ),
+          }))}
+        />
+      </div>
+    </>
+  );
+}
+
+function Recordings() {
+  const list = recordingsByDate();
+  return (
+    <>
+      <PageHead k="recordings" />
+      <div className="wrap" data-c="recordings">
+        <Faceted
+          noun="recordings"
+          page={14}
+          facets={[
+            { label: "Sound or film", values: ["Sound", "Film"].filter((m) => list.some((r) => mediumWord(r) === m)) },
+            { label: "Decade", values: Array.from(new Set(list.map((r) => decadeOf(r.date)).filter(Boolean))) },
+          ]}
+          items={list.map((r) => ({
+            id: r.id,
+            tags: [mediumWord(r), decadeOf(r.date)],
+            node: (
+              <Link className="row rec-row" href={hrefFor(r.id)}>
+                <span className="c2 rec-date">{dateWords(r.date)}</span>
+                <span className="c6">
+                  <span className="row-title">{r.title}</span>
+                  {r.people.length ? <span className="rec-who t-mute">{sentenceList(r.people.slice(0, 3).map((x) => x.name))}</span> : null}
+                </span>
+                <span className="c4 t-mute rec-held">
+                  {playsHere(r) ? <span className="rec-plays">{r.medium === "video" ? "Watch here" : "Listen here"}</span> : null}
+                  <span>
+                    {r.holder}, {r.license}
+                  </span>
+                </span>
               </Link>
             ),
           }))}
@@ -443,6 +553,8 @@ const BODIES: Record<CollectionKey, () => React.ReactNode> = {
   symbols: Symbols,
   archives: Archives,
   reading: Reading,
+  stories: Stories,
+  recordings: Recordings,
 };
 
 export function CollectionBody({ k }: { k: CollectionKey }) {

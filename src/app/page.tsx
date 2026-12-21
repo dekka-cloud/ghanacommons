@@ -4,6 +4,7 @@ import { FestivalYear, NamesTool, RhythmExplorer } from "@/components/explorers"
 import { Hero } from "@/components/Hero";
 import { objectPictures } from "@/lib/media";
 import { collections, hrefFor, totalRecords } from "@/lib/site";
+import { heroRecordings, heroStories } from "@/lib/tales";
 import { dayNames, heroData, monthFestivals, shortTown } from "@/lib/view";
 
 export default function Home() {
@@ -11,7 +12,7 @@ export default function Home() {
   const shown = ["1969.266", "1990.22", "1961.399", "1935.306", "1962.244", "1975.157"].flatMap((n) => objectPictures.filter((o) => o.src.includes(n)));
   return (
     <>
-      <Hero data={{ ...hero, total: totalRecords, collections: collections.map((c) => ({ key: c.key, title: c.title, count: c.count })) }} />
+      <Hero data={{ ...hero, stories: heroStories(), recordings: heroRecordings(), total: totalRecords, collections: collections.map((c) => ({ key: c.key, title: c.title, count: c.count })) }} />
 
       <section className="wrap section" data-c="rhythms">
         <div className="section-head">

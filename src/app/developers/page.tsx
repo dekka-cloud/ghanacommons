@@ -66,7 +66,7 @@ const ENVELOPE: Array<[string, string]> = [
   ["count", "How many records are in data."],
   ["data", "The records, as a list."],
   ["generatedAt", "When the file was last built, as an ISO 8601 time."],
-  ["license", "The licence of the text and data. Pictures carry their own."],
+  ["license", "The licence of the text and data. Pictures and recordings carry their own."],
   ["version", "Always v1 at these addresses."],
 ];
 
@@ -82,6 +82,8 @@ const PREFIXES: Array<[string, string]> = [
   ["plc-", "Places"],
   ["dir-", "Archives"],
   ["wri-", "Reading"],
+  ["sto-", "Stories"],
+  ["rec-", "Recordings"],
 ];
 
 function Code({ code, label }: { code: string; label: string }) {

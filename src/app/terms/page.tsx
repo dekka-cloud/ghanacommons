@@ -28,10 +28,12 @@ export default function Terms() {
           The same records are published as JSON files, described on the <Link className="link" href="/developers">page for developers</Link>. They need no key and have no rate limit. Please keep your own copy of a file if you need it often, so that the library stays quick for everyone.
         </p>
 
-        <h2>Pictures, drawings and books</h2>
+        <h2>Pictures, drawings, recordings and books</h2>
         <p>Not everything here is ours to license, and those things keep the terms of the place they came from. Each one names its source and its licence where it is shown.</p>
         <ul>
           <li>Photographs keep the licence of the museum or photographer, which is public domain, CC0, CC BY or CC BY-SA. If you reuse one, credit it as its licence asks.</li>
+          <li>Recordings stay with the archives that hold them. A record links to the recording, plays it from the holder&apos;s own file or player where that is allowed, and states the licence the holder gives. Our licence covers our description of a recording and never the recording.</li>
+          <li>A story given in full comes from a book whose copyright has run out, and its page says why it is free to use. A story given in summary is in our words, and the book it comes from is still in copyright.</li>
           <li>
             The drawings of Ewe, Ga and Dagomba symbols come from{" "}
             <a className="link" href="https://ghanaiansymbols.org" rel="noreferrer">

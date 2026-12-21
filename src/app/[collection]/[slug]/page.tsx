@@ -5,11 +5,13 @@ import { rhythmViews } from "@/components/collections";
 import { RhythmExplorer } from "@/components/explorers";
 import { GhanaMap, Gloss, type PlaceKind } from "@/components/instruments";
 import { Connected, Facts, Glyph, JsonLd, Photo, Sources } from "@/components/parts";
+import { Player } from "@/components/Player";
 import { allEntries, getConnectedEntries, getEntriesForRegion, type UnifiedEntry } from "@/lib/data";
 import { project } from "@/lib/geo";
 import { photosOf, pictureFor, picturesOf } from "@/lib/media";
-import type { Artifact, Festival, Food, People, Place, Proverb, Region, Rhythm } from "@/lib/schema";
-import { collectionFor, entryFor, shareCard, getCollection, hrefFor, langCode, MONTHS, parseCoordinates, plainCase, regionName, SITE, slugOf } from "@/lib/site";
+import type { Artifact, Festival, Food, People, Place, Proverb, Recording, Region, Rhythm, Story } from "@/lib/schema";
+import { collectionFor, entryFor, shareCard, getCollection, hrefFor, langCode, MONTHS, parseCoordinates, peopleName, plainCase, regionName, SITE, slugOf } from "@/lib/site";
+import { dateWords, formulas, minutes, paragraphs } from "@/lib/tales";
 import { glossOf, mapRegions, placeKind, sentenceList } from "@/lib/view";
 
 export const dynamicParams = false;
@@ -40,6 +42,22 @@ function RegionLinks({ ids }: { ids: string[] }) {
           {i > 0 && ", "}
           <Link className="link" href={hrefFor(id)}>
             {regionName(id)}
+          </Link>
+        </span>
+      ))}
+    </>
+  );
+}
+
+function PeopleLinks({ ids }: { ids: string[] }) {
+  if (!ids.length) return null;
+  return (
+    <>
+      {ids.map((id, i) => (
+        <span key={id}>
+          {i > 0 && ", "}
+          <Link className="link" href={hrefFor(id)}>
+            {peopleName(id)}
           </Link>
         </span>
       ))}
@@ -150,7 +168,7 @@ function Aside({ e }: { e: UnifiedEntry }) {
             ["Time", `${r.meter}, about ${r.bpm} beats a minute`],
             ["Played at", r.occasion],
             ["Instruments", sentenceList(r.instruments)],
-            ["Regions", <RegionLinks key="r" ids={r.regionIds} />],
+            ["Regions", r.regionIds.length ? <RegionLinks key="r" ids={r.regionIds} /> : null],
           ]}
         />
       );
@@ -198,6 +216,52 @@ function Aside({ e }: { e: UnifiedEntry }) {
             ]}
           />
         </>
+      );
+    }
+    case "story": {
+      const t = e.raw as Story;
+      const f = formulas(t.opening);
+      return (
+        <Facts
+          rows={[
+            ["Kind", plainCase(t.kind.charAt(0).toUpperCase() + t.kind.slice(1))],
+            ["Told by", t.teller],
+            ["Peoples", t.peopleIds.length ? <PeopleLinks key="p" ids={t.peopleIds} /> : null],
+            ["Regions", t.regionIds.length ? <RegionLinks key="r" ids={t.regionIds} /> : null],
+            ["Language", t.language],
+            ["In its own words", t.titleOriginal],
+            ["Written down by", t.collector],
+            ["When", t.collected],
+            ["Who is in it", t.characters.length ? sentenceList(t.characters) : ""],
+            ["What it teaches", t.lesson],
+            ["How it is told", f.note],
+            ["Pages", t.pages],
+          ]}
+        />
+      );
+    }
+    case "recording": {
+      const r = e.raw as Recording;
+      return (
+        <Facts
+          rows={[
+            ["Kind", plainCase(r.kind.charAt(0).toUpperCase() + r.kind.slice(1))],
+            ["Date", dateWords(r.date)],
+            ["Place", r.place],
+            ["Regions", r.regionIds.length ? <RegionLinks key="r" ids={r.regionIds} /> : null],
+            ["Peoples", r.peopleIds.length ? <PeopleLinks key="p" ids={r.peopleIds} /> : null],
+            ["Language", r.language],
+            ...r.people.map((x, i): [string, React.ReactNode] => [`${x.role.charAt(0).toUpperCase()}${x.role.slice(1)}${r.people.filter((y, j) => y.role === x.role && j < i).length ? ` ${r.people.filter((y, j) => y.role === x.role && j <= i).length}` : ""}`, x.name]),
+            ["Length", r.duration],
+            [
+              "Held by",
+              <a key="h" className="link ext" href={r.pageUrl} rel="noreferrer">
+                {r.holder}
+              </a>,
+            ],
+            ["Licence", r.license],
+          ]}
+        />
       );
     }
   }
@@ -292,6 +356,53 @@ function Body({ e }: { e: UnifiedEntry }) {
         </section>
       );
     }
+    case "story": {
+      const t = e.raw as Story;
+      if (!t.text) {
+        const src = t.sources[0];
+        return (
+          <section className="part stack">
+            <h2 className="t-h3">Where to read it</h2>
+            <p className="t-body">
+              This telling is still in copyright, so the library gives it in summary. The full text is in{" "}
+              <a className="link ext" href={src.url} rel="noreferrer">
+                {src.title}
+              </a>
+              {t.pages ? `, pages ${t.pages}` : ""}.
+            </p>
+          </section>
+        );
+      }
+      const f = formulas(t.opening);
+      const body = paragraphs(t.text);
+      const same = (a: string, b: string) => a.replace(/\W+/g, "").toLowerCase() === b.replace(/\W+/g, "").toLowerCase();
+      const opensInText = f.opens ? same(body[0] ?? "", f.opens) : false;
+      const closesInText = f.closes ? same(body[body.length - 1] ?? "", f.closes) : false;
+      return (
+        <section className="part tale" lang={langCode(t.textLanguage)}>
+          <h2 className="t-h3">
+            {/tale|story|myth|legend/i.test(t.kind) ? "The tale" : "The text"}
+            <span className="t-small t-mute"> {minutes(t.text)} min to read</span>
+          </h2>
+          {f.opens && !opensInText ? <p className="said">{f.opens}</p> : null}
+          {body.map((para, i) => (
+            <p key={i} className={(i === 0 && opensInText) || (i === body.length - 1 && closesInText) ? "said" : undefined}>
+              {para}
+            </p>
+          ))}
+          {f.closes && !closesInText ? <p className="said">{f.closes}</p> : null}
+          {t.textLicense ? <p className="t-small t-mute tale-note">{t.textLicense}</p> : null}
+        </section>
+      );
+    }
+    case "recording": {
+      const r = e.raw as Recording;
+      return r.quote ? (
+        <blockquote className="part said-aloud">
+          <p>{r.quote}</p>
+        </blockquote>
+      ) : null;
+    }
     default:
       return null;
   }
@@ -308,18 +419,24 @@ export default async function RecordPage({ params }: { params: Params }) {
   const picture = photos[0] ?? pictureFor(e.id);
   const proverb = e.kind === "proverb" ? (e.raw as Proverb) : null;
   const rhythm = e.kind === "rhythm" ? rhythmViews.find((r) => r.id === e.id) : null;
+  const recording = e.kind === "recording" ? (e.raw as Recording) : null;
+  const long = headline(e).length > 60;
 
   return (
     <article className="wrap" data-c={c.key}>
       <JsonLd
         data={{
-          "@type": e.kind === "place" ? "LandmarksOrHistoricalBuildings" : "CreativeWork",
+          "@type": e.kind === "place" ? "LandmarksOrHistoricalBuildings" : recording ? (recording.medium === "video" ? "VideoObject" : "AudioObject") : "CreativeWork",
+          ...(recording?.mediaUrl ? { contentUrl: recording.mediaUrl } : {}),
+          ...(recording?.embedUrl && recording.canEmbed ? { embedUrl: recording.embedUrl } : {}),
+          ...(recording ? { sourceOrganization: { "@type": "Organization", name: recording.holder }, sameAs: recording.pageUrl } : {}),
           name: headline(e),
           description: proverb ? proverb.meaning : e.summary,
           url: `${SITE.url}/${c.key}/${slugOf(e.id)}/`,
           ...(picture ? { image: `${SITE.url}${picture.src}` } : {}),
           isPartOf: { "@type": "CollectionPage", name: `${c.title}, Ghana Commons`, url: `${SITE.url}/${c.key}/` },
-          license: "https://creativecommons.org/licenses/by-sa/4.0/",
+          // The words of a record are the library's. A recording belongs to its holder, so no licence is claimed for it here.
+          ...(recording ? {} : { license: "https://creativecommons.org/licenses/by-sa/4.0/" }),
         }}
       />
       <JsonLd
@@ -343,13 +460,14 @@ export default async function RecordPage({ params }: { params: Params }) {
             <Gloss {...glossOf(proverb)} />
           </h1>
         ) : (
-          <h1 className="t-title" style={{ maxWidth: "14em" }}>
+          <h1 className="t-title" style={long ? { maxWidth: "22em", fontSize: "clamp(30px, 3.9vw, 58px)", lineHeight: 1.04, textWrap: "balance" } : { maxWidth: "14em" }}>
             {headline(e)}
           </h1>
         )}
       </header>
       <div className="split">
         <div className="a7">
+          {recording ? <Player title={recording.title} medium={recording.medium} mediaUrl={recording.mediaUrl} mediaAlt={recording.mediaAlt} embedUrl={recording.embedUrl} canEmbed={recording.canEmbed} pageUrl={recording.pageUrl} holder={recording.holder} /> : null}
           <p className="t-lede">{proverb ? proverb.meaning : e.summary}</p>
           {picture && (
             <div style={{ marginTop: 40 }}>

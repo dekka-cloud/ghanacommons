@@ -27,7 +27,7 @@ export default function Privacy() {
         <p>The site is served by Dekka. Like any web server, it writes a line in a log for each request, holding the address the request came from (your IP address), the time, the page asked for, the page you came from if your browser sends it, and the name of your browser. We use these logs to keep the site running and to stop abuse. We do not use them to build a profile of anyone, we do not sell them, and we share them only if the law requires it.</p>
 
         <h2>What other sites receive</h2>
-        <p>The fonts, pictures and data all come from our own server. There is one exception. When a page of a book in the reader has a plate or a figure, that picture is loaded from the Internet Archive, which then receives your request as any site you visit would.</p>
+        <p>The fonts, pictures and data all come from our own server. There are two exceptions. When a page of a book in the reader has a plate or a figure, that picture is loaded from the Internet Archive. And when you press play on a recording, the sound or film comes from the archive that holds it, which the record names. Nothing is fetched from that archive until you press play. In both cases the other site receives your request as any site you visit would.</p>
         <p>Records link to museums, archives and other sites. Once you follow a link, that site&apos;s own privacy policy applies.</p>
 
         <h2>People named in the library</h2>

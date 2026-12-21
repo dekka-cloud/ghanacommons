@@ -18,7 +18,9 @@ const files = [
   "places.json",
   "directory.json",
   "writings.json",
-];
+  "stories.json",
+  "recordings.json",
+].filter((file) => JSON.parse(fs.readFileSync(path.join(DATA_DIR, file), "utf8")).length > 0);
 
 const bundle: Record<string, unknown> = {};
 const endpoints: Array<{ collection: string; count: number; endpoint: string }> = [];
@@ -110,7 +112,7 @@ const SITE_URL = "https://ghanacommons.org";
 const PAGES: Array<[string, string, string, string]> = [
   ["regions", "Regions", "regions", "The sixteen regions, each with its capital, languages, peoples, festivals and food."],
   ["peoples", "Peoples", "peoples", "The peoples of Ghana, with their languages, greetings and home regions."],
-  ["names", "Names", "naming", "Day names and the rules for naming by birth order, twins and circumstance in more than twenty traditions."],
+  ["names", "Names", "naming", "Day names and the rules for naming by birth order, twins and circumstance in more than forty traditions."],
   ["rhythms", "Rhythms", "rhythms", "Drum and bell rhythms as step patterns for each instrument, with tempo and metre."],
   ["festivals", "Festivals", "festivals", "Festivals by month, with the town, the people who keep them and what happens."],
   ["proverbs", "Proverbs", "proverbs", "Proverbs in their own language with a word-for-word gloss and meaning."],
@@ -120,6 +122,8 @@ const PAGES: Array<[string, string, string, string]> = [
   ["places", "Places", "places", "Forts, mosques, shrines, palaces and other historic places, with coordinates."],
   ["archives", "Archives", "directory", "Outside archives, museums and collections that hold Ghanaian material."],
   ["reading", "Reading", "writings", "Books and papers on Ghanaian history and culture, some readable on the site."],
+  ["stories", "Stories", "stories", "Ananse tales, origin stories and legends, with the full text where the printed source is out of copyright."],
+  ["recordings", "Recordings", "recordings", "Sound and film from the Gold Coast and Ghana, each with its holder, its licence and where to play it."],
 ];
 const countOf = (api: string) => endpoints.find((e) => e.collection === api)?.count ?? (bundle[api] as unknown[] | undefined)?.length ?? 0;
 const llms = `# Ghana Commons
@@ -130,7 +134,7 @@ Every record names its sources. The text and data are under CC BY-SA 4.0, and ea
 
 ## Collections
 
-${PAGES.map(([key, title, api, about]) => `- [${title}](${SITE_URL}/${key}/): ${about} ${countOf(api)} records, as JSON at ${SITE_URL}/api/v1/${api}.json`).join("\n")}
+${PAGES.filter(([, , api]) => countOf(api) > 0).map(([key, title, api, about]) => `- [${title}](${SITE_URL}/${key}/): ${about} ${countOf(api)} records, as JSON at ${SITE_URL}/api/v1/${api}.json`).join("\n")}
 
 ## Data
 

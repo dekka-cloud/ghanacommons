@@ -4,8 +4,8 @@
   "license": "CC BY-SA 4.0 / CC0 (see individual record sources)",
   "version": "v1",
   "collection": "places",
-  "count": 124,
-  "generatedAt": "2026-12-21T04:33:22.140Z",
+  "count": 203,
+  "generatedAt": "2026-12-21T06:13:21.450Z",
   "data": [
     {
       "id": "plc-larabanga",
@@ -4546,6 +4546,2670 @@
           "title": "Volta Regional Museum",
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Volta_Regional_Museum",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-national-museum",
+      "catalogCode": "GH-PLC-125",
+      "name": "National Museum of Ghana",
+      "town": "Adabraka, Accra",
+      "coordinates": "5.5604° N, 0.2064° W",
+      "era": "Opened 5 March 1957",
+      "category": "Royal Palace & Craft Centre",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga",
+        "ppl-ga-adangbe"
+      ],
+      "summary": "The National Museum on Barnes Road opened on 5 March 1957, the day before independence, with Princess Marina performing the opening and A. W. Lawrence as its first director. It is the oldest and largest museum of the Ghana Museums and Monuments Board and holds about 10,000 objects of archaeology, ethnography and fine art. Its collection began in the anthropology museum that Charles Thurstan Shaw founded at Achimota College. The museum closed for restoration in 2015 and reopened in 2022.",
+      "architecturalNotes": "The Gold Coast Public Works Department built it in concrete to a design by the British architects Denys Lasdun and Lindsay Drake. Past the entrance porch a low, saucer-shaped aluminium dome covers a circular gallery, and the windows are set at saw-toothed angles to the outer wall.",
+      "relatedIds": [
+        "plc-ussher-fort",
+        "plc-volta-regional-museum",
+        "plc-upper-east-museum"
+      ],
+      "sources": [
+        {
+          "title": "National Museum of Ghana",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/National_Museum_of_Ghana",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "The National Museum, Accra (1957)",
+          "institution": "Ghana Museums and Monuments Board",
+          "url": "https://gmmb.gov.gh/the-national-museum-accra-1957/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Museums",
+          "institution": "Ghana Museums and Monuments Board",
+          "url": "https://gmmb.gov.gh/museums/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-museum-science-technology",
+      "catalogCode": "GH-PLC-126",
+      "name": "Museum of Science and Technology",
+      "town": "Adabraka, Accra",
+      "coordinates": "5.5568° N, 0.2061° W",
+      "era": "Founded 1963, opened 1965",
+      "category": "Royal Palace & Craft Centre",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "Two lecturers at the University of Ghana, Legon, proposed a museum of science to President Kwame Nkrumah, and the Museum of Science and Technology opened on Liberia Road in 1965. The Ghana Museums and Monuments Board dates its founding to 1963. Its exhibits include a human heart and a piece of stone from the moon, and it has a library and runs activities for children.",
+      "architecturalNotes": "The museum stands on Liberia Road, a short walk from the National Museum, and is open on weekdays.",
+      "relatedIds": [
+        "plc-national-museum"
+      ],
+      "sources": [
+        {
+          "title": "Museum of Science and Technology (MST), Accra (1963)",
+          "institution": "Ghana Museums and Monuments Board",
+          "url": "https://gmmb.gov.gh/museum-of-science-and-technology-mst-accra-1963/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Museum of Science and Technology (Accra)",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Museum_of_Science_and_Technology_(Accra)",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-nkrumah-memorial-park",
+      "catalogCode": "GH-PLC-127",
+      "name": "Kwame Nkrumah Memorial Park and Mausoleum",
+      "town": "Accra",
+      "coordinates": "5.5444° N, 0.2028° W",
+      "era": "Dedicated 1 July 1992",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga",
+        "ppl-nzema"
+      ],
+      "summary": "The park stands on the old British polo ground where Kwame Nkrumah declared Ghana's independence on the night of 6 March 1957. The mausoleum at its centre, designed by Dr E. G. A. Don Arthur, holds the remains of Nkrumah and his wife Fathia. A museum on the five-acre grounds shows objects from each stage of his life. The park was dedicated in 1992 and reopened on 4 July 2023 after a year of renovation.",
+      "architecturalNotes": "The mausoleum is shaped like an upturned sword, which in Akan culture is a sign of peace. It is clad in Italian marble with a black star at the top, a skylight lights the grave, and the building is surrounded by water.",
+      "relatedIds": [
+        "plc-black-star-square",
+        "plc-national-museum"
+      ],
+      "sources": [
+        {
+          "title": "Kwame Nkrumah Mausoleum",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kwame_Nkrumah_Mausoleum",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Museums",
+          "institution": "Ghana Museums and Monuments Board",
+          "url": "https://gmmb.gov.gh/museums/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-black-star-square",
+      "catalogCode": "GH-PLC-128",
+      "name": "Black Star Square, Independence Arch and Black Star Gate",
+      "town": "Accra",
+      "coordinates": "5.5476° N, 0.1926° W",
+      "era": "Completed 1961",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "Kwame Nkrumah commissioned the square to mark independence from Britain, and it was finished in 1961 in time for the state visit of Queen Elizabeth II. The Ghanaian architect Theo Lawson designed it. The Independence Arch was inaugurated on 6 March 1961, and the Black Star Gate carries the five-pointed Black Star of Africa above the words Freedom and Justice. The 6 March independence parade and other state gatherings are held here, between the Accra Sports Stadium and the Kwame Nkrumah Memorial Park.",
+      "architecturalNotes": "The arch and the gate are of concrete and stone. The Black Star Gate is about 12 metres high and appeared on the back of the 10,000 cedi note of 2002.",
+      "relatedIds": [
+        "plc-nkrumah-memorial-park",
+        "plc-osu-castle"
+      ],
+      "sources": [
+        {
+          "title": "Black Star Square",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Black_Star_Square",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Independence Arch",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Independence_Arch_(Accra)",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Black Star Gate",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Black_Star_Gate",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-holy-trinity-cathedral-accra",
+      "catalogCode": "GH-PLC-129",
+      "name": "Holy Trinity Cathedral",
+      "town": "High Street, Accra",
+      "coordinates": "5.5415° N, 0.2061° W",
+      "era": "Completed 1894, a cathedral from 1909",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "The Anglican church on the High Street was finished in 1894 with money from the British colonial government, and its first congregation was mostly colonial officials. It became a cathedral in 1909, when the Diocese of Accra was created. The Ghana Museums and Monuments Board lists it among the monuments of Accra.",
+      "architecturalNotes": "Aston Webb, the English architect, designed the building in brick in a Romanesque style, with a square tower.",
+      "relatedIds": [
+        "plc-wesley-cathedral-accra",
+        "plc-james-fort",
+        "plc-ussher-fort"
+      ],
+      "sources": [
+        {
+          "title": "Holy Trinity Cathedral (Accra)",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Holy_Trinity_Cathedral_(Accra)",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Ghana's material cultural heritage",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghana's_material_cultural_heritage",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-wesley-cathedral-accra",
+      "catalogCode": "GH-PLC-130",
+      "name": "Wesley Methodist Cathedral, Accra",
+      "town": "Adedainkpo, Jamestown, Accra",
+      "coordinates": "5.5412° N, 0.2150° W",
+      "era": "Begun 1922, dedicated 1960",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "The Methodist church on Asafoatse Nettey Road in Adedainkpo was designed by W. F. Hedges. Governor Frederick Gordon Guggisberg laid the foundation stone in 1922, but the building was not dedicated until 1960. It was made a cathedral in 2000 and is the seat of the Bishop of Accra and of the Presiding Bishop of the Methodist Church Ghana.",
+      "architecturalNotes": "The church stands in Adedainkpo, the part of Jamestown that was once home to Accra's wealthiest African families.",
+      "relatedIds": [
+        "plc-holy-trinity-cathedral-accra",
+        "plc-jamestown-usshertown"
+      ],
+      "sources": [
+        {
+          "title": "Wesley Methodist Cathedral (Accra)",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Wesley_Methodist_Cathedral_(Accra)",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-holy-spirit-cathedral-accra",
+      "catalogCode": "GH-PLC-131",
+      "name": "Holy Spirit Cathedral",
+      "town": "Adabraka, Accra",
+      "coordinates": "5.5628° N, 0.2067° W",
+      "era": "Built 1952 to 1957",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "The cathedral of the Roman Catholic Archdiocese of Accra was first proposed in 1947 and taken up by Adolph Noser, who became the first Bishop of Accra in 1950. The land in West Ridge was bought from the British crown and the Methodist Church. Ground was broken in 1952, services began the following year in a building that still had no roof, and the cathedral was consecrated in 1957.",
+      "architecturalNotes": "Joseph Jud designed the cathedral.",
+      "relatedIds": [
+        "plc-holy-trinity-cathedral-accra",
+        "plc-national-museum"
+      ],
+      "sources": [
+        {
+          "title": "Holy Spirit Cathedral (Accra)",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Holy_Spirit_Cathedral_(Accra)",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-osu-ebenezer-church",
+      "catalogCode": "GH-PLC-132",
+      "name": "Ebenezer Presbyterian Church, Osu",
+      "town": "Osu, Accra",
+      "coordinates": "5.5542° N, 0.1846° W",
+      "era": "Congregation founded 1847, church built 1898 to 1902",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "The Basel Mission, whose first missionaries reached Danish Christiansborg in 1828, founded this congregation in 1847. It first met at Osu Amanfong, a hamlet near Christiansborg Castle where a monument now marks the spot, and moved north to the present site beside the Salem School when the new chapel was consecrated in 1902. Services are held in Ga and English, and the church seats 2,500.",
+      "architecturalNotes": "Karl Epting designed the chapel in brick in a Romanesque style. The front carries the inscription EBEN-EZER 1902 and the reference 1 Samuel 7:12.",
+      "relatedIds": [
+        "plc-osu-castle",
+        "plc-abokobi",
+        "plc-akropong-seminary"
+      ],
+      "sources": [
+        {
+          "title": "Ebenezer Presbyterian Church, Osu",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ebenezer_Presbyterian_Church,_Osu",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-padmore-library",
+      "catalogCode": "GH-PLC-133",
+      "name": "George Padmore Research Library on African Affairs",
+      "town": "Ridge, Accra",
+      "coordinates": "5.5549° N, 0.1978° W",
+      "era": "Opened 30 June 1961",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "Kwame Nkrumah built the library in memory of George Padmore. It opened on 30 June 1961 and belongs to the Ghana Library Authority. It keeps pamphlets, newspapers, journals and the archives of political, educational and anti-racist campaign groups, and it issues ISBN and ISSN numbers for Ghana.",
+      "architecturalNotes": "The library stands on Ring Way in the Ridge area of Accra.",
+      "relatedIds": [
+        "plc-nkrumah-memorial-park",
+        "plc-black-star-square"
+      ],
+      "sources": [
+        {
+          "title": "George Padmore Research Library",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/George_Padmore_Research_Library",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-makola-market",
+      "catalogCode": "GH-PLC-134",
+      "name": "Makola Market",
+      "town": "Central Accra",
+      "coordinates": "5.5478° N, 0.2069° W",
+      "era": "Built 1924, demolished 1979 and rebuilt",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "Makola was built in 1924 and became the main wholesale and retail market of Accra. Women traders run most of it and sell fresh produce, imported and manufactured food, cloth, shoes, tools, medicines, cooking pots and handmade beads. On 18 August 1979 the government of Jerry Rawlings demolished the market, blaming the market women for shortages and for selling banned goods. Trading returned and the market and the streets around it are again the centre of commerce in the city.",
+      "architecturalNotes": "The market spreads beyond its buildings into the surrounding streets of central Accra.",
+      "relatedIds": [
+        "plc-jamestown-usshertown",
+        "plc-accra-central-station"
+      ],
+      "sources": [
+        {
+          "title": "Makola Market",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Makola_Market",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-jamestown-usshertown",
+      "catalogCode": "GH-PLC-135",
+      "name": "Jamestown and Usshertown (Ga Mashie)",
+      "town": "Accra",
+      "coordinates": "5.5352° N, 0.2109° W",
+      "era": "From the 17th century",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga",
+        "ppl-tabom"
+      ],
+      "summary": "Jamestown and Usshertown are the oldest quarters of Accra. They grew up in the 17th century around the British James Fort and the Dutch Ussher Fort, just east of the Korle Lagoon, and became the centre of the town after Accra replaced Cape Coast as capital of the Gold Coast in 1876. Both are still Ga fishing communities, known together as Ga Mashie. Their neighbourhoods include Bukom, known for its boxing gyms, Adedainkpo, Swalaba, Korle Woko and Akoto Lante, and the Chale Wote street art festival is held around the lighthouse.",
+      "architecturalNotes": "Houses of the late 19th and early 20th centuries line the streets between the two forts, many of them in poor repair. The Accra Metropolitan Assembly adopted an Old Accra Strategy for the two districts in 2015.",
+      "relatedIds": [
+        "plc-james-fort",
+        "plc-ussher-fort",
+        "plc-jamestown-lighthouse",
+        "plc-korle-lagoon"
+      ],
+      "sources": [
+        {
+          "title": "Jamestown/Usshertown, Accra",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jamestown,_Accra",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-accra-central-station",
+      "catalogCode": "GH-PLC-136",
+      "name": "Accra Central Station",
+      "town": "Central Accra",
+      "coordinates": "5.5487° N, 0.2109° W",
+      "era": "Completed 1910",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "The main railway station of Accra was finished in 1910 on what had been a marshy valley, to serve the new line to Mangoase. The line was extended in stages and reached Kumasi in 1923. Traffic fell from the 1950s and by 2011 no trains ran, so traders used the station as a market. A daily service to Tema began in January 2019.",
+      "architecturalNotes": "A single track leads north from the station, which was never rebuilt to take more traffic. The railway offices were built beside it.",
+      "relatedIds": [
+        "plc-makola-market",
+        "plc-jamestown-usshertown"
+      ],
+      "sources": [
+        {
+          "title": "Accra Central Station",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Accra_Central_Station",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-national-theatre",
+      "catalogCode": "GH-PLC-137",
+      "name": "National Theatre of Ghana",
+      "town": "Victoriaborg, Accra",
+      "coordinates": "5.5537° N, 0.2006° W",
+      "era": "Built 1990 to 1992",
+      "category": "Royal Palace & Craft Centre",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "The National Theatre opened on 30 December 1992 as a home for concerts, dance, drama and exhibitions. China built it as a gift to Ghana. It houses three resident companies, the National Dance Company, the National Symphony Orchestra and the National Drama Company. The dance company began in 1962 as the Ghana Dance Ensemble at the Institute of African Studies, Legon, under J. H. Kwabena Nketia and Mawere Opoku.",
+      "architecturalNotes": "The Chinese architects Cheng Taining and Ye Xianghan designed the building, which covers 11,896 square metres near the junction of Independence Avenue and Liberia Road. From a distance it looks like a ship or a seagull with its wings spread.",
+      "relatedIds": [
+        "plc-national-museum",
+        "plc-black-star-square"
+      ],
+      "sources": [
+        {
+          "title": "National Theatre of Ghana",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/National_Theatre_of_Ghana",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-kane-kwei-workshop",
+      "catalogCode": "GH-PLC-138",
+      "name": "Kane Kwei Carpentry Workshop",
+      "town": "Teshie, Accra",
+      "coordinates": "5.5877° N, 0.0996° W",
+      "era": "Working since the 1950s",
+      "category": "Royal Palace & Craft Centre",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "Seth Kane Kwei (1922 to 1992), a Ga carpenter in Teshie, made the figurative coffins that the Ga call abebuu adekai, boxes with proverbs, and that became widely used in Ga funerals from about 1960. The anthropologist Regula Tschumi has shown that they developed from the figurative palanquins once carried only by chiefs. His sons Sowah and Cedi ran the workshop after him, and his grandson Eric Adjetey Anang has led it since 2005. Paa Joe, who trained here, opened his own workshop, and about ten workshops in and around Accra now make such coffins.",
+      "architecturalNotes": "The coffins are carved in wood in the workshop and painted by hand. The same techniques are now used there to make furniture.",
+      "relatedIds": [
+        "plc-fort-augustaborg"
+      ],
+      "sources": [
+        {
+          "title": "Kane Kwei Carpentry Workshop",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kane_Kwei_Carpentry_Workshop",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-hindu-monastery-africa",
+      "catalogCode": "GH-PLC-139",
+      "name": "Hindu Monastery of Africa",
+      "town": "Odorkor, Accra",
+      "coordinates": "5.5703° N, 0.2658° W",
+      "era": "Founded 1975",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "Swami Ghanananda Saraswati, a Ghanaian, founded the monastery and temple at Odorkor in 1975. It is regarded as the first Hindu monastery set up and led by Africans, and most of its worshippers are Ghanaians. Swami Satyananda Saraswati has led it since 2016. It keeps the festivals of Maha Shivaratri, Navaratri and Guru Purnima.",
+      "architecturalNotes": "The monastery and its temple stand in the suburb of Odorkor in western Accra.",
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "Hindu Monastery of Africa",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hindu_Monastery_of_Africa",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-korle-lagoon",
+      "catalogCode": "GH-PLC-140",
+      "name": "Korle Lagoon",
+      "town": "Accra",
+      "coordinates": "5.5344° N, 0.2196° W",
+      "era": "Settled from the founding of Accra",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "The lagoon lies at the western edge of old Accra, and Ga tradition holds that a spirit lives in it. Oral history says the first settlers came to its east bank to serve that spirit, and the land around it belongs to the Korle We, the family of the Korle priest. The settlement grew into Jamestown, and the lagoon supplied fish until the 1950s. The government took it over in 1961, dredged it and reclaimed land for industry, and by 2002 waste from the Odaw River and from Agbogbloshie had made it one of the most polluted bodies of water in the world.",
+      "architecturalNotes": "The lagoon is fed by the Odaw River, which drains about 60 per cent of Accra, and opens to the Gulf of Guinea. A restoration project to dredge it and improve its flow began in the 1990s.",
+      "relatedIds": [
+        "plc-jamestown-usshertown",
+        "plc-james-fort"
+      ],
+      "sources": [
+        {
+          "title": "Korle Lagoon",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Korle_Lagoon",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-dodowa-forest",
+      "catalogCode": "GH-PLC-141",
+      "name": "Dodowa Forest and the Katamanso battlefield",
+      "town": "Dodowa",
+      "coordinates": "5.8960° N, 0.1140° W",
+      "era": "Battle of 1826",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga-adangbe",
+        "ppl-asante"
+      ],
+      "summary": "The forest at Dodowa, about 30 kilometres north-east of Accra, was the field of the Katamanso war, which ended in 1826. A giant baobab at the edge of the town marks the place where the ceremony to end the fighting was held. The forest covers about five square kilometres and contains the Tsenku waterfall, also called Wuruduwurudu. GhanaWeb reported in 2018 that encroachment threatened it.",
+      "architecturalNotes": "The battlefield has no buildings. Visitors are shown the baobab and walk through the forest to the waterfall.",
+      "relatedIds": [
+        "plc-shai-hills"
+      ],
+      "sources": [
+        {
+          "title": "Dodowa Forest",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dodowa_Forest",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-abossey-okai-mosque",
+      "catalogCode": "GH-PLC-142",
+      "name": "Abossey Okai Central Mosque",
+      "town": "Abossey Okai, Accra",
+      "coordinates": "5.5582° N, 0.2301° W",
+      "era": "Begun 9 November 1969",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-hausa-zongo",
+        "ppl-ga"
+      ],
+      "summary": "Work on the mosque began on 9 November 1969, and it was built in the 1970s for the Muslims of Abossey Okai and the neighbouring Sabon Zongo. When the old central mosque at Makola was pulled down in the 1980s to make way for Rawlings Park, this became the central mosque of Accra. For many years the National Chief Imam, Sheikh Osman Nuhu Sharubutu, led Friday prayers here.",
+      "architecturalNotes": "The mosque has one dome and two minarets.",
+      "relatedIds": [
+        "plc-makola-market",
+        "plc-ghana-national-mosque"
+      ],
+      "sources": [
+        {
+          "title": "Abossey Okai Central Mosque",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Abossey_Okai_Central_Mosque",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-ghana-national-mosque",
+      "catalogCode": "GH-PLC-143",
+      "name": "Ghana National Mosque",
+      "town": "Kanda, Accra",
+      "coordinates": "5.5907° N, 0.1896° W",
+      "era": "Built 2012 to 2021",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-hausa-zongo"
+      ],
+      "summary": "The national mosque was begun in 2012 and completed in 2021 with money from the Turkish Hudai Foundation and the Turkish government, at a cost of about ten million US dollars. It holds 15,000 worshippers and stands in a 17-hectare complex.",
+      "architecturalNotes": "The mosque is built in the Ottoman style, with one main dome, many smaller domes and four minarets 65 metres high. It is finished in Carrara marble and stained glass.",
+      "relatedIds": [
+        "plc-abossey-okai-mosque"
+      ],
+      "sources": [
+        {
+          "title": "Ghana National Mosque",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghana_National_Mosque",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-elmina-java-museum",
+      "catalogCode": "GH-PLC-144",
+      "name": "Elmina Java Museum",
+      "town": "Elmina",
+      "coordinates": "5.0995° N, 1.3468° W",
+      "era": "Opened 2003",
+      "category": "Royal Palace & Craft Centre",
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-fante"
+      ],
+      "summary": "The museum tells the story of the Belanda Hitam, the soldiers recruited on the Dutch Gold Coast in the 19th century to serve in the Royal Netherlands East Indies Army in Java. The Ulzen family of Elmina, who trace their line to Jan Ulsen, a Dutchman who arrived in 1732, gave the site, and the Edward A. Ulzen Memorial Foundation pays for it. It opened in 2003 and is described as the first private museum in Ghana.",
+      "architecturalNotes": "The museum stands beside the main coast road at Atonkwa, on the edge of Elmina.",
+      "relatedIds": [
+        "plc-elmina",
+        "plc-fort-st-jago",
+        "plc-dutch-cemetery-elmina"
+      ],
+      "sources": [
+        {
+          "title": "Elmina Java Museum",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Elmina_Java_Museum",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-fosu-lagoon",
+      "catalogCode": "GH-PLC-145",
+      "name": "Fosu Lagoon",
+      "town": "Cape Coast (Oguaa)",
+      "coordinates": "5.1080° N, 1.2590° W",
+      "era": "Fetu Afahye rites held each year",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-fante"
+      ],
+      "summary": "The lagoon on the western side of Cape Coast empties into the Atlantic and has fed the fishing families around it for generations. It has a part in the Fetu Afahye festival of Oguaa. On the last day of August a vigil is kept beside the water, and the next day the Omanhen lifts the week-long ban on fishing in it. Studies over two decades have recorded how badly the lagoon is polluted.",
+      "architecturalNotes": "The lagoon lies between the town and the sea, crossed by the coast road at its mouth.",
+      "relatedIds": [
+        "plc-cape-coast",
+        "fest-fetu"
+      ],
+      "sources": [
+        {
+          "title": "Fosu Lagoon",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Fosu_Lagoon",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-muni-lagoon",
+      "catalogCode": "GH-PLC-146",
+      "name": "Muni Lagoon and the Efutu hunting grounds",
+      "town": "Winneba (Simpa)",
+      "coordinates": "5.3401° N, 0.6478° W",
+      "era": "Ramsar site since 1992",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-efutu"
+      ],
+      "summary": "Muni Lagoon lies just west of Winneba, about 55 kilometres from Accra. The Muni-Pomadze wetland around it was made a Ramsar site in 1992 and takes in the Yenku A and B forest reserves and the streams Pratu, Boaku and Muni that drain into the lagoon. The traditional hunting grounds of the Efutu people make up about 15 per cent of the site. When the rains fill the lagoon to overflowing, about once in ten years, the villagers dig a channel through the sand bar to let the water out to sea.",
+      "architecturalNotes": "The lagoon covers about 300 hectares behind a sand beach planted with coconut palms. The Yenku Hills rise to 290 metres on its north side and the Egyasimanku Hills to 205 metres on the south-west.",
+      "relatedIds": [
+        "fest-aboakyir"
+      ],
+      "sources": [
+        {
+          "title": "Muni-Pomadze Ramsar Site",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Muni-Pomadze_Ramsar_Site",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-nananom-mpow",
+      "catalogCode": "GH-PLC-147",
+      "name": "Nananom Mpow",
+      "town": "Near Obidan, Mankessim",
+      "coordinates": "5.2672° N, 1.0180° W",
+      "era": "Before the 1470s to 1851",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-fante"
+      ],
+      "summary": "Nananom Mpow, the grove of the ancestors, was the chief sacred place of the Fante. Tradition holds that Oburumankoma, Odapagyan and Oson, the three leaders who brought the Fante to the coast, were buried there. Ludwig Rømer wrote about it in the 1740s, by which time its priests served the leaders of the Fante states. It was a court of law and an oracle whose advice was sought on war, on politics and on dealings with Europeans. The historian Rebecca Shumway links its rise to the change from the gold trade to the slave trade in the later 17th century. Christian converts led by Akweesi of Obidan destroyed the grove in 1851.",
+      "architecturalNotes": "The grove was dense woodland half a mile south of Obidan, with two large ponds, Atsendu and Nananom, fed by the Eminsa Ɔkye and Eguaso streams. The coordinates given are those of Mankessim, the nearest town.",
+      "relatedIds": [
+        "plc-mankessim-posuban"
+      ],
+      "sources": [
+        {
+          "title": "Nananom Mpow",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nananom_Mpow",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-kotokuraba-market",
+      "catalogCode": "GH-PLC-148",
+      "name": "Kotokuraba Market",
+      "town": "Cape Coast (Oguaa)",
+      "coordinates": "5.1135° N, 1.2465° W",
+      "era": "Trading since before independence",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-fante"
+      ],
+      "summary": "Kotokuraba, also spelt Kotokoraba, is the largest market in Cape Coast and the centre of trade in the Central Region. It was already a main trading place before independence and has kept growing. A large lorry park beside it carries traders and their goods across the country. Mfantsipim School and the hill of the Ghana Broadcasting Corporation lie to the north-west, and the Tantri transport yard to the east.",
+      "architecturalNotes": "The main shops of the town stand around the market.",
+      "relatedIds": [
+        "plc-cape-coast",
+        "plc-fort-victoria"
+      ],
+      "sources": [
+        {
+          "title": "Kotokoraba Market",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kotokuraba_Market",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-fort-sekondi",
+      "catalogCode": "GH-PLC-149",
+      "name": "Fort Sekondi (Fort George)",
+      "town": "Sekondi",
+      "coordinates": "4.9415° N, 1.7095° W",
+      "era": "Built 1682, destroyed 1782",
+      "category": "Coastal Fort & Castle",
+      "regionIds": [
+        "reg-western"
+      ],
+      "peopleIds": [
+        "ppl-ahanta",
+        "ppl-fante"
+      ],
+      "summary": "Captain Henry Nurse, agent of the Royal African Company, built the English fort at Sekondi in 1682, a gunshot away from the Dutch Fort Orange. It was burned on 1 June 1698 during the Dutch-Komenda war, and the English gave up an attempt to rebuild it in 1700 because the townspeople were hostile. A second fort stood there by 1726, when the company surveyor William Smith drew it. The Dutch captured and destroyed it in 1782, and it was never rebuilt. The site passed to the Dutch by treaty in 1868 and back to Britain in 1872.",
+      "architecturalNotes": "The first fort was a small square house in a yard with guns on its roof terrace, much like Fort Orange at the time. Nothing of the fort was rebuilt after 1782.",
+      "relatedIds": [
+        "plc-fort-orange"
+      ],
+      "sources": [
+        {
+          "title": "Fort Sekondi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Fort_Sekondi",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-bisa-aberwa-museum",
+      "catalogCode": "GH-PLC-150",
+      "name": "Bisa Aberwa Museum",
+      "town": "Nkontompo, Sekondi",
+      "coordinates": "4.9216° N, 1.7440° W",
+      "era": "Opened 28 July 2019",
+      "category": "Royal Palace & Craft Centre",
+      "regionIds": [
+        "reg-western"
+      ],
+      "peopleIds": [
+        "ppl-ahanta",
+        "ppl-fante"
+      ],
+      "summary": "The film-maker Kwaw Ansah built the museum from a collection he began in the 1980s. It holds about 2,200 pieces, among them sculptures in wood, clay and cement, paintings and photographs of African heroes, of the American civil rights movement and of Black figures of the Caribbean. The First Lady, Rebecca Akufo-Addo, opened it on 28 July 2019.",
+      "architecturalNotes": "The museum is in Nkontompo, between Sekondi and Takoradi.",
+      "relatedIds": [
+        "plc-fort-orange"
+      ],
+      "sources": [
+        {
+          "title": "Bisa Aberwa Museum",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bisa_Aberwa_Museum",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-takoradi-market-circle",
+      "catalogCode": "GH-PLC-151",
+      "name": "Takoradi Market Circle",
+      "town": "Takoradi",
+      "coordinates": "4.8981° N, 1.7602° W",
+      "era": "Laid out after the harbour opened in 1928",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-western"
+      ],
+      "peopleIds": [
+        "ppl-ahanta",
+        "ppl-fante"
+      ],
+      "summary": "City engineers planned the market as the trading centre of the new town of Takoradi, which grew quickly once the harbour drew workers to it. The stalls and shops were built in a ring, which gave the market its name, and the main roads of the town meet there. A rebuilding of the market began in September 2020.",
+      "architecturalNotes": "The market fills a large circle at the centre of the street plan, with roads leading out from it in every direction.",
+      "relatedIds": [
+        "plc-takoradi-harbour"
+      ],
+      "sources": [
+        {
+          "title": "Takoradi Market Circle",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Takoradi_Market_Circle",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-takoradi-harbour",
+      "catalogCode": "GH-PLC-152",
+      "name": "Takoradi Harbour",
+      "town": "Takoradi",
+      "coordinates": "4.9000° N, 1.7333° W",
+      "era": "Built 1921 to 1928",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-western"
+      ],
+      "peopleIds": [
+        "ppl-ahanta"
+      ],
+      "summary": "Takoradi is the oldest harbour in Ghana. Engineers advising the British government first proposed it in 1895 as the terminus of the Tarkwa railway and as a naval port. Governor Gordon Guggisberg began the work in 1921 at the bay where the village of Amanful stood, and the harbour opened in 1928. It is still the main export port, shipping cocoa, timber, bauxite and manganese, and it handles goods in transit for Mali, Burkina Faso and Niger.",
+      "architecturalNotes": "The Ghana Ports and Harbours Authority runs the harbour, which lies 230 kilometres from Accra.",
+      "relatedIds": [
+        "plc-takoradi-market-circle",
+        "plc-fort-orange"
+      ],
+      "sources": [
+        {
+          "title": "Takoradi Harbour",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Takoradi_Harbour",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-takoradi-european-cemetery",
+      "catalogCode": "GH-PLC-153",
+      "name": "Takoradi European Public Cemetery",
+      "town": "Takoradi",
+      "coordinates": "4.9058° N, 1.7744° W",
+      "era": "War graves of 1914 to 1945",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-western"
+      ],
+      "peopleIds": [
+        "ppl-ahanta"
+      ],
+      "summary": "The cemetery lies on the Takoradi to Axim road about three kilometres from the town centre, north of the airport and next to the public cemetery. It holds two Commonwealth graves of the First World War and 64 of the Second, among them men of 26 Squadron of the South African Air Force. There are also five war graves of other nations and 25 graves that are not war graves.",
+      "architecturalNotes": "The Commonwealth War Graves Commission maintains the war graves.",
+      "relatedIds": [
+        "plc-takoradi-harbour"
+      ],
+      "sources": [
+        {
+          "title": "Takoradi European Public Cemetery",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Takoradi_European_Public_Cemetery",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-cape-three-points-lighthouse",
+      "catalogCode": "GH-PLC-154",
+      "name": "Cape Three Points Lighthouse",
+      "town": "Cape Three Points",
+      "coordinates": "4.7440° N, 2.0890° W",
+      "era": "First light 1875, present tower 1925",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-western"
+      ],
+      "peopleIds": [
+        "ppl-ahanta"
+      ],
+      "summary": "Cape Three Points is the southernmost tip of Ghana, a small peninsula and fishing village between Akwidaa and Princes Town. The British built the first lighthouse here in 1875 to guide trading ships through the Gulf of Guinea. It is now a ruin, and a larger lighthouse finished in 1925 still works beside it. The cape is the land nearest to the point in the sea at latitude zero and longitude zero, about 570 kilometres away.",
+      "architecturalNotes": "The ruin of the 1875 lighthouse stands close to the working tower of 1925 on the headland.",
+      "relatedIds": [
+        "plc-fort-dorothea",
+        "plc-fort-gross-friedrichsburg"
+      ],
+      "sources": [
+        {
+          "title": "Cape Three Points",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Cape_Three_Points",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-dubois-centre",
+      "catalogCode": "GH-PLC-155",
+      "name": "W. E. B. Du Bois Memorial Centre for Pan-African Culture",
+      "town": "Cantonments, Accra",
+      "coordinates": "5.5822° N, 0.1710° W",
+      "era": "Du Bois lived here until 1963, opened 1985",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "W. E. B. Du Bois, the African American historian and Pan-Africanist, came to Ghana at Kwame Nkrumah's invitation to compile the Encyclopedia Africana and became a Ghanaian citizen. He spent his last years at No. 22 First Circular Road and died there on 27 August 1963. The house was declared a national monument and opened to the public in 1985. It holds his tomb, a museum of his belongings and his personal library, an open-air theatre for lectures and the Marcus Garvey guest house, and the wreath-laying for Emancipation Day is held here each year. In 2023 the government agreed that the W. E. B. Du Bois Museum Foundation would restore and enlarge the centre.",
+      "architecturalNotes": "The centre is Du Bois's bungalow in its garden in Cantonments, with the tomb, theatre and guest house in the grounds.",
+      "relatedIds": [
+        "plc-padmore-library",
+        "plc-nkrumah-memorial-park"
+      ],
+      "sources": [
+        {
+          "title": "About the Centre",
+          "institution": "W. E. B. Du Bois Memorial Centre for Pan-African Culture",
+          "url": "https://www.duboiscentreghana.com/about",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "W. E. B. Du Bois Memorial Centre for Pan African Culture",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/W._E._B._Du_Bois_Memorial_Centre_for_Pan_African_Culture",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "W.E.B. DuBois Centre",
+          "institution": "Ghana Tourism Authority",
+          "url": "https://visitghana.com/w-e-b-dubois-centre/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2025"
+        }
+      ]
+    },
+    {
+      "id": "plc-brazil-house",
+      "catalogCode": "GH-PLC-156",
+      "name": "Brazil House",
+      "town": "Brazil Lane, Jamestown, Accra",
+      "coordinates": "5.5340° N, 0.2118° W",
+      "era": "Tabom settlement from 1829, house of the 1930s",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-tabom",
+        "ppl-ga"
+      ],
+      "summary": "Brazil House is the house of memory of the Tabom, the Afro-Brazilians who came back to West Africa after slavery in Brazil. Between 3,000 and 8,000 freed people sailed from Salvador da Bahia between 1829 and 1836, and those who landed at Jamestown spoke mostly Portuguese. The Ga called them Tabom after their greeting tá bom, which means okay. They built houses, settled among the Ga and kept family names such as Silva, Gomez, Souza and Cardoso. The house stands on Brazil Lane, named for them, and shows the history of the returnees.",
+      "architecturalNotes": "The present house was built in colonial style in the 1930s and is one of very few Afro-Brazilian houses left in Accra. It has two floors, with the exhibition on the upper one.",
+      "relatedIds": [
+        "plc-jamestown-usshertown",
+        "plc-james-fort",
+        "plc-jamestown-lighthouse"
+      ],
+      "sources": [
+        {
+          "title": "Featured Building: Brazil House, Jamestown",
+          "institution": "Accra Architecture Archive",
+          "url": "https://www.accraarchive.com/blog/zdqv9t9qp7ylqb20ccqzybpe3eg1xs",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        },
+        {
+          "title": "A Journey From Brazil Back to the Motherland",
+          "institution": "Heritage and Cultural Society of Africa Foundation, on Google Arts & Culture",
+          "url": "https://artsandculture.google.com/story/a-journey-from-brazil-back-to-the-motherland-hacsa-foundation/aQWBh4oawqqKpg?hl=en",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "The Brazil House: A return to the future",
+          "institution": "Pambazuka News",
+          "url": "https://www.pambazuka.org/brazil-house-return-future",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2013"
+        }
+      ]
+    },
+    {
+      "id": "plc-28-february-cenotaph",
+      "catalogCode": "GH-PLC-157",
+      "name": "28th February Road Cenotaph",
+      "town": "Osu, Accra",
+      "coordinates": "5.5508° N, 0.1823° W",
+      "era": "Shooting of 28 February 1948",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "The cenotaph marks the crossroads where three unarmed veterans of the Second World War were shot dead on 28 February 1948. Sergeant Cornelius Adjetey, Corporal Patrick Attipoe and Private Odartey Lamptey were marching with other ex-servicemen to Christiansborg Castle to petition the Governor, Sir Gerald Creasy, for the benefits promised them after they fought in Burma. Major Colin Imray, a British police superintendent, opened fire, and sixty others were wounded. The riots that followed across the Gold Coast hastened the end of colonial rule, and the road was renamed 28th February Road.",
+      "architecturalNotes": "The memorial stands at the Osu crossroads on the road to the castle.",
+      "relatedIds": [
+        "plc-osu-castle",
+        "plc-black-star-square",
+        "plc-nkrumah-memorial-park"
+      ],
+      "sources": [
+        {
+          "title": "People and Places: 28th February Road Cenotaph",
+          "institution": "Graphic Online",
+          "url": "https://www.graphic.com.gh/features/features/ghana-news-28th-february-road-cenotaph.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2025"
+        },
+        {
+          "title": "The Birthplace of Ghana's Independence",
+          "institution": "Heritage and Cultural Society of Africa Foundation, on Google Arts & Culture",
+          "url": "https://artsandculture.google.com/story/the-birthplace-of-ghana-39-s-independence-hacsa-foundation/cgWRCIxgvAyN5w?hl=en",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-legon-archaeology-museum",
+      "catalogCode": "GH-PLC-158",
+      "name": "Museum of Archaeology, University of Ghana",
+      "town": "Legon, Accra",
+      "coordinates": "5.6522° N, 0.1813° W",
+      "era": "Collection begun 1927, at Legon from 1951",
+      "category": "Royal Palace & Craft Centre",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "The teaching museum of the Department of Archaeology and Heritage Studies began at Achimota College, where Charles Thurstan Shaw, the first trained archaeologist to work in Ghana, gathered the objects dug up while the college was being built and opened a small museum in 1927. The collection now covers more than 4,000 years. It includes material of the Kintampo culture of 2500 to 1400 BCE, Akan terracotta figures of the 17th century, pots from every part of Ghana, local and traded beads, and finds from Komaland, Krobo Mountain, Fort Amsterdam and Ussher Fort.",
+      "architecturalNotes": "The museum is inside the department on the Legon campus and is open on weekdays from 9 am to 4 pm.",
+      "relatedIds": [
+        "plc-national-museum",
+        "plc-kintampo",
+        "plc-krobo-mountain",
+        "plc-begho"
+      ],
+      "sources": [
+        {
+          "title": "About Us",
+          "institution": "Museum of Archaeology, University of Ghana",
+          "url": "https://ugarchmuseum.com/about/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Museum Archives",
+          "institution": "Museum of Archaeology, University of Ghana",
+          "url": "https://ugarchmuseum.com/museum-archives/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Archaeological Sites and other sites of historical-cultural relevance to Ghana",
+          "institution": "Ghana Museums and Monuments Board",
+          "url": "https://gmmb.gov.gh/archaeological-sites-and-other-sites-of-historical-cultural-relevance-to-ghana/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-ayawaso",
+      "catalogCode": "GH-PLC-159",
+      "name": "Ayawaso (Great Accra) and Okai Koi Hill",
+      "town": "Ayawaso, near Pokuase",
+      "coordinates": "5.6734° N, 0.2816° W",
+      "era": "15th to 17th century",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga",
+        "ppl-ga-adangbe"
+      ],
+      "summary": "Ayawaso, which Europeans called Great Accra, was the inland capital of the Ga before they moved to the coast. Tradition says Ayi Kushi founded the kingdom by bringing scattered Ga-Dangme groups under one rule, and it rose in the 15th century. It stood near present-day Pokuase, between the forest and the sea, and its rulers controlled the trade that passed from the interior to the coast. Yaw Bredwa-Mensah excavated at Okai Koi Hill for his University of Ghana dissertation of 1990.",
+      "architecturalNotes": "The site is a hill and its surroundings on the Accra Plains, now on the edge of the built-up city. Nothing stands above ground.",
+      "relatedIds": [
+        "plc-jamestown-usshertown",
+        "plc-legon-archaeology-museum"
+      ],
+      "sources": [
+        {
+          "title": "Ayawaso And The Ga Dangme World: Urban Power And Coastal Connection",
+          "institution": "National Commission on Culture",
+          "url": "https://ghanaculture.gov.gh/ayawaso-and-the-ga-dangme-world-urban-power-and-coastal-connection/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "An Archaeological Investigation Conducted at Okai Koi Hill (Ayawaso) and Its Significance for Iron Age archaeology in Ghana",
+          "institution": "University of Ghana (UGSpace)",
+          "url": "https://ugspace.ug.edu.gh/handle/123456789/35745",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "1990"
+        }
+      ]
+    },
+    {
+      "id": "plc-osu-salem",
+      "catalogCode": "GH-PLC-160",
+      "name": "Osu Salem (Basel Mission boys' school)",
+      "town": "Kuku Hill, Osu, Accra",
+      "coordinates": "5.5562° N, 0.1856° W",
+      "era": "Founded 27 November 1843, building c. 1857",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "The Basel Mission opened this school at Christiansborg on 27 November 1843, and it was the first European-style middle boarding school in what is now Ghana. Its founders were the Jamaican Moravian Alexander Worthy Clerk, Catherine Mulgrave and George Peter Thompson. The first pupils came from the Danish-speaking families around Christiansborg Castle. It is still a boys' boarding school of the Presbyterian Church, with about 300 pupils.",
+      "architecturalNotes": "The old school building on Salem Avenue was finished about 1857. The old boys' association repaired it in 2008, and it again needs restoration.",
+      "relatedIds": [
+        "plc-osu-ebenezer-church",
+        "plc-osu-castle",
+        "plc-akropong-seminary"
+      ],
+      "sources": [
+        {
+          "title": "Osu Salem Presbyterian Middle Boys Boarding School",
+          "institution": "Heritage and Cultural Society of Africa Foundation, on Google Arts & Culture",
+          "url": "https://artsandculture.google.com/story/osu-salem-presbyterian-middle-boys-boarding-school-hacsa-foundation/jQWB-vTgkr0Vdw?hl=en",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Salem School, Osu",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Salem_School,_Osu",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-accra-general-post-office",
+      "catalogCode": "GH-PLC-161",
+      "name": "General Post Office, Accra",
+      "town": "Central Accra",
+      "coordinates": "5.5423° N, 0.2077° W",
+      "era": "Built in the 1880s",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "The first British post office on the Gold Coast opened at Cape Coast in 1853. When the government moved the capital to Accra in 1877 the headquarters of the postal service moved too, and a central post office was built in the 1880s. The Ghana News Agency gives the year as 1880. The building stands on Asafoatse Nettey Road in the business district, about 300 metres from the Bank of Ghana, and is still a working post office.",
+      "architecturalNotes": "It is one of the surviving public buildings of colonial Accra, photographed for the Basel Mission about 1915.",
+      "relatedIds": [
+        "plc-holy-trinity-cathedral-accra",
+        "plc-makola-market",
+        "plc-jamestown-usshertown"
+      ],
+      "sources": [
+        {
+          "title": "The Accra Post Office",
+          "institution": "Accra Architecture Archive",
+          "url": "https://www.accraarchive.com/blog/the-accra-post-office",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        },
+        {
+          "title": "The General Post Office, Accra",
+          "institution": "Ghana News Agency",
+          "url": "https://gna.org.gh/2023/03/the-general-post-office-accra/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2023"
+        }
+      ]
+    },
+    {
+      "id": "plc-achimota-school",
+      "catalogCode": "GH-PLC-162",
+      "name": "Achimota School",
+      "town": "Achimota, Accra",
+      "coordinates": "5.6278° N, 0.2130° W",
+      "era": "Opened 28 January 1927",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "Governor Gordon Guggisberg opened Achimota on 28 January 1927 as the Prince of Wales College, the first co-educational government school in the Gold Coast, meant to teach from kindergarten to university level. He founded it with the Reverend Alexander Garden Fraser, its first principal, and Dr James Emman Kwegyir Aggrey, Fraser's assistant. The anthropology museum that Thurstan Shaw kept here was the beginning of the collections of the National Museum and of the Museum of Archaeology at Legon.",
+      "architecturalNotes": "The school stands in a campus of 1,300 acres about seven miles from the centre of Accra.",
+      "relatedIds": [
+        "plc-national-museum",
+        "plc-legon-archaeology-museum"
+      ],
+      "sources": [
+        {
+          "title": "History",
+          "institution": "Old Achimotan Association",
+          "url": "https://oldachimotan.org/history/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "About Achimota: The Prince of Wales College",
+          "institution": "Achimota School Capital Campaign (archived)",
+          "url": "https://web.archive.org/web/20110724221438/http:/www.ac2010.org/about_achimota.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "About Us",
+          "institution": "Museum of Archaeology, University of Ghana",
+          "url": "https://ugarchmuseum.com/about/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-tema-meridian-church",
+      "catalogCode": "GH-PLC-163",
+      "name": "Presbyterian Church on the Greenwich Meridian",
+      "town": "Tema",
+      "coordinates": "5.6430° N, 0.0005° E",
+      "era": "Date of the marker not recorded",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga-adangbe"
+      ],
+      "summary": "The Greenwich Meridian, longitude zero, comes ashore at Tema, the only large town on the line anywhere near the equator. The Presbyterian church here stands on the meridian, which is marked on the ground and by a pillar, and the line is marked again at the seventh hole of the Centre of the World Golf Club. The Ghana Tourism Development Company visited both in a plan to develop them for visitors.",
+      "architecturalNotes": "A line on the ground and a pillar beside the church mark the meridian.",
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "Tema Presbyterian Church of Ghana on the Greenwich Meridian",
+          "institution": "The Greenwich Meridian",
+          "url": "https://www.thegreenwichmeridian.org/tgm/location.php?i_latitude=5.642959",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "GTDC visits areas of the Prime Meridian in Tema",
+          "institution": "Ghana Tourism Development Company",
+          "url": "https://gtdc.gov.gh/gtdc-visits-areas-of-the-prime-meridianlongitude-0o-n-in-tema/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-castle-brew",
+      "catalogCode": "GH-PLC-164",
+      "name": "Castle Brew (the Little Fort)",
+      "town": "Anomabu",
+      "coordinates": "5.1745° N, 1.1193° W",
+      "era": "Begun about 1761 to 1763",
+      "category": "Coastal Fort & Castle",
+      "unescoStatus": "UNESCO World Heritage (1979)",
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-fante"
+      ],
+      "summary": "Castle Brew is the house that Richard Brew, an Irish slave trader, built beside the English fort at Anomabu. Brew was born about 1725 at Ennis in County Clare, came to the Gold Coast in 1745 for the Royal African Company and was twice governor of the fort at Anomabu before he left the company in 1764 to trade for himself. He married into the leading family of the town. The Fante called his house aban kakraba, the little fort, and the art historian Courtnay Micots identifies it as the Little Fort that the Ghana Museums and Monuments Board lists as a national monument and describes only as preserved as a ruin.",
+      "architecturalNotes": "It is a two-storey stone house in the Palladian manner with a central entrance, arched windows and a symmetrical front, to which wings were added later. It stands about fifty yards from the north-western corner of Fort William.",
+      "relatedIds": [
+        "plc-fort-william-anomabu"
+      ],
+      "sources": [
+        {
+          "title": "Castle Brew: The Little Fort at Anomabu",
+          "institution": "Ghana-Net",
+          "url": "https://ghana-net.com/the-little-fort-at-anomabu-a-protected-ruin-nobody-can-find/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2026"
+        },
+        {
+          "title": "Castle Brew: Dreams Realized and Dreams Devastated, by Courtnay Micots, in Architecture and Extraction in the Atlantic World, 1500-1850",
+          "institution": "Routledge",
+          "url": "https://www.taylorfrancis.com/chapters/edit/10.4324/9781003367413-16/castle-brew-courtnay-micots",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2023"
+        },
+        {
+          "title": "The Little Fort, Anomabu",
+          "institution": "Ghana Museums and Monuments Board",
+          "url": "https://gmmb.gov.gh/the-little-fort-anomabu/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-anomabu-posuban",
+      "catalogCode": "GH-PLC-165",
+      "name": "Asafo shrines of Anomabu",
+      "town": "Anomabu",
+      "coordinates": "5.1783° N, 1.1215° W",
+      "era": "Date not recorded",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-fante"
+      ],
+      "summary": "Anomabu has seven asafo companies, the old Fante warrior organisations that a person joins through the father. Each has a post in the town with a shrine at its centre. Some are modest, and Company No. 5 has a small tree for its shrine, while others are large painted cement monuments full of symbols, like that of Kyirem Company No. 6. The companies no longer fight, but they take part in every town celebration, keep their own calendar of rites, songs and drumming, and the head of each sits on the traditional council. Kyirem No. 6 has an active women's group, the adzewa.",
+      "architecturalNotes": "The cement shrines stand in the open at each company's meeting place. Each company also keeps appliqué flags, commissioned by a member when he becomes a captain and showing a proverb or a dream as a picture.",
+      "relatedIds": [
+        "plc-fort-william-anomabu",
+        "plc-mankessim-posuban",
+        "plc-elmina-posuban",
+        "plc-castle-brew"
+      ],
+      "sources": [
+        {
+          "title": "Martial Sphere, in Anomabu, Ghana: Musicking in a Fante Community",
+          "institution": "Roger Vetter, Grinnell College",
+          "url": "https://vetter.sites.grinnell.edu/ghana/uncategorized/martial-sphere/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-gothic-house-cape-coast",
+      "catalogCode": "GH-PLC-166",
+      "name": "Emintsimadze Palace (Gothic House)",
+      "town": "Cape Coast (Oguaa)",
+      "coordinates": "5.1081° N, 1.2417° W",
+      "era": "19th century",
+      "category": "Royal Palace & Craft Centre",
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-fante"
+      ],
+      "summary": "The Gothic House was built in the 19th century by James Dawson, a British merchant who married a Fante woman in 1815. It passed to Thomas Hutton in 1853, later housed the Public Works Department, and in 1890 became the property of Jacob Wilson-Sey, known as Kwaa Bonyi, the merchant who paid for the work of the Aborigines' Rights Protection Society. He made it over to the government before he died in 1905. It is now Emintsimadze Palace, the seat of the Omanhen of Oguaa and the Oguaa Traditional Council.",
+      "architecturalNotes": "The house takes its name from its Gothic Revival decoration, which includes gargoyles and angels. It stands beside the old Victoria Park, now Jubilee Park, where a bust of Queen Victoria was set up.",
+      "relatedIds": [
+        "plc-cape-coast",
+        "plc-fosu-lagoon",
+        "fest-fetu"
+      ],
+      "sources": [
+        {
+          "title": "The Gothic House of Cape Coast",
+          "institution": "The Cultural Encyclopaedia",
+          "url": "https://www.culturalencyclopaedia.org/the-gothic-house-of-cape-coast",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-christ-church-cathedral-cape-coast",
+      "catalogCode": "GH-PLC-167",
+      "name": "Christ Church Anglican Cathedral",
+      "town": "Cape Coast (Oguaa)",
+      "coordinates": "5.1081° N, 1.2417° W",
+      "era": "Founded 1865",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-fante"
+      ],
+      "summary": "Christ Church is the mother church of Anglicans in Ghana. Anglican work at Cape Coast began in 1752 with the Reverend Thomas Thompson, the first missionary of the Society for the Propagation of the Gospel in West Africa, and the church was established in 1865 as the first Anglican church in the Gold Coast. It kept its 140th anniversary in November 2005.",
+      "architecturalNotes": "The cathedral stands in the old town close to Cape Coast Castle.",
+      "relatedIds": [
+        "plc-cape-coast",
+        "plc-wesley-cathedral-cape-coast"
+      ],
+      "sources": [
+        {
+          "title": "Don't entrench yourselves in power, African leaders advised",
+          "institution": "Ghana News Agency, on GhanaWeb",
+          "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Don-t-entrench-yourselves-in-power-African-leaders-advised-94651",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2005"
+        },
+        {
+          "title": "The Anglican Church and Education in Ghana",
+          "institution": "Adisadel College Old Boys Association",
+          "url": "https://www.adisadelonline.com/roa_chapter9.htm",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-wesley-cathedral-cape-coast",
+      "catalogCode": "GH-PLC-168",
+      "name": "Wesley Methodist Cathedral, Cape Coast",
+      "town": "Cape Coast (Oguaa)",
+      "coordinates": "5.1058° N, 1.2425° W",
+      "era": "Built 1838, tower 1918 to 1922",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-fante"
+      ],
+      "summary": "The Reverend Thomas Birch Freeman, the son of an African father and an English mother, landed at Cape Coast on 3 January 1838 and built a church in his first months there. He served as a missionary until 1857 and carried Methodism from here to Asante. The Colonial Architecture Project dates the church to 1838 and its tower to 1918 to 1922.",
+      "architecturalNotes": "The cathedral stands a short way inland from Cape Coast Castle, with a square tower added in the 20th century.",
+      "relatedIds": [
+        "plc-cape-coast",
+        "plc-christ-church-cathedral-cape-coast"
+      ],
+      "sources": [
+        {
+          "title": "Rev. Thomas Birch Freeman",
+          "institution": "Methodist Church Ghana, Kumasi Diocese",
+          "url": "https://www.methodistkumasidiocese.org/freeman",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Cape Coast, Ghana, Wesley Methodist Cathedral",
+          "institution": "Colonial Architecture Project, Queen's University at Kingston",
+          "url": "https://www.colonialarchitectureproject.org/index?%2Fcategory%2F459-cape_coast_ghana_wesley_methodist_cathedral=",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-st-joseph-basilica-elmina",
+      "catalogCode": "GH-PLC-169",
+      "name": "St Joseph's Minor Basilica",
+      "town": "Elmina",
+      "coordinates": "5.0871° N, 1.3536° W",
+      "era": "Mission founded 1880",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-fante"
+      ],
+      "summary": "The Gold Coast was made an apostolic prefecture in September 1879 and given to the Society of African Missions. Its first two priests, Father Auguste Moreau and Father Eugene Murat, landed at Elmina in 1880, and Murat died of fever on 5 August that year. The church they founded is counted as the first Roman Catholic church in Ghana and is now a minor basilica of the Archdiocese of Cape Coast.",
+      "architecturalNotes": "The church stands on a hill above the town and has one dome and one spire. Busts of the two founding priests are fixed on either side of the front door.",
+      "relatedIds": [
+        "plc-elmina",
+        "plc-fort-st-jago",
+        "plc-dutch-cemetery-elmina"
+      ],
+      "sources": [
+        {
+          "title": "St. Joseph's Minor Basilica Church",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/St._Joseph's_Minor_Basilica_Church",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Ghana",
+          "institution": "Society of African Missions",
+          "url": "https://sma.ie/ghana/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2012"
+        }
+      ]
+    },
+    {
+      "id": "plc-penkye-otu-shrine",
+      "catalogCode": "GH-PLC-170",
+      "name": "Penkye Otu shrine",
+      "town": "Winneba (Simpa)",
+      "coordinates": "5.3447° N, 0.6163° W",
+      "era": "Date not recorded",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-efutu"
+      ],
+      "summary": "Penkye Otu is the chief god of the Efutu of Winneba, and his shrine in the Penkye quarter is the best known of the 77 shrines and groves counted by the Effutu Traditional Council. The Aboakyer festival, held in the first week of May, ends on the Saturday when the two asafo companies bring a live deer from the hunting grounds for the god.",
+      "architecturalNotes": "The shrine is in the old town near the sea. It is a place of worship, not a monument laid out for visitors.",
+      "relatedIds": [
+        "plc-muni-lagoon",
+        "fest-aboakyir"
+      ],
+      "sources": [
+        {
+          "title": "Effutu Municipal: Cultural heritage and customs",
+          "institution": "Ghana Districts",
+          "url": "https://www.ghanadistricts.com/Home/LinkDataDistrict/3175",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-canaan-lodge",
+      "catalogCode": "GH-PLC-171",
+      "name": "Canaan Lodge",
+      "town": "Saltpond",
+      "coordinates": "5.2030° N, 1.0574° W",
+      "era": "United Gold Coast Convention founded 4 August 1947",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-fante"
+      ],
+      "summary": "Canaan Lodge was the house of Albion Mends I of Saltpond, who lent it for the meetings that led to the founding of the United Gold Coast Convention. The convention, led by George Alfred (Paa) Grant and J. B. Danquah, was inaugurated at Saltpond on 4 August 1947 with the aim of self-government, and it was the party that brought Kwame Nkrumah home as its secretary. The house is kept as a heritage centre that calls itself the birthplace of Ghana's independence.",
+      "architecturalNotes": "A private town house in Saltpond, with the meeting room shown to visitors. The coordinates given are those of the town centre.",
+      "relatedIds": [
+        "plc-nkrumah-memorial-park",
+        "plc-28-february-cenotaph"
+      ],
+      "sources": [
+        {
+          "title": "Canaan Lodge: The Birthplace of Ghana's Independence",
+          "institution": "Canaan Lodge Heritage Center",
+          "url": "https://canaanlodgeheritagecenter.org/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "The significance of August 4, 1947",
+          "institution": "Graphic Online",
+          "url": "https://www.graphic.com.gh/news/politics/the-significance-of-august-4-1947.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2016"
+        }
+      ]
+    },
+    {
+      "id": "plc-benya-lagoon",
+      "catalogCode": "GH-PLC-172",
+      "name": "Benya Lagoon",
+      "town": "Elmina (Edina)",
+      "coordinates": "5.0927° N, 1.3532° W",
+      "era": "Bakatue held each July",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-fante"
+      ],
+      "summary": "The Benya Lagoon runs behind the Elmina peninsula and gives the fishing fleet its harbour. Bakatue, which means the opening of the lagoon, is held on the first Tuesday of July to begin the fishing season. The people of Edina give thanks at the lagoon and ask the gods for a good year of fishing before the nets are cast in it again.",
+      "architecturalNotes": "The lagoon reaches the sea beside Elmina Castle, where a bridge crosses its mouth, and the canoes are moored along its banks.",
+      "relatedIds": [
+        "plc-elmina",
+        "plc-fort-st-jago",
+        "fest-bakatue"
+      ],
+      "sources": [
+        {
+          "title": "About Bakatue",
+          "institution": "Elmina Bakatue",
+          "url": "https://www.bakatue.com/about-bakatue/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Bakatue Festival, 1st Tuesday in July",
+          "institution": "National Commission on Culture",
+          "url": "https://ghanaculture.gov.gh/aboakyer-festival2/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2025"
+        }
+      ]
+    },
+    {
+      "id": "plc-fort-de-veer",
+      "catalogCode": "GH-PLC-173",
+      "name": "Fort De Veer (Veersche Schans)",
+      "town": "Bantoma, Elmina",
+      "coordinates": "5.0808° N, 1.3561° W",
+      "era": "Built 1817 to 1829",
+      "category": "Coastal Fort & Castle",
+      "unescoStatus": "UNESCO World Heritage (1979)",
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-fante"
+      ],
+      "summary": "The Dutch built this redoubt between 1817 and 1829 about 800 metres west of Elmina Castle, at a narrow, raised point of the peninsula in the quarter now called Bantoma. It was named after Jakobus de Veer, the Dutch director-general at Elmina. It was one of a ring of small works put up around the town in the 19th century.",
+      "architecturalNotes": "Only traces of the earthwork survive. Six corroded cannons and some iron parts of gun mountings are kept at the site.",
+      "relatedIds": [
+        "plc-elmina",
+        "plc-fort-st-jago",
+        "plc-fort-java"
+      ],
+      "sources": [
+        {
+          "title": "Fort De Veer",
+          "institution": "CastleMap, compiled from Wikidata and Wikimedia Commons",
+          "url": "https://thecastlemap.com/castles/fort-de-veer/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Forts and Castles, Volta, Greater Accra, Central and Western Regions",
+          "institution": "UNESCO World Heritage Centre",
+          "url": "https://whc.unesco.org/en/list/34/",
+          "license": "CC BY-SA IGO 3.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-fort-java",
+      "catalogCode": "GH-PLC-174",
+      "name": "Fort Java",
+      "town": "Java Hill, Elmina",
+      "coordinates": "5.0881° N, 1.3500° W",
+      "era": "Built in the late 1820s",
+      "category": "Coastal Fort & Castle",
+      "unescoStatus": "UNESCO World Heritage (1979)",
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-fante"
+      ],
+      "summary": "Fort Java was a redoubt, a small round earthwork, that the Dutch built in the late 1820s on the hill they called Cattoenberg, Cotton Hill, about 300 metres north of Fort St Jago. The hill is now Java Hill, named for the Elmina men who served in the Dutch East Indies army and settled there on their return. It is a separate work from Fort St Jago, with which it is sometimes confused.",
+      "architecturalNotes": "A low round earthwork on the hilltop above the town.",
+      "relatedIds": [
+        "plc-fort-st-jago",
+        "plc-elmina-java-museum",
+        "plc-fort-de-veer"
+      ],
+      "sources": [
+        {
+          "title": "Fort Java",
+          "institution": "CastleMap, compiled from Wikidata and Wikimedia Commons",
+          "url": "https://thecastlemap.com/castles/fort-java/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Elmina Java Museum",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Elmina_Java_Museum",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Forts and Castles, Volta, Greater Accra, Central and Western Regions",
+          "institution": "UNESCO World Heritage Centre",
+          "url": "https://whc.unesco.org/en/list/34/",
+          "license": "CC BY-SA IGO 3.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-sekondi-railway-station",
+      "catalogCode": "GH-PLC-175",
+      "name": "Sekondi Railway Station",
+      "town": "Sekondi",
+      "coordinates": "4.9377° N, 1.7105° W",
+      "era": "Built 1903",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-western"
+      ],
+      "peopleIds": [
+        "ppl-ahanta",
+        "ppl-fante"
+      ],
+      "summary": "The Western Line, the first railway in the Gold Coast, was begun at Sekondi in 1898. It reached Tarkwa in 1901 and Kumasi, 267 kilometres from the coast, in 1903, the year the station was built. It carried goods and passengers between the old town and the gold mines and the main towns inland. The Colonial Architecture Project dates the old station building to about 1910.",
+      "architecturalNotes": "The station stands on Kundum Avenue in old Sekondi, near the post office and Fort Orange.",
+      "relatedIds": [
+        "plc-fort-orange",
+        "plc-fort-sekondi",
+        "plc-takoradi-harbour",
+        "plc-accra-central-station"
+      ],
+      "sources": [
+        {
+          "title": "Sekondi Railway Station",
+          "institution": "Woya",
+          "url": "https://www.woya.me/place/sekondi-railway-station-a0291032-e653-4e6b-a136-f70709091d23",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Sekondi, Ghana, Old Railway Station",
+          "institution": "Colonial Architecture Project, Queen's University at Kingston",
+          "url": "https://www.colonialarchitectureproject.org/index?%2Fcategory%2F1376-sekondi_ghana_old_railway_station=",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-nkroful-nkrumah-birthplace",
+      "catalogCode": "GH-PLC-176",
+      "name": "Kwame Nkrumah's birthplace and first mausoleum",
+      "town": "Nkroful",
+      "coordinates": "4.9677° N, 2.3229° W",
+      "era": "Burial of 9 July 1972",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-western"
+      ],
+      "peopleIds": [
+        "ppl-nzema"
+      ],
+      "summary": "Nkroful, the capital of Ellembelle District, is the village where Kwame Nkrumah was born. He died in exile and was first buried in Guinea. His body was brought home and buried at Nkroful on 9 July 1972 in a mausoleum built for him, and in 1992 it was moved to the Kwame Nkrumah Mausoleum in Accra. The first tomb and its monument remain, with a museum beside them. The village lies five kilometres inland from the coast road at the Essiama junction, 83 kilometres west of Takoradi.",
+      "architecturalNotes": "The original burial place and memorial of 1972 stand in the village.",
+      "relatedIds": [
+        "plc-nkrumah-memorial-park",
+        "plc-nzulezo",
+        "plc-fort-apollonia"
+      ],
+      "sources": [
+        {
+          "title": "Nkroful",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nkroful",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Why you must visit Nkroful: the birthplace of Dr Kwame Nkrumah",
+          "institution": "Ghana Talks Business",
+          "url": "https://ghanatalksbusiness.com/2021/09/birthplace-of-dr-kwame-nkrumah-why-you-should-visit-nkroful-the-birthplace-of-dr-kwame-nkrumah/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        }
+      ]
+    },
+    {
+      "id": "plc-abankeseso",
+      "catalogCode": "GH-PLC-177",
+      "name": "Abankeseso",
+      "town": "Site of the old Denkyira capital",
+      "coordinates": "6.2830° N, 1.8500° W",
+      "era": "Early 17th century to 1701, abandoned 1824",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-ashanti",
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-denkyira"
+      ],
+      "summary": "Abankeseso, also called Ntibanso, was the capital of Denkyira from the early 17th century. In 1692 Dutch, English and Brandenburg traders travelled there to open trade with the Denkyirahene Boamponsem. Asante sacked the town in 1701 after defeating Denkyira at Feyiase. It was abandoned for good after Denkyira rebelled against Asante in 1823, when the survivors fled south to Dunkwa and Jukwa. T. C. McCaskie used oral traditions to fix the site of the town and the settlements that served it.",
+      "architecturalNotes": "Nothing of the town stands. The site lies in forest and farmland in the south-west of the Ashanti Region.",
+      "relatedIds": [
+        "plc-feyiase",
+        "plc-manhyia"
+      ],
+      "sources": [
+        {
+          "title": "Abankeseso",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Abankeseso",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Denkyira in the Making of Asante c. 1660 to 1720, by T. C. McCaskie",
+          "institution": "The Journal of African History, Cambridge University Press",
+          "url": "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/denkyira-in-the-making-of-asante-c-16601720/4CF764B5A44350A7A352794CA4E5DC68",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2007"
+        }
+      ]
+    },
+    {
+      "id": "plc-feyiase",
+      "catalogCode": "GH-PLC-178",
+      "name": "Feyiase battlefield",
+      "town": "Feyiase",
+      "coordinates": "6.6123° N, 1.5594° W",
+      "era": "Battle of August 1701",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante",
+        "ppl-denkyira"
+      ],
+      "summary": "At Feyiase, about fifteen kilometres from Kumasi, the army of the Asantehene Osei Tutu defeated the Denkyirahene Ntim Gyakari in August 1701. The Denkyira brought two or three Dutch cannons, while the Asante had few firearms. The victory ended the rule of Denkyira over the Akan states and made Asante the leading power among them.",
+      "architecturalNotes": "Feyiase is a village on the road from Kumasi towards Lake Bosomtwe. The battlefield has no monument recorded in the sources read.",
+      "relatedIds": [
+        "plc-abankeseso",
+        "plc-manhyia",
+        "plc-okomfo-anokye-sword"
+      ],
+      "sources": [
+        {
+          "title": "Battle of Feyiase",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Feyiase",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Bataille de Feyiase (1701)",
+          "institution": "Encyclopædia Universalis",
+          "url": "https://www.universalis.fr/encyclopedie/bataille-de-feyiase/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-kokofu-anyinam",
+      "catalogCode": "GH-PLC-179",
+      "name": "Teneabasaso sacred grove, birthplace of Osei Tutu I",
+      "town": "Kokofu-Anyinam",
+      "coordinates": "6.5022° N, 1.5346° W",
+      "era": "17th century",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "summary": "Osei Tutu I, the founder of the Asante kingdom, was born in a grove at Kokofu-Anyinam. The grove is called Teneabasaso because his mother is said to have held on to the branches of a ceiba tree while she gave birth, and it is also known as Kwantakese. Every two years the Opemso festival acts out the events that led to his birth and ends with rites in the grove. In 2020 the Ghana Tourism Authority and the Kokofu Traditional Council began work to develop the birthplace for visitors.",
+      "architecturalNotes": "The grove is a patch of forest with the ceiba tree at its centre. The coordinates given are those of Kokofu.",
+      "relatedIds": [
+        "plc-manhyia",
+        "plc-feyiase",
+        "fest-opemso"
+      ],
+      "sources": [
+        {
+          "title": "Opemso Festival",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Opemso_Festival",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Birthplace of Opemsuo cited as potential tourist attraction site",
+          "institution": "Ghana News Agency",
+          "url": "https://gna.org.gh/2020/08/birthplace-of-opemsuo-cited-as-potential-tourist-attraction-site/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ]
+    },
+    {
+      "id": "plc-breman-royal-mausoleum",
+      "catalogCode": "GH-PLC-180",
+      "name": "Breman and Bantama royal mausoleums",
+      "town": "Breman and Bantama, Kumasi",
+      "coordinates": "6.7375° N, 1.6363° W",
+      "era": "Royal burials to the present",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "summary": "The Asanteman royal cemetery at Breman, called Banmu, is where the Asantehene and members of the royal family are buried. The older mausoleum at Bantama is still used for the last rites before a burial, and some chiefs and queenmothers lie there. When the Asantehemaa Nana Afia Kobi Serwaa Ampem II died at the age of 111, her body rested at Bantama before she was buried at Breman before dawn on 20 January 2017.",
+      "architecturalNotes": "Both mausoleums are closed royal precincts and are not open to visitors.",
+      "relatedIds": [
+        "plc-manhyia",
+        "plc-okomfo-anokye-sword"
+      ],
+      "sources": [
+        {
+          "title": "Tourism",
+          "institution": "Suame Municipal Assembly",
+          "url": "http://suamema.gov.gh/index.php/tourism/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Asantehemaa laid to rest",
+          "institution": "Graphic Online",
+          "url": "https://www.graphic.com.gh/news/general-news/asantehemaa-laid-to-rest.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2017"
+        }
+      ]
+    },
+    {
+      "id": "plc-okomfo-anokye-akoma-amafie",
+      "catalogCode": "GH-PLC-181",
+      "name": "Okomfo Anokye Akoma sacred grove",
+      "town": "Amafie, Sefwi Wiawso",
+      "coordinates": "6.2053° N, 2.4882° W",
+      "era": "Date not recorded",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-western-north"
+      ],
+      "peopleIds": [
+        "ppl-sefwi"
+      ],
+      "summary": "The grove at Amafie is three kilometres, or twenty-five minutes on foot, from Sefwi Wiawso. Sefwi tradition says that Okomfo Anokye, the priest of the Golden Stool of Asante, worked here, and that he danced and tumbled on a rope tied between two trees far apart.",
+      "architecturalNotes": "A sacred grove of forest trees. The coordinates given are those of Sefwi Wiawso.",
+      "relatedIds": [
+        "plc-nyamedua-nyamebekyere",
+        "plc-anokye-shrine-awukugua",
+        "plc-okomfo-anokye-sword"
+      ],
+      "sources": [
+        {
+          "title": "Economic potentials under the tourism and hospitality sector",
+          "institution": "Sefwi Wiawso Municipal Assembly",
+          "url": "https://www.swma.gov.gh/copy-of-articles",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-sefwi-boako-tortoise-forest",
+      "catalogCode": "GH-PLC-182",
+      "name": "Sacred Tortoise Forest",
+      "town": "Sefwi Boako",
+      "coordinates": "6.3980° N, 2.5676° W",
+      "era": "Date not recorded",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-western-north"
+      ],
+      "peopleIds": [
+        "ppl-sefwi"
+      ],
+      "summary": "A giant tortoise is said to live in this protected forest at Sefwi Boako, 21 kilometres from Sefwi Wiawso. The belief is that anyone who finds the tortoise and picks it up is plunged into darkness and cannot find the way out of the forest until the animal is put down again.",
+      "architecturalNotes": "A forest grove kept under the protection of the belief, with no buildings.",
+      "relatedIds": [
+        "plc-nyamedua-nyamebekyere",
+        "plc-okomfo-anokye-akoma-amafie"
+      ],
+      "sources": [
+        {
+          "title": "Economic potentials under the tourism and hospitality sector",
+          "institution": "Sefwi Wiawso Municipal Assembly",
+          "url": "https://www.swma.gov.gh/copy-of-articles",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-kumasi-railway-station",
+      "catalogCode": "GH-PLC-183",
+      "name": "Kumasi Railway Station",
+      "town": "Adum, Kumasi",
+      "coordinates": "6.6919° N, 1.6199° W",
+      "era": "First train 1 October 1903",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "summary": "The railway from the coast reached Kumasi on 1 October 1903. The line had been begun at Sekondi in 1898, came through Tarkwa in 1901 and ran to Kumasi by way of Obuasi. The Basel missionary Friedrich Ramseyer photographed the crowd lining the track on both sides to watch the first train come in, with dignitaries waiting under state umbrellas. The line from Accra joined it here in 1923, and Kumasi became the meeting point of the western and eastern railways.",
+      "architecturalNotes": "The station stands at the edge of Adum, the commercial centre of Kumasi.",
+      "relatedIds": [
+        "plc-sekondi-railway-station",
+        "plc-accra-central-station",
+        "plc-kumasi-fort"
+      ],
+      "sources": [
+        {
+          "title": "On October 1, 1903, Trains reach Kumasi from the coast",
+          "institution": "Edward A. Ulzen Memorial Foundation",
+          "url": "https://www.eaumf.org/ejm-blog/2017/10/1/on-october-1-1903-trains-reach-kumasi-from-the-coast",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2017"
+        },
+        {
+          "title": "Awaiting inaugural train, Kumasi, Ghana, 1903 (photograph by Friedrich August Ramseyer)",
+          "institution": "University of Southern California Digital Library, Basel Mission Archives",
+          "url": "https://digitallibrary.usc.edu/archive/Awaiting--inaugural-train--Kumasi--Ghana--1903-2A3BF1EHJY63.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Accra Central Station",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Accra_Central_Station",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-obuasi-gold-mine",
+      "catalogCode": "GH-PLC-184",
+      "name": "Obuasi gold mine",
+      "town": "Obuasi",
+      "coordinates": "6.2115° N, 1.6894° W",
+      "era": "Industrial mining from 1897",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-adanse",
+        "ppl-asante"
+      ],
+      "summary": "Late in 1897 the founders of the new Ashanti Goldfields Corporation led a party that dragged and carried 40 tonnes of equipment nearly 200 kilometres from the coast to Obuasi, and on New Year's Eve they broke ground. Joseph Ettruson Ellis was one of the first to mine the seams here by industrial methods. The mine has worked for more than a century and is now an underground operation of AngloGold Ashanti, with shafts and a decline planned to reach about 1,500 metres.",
+      "architecturalNotes": "The mine's shafts, processing plant, workshops and company housing estates make up much of the town of Obuasi.",
+      "relatedIds": [
+        "plc-patakro-shrine",
+        "plc-kumasi-railway-station"
+      ],
+      "sources": [
+        {
+          "title": "History of the Ashanti Goldfields Company",
+          "institution": "AngloGold Ashanti",
+          "url": "https://www.yumpu.com/en/document/view/5513553/history-of-the-ashanti-goldfields-company-anglogold-ashanti",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "About Obuasi mine",
+          "institution": "AngloGold Ashanti Obuasi Mine",
+          "url": "https://www.obuasimine.com/about",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-krofofrom",
+      "catalogCode": "GH-PLC-185",
+      "name": "Krofofrom brass casters",
+      "town": "Sokoban Krofrom, near Kumasi",
+      "coordinates": "6.6139° N, 1.6255° W",
+      "era": "Craft practised to the present",
+      "category": "Royal Palace & Craft Centre",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "summary": "The casters of Krofofrom make brass and silver objects by the lost-wax method. A model is shaped in beeswax and coated in a slurry of powdered charcoal, clay and water to make a mould. The mould is heated so that the wax runs out, and molten metal is poured into the hollow. Two ways of filling the mould are used in the village. The workshops make beads, figures and the kind of small weights once used for weighing gold dust.",
+      "architecturalNotes": "The work is done in open workshops with small furnaces, where visitors can watch each stage.",
+      "relatedIds": [
+        "plc-ahwiaa",
+        "plc-ntonso",
+        "plc-bonwire"
+      ],
+      "sources": [
+        {
+          "title": "Ashanti Lost Wax Casting in Krofofrom, Ghana",
+          "institution": "Carol Ventura",
+          "url": "https://carolventura.com/LostWaxCasting.htm",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Kurofofrom: lost wax casting",
+          "institution": "Tien Chiu",
+          "url": "https://tienchiu.com/travels/ghana/kurofofrom-lost-wax-casting/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ]
+    },
+    {
+      "id": "plc-agogo-hospital",
+      "catalogCode": "GH-PLC-186",
+      "name": "Agogo Presbyterian Hospital",
+      "town": "Agogo",
+      "coordinates": "6.7966° N, 1.0855° W",
+      "era": "Founded 21 March 1931",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "summary": "The Basel Mission opened the hospital at Agogo on 21 March 1931, and it is the oldest mission hospital in Ghana. Until the 1950s it worked largely apart from the colonial health service and concentrated on treatment in the wards. By the end of the 1970s it had been brought into the national system and turned towards care in the surrounding communities. People come from across Ghana and from Togo, Côte d'Ivoire and Burkina Faso, above all for its eye clinic.",
+      "architecturalNotes": "The hospital has about 250 beds and stands in the town of Agogo in Asante Akyem.",
+      "relatedIds": [
+        "plc-abetifi-mission"
+      ],
+      "sources": [
+        {
+          "title": "Agogo Presbyterian Hospital, Ghana",
+          "institution": "World Health Organization (archived)",
+          "url": "https://web.archive.org/web/20061031004229/www.who.int/buruli/events/agogo_hospital/en/index.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Mission Medicine in a Decolonising Health Care System: Agogo Hospital, Ghana, 1945 to 1980, by Pascal Schmid",
+          "institution": "Ghana Studies, University of Wisconsin Press",
+          "url": "https://gs.uwpress.org/content/15-16/1/287",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2014"
+        }
+      ]
+    },
+    {
+      "id": "plc-abetifi-mission",
+      "catalogCode": "GH-PLC-187",
+      "name": "Basel Mission station and Ramseyer Chapel",
+      "town": "Abetifi",
+      "coordinates": "6.6791° N, 0.7494° W",
+      "era": "Station founded 1876",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-kwahu"
+      ],
+      "summary": "The Basel Mission chose Abetifi, the capital of Kwahu, in 1876 as its first station for the Asante mission. The missionaries Werner and Weimer built it, and Fritz Ramseyer, who had been a prisoner in Kumasi from 1869 to 1874, worked from here and photographed it for his album of 1895. The Basel Mission Archives hold twelve building plans of the settlement, the mission house and the Ramseyer Chapel, the earliest dated 1878.",
+      "architecturalNotes": "The mission house, chapel and the Christian quarter were laid out on the ridge at one of the highest inhabited points in Ghana. The Presbyterian Ramseyer congregation still worships here.",
+      "relatedIds": [
+        "plc-abetifi-bosumpra",
+        "plc-akropong-seminary",
+        "plc-anum-mission"
+      ],
+      "sources": [
+        {
+          "title": "Mission station Abetifi (photograph by Friedrich August Ramseyer)",
+          "institution": "University of Southern California Digital Library, Basel Mission Archives",
+          "url": "https://doi.org/10.25549/impa-m25553",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Copies of 12 building plans of Basel Mission settlement, Mission Station and Ramseyer Chapel Abetifi",
+          "institution": "Basel Mission Archives",
+          "url": "https://www.bmarchives.org/items/show/7985",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-anum-mission",
+      "catalogCode": "GH-PLC-188",
+      "name": "Basel Mission station, Anum",
+      "town": "Anum",
+      "coordinates": "6.4935° N, 0.1506° E",
+      "era": "Destroyed 1869, rebuilt 1889",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-gonja-guan"
+      ],
+      "summary": "The mission station at Anum stands on a hill an hour and a half's walk from the Volta River. An Asante army destroyed it in 1869 and carried off the missionaries Fritz Ramseyer and Johannes Kühne to Kumasi, where they were held for four years. Their account of the captivity, published in 1874 and 1875, is one of the main written sources on Asante before colonial rule. The station was rebuilt in 1889.",
+      "architecturalNotes": "Ramseyer's photograph of 1895 shows the north side of the rebuilt mission house on its hill.",
+      "relatedIds": [
+        "plc-abetifi-mission",
+        "plc-akwamufie-palace",
+        "plc-manhyia"
+      ],
+      "sources": [
+        {
+          "title": "The mission station in Anum, the north side (photograph by Friedrich August Ramseyer)",
+          "institution": "University of Southern California Digital Library, Basel Mission Archives",
+          "url": "https://doi.org/10.25549/impa-m38432",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Four Years in Asante: One Source or Several?, by Adam Jones",
+          "institution": "History in Africa, Cambridge University Press",
+          "url": "https://www.cambridge.org/core/journals/history-in-africa/article/abs/four-years-in-asante-one-source-or-several/EB6F9C01652220489684C3110FE2B164",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2014"
+        }
+      ]
+    },
+    {
+      "id": "plc-kyebi-presbyterian-church",
+      "catalogCode": "GH-PLC-189",
+      "name": "Presbyterian church and mission square, Kyebi",
+      "town": "Kyebi (Kibi)",
+      "coordinates": "6.1657° N, 0.5503° W",
+      "era": "Church built 1861",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-akyem"
+      ],
+      "summary": "The Basel Mission opened its first station in Akyem Abuakwa at Gyadam near Osino in September 1853, and by 1861 it had small congregations at Kukurantumi and Kyebi. The people of Kyebi, wary of the missionaries, gave them a plot at the edge of the town to clear. The church was built on that clearing in 1861 and a school followed, and the town's educated Christians settled around it. The firm HTL Africa studied the building in 2023 for the Presbyterian Church of Ghana.",
+      "architecturalNotes": "The ground in front of the church was paved with local black stone to make a square in the European manner, where the town gathers for weddings and other occasions.",
+      "relatedIds": [
+        "plc-ofori-panin-fie",
+        "plc-akropong-seminary"
+      ],
+      "sources": [
+        {
+          "title": "The Basel Mission and Social Change in 19th Century Akyem Abuakwa Society",
+          "institution": "Universitas, University of Ghana",
+          "url": "https://journals.co.za/content/univ/11/1/AJA00495530_97",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2008"
+        },
+        {
+          "title": "Presbyterian Church, Kyebi",
+          "institution": "HTL Africa",
+          "url": "https://www.htlafrica.com/presbyterianchurch",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2024"
+        }
+      ]
+    },
+    {
+      "id": "plc-ofori-panin-fie",
+      "catalogCode": "GH-PLC-190",
+      "name": "Ofori Panin Fie",
+      "town": "Kyebi (Kibi)",
+      "coordinates": "6.1657° N, 0.5503° W",
+      "era": "Seat of the Okyenhene",
+      "category": "Royal Palace & Craft Centre",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-akyem"
+      ],
+      "summary": "Ofori Panin Fie is the palace of the Okyenhene, the king of Akyem Abuakwa, and the name is also used for the royal family. The palace houses a hall of justice, old regalia and other objects, and archives that are consulted by students of Akan law and of the history of Ghana.",
+      "architecturalNotes": "The palace stands in the centre of Kyebi. The coordinates given are those of the town.",
+      "relatedIds": [
+        "plc-kyebi-presbyterian-church",
+        "fest-ohum"
+      ],
+      "sources": [
+        {
+          "title": "Ofori Panin Fie",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ofori_Panin_Fie",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-akropong-christ-church",
+      "catalogCode": "GH-PLC-191",
+      "name": "Christ Presbyterian Church, Akropong",
+      "town": "Akropong Akuapem",
+      "coordinates": "5.9721° N, 0.0874° W",
+      "era": "Congregation founded 1835",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-akuapem"
+      ],
+      "summary": "This is the first Presbyterian church in Ghana. Andreas Riis, a Danish minister of the Basel Mission, founded it in 1835, when he was its only member. It grew after the Moravian missionaries from the West Indies arrived in 1843. Johann Georg Widmann became its minister in 1845, the Jamaican John Hall of Irwin Hill, Montego Bay, its first presbyter and Alexander Worthy Clerk its first deacon. Services are held in Twi and English.",
+      "architecturalNotes": "The church stands in the mission quarter of Akropong, near the seminary.",
+      "relatedIds": [
+        "plc-akropong-seminary",
+        "plc-osu-ebenezer-church",
+        "fest-odwira"
+      ],
+      "sources": [
+        {
+          "title": "Christ Presbyterian Church, Akropong",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Christ_Presbyterian_Church,_Akropong",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-aburi-botanical-gardens",
+      "catalogCode": "GH-PLC-192",
+      "name": "Aburi Botanical Gardens",
+      "town": "Aburi",
+      "coordinates": "5.8536° N, 0.1758° W",
+      "era": "Opened March 1890",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-akuapem"
+      ],
+      "summary": "The gardens were opened in March 1890 by Governor William Brandford Griffith and Dr John Farrell Easmon, a doctor from Sierra Leone, on the site of a sanatorium built in 1875 for government officials. Alexander Worthy Clerk, the Jamaican Moravian of the Basel Mission, supervised the clearing of the land, and William Crowther from Kew was the first curator. The gardens supplied cheap cocoa seedlings and farming advice that spread cocoa through southern Ghana, and after rubber trees were sent from Kew in 1893 they encouraged rubber planting too.",
+      "architecturalNotes": "The gardens cover 64.8 hectares on the Akuapem ridge, with avenues of palms and specimen trees planted since 1890.",
+      "relatedIds": [
+        "plc-tetteh-quarshie-farm",
+        "plc-aburi-craft-village",
+        "plc-peduase-lodge"
+      ],
+      "sources": [
+        {
+          "title": "Aburi Botanical Gardens",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aburi_Botanical_Gardens",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-aburi-craft-village",
+      "catalogCode": "GH-PLC-193",
+      "name": "Aburi Craft Village",
+      "town": "Aburi",
+      "coordinates": "5.8406° N, 0.1748° W",
+      "era": "Trade begun in the late 1970s",
+      "category": "Royal Palace & Craft Centre",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-akuapem"
+      ],
+      "summary": "The woodcarvers' market at Aburi began more than three decades before 2014 as a small trade in the house of a man called Mallam Gyekyi. Nana Asabre Bempoe, who learned carving there during school holidays, became its founder-director. The carvers sell drums, stools, masks and figures from stalls along the road. The Ghana Export Promotion Authority rebuilt the village, and the Aburihene, Otoobour Djan Kwasi II, opened it again in January 2022.",
+      "architecturalNotes": "Rows of open-fronted workshops and stalls line the road at the entrance to Aburi.",
+      "relatedIds": [
+        "plc-aburi-botanical-gardens",
+        "plc-ahwiaa"
+      ],
+      "sources": [
+        {
+          "title": "Aburi Craft village; carved dreams",
+          "institution": "Graphic Online",
+          "url": "https://www.graphic.com.gh/news/general-news/aburi-craft-village-carved-dreams.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2014"
+        },
+        {
+          "title": "Aburi Craft Village to boost income of local artisans",
+          "institution": "Graphic Online",
+          "url": "https://www.graphic.com.gh/business/business-news/aburi-craft-village-to-boost-income-of-local-artisans.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2022"
+        }
+      ]
+    },
+    {
+      "id": "plc-peduase-lodge",
+      "catalogCode": "GH-PLC-194",
+      "name": "Peduase Presidential Lodge",
+      "town": "Peduase, near Aburi",
+      "coordinates": "5.8044° N, 0.1813° W",
+      "era": "Completed 1959",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-akuapem"
+      ],
+      "summary": "Kwame Nkrumah's government built the lodge on the Akuapem ridge and finished it in 1959, as a cool hilltop retreat for the head of state. Edward Akufo-Addo and Hilla Limann lived there for periods as presidents of the Second and Third Republics, and it has housed state meetings and visiting leaders. It fell into disrepair by the early 2000s and was later rehabilitated.",
+      "architecturalNotes": "A four-storey modernist building with a library, a swimming pool, a theatre and guest suites, set in grounds that look down towards Accra.",
+      "relatedIds": [
+        "plc-aburi-botanical-gardens",
+        "plc-nkrumah-memorial-park"
+      ],
+      "sources": [
+        {
+          "title": "Peduase Presidential Lodge",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Peduase_Presidential_Lodge",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-adomi-bridge",
+      "catalogCode": "GH-PLC-195",
+      "name": "Adomi Bridge",
+      "town": "Atimpoku",
+      "coordinates": "6.2394° N, 0.0956° E",
+      "era": "Built March 1955 to January 1957",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-eastern",
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-akwamu",
+        "ppl-ewe"
+      ],
+      "summary": "The Adomi Bridge, first called the Volta Bridge, was the first permanent bridge over the Volta River. Kwame Nkrumah opened it on 25 January 1957. It carries the main road between the Eastern and Volta regions just below the Akosombo Dam. Sir William Halcrow and Partners designed it with William Brown of Freeman Fox, Dorman Long built it, and it cost 682,000 pounds. Its crescent arch appears on Ghanaian stamps and banknotes.",
+      "architecturalNotes": "A steel arch with the road deck hung beneath it, 334 metres long with a main span of 245 metres.",
+      "relatedIds": [
+        "plc-akwamufie-palace",
+        "plc-akosombo-dam"
+      ],
+      "sources": [
+        {
+          "title": "Adomi Bridge",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Adomi_Bridge",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-akosombo-dam",
+      "catalogCode": "GH-PLC-196",
+      "name": "Akosombo Dam and St Barbara's Church",
+      "town": "Akosombo",
+      "coordinates": "6.2997° N, 0.0594° E",
+      "era": "Built 1961 to 1965",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-akwamu"
+      ],
+      "summary": "The dam across the Akosombo gorge was built between 1961 and 1965 for 130 million pounds and made Lake Volta, which covers 8,502 square kilometres, 3.6 per cent of Ghana, and is the largest man-made lake in the world by area. The Italian firm Impregilo, which built the dam, put up St Barbara's Church on one of the highest points of the town in 21 days in September 1962, in time for a visit by the Archbishop of Milan, Giovanni Battista Montini, later Pope Paul VI. A plaque in the church names the 28 Impregilo staff who died on the works, twelve of them in an explosion on 15 February 1966.",
+      "architecturalNotes": "The dam is a rock-fill embankment 660 metres long and 114 metres high. The small church, named for the patron saint of the builders, was designed to look like praying hands.",
+      "relatedIds": [
+        "plc-adomi-bridge",
+        "plc-akwamufie-palace"
+      ],
+      "sources": [
+        {
+          "title": "Akosombo Dam",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Akosombo_Dam",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "St. Barbara Catholic Church",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/St._Barbara_Catholic_Church",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-koforidua-bead-market",
+      "catalogCode": "GH-PLC-197",
+      "name": "Koforidua bead market",
+      "town": "Koforidua",
+      "coordinates": "6.0787° N, 0.2513° W",
+      "era": "Held every Thursday since 1928",
+      "category": "Royal Palace & Craft Centre",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-krobo",
+        "ppl-akyem"
+      ],
+      "summary": "The bead market at Koforidua has met every Thursday since 1928. Traders set up at dawn and sell powder-glass beads made by hand in the Krobo towns, old trade beads and other crafts. The New Juaben South Municipal Assembly provides the ground and calls it one of the largest bead markets in Africa. It is held in the Galloway quarter beside Jubilee Park.",
+      "architecturalNotes": "An open market ground filled with tables and stalls on market day.",
+      "relatedIds": [
+        "plc-odumase-krobo-beads",
+        "plc-agomanya-market",
+        "plc-jackson-park-koforidua"
+      ],
+      "sources": [
+        {
+          "title": "This bead market in Ghana has been taking place every Thursday since 1928",
+          "institution": "Vagabond",
+          "url": "http://vagabond.africa/blog/heritage/this-bead-market-in-ghana-has-been-taking-place-every-thursday-since-1928.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Koforidua Beads Market",
+          "institution": "VisitGhana.app",
+          "url": "https://visitghana.app/attractions/koforidua-beads-market",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-jackson-park-koforidua",
+      "catalogCode": "GH-PLC-198",
+      "name": "Jackson Park",
+      "town": "Koforidua",
+      "coordinates": "6.0891° N, 0.2585° W",
+      "era": "Colonial era",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-akyem",
+        "ppl-asante"
+      ],
+      "summary": "The Queenmother of New Juaben, Nana Yaa Daani II, traces the park to colonial times. It was first called Oforidua, after a man who planted neem trees there to shade the Ga and Akyem traders who dealt in fish, salt and plantain. It was renamed after Jackson, a European in the cocoa trade who loved the games played on it. Funerals, weddings, church services, concerts and state functions are held there, and the municipal assembly began to rebuild it in July 2021 with World Bank money.",
+      "architecturalNotes": "An open public ground in the centre of the regional capital.",
+      "relatedIds": [
+        "plc-koforidua-bead-market"
+      ],
+      "sources": [
+        {
+          "title": "Koforidua Jackson Park",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Koforidua_Jackson_Park",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-agomanya-market",
+      "catalogCode": "GH-PLC-199",
+      "name": "Agomanya bead market",
+      "town": "Agomanya",
+      "coordinates": "6.1472° N, 0.0154° E",
+      "era": "Held on Wednesdays and Saturdays",
+      "category": "Royal Palace & Craft Centre",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-krobo"
+      ],
+      "summary": "Agomanya lies in the string of Krobo towns that runs without a break from Somanya to Kpong. Its large market meets twice a week, on Wednesdays and Saturdays, and one section of it is given to the bead sellers, who lay out strings of Krobo powder-glass beads made in the workshops nearby. Funerals on Saturdays can leave some of the bead stalls empty.",
+      "architecturalNotes": "The bead stalls are one part of a large and crowded general market.",
+      "relatedIds": [
+        "plc-odumase-krobo-beads",
+        "plc-koforidua-bead-market",
+        "plc-krobo-mountain",
+        "fest-dipo"
+      ],
+      "sources": [
+        {
+          "title": "Agomanya Market",
+          "institution": "Travels in Ghana",
+          "url": "https://ghanatravels.wordpress.com/2010/01/14/agomanya-market/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2010"
+        },
+        {
+          "title": "Krobo-Odumase market and traditional bead making workshop",
+          "institution": "Textile Candy",
+          "url": "http://textilecandy.blogspot.com/2017/02/krobo-odumase-market-traditional-bead.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2017"
+        }
+      ]
+    },
+    {
+      "id": "plc-bruku-rock",
+      "catalogCode": "GH-PLC-200",
+      "name": "Bruku rock shrine",
+      "town": "Kwahu Tafo",
+      "coordinates": "6.6546° N, 0.6621° W",
+      "era": "Date not recorded",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-kwahu"
+      ],
+      "summary": "Bruku, also written Buruku and called Brukutentenku, is a sandstone pillar about 200 feet high on a hill between Kwahu Tafo and Adowso. The Kwahu honour it as Nana Bruku, the most powerful god in their history, a healer who is said never to have used his power to curse anyone. Tradition says he appeared one Sunday to defend the first Kwahu settlers on the ridge against their enemies. A shrine stands at the top of the rock.",
+      "architecturalNotes": "The rock and the ground around it, about 500 metres by 300, are sacred. The coordinates given are those of Kwahu Tafo.",
+      "relatedIds": [
+        "plc-abetifi-bosumpra",
+        "plc-abetifi-mission",
+        "fest-kwahu-easter"
+      ],
+      "sources": [
+        {
+          "title": "Bruku Rock",
+          "institution": "AKEF Tours",
+          "url": "https://akefghana.org/tour-sites/bruku-rock/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Buruku Rock",
+          "institution": "KenteTV",
+          "url": "https://kentetv.com/buruku-rock/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-big-tree-oda",
+      "catalogCode": "GH-PLC-201",
+      "name": "The Big Tree",
+      "town": "Aprokumasi, near Akim Oda",
+      "coordinates": "5.8215° N, 0.8147° W",
+      "era": "350 to 400 years old",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-akyem"
+      ],
+      "summary": "The Big Tree in the Esen Apam Forest Reserve is 66.5 metres tall and 396 centimetres across, and is thought to be the largest tree found in West Africa. It is a Tieghemella heckelii between 350 and 400 years old. Yaw Andoh, a hunter from Akim Asanteman, is said to have found it. People pray and leave gifts at the tree, and many believe it can heal the sick. It stands about 300 metres off the Oda to Agona Swedru road, 22 kilometres from Akim Oda, and the visitor site at Aprokumasi was rebuilt and reopened in June 2021.",
+      "architecturalNotes": "A single forest tree in a reserve, reached by a short path from the road. The coordinates given are those of Aprokumasi.",
+      "relatedIds": [
+        "plc-ofori-panin-fie"
+      ],
+      "sources": [
+        {
+          "title": "The Big Tree (Oda)",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Big_Tree_(Oda)",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "W/Africa's biggest tree made attractive tourist site",
+          "institution": "3News",
+          "url": "https://3news.com/news/w-africas-biggest-tree-made-attractive-tourist-site",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        }
+      ]
+    },
+    {
+      "id": "plc-crig-tafo",
+      "catalogCode": "GH-PLC-202",
+      "name": "Cocoa Research Institute of Ghana",
+      "town": "New Tafo (Akim Tafo)",
+      "coordinates": "6.2285° N, 0.3620° W",
+      "era": "Founded June 1938",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-akyem"
+      ],
+      "summary": "The institute was set up at Tafo in June 1938 as the Central Cocoa Research Station of the Gold Coast Department of Agriculture. Sir Frank Stockdale, agricultural adviser to the Colonial Office, had recommended it after visiting West Africa in 1935, because pests and disease were cutting the cocoa crop of the Eastern Region, where the industry began. It was enlarged in 1944 to serve all of British West Africa and is now a division of the Ghana Cocoa Board.",
+      "architecturalNotes": "A research campus with laboratories and experimental cocoa plots at New Tafo.",
+      "relatedIds": [
+        "plc-tetteh-quarshie-farm",
+        "plc-aburi-botanical-gardens"
+      ],
+      "sources": [
+        {
+          "title": "Cocoa Research Institute of Ghana (CRIG): pioneering cocoa sustainability and innovation in Ghana",
+          "institution": "Ghana Cocoa Board",
+          "url": "https://cocobod.gh/news/cocoa-research-institute-of-ghana-crig-pioneering-cocoa-sustainability-and-innovation-in-ghana",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2023"
+        },
+        {
+          "title": "Cocoa Research Institute of Ghana (CRIG)",
+          "institution": "Ghana Cocoa Board (archived)",
+          "url": "https://web.archive.org/web/20121012133603/http:/cocobod.gh/cocoa_research.php",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-boti-falls-umbrella-rock",
+      "catalogCode": "GH-PLC-203",
+      "name": "Boti Falls and Umbrella Rock",
+      "town": "Boti, near Huhunya",
+      "coordinates": "6.1930° N, 0.2188° W",
+      "era": "Date not recorded",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-krobo"
+      ],
+      "summary": "Boti is a pair of waterfalls side by side in the forest of Huhunya, 17 kilometres north-east of Koforidua. They come from two rivers and are called male and female, the larger being the male, and a local story says a rainbow forms when the two meet. They flow fully only in the rainy season. Umbrella Rock, about seven kilometres away, has an overhanging cap wide enough to shelter 12 to 15 people.",
+      "architecturalNotes": "The falls drop 30 metres into a pool reached by 250 concrete steps.",
+      "relatedIds": [
+        "plc-krobo-mountain",
+        "plc-koforidua-bead-market"
+      ],
+      "sources": [
+        {
+          "title": "Boti Falls",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Boti_Falls",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Umbrella Rock",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Umbrella_Rock",
           "license": "CC BY-SA 4.0"
         }
       ]

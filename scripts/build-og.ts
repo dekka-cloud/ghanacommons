@@ -10,7 +10,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { ImageResponse } from "next/og";
 import sharp from "sharp";
-import { directory, festivals, food, peoples, proverbs, rhythms, writings, naming } from "../src/lib/data";
+import { directory, festivals, food, peoples, proverbs, recordings, rhythms, stories, writings, naming } from "../src/lib/data";
 import { still, surface, swell, type Voice } from "../src/lib/wave";
 import { GEO } from "../src/lib/geo";
 import { petals } from "../src/lib/wheel";
@@ -136,6 +136,30 @@ const holdings = (accent: string): Node =>
     accent
   );
 
+/** Four tales by their titles, which are half the pleasure of them. */
+const tales = (accent: string): Node =>
+  listed(
+    ["sto-gold-coast-anansi-and-nothing", "sto-gold-coast-thunder-and-anansi", "sto-asante-how-the-leopards-body-became-spotted", "sto-gold-coast-tit-for-tat"]
+      .flatMap((id) => stories.filter((t) => t.id === id))
+      .concat(stories.filter((t) => t.title.length <= 28))
+      .filter((t, i, all) => all.findIndex((x) => x.id === t.id) === i && t.title.length <= 38)
+      .map((t) => t.title)
+      .slice(0, 4),
+    accent
+  );
+
+/** Four recordings, oldest first, each with its year. */
+const reels = (accent: string): Node =>
+  listed(
+    recordings
+      .filter((r) => /\d{4}/.test(r.date ?? "") && r.title.length <= 24)
+      .sort((a, b) => (a.date ?? "").localeCompare(b.date ?? ""))
+      .filter((r, i, all) => i % Math.max(1, Math.floor(all.length / 4)) === 0)
+      .slice(0, 4)
+      .map((r) => `${/\d{4}/.exec(r.date ?? "")![0]}  ${r.title}`),
+    accent
+  );
+
 /** Five dishes by name, since a dish is better named than drawn. */
 const menu = (accent: string): Node =>
   listed(
@@ -256,6 +280,8 @@ const MARKS: Record<string, (accent: string, hue: number, pictures: Pictures) =>
   places: (a) => map(a, { pins: true }),
   archives: (a) => holdings(a),
   reading: (a) => cover(a),
+  stories: (a) => tales(a),
+  recordings: (a) => reels(a),
 };
 
 /** Reads a picture from public/img as a PNG the renderer can draw. */

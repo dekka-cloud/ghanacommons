@@ -226,6 +226,57 @@ export const WritingSchema = z.object({
   sources: z.array(SourceSchema),
 });
 
+/** A tale, legend, praise poem or drum text. The full text is held only when its publication is out of copyright. */
+export const StorySchema = z.object({
+  id: z.string(),
+  title: z.string(),
+  titleOriginal: z.string().optional(),
+  language: z.string(),
+  kind: z.string(),
+  peopleIds: z.array(z.string()).default([]),
+  regionIds: z.array(z.string()).default([]),
+  summary: z.string(),
+  characters: z.array(z.string()).default([]),
+  lesson: z.string().optional(),
+  opening: z.string().optional(),
+  teller: z.string().optional(),
+  collector: z.string().optional(),
+  collected: z.string().optional(),
+  text: z.string().optional(),
+  textLanguage: z.string().optional(),
+  textLicense: z.string().optional(),
+  pages: z.string().optional(),
+  relatedIds: z.array(z.string()).default([]),
+  sources: z.array(SourceSchema).min(1),
+});
+
+/** Something to listen to or watch: a field recording, an old record, a newsreel, a speech. The file stays with its holder. */
+export const RecordingSchema = z.object({
+  id: z.string(),
+  title: z.string(),
+  kind: z.string(),
+  medium: z.enum(["audio", "video"]),
+  date: z.string().optional(),
+  place: z.string().optional(),
+  regionIds: z.array(z.string()).default([]),
+  peopleIds: z.array(z.string()).default([]),
+  language: z.string().optional(),
+  people: z.array(z.object({ name: z.string(), role: z.string() })).default([]),
+  duration: z.string().optional(),
+  summary: z.string(),
+  quote: z.string().optional(),
+  holder: z.string(),
+  pageUrl: z.string().url(),
+  mediaUrl: z.string().url().optional(),
+  /** The same recording in other encodings, for browsers that cannot play the first. */
+  mediaAlt: z.array(z.string().url()).optional(),
+  embedUrl: z.string().url().optional(),
+  canEmbed: z.boolean().default(false),
+  license: z.string(),
+  relatedIds: z.array(z.string()).default([]),
+  sources: z.array(SourceSchema).min(1),
+});
+
 export type Source = z.infer<typeof SourceSchema>;
 export type Region = z.infer<typeof RegionSchema>;
 export type People = z.infer<typeof PeopleSchema>;
@@ -238,3 +289,5 @@ export type Food = z.infer<typeof FoodSchema>;
 export type Place = z.infer<typeof PlaceSchema>;
 export type DirectoryResource = z.infer<typeof DirectoryResourceSchema>;
 export type Writing = z.infer<typeof WritingSchema>;
+export type Story = z.infer<typeof StorySchema>;
+export type Recording = z.infer<typeof RecordingSchema>;

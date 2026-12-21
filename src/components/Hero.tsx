@@ -62,6 +62,8 @@ export interface HeroData {
     href: string;
   }>;
   reading: Spine[];
+  stories: Array<{ id: string; href: string; title: string; line: string; from: string }>;
+  recordings: Array<{ id: string; href: string; title: string; year: string; line: string }>;
 }
 
 function Frame({ children, cap, side }: { children: ReactNode; cap: ReactNode; side?: ReactNode }) {
@@ -450,6 +452,59 @@ function ReadingPlate({ data }: { data: HeroData }) {
   );
 }
 
+function StoriesPlate({ data }: { data: HeroData }) {
+  const [i, setI] = useState(0);
+  const t = data.stories[i];
+  return (
+    <Frame
+      cap={
+        <>
+          <b>
+            <Link href={t.href}>{t.title}</Link>
+          </b>{" "}
+          {t.from}
+        </>
+      }
+      side={<Stepper index={i} count={data.stories.length} onStep={setI} noun="story" />}
+    >
+      <p key={t.id} className="plate-big plate-tale">
+        {t.line}
+      </p>
+    </Frame>
+  );
+}
+
+function RecordingsPlate({ data }: { data: HeroData }) {
+  const [i, setI] = useState(0);
+  const n = data.recordings.length;
+  const picked = data.recordings[i];
+  const shown = Array.from({ length: Math.min(5, n) }, (_, k) => (i + k) % n);
+  return (
+    <Frame
+      cap={
+        <>
+          <b>
+            <Link href={picked.href}>{picked.title}</Link>
+          </b>{" "}
+          {picked.line}
+        </>
+      }
+      side={<Stepper index={i} count={n} onStep={setI} noun="recording" />}
+    >
+      <ol className="bill index dated">
+        {shown.map((k, row) => (
+          <li key={data.recordings[k].id} style={{ "--i": row } as React.CSSProperties}>
+            <button type="button" aria-pressed={k === i} onClick={() => setI(k)}>
+              <span>{data.recordings[k].year}</span>
+              {data.recordings[k].title}
+            </button>
+          </li>
+        ))}
+      </ol>
+    </Frame>
+  );
+}
+
 function Plate({ k, data, today }: { k: string; data: HeroData; today: { day: number; month: number; fest: number; bell: number } }) {
   switch (k) {
     case "regions":
@@ -472,6 +527,10 @@ function Plate({ k, data, today }: { k: string; data: HeroData; today: { day: nu
       return <ArchivesPlate data={data} />;
     case "reading":
       return data.reading.length ? <ReadingPlate data={data} /> : <ObjectsPlate data={data} />;
+    case "stories":
+      return data.stories.length ? <StoriesPlate data={data} /> : <ObjectsPlate data={data} />;
+    case "recordings":
+      return data.recordings.length ? <RecordingsPlate data={data} /> : <ObjectsPlate data={data} />;
     default:
       return <ObjectsPlate data={data} />;
   }
@@ -654,7 +713,7 @@ export function Hero({ data }: { data: HeroData }) {
               maxWidth: "30em",
             }}
           >
-            Ghana Commons is an open library of Ghanaian culture. Its {data.total.toLocaleString("en-GB")} records cover names, festivals, rhythms, proverbs, food and places, and every one is free to use.
+            Ghana Commons is an open library of Ghanaian culture. Its {data.total.toLocaleString("en-GB")} records cover names, festivals, rhythms, proverbs, stories, food and places, and every one names its sources.
           </p>
         </div>
         <div className="plate" onPointerEnter={() => (hold.current.plate = true)} onPointerLeave={() => (hold.current.plate = false)} onFocus={() => (hold.current.focus = true)} onBlur={() => (hold.current.focus = false)}>
@@ -712,7 +771,7 @@ export function Hero({ data }: { data: HeroData }) {
           {[false, true].map((copy) => (
             <div className="set" key={String(copy)} aria-hidden={copy || undefined}>
               {data.collections
-                .filter((c) => c.key !== "food")
+                .filter((c) => c.key !== "food" && c.count > 0 && (c.key !== "recordings" || data.recordings.length > 0))
                 .map((c) => (
                   <Link
                     key={c.key}

@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { JsonLd } from "@/components/parts";
-import { writings } from "@/lib/data";
+import { recordings, stories, writings } from "@/lib/data";
 import { collections, SITE, totalRecords } from "@/lib/site";
+import { playsHere } from "@/lib/tales";
 import readable from "../../../data/readable-books.json";
 
 export const metadata: Metadata = {
@@ -53,6 +54,24 @@ const ITEMS: Item[] = [
     a: [`The reading list has ${writings.length} books, and ${readable.length} of them open in the reader on this site, where you can turn the pages, highlight passages and keep a bookmark. Their text was read by machine from Internet Archive scans, so you will meet a wrong letter now and then, and every page links back to its scan.`],
     link: { href: "/reading", label: "Go to the reading list" },
   },
+  ...(stories.length
+    ? [
+        {
+          q: "Can I read the stories here?",
+          a: [`${stories.filter((t) => t.text).length} of the ${stories.length} stories are here in full, because the books they were printed in are out of copyright. The others are told in summary, with the book and the pages to find them in.`],
+          link: { href: "/stories", label: "Go to the stories" },
+        },
+      ]
+    : []),
+  ...(recordings.length
+    ? [
+        {
+          q: "Can I play the recordings here?",
+          a: [`${recordings.filter(playsHere).length} of the ${recordings.length} recordings play on their own page, from the file or the player of the archive that holds them, and the others open at the archive. Every record names the holder and the licence, and the recordings stay theirs.`],
+          link: { href: "/recordings", label: "Go to the recordings" },
+        },
+      ]
+    : []),
   {
     q: "Why does the sentence on the home page change?",
     a: ["It is written from the calendar. It gives the names for children born on that day of the week, a festival kept in the current month and a rhythm to play, and it changes at midnight, so everyone who visits on the same day reads the same sentence."],

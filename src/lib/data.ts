@@ -9,6 +9,8 @@ import foodRaw from "../../data/food.json";
 import placesRaw from "../../data/places.json";
 import directoryRaw from "../../data/directory.json";
 import writingsRaw from "../../data/writings.json";
+import storiesRaw from "../../data/stories.json";
+import recordingsRaw from "../../data/recordings.json";
 
 import type {
   Artifact,
@@ -19,9 +21,11 @@ import type {
   People,
   Place,
   Proverb,
+  Recording,
   Region,
   Rhythm,
   Source,
+  Story,
   Writing,
 } from "./schema";
 
@@ -36,6 +40,13 @@ export const food = foodRaw as Food[];
 export const places = placesRaw as Place[];
 export const directory = directoryRaw as DirectoryResource[];
 export const writings = writingsRaw as Writing[];
+// Researchers leave out a list they have nothing for, so the lists are filled in here and the pages can count on them.
+export const stories = (storiesRaw as Array<Partial<Story> & Pick<Story, "id" | "title" | "language" | "kind" | "summary" | "sources">>).map(
+  (t): Story => ({ ...t, peopleIds: t.peopleIds ?? [], regionIds: t.regionIds ?? [], characters: t.characters ?? [], relatedIds: t.relatedIds ?? [] }),
+);
+export const recordings = (recordingsRaw as Array<Partial<Recording> & Pick<Recording, "id" | "title" | "kind" | "summary" | "holder" | "pageUrl" | "license" | "sources">>).map(
+  (r): Recording => ({ ...r, medium: r.medium === "video" ? "video" : "audio", regionIds: r.regionIds ?? [], peopleIds: r.peopleIds ?? [], people: r.people ?? [], relatedIds: r.relatedIds ?? [], canEmbed: r.canEmbed ?? false }),
+);
 
 export type EntryKind =
   | "region"
@@ -45,7 +56,9 @@ export type EntryKind =
   | "rhythm"
   | "proverb"
   | "food"
-  | "place";
+  | "place"
+  | "story"
+  | "recording";
 
 export interface UnifiedEntry {
   id: string;
@@ -69,7 +82,9 @@ export interface UnifiedEntry {
     | Rhythm
     | Proverb
     | Food
-    | Place;
+    | Place
+    | Story
+    | Recording;
 }
 
 export const allEntries: UnifiedEntry[] = [
@@ -201,6 +216,38 @@ export const allEntries: UnifiedEntry[] = [
     sources: p.sources,
     raw: p,
   })),
+  ...stories.map((t, i) => ({
+    id: t.id,
+    catalogCode: `GH-STO-${String(i + 1).padStart(3, "0")}`,
+    kind: "story" as const,
+    pillarLabel: "Stories",
+    pillarHref: "/stories",
+    title: t.title,
+    subtitle: t.kind,
+    summary: t.summary,
+    regionIds: t.regionIds,
+    peopleIds: t.peopleIds,
+    relatedIds: t.relatedIds,
+    tags: [t.kind, t.language, ...t.characters],
+    sources: t.sources,
+    raw: t,
+  })),
+  ...recordings.map((r, i) => ({
+    id: r.id,
+    catalogCode: `GH-REC-${String(i + 1).padStart(3, "0")}`,
+    kind: "recording" as const,
+    pillarLabel: "Recordings",
+    pillarHref: "/recordings",
+    title: r.title,
+    subtitle: [r.date, r.place].filter(Boolean).join(", "),
+    summary: r.summary,
+    regionIds: r.regionIds,
+    peopleIds: r.peopleIds,
+    relatedIds: r.relatedIds,
+    tags: [r.kind, r.medium, ...(r.language ? [r.language] : []), ...r.people.map((x) => x.name)],
+    sources: r.sources,
+    raw: r,
+  })),
 ];
 
 const entryMap = new Map<string, UnifiedEntry>(allEntries.map((e) => [e.id, e]));
@@ -259,6 +306,8 @@ export const stats = {
   places: places.length,
   directory: directory.length,
   writings: writings.length,
+  stories: stories.length,
+  recordings: recordings.length,
   totalRecords:
     regions.length +
     peoples.length +
@@ -270,5 +319,7 @@ export const stats = {
     food.length +
     places.length +
     directory.length +
-    writings.length,
+    writings.length +
+    stories.length +
+    recordings.length,
 };

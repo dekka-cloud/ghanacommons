@@ -10,7 +10,7 @@ import path from "node:path";
 import { z } from "zod";
 import {
   ArtifactSchema, DirectoryResourceSchema, FestivalSchema, FoodSchema, NamingEntrySchema, PeopleSchema,
-  PlaceSchema, ProverbSchema, RegionSchema, RhythmSchema, WritingSchema,
+  PlaceSchema, ProverbSchema, RecordingSchema, RegionSchema, RhythmSchema, StorySchema, WritingSchema,
 } from "../src/lib/schema";
 
 const DATA = path.join(process.cwd(), "data");
@@ -19,7 +19,12 @@ const FILES: Record<string, z.ZodTypeAny> = {
   regions: RegionSchema, peoples: PeopleSchema, naming: NamingEntrySchema, artifacts: ArtifactSchema,
   festivals: FestivalSchema, rhythms: RhythmSchema, proverbs: ProverbSchema, food: FoodSchema,
   places: PlaceSchema, directory: DirectoryResourceSchema, writings: WritingSchema,
+  stories: StorySchema, recordings: RecordingSchema,
+  // Film and broadcasts are staged apart from sound and join data/recordings.json when they are merged.
+  footage: RecordingSchema,
 };
+/** Words quoted from a source keep its punctuation, so they are left out of the check on dashes. */
+const QUOTED = ["text", "opening", "titleOriginal", "quote"];
 type Rec = Record<string, unknown>;
 const read = (p: string): Rec[] => (fs.existsSync(p) ? (JSON.parse(fs.readFileSync(p, "utf8")) as Rec[]) : []);
 
@@ -53,7 +58,7 @@ for (const name of Object.keys(FILES)) {
     if (r.catalogCode) codes.add(String(r.catalogCode));
     const sources = (r.sources ?? (name === "directory" ? [{ url: r.url }] : [])) as Array<{ url?: string }>;
     if (!sources.length) fail(name, `${id}: no sources`);
-    const text = JSON.stringify(r);
+    const text = JSON.stringify(Object.fromEntries(Object.entries(r).filter(([k]) => !QUOTED.includes(k))));
     if (/—|–\s|\s–/.test(text)) fail(name, `${id}: contains a dash used as punctuation; rewrite the sentence`);
   }
 }

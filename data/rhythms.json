@@ -2817,5 +2817,1800 @@
         "url": "https://tsirkormpam.org/cultural-dance-and-their-meaning-the-gota-dance/"
       }
     ]
+  },
+  {
+    "id": "rhy-dogu-tuli",
+    "catalogCode": "GH-RHY-023",
+    "name": "Dɔɣu Tuli",
+    "meter": "12/8",
+    "stepCount": 12,
+    "bpm": 156,
+    "regionIds": [
+      "reg-northern"
+    ],
+    "peopleIds": [
+      "ppl-dagomba",
+      "ppl-mole-dagbani"
+    ],
+    "occasion": "Praise drumming for regents in Dagbon",
+    "summary": "Dɔɣu is the praise name of Tugu-lana Yemusa, a son of Naa Andani Sigli, and its drum language says that he killed a man because of a name. Drummers now play it for regents, the eldest sons who stand in after a chief has died. It comes as a pair, with Dɔɣu Maŋgli the slow main piece and Dɔɣu Tuli the fast one that follows it. In Tuli the answer luŋa and the guŋ-gɔŋ strike every second pulse, three strokes across every two beats, and then leave room for the lead. Alhaji Abubakari Lunna played it at anything from 136 to 176 beats a minute.",
+    "instruments": [
+      "Luŋa (hourglass drum), lead and answer",
+      "Guŋ-gɔŋ (bass drum with snare)"
+    ],
+    "tracks": [
+      {
+        "instrument": "Lead hourglass drum",
+        "localName": "Lead luŋa",
+        "role": "lead",
+        "steps": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "instrument": "Answer hourglass drum",
+        "localName": "Answer luŋa",
+        "role": "support",
+        "steps": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "instrument": "Bass drum",
+        "localName": "Guŋ-gɔŋ",
+        "role": "support",
+        "steps": [
+          1,
+          0,
+          2,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "relatedIds": [
+      "rhy-zambalantong",
+      "rhy-damba-mangli"
+    ],
+    "sources": [
+      {
+        "title": "Dɔɣu Tuli",
+        "institution": "Dagomba Dance Drumming, Tufts University (David Locke with Alhaji Abubakari Lunna)",
+        "url": "https://sites.tufts.edu/dagomba/dogu-tuli/",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Dɔɣu Tuli rhythm notation",
+        "institution": "Tufts Digital Library",
+        "url": "https://dl.tufts.edu/file_assets/tufts:MS122.002.007.00035",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "rhy-dikala",
+    "catalogCode": "GH-RHY-024",
+    "name": "Dikala",
+    "meter": "12/8",
+    "stepCount": 12,
+    "bpm": 120,
+    "regionIds": [
+      "reg-northern"
+    ],
+    "peopleIds": [
+      "ppl-dagomba",
+      "ppl-mole-dagbani"
+    ],
+    "occasion": "Music of the blacksmiths' lineage in Dagbon",
+    "summary": "Dikala belongs to the blacksmiths, whom Naa Luro brought into Dagomba society to make the tools for a bridge when he went to confront the Gonja over the body of Naa Darizeau. It is one of the older Dagomba compositions, and its drum language warns that anyone who refuses a chief will be killed. The lead luŋa spends most of the piece praising the people present. Its main phrase puts four even strokes into every six pulses, which this grid cannot hold, so only the answer luŋa and the guŋ-gɔŋ are given here.",
+    "instruments": [
+      "Luŋa (hourglass drum), lead and answer",
+      "Guŋ-gɔŋ (bass drum with snare)"
+    ],
+    "tracks": [
+      {
+        "instrument": "Answer hourglass drum",
+        "localName": "Answer luŋa",
+        "role": "support",
+        "steps": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "instrument": "Bass drum",
+        "localName": "Guŋ-gɔŋ",
+        "role": "support",
+        "steps": [
+          1,
+          0,
+          2,
+          2,
+          0,
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "relatedIds": [
+      "rhy-nakohi-waa",
+      "ppl-gonja"
+    ],
+    "sources": [
+      {
+        "title": "Dikala",
+        "institution": "Dagomba Dance Drumming, Tufts University (David Locke with Alhaji Abubakari Lunna)",
+        "url": "https://sites.tufts.edu/dagomba/dikala/",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Dikala rhythm notation",
+        "institution": "Tufts Digital Library",
+        "url": "https://dl.tufts.edu/file_assets/tufts:MS122.002.004.00017",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "rhy-kondaliya",
+    "catalogCode": "GH-RHY-025",
+    "name": "Kondaliya",
+    "meter": "4/4",
+    "stepCount": 16,
+    "bpm": 160,
+    "regionIds": [
+      "reg-northern"
+    ],
+    "peopleIds": [
+      "ppl-dagomba",
+      "ppl-mole-dagbani"
+    ],
+    "occasion": "Fifth section of the Takai dance",
+    "summary": "Kondaliya was the walking music of the women who lead the royal families before it was taken into Takai as the fifth section of the dance. It is in binary time, and David Locke hears in it the groove of fast Damba. The dancers knock their iron rods together once in every eight beats. Four drums play it, a lead and an answer luŋa and a lead and an answer guŋ-gɔŋ, and the lead guŋ-gɔŋ is left out here because its phrase is twice as long as this loop.",
+    "instruments": [
+      "Luŋa (hourglass drum), lead and answer",
+      "Guŋ-gɔŋ (bass drum with snare), lead and answer",
+      "Iron rods struck by the dancers"
+    ],
+    "tracks": [
+      {
+        "instrument": "Lead hourglass drum",
+        "localName": "Lead luŋa",
+        "role": "lead",
+        "steps": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "instrument": "Answer hourglass drum",
+        "localName": "Answer luŋa",
+        "role": "support",
+        "steps": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "instrument": "Answer bass drum",
+        "localName": "Answer guŋ-gɔŋ",
+        "role": "support",
+        "steps": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "relatedIds": [
+      "rhy-takai",
+      "rhy-damba-mangli"
+    ],
+    "sources": [
+      {
+        "title": "Kondaliya (Takai 5)",
+        "institution": "Dagomba Dance Drumming, Tufts University (David Locke with Alhaji Abubakari Lunna)",
+        "url": "https://sites.tufts.edu/dagomba/the-repertory/kondaliya-takai-5/",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Kondaliya rhythm notation",
+        "institution": "Tufts Digital Library",
+        "url": "https://dl.tufts.edu/file_assets/tufts:MS122.002.001.00104",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "rhy-naani-goo",
+    "catalogCode": "GH-RHY-026",
+    "name": "Naani Goo",
+    "meter": "4/4",
+    "stepCount": 16,
+    "bpm": 148,
+    "regionIds": [
+      "reg-northern"
+    ],
+    "peopleIds": [
+      "ppl-dagomba",
+      "ppl-mole-dagbani"
+    ],
+    "occasion": "Praise drumming for the line of Naa Andani",
+    "summary": "Naani Goo is the praise name of Naa Andani. When the Chemba would not pay their tax and called in the Zambarima to fight the Dagomba, Naa Abudu asked his brother Andani for help, but the rest of the family refused to join him and said Abudu wanted him killed. The drum language comes from that refusal and warns that other people cannot be trusted. The verse is very spare, with the answer luŋa and the guŋ-gɔŋ striking once together and the lead luŋa filling the next three beats. A sixteen-bar chorus that breaks into the verse is not given here.",
+    "instruments": [
+      "Luŋa (hourglass drum), lead and answer",
+      "Guŋ-gɔŋ (bass drum with snare)"
+    ],
+    "tracks": [
+      {
+        "instrument": "Lead hourglass drum",
+        "localName": "Lead luŋa",
+        "role": "lead",
+        "steps": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "instrument": "Answer hourglass drum",
+        "localName": "Answer luŋa",
+        "role": "support",
+        "steps": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "instrument": "Bass drum",
+        "localName": "Guŋ-gɔŋ",
+        "role": "support",
+        "steps": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "relatedIds": [
+      "rhy-nantoo-nimdi",
+      "rhy-zambalantong"
+    ],
+    "sources": [
+      {
+        "title": "Naani Goo",
+        "institution": "Dagomba Dance Drumming, Tufts University (David Locke with Alhaji Abubakari Lunna)",
+        "url": "https://sites.tufts.edu/dagomba/naani-goo/",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Naani Goo rhythm notation",
+        "institution": "Tufts Digital Library",
+        "url": "https://dl.tufts.edu/file_assets/tufts:MS122.002.010.00017",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "rhy-nantoo-nimdi",
+    "catalogCode": "GH-RHY-027",
+    "name": "Nantoo Nimdi",
+    "meter": "4/4",
+    "stepCount": 16,
+    "bpm": 96,
+    "regionIds": [
+      "reg-northern"
+    ],
+    "peopleIds": [
+      "ppl-dagomba",
+      "ppl-mole-dagbani"
+    ],
+    "occasion": "Praise drumming for the line of Naa Yakubu",
+    "summary": "Nantoo Nimdi means poisoned meat and is the praise name of Naa Yakubu, who became Yaa-naa through the efforts of his powerful nephew Idantoma. With such an ally he was as dangerous to threaten as poisoned meat is to eat. The lead luŋa says the name, grouping its first eight pulses as three, three and two, and the answer luŋa and guŋ-gɔŋ reply together for two beats and then rest for two. Every second time round the lead leaves out its first stroke. Drummers often open a programme of praise names with this piece.",
+    "instruments": [
+      "Luŋa (hourglass drum), lead and answer",
+      "Guŋ-gɔŋ (bass drum with snare)"
+    ],
+    "tracks": [
+      {
+        "instrument": "Lead hourglass drum",
+        "localName": "Lead luŋa",
+        "role": "lead",
+        "steps": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "instrument": "Answer hourglass drum",
+        "localName": "Answer luŋa",
+        "role": "support",
+        "steps": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "instrument": "Bass drum",
+        "localName": "Guŋ-gɔŋ",
+        "role": "support",
+        "steps": [
+          2,
+          0,
+          2,
+          0,
+          2,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "relatedIds": [
+      "rhy-naani-goo",
+      "rhy-zambalantong"
+    ],
+    "sources": [
+      {
+        "title": "Nantoo Nimdi",
+        "institution": "Dagomba Dance Drumming, Tufts University (David Locke with Alhaji Abubakari Lunna)",
+        "url": "https://sites.tufts.edu/dagomba/nantoo-nimdi/",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Nantoo Nimdi rhythm notation",
+        "institution": "Tufts Digital Library",
+        "url": "https://dl.tufts.edu/file_assets/tufts:MS122.002.008.00017",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "rhy-maze",
+    "catalogCode": "GH-RHY-028",
+    "name": "Maʒe",
+    "meter": "4/4",
+    "stepCount": 16,
+    "bpm": 160,
+    "regionIds": [
+      "reg-northern"
+    ],
+    "peopleIds": [
+      "ppl-dagomba",
+      "ppl-mole-dagbani"
+    ],
+    "occasion": "A section of the Baamaaya dance",
+    "summary": "Maʒe is one of the pieces that make up Baamaaya, the playful Dagomba dance that began as rejoicing when rain ended a drought and is danced in comic costume. Baamaaya has no answer luŋa, so the lead luŋa plays against the guŋ-gɔŋ alone, with rattles that the notation does not show. Here the luŋa stays on the offbeats while the guŋ-gɔŋ says ka KAki, and one of the luŋa phrases jokes that the speaker is older than the goat although the goat had sex first.",
+    "instruments": [
+      "Luŋa (hourglass drum)",
+      "Guŋ-gɔŋ (bass drum with snare)",
+      "Sayelum (rattle)"
+    ],
+    "tracks": [
+      {
+        "instrument": "Hourglass drum",
+        "localName": "Luŋa",
+        "role": "lead",
+        "steps": [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          2,
+          0,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "instrument": "Bass drum",
+        "localName": "Guŋ-gɔŋ",
+        "role": "support",
+        "steps": [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          2,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "relatedIds": [
+      "rhy-bamaya",
+      "rhy-naa-daa"
+    ],
+    "sources": [
+      {
+        "title": "Maʒe (Baamaaya 3)",
+        "institution": "Dagomba Dance Drumming, Tufts University (David Locke with Alhaji Abubakari Lunna)",
+        "url": "https://sites.tufts.edu/dagomba/the-repertory/maze-baamaaya-3/",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Maʒe rhythm notation",
+        "institution": "Tufts Digital Library",
+        "url": "https://dl.tufts.edu/file_assets/tufts:MS122.002.021.00037",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "rhy-naa-daa",
+    "catalogCode": "GH-RHY-029",
+    "name": "Naa Daa",
+    "meter": "4/4",
+    "stepCount": 16,
+    "bpm": 120,
+    "regionIds": [
+      "reg-northern"
+    ],
+    "peopleIds": [
+      "ppl-dagomba",
+      "ppl-mole-dagbani"
+    ],
+    "occasion": "Processional that brings the Baamaaya dancers on",
+    "summary": "Naa Daa, also called Baamaaya So Chɛndi, is the walking piece of Baamaaya. It is played at a medium pace while the dancers move in a line onto the dance ground. The luŋa calls Hɔɣi hɔɣi ti yina ba, which means hey hey, we are coming out, in a rhythm close to a highlife bell pattern, and the guŋ-gɔŋ marks the start of the phrase and answers at the end of it.",
+    "instruments": [
+      "Luŋa (hourglass drum)",
+      "Guŋ-gɔŋ (bass drum with snare)",
+      "Sayelum (rattle)"
+    ],
+    "tracks": [
+      {
+        "instrument": "Hourglass drum",
+        "localName": "Luŋa",
+        "role": "lead",
+        "steps": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "instrument": "Bass drum",
+        "localName": "Guŋ-gɔŋ",
+        "role": "support",
+        "steps": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          2,
+          0,
+          2,
+          0
+        ]
+      }
+    ],
+    "relatedIds": [
+      "rhy-bamaya",
+      "rhy-maze"
+    ],
+    "sources": [
+      {
+        "title": "Naa Daa (Baamaaya 1)",
+        "institution": "Dagomba Dance Drumming, Tufts University (David Locke with Alhaji Abubakari Lunna)",
+        "url": "https://sites.tufts.edu/dagomba/the-repertory/naa-daa-baamaaya-1/",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Naa Daa rhythm notation",
+        "institution": "Tufts Digital Library",
+        "url": "https://dl.tufts.edu/file_assets/tufts:MS122.002.021.00050",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "rhy-nakohi-waa",
+    "catalogCode": "GH-RHY-030",
+    "name": "Nakɔhi-waa",
+    "meter": "12/8",
+    "stepCount": 12,
+    "bpm": 96,
+    "regionIds": [
+      "reg-northern"
+    ],
+    "peopleIds": [
+      "ppl-dagomba",
+      "ppl-mole-dagbani"
+    ],
+    "occasion": "Dance of the butchers' lineage in Dagbon",
+    "summary": "Nakɔhi-waa is the butchers' dance. Naa Dimani brought the butchers into Dagomba society, and like the drummers they pass their trade down the father's line. The piece has four parts, a lead and an answer luŋa and a lead and an answer guŋ-gɔŋ. Both luŋa parts divide the beat in a way this grid cannot hold, so only the two guŋ-gɔŋ parts are given here.",
+    "instruments": [
+      "Luŋa (hourglass drum), lead and answer",
+      "Guŋ-gɔŋ (bass drum with snare), lead and answer"
+    ],
+    "tracks": [
+      {
+        "instrument": "Lead bass drum",
+        "localName": "Lead guŋ-gɔŋ",
+        "role": "lead",
+        "steps": [
+          2,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          2,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "instrument": "Answer bass drum",
+        "localName": "Answer guŋ-gɔŋ",
+        "role": "support",
+        "steps": [
+          2,
+          0,
+          0,
+          0,
+          2,
+          0,
+          2,
+          0,
+          0,
+          0,
+          2,
+          0
+        ]
+      }
+    ],
+    "relatedIds": [
+      "rhy-dikala"
+    ],
+    "sources": [
+      {
+        "title": "Nakɔhi-waa",
+        "institution": "Dagomba Dance Drumming, Tufts University (David Locke with Alhaji Abubakari Lunna)",
+        "url": "https://sites.tufts.edu/dagomba/nakohi-waa/",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Nakɔhi-waa rhythm notation",
+        "institution": "Tufts Digital Library",
+        "url": "https://dl.tufts.edu/file_assets/tufts:MS122.002.003.00019",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "rhy-kuakuanisuo",
+    "catalogCode": "GH-RHY-031",
+    "name": "Kuakuanisuo",
+    "meter": "12/8",
+    "stepCount": 12,
+    "bpm": 120,
+    "regionIds": [
+      "reg-ashanti"
+    ],
+    "peopleIds": [
+      "ppl-asante",
+      "ppl-akan"
+    ],
+    "occasion": "Funerals, and chiefs walking and dancing in the palace grounds",
+    "summary": "Kuakuanisuo is a piece from the Asante Kete repertoire, also known as Nisuo Bɛ Ku Me, tears will kill me. Kwasi Ampene explains the title as the crying of birds, joining the sound kuakua to nisuo, tears. It is played at funerals and for chiefs as they walk and dance, and when Ben Paulding recorded seven Kete groups between 2013 and 2016 it was the one piece that all of them chose. The parts here are the ones Attah Poku taught him. The dawuro has seven strokes, some louder than others, and the ntorowa sounds only on the middle pulse of the second, third and fourth beats. The source gives no tempo, so the player here starts at 120 beats a minute and you can change it.",
+    "instruments": [
+      "Dawuro (iron bell)",
+      "Ntorowa (gourd rattle)",
+      "Donno (hourglass drum)",
+      "Petia (stick drum)",
+      "Aburukuwa (small stick drum)",
+      "Apentema (hand drum)",
+      "Kwadum (master drum)"
+    ],
+    "tracks": [
+      {
+        "instrument": "Iron bell",
+        "localName": "Dawuro",
+        "role": "bell",
+        "steps": [
+          2,
+          0,
+          1,
+          0,
+          2,
+          0,
+          1,
+          2,
+          0,
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "instrument": "Gourd rattle",
+        "localName": "Ntorowa",
+        "role": "shaker",
+        "steps": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "instrument": "Hourglass drum",
+        "localName": "Donno",
+        "role": "support",
+        "steps": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "instrument": "Stick drum",
+        "localName": "Petia",
+        "role": "support",
+        "steps": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "instrument": "Small stick drum",
+        "localName": "Aburukuwa",
+        "role": "support",
+        "steps": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "instrument": "Hand drum",
+        "localName": "Apentema",
+        "role": "support",
+        "steps": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          2,
+          2,
+          0,
+          2,
+          2
+        ]
+      },
+      {
+        "instrument": "Master drum",
+        "localName": "Kwadum",
+        "role": "lead",
+        "steps": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ],
+    "relatedIds": [
+      "rhy-kete",
+      "rhy-fontomfrom",
+      "plc-manhyia"
+    ],
+    "sources": [
+      {
+        "title": "Asante Kete drumming: a musical analysis of meter, feel, and phrasing (figure 85, page 95)",
+        "institution": "Ben Paulding, MA thesis, Tufts University (Tufts Digital Library)",
+        "url": "https://dl.tufts.edu/concern/pdfs/bg257s137",
+        "year": "2017",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "rhy-abofoo",
+    "catalogCode": "GH-RHY-032",
+    "name": "Abɔfoɔ",
+    "meter": "12/8",
+    "stepCount": 12,
+    "bpm": 168,
+    "regionIds": [
+      "reg-ashanti"
+    ],
+    "peopleIds": [
+      "ppl-asante",
+      "ppl-akan"
+    ],
+    "occasion": "Asante court drumming by the Kete ensemble",
+    "summary": "Abɔfoɔ is a piece of the Asante Kete ensemble that goes back to hunters' music, and it is the only one named in all six scholarly lists of the Kete repertoire that Ben Paulding compared. James Koetting wrote it down in box notation in 1970 from the playing of Kwasi Badu, spelling it Abofoo. The bell and rattle play the same four strokes and the hourglass drum alternates a low note with a high one. The hand drum answers each pair of open strokes on the master drum with a muted stroke and two open ones. Koetting counted 504 of the smallest pulses a minute.",
+    "instruments": [
+      "Dawuro (iron bell)",
+      "Torowa (gourd rattle)",
+      "Donno (hourglass drum)",
+      "Mmurukuwa (small stick drum)",
+      "Apentemma (hand drum)",
+      "Kete (master drum)"
+    ],
+    "tracks": [
+      {
+        "instrument": "Iron bell",
+        "localName": "Dawuro",
+        "role": "bell",
+        "steps": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "instrument": "Gourd rattle",
+        "localName": "Torowa",
+        "role": "shaker",
+        "steps": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "instrument": "Hourglass drum",
+        "localName": "Donno",
+        "role": "support",
+        "steps": [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "instrument": "Small stick drum",
+        "localName": "Mmurukuwa",
+        "role": "support",
+        "steps": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "instrument": "Hand drum",
+        "localName": "Apentemma",
+        "role": "support",
+        "steps": [
+          0,
+          0,
+          1,
+          0,
+          2,
+          2,
+          0,
+          0,
+          1,
+          0,
+          2,
+          2
+        ]
+      },
+      {
+        "instrument": "Master drum",
+        "localName": "Kete",
+        "role": "lead",
+        "steps": [
+          2,
+          2,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ],
+    "relatedIds": [
+      "rhy-kete",
+      "rhy-kuakuanisuo",
+      "plc-manhyia"
+    ],
+    "sources": [
+      {
+        "title": "Analysis and notation of West African drum ensemble music (pages 136 to 140)",
+        "institution": "James Koetting, Selected Reports in Ethnomusicology vol. 1 no. 3 (copy hosted by the University of Victoria)",
+        "url": "https://web.uvic.ca/~aschloss/course_mat/MU320/Global%20Rhtyhm%20and%20Human%20Consciousness/ARTICLES%20AND%20REFS%20FOR%20320/koetting_tubs_notation.pdf",
+        "year": "1970",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Asante Kete drumming: a musical analysis of meter, feel, and phrasing",
+        "institution": "Ben Paulding, MA thesis, Tufts University (Tufts Digital Library)",
+        "url": "https://dl.tufts.edu/concern/pdfs/bg257s137",
+        "year": "2017",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "rhy-adampa",
+    "catalogCode": "GH-RHY-033",
+    "name": "Adampa",
+    "meter": "12/8",
+    "stepCount": 12,
+    "bpm": 120,
+    "regionIds": [
+      "reg-ashanti"
+    ],
+    "peopleIds": [
+      "ppl-asante",
+      "ppl-akan"
+    ],
+    "occasion": "Asante court drumming by the Kete ensemble",
+    "summary": "Adampa is one of the Kete pieces that Kwasi Badu showed James Koetting, who wrote them down in box notation in 1970. The bell, rattle, hourglass drum and small stick drum play what they play in Abɔfoɔ, and the piece is told apart by its hand drum and master drum. The hand drum plays an open stroke, a muted one and another open one in each half of the cycle, so that the last stroke of one half runs straight into the first of the next. One of the master drum's strokes is a flam, which sounds here as a single stroke. The source gives no tempo, so the player here starts at 120 beats a minute and you can change it.",
+    "instruments": [
+      "Dawuro (iron bell)",
+      "Torowa (gourd rattle)",
+      "Donno (hourglass drum)",
+      "Mmurukuwa (small stick drum)",
+      "Apentemma (hand drum)",
+      "Kete (master drum)"
+    ],
+    "tracks": [
+      {
+        "instrument": "Iron bell",
+        "localName": "Dawuro",
+        "role": "bell",
+        "steps": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "instrument": "Gourd rattle",
+        "localName": "Torowa",
+        "role": "shaker",
+        "steps": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "instrument": "Hourglass drum",
+        "localName": "Donno",
+        "role": "support",
+        "steps": [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "instrument": "Small stick drum",
+        "localName": "Mmurukuwa",
+        "role": "support",
+        "steps": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "instrument": "Hand drum",
+        "localName": "Apentemma",
+        "role": "support",
+        "steps": [
+          2,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0,
+          1,
+          0,
+          0,
+          2
+        ]
+      },
+      {
+        "instrument": "Master drum",
+        "localName": "Kete",
+        "role": "lead",
+        "steps": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ]
+      }
+    ],
+    "relatedIds": [
+      "rhy-kete",
+      "rhy-abofoo",
+      "rhy-mpre"
+    ],
+    "sources": [
+      {
+        "title": "Analysis and notation of West African drum ensemble music (pages 137 and 138)",
+        "institution": "James Koetting, Selected Reports in Ethnomusicology vol. 1 no. 3 (copy hosted by the University of Victoria)",
+        "url": "https://web.uvic.ca/~aschloss/course_mat/MU320/Global%20Rhtyhm%20and%20Human%20Consciousness/ARTICLES%20AND%20REFS%20FOR%20320/koetting_tubs_notation.pdf",
+        "year": "1970",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "rhy-mpre",
+    "catalogCode": "GH-RHY-034",
+    "name": "Mpre",
+    "meter": "12/8",
+    "stepCount": 12,
+    "bpm": 120,
+    "regionIds": [
+      "reg-ashanti"
+    ],
+    "peopleIds": [
+      "ppl-asante",
+      "ppl-akan"
+    ],
+    "occasion": "Asante court drumming by the Kete ensemble",
+    "summary": "Mpre is the third of the Kete pieces that James Koetting notated from Kwasi Badu's playing in 1970. It shares its bell, rattle, hourglass drum and small stick drum with Abɔfoɔ and Adampa. The hand drum fills two pulses of every three, muted in the first half of the cycle and open in the second, while the master drum repeats a short figure that starts on the third pulse. Two of the master drum's strokes are flams, which sound here as single strokes. The source gives no tempo, so the player here starts at 120 beats a minute and you can change it.",
+    "instruments": [
+      "Dawuro (iron bell)",
+      "Torowa (gourd rattle)",
+      "Donno (hourglass drum)",
+      "Mmurukuwa (small stick drum)",
+      "Apentemma (hand drum)",
+      "Kete (master drum)"
+    ],
+    "tracks": [
+      {
+        "instrument": "Iron bell",
+        "localName": "Dawuro",
+        "role": "bell",
+        "steps": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "instrument": "Gourd rattle",
+        "localName": "Torowa",
+        "role": "shaker",
+        "steps": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "instrument": "Hourglass drum",
+        "localName": "Donno",
+        "role": "support",
+        "steps": [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "instrument": "Small stick drum",
+        "localName": "Mmurukuwa",
+        "role": "support",
+        "steps": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "instrument": "Hand drum",
+        "localName": "Apentemma",
+        "role": "support",
+        "steps": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          2,
+          2,
+          0,
+          2,
+          2,
+          0
+        ]
+      },
+      {
+        "instrument": "Master drum",
+        "localName": "Kete",
+        "role": "lead",
+        "steps": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "relatedIds": [
+      "rhy-kete",
+      "rhy-abofoo",
+      "rhy-adampa"
+    ],
+    "sources": [
+      {
+        "title": "Analysis and notation of West African drum ensemble music (pages 137 and 138)",
+        "institution": "James Koetting, Selected Reports in Ethnomusicology vol. 1 no. 3 (copy hosted by the University of Victoria)",
+        "url": "https://web.uvic.ca/~aschloss/course_mat/MU320/Global%20Rhtyhm%20and%20Human%20Consciousness/ARTICLES%20AND%20REFS%20FOR%20320/koetting_tubs_notation.pdf",
+        "year": "1970",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "rhy-afa",
+    "catalogCode": "GH-RHY-035",
+    "name": "Afa",
+    "meter": "12/8",
+    "stepCount": 12,
+    "bpm": 130,
+    "regionIds": [
+      "reg-volta"
+    ],
+    "peopleIds": [
+      "ppl-ewe",
+      "ppl-anlo"
+    ],
+    "occasion": "Celebrations, festivals, initiations and gatherings of Afa worshippers",
+    "summary": "Afa is the dance-drumming of the southern Ewe that goes with the Afa religion and its system of divination. Drums are not usually played while a diviner works, but they are at the centre of the celebrations, initiations and gatherings around it, where several hundred people may dance, clap and sing together. James Burns transcribed these parts from a recording by the Dzigbordi group of Dzodze. The bell plays the seven-stroke pattern found across West Africa, the rattle doubles it and adds an upward stroke in all but the first of its gaps, and the high drum plays the two pulses after each beat. Two kidi drums tuned apart trade open and pressed strokes.",
+    "instruments": [
+      "Gankogui (double bell)",
+      "Axatse (gourd rattle)",
+      "Kagan (high drum)",
+      "Kidi (two support drums, high and low)"
+    ],
+    "tracks": [
+      {
+        "instrument": "Double bell",
+        "localName": "Gankogui",
+        "role": "bell",
+        "steps": [
+          2,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "instrument": "Gourd rattle",
+        "localName": "Axatse",
+        "role": "shaker",
+        "steps": [
+          2,
+          0,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "instrument": "High drum",
+        "localName": "Kagan",
+        "role": "support",
+        "steps": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "instrument": "Higher support drum",
+        "localName": "Kidi",
+        "role": "support",
+        "steps": [
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "instrument": "Lower support drum",
+        "localName": "Kidi",
+        "role": "support",
+        "steps": [
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "relatedIds": [
+      "rhy-agbadza",
+      "rhy-atsiagbekor"
+    ],
+    "sources": [
+      {
+        "title": "Rhythmic archetypes in instrumental music from Africa and the diaspora (figures 3 and 38)",
+        "institution": "James Burns, Music Theory Online 16.4, Society for Music Theory",
+        "url": "https://www.mtosmt.org/issues/mto.10.16.4/mto.10.16.4.burns.html",
+        "year": "2010",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Rhythmic archetypes in instrumental music from Africa and the diaspora: examples",
+        "institution": "James Burns, Music Theory Online 16.4, Society for Music Theory",
+        "url": "https://www.mtosmt.org/issues/mto.10.16.4/burns_examples.pdf",
+        "year": "2010",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Afa divination storytelling and music",
+        "institution": "Paul Swanson, School for International Training, College Semester Abroad Ghana",
+        "url": "https://www.teacherpaul.org/wp-content/uploads/2014/09/Afa-Divination-Storytelling-and-Music.pdf",
+        "year": "2000",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "rhy-takada",
+    "catalogCode": "GH-RHY-036",
+    "name": "Takada",
+    "meter": "12/8",
+    "stepCount": 12,
+    "bpm": 120,
+    "regionIds": [
+      "reg-volta"
+    ],
+    "peopleIds": [
+      "ppl-anlo",
+      "ppl-ewe"
+    ],
+    "occasion": "Dance club performances in Anyako and other Anlo towns",
+    "summary": "Takada is an Anlo-Ewe dance-drumming from Anyako, the island town across the lagoon from Keta where clubs of men and women of the same age group keep such dances going. Its own song says that a woman must lead it, that a woman called Cecilia founded it and died young, and that people should beware of Takada's anger. C. K. Ladzekpo taught it at Berkeley with the usual Anlo bell and high drum, which are the two parts given here. The rattle, kidi and sogo parts divide the beat more finely than this grid allows. The source gives no tempo, so the player here starts at 120 beats a minute and you can change it.",
+    "instruments": [
+      "Gankogui (double bell)",
+      "Axatse (gourd rattle)",
+      "Kagan (high drum)",
+      "Kidi (support drum)",
+      "Sogo (support drum)"
+    ],
+    "tracks": [
+      {
+        "instrument": "Double bell",
+        "localName": "Gankogui",
+        "role": "bell",
+        "steps": [
+          2,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "instrument": "High drum",
+        "localName": "Kagan",
+        "role": "support",
+        "steps": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "relatedIds": [
+      "rhy-agbadza",
+      "rhy-atsiagbekor"
+    ],
+    "sources": [
+      {
+        "title": "Takada song book",
+        "institution": "C. K. Ladzekpo, African Music Ensemble, University of California, Berkeley",
+        "url": "https://www.richardhodges.com/ladzekpo/Takada%20Song%20Book.pdf",
+        "year": "1996",
+        "license": "© CK Ladzekpo 1996 All Rights Reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Takada (box notation of the Berkeley class parts)",
+        "institution": "Ka-Ping Yee",
+        "url": "http://zesty.ca/drumming/takada.pdf",
+        "year": "2006",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Takada drumming (abstract)",
+        "institution": "S. Kobla Ladzekpo and Hewitt Pantaleoni, African Music: Journal of the International Library of African Music vol. 4 no. 4",
+        "url": "https://journal.ru.ac.za/index.php/africanmusic/article/view/1679",
+        "year": "1970",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "rhy-kinka",
+    "catalogCode": "GH-RHY-037",
+    "name": "Kinka",
+    "meter": "4/4",
+    "stepCount": 16,
+    "bpm": 120,
+    "regionIds": [
+      "reg-volta"
+    ],
+    "peopleIds": [
+      "ppl-anlo",
+      "ppl-ewe"
+    ],
+    "occasion": "Social dancing and entertainment in Anlo communities",
+    "summary": "Kinka is an Anlo-Ewe social dance-drumming that C. K. Ladzekpo dates to 1950. Its songs are short repeated phrases that speak in metaphor about the freer life young people wanted, which amused the young and angered their elders. He published one of its drum conversations, Vui ma ge de me, in which the lead drum states the phrase and the sogo and kidi answer it. The bell divides each half bar into three, three and two, and the answer given here begins and ends with a pair of quick higher notes. The source gives no tempo, so the player here starts at 120 beats a minute and you can change it.",
+    "instruments": [
+      "Gankogui (double bell)",
+      "Sogo and kidi (support drums)",
+      "Atsimevu (lead drum)"
+    ],
+    "tracks": [
+      {
+        "instrument": "Double bell",
+        "localName": "Gankogui",
+        "role": "bell",
+        "steps": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "instrument": "Support drums",
+        "localName": "Sogo and kidi",
+        "role": "support",
+        "steps": [
+          2,
+          2,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          2,
+          2
+        ]
+      }
+    ],
+    "relatedIds": [
+      "rhy-gahu",
+      "rhy-agbadza"
+    ],
+    "sources": [
+      {
+        "title": "Kinka, an Anlo-Ewe secular dance-drumming",
+        "institution": "C. K. Ladzekpo, African Percussion Ensemble Music Series",
+        "url": "https://www.richardhodges.com/ladzekpo/Kinka.html",
+        "year": "1995",
+        "license": "© Copyright 1995 C. K. Ladzekpo All Rights Reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Kinka drum music: Vui ma ge de me (score)",
+        "institution": "C. K. Ladzekpo, African Percussion Ensemble Music Series",
+        "url": "https://www.richardhodges.com/ladzekpo/KinkaVui.html",
+        "year": "1995",
+        "license": "© Copyright 1995 C. K. Ladzekpo All Rights Reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "rhy-tokoe",
+    "catalogCode": "GH-RHY-038",
+    "name": "Tokoe",
+    "meter": "4/4",
+    "stepCount": 16,
+    "bpm": 110,
+    "regionIds": [
+      "reg-eastern",
+      "reg-greater-accra"
+    ],
+    "peopleIds": [
+      "ppl-ga-adangbe"
+    ],
+    "occasion": "Opening of the dipo puberty rites, when the candidates are presented",
+    "summary": "Tokoe is the dance-drumming that opens dipo, the puberty rites in which respected older women teach girls what adult life will ask of them. It is played at the start of the ceremonies to present the chosen candidates to the community. C. K. Ladzekpo's song book for the dance writes out only the bell, which is the one part given here. It plays seven strokes to the bar, three unevenly spaced and then four even ones. The source gives no tempo, so the player here starts at 110 beats a minute and you can change it.",
+    "instruments": [
+      "Bell"
+    ],
+    "tracks": [
+      {
+        "instrument": "Bell",
+        "localName": "Bell",
+        "role": "bell",
+        "steps": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      }
+    ],
+    "relatedIds": [
+      "fest-dipo",
+      "rhy-kpatsa"
+    ],
+    "sources": [
+      {
+        "title": "Tokoe song book",
+        "institution": "C. K. Ladzekpo, African Music Ensemble, University of California, Berkeley",
+        "url": "https://www.richardhodges.com/ladzekpo/Tokoe%20Song%20Book.pdf",
+        "year": "2005",
+        "license": "© CK Ladzekpo 2005 All Rights Reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
   }
 ]
