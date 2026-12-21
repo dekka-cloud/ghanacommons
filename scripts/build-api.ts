@@ -141,6 +141,7 @@ ${PAGES.map(([key, title, api, about]) => `- [${title}](${SITE_URL}/${key}/): ${
 - [Questions and answers](${SITE_URL}/faq/): what the library is, who made it, where its records come from and how to cite, correct or add to them.
 - [Terms of use](${SITE_URL}/terms/): the licences for text, data, pictures and code, and how to ask for a correction.
 - [Privacy](${SITE_URL}/privacy/): what the site keeps in the browser and what its server records.
+- Corrections and additions: write to ghanacommons@dekka.cloud.
 
 ## How records link
 

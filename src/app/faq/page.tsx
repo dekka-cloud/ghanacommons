@@ -40,22 +40,13 @@ const ITEMS: Item[] = [
   },
   {
     q: "What if a record is wrong?",
-    a: ["Spellings, dates and meanings differ from one town or family to the next, and a record gives the version its sources give. If you know better, open an issue on GitHub that says what should change and where you learned it, and we will correct the record."],
-    link: { href: `${SITE.repo}/issues/new`, label: "Report an error on GitHub" },
+    a: [`Spellings, dates and meanings differ from one town or family to the next, and a record gives the version its sources give. If you know better, write to ${SITE.email} and tell us which record it is, what should change and where you learned it. We will correct it.`],
+    link: { href: `mailto:${SITE.email}?subject=${encodeURIComponent("A correction for Ghana Commons")}`, label: `Write to ${SITE.email}` },
   },
   {
     q: "Can I add something that is missing?",
-    a: ["Yes. The records are JSON files in a public repository, and its CONTRIBUTING file explains the rules for sources, spelling and licences. If you would rather not edit files, open an issue that describes the record and names its source."],
-    link: { href: `${SITE.repo}/blob/main/CONTRIBUTING.md`, label: "Read how to add a record" },
-  },
-  {
-    q: "How do I get the data?",
-    a: [`Every collection is a JSON file under ${SITE.url.replace("https://", "")}/api/v1, and all.json holds the whole library in one file. There is no key and no rate limit, and the files can be fetched from a page on any other site.`],
-    link: { href: "/open-data", label: "See the open data page" },
-  },
-  {
-    q: "Can search engines and AI assistants use it?",
-    a: ["Yes. The robots.txt file lets search engines and AI crawlers read every page, llms.txt describes the library for language models, and each record page carries structured data. An assistant that quotes a record should credit Ghana Commons, as the licence asks of anyone."],
+    a: [`Yes. Send what you have to ${SITE.email}, whether it is a festival, a proverb, a name, a place or a book, and say where it comes from, which can be a book, a museum, a website or what your own family has always said. We will write it up and add it.`],
+    link: { href: `mailto:${SITE.email}?subject=${encodeURIComponent("Something to add to Ghana Commons")}`, label: `Write to ${SITE.email}` },
   },
   {
     q: "Can I read the books here?",
@@ -74,6 +65,15 @@ const ITEMS: Item[] = [
   {
     q: "How do I cite a record?",
     a: ["Give the title of the record, the name Ghana Commons, the address of the record's page and the date you read it. The sources listed on the record are the better citation for the facts themselves."],
+  },
+  {
+    q: "How do I get the data?",
+    a: [`Every collection is a JSON file under ${SITE.url.replace("https://", "")}/api/v1, and all.json holds the whole library in one file. There is no key and no rate limit, and the files can be fetched from a page on any other site.`],
+    link: { href: "/open-data", label: "See the open data page" },
+  },
+  {
+    q: "Can search engines and AI assistants use it?",
+    a: ["Yes. The robots.txt file lets search engines and AI crawlers read every page, llms.txt describes the library for language models, and each record page carries structured data. An assistant that quotes a record should credit Ghana Commons, as the licence asks of anyone."],
   },
 ];
 

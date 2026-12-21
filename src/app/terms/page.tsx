@@ -57,9 +57,9 @@ export default function Terms() {
 
         <h2>Corrections and removal</h2>
         <p>
-          If a record is wrong, if it shows something that should not be public, or if you hold the rights in a picture and it is used here against its terms, please{" "}
-          <a className="link" href={`${SITE.repo}/issues/new`} rel="noreferrer">
-            open an issue on GitHub
+          If a record is wrong, if it shows something that should not be public, or if you hold the rights in a picture and it is used here against its terms, write to{" "}
+          <a className="link" href={`mailto:${SITE.email}`}>
+            {SITE.email}
           </a>
           . We will correct the record or take the material down.
         </p>

@@ -90,16 +90,6 @@ An open library of Ghanaian culture, free to read and to reuse.
                     </a>
                   </li>
                   <li>
-                    <a href={`${SITE.repo}/blob/main/CONTRIBUTING.md`} rel="noreferrer">
-                      <span className="ext">Add a record</span>
-                    </a>
-                  </li>
-                  <li>
-                    <a href={`${SITE.repo}/issues/new`} rel="noreferrer">
-                      <span className="ext">Report an error</span>
-                    </a>
-                  </li>
-                  <li>
                     <Link href="/faq">Questions and answers</Link>
                   </li>
                   <li>

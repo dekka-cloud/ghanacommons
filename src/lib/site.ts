@@ -202,5 +202,6 @@ export const SITE = {
   name: "Ghana Commons",
   url: "https://ghanacommons.org",
   repo: "https://github.com/dekka-cloud/ghanacommons",
+  email: "ghanacommons@dekka.cloud",
   description: "An open library of Ghanaian culture, with records from all sixteen regions that are free to read and to reuse.",
 };

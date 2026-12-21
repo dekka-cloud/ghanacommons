@@ -28,19 +28,22 @@ export default function Privacy() {
 
         <h2>What other sites receive</h2>
         <p>The fonts, pictures and data all come from our own server. There is one exception. When a page of a book in the reader has a plate or a figure, that picture is loaded from the Internet Archive, which then receives your request as any site you visit would.</p>
-        <p>Records link to museums, archives and other sites. Once you follow a link, that site&apos;s own privacy policy applies. If you report an error, you do it on GitHub and GitHub&apos;s terms apply to what you post there.</p>
+        <p>Records link to museums, archives and other sites. Once you follow a link, that site&apos;s own privacy policy applies.</p>
 
         <h2>People named in the library</h2>
         <p>The records are about peoples, places, festivals, objects and books. They name authors, photographers and other people where a source has to be credited, and they hold no private information about anyone. If you are named here and something about you is wrong, or you want a credit changed or removed, tell us and we will fix it.</p>
 
-        <h2>Your rights</h2>
+        <h2>Writing to us</h2>
         <p>
-          Ghana&apos;s Data Protection Act, 2012 (Act 843) and laws like it elsewhere let you ask what personal data an organisation holds about you and have it corrected or deleted. To ask, or to raise anything else on this page,{" "}
-          <a className="link" href={`${SITE.repo}/issues/new`} rel="noreferrer">
-            open an issue on GitHub
+          If you write to{" "}
+          <a className="link" href={`mailto:${SITE.email}`}>
+            {SITE.email}
           </a>
-          . Please leave private details out of the issue itself, and we will arrange another way to talk.
+          , we keep your message and your address so that we can reply and act on what you sent. We do not add you to a mailing list, and we credit you by name on a record only if you ask us to.
         </p>
+
+        <h2>Your rights</h2>
+        <p>Ghana&apos;s Data Protection Act, 2012 (Act 843) and laws like it elsewhere let you ask what personal data an organisation holds about you and have it corrected or deleted. To ask, or to raise anything else on this page, write to the same address.</p>
 
         <h2>Changes</h2>
         <p>If the site starts to record anything more, this page will say so before it does. The history of the page is kept in the public repository.</p>
