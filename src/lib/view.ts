@@ -108,6 +108,18 @@ export const monthClauses = MONTHS.map((month, m) => {
   return { lead: `${month} has no festival in the library, but ${MONTHS[next]} is `, name: then.name, tail: ` season for ${keepersOf(then)} of ${shortTown(then.town)}`, href: hrefFor(then.id) };
 });
 
+/** One clause for every festival of every month. The home page steps through a month's festivals a day at a time. */
+export const festivalClauses = MONTHS.map((month, m) => {
+  const list = monthFestivals[m].map((f) => ({ lead: `${month} is `, name: f.name.replace(/\s*\(.*\)$/, ""), tail: ` season for ${keepersOf(f)} of ${shortTown(f.town)}`, href: hrefFor(f.id) }));
+  return list.length ? list : [monthClauses[m]];
+});
+
+/** Which festival and which rhythm the home page names on a given date. Everyone who opens the site on the same date gets the same two. */
+export function picksFor(year: number, month: number, date: number) {
+  const dayNumber = Math.floor(Date.UTC(year, month, date) / 864e5);
+  return { fest: (date - 1) % festivalClauses[month].length, bell: dayNumber % orderedRhythms.length };
+}
+
 const BROAD_BRANCH: Record<string, string> = {
   "ppl-akan": "Akan", "ppl-bono-sefwi": "Akan", "ppl-nzema-ahanta": "Akan", "ppl-ga-adangbe": "Ga-Dangme", "ppl-ewe": "Ewe",
   "ppl-gonja-guan": "Guan", "ppl-mole-dagbani": "Mole-Dagbani", "ppl-frafra": "Mole-Dagbani", "ppl-dagaaba-sissala": "Mole-Dagbani",
@@ -265,7 +277,7 @@ export const spines: Array<Spine & { access: string; url: string; urlLabel: stri
     access: w.access,
     url: w.url,
     urlLabel: w.urlLabel,
-    readHref: readableIds.has(w.id) ? `${hrefFor(w.id)}read/` : undefined,
+    readHref: readableIds.has(w.id) ? `${hrefFor(w.id)}/read/` : undefined,
   };
 });
 
@@ -275,7 +287,7 @@ export const heroData = () => {
   const now = new Date();
   const akan = dayNames.map((d) => d.rows.find((r) => r.tradition === "Akan"));
   return {
-    build: { day: now.getDay(), month: now.getMonth(), date: isoDate(now) },
+    build: { day: now.getDay(), month: now.getMonth(), date: isoDate(now), ...picksFor(now.getFullYear(), now.getMonth(), now.getDate()) },
     days: dayNames.map((d, i) => ({ name: d.name, local: akan[i]?.local ?? "", male: firstName(akan[i]?.male), female: firstName(akan[i]?.female) })),
     weeks: Array.from(new Set(naming.filter((n) => n.category === "day").map((n) => n.tradition)))
       .map((tradition) => ({
@@ -292,13 +304,13 @@ export const heroData = () => {
       href: hrefFor(r.id),
       line: `${sentenceList(r.peopleIds.map(peopleName))}, in ${r.meter} time at ${r.bpm} beats a minute.`,
     })),
-    months: monthClauses,
+    months: festivalClauses,
     monthNames: MONTHS,
     monthFestivals: monthFestivals.map((list) => list.map((f) => ({ name: f.name.replace(/\s*\(.*\)$/, ""), href: hrefFor(f.id), where: shortTown(f.town) }))),
     rhythms: orderedRhythms.map((r) => ({
       ...bellOf(r),
       href: hrefFor(r.id),
-      where: regionName(r.regionIds[0]),
+      where: r.regionIds[0] ? regionName(r.regionIds[0]) : "",
       line: `${sentenceList(r.peopleIds.map(peopleName))}, ${r.meter} at ${r.bpm} beats a minute, on the ${bellName(r).split(" / ")[0].toLowerCase()}.`,
     })),
     regions: mapRegions,

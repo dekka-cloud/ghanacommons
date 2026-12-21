@@ -1,5 +1,6 @@
 "use client";
 
+import { Cap } from "./Cap";
 import Link from "next/link";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { stop } from "@/lib/player";
@@ -82,7 +83,7 @@ export function NamesTool({ days, buildDay, buildDate }: { days: Array<{ name: s
             setDate(nextDate);
           }}
         />
-        <p className="t-small t-mute" style={{ maxWidth: "34ch" }}>
+        <p className="t-small t-mute desk" style={{ maxWidth: "34ch" }}>
           Choose a date of birth, or press a letter above the dates if you only know the weekday.
         </p>
       </div>
@@ -90,7 +91,7 @@ export function NamesTool({ days, buildDay, buildDate }: { days: Array<{ name: s
         <p className="t-h3" style={{ marginBottom: 16 }}>
           {date === today ? `Today, ${picked.name} ${d} ${MONTHS[m - 1]}` : date ? `${picked.name} ${d} ${MONTHS[m - 1]} ${y}` : `Any ${picked.name}`}
         </p>
-        <div className="rows">
+        <Cap cap={3} noun="traditions" className="rows">
           {picked.rows.map((row) => (
             <div className="row" key={row.tradition}>
               <span className="c2 label">
@@ -119,7 +120,7 @@ export function NamesTool({ days, buildDay, buildDate }: { days: Array<{ name: s
                 <Named text={row.female} />
               </span>
               {(row.appellation || row.phonetic || row.sources.length > 0) && (
-                <span className="c12 t-small t-mute" style={{ paddingTop: 6 }}>
+                <span className="c12 t-small t-mute desk" style={{ paddingTop: 6 }}>
                   <span className="phon">{row.phonetic}</span>
                   {row.appellation ? ` Praise name ${row.appellation}.` : ""}
                   {row.sources.length > 0 ? (
@@ -140,7 +141,7 @@ export function NamesTool({ days, buildDay, buildDate }: { days: Array<{ name: s
               )}
             </div>
           ))}
-        </div>
+        </Cap>
         <p className="t-small t-mute" style={{ marginTop: 14 }}>
           A boy&rsquo;s names are in black and a girl&rsquo;s are in colour.
         </p>
@@ -207,7 +208,7 @@ export function NameRules({ rules }: { rules: NameRule[] }) {
           ))}
         </div>
       ) : null}
-      <div className="rows swap" key={`${tradition} ${on}`}>
+      <Cap cap={5} noun="rules" className="rows swap" key={`${tradition} ${on}`}>
         {shown.map((n) => (
           <div className="row" key={n.id} id={n.id}>
             <span className="c3 label">{n.trigger}</span>
@@ -225,7 +226,7 @@ export function NameRules({ rules }: { rules: NameRule[] }) {
             </span>
           </div>
         ))}
-      </div>
+      </Cap>
     </>
   );
 }
@@ -294,7 +295,7 @@ export function PeoplesExplorer({ peoples, regions, groups }: { peoples: PeopleV
             </button>
           ))}
         </div>
-        <div className="rows swap" key={group}>
+        <Cap cap={8} noun="peoples" className="rows swap" key={group}>
           {peoples
             .filter((x) => x.group === group)
             .map((x) => (
@@ -303,7 +304,7 @@ export function PeoplesExplorer({ peoples, regions, groups }: { peoples: PeopleV
                 <span className="c7 t-mute">{x.languages}</span>
               </Link>
             ))}
-        </div>
+        </Cap>
       </div>
       <div className="a5 sticky" style={{ display: "grid", gap: 20 }}>
         <div>
@@ -349,7 +350,7 @@ export function FestivalYear({ months, buildMonth }: { months: Array<Array<{ nam
     <div className="split" data-c="festivals">
       <figure className="a5 sticky">
         <YearWheel counts={months.map((m) => m.length)} on={on} now={now} onMonth={setOn} />
-        <figcaption className="t-small t-mute" style={{ marginTop: 18, maxWidth: "30em" }}>
+        <figcaption className="t-small t-mute desk" style={{ marginTop: 18, maxWidth: "30em" }}>
           Each petal is a month, and it reaches further the more festivals are held in it. Choose one to see who is celebrating.
         </figcaption>
       </figure>
@@ -362,7 +363,7 @@ export function FestivalYear({ months, buildMonth }: { months: Array<Array<{ nam
           <Stepper index={on} count={12} onStep={setOn} noun="month" />
         </div>
         {months[on].length ? (
-          <div className="rows months-list" key={on}>
+          <Cap cap={5} noun="festivals" className="rows months-list" key={on}>
             {months[on].map((f, i) => (
               <Link key={f.href} href={f.href} className="row" style={{ "--i": i } as React.CSSProperties}>
                 <span className="c4 row-title">{f.name}</span>
@@ -370,7 +371,7 @@ export function FestivalYear({ months, buildMonth }: { months: Array<Array<{ nam
                 <span className="c4 t-mute">{f.when}</span>
               </Link>
             ))}
-          </div>
+          </Cap>
         ) : (
           <p className="t-body t-mute">No festival in the library falls in {MONTHS[on]}.</p>
         )}
@@ -467,13 +468,13 @@ export function PlacesAtlas({ places, pins, regions }: { places: PlaceView[]; pi
               ) : narrowed ? (
                 `${matched.length} ${matched.length === 1 ? "place" : "places"} found.`
               ) : (
-                "Each mark is drawn for the kind of place it stands for. Point at one to see its name."
+                <span className="desk">Each mark is drawn for the kind of place it stands for. Point at one to see its name.</span>
               )}
             </p>
             <MapCredit />
           </div>
           <div className="a7">
-            <div className="rows" onPointerLeave={() => setOn(null)}>
+            <Cap cap={8} more="Show more places" className="rows" onPointerLeave={() => setOn(null)}>
               {shown.map((p) => (
                 <Link key={p.id} href={p.href} className="row place-row" onPointerEnter={() => setOn(p.id)} onFocus={() => setOn(p.id)} style={on === p.id ? { borderTopColor: "var(--ink)" } : undefined}>
                   <span className="row-title with-picto">
@@ -492,7 +493,7 @@ export function PlacesAtlas({ places, pins, regions }: { places: PlaceView[]; pi
                 </Link>
               ))}
               {matched.length === 0 ? <p className="t-mute" style={{ paddingBlock: 28 }}>No place on record matches that.</p> : null}
-            </div>
+            </Cap>
             {shown.length < matched.length ? (
               <button type="button" className="btn ghost" style={{ marginTop: 28 }} onClick={() => setWhole(true)}>
                 Show all {matched.length} places
@@ -596,7 +597,7 @@ function hang<T extends { photo: PlacePhoto }>(tiles: T[], wide: number): Array<
 
 /* -------------------------------------------------------------- filters */
 
-export function Filtered({ items, label, className = "rows", all = true }: { items: Array<{ id: string; group: string; node: React.ReactNode }>; label: string; className?: string; all?: boolean }) {
+export function Filtered({ items, label, className = "rows", all = true, cap, noun }: { items: Array<{ id: string; group: string; node: React.ReactNode }>; label: string; className?: string; all?: boolean; cap?: number; noun?: string }) {
   const groups = Array.from(new Set(items.map((i) => i.group)));
   const [group, setGroup] = useState(all ? "" : (groups[0] ?? ""));
   // A link to a record in another group opens that group.
@@ -627,13 +628,13 @@ export function Filtered({ items, label, className = "rows", all = true }: { ite
           </button>
         ))}
       </div>
-      <div className={`${className} swap`} key={group}>
+      <Cap cap={cap} noun={noun} className={`${className} swap`} key={group}>
         {shown.map((i) => (
           <div key={i.id} style={{ display: "contents" }}>
             {i.node}
           </div>
         ))}
-      </div>
+      </Cap>
     </>
   );
 }
@@ -815,7 +816,7 @@ export function FoodAtlas({ regions, foods }: { regions: MapRegion[]; foods: Foo
             </button>
           ))}
         </div>
-        <div className="rows" onPointerLeave={() => setNear(null)}>
+        <Cap cap={8} more="Show more dishes" className="rows" onPointerLeave={() => setNear(null)}>
           {shown.map((f) => {
             const isOpen = open === f.id;
             return (
@@ -873,7 +874,7 @@ export function FoodAtlas({ regions, foods }: { regions: MapRegion[]; foods: Foo
             );
           })}
           {shown.length === 0 ? <p className="t-mute" style={{ paddingBlock: 28 }}>Nothing of this kind is on record for {region ? name(region) : "this choice"} yet.</p> : null}
-        </div>
+        </Cap>
         {shown.length < matched.length ? (
           <button type="button" className="btn ghost" style={{ marginTop: 28 }} onClick={() => setWhole(true)}>
             Show all {matched.length} foods

@@ -752,7 +752,7 @@ export function Score({ rhythm }: { rhythm: GridRhythm }) {
             {bpm} beats a minute
           </span>
         </label>
-        <p className="t-small t-mute">
+        <p className="t-small t-mute desk">
           Each row is the sound of one instrument through a single cycle, and
           the numbers under them count its beats. Press a part&rsquo;s name to
           silence it and hear what the others are doing. The sounds are made in

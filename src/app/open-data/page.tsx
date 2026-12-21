@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { CopyButton } from "@/components/CopyButton";
+import { JsonLd } from "@/components/parts";
 import { festivals } from "@/lib/data";
 import { collections, SITE, totalRecords } from "@/lib/site";
 
@@ -36,6 +37,20 @@ function Code({ code, label }: { code: string; label: string }) {
 export default function OpenData() {
   return (
     <>
+      <JsonLd
+        data={{
+          "@type": "Dataset",
+          name: "Ghana Commons open data",
+          description: `${totalRecords} cross-linked records on Ghanaian culture and heritage: regions, peoples, names, rhythms, festivals, proverbs, objects, symbols, food, places, archives and writings.`,
+          url: `${SITE.url}/open-data/`,
+          license: "https://creativecommons.org/licenses/by-sa/4.0/",
+          isAccessibleForFree: true,
+          spatialCoverage: { "@type": "Place", name: "Ghana" },
+          keywords: ["Ghana", "culture", "heritage", "Adinkra", "day names", "festivals", "proverbs", "open data"],
+          creator: { "@type": "Organization", name: "Dekka", url: "https://dekka.cloud" },
+          distribution: [{ "@type": "DataDownload", encodingFormat: "application/json", contentUrl: `${SITE.url}/api/v1/all.json` }, ...collections.map((c) => ({ "@type": "DataDownload", name: c.title, encodingFormat: "application/json", contentUrl: `${SITE.url}/api/v1/${c.api}.json` }))],
+        }}
+      />
       <header className="wrap page-head">
         <h1 className="t-title">Open data</h1>
         <p className="t-lede">All {totalRecords} records are published as static JSON at fixed addresses, with no key to request and no limit on calls. Text and data are CC BY-SA 4.0, and each drawing and photograph carries its own licence.</p>

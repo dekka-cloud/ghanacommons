@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Cover } from "@/components/instruments";
-import { Connected, Facts, Sources } from "@/components/parts";
+import { Connected, Facts, JsonLd, Sources } from "@/components/parts";
 import { getEntryById, writings, type UnifiedEntry } from "@/lib/data";
 import { readableFor, whyNotHere } from "@/lib/books";
-import { hrefFor, peopleName, regionName, shareCard, slugOf } from "@/lib/site";
+import { hrefFor, peopleName, regionName, shareCard, SITE, slugOf } from "@/lib/site";
 import { spines } from "@/lib/view";
 
 export const dynamicParams = false;
@@ -49,6 +49,18 @@ export default async function BookPage({ params }: { params: Params }) {
   const connected = w.relatedIds.map(getEntryById).filter((e): e is UnifiedEntry => Boolean(e));
   return (
     <article className="wrap" data-c="reading">
+      <JsonLd
+        data={{
+          "@type": "Book",
+          name: w.title,
+          author: { "@type": "Person", name: w.author },
+          datePublished: w.year,
+          description: w.summary,
+          url: `${SITE.url}${hrefFor(w.id)}/`,
+          ...(text ? { isAccessibleForFree: true, workExample: { "@type": "Book", bookFormat: "https://schema.org/EBook", url: `${SITE.url}${hrefFor(w.id)}/read/` } } : {}),
+          sameAs: w.url,
+        }}
+      />
       <p className="crumb">
         <Link href="/reading" className="link">
           Reading

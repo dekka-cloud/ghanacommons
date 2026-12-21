@@ -1,0 +1,35 @@
+# Ghana Commons
+
+> Ghana Commons is an open library of Ghanaian culture and heritage, with cross-linked records from all sixteen regions. Dekka put it together while studying what personal data looks like in Ghana, so that people who build for Ghana can know the people they are building for.
+
+Every record names its sources. The text and data are under CC BY-SA 4.0, and each drawing and photograph carries its own licence. The same records are published as static JSON with no key and no rate limit, and cross-origin requests are allowed.
+
+## Collections
+
+- [Regions](https://ghanacommons.org/regions/): The sixteen regions, each with its capital, languages, peoples, festivals and food. 16 records, as JSON at https://ghanacommons.org/api/v1/regions.json
+- [Peoples](https://ghanacommons.org/peoples/): The peoples of Ghana, with their languages, greetings and home regions. 68 records, as JSON at https://ghanacommons.org/api/v1/peoples.json
+- [Names](https://ghanacommons.org/names/): Day names and the rules for naming by birth order, twins and circumstance in more than twenty traditions. 241 records, as JSON at https://ghanacommons.org/api/v1/naming.json
+- [Rhythms](https://ghanacommons.org/rhythms/): Drum and bell rhythms as step patterns for each instrument, with tempo and metre. 22 records, as JSON at https://ghanacommons.org/api/v1/rhythms.json
+- [Festivals](https://ghanacommons.org/festivals/): Festivals by month, with the town, the people who keep them and what happens. 124 records, as JSON at https://ghanacommons.org/api/v1/festivals.json
+- [Proverbs](https://ghanacommons.org/proverbs/): Proverbs in their own language with a word-for-word gloss and meaning. 203 records, as JSON at https://ghanacommons.org/api/v1/proverbs.json
+- [Objects](https://ghanacommons.org/objects/): Cloth, gold, stools and regalia in open museum collections. 38 records, as JSON at https://ghanacommons.org/api/v1/artifacts.json
+- [Symbols](https://ghanacommons.org/symbols/): Adinkra and the symbols of the Ewe, Ga and Dagomba, each with its meaning. 222 records, as JSON at https://ghanacommons.org/api/v1/symbols.json
+- [Food](https://ghanacommons.org/food/): Dishes and ingredients by region. 129 records, as JSON at https://ghanacommons.org/api/v1/food.json
+- [Places](https://ghanacommons.org/places/): Forts, mosques, shrines, palaces and other historic places, with coordinates. 124 records, as JSON at https://ghanacommons.org/api/v1/places.json
+- [Archives](https://ghanacommons.org/archives/): Outside archives, museums and collections that hold Ghanaian material. 132 records, as JSON at https://ghanacommons.org/api/v1/directory.json
+- [Reading](https://ghanacommons.org/reading/): Books and papers on Ghanaian history and culture, some readable on the site. 137 records, as JSON at https://ghanacommons.org/api/v1/writings.json
+
+## Data
+
+- [Open data](https://ghanacommons.org/open-data/): how the files are laid out and how records link to each other.
+- [Index of the JSON files](https://ghanacommons.org/api/v1/index.json): every collection with its count and address.
+- [Everything in one file](https://ghanacommons.org/api/v1/all.json): all collections together.
+- [Sitemap](https://ghanacommons.org/sitemap.xml): every page.
+
+## How records link
+
+Each record has an `id` whose prefix names its collection (`reg-`, `ppl-`, `nam-`, `rhy-`, `fes-`, `prv-`, `art-`, `fod-`, `plc-`, `dir-`, `wri-`). `regionIds` and `peopleIds` place a record, and `relatedIds` points at records in any collection.
+
+## Source
+
+- [Repository](https://github.com/dekka-cloud/ghanacommons): the data files, the schema and the site's code.

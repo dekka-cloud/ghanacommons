@@ -10,7 +10,7 @@ const f = (n: number) => Math.round(n * 100) / 100;
 const plainCase = (value: string) => value.replace(/\s*&\s*/g, " and ").replace(/(?<=.)\b[A-Z][a-z]+/g, (word) => word.toLowerCase());
 
 export interface HeroData {
-  build: { day: number; month: number; date: string };
+  build: { day: number; month: number; date: string; fest: number; bell: number };
   total: number;
   collections: Array<{ key: string; title: string; count: number }>;
   days: Array<{ name: string; local: string; male: string; female: string }>;
@@ -19,7 +19,8 @@ export interface HeroData {
     rows: Array<{ day: string; male: string; female: string }>;
   }>;
   scores: Array<GridRhythm & { href: string; line: string }>;
-  months: Array<{ lead: string; name: string; tail: string; href: string }>;
+  /** For each month, one clause for each of its festivals. */
+  months: Array<Array<{ lead: string; name: string; tail: string; href: string }>>;
   monthNames: string[];
   monthFestivals: Array<Array<{ name: string; href: string; where: string }>>;
   rhythms: Array<Playable & { name: string; line: string; href: string; where: string }>;
@@ -449,7 +450,7 @@ function ReadingPlate({ data }: { data: HeroData }) {
   );
 }
 
-function Plate({ k, data, today }: { k: string; data: HeroData; today: { day: number; month: number } }) {
+function Plate({ k, data, today }: { k: string; data: HeroData; today: { day: number; month: number; fest: number; bell: number } }) {
   switch (k) {
     case "regions":
       return <RegionsPlate data={data} />;
@@ -498,8 +499,10 @@ export function Hero({ data }: { data: HeroData }) {
 
   useEffect(() => {
     const now = new Date();
-    setToday((t) => ({ ...t, day: now.getDay(), month: now.getMonth() }));
-  }, []);
+    // The same sums as the script in the page's head, so the sentence and the play button agree.
+    const dayNumber = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 864e5);
+    setToday((t) => ({ ...t, day: now.getDay(), month: now.getMonth(), fest: (now.getDate() - 1) % data.months[now.getMonth()].length, bell: dayNumber % data.rhythms.length }));
+  }, [data]);
 
   useEffect(() => {
     hold.current.audio = player.id !== null;
@@ -586,7 +589,8 @@ export function Hero({ data }: { data: HeroData }) {
     onFocus: () => pick(key),
   });
 
-  const bell = data.rhythms[0];
+  // Today's rhythm. It moves one down the list each day.
+  const bell = data.rhythms[today.bell] ?? data.rhythms[0];
 
   return (
     <section className="hero" data-c={current}>
@@ -616,19 +620,26 @@ export function Hero({ data }: { data: HeroData }) {
               ))}
             </Link>
             .{" "}
-            {data.months.map((m, i) => (
-              <span key={i} className={`v${i === data.build.month ? " dflt" : ""}`} data-month={i}>
-                {m.lead}
-                <Link href={m.href} {...phrase("festivals")}>
-                  {m.name}
+            {data.months.map((list, m) =>
+              list.map((c, f) => (
+                <span key={`${m}-${f}`} className={`v${m === data.build.month && f === data.build.fest ? " dflt" : ""}`} data-fest={`${m}-${f}`}>
+                  {c.lead}
+                  <Link href={c.href} {...phrase("festivals")}>
+                    {c.name}
+                  </Link>
+                  {c.tail}
+                </span>
+              )),
+            )}
+            , and somewhere in{" "}
+            {data.rhythms.map((b, i) => (
+              <span key={i} className={`v${i === data.build.bell ? " dflt" : ""}`} data-bell={i}>
+                {b.where ? `the ${b.where} Region ` : "Ghana "}
+                <Link href={b.href} {...phrase("rhythms")}>
+                  {b.name}
                 </Link>
-                {m.tail}
               </span>
-            ))}
-            , and somewhere in the {bell.where} Region{" "}
-            <Link href={bell.href} {...phrase("rhythms")}>
-              {bell.name}
-            </Link>{" "}
+            ))}{" "}
             is being played{" "}
             <span className="beat">
               <PlayButton playable={bell} name={`the ${bell.name} bell`} />

@@ -1,10 +1,11 @@
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import "./globals.css";
-import { Nav, type SearchItem } from "@/components/Nav";
+import { Nav } from "@/components/Nav";
+import { JsonLd } from "@/components/parts";
 import { SmoothScroll } from "@/components/SmoothScroll";
-import { allEntries, directory, naming, writings } from "@/lib/data";
-import { collections, hrefFor, collectionFor, shareCard, SITE, totalRecords } from "@/lib/site";
+import { collections, shareCard, SITE } from "@/lib/site";
+import { festivalClauses, orderedRhythms } from "@/lib/view";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -17,27 +18,8 @@ export const viewport: Viewport = {
   themeColor: "#ffffff",
 };
 
-/** Runs before first paint: applies the dark theme if the visitor chose it and tells the home page what day it is. */
-const BOOT = `(function(){var r=document.documentElement,d=new Date();try{var t=localStorage.getItem("gc-theme");if(t==="dark"){r.classList.add("dark");var m=document.querySelector('meta[name="theme-color"]');if(m)m.content="#0b0b0c"}}catch(e){}r.dataset.day=d.getDay();r.dataset.month=d.getMonth()})()`;
-
-const title = (key: string) => collections.find((c) => c.key === key)?.title ?? "";
-
-const searchItems: SearchItem[] = [
-  ...allEntries.map((e) => ({
-    title: e.title,
-    sub: title(collectionFor(e)),
-    href: hrefFor(e.id),
-    hay: [e.title, e.subtitle, ...e.tags].join(" ").toLowerCase(),
-  })),
-  ...naming.map((n) => ({
-    title: [n.male, n.female, n.unisex].filter(Boolean).join(" / "),
-    sub: `${n.tradition} name`,
-    href: hrefFor(n.id),
-    hay: [n.male, n.female, n.unisex, n.trigger, n.tradition, n.meaning].join(" ").toLowerCase(),
-  })),
-  ...directory.map((d) => ({ title: d.name, sub: "Archives", href: hrefFor(d.id), hay: [d.name, d.organization, d.medium, d.location].join(" ").toLowerCase() })),
-  ...writings.map((w) => ({ title: w.title, sub: w.author, href: hrefFor(w.id), hay: [w.title, w.author, w.kind, w.year].join(" ").toLowerCase() })),
-];
+/** Runs before first paint: applies the dark theme if the visitor chose it, tells the home page what day it is, and shows the festival and the rhythm that belong to that date. */
+const BOOT = `(function(){var r=document.documentElement,d=new Date();try{var t=localStorage.getItem("gc-theme");if(t==="dark"){r.classList.add("dark");var m=document.querySelector('meta[name="theme-color"]');if(m)m.content="#0b0b0c"}}catch(e){}r.dataset.day=d.getDay();r.dataset.month=d.getMonth();var c=${JSON.stringify(festivalClauses.map((l) => l.length))},f=d.getMonth()+"-"+(d.getDate()-1)%c[d.getMonth()],b=Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5)%${orderedRhythms.length},s=document.createElement("style");s.textContent='.v[data-fest="'+f+'"],.v[data-bell="'+b+'"]{display:inline}';document.head.appendChild(s)})()`;
 
 // A short line for each collection in the menu: the first clause of its description.
 const menu = collections.map((c) => ({ key: c.key, title: c.title, blurb: c.blurb }));
@@ -47,6 +29,19 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: BOOT }} />
+        <JsonLd
+          data={{
+            "@type": "WebSite",
+            "@id": `${SITE.url}/#site`,
+            url: SITE.url,
+            name: SITE.name,
+            description: SITE.description,
+            inLanguage: "en",
+            license: "https://creativecommons.org/licenses/by-sa/4.0/",
+            about: { "@type": "Country", name: "Ghana" },
+            publisher: { "@type": "Organization", name: "Dekka", url: "https://dekka.cloud" },
+          }}
+        />
         <link rel="preload" href="/fonts/onest-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
       </head>
       <body>
@@ -54,7 +49,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a href="#main" className="skip">
           Skip to content
         </a>
-        <Nav items={searchItems} menu={menu} />
+        <Nav menu={menu} />
         <main id="main">{children}</main>
         <footer className="wrap">
           <div className="footer">

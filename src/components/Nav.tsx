@@ -48,11 +48,26 @@ function ThemeToggle() {
   );
 }
 
-function Search({ items, menu }: { items: SearchItem[]; menu: MenuItem[] }) {
+function Search({ menu }: { menu: MenuItem[] }) {
   const ref = useRef<HTMLDialogElement>(null);
   const router = useRouter();
   const [query, setQuery] = useState("");
   const [cursor, setCursor] = useState(0);
+  const [items, setItems] = useState<SearchItem[]>([]);
+  const asked = useRef(false);
+  // The index is one file, fetched the first time the search opens so that pages do not carry it.
+  const load = () => {
+    if (asked.current) return;
+    asked.current = true;
+    fetch("/search.json")
+      .then((r) => r.json())
+      .then(setItems)
+      .catch(() => (asked.current = false));
+  };
+  const show = () => {
+    load();
+    if (!ref.current?.open) ref.current?.showModal();
+  };
 
   const results = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -68,7 +83,7 @@ function Search({ items, menu }: { items: SearchItem[]; menu: MenuItem[] }) {
       const typing = el && (el.tagName === "INPUT" || el.tagName === "TEXTAREA" || el.isContentEditable);
       if ((e.key === "/" && !typing) || (e.key === "k" && (e.metaKey || e.ctrlKey))) {
         e.preventDefault();
-        if (!ref.current?.open) ref.current?.showModal();
+        show();
       }
     };
     window.addEventListener("keydown", onKey);
@@ -82,7 +97,11 @@ function Search({ items, menu }: { items: SearchItem[]; menu: MenuItem[] }) {
 
   return (
     <>
-      <button type="button" className="search" onClick={() => ref.current?.showModal()} aria-haspopup="dialog">
+      <button type="button" className="search" onClick={show} onPointerEnter={load} onFocus={load} aria-haspopup="dialog">
+        <svg viewBox="0 0 20 20" aria-hidden="true">
+          <circle cx="8.5" cy="8.5" r="5.5" />
+          <path d="m12.8 12.8 4.4 4.4" />
+        </svg>
         <span>Search</span>
         <kbd aria-hidden="true">/</kbd>
       </button>
@@ -150,7 +169,7 @@ function Search({ items, menu }: { items: SearchItem[]; menu: MenuItem[] }) {
   );
 }
 
-export function Nav({ items, menu }: { items: SearchItem[]; menu: MenuItem[] }) {
+export function Nav({ menu }: { menu: MenuItem[] }) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -205,7 +224,7 @@ export function Nav({ items, menu }: { items: SearchItem[]; menu: MenuItem[] }) 
           </button>
         </nav>
         <div className="tools">
-          <Search items={items} menu={menu} />
+          <Search menu={menu} />
           <ThemeToggle />
         </div>
       </div>

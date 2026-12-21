@@ -1,5 +1,9 @@
-# Ghana Commons is a static site. Dekka runs the build and serves the folder it writes.
+# Ghana Commons is a static site. Dekka builds the Dockerfile, which exports the pages and serves them with nginx
+# (deploy/nginx.conf: the site's own 404 page, long caching for hashed files, and open access to the JSON).
 [build]
-strategy = "static"
-build_command = "npm ci && npm run build"
-static_publish_dir = "out"
+strategy = "dockerfile"
+dockerfile_path = "Dockerfile"
+
+[runtime]
+port = 8080
+health_check_path = "/"

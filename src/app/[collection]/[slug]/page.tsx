@@ -4,12 +4,12 @@ import { notFound } from "next/navigation";
 import { rhythmViews } from "@/components/collections";
 import { RhythmExplorer } from "@/components/explorers";
 import { GhanaMap, Gloss, type PlaceKind } from "@/components/instruments";
-import { Connected, Facts, Glyph, Photo, Sources } from "@/components/parts";
+import { Connected, Facts, Glyph, JsonLd, Photo, Sources } from "@/components/parts";
 import { allEntries, getConnectedEntries, getEntriesForRegion, type UnifiedEntry } from "@/lib/data";
 import { project } from "@/lib/geo";
 import { photosOf, pictureFor, picturesOf } from "@/lib/media";
 import type { Artifact, Festival, Food, People, Place, Proverb, Region, Rhythm } from "@/lib/schema";
-import { collectionFor, entryFor, shareCard, getCollection, hrefFor, langCode, MONTHS, parseCoordinates, plainCase, regionName, slugOf } from "@/lib/site";
+import { collectionFor, entryFor, shareCard, getCollection, hrefFor, langCode, MONTHS, parseCoordinates, plainCase, regionName, SITE, slugOf } from "@/lib/site";
 import { glossOf, mapRegions, placeKind, sentenceList } from "@/lib/view";
 
 export const dynamicParams = false;
@@ -311,6 +311,27 @@ export default async function RecordPage({ params }: { params: Params }) {
 
   return (
     <article className="wrap" data-c={c.key}>
+      <JsonLd
+        data={{
+          "@type": e.kind === "place" ? "LandmarksOrHistoricalBuildings" : "CreativeWork",
+          name: headline(e),
+          description: proverb ? proverb.meaning : e.summary,
+          url: `${SITE.url}/${c.key}/${slugOf(e.id)}/`,
+          ...(picture ? { image: `${SITE.url}${picture.src}` } : {}),
+          isPartOf: { "@type": "CollectionPage", name: `${c.title}, Ghana Commons`, url: `${SITE.url}/${c.key}/` },
+          license: "https://creativecommons.org/licenses/by-sa/4.0/",
+        }}
+      />
+      <JsonLd
+        data={{
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Ghana Commons", item: SITE.url },
+            { "@type": "ListItem", position: 2, name: c.title, item: `${SITE.url}/${c.key}/` },
+            { "@type": "ListItem", position: 3, name: headline(e) },
+          ],
+        }}
+      />
       <p className="crumb">
         <Link href={`/${c.key}`} className="link">
           {c.title}

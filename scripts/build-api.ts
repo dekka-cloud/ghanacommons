@@ -104,3 +104,48 @@ for (const a of everyArtifact as Array<{ id: string; medium: string; svgMarkup?:
 }
 console.log(`Symbol drawings written: ${glyphs}, in public/img/symbols/`);
 
+
+// llms.txt: a plain map of the site for assistants and other programs, after the convention at llmstxt.org.
+const SITE_URL = "https://ghanacommons.org";
+const PAGES: Array<[string, string, string, string]> = [
+  ["regions", "Regions", "regions", "The sixteen regions, each with its capital, languages, peoples, festivals and food."],
+  ["peoples", "Peoples", "peoples", "The peoples of Ghana, with their languages, greetings and home regions."],
+  ["names", "Names", "naming", "Day names and the rules for naming by birth order, twins and circumstance in more than twenty traditions."],
+  ["rhythms", "Rhythms", "rhythms", "Drum and bell rhythms as step patterns for each instrument, with tempo and metre."],
+  ["festivals", "Festivals", "festivals", "Festivals by month, with the town, the people who keep them and what happens."],
+  ["proverbs", "Proverbs", "proverbs", "Proverbs in their own language with a word-for-word gloss and meaning."],
+  ["objects", "Objects", "artifacts", "Cloth, gold, stools and regalia in open museum collections."],
+  ["symbols", "Symbols", "symbols", "Adinkra and the symbols of the Ewe, Ga and Dagomba, each with its meaning."],
+  ["food", "Food", "food", "Dishes and ingredients by region."],
+  ["places", "Places", "places", "Forts, mosques, shrines, palaces and other historic places, with coordinates."],
+  ["archives", "Archives", "directory", "Outside archives, museums and collections that hold Ghanaian material."],
+  ["reading", "Reading", "writings", "Books and papers on Ghanaian history and culture, some readable on the site."],
+];
+const countOf = (api: string) => endpoints.find((e) => e.collection === api)?.count ?? (bundle[api] as unknown[] | undefined)?.length ?? 0;
+const llms = `# Ghana Commons
+
+> Ghana Commons is an open library of Ghanaian culture and heritage, with cross-linked records from all sixteen regions. Dekka put it together while studying what personal data looks like in Ghana, so that people who build for Ghana can know the people they are building for.
+
+Every record names its sources. The text and data are under CC BY-SA 4.0, and each drawing and photograph carries its own licence. The same records are published as static JSON with no key and no rate limit, and cross-origin requests are allowed.
+
+## Collections
+
+${PAGES.map(([key, title, api, about]) => `- [${title}](${SITE_URL}/${key}/): ${about} ${countOf(api)} records, as JSON at ${SITE_URL}/api/v1/${api}.json`).join("\n")}
+
+## Data
+
+- [Open data](${SITE_URL}/open-data/): how the files are laid out and how records link to each other.
+- [Index of the JSON files](${SITE_URL}/api/v1/index.json): every collection with its count and address.
+- [Everything in one file](${SITE_URL}/api/v1/all.json): all collections together.
+- [Sitemap](${SITE_URL}/sitemap.xml): every page.
+
+## How records link
+
+Each record has an \`id\` whose prefix names its collection (\`reg-\`, \`ppl-\`, \`nam-\`, \`rhy-\`, \`fest-\`, \`prv-\`, \`art-\`, \`food-\`, \`plc-\`, \`dir-\`, \`wri-\`). \`regionIds\` and \`peopleIds\` place a record, and \`relatedIds\` points at records in any collection.
+
+## Source
+
+- [Repository](https://github.com/dekka-cloud/ghanacommons): the data files, the schema and the site's code.
+`;
+fs.writeFileSync(path.join(process.cwd(), "public", "llms.txt"), llms);
+console.log("llms.txt written.");

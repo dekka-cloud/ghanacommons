@@ -1,3 +1,4 @@
+import { Cap } from "./Cap";
 import Link from "next/link";
 import { directory, festivals, food, naming, peoples, places, proverbs, writings } from "@/lib/data";
 import { objectPictures, photosOf } from "@/lib/media";
@@ -87,7 +88,7 @@ function Rhythms() {
         <RhythmExplorer rhythms={rhythmViews} />
         <section className="part" data-c="rhythms">
           <h2 className="t-h2">Every rhythm</h2>
-          <div className="rows">
+          <Cap cap={5} noun="rhythms" className="rows">
             {orderedRhythms.map((r) => (
               <Link className="row" key={r.id} href={hrefFor(r.id)}>
                 <span className="c3 row-title">{r.name}</span>
@@ -98,7 +99,7 @@ function Rhythms() {
                 <span className="c5 t-mute">{r.occasion}</span>
               </Link>
             ))}
-          </div>
+          </Cap>
         </section>
       </div>
     </>
@@ -134,6 +135,8 @@ function Proverbs() {
         <Filtered
           label="Language"
           all={false}
+          cap={8}
+          noun="proverbs"
           items={proverbs.map((p) => ({
             id: p.id,
             group: p.language,
@@ -202,7 +205,7 @@ function Symbols() {
                 <>
                   <p className="tab-intro">{set.intro}</p>
                   {drawn.length ? (
-                    <div className="glyphs">
+                    <Cap cap={18} noun="symbols" className="glyphs">
                       {drawn.map((s) => (
                         <Link key={s.id} href={hrefFor(s.id)}>
                           <span className="glyph" aria-hidden="true" style={{ "--g": `url(/img/symbols/${s.id.replace(/^art-/, "")}.svg)` } as React.CSSProperties} />
@@ -210,21 +213,21 @@ function Symbols() {
                           <span>{s.meaning}</span>
                         </Link>
                       ))}
-                    </div>
+                    </Cap>
                   ) : null}
                   {named.length ? (
                     <>
                       <p className="t-mute t-small" style={{ marginTop: drawn.length ? 64 : 0, marginBottom: 16 }}>
                         {drawn.length ? "No drawing of these under an open licence has been found yet." : "Drawings of these exist, but none is under an open licence yet, so they are listed by name."}
                       </p>
-                      <div className="rows">
+                      <Cap cap={5} noun="symbols" className="rows">
                         {named.map((s) => (
                           <Link className="row" key={s.id} href={hrefFor(s.id)}>
                             <span className="c5 row-title">{s.name}</span>
                             <span className="c7 t-mute">{s.meaning}</span>
                           </Link>
                         ))}
-                      </div>
+                      </Cap>
                     </>
                   ) : null}
                 </>
@@ -251,6 +254,8 @@ function Objects() {
       label="Kind of object"
       className="gallery"
       all={false}
+      cap={6}
+      noun="objects"
       items={objectPictures.map((o) => ({
         id: o.src,
         group: o.group ?? "Other",
@@ -283,14 +288,14 @@ function Objects() {
             <h2 className="t-h2">What they are</h2>
             <p className="t-mute">The kinds of thing Ghanaians make, and what each one is for.</p>
           </div>
-          <div className="rows">
+          <Cap cap={4} noun="kinds" className="rows">
             {kinds.map((a) => (
               <Link className="row" key={a.id} href={hrefFor(a.id)}>
                 <span className="c5 row-title">{bare(a.name)}</span>
                 <span className="c7 t-mute">{a.meaning}</span>
               </Link>
             ))}
-          </div>
+          </Cap>
         </section>
         <section className="part">
           <div className="section-head">
@@ -303,14 +308,14 @@ function Objects() {
             return (
               <div className="group" key={set.title}>
                 <h3>{set.title}</h3>
-                <div className="rows">
+                <Cap cap={4} noun="patterns" className="rows">
                   {rows.map((a) => (
                     <Link className="row" key={a.id} href={hrefFor(a.id)}>
                       <span className="c5 row-title">{bare(a.name)}</span>
                       <span className="c7 t-mute">{a.meaning}</span>
                     </Link>
                   ))}
-                </div>
+                </Cap>
               </div>
             );
           })}
@@ -388,6 +393,8 @@ function Archives() {
         <Filtered
           label="Kind of archive"
           all={false}
+          cap={8}
+          noun="archives"
           className="folds"
           items={directory.map((d) => ({
             id: d.id,
