@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { LinkCap } from "@/components/LinkCap";
 import type { UnifiedEntry } from "@/lib/data";
 import type { Picture } from "@/lib/media";
 import type { Source } from "@/lib/schema";
@@ -51,12 +52,14 @@ export function Connected({ entries, title = "Connected records" }: { entries: U
         {groups.map(({ c, list }) => (
           <div className="row" key={c.key} data-c={c.key}>
             <span className="c3 label">{c.title}</span>
-            <span className="c8" style={{ display: "flex", flexWrap: "wrap", gap: "6px 20px" }}>
+            <span className="c8">
+              <LinkCap count={list.length}>
               {list.map((e) => (
                 <Link key={e.id} href={hrefFor(e.id)} className="row-title link" style={{ fontSize: "clamp(18px, 1.6vw, 22px)" }}>
                   {e.kind === "proverb" ? e.title.replace(/\.$/, "") : e.title.replace(/\s*\(.*\)$/, "")}
                 </Link>
               ))}
+              </LinkCap>
             </span>
           </div>
         ))}
