@@ -42,7 +42,7 @@ npm run build:og    # public/og/*.png, the cards shown when a page is shared
 
 ## Hosting
 
-The site runs on [Dekka](https://dekka.cloud). `dekka.toml` tells it to run `npm run build` and serve `out/`, and any host that serves a folder of static files can do the same.
+The site runs on [Dekka](https://dekka.cloud). `dekka.toml` tells it to install the dependencies, run `npm run build` and serve `out/`, and any host that serves a folder of static files can do the same.
 
 ## Adding records
 
