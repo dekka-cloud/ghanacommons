@@ -284,7 +284,7 @@ const rhythm = (id: string) => rhythms.find((r) => r.id === id) ?? rhythms[0];
 const agbadza = rhythm("rhy-agbadza");
 const soft = (hue: number) => hueHex(hue, 0.94, 0.04);
 
-type Pictures = { object: string; market: string; match: string };
+type Pictures = { object: string; market: string; match: string; routes: string };
 
 const MARKS: Record<string, (accent: string, hue: number, pictures: Pictures) => Node | null> = {
   regions: (a) => map(a, { on: "reg-ashanti" }),
@@ -304,6 +304,7 @@ const MARKS: Record<string, (accent: string, hue: number, pictures: Pictures) =>
   customs: (a) => life(a),
   markets: (_a, _hue, pictures) => photo(pictures.market, 470, 330, "cover"),
   sport: (_a, _hue, pictures) => photo(pictures.match, 470, 330, "cover"),
+  transport: (_a, _hue, pictures) => photo(pictures.routes, 470, 336, "contain"),
 };
 
 /** Reads a picture from public/img as a PNG the renderer can draw. */
@@ -313,6 +314,13 @@ async function picture(file: string, w: number, hgt: number, fit: "cover" | "con
     .png()
     .toBuffer();
   return `data:image/png;base64,${png.toString("base64")}`;
+}
+
+/** Accra's trotro routes from data/accra-routes.json, as an SVG the renderer can draw. */
+function routeMap(accent: string): string {
+  const r = JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "accra-routes.json"), "utf8")) as { w: number; h: number; routes: string[] };
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${r.w} ${r.h}">${r.routes.map((d) => `<path d="${d}" fill="none" stroke="${accent}" stroke-width="2.2" stroke-opacity="0.5" stroke-linecap="round" stroke-linejoin="round"/>`).join("")}</svg>`;
+  return `data:image/svg+xml;base64,${Buffer.from(svg).toString("base64")}`;
 }
 
 async function main() {
@@ -344,6 +352,7 @@ async function main() {
     object: await picture("objects/1935.306.webp", 360, 400, "contain"),
     market: await picture("places/plc-makola-market.webp", 470, 330, "cover"),
     match: await picture("places/spt-2010-uruguay-quarter-final-1.webp", 470, 330, "cover"),
+    routes: routeMap(hueHex(165)),
   };
   for (const c of collections) {
     const accent = c.key === "symbols" ? INK : hueHex(c.hue);

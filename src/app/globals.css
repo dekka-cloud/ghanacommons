@@ -1152,3 +1152,34 @@ html.dark .api-ok { background: oklch(0.32 0.06 150); color: oklch(0.86 0.1 150)
 .sport-row .thumb { justify-self: end; align-self: start; }
 .sport-row .thumb img { width: 96px; height: 72px; object-fit: cover; object-position: 50% 25%; border-radius: 2px; }
 @media (max-width: 720px) { .sport-row .thumb { display: none; } }
+
+/* ------------------------------------------------------------------ transport: the route map, the slogans and the years */
+.routes { margin: clamp(24px, 4vw, 56px) 0 0; }
+.routes svg { display: block; width: 100%; max-width: 1120px; height: auto; margin-inline: auto; overflow: hidden; }
+.routes path { fill: none; stroke: var(--accent); stroke-width: 1.3; stroke-opacity: 0.38; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1.4s var(--out); }
+.routes[data-drawn] path { stroke-dashoffset: 0; }
+.routes .stop circle { fill: var(--accent); }
+.routes .stop text { font-size: 26px; letter-spacing: -0.02em; fill: var(--ink); stroke: var(--bg); stroke-width: 7px; paint-order: stroke; stroke-linejoin: round; }
+.routes a.stop:hover text { fill: var(--accent); }
+.routes figcaption { margin-top: 16px; }
+@media (prefers-reduced-motion: reduce) { .routes path { transition: none; } }
+.slogans { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 14px; margin-top: 32px; }
+.slogan { display: grid; gap: 8px; align-content: start; padding: 22px 20px 20px; background: var(--accent-soft); border-radius: 3px; transition: transform 0.25s var(--out); }
+.slogan b { font-weight: 600; font-size: clamp(22px, 1.9vw, 28px); letter-spacing: -0.02em; line-height: 1.1; color: var(--accent); }
+.slogan span { font-size: 15px; line-height: 1.45; }
+.slogan small { font-size: 13px; color: var(--mute); }
+/* Trotros are painted in every colour, so the signs are too. */
+.slogan:nth-child(4n + 2) { --hue: 62; }
+.slogan:nth-child(4n + 3) { --hue: 25; }
+.slogan:nth-child(4n + 4) { --hue: 247; }
+.slogans-more summary { margin-top: 20px; cursor: pointer; display: inline-block; padding: 10px 20px; border: 1px solid var(--line); border-radius: 999px; font-size: 15px; list-style: none; }
+.slogans-more summary::-webkit-details-marker { display: none; }
+.slogans-more[open] summary { display: none; }
+@media (hover: hover) { .slogan:hover { transform: translateY(-3px) rotate(-0.4deg); } }
+.years { list-style: none; margin-top: 28px; border-left: 1px solid var(--line); padding-left: clamp(20px, 3vw, 40px); display: grid; gap: 26px; max-width: 52em; }
+.years li { position: relative; display: grid; gap: 4px; }
+.years li::before { content: ""; position: absolute; left: calc(-1 * clamp(20px, 3vw, 40px) - 4px); top: 0.6em; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+.years .year { font-size: 14px; color: var(--accent); font-variant-numeric: tabular-nums; }
+.years a { font-size: clamp(19px, 1.6vw, 24px); letter-spacing: -0.02em; }
+.slogan { --accent: oklch(0.56 0.17 var(--hue)); --accent-soft: oklch(0.94 0.04 var(--hue)); }
+html.dark .slogan { --accent: oklch(0.76 0.14 var(--hue)); --accent-soft: oklch(0.3 0.05 var(--hue)); }

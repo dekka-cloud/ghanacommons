@@ -1,0 +1,3297 @@
+{
+  "project": "Ghana Commons",
+  "homepage": "https://ghanacommons.org",
+  "license": "CC BY-SA 4.0 / CC0 (see individual record sources)",
+  "version": "v1",
+  "collection": "transport",
+  "count": 93,
+  "generatedAt": "2026-12-21T11:41:31.981Z",
+  "data": [
+    {
+      "id": "trn-kejetia-station",
+      "catalogCode": "GH-TRN-001",
+      "name": "Kejetia lorry station",
+      "kind": "Station",
+      "town": "Kumasi",
+      "coordinates": "6.69873, -1.62342",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "summary": "Kejetia began as a lorry station at the junction where roads from the north, south, east and west meet in central Kumasi, and market shops were later built beside it. One oral account traces the name to a short farmer known as Kagya tia-tia; another reads it as the Akan word for a junction. The station and the Kumasi Central Market were rebuilt together, with the first phase running from 2015 to 2018 and work on phase two starting on 2 May 2019. Trotros and taxis leave from it for every part of Kumasi, and the station and market also act as a trading hub for neighbouring Burkina Faso, Benin and Togo.",
+      "words": [
+        {
+          "term": "Kejetia",
+          "meaning": "the junction; by one oral account, a corruption of Kagya tia-tia, a short farmer who lived on the site",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "plc-kejetia-market",
+        "dir-kumasi-trotro-gtfs"
+      ],
+      "sources": [
+        {
+          "title": "The Evolution of Kejetia: From Lorry Station to Market Hub",
+          "institution": "Graphic Online",
+          "url": "https://www.graphic.com.gh/news/general-news/the-evolution-of-kejetia-from-lorry-station-to-market-hub.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2024"
+        },
+        {
+          "title": "Kejetia (OpenStreetMap node 12598212520)",
+          "institution": "OpenStreetMap contributors",
+          "url": "https://www.openstreetmap.org/node/12598212520",
+          "license": "ODbL 1.0",
+          "year": "2026"
+        }
+      ]
+    },
+    {
+      "id": "trn-neoplan-station",
+      "catalogCode": "GH-TRN-002",
+      "name": "Neoplan Station",
+      "kind": "Station",
+      "town": "Accra",
+      "coordinates": "5.56955, -0.21862",
+      "year": "1979",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-asante",
+        "ppl-kwahu"
+      ],
+      "summary": "Neoplan Station at Circle is one of Accra's three main long-distance stations and serves the central corridor, including the busiest route in the country, from Accra to Kumasi. When it opened in 1979 it had four branches running to seven destinations with about 60 registered vehicles. By 2013 it had 13 branches, ten of them GPRTU and three PROTOA, serving 34 destinations, and more than 2,500 vehicles worked from it on busy days. Its workers come from across Ghana and beyond, with Asante the largest group alongside Kwahu, Fante, Ewe, Hausa and Dagomba people.",
+      "relatedIds": [
+        "wri-stasik-bus-station-hustle",
+        "trn-gprtu",
+        "trn-protoa"
+      ],
+      "sources": [
+        {
+          "title": "The Popular Niche Economy of a Ghanaian Bus Station: Departure from Informality",
+          "institution": "Africa Spectrum, SAGE and GIGA Hamburg",
+          "url": "https://journals.sagepub.com/doi/10.1177/000203971805300103",
+          "license": "CC BY-ND 3.0",
+          "year": "2018"
+        },
+        {
+          "title": "Bus Station Hustle, chapter 2: From the Lorry Age to the Age of Hustle",
+          "institution": "Cambridge University Press",
+          "url": "https://www.cambridge.org/core/books/bus-station-hustle/from-the-lorry-age-to-the-age-of-hustle/0E6DF437B4435CA9C9E6ED7E0E140295",
+          "license": "CC BY-NC 4.0",
+          "year": "2025"
+        },
+        {
+          "title": "Neoplan (OpenStreetMap node 4930508288)",
+          "institution": "OpenStreetMap contributors",
+          "url": "https://www.openstreetmap.org/node/4930508288",
+          "license": "ODbL 1.0",
+          "year": "2026"
+        }
+      ]
+    },
+    {
+      "id": "trn-kaneshie-station",
+      "catalogCode": "GH-TRN-003",
+      "name": "Kaneshie lorry station",
+      "kind": "Station",
+      "town": "Accra",
+      "coordinates": "5.56582, -0.23525",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "Kaneshie station on the Dr Busia Highway serves Accra's western corridor, with vehicles to Kasoa, Cape Coast, Takoradi and Tarkwa as well as towns across Greater Accra. It sits beside Kaneshie Market, which was commissioned on 22 September 1979 and whose Ga name, 'under the lamp', recalls its start as a night market. The 2015 World Bank trotro feed lists seven GPRTU and co-operative branches named after Kaneshie, and it was one of five Accra stations where researchers collected 438 vehicle slogans.",
+      "words": [
+        {
+          "term": "Kaneshie",
+          "meaning": "under the lamp, from kane (light) and shi (under)",
+          "language": "Ga"
+        }
+      ],
+      "relatedIds": [
+        "plc-kaneshie-market",
+        "dir-accra-trotro-gtfs-2015",
+        "wri-kenin-ghanaian-values-in-motion",
+        "wri-stasik-bus-station-hustle"
+      ],
+      "sources": [
+        {
+          "title": "Kaneshie Station: Where Accra never stops moving",
+          "institution": "Graphic Online",
+          "url": "http://www.graphic.com.gh/features/opinion/ghana-news-kaneshie-station-where-accra-never-stops-moving.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2026"
+        },
+        {
+          "title": "The Popular Niche Economy of a Ghanaian Bus Station: Departure from Informality",
+          "institution": "Africa Spectrum, SAGE and GIGA Hamburg",
+          "url": "https://journals.sagepub.com/doi/10.1177/000203971805300103",
+          "license": "CC BY-ND 3.0",
+          "year": "2018"
+        },
+        {
+          "title": "Accra, Ghana: General Transit Feed Specification (GTFS)",
+          "institution": "World Bank Data Catalog",
+          "url": "https://datacatalog.worldbank.org/search/dataset/0038230/accra-ghana-general-transit-feed-specification-gtfs",
+          "license": "CC BY 4.0",
+          "year": "2015"
+        },
+        {
+          "title": "Ghanaian values in motion: A content analysis of slogans on commercial vehicles in Accra",
+          "institution": "Taylor & Francis, Journal for Cultural Research",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/14797585.2024.2364636",
+          "license": "CC BY-NC-ND 4.0",
+          "year": "2024"
+        },
+        {
+          "title": "Kaneshie Market Station (OpenStreetMap node 4995193049)",
+          "institution": "OpenStreetMap contributors",
+          "url": "https://www.openstreetmap.org/node/4995193049",
+          "license": "ODbL 1.0",
+          "year": "2026"
+        }
+      ]
+    },
+    {
+      "id": "trn-tudu-station",
+      "catalogCode": "GH-TRN-004",
+      "name": "Tudu lorry park",
+      "kind": "Station",
+      "town": "Accra",
+      "coordinates": "5.54983, -0.20695",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-hausa-zongo"
+      ],
+      "summary": "Tudu Lorry Park in downtown Accra serves the eastern corridor and was set up to bring goods into the city and move passengers in and out of it. Its drivers' association was formed in the early 1930s by ex-servicemen drivers, among them Ex-Sergeant Bukar Grumah, Private Amadu Suuka and Private Kofi Boafo, with kola, cattle and horse traders and E. K. Gbedemah. The park's drivers were drawn into national politics under Nkrumah and later under Rawlings, when some of them served in the Union Guards that policed lorry parks. Okada riders treat Tudu as one of the best places in central Accra to find a passenger for a long trip.",
+      "relatedIds": [
+        "trn-tudu-drivers-association",
+        "wri-stasik-bus-station-hustle",
+        "wri-gli-informal-transport-workers-accra"
+      ],
+      "sources": [
+        {
+          "title": "The Accra Tudu Lorry Park Drivers' Association and Politics in Ghana: 1930s-2000",
+          "institution": "ASC-TUFS Working Papers, Tokyo University of Foreign Studies",
+          "url": "https://www.tufs.ac.jp/asc/ASC2024%28Vol.%204%29.pdf",
+          "license": "CC BY 4.0",
+          "year": "2024"
+        },
+        {
+          "title": "The Popular Niche Economy of a Ghanaian Bus Station: Departure from Informality",
+          "institution": "Africa Spectrum, SAGE and GIGA Hamburg",
+          "url": "https://journals.sagepub.com/doi/10.1177/000203971805300103",
+          "license": "CC BY-ND 3.0",
+          "year": "2018"
+        },
+        {
+          "title": "Informal Transport Workers in Accra: Livelihoods, Organisation and Issues",
+          "institution": "Global Labour Institute (Manchester)",
+          "url": "https://www.gli-manchester.net/wp-content/uploads/2024/08/Accra-Report-GLI-Edit-rev.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2023"
+        },
+        {
+          "title": "Tudu Main Station (OpenStreetMap node 5078026280)",
+          "institution": "OpenStreetMap contributors",
+          "url": "https://www.openstreetmap.org/node/5078026280",
+          "license": "ODbL 1.0",
+          "year": "2026"
+        }
+      ]
+    },
+    {
+      "id": "trn-tema-station-accra",
+      "catalogCode": "GH-TRN-005",
+      "name": "Tema Station",
+      "kind": "Station",
+      "town": "Accra",
+      "coordinates": "5.54862, -0.20181",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "Tema Station in central Accra is a trotro terminal and market under the Korle Klottey Municipal Assembly, serving commuters from many parts of the city. In 2023 the secretary of one driver union there counted about 80 separate driver unions at the terminal, and drivers paid GH¢5 at the gate after loading. The 2015 World Bank trotro feed names two GPRTU branches after it and lists about 50 routes that touch it.",
+      "relatedIds": [
+        "dir-accra-trotro-gtfs-2015",
+        "wri-clayborne-owner-drivers-trotro"
+      ],
+      "sources": [
+        {
+          "title": "Tema Station: A mixed bag of commercial and transport activities",
+          "institution": "Ghana Business News",
+          "url": "https://www.ghanabusinessnews.com/2023/08/02/tema-station-a-mixed-bag-of-commercial-and-transport-activities",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2023"
+        },
+        {
+          "title": "Accra, Ghana: General Transit Feed Specification (GTFS)",
+          "institution": "World Bank Data Catalog",
+          "url": "https://datacatalog.worldbank.org/search/dataset/0038230/accra-ghana-general-transit-feed-specification-gtfs",
+          "license": "CC BY 4.0",
+          "year": "2015"
+        },
+        {
+          "title": "Tema Station (OpenStreetMap way 352160512)",
+          "institution": "OpenStreetMap contributors",
+          "url": "https://www.openstreetmap.org/way/352160512",
+          "license": "ODbL 1.0",
+          "year": "2026"
+        }
+      ]
+    },
+    {
+      "id": "trn-circle-odawna-station",
+      "catalogCode": "GH-TRN-006",
+      "name": "Circle trotro stations (Odawna)",
+      "kind": "Station",
+      "town": "Accra",
+      "coordinates": "5.5673, -0.2173",
+      "year": "2016",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "Several trotro yards, including Odawna, cluster around Kwame Nkrumah Circle in Accra. The old roundabout was replaced by the Kwame Nkrumah Interchange, which opened in 2016. The 2015 World Bank trotro feed lists seven branches with Circle in their names, among them the Nkrumah Circle Peugeot branch of the GPRTU and an Odawna branch running to Teshie and Nungua, and Circle was one of five stations where researchers collected vehicle slogans.",
+      "relatedIds": [
+        "trn-neoplan-station",
+        "dir-accra-trotro-gtfs-2015",
+        "dir-ama-trotro-gtfs-osm",
+        "wri-kenin-ghanaian-values-in-motion"
+      ],
+      "sources": [
+        {
+          "title": "Kwame Nkrumah Interchange",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kwame_Nkrumah_Interchange",
+          "license": "CC BY-SA 4.0",
+          "year": "2026"
+        },
+        {
+          "title": "Accra, Ghana: General Transit Feed Specification (GTFS)",
+          "institution": "World Bank Data Catalog",
+          "url": "https://datacatalog.worldbank.org/search/dataset/0038230/accra-ghana-general-transit-feed-specification-gtfs",
+          "license": "CC BY 4.0",
+          "year": "2015"
+        },
+        {
+          "title": "Ghanaian values in motion: A content analysis of slogans on commercial vehicles in Accra",
+          "institution": "Taylor & Francis, Journal for Cultural Research",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/14797585.2024.2364636",
+          "license": "CC BY-NC-ND 4.0",
+          "year": "2024"
+        },
+        {
+          "title": "Odornaa Bus station (OpenStreetMap way 356777847)",
+          "institution": "OpenStreetMap contributors",
+          "url": "https://www.openstreetmap.org/way/356777847",
+          "license": "ODbL 1.0",
+          "year": "2026"
+        }
+      ]
+    },
+    {
+      "id": "trn-madina-station",
+      "catalogCode": "GH-TRN-007",
+      "name": "Madina Market station",
+      "kind": "Station",
+      "town": "Madina",
+      "coordinates": "5.67665, -0.17163",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "The trotro station beside Madina Market serves Accra's northern suburbs. GPRTU members from Madina helped collect data for a 2023 survey of informal transport workers in Accra, and Madina was one of five stations where a study recorded 438 slogans painted on commercial vehicles.",
+      "relatedIds": [
+        "plc-madina-market",
+        "wri-gli-informal-transport-workers-accra",
+        "wri-kenin-ghanaian-values-in-motion",
+        "dir-accra-trotro-gtfs-2015"
+      ],
+      "sources": [
+        {
+          "title": "Informal Transport Workers in Accra: Livelihoods, Organisation and Issues",
+          "institution": "Global Labour Institute (Manchester)",
+          "url": "https://www.gli-manchester.net/wp-content/uploads/2024/08/Accra-Report-GLI-Edit-rev.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2023"
+        },
+        {
+          "title": "Ghanaian values in motion: A content analysis of slogans on commercial vehicles in Accra",
+          "institution": "Taylor & Francis, Journal for Cultural Research",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/14797585.2024.2364636",
+          "license": "CC BY-NC-ND 4.0",
+          "year": "2024"
+        },
+        {
+          "title": "Accra, Ghana: General Transit Feed Specification (GTFS)",
+          "institution": "World Bank Data Catalog",
+          "url": "https://datacatalog.worldbank.org/search/dataset/0038230/accra-ghana-general-transit-feed-specification-gtfs",
+          "license": "CC BY 4.0",
+          "year": "2015"
+        },
+        {
+          "title": "Madina Market Station (OpenStreetMap way 356782124)",
+          "institution": "OpenStreetMap contributors",
+          "url": "https://www.openstreetmap.org/way/356782124",
+          "license": "ODbL 1.0",
+          "year": "2026"
+        }
+      ]
+    },
+    {
+      "id": "trn-ashaiman-station",
+      "catalogCode": "GH-TRN-008",
+      "name": "Ashaiman main trotro station",
+      "kind": "Station",
+      "town": "Ashaiman",
+      "coordinates": "5.68676, -0.03266",
+      "year": "2012",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "Ashaiman's trotro routes were fought over by the GPRTU and the Co-operative until clashes over route rights left several people dead. In 2012 the unions formed a coordinating council, AMPTOCC, in which each of the town's eleven union branches has a seat and pays GH₵50 a month into a welfare fund. The council checks new route permits before the transport department issues them.",
+      "relatedIds": [
+        "trn-amptocc",
+        "trn-gprtu",
+        "trn-gcta-cooperative",
+        "wri-gli-informal-transport-workers-accra"
+      ],
+      "sources": [
+        {
+          "title": "Informal Transport Workers in Accra: Livelihoods, Organisation and Issues",
+          "institution": "Global Labour Institute (Manchester)",
+          "url": "https://www.gli-manchester.net/wp-content/uploads/2024/08/Accra-Report-GLI-Edit-rev.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2023"
+        },
+        {
+          "title": "Ashaiman Main Tro Tro Station (OpenStreetMap node 1546419253)",
+          "institution": "OpenStreetMap contributors",
+          "url": "https://www.openstreetmap.org/node/1546419253",
+          "license": "ODbL 1.0",
+          "year": "2026"
+        }
+      ]
+    },
+    {
+      "id": "trn-takoradi-market-circle-station",
+      "catalogCode": "GH-TRN-009",
+      "name": "Takoradi Market Circle station",
+      "kind": "Station",
+      "town": "Takoradi",
+      "coordinates": "4.89867, -1.76583",
+      "regionIds": [
+        "reg-western"
+      ],
+      "peopleIds": [
+        "ppl-ahanta",
+        "ppl-fante"
+      ],
+      "summary": "Takoradi's main station sits at Market Circle, whose old market building dates from the 1920s. Redevelopment of the market began in 2020 and stalled in early 2023, and the Minister for Local Government inspected the unfinished work in September 2026. A 2024 study of the slogans on Sekondi-Takoradi's taxis and trotros found that drivers chose English and Mfantse and left out Ahanta, the indigenous language of the area.",
+      "relatedIds": [
+        "plc-takoradi-market-circle",
+        "wri-asafo-adjei-sekondi-vehicle-landscape",
+        "wri-asafo-adjei-ahanta-vehicle-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "Local Government Minister Inspects Takoradi Market Circle Project",
+          "institution": "Sekondi-Takoradi Metropolitan Assembly",
+          "url": "https://www.stma.gov.gh/Local-Government-Minister-Inspects-Takoradi-Market-Circle-Project.php",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2026"
+        },
+        {
+          "title": "Linguistic landscape study of commercial intra-city vehicle inscriptions in an African city",
+          "institution": "Macrosociolinguistics and Minority Languages, RUDN University",
+          "url": "https://macrosociolingusictics.ru/MML/article/view/44817",
+          "license": "CC BY 4.0",
+          "year": "2024"
+        },
+        {
+          "title": "Landscape of inscriptions on commercial vehicles in a Ghanaian city",
+          "institution": "Springer Nature, Discover Cities",
+          "url": "https://link.springer.com/article/10.1007/s44327-025-00100-3",
+          "license": "CC BY-NC-ND 4.0",
+          "year": "2025"
+        },
+        {
+          "title": "Takoradi Main Station (OpenStreetMap node 3788680067)",
+          "institution": "OpenStreetMap contributors",
+          "url": "https://www.openstreetmap.org/node/3788680067",
+          "license": "ODbL 1.0",
+          "year": "2026"
+        }
+      ]
+    },
+    {
+      "id": "trn-tantri-station",
+      "catalogCode": "GH-TRN-010",
+      "name": "Tantri lorry station",
+      "kind": "Station",
+      "town": "Cape Coast",
+      "coordinates": "5.11283, -1.24141",
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-fante",
+        "ppl-oguaa"
+      ],
+      "summary": "Tantri, on the east side of Kotokuraba Market, is the main departure point for travellers leaving Cape Coast. Kotokuraba itself was laid out by the colonial government in the late 1930s, after trade moved up from the old beach market. Cape Coast got its first official lorry park in 1931, two years after Accra's.",
+      "relatedIds": [
+        "plc-kotokuraba-market",
+        "trn-1929-first-lorry-parks"
+      ],
+      "sources": [
+        {
+          "title": "Kotokuraba Market",
+          "institution": "Graphic Online",
+          "url": "https://www.graphic.com.gh/news/general-news/kotokuraba-market.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2022"
+        },
+        {
+          "title": "Ghana Private Road Transport Union (GPRTU): a pioneer trade union of the Trades Union Congress of Ghana (PhD thesis, full text)",
+          "institution": "University of Cape Coast Institutional Repository",
+          "url": "https://ir.ucc.edu.gh/server/api/core/bitstreams/0a991839-ca6d-45f0-924f-21e36a808910/content",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        },
+        {
+          "title": "Tantri Lorry Station (OpenStreetMap node 2021262294)",
+          "institution": "OpenStreetMap contributors",
+          "url": "https://www.openstreetmap.org/node/2021262294",
+          "license": "ODbL 1.0",
+          "year": "2026"
+        }
+      ]
+    },
+    {
+      "id": "trn-koforidua-station",
+      "catalogCode": "GH-TRN-011",
+      "name": "Koforidua lorry station",
+      "kind": "Station",
+      "town": "Koforidua",
+      "coordinates": "6.09392, -0.25649",
+      "year": "1929",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-new-juaben"
+      ],
+      "summary": "Koforidua was one of the first towns in the Gold Coast to get an official lorry park, in 1929, the same year as Accra and Sekondi. In the early 1930s it was the headquarters of the Gold Coast Motor Unions, and in 1966 disaffected bookmen around Koforidua, Nsawam and Asamankese registered the co-operative that grew into the national Co-operative Transport Association.",
+      "relatedIds": [
+        "plc-koforidua-bead-market",
+        "trn-gcta-cooperative",
+        "trn-1929-first-lorry-parks",
+        "wri-lawani-gprtu-history"
+      ],
+      "sources": [
+        {
+          "title": "Ghana Private Road Transport Union (GPRTU): a pioneer trade union of the Trades Union Congress of Ghana (PhD thesis, full text)",
+          "institution": "University of Cape Coast Institutional Repository",
+          "url": "https://ir.ucc.edu.gh/server/api/core/bitstreams/0a991839-ca6d-45f0-924f-21e36a808910/content",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        },
+        {
+          "title": "Koforidua Lorry Station (OpenStreetMap way 615824876)",
+          "institution": "OpenStreetMap contributors",
+          "url": "https://www.openstreetmap.org/way/615824876",
+          "license": "ODbL 1.0",
+          "year": "2026"
+        }
+      ]
+    },
+    {
+      "id": "trn-nkawkaw-station",
+      "catalogCode": "GH-TRN-012",
+      "name": "Nkawkaw lorry station",
+      "kind": "Station",
+      "town": "Nkawkaw",
+      "coordinates": "6.54321, -0.7603",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-kwahu"
+      ],
+      "summary": "Sjaak van der Geest collected about a third of his lorry inscriptions at stations in Techiman, Nkawkaw, Mpraeso and Kwahu-Tafo, where he could ask drivers and passengers what the words meant. In January 1985 the Daily Graphic reported that the Nkawkaw branch of the GPRTU had helped repair a local road.",
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "trn-slogan-anyway",
+        "wri-lawani-gprtu-history"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
+          "institution": "UvA-DARE, University of Amsterdam",
+          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        },
+        {
+          "title": "Ghana Private Road Transport Union (GPRTU): a pioneer trade union of the Trades Union Congress of Ghana (PhD thesis, full text)",
+          "institution": "University of Cape Coast Institutional Repository",
+          "url": "https://ir.ucc.edu.gh/server/api/core/bitstreams/0a991839-ca6d-45f0-924f-21e36a808910/content",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        },
+        {
+          "title": "Nkawkaw New Station (OpenStreetMap node 9652191537)",
+          "institution": "OpenStreetMap contributors",
+          "url": "https://www.openstreetmap.org/node/9652191537",
+          "license": "ODbL 1.0",
+          "year": "2026"
+        }
+      ]
+    },
+    {
+      "id": "trn-techiman-station",
+      "catalogCode": "GH-TRN-013",
+      "name": "Techiman bus terminal",
+      "kind": "Station",
+      "town": "Techiman",
+      "coordinates": "7.58445, -1.93775",
+      "regionIds": [
+        "reg-bono-east"
+      ],
+      "peopleIds": [
+        "ppl-techiman"
+      ],
+      "summary": "Van der Geest called Techiman probably the largest transhipment market in Ghana. In 1996 about a hundred wheelbarrows and four-wheeled pushcarts, called truck, carried goods between the lorries and the market, and they bore painted slogans much like the lorries did. Van der Geest recorded many of his inscriptions at the Techiman lorry station.",
+      "relatedIds": [
+        "plc-techiman-market",
+        "trn-truck-and-wheelbarrow",
+        "wri-van-der-geest-lorry-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
+          "institution": "UvA-DARE, University of Amsterdam",
+          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        },
+        {
+          "title": "Techiman Bus Terminal (OpenStreetMap way 1312320729)",
+          "institution": "OpenStreetMap contributors",
+          "url": "https://www.openstreetmap.org/way/1312320729",
+          "license": "ODbL 1.0",
+          "year": "2026"
+        }
+      ]
+    },
+    {
+      "id": "trn-tamale-main-station",
+      "catalogCode": "GH-TRN-014",
+      "name": "Tamale main lorry station",
+      "kind": "Station",
+      "town": "Tamale",
+      "coordinates": "9.40666, -0.84325",
+      "regionIds": [
+        "reg-northern"
+      ],
+      "peopleIds": [
+        "ppl-dagomba"
+      ],
+      "summary": "The main lorry station in Tamale, also called the Tamale-Bolgatanga station, sits close to the STC and Metro Mass terminals in the centre of the city. A 2016 study of its parking space counted five kinds of vehicle loading there: taxis, 207 Benz buses, Sprinter Benz buses, larger Benz buses and Yutong buses. Lawani's history of the GPRTU reproduces a photograph of the Tamale lorry park in 1955.",
+      "relatedIds": [
+        "plc-tamale-central-market",
+        "wri-lawani-gprtu-history"
+      ],
+      "sources": [
+        {
+          "title": "Application of Linear Programming in optimization of parking slot: A case study of Tamale-Bolgatanga lorry station in Ghana",
+          "institution": "International Journal of Emerging Technology and Advanced Engineering",
+          "url": "https://eprints.lmu.edu.ng/1369/1/IJETAE_1116_23.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2016"
+        },
+        {
+          "title": "Ghana Private Road Transport Union (GPRTU): a pioneer trade union of the Trades Union Congress of Ghana (PhD thesis, full text)",
+          "institution": "University of Cape Coast Institutional Repository",
+          "url": "https://ir.ucc.edu.gh/server/api/core/bitstreams/0a991839-ca6d-45f0-924f-21e36a808910/content",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        },
+        {
+          "title": "Trotro Station (OpenStreetMap node 1791481012)",
+          "institution": "OpenStreetMap contributors",
+          "url": "https://www.openstreetmap.org/node/1791481012",
+          "license": "ODbL 1.0",
+          "year": "2026"
+        }
+      ]
+    },
+    {
+      "id": "trn-bolgatanga-station",
+      "catalogCode": "GH-TRN-015",
+      "name": "Bolgatanga main lorry station",
+      "kind": "Station",
+      "town": "Bolgatanga",
+      "coordinates": "10.78515, -0.84762",
+      "regionIds": [
+        "reg-upper-east"
+      ],
+      "peopleIds": [
+        "ppl-frafra",
+        "ppl-gurensi"
+      ],
+      "summary": "GPRTU branches load at Bolgatanga's main lorry station, and OpenStreetMap shows its loading points for Tamale, Navrongo, Bawku, Walewale, Tongo and Bongo. In June 2022 the municipal chief executive began a monthly clean-up there with station masters, drivers and traders, and the Upper East GPRTU chairman promised to keep it going.",
+      "relatedIds": [
+        "plc-bolgatanga-market",
+        "trn-gprtu"
+      ],
+      "sources": [
+        {
+          "title": "Operation Clean Your Frontage launched in Bolgatanga",
+          "institution": "A1 Radio Bolgatanga",
+          "url": "https://www.a1radioonline.com/54538/operation-clean-your-frontage-launched-in-bolgatanga/index.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2022"
+        },
+        {
+          "title": "Youtong No. 1 Station (GPRTU of TUC) (OpenStreetMap node 5349015944)",
+          "institution": "OpenStreetMap contributors",
+          "url": "https://www.openstreetmap.org/node/5349015944",
+          "license": "ODbL 1.0",
+          "year": "2026"
+        }
+      ]
+    },
+    {
+      "id": "trn-wa-kejetia-station",
+      "catalogCode": "GH-TRN-016",
+      "name": "Wa main lorry station (Kejetia)",
+      "kind": "Station",
+      "town": "Wa",
+      "coordinates": "10.06286, -2.50719",
+      "regionIds": [
+        "reg-upper-west"
+      ],
+      "peopleIds": [
+        "ppl-wala"
+      ],
+      "summary": "Wa's main lorry station is known as Kejetia, after the great lorry park in Kumasi. The GPRTU and the regional Department of Gender held a public event there in December 2026 for the 16 Days of Activism against gender-based violence. Wa was one of three northern capitals, with Tamale and Bolgatanga, where motor tricycle taxis were introduced on hire purchase, and the Municipal Assembly sells them stickers even though their commercial use was then illegal.",
+      "words": [
+        {
+          "term": "Kejetia",
+          "meaning": "name borrowed from the main lorry station in Kumasi",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "trn-kejetia-station",
+        "trn-pragya",
+        "trn-gprtu"
+      ],
+      "sources": [
+        {
+          "title": "Upper West Gender Dept, GPRTU observe 16 Days of Activism Against GBV",
+          "institution": "Ghana News Agency",
+          "url": "https://gna.org.gh/2026/12/upper-west-gender-dept-gprtu-observe-16-days-of-activism-against-gbv/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2026"
+        },
+        {
+          "title": "Co-producing urban transport informality: evidence from owner-operator relations in the motor tricycle taxi industry in a Ghanaian town",
+          "institution": "International Development Planning Review, Liverpool University Press",
+          "url": "https://www.liverpooluniversitypress.co.uk/doi/full/10.3828/idpr.2022.16",
+          "license": "CC BY 4.0",
+          "year": "2022"
+        },
+        {
+          "title": "unnamed bus station, Zongo, Wa (OpenStreetMap way 441207713)",
+          "institution": "OpenStreetMap contributors",
+          "url": "https://www.openstreetmap.org/way/441207713",
+          "license": "ODbL 1.0",
+          "year": "2026"
+        }
+      ]
+    },
+    {
+      "id": "trn-ho-main-station",
+      "catalogCode": "GH-TRN-017",
+      "name": "Ho main lorry station",
+      "kind": "Station",
+      "town": "Ho",
+      "coordinates": "6.619, 0.47158",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe",
+        "ppl-asogli"
+      ],
+      "summary": "Ho's main lorry station was rebuilt together with a new block of market shops. In August 2026 traders and drivers complained that a drain at the station's exit had been filled in during the work and never restored, so rainwater pooled there. The Volta regional chairman of PROTOA blamed the reconstruction and asked for the drain to be reopened.",
+      "relatedIds": [
+        "plc-ho-central-market",
+        "trn-protoa"
+      ],
+      "sources": [
+        {
+          "title": "Poor drainage at Ho main lorry station raises sanitation, flooding concerns",
+          "institution": "Ghana News Agency",
+          "url": "https://gna.org.gh/2026/08/poor-drainage-at-ho-main-lorry-station-raises-sanitation-flooding-concerns",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2026"
+        },
+        {
+          "title": "unnamed bus station, Housing Road, Ho (OpenStreetMap way 1164702713)",
+          "institution": "OpenStreetMap contributors",
+          "url": "https://www.openstreetmap.org/way/1164702713",
+          "license": "ODbL 1.0",
+          "year": "2026"
+        }
+      ]
+    },
+    {
+      "id": "trn-mammy-wagon",
+      "catalogCode": "GH-TRN-018",
+      "name": "Mammy wagon",
+      "kind": "Vehicle",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-ga",
+        "ppl-akan"
+      ],
+      "summary": "The mammy wagon, also called the mammy truck or mammy lorry, was a British-made lorry with an open wooden body and bench seats, named after the market women who rode it to trade. Bedford and Austin dominated the early market so completely that Bedford became a name for any such lorry. In 1958 Joseph Kodzo, a parliamentary secretary in the CPP government, said there were no plans to phase it out, but in the 1960s it was judged too dangerous for city routes and moved to long-distance work. La drivers still carry a model mammy wagon on the staff that leads their Por Por processions.",
+      "words": [
+        {
+          "term": "watonkyene",
+          "meaning": "you have gone to get salt, from the salt, fish and tomato trade the lorries carried",
+          "language": "Twi"
+        },
+        {
+          "term": "tsolorley",
+          "meaning": "wooden lorry",
+          "language": "Ga"
+        },
+        {
+          "term": "boneshaker",
+          "meaning": "for the hard wooden seats on rough roads",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "wri-hart-african-automobility",
+        "wri-lewis-mammy-wagon-mottos",
+        "wri-feld-por-por-liner-notes",
+        "trn-la-drivers-union-por-por"
+      ],
+      "sources": [
+        {
+          "title": "African Automobility: Mammy Trucks in Twentieth-Century Ghana",
+          "institution": "International Association for the History of Transport, Traffic and Mobility",
+          "url": "https://t2m.org/african-automobility-mammy-trucks-in-twentieth-century-ghana",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2018"
+        },
+        {
+          "title": "Por Por: Honk Horn Music of Ghana, liner notes (SFW40541)",
+          "institution": "Smithsonian Folkways Recordings",
+          "url": "https://folkways-media.si.edu/docs/folkways/artwork/SFW40541.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2007"
+        },
+        {
+          "title": "Ghana Private Road Transport Union (GPRTU): a pioneer trade union of the Trades Union Congress of Ghana (PhD thesis, full text)",
+          "institution": "University of Cape Coast Institutional Repository",
+          "url": "https://ir.ucc.edu.gh/server/api/core/bitstreams/0a991839-ca6d-45f0-924f-21e36a808910/content",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        }
+      ]
+    },
+    {
+      "id": "trn-trotro",
+      "catalogCode": "GH-TRN-019",
+      "name": "Trotro",
+      "kind": "Vehicle",
+      "year": "1960s",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "By the 1960s some owners in Accra were using mammy trucks to carry passengers around the city, and these became the trotros, named after the threepence fare. After market liberalisation in the 1990s, second-hand vans and minibuses from Europe and North America took over the work. Trotros run on fill-and-go, leaving only when every seat is taken; a 2011 World Bank study counted about 6,000 on Accra's organised routes, and union leaders say unregistered 'floating' trotros now outnumber them.",
+      "words": [
+        {
+          "term": "tro",
+          "meaning": "threepence, the original fare; Hart gives it as the Ga word for three",
+          "language": "Ga"
+        }
+      ],
+      "relatedIds": [
+        "dir-accra-trotro-gtfs-2015",
+        "dir-commons-trotro",
+        "dir-mit-atlas-popular-transport-accra",
+        "wri-hart-automobility-technopolitics",
+        "wri-clayborne-owner-drivers-trotro",
+        "trn-1990s-second-hand-vans"
+      ],
+      "sources": [
+        {
+          "title": "African Automobility: Mammy Trucks in Twentieth-Century Ghana",
+          "institution": "International Association for the History of Transport, Traffic and Mobility",
+          "url": "https://t2m.org/african-automobility-mammy-trucks-in-twentieth-century-ghana",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2018"
+        },
+        {
+          "title": "Por Por: Honk Horn Music of Ghana, liner notes (SFW40541)",
+          "institution": "Smithsonian Folkways Recordings",
+          "url": "https://folkways-media.si.edu/docs/folkways/artwork/SFW40541.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2007"
+        },
+        {
+          "title": "Automobility, Technopolitics, and African Histories of Technology-in-Use in Twentieth Century Ghana",
+          "institution": "Technology's Stories",
+          "url": "https://www.technologystories.org/automobility-technopolitics-and-african-histories-of-technology-in-use-in-twentieth-century-ghana",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2015"
+        },
+        {
+          "title": "Informal Transport Workers in Accra: Livelihoods, Organisation and Issues",
+          "institution": "Global Labour Institute (Manchester)",
+          "url": "https://www.gli-manchester.net/wp-content/uploads/2024/08/Accra-Report-GLI-Edit-rev.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2023"
+        }
+      ]
+    },
+    {
+      "id": "trn-metro-mass-bus",
+      "catalogCode": "GH-TRN-020",
+      "name": "Metro Mass bus",
+      "kind": "Vehicle",
+      "year": "2003",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Metro Mass Transit began with 17 second-hand Fiat-Iveco buses given by the Italian government for a pilot service in Accra in October 2002. Later buses were bodied by Neoplan in Kumasi on DAF chassis paid for partly by the Dutch ORET programme, and more came from Yaxing in China and Tata in India. By 2015 the fleet had passed a thousand buses, running services in every region.",
+      "relatedIds": [
+        "trn-2003-metro-mass-transit"
+      ],
+      "sources": [
+        {
+          "title": "State Intervention in Public Transportation in Ghana",
+          "institution": "DergiPark",
+          "url": "https://dergipark.org.tr/en/download/article-file/481431",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2018"
+        },
+        {
+          "title": "Investing in public infrastructure: country case studies (ORET, Ghana buses)",
+          "institution": "Policy and Operations Evaluation Department (IOB), Netherlands Ministry of Foreign Affairs",
+          "url": "https://english.iob-evaluatie.nl/site/binaries/site-content/collections/documents/2015/07/01/investing-in-public-infrastructure-country-case-studies",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2015"
+        },
+        {
+          "title": "Metro Mass Transit Company Limited",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Metro_Mass_Transit_Company_Limited",
+          "license": "CC BY-SA 4.0",
+          "year": "2026"
+        }
+      ]
+    },
+    {
+      "id": "trn-aayalolo-bus",
+      "catalogCode": "GH-TRN-021",
+      "name": "Aayalolo bus",
+      "kind": "Vehicle",
+      "town": "Accra",
+      "year": "2016",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "Aayalolo was Accra's first bus rapid transit service, run on the Amasaman to Central Business District corridor under the Greater Accra Passenger Transport Executive. President Mahama inaugurated it on 25 November 2016 with buses holding 80 passengers and fitted with GPS, cameras, television screens and phone chargers. Further corridors from Adenta, the Tema Beach Road and Kasoa were planned, but the service ran only until May 2018.",
+      "relatedIds": [
+        "trn-circle-odawna-station",
+        "wri-gli-informal-transport-workers-accra"
+      ],
+      "sources": [
+        {
+          "title": "'Aayalolo' buses unveiled",
+          "institution": "Graphic Online",
+          "url": "https://www.graphic.com.gh/news/general-news/aayalolo-buses-unveiled.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2016"
+        },
+        {
+          "title": "Greater Accra Metropolitan Area (GAMA), Ghana: sustainable mobility profile",
+          "institution": "ICLEI Africa",
+          "url": "https://sustainablemobility.iclei.org/wp-content/uploads/2023/04/AFRICA_Accra_final.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2023"
+        }
+      ]
+    },
+    {
+      "id": "trn-okada",
+      "catalogCode": "GH-TRN-022",
+      "name": "Okada",
+      "kind": "Vehicle",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "Okada is the West African name for a motorcycle taxi, taken from Okada Air, a Nigerian airline, because the bikes got passengers through Lagos traffic as fast as a plane. Commercial motorcycles were outlawed in Ghana by the Road Traffic Regulations of 2012, yet transport workers estimated more than 500,000 in Greater Accra, and a riders' leader put the national figure at 800,000 in 2020. The Road Traffic (Amendment) Act of 2025 made commercial motorcycles legal, and the 2026 regulations require riders to belong to a union.",
+      "relatedIds": [
+        "trn-2012-okada-ban",
+        "trn-2025-okada-legalised",
+        "trn-okada-riders-associations",
+        "wri-gli-informal-transport-workers-accra"
+      ],
+      "sources": [
+        {
+          "title": "Okada (motorcycle taxi)",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Okada_(motorcycle_taxi)",
+          "license": "CC BY-SA 4.0",
+          "year": "2026"
+        },
+        {
+          "title": "Informal Transport Workers in Accra: Livelihoods, Organisation and Issues",
+          "institution": "Global Labour Institute (Manchester)",
+          "url": "https://www.gli-manchester.net/wp-content/uploads/2024/08/Accra-Report-GLI-Edit-rev.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2023"
+        },
+        {
+          "title": "Co-producing urban transport informality: evidence from owner-operator relations in the motor tricycle taxi industry in a Ghanaian town",
+          "institution": "International Development Planning Review, Liverpool University Press",
+          "url": "https://www.liverpooluniversitypress.co.uk/doi/full/10.3828/idpr.2022.16",
+          "license": "CC BY 4.0",
+          "year": "2022"
+        },
+        {
+          "title": "Road Traffic (Amendment) Act, 2025 (Act 1153)",
+          "institution": "Parliament of Ghana repository",
+          "url": "https://repository.parliament.gh/items/343880a3-69e4-4579-9ac5-d63db0e65277",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2025"
+        },
+        {
+          "title": "Stephen Attuh: A look at the 'okada' architecture under the new Road Traffic Regulations, 2026",
+          "institution": "3News",
+          "url": "https://3news.com/opinion/stephen-attuh-a-look-at-the-okada-architecture-under-the-new-road-traffic-regulations-2026",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2026"
+        }
+      ]
+    },
+    {
+      "id": "trn-pragya",
+      "catalogCode": "GH-TRN-023",
+      "name": "Pragya",
+      "kind": "Vehicle",
+      "regionIds": [
+        "reg-ashanti",
+        "reg-northern",
+        "reg-upper-west",
+        "reg-upper-east"
+      ],
+      "peopleIds": [],
+      "summary": "Pragya, also spelt pragia, is the name for the India-made passenger tricycle, and in Kumasi it is said to mean God's wonder gift. Tricycle taxis first spread in Tamale, Wa and Bolgatanga after a state micro-credit agency sold them to young people on hire purchase, and commercial drivers in Tamale protested against them in December 2015. By 2021 they were a main way of getting around Kumasi because they were cheap and could slip through traffic, and the 2025 Act made their commercial use legal.",
+      "words": [
+        {
+          "term": "pragya",
+          "meaning": "God's wonder gift, as glossed in Kumasi",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "trn-aboboyaa",
+        "trn-okada",
+        "dir-mit-atlas-popular-transport-accra",
+        "trn-2025-okada-legalised"
+      ],
+      "sources": [
+        {
+          "title": "'Pragya' rules Kumasi roads",
+          "institution": "Graphic Online",
+          "url": "https://www.graphic.com.gh/news/general-news/ghana-news-pragya-rules-kumasi-roads.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        },
+        {
+          "title": "Co-producing urban transport informality: evidence from owner-operator relations in the motor tricycle taxi industry in a Ghanaian town",
+          "institution": "International Development Planning Review, Liverpool University Press",
+          "url": "https://www.liverpooluniversitypress.co.uk/doi/full/10.3828/idpr.2022.16",
+          "license": "CC BY 4.0",
+          "year": "2022"
+        },
+        {
+          "title": "\"Pragyia\", \"Aboboyaa\" tricycle ban on Accra principal streets intensified",
+          "institution": "BusinessGhana (from Graphic Online)",
+          "url": "http://www.businessghana.com/site/news/general/292002/%E2%80%9CPragyia%E2%80%9D,-%E2%80%9CAboboyaa%E2%80%9D-tricycle-ban-on-Accra-principal-streets-intensified",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2023"
+        }
+      ]
+    },
+    {
+      "id": "trn-aboboyaa",
+      "catalogCode": "GH-TRN-024",
+      "name": "Aboboyaa (Motor King tricycle)",
+      "kind": "Vehicle",
+      "year": "2005",
+      "regionIds": [
+        "reg-northern",
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "The open tricycle with a trailer, sold as the Motor King and widely called aboboyaa, was brought to northern Ghana in 2005 by Zoomlion for collecting rubbish. Motor King opened an assembly plant in Tamale in 2007, which made the machines easy to buy and opened the way for tricycle taxis. In August 2023 the Greater Accra Regional Coordinating Council tightened its ban on pragya and aboboyaa tricycles on Accra's main streets.",
+      "words": [
+        {
+          "term": "aboboyaa",
+          "meaning": "the motor tricycle with an open cargo trailer",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "trn-pragya"
+      ],
+      "sources": [
+        {
+          "title": "Co-producing urban transport informality: evidence from owner-operator relations in the motor tricycle taxi industry in a Ghanaian town",
+          "institution": "International Development Planning Review, Liverpool University Press",
+          "url": "https://www.liverpooluniversitypress.co.uk/doi/full/10.3828/idpr.2022.16",
+          "license": "CC BY 4.0",
+          "year": "2022"
+        },
+        {
+          "title": "\"Pragyia\", \"Aboboyaa\" tricycle ban on Accra principal streets intensified",
+          "institution": "BusinessGhana (from Graphic Online)",
+          "url": "http://www.businessghana.com/site/news/general/292002/%E2%80%9CPragyia%E2%80%9D,-%E2%80%9CAboboyaa%E2%80%9D-tricycle-ban-on-Accra-principal-streets-intensified",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2023"
+        }
+      ]
+    },
+    {
+      "id": "trn-truck-and-wheelbarrow",
+      "catalogCode": "GH-TRN-025",
+      "name": "Truck and wheelbarrow",
+      "kind": "Vehicle",
+      "town": "Techiman",
+      "year": "1996",
+      "regionIds": [
+        "reg-bono-east",
+        "reg-ashanti"
+      ],
+      "peopleIds": [],
+      "summary": "Market porters move goods between lorries and stalls on wheelbarrows and four-wheeled pushcarts, which Ghanaians call truck. At Techiman in 1996 young men hired a wheelbarrow for 600 cedis a week, then about two pounds, and the barrows carried painted slogans just as the lorries did. Truck pushers are still a common sight at Kejetia in Kumasi.",
+      "relatedIds": [
+        "trn-techiman-station",
+        "trn-kejetia-station",
+        "wri-van-der-geest-lorry-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
+          "institution": "UvA-DARE, University of Amsterdam",
+          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        },
+        {
+          "title": "The Evolution of Kejetia: From Lorry Station to Market Hub",
+          "institution": "Graphic Online",
+          "url": "https://www.graphic.com.gh/news/general-news/the-evolution-of-kejetia-from-lorry-station-to-market-hub.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2024"
+        }
+      ]
+    },
+    {
+      "id": "trn-gprtu",
+      "catalogCode": "GH-TRN-026",
+      "name": "Ghana Private Road Transport Union (GPRTU)",
+      "kind": "Union",
+      "year": "1967",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "The GPRTU represents commercial drivers, vehicle owners, porters and station workers, has branches in all sixteen regions and belongs to the Trades Union Congress. It was formed in 1967 to replace the Ghana Motor Union, and its membership grew from about 30,000 in 2005 to 120,000 in 2011. Researchers link its strong place in the trotro trade to its close relationship with successive governments.",
+      "relatedIds": [
+        "trn-1967-gprtu-founded",
+        "trn-gold-coast-motor-union",
+        "wri-lawani-gprtu-history",
+        "wri-fouracre-union-power",
+        "wri-gli-informal-transport-workers-accra"
+      ],
+      "sources": [
+        {
+          "title": "Ghana Private Road Transport Union",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghana_Private_Road_Transport_Union",
+          "license": "CC BY-SA 4.0",
+          "year": "2026"
+        },
+        {
+          "title": "Ghana Private Road Transport Union (GPRTU): a pioneer trade union of the Trades Union Congress of Ghana (PhD thesis, full text)",
+          "institution": "University of Cape Coast Institutional Repository",
+          "url": "https://ir.ucc.edu.gh/server/api/core/bitstreams/0a991839-ca6d-45f0-924f-21e36a808910/content",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        },
+        {
+          "title": "Informal Transport Workers in Accra: Livelihoods, Organisation and Issues",
+          "institution": "Global Labour Institute (Manchester)",
+          "url": "https://www.gli-manchester.net/wp-content/uploads/2024/08/Accra-Report-GLI-Edit-rev.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2023"
+        }
+      ]
+    },
+    {
+      "id": "trn-protoa",
+      "catalogCode": "GH-TRN-027",
+      "name": "Progressive Transport Owners Association (PROTOA)",
+      "kind": "Union",
+      "year": "2005",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "PROTOA is a national association of vehicle owners in the trotro and taxi trades, founded in 2005. It claims 30 trotro branches in Accra, ran three of the thirteen branches at Neoplan Station in 2013, and has regional chairmen as far afield as the Volta Region.",
+      "relatedIds": [
+        "trn-neoplan-station",
+        "trn-ho-main-station",
+        "wri-gli-informal-transport-workers-accra"
+      ],
+      "sources": [
+        {
+          "title": "Informal Transport Workers in Accra: Livelihoods, Organisation and Issues",
+          "institution": "Global Labour Institute (Manchester)",
+          "url": "https://www.gli-manchester.net/wp-content/uploads/2024/08/Accra-Report-GLI-Edit-rev.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2023"
+        },
+        {
+          "title": "The Popular Niche Economy of a Ghanaian Bus Station: Departure from Informality",
+          "institution": "Africa Spectrum, SAGE and GIGA Hamburg",
+          "url": "https://journals.sagepub.com/doi/10.1177/000203971805300103",
+          "license": "CC BY-ND 3.0",
+          "year": "2018"
+        },
+        {
+          "title": "Poor drainage at Ho main lorry station raises sanitation, flooding concerns",
+          "institution": "Ghana News Agency",
+          "url": "https://gna.org.gh/2026/08/poor-drainage-at-ho-main-lorry-station-raises-sanitation-flooding-concerns",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2026"
+        }
+      ]
+    },
+    {
+      "id": "trn-gcta-cooperative",
+      "catalogCode": "GH-TRN-028",
+      "name": "Ghana Co-operative Transport Association (the Co-operative)",
+      "kind": "Union",
+      "year": "1967",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [],
+      "summary": "In August 1966 disaffected bookmen in the Eastern Region registered the Eastern Regional Transport Co-operative, working around Nsawam, Asamankese and Koforidua. It grew into the national Ghana Co-operative Transport Association in 1967, known on the road as the Coop. It operates in the trotro and taxi trades and admits both drivers and owners.",
+      "relatedIds": [
+        "trn-koforidua-station",
+        "trn-ashaiman-station",
+        "wri-lawani-gprtu-history"
+      ],
+      "sources": [
+        {
+          "title": "Ghana Private Road Transport Union (GPRTU): a pioneer trade union of the Trades Union Congress of Ghana (PhD thesis, full text)",
+          "institution": "University of Cape Coast Institutional Repository",
+          "url": "https://ir.ucc.edu.gh/server/api/core/bitstreams/0a991839-ca6d-45f0-924f-21e36a808910/content",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        },
+        {
+          "title": "Informal Transport Workers in Accra: Livelihoods, Organisation and Issues",
+          "institution": "Global Labour Institute (Manchester)",
+          "url": "https://www.gli-manchester.net/wp-content/uploads/2024/08/Accra-Report-GLI-Edit-rev.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2023"
+        }
+      ]
+    },
+    {
+      "id": "trn-gtpcwu",
+      "catalogCode": "GH-TRN-029",
+      "name": "General Transport, Petroleum and Chemical Workers Union (GTPCWU)",
+      "kind": "Union",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "The GTPCWU began as a union of workers in the formal transport and petroleum industries. As that base shrank it began recruiting trotro workers, and by 2023 it was a small but growing presence in Accra's trotro trade.",
+      "relatedIds": [
+        "wri-gli-informal-transport-workers-accra"
+      ],
+      "sources": [
+        {
+          "title": "Informal Transport Workers in Accra: Livelihoods, Organisation and Issues",
+          "institution": "Global Labour Institute (Manchester)",
+          "url": "https://www.gli-manchester.net/wp-content/uploads/2024/08/Accra-Report-GLI-Edit-rev.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2023"
+        }
+      ]
+    },
+    {
+      "id": "trn-amptocc",
+      "catalogCode": "GH-TRN-030",
+      "name": "Ashaiman Municipal Private Transport Operators Co-ordinating Council (AMPTOCC)",
+      "kind": "Union",
+      "town": "Ashaiman",
+      "year": "2012",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "AMPTOCC was formed in 2012 to end deadly fighting over route rights in Ashaiman, chiefly between the GPRTU and the Co-operative. Each of its eleven member branches nominates one person, pays GH₵50 a month into its welfare fund and votes for its leaders, who serve five-year terms.",
+      "relatedIds": [
+        "trn-ashaiman-station",
+        "trn-gprtu",
+        "trn-gcta-cooperative"
+      ],
+      "sources": [
+        {
+          "title": "Informal Transport Workers in Accra: Livelihoods, Organisation and Issues",
+          "institution": "Global Labour Institute (Manchester)",
+          "url": "https://www.gli-manchester.net/wp-content/uploads/2024/08/Accra-Report-GLI-Edit-rev.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2023"
+        }
+      ]
+    },
+    {
+      "id": "trn-mtua",
+      "catalogCode": "GH-TRN-031",
+      "name": "Motor Transport Union, Asante (MTUA)",
+      "kind": "Union",
+      "year": "1931",
+      "regionIds": [
+        "reg-ashanti",
+        "reg-bono"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "summary": "The Motor Transport Union of Asante was formed in 1931 with about 1,500 members and the Asantehene, Prempeh II, as patron. It represented drivers and owners in Kumasi, Bekwai, Sunyani and Wenchi and reached into the Northern Territories, which made it the widest of the motor unions of the 1930s.",
+      "relatedIds": [
+        "wri-lawani-gprtu-history",
+        "trn-gold-coast-motor-union"
+      ],
+      "sources": [
+        {
+          "title": "Ghana Private Road Transport Union (GPRTU): a pioneer trade union of the Trades Union Congress of Ghana (PhD thesis, full text)",
+          "institution": "University of Cape Coast Institutional Repository",
+          "url": "https://ir.ucc.edu.gh/server/api/core/bitstreams/0a991839-ca6d-45f0-924f-21e36a808910/content",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        }
+      ]
+    },
+    {
+      "id": "trn-gold-coast-motor-union",
+      "catalogCode": "GH-TRN-032",
+      "name": "Gold Coast Motor Union (later Ghana Motor Union)",
+      "kind": "Union",
+      "year": "1950",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Several motor unions, including the bookmen who ran loading at the lorry parks, joined to form the Gold Coast Motor Union in 1950. The union tried to make the bookmen account for the fees they took from drivers, and the dispute ended with the bookmen's work being banned in 1958. It later became the Ghana Motor Union, which was reconstituted as the GPRTU in 1967.",
+      "relatedIds": [
+        "trn-1958-bookmen-banned",
+        "trn-gprtu",
+        "wri-lawani-gprtu-history"
+      ],
+      "sources": [
+        {
+          "title": "Ghana Private Road Transport Union (GPRTU): a pioneer trade union of the Trades Union Congress of Ghana (PhD thesis, full text)",
+          "institution": "University of Cape Coast Institutional Repository",
+          "url": "https://ir.ucc.edu.gh/server/api/core/bitstreams/0a991839-ca6d-45f0-924f-21e36a808910/content",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        }
+      ]
+    },
+    {
+      "id": "trn-tudu-drivers-association",
+      "catalogCode": "GH-TRN-033",
+      "name": "Tudu Drivers' Association",
+      "kind": "Union",
+      "town": "Accra",
+      "year": "1930s",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-hausa-zongo"
+      ],
+      "summary": "Informants date the Tudu Drivers' Association to the early 1930s, when ex-servicemen drivers and northern traders in kola, cattle and horses founded it at the Tudu lorry park. E. K. Gbedemah was among its founders, and the association was drawn into nationalist politics in the late 1940s.",
+      "relatedIds": [
+        "trn-tudu-station"
+      ],
+      "sources": [
+        {
+          "title": "The Accra Tudu Lorry Park Drivers' Association and Politics in Ghana: 1930s-2000",
+          "institution": "ASC-TUFS Working Papers, Tokyo University of Foreign Studies",
+          "url": "https://www.tufs.ac.jp/asc/ASC2024%28Vol.%204%29.pdf",
+          "license": "CC BY 4.0",
+          "year": "2024"
+        }
+      ]
+    },
+    {
+      "id": "trn-la-drivers-union-por-por",
+      "catalogCode": "GH-TRN-034",
+      "name": "La Drivers Union Por Por Group",
+      "kind": "Union",
+      "town": "La, Accra",
+      "year": "2007",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-la",
+        "ppl-ga"
+      ],
+      "summary": "Por por is the music of squeeze-bulb horns played by the La Drivers Union, mainly at the funerals of drivers and other transport workers. The horns arrived with Indian traders by the 1930s, and drivers honked them to scare animals while mates pumped punctured tyres, later layering horn phrases over kpanlogo, adowa, asafo and agbadza bell patterns. Shortly before independence, La drivers stopped work to force the colonial government to drop a ban on the horns. Smithsonian Folkways released their album, Por Por: Honk Horn Music of Ghana, in 2007.",
+      "words": [
+        {
+          "term": "por por",
+          "meaning": "the sound of the squeeze-bulb horn, used as its name",
+          "language": "Ga"
+        }
+      ],
+      "relatedIds": [
+        "wri-feld-por-por-liner-notes",
+        "dir-folkways-ghana",
+        "wri-hart-african-automobility",
+        "trn-mammy-wagon"
+      ],
+      "sources": [
+        {
+          "title": "Por Por: Honk Horn Music of Ghana, liner notes (SFW40541)",
+          "institution": "Smithsonian Folkways Recordings",
+          "url": "https://folkways-media.si.edu/docs/folkways/artwork/SFW40541.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2007"
+        },
+        {
+          "title": "African Automobility: Mammy Trucks in Twentieth-Century Ghana",
+          "institution": "International Association for the History of Transport, Traffic and Mobility",
+          "url": "https://t2m.org/african-automobility-mammy-trucks-in-twentieth-century-ghana",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2018"
+        }
+      ]
+    },
+    {
+      "id": "trn-okada-riders-associations",
+      "catalogCode": "GH-TRN-035",
+      "name": "Okada riders' associations",
+      "kind": "Union",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "Okada riders in Accra organise in their own associations, such as the Accra Okada Riders Association and the Circle Okada Riders Association, which run okada stations with a chairman and two deputies, even while their trade was illegal. The Road Traffic Regulations of 2026 require every commercial rider to belong to a union or association of motorcycle, tricycle or quadricycle operators and set out those bodies' duties.",
+      "relatedIds": [
+        "trn-okada",
+        "trn-2026-road-traffic-regulations",
+        "wri-gli-informal-transport-workers-accra"
+      ],
+      "sources": [
+        {
+          "title": "Informal Transport Workers in Accra: Livelihoods, Organisation and Issues",
+          "institution": "Global Labour Institute (Manchester)",
+          "url": "https://www.gli-manchester.net/wp-content/uploads/2024/08/Accra-Report-GLI-Edit-rev.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2023"
+        },
+        {
+          "title": "Stephen Attuh: A look at the 'okada' architecture under the new Road Traffic Regulations, 2026",
+          "institution": "3News",
+          "url": "https://3news.com/opinion/stephen-attuh-a-look-at-the-okada-architecture-under-the-new-road-traffic-regulations-2026",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2026"
+        }
+      ]
+    },
+    {
+      "id": "trn-1902-first-motor-car",
+      "catalogCode": "GH-TRN-036",
+      "name": "First motor car in the Gold Coast",
+      "kind": "Milestone",
+      "year": "1902",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "The colonial government imported a steam-driven car for Governor Matthew Nathan in 1902, the first motor car in the Gold Coast. It did not last long, but it set off the building of motor roads and the import of more vehicles.",
+      "relatedIds": [
+        "wri-lawani-gprtu-history"
+      ],
+      "sources": [
+        {
+          "title": "Ghana Private Road Transport Union (GPRTU): a pioneer trade union of the Trades Union Congress of Ghana (PhD thesis, full text)",
+          "institution": "University of Cape Coast Institutional Repository",
+          "url": "https://ir.ucc.edu.gh/server/api/core/bitstreams/0a991839-ca6d-45f0-924f-21e36a808910/content",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        },
+        {
+          "title": "The Accra Tudu Lorry Park Drivers' Association and Politics in Ghana: 1930s-2000",
+          "institution": "ASC-TUFS Working Papers, Tokyo University of Foreign Studies",
+          "url": "https://www.tufs.ac.jp/asc/ASC2024%28Vol.%204%29.pdf",
+          "license": "CC BY 4.0",
+          "year": "2024"
+        }
+      ]
+    },
+    {
+      "id": "trn-1927-municipal-omnibus",
+      "catalogCode": "GH-TRN-037",
+      "name": "Municipal bus services begin",
+      "kind": "Milestone",
+      "year": "1927",
+      "regionIds": [
+        "reg-greater-accra",
+        "reg-ashanti",
+        "reg-western"
+      ],
+      "peopleIds": [],
+      "summary": "From 1927 the town councils of Accra, then Kumasi and Sekondi-Takoradi, ran municipal motor buses. In Accra they went out to Teshie through Christiansborg and Labadi, and to Achimota, Abose Okai and Korle Gonno, on routes reserved for them by bye-law.",
+      "relatedIds": [
+        "wri-lawani-gprtu-history"
+      ],
+      "sources": [
+        {
+          "title": "Ghana Private Road Transport Union (GPRTU): a pioneer trade union of the Trades Union Congress of Ghana (PhD thesis, full text)",
+          "institution": "University of Cape Coast Institutional Repository",
+          "url": "https://ir.ucc.edu.gh/server/api/core/bitstreams/0a991839-ca6d-45f0-924f-21e36a808910/content",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        },
+        {
+          "title": "Metro Mass Transit Company Limited",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Metro_Mass_Transit_Company_Limited",
+          "license": "CC BY-SA 4.0",
+          "year": "2026"
+        }
+      ]
+    },
+    {
+      "id": "trn-1929-first-lorry-parks",
+      "catalogCode": "GH-TRN-038",
+      "name": "First lorry parks open",
+      "kind": "Milestone",
+      "year": "1929",
+      "regionIds": [
+        "reg-greater-accra",
+        "reg-western",
+        "reg-eastern",
+        "reg-ashanti",
+        "reg-central"
+      ],
+      "peopleIds": [],
+      "summary": "Accra's first lorry park, the Rowe Road or Central Lorry Park, opened on 2 September 1929, followed the same year by parks in Sekondi and Koforidua, by Kumasi in 1930 and by Cape Coast in 1931. A park needed only a vacant central plot, usually leased for 99 years, a clerk, a policeman and a night watchman, and most were placed beside the main markets.",
+      "relatedIds": [
+        "trn-koforidua-station",
+        "trn-tantri-station",
+        "wri-stasik-bus-station-hustle",
+        "wri-lawani-gprtu-history"
+      ],
+      "sources": [
+        {
+          "title": "Ghana Private Road Transport Union (GPRTU): a pioneer trade union of the Trades Union Congress of Ghana (PhD thesis, full text)",
+          "institution": "University of Cape Coast Institutional Repository",
+          "url": "https://ir.ucc.edu.gh/server/api/core/bitstreams/0a991839-ca6d-45f0-924f-21e36a808910/content",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        },
+        {
+          "title": "Bus Station Hustle, chapter 2: From the Lorry Age to the Age of Hustle",
+          "institution": "Cambridge University Press",
+          "url": "https://www.cambridge.org/core/books/bus-station-hustle/from-the-lorry-age-to-the-age-of-hustle/0E6DF437B4435CA9C9E6ED7E0E140295",
+          "license": "CC BY-NC 4.0",
+          "year": "2025"
+        }
+      ]
+    },
+    {
+      "id": "trn-1934-motor-traffic-ordinance",
+      "catalogCode": "GH-TRN-039",
+      "name": "Motor Traffic Ordinance",
+      "kind": "Milestone",
+      "year": "1934",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Section 29(3) of the Motor Traffic Ordinance of 1934 said that from December 1935 driving licences would go only to people who could show some literacy. From January 1936 drivers whose licences had lapsed had to sit a fresh test that included it, and this angered the motor unions more than any other rule in the years before the strike of 1937.",
+      "relatedIds": [
+        "trn-1937-drivers-strike",
+        "wri-lawani-gprtu-history"
+      ],
+      "sources": [
+        {
+          "title": "Ghana Private Road Transport Union (GPRTU): a pioneer trade union of the Trades Union Congress of Ghana (PhD thesis, full text)",
+          "institution": "University of Cape Coast Institutional Repository",
+          "url": "https://ir.ucc.edu.gh/server/api/core/bitstreams/0a991839-ca6d-45f0-924f-21e36a808910/content",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        }
+      ]
+    },
+    {
+      "id": "trn-1937-drivers-strike",
+      "catalogCode": "GH-TRN-040",
+      "name": "Motor drivers' strike of 1937",
+      "kind": "Milestone",
+      "year": "1937",
+      "regionIds": [
+        "reg-greater-accra",
+        "reg-eastern",
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "After a mass meeting at Korle Gonno on 21 November 1937, motor unions across the colony struck from the next day. Delegates came from Asamankese, Suhum, Nsawam, Swedru, Prampram, Teshie, Nungua, British Togoland and other towns. The strike overlapped with the cocoa hold-up that had begun in October, so it has often been treated as part of it.",
+      "relatedIds": [
+        "trn-1934-motor-traffic-ordinance",
+        "wri-lawani-gprtu-history"
+      ],
+      "sources": [
+        {
+          "title": "Ghana Private Road Transport Union (GPRTU): a pioneer trade union of the Trades Union Congress of Ghana (PhD thesis, full text)",
+          "institution": "University of Cape Coast Institutional Repository",
+          "url": "https://ir.ucc.edu.gh/server/api/core/bitstreams/0a991839-ca6d-45f0-924f-21e36a808910/content",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        }
+      ]
+    },
+    {
+      "id": "trn-1940-pirate-lorries-labadi",
+      "catalogCode": "GH-TRN-041",
+      "name": "Complaint against 'pirate passenger lorries' on the Labadi road",
+      "kind": "Milestone",
+      "year": "1940",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-la"
+      ],
+      "summary": "On 31 May 1940 the President of the Accra Town Council complained to the Colonial Secretary that 'pirate passenger lorries' were carrying fares between Accra and Labadi. Jennifer Hart traces the trotro to drivers like these, whom officials condemned as pirates through the 1930s and 1940s.",
+      "relatedIds": [
+        "trn-trotro",
+        "wri-hart-automobility-technopolitics"
+      ],
+      "sources": [
+        {
+          "title": "Automobility, Technopolitics, and African Histories of Technology-in-Use in Twentieth Century Ghana",
+          "institution": "Technology's Stories",
+          "url": "https://www.technologystories.org/automobility-technopolitics-and-african-histories-of-technology-in-use-in-twentieth-century-ghana",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2015"
+        },
+        {
+          "title": "African Automobility: Mammy Trucks in Twentieth-Century Ghana",
+          "institution": "International Association for the History of Transport, Traffic and Mobility",
+          "url": "https://t2m.org/african-automobility-mammy-trucks-in-twentieth-century-ghana",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2018"
+        }
+      ]
+    },
+    {
+      "id": "trn-1958-bookmen-banned",
+      "catalogCode": "GH-TRN-042",
+      "name": "Bookmen banned from lorry parks",
+      "kind": "Milestone",
+      "year": "1958",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Bookmen controlled loading at the lorry parks, charging new drivers to enter and taking ten per cent of the fare from every full lorry. After a long dispute inside the Gold Coast Motor Union, the union and the government banned their activities in 1958.",
+      "relatedIds": [
+        "trn-gold-coast-motor-union",
+        "trn-gcta-cooperative"
+      ],
+      "sources": [
+        {
+          "title": "Ghana Private Road Transport Union (GPRTU): a pioneer trade union of the Trades Union Congress of Ghana (PhD thesis, full text)",
+          "institution": "University of Cape Coast Institutional Repository",
+          "url": "https://ir.ucc.edu.gh/server/api/core/bitstreams/0a991839-ca6d-45f0-924f-21e36a808910/content",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        }
+      ]
+    },
+    {
+      "id": "trn-1960-field-lorry-slogans",
+      "catalogCode": "GH-TRN-043",
+      "name": "First study of lorry slogans",
+      "kind": "Milestone",
+      "year": "1960",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "summary": "Margaret Field's Search for Security, published in 1960 from case reports of shrine visitors in Asante in 1956, was one of the first works to explain lorry inscriptions to western readers. Many texts in her collection answer envy in blunt terms, and van der Geest drew on it for his own study.",
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "wri-date-bah-vehicle-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
+          "institution": "UvA-DARE, University of Amsterdam",
+          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ]
+    },
+    {
+      "id": "trn-1965-state-transport-corporation",
+      "catalogCode": "GH-TRN-044",
+      "name": "State Transport Corporation formed",
+      "kind": "Milestone",
+      "year": "1965",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Intercity STC traces its roots to the Government Transport Department of 1909. On 9 March 1965 a legislative instrument made it a corporation, the State Transport Corporation, to run passenger services, and a haulage division followed in January 1968. It became a limited company in June 1995 and took the name Intercity STC Coaches in October 2003.",
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "Company Profile",
+          "institution": "Intercity STC Coaches Ltd",
+          "url": "https://stc.gov.gh/about",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2026"
+        }
+      ]
+    },
+    {
+      "id": "trn-1967-gprtu-founded",
+      "catalogCode": "GH-TRN-045",
+      "name": "GPRTU founded",
+      "kind": "Milestone",
+      "year": "1967",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "On 24 June 1967, at a meeting of the Ghana Motor Union chaired by Lieutenant-General J. A. Ankrah of the National Liberation Council, the union was reconstituted as the Ghana Private Road Transport Union. James Tawiah Kotey became national chairman, Yaw Ntoah vice chairman and J. K. Amoo general secretary. In December 1967 the new union struck over police arrests and court fines, and a 1968 committee of enquiry reported on the strike of 'tro-tro' and taxi drivers.",
+      "relatedIds": [
+        "trn-gprtu",
+        "trn-gold-coast-motor-union",
+        "wri-lawani-gprtu-history"
+      ],
+      "sources": [
+        {
+          "title": "Ghana Private Road Transport Union (GPRTU): a pioneer trade union of the Trades Union Congress of Ghana (PhD thesis, full text)",
+          "institution": "University of Cape Coast Institutional Repository",
+          "url": "https://ir.ucc.edu.gh/server/api/core/bitstreams/0a991839-ca6d-45f0-924f-21e36a808910/content",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        },
+        {
+          "title": "Ghana Private Road Transport Union",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghana_Private_Road_Transport_Union",
+          "license": "CC BY-SA 4.0",
+          "year": "2026"
+        }
+      ]
+    },
+    {
+      "id": "trn-1990s-second-hand-vans",
+      "catalogCode": "GH-TRN-046",
+      "name": "Second-hand vans arrive",
+      "kind": "Milestone",
+      "year": "1990s",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Market liberalisation in the 1990s brought a flood of second-hand vans and buses into Ghana, and drivers quickly turned them into trotros. The same changes drew many more young men into driving, which weakened the old apprenticeships that had made drivers respected men of skill.",
+      "relatedIds": [
+        "trn-trotro",
+        "wri-hart-automobility-technopolitics"
+      ],
+      "sources": [
+        {
+          "title": "Automobility, Technopolitics, and African Histories of Technology-in-Use in Twentieth Century Ghana",
+          "institution": "Technology's Stories",
+          "url": "https://www.technologystories.org/automobility-technopolitics-and-african-histories-of-technology-in-use-in-twentieth-century-ghana",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2015"
+        },
+        {
+          "title": "Informal Transport Workers in Accra: Livelihoods, Organisation and Issues",
+          "institution": "Global Labour Institute (Manchester)",
+          "url": "https://www.gli-manchester.net/wp-content/uploads/2024/08/Accra-Report-GLI-Edit-rev.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2023"
+        }
+      ]
+    },
+    {
+      "id": "trn-2003-metro-mass-transit",
+      "catalogCode": "GH-TRN-047",
+      "name": "Metro Mass Transit incorporated",
+      "kind": "Milestone",
+      "year": "2003",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "After a pilot service in Accra in October 2002, Metro Mass Transit was incorporated in March 2003 to replace the bankrupt Omnibus Service Authority. The government holds 45 per cent of the shares and six institutions, SSNIT, SIC, NIB, ADB, GOIL and Prudential Bank, hold the other 55.",
+      "relatedIds": [
+        "trn-metro-mass-bus"
+      ],
+      "sources": [
+        {
+          "title": "Company Profile",
+          "institution": "Metro Mass Transit Ltd",
+          "url": "https://mmt.gov.gh/company-profile",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2026"
+        },
+        {
+          "title": "Road transport services",
+          "institution": "Ministry of Transport, Ghana",
+          "url": "https://www.mot.gov.gh/4/1/road-transport-services",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2026"
+        },
+        {
+          "title": "Investing in public infrastructure: country case studies (ORET, Ghana buses)",
+          "institution": "Policy and Operations Evaluation Department (IOB), Netherlands Ministry of Foreign Affairs",
+          "url": "https://english.iob-evaluatie.nl/site/binaries/site-content/collections/documents/2015/07/01/investing-in-public-infrastructure-country-case-studies",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2015"
+        },
+        {
+          "title": "State Intervention in Public Transportation in Ghana",
+          "institution": "DergiPark",
+          "url": "https://dergipark.org.tr/en/download/article-file/481431",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2018"
+        }
+      ]
+    },
+    {
+      "id": "trn-2012-okada-ban",
+      "catalogCode": "GH-TRN-048",
+      "name": "Commercial motorcycles and tricycles banned",
+      "kind": "Milestone",
+      "year": "2012",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Regulation 128 of the Road Traffic Regulations, 2012 (LI 2180) barred the licensing authority from registering any motorcycle or tricycle to carry fare-paying passengers. Okada and tricycle taxis kept growing anyway, and some local assemblies collected fees from them.",
+      "relatedIds": [
+        "trn-okada",
+        "trn-pragya",
+        "trn-2025-okada-legalised"
+      ],
+      "sources": [
+        {
+          "title": "Co-producing urban transport informality: evidence from owner-operator relations in the motor tricycle taxi industry in a Ghanaian town",
+          "institution": "International Development Planning Review, Liverpool University Press",
+          "url": "https://www.liverpooluniversitypress.co.uk/doi/full/10.3828/idpr.2022.16",
+          "license": "CC BY 4.0",
+          "year": "2022"
+        }
+      ]
+    },
+    {
+      "id": "trn-2025-okada-legalised",
+      "catalogCode": "GH-TRN-049",
+      "name": "Okada and pragya made legal",
+      "kind": "Milestone",
+      "year": "2025",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Parliament passed the Road Traffic Amendment Bill under a certificate of urgency on 11 December 2025, and the President assented to it as Act 1153 on 24 December. The Act allows motorcycles, tricycles and quadricycles to be used for commercial transport, ending the ban of 2012.",
+      "relatedIds": [
+        "trn-okada",
+        "trn-pragya",
+        "trn-2012-okada-ban",
+        "trn-2026-road-traffic-regulations"
+      ],
+      "sources": [
+        {
+          "title": "Parliament passes Road Traffic Bill",
+          "institution": "Parliament of Ghana",
+          "url": "https://www.parliament.gh/news?CO=250",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2025"
+        },
+        {
+          "title": "Road Traffic (Amendment) Act, 2025 (Act 1153)",
+          "institution": "Parliament of Ghana repository",
+          "url": "https://repository.parliament.gh/items/343880a3-69e4-4579-9ac5-d63db0e65277",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2025"
+        },
+        {
+          "title": "Transport Minister launches nationwide sensitisation on the new road traffic laws and regulations",
+          "institution": "Ministry of Transport, Ghana",
+          "url": "https://www.mot.gov.gh/10/16/1/365/transport-minister-launches-nationwide-sensitisation-on-the-new-road-traffic-laws-and-regulations",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2026"
+        }
+      ]
+    },
+    {
+      "id": "trn-2026-road-traffic-regulations",
+      "catalogCode": "GH-TRN-050",
+      "name": "Road Traffic Regulations, 2026",
+      "kind": "Milestone",
+      "year": "2026",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Parliament approved the Road Traffic Regulations, 2026 (LI 2519) on 28 May 2026 to put Act 1153 into practice. The regulations set passenger limits for commercial motorcycles and tricycles and require their riders to join an operators' union, and the Ministry of Transport began a national campaign to explain them on 10 September 2026.",
+      "relatedIds": [
+        "trn-2025-okada-legalised",
+        "trn-okada-riders-associations"
+      ],
+      "sources": [
+        {
+          "title": "Transport Minister launches nationwide sensitisation on the new road traffic laws and regulations",
+          "institution": "Ministry of Transport, Ghana",
+          "url": "https://www.mot.gov.gh/10/16/1/365/transport-minister-launches-nationwide-sensitisation-on-the-new-road-traffic-laws-and-regulations",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2026"
+        },
+        {
+          "title": "Stephen Attuh: A look at the 'okada' architecture under the new Road Traffic Regulations, 2026",
+          "institution": "3News",
+          "url": "https://3news.com/opinion/stephen-attuh-a-look-at-the-okada-architecture-under-the-new-road-traffic-regulations-2026",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2026"
+        }
+      ]
+    },
+    {
+      "id": "trn-slogan-onyame-bekyere",
+      "catalogCode": "GH-TRN-051",
+      "name": "Onyame bɛkyerɛ",
+      "kind": "Slogan",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Onyame bɛkyerɛ, God will provide, is among the inscriptions Nana Ampadu listed at the end of Driverfo, his 1985 highlife hit about lorry drivers. Van der Geest's study of lorry inscriptions starts from that list.",
+      "words": [
+        {
+          "term": "Onyame bɛkyerɛ",
+          "meaning": "God will provide",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
+          "institution": "UvA-DARE, University of Amsterdam",
+          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "year": "1985"
+    },
+    {
+      "id": "trn-slogan-otan-nni-aduru",
+      "catalogCode": "GH-TRN-052",
+      "name": "Ɔtan nni aduru",
+      "kind": "Slogan",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Ɔtan nni aduru, hatred has no medicine, appears in Ampadu's list of inscriptions on new cars. Like other new-car texts, it answers the envy a new vehicle was expected to draw.",
+      "words": [
+        {
+          "term": "Ɔtan nni aduru",
+          "meaning": "hatred has no medicine",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
+          "institution": "UvA-DARE, University of Amsterdam",
+          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "year": "1985"
+    },
+    {
+      "id": "trn-slogan-aho-ya",
+      "catalogCode": "GH-TRN-053",
+      "name": "Aho ya",
+      "kind": "Slogan",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Aho ya means skin pain and stands for envy, and it was painted on new cars. Van der Geest notes that it and the related Ɛyɛ wo ya, it hurts you, both hint at witchcraft.",
+      "words": [
+        {
+          "term": "Aho ya",
+          "meaning": "skin pain, an idiom for envy",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
+          "institution": "UvA-DARE, University of Amsterdam",
+          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "year": "1985"
+    },
+    {
+      "id": "trn-slogan-odo-ye-owu",
+      "catalogCode": "GH-TRN-054",
+      "name": "Ɔdɔ yɛ owu",
+      "kind": "Slogan",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Ɔdɔ yɛ owu, love is death, is another of the new-car texts in Ampadu's song. A translator explained it to van der Geest as meaning that if you love someone deeply you are ready to die for them.",
+      "words": [
+        {
+          "term": "Ɔdɔ yɛ owu",
+          "meaning": "love is death",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
+          "institution": "UvA-DARE, University of Amsterdam",
+          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "year": "1985"
+    },
+    {
+      "id": "trn-slogan-sea-never-dry",
+      "catalogCode": "GH-TRN-055",
+      "name": "Sea never dry",
+      "kind": "Slogan",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Sea never dry says the vehicle will keep running as surely as the sea keeps its water. Van der Geest notes it also carries a sexual joke about never losing potency.",
+      "words": [
+        {
+          "term": "Sea never dry",
+          "meaning": "as the sea never dries up, this car will never stop going",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
+          "institution": "UvA-DARE, University of Amsterdam",
+          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "year": "1985"
+    },
+    {
+      "id": "trn-slogan-abele",
+      "catalogCode": "GH-TRN-056",
+      "name": "Abele",
+      "kind": "Slogan",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "Abele is the Ga word for corn, but people also shout it when they see something they like. It was painted on new vehicles and appears in Ampadu's list.",
+      "words": [
+        {
+          "term": "Abele",
+          "meaning": "corn; also called out to show delight in something",
+          "language": "Ga"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
+          "institution": "UvA-DARE, University of Amsterdam",
+          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "year": "1985"
+    },
+    {
+      "id": "trn-slogan-wano-pe-asem",
+      "catalogCode": "GH-TRN-057",
+      "name": "W'ano pɛ asɛm / Ɛfa wo ho bɛn?",
+      "kind": "Slogan",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Old cars often carried W'ano pɛ asɛm, you like to gossip, on the front, and Ɛfa wo ho bɛn?, is it any of your concern?, on the back for those who turned to look. The second line was still being painted on vehicles in Tarkwa in 2018.",
+      "words": [
+        {
+          "term": "W'ano pɛ asɛm",
+          "meaning": "you like to gossip",
+          "language": "Twi"
+        },
+        {
+          "term": "Ɛfa wo ho bɛn?",
+          "meaning": "is it any of your concern?",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "wri-eshun-tarkwa-vehicle-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
+          "institution": "UvA-DARE, University of Amsterdam",
+          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        },
+        {
+          "title": "Communicating identity through inscriptions on vehicles in the Tarkwa-Nsuaem Municipality (MPhil thesis)",
+          "institution": "University of Education, Winneba",
+          "url": "https://ir.uew.edu.gh/bitstream/handle/123456789/1085/Communicating%20identity%20through%20inscriptions%20on%20vehicles%20in%20the%20Tarkwa-Nsuaem%20Municipality.pdf?isAllowed=y&sequence=1",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2018"
+        }
+      ],
+      "year": "1985"
+    },
+    {
+      "id": "trn-slogan-ofie-mmosia",
+      "catalogCode": "GH-TRN-058",
+      "name": "Ofie mmosia",
+      "kind": "Slogan",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Ofie mmosia, house pebbles, refers to the relatives who share your house. The belief behind it is that those closest to you can do you the most harm through witchcraft.",
+      "words": [
+        {
+          "term": "Ofie mmosia",
+          "meaning": "house pebbles, meaning close relatives",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
+          "institution": "UvA-DARE, University of Amsterdam",
+          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "year": "1985"
+    },
+    {
+      "id": "trn-slogan-abusua-ye-dom",
+      "catalogCode": "GH-TRN-059",
+      "name": "Abusua yɛ dɔm",
+      "kind": "Slogan",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Abusua yɛ dɔm says the family is an army, a crowd that can turn against one of its own. Van der Geest links it to an old tension in Akan life between a person who prospers and the lineage that claims a share.",
+      "words": [
+        {
+          "term": "Abusua yɛ dɔm",
+          "meaning": "the matrilineage is an army; glossed as relatives become enemies",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
+          "institution": "UvA-DARE, University of Amsterdam",
+          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "year": "1985"
+    },
+    {
+      "id": "trn-slogan-abuburo-nkosua",
+      "catalogCode": "GH-TRN-060",
+      "name": "Abuburo nkosua",
+      "kind": "Slogan",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "The abuburo dove builds an open nest, yet its eggs are said never to spoil. Painted on a lorry, the name claims the same luck in the face of danger.",
+      "words": [
+        {
+          "term": "Abuburo nkosua",
+          "meaning": "dove's eggs",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
+          "institution": "UvA-DARE, University of Amsterdam",
+          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "year": "1985"
+    },
+    {
+      "id": "trn-slogan-enye-sei-ara",
+      "catalogCode": "GH-TRN-061",
+      "name": "Ɛnyɛ sei ara na mɛyɛ",
+      "kind": "Slogan",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Ɛnyɛ sei ara na mɛyɛ, I will not stay like this forever, is a driver's promise that hard times will end. It is one of the old-car texts in Ampadu's song.",
+      "words": [
+        {
+          "term": "Ɛnyɛ sei ara na mɛyɛ",
+          "meaning": "I will not stay like this forever",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
+          "institution": "UvA-DARE, University of Amsterdam",
+          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "year": "1985"
+    },
+    {
+      "id": "trn-slogan-sika-nti",
+      "catalogCode": "GH-TRN-062",
+      "name": "Sika nti",
+      "kind": "Slogan",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Sika nti, because of money, sums up why a driver puts up with the road. Ampadu sings it among the texts found on old cars.",
+      "words": [
+        {
+          "term": "Sika nti",
+          "meaning": "because of money",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
+          "institution": "UvA-DARE, University of Amsterdam",
+          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "year": "1985"
+    },
+    {
+      "id": "trn-slogan-onyame-nnae",
+      "catalogCode": "GH-TRN-063",
+      "name": "Onyame nnae",
+      "kind": "Slogan",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Onyame nnae, God does not sleep, tells anyone who wishes the driver harm that God is watching. Van der Geest lists it in the long appendix of inscriptions he collected.",
+      "words": [
+        {
+          "term": "Onyame nnae",
+          "meaning": "God does not sleep",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
+          "institution": "UvA-DARE, University of Amsterdam",
+          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ]
+    },
+    {
+      "id": "trn-slogan-obi-mmodenbo",
+      "catalogCode": "GH-TRN-064",
+      "name": "Obi mmɔdenbɔ yɛ obi ahi",
+      "kind": "Slogan",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Obi mmɔdenbɔ yɛ obi ahi says that one person's success annoys someone else. It is one of many lorry texts that answer the envy a vehicle owner expects to meet.",
+      "words": [
+        {
+          "term": "Obi mmɔdenbɔ yɛ obi ahi",
+          "meaning": "one person's hard work annoys another",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
+          "institution": "UvA-DARE, University of Amsterdam",
+          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ]
+    },
+    {
+      "id": "trn-slogan-anyway",
+      "catalogCode": "GH-TRN-065",
+      "name": "Anyway",
+      "kind": "Slogan",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-kwahu"
+      ],
+      "summary": "Van der Geest named his study after this inscription. He later met a driver whose first vehicle, a Datsun pick-up owned by his uncle, was called Anyway because whatever way you go, it will be all right, and the uncle, now an old man in Kwahu-Mpraeso, is known as Wɔfa Anyway.",
+      "words": [
+        {
+          "term": "Anyway",
+          "meaning": "whatever way you go, it will be all right",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
+          "institution": "UvA-DARE, University of Amsterdam",
+          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ]
+    },
+    {
+      "id": "trn-slogan-observers-are-worried",
+      "catalogCode": "GH-TRN-066",
+      "name": "Observers are worried",
+      "kind": "Slogan",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Observers are worried was a fairly common English inscription. Van der Geest traces it to the Twi idiom ani abɛrɛ, the eyes are ripe or red, which describes envy.",
+      "words": [
+        {
+          "term": "Observers are worried",
+          "meaning": "people who see me in my car are jealous",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
+          "institution": "UvA-DARE, University of Amsterdam",
+          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ]
+    },
+    {
+      "id": "trn-slogan-i-shall-return",
+      "catalogCode": "GH-TRN-067",
+      "name": "I shall return",
+      "kind": "Slogan",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "A prominent politician who owned trotros in Accra went into exile when Rawlings took power in 1979, and later all his vehicles were painted with I shall return. Van der Geest gives it as an example of a slogan whose meaning only the owner's story explains.",
+      "words": [
+        {
+          "term": "I shall return",
+          "meaning": "the owner's promise to come back from exile",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
+          "institution": "UvA-DARE, University of Amsterdam",
+          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "year": "1979"
+    },
+    {
+      "id": "trn-slogan-aboa-a-onni-dua",
+      "catalogCode": "GH-TRN-068",
+      "name": "Aboa a onni dua",
+      "kind": "Slogan",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Aboa a onni dua shortens a proverb: God drives away the flies for the animal that has no tail. On a lorry it gives thanks that God looks after those who cannot help themselves.",
+      "words": [
+        {
+          "term": "Aboa a onni dua",
+          "meaning": "the animal without a tail; God chases the flies away for it",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
+          "institution": "UvA-DARE, University of Amsterdam",
+          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ]
+    },
+    {
+      "id": "trn-slogan-kakra-yebedi-nti",
+      "catalogCode": "GH-TRN-069",
+      "name": "Kakra yɛbɛdi nti",
+      "kind": "Slogan",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Kakra yɛbɛdi nti, because of the little we eat, was printed on stickers rather than painted. Van der Geest saw printed stickers as a newer fashion with less of the owner's own story behind them.",
+      "words": [
+        {
+          "term": "Kakra yɛbɛdi nti",
+          "meaning": "because of the little we eat",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
+          "institution": "UvA-DARE, University of Amsterdam",
+          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ]
+    },
+    {
+      "id": "trn-slogan-allah-sarakyi",
+      "catalogCode": "GH-TRN-070",
+      "name": "Allah Sarakyi",
+      "kind": "Slogan",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-hausa-zongo"
+      ],
+      "summary": "Allah Sarakyi, Allah is King, was one of the Islamic inscriptions van der Geest recorded in the south. He expected such texts to be far more common on vehicles in northern Ghana.",
+      "words": [
+        {
+          "term": "Allah Sarakyi",
+          "meaning": "Allah is King",
+          "language": "Hausa"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
+          "institution": "UvA-DARE, University of Amsterdam",
+          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ]
+    },
+    {
+      "id": "trn-slogan-jar-bless",
+      "catalogCode": "GH-TRN-071",
+      "name": "Jar bless",
+      "kind": "Slogan",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Jar bless is a Rastafarian way of saying God bless. Its appearance among Ampadu's new-car texts reflects how Rastafarian music and style had become an ideal for young people in Ghana's towns.",
+      "words": [
+        {
+          "term": "Jar bless",
+          "meaning": "God bless, in Rastafarian style",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
+          "institution": "UvA-DARE, University of Amsterdam",
+          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "year": "1985"
+    },
+    {
+      "id": "trn-slogan-bisa-awurade",
+      "catalogCode": "GH-TRN-072",
+      "name": "Bisa Awurade",
+      "kind": "Slogan",
+      "regionIds": [
+        "reg-western"
+      ],
+      "peopleIds": [
+        "ppl-fante"
+      ],
+      "summary": "Bisa Awurade, ask God, was recorded on vehicles in both Tarkwa and Sekondi-Takoradi. A Takoradi driver said in 2023 that whenever trouble comes and you pray, everything will be all right.",
+      "words": [
+        {
+          "term": "Bisa Awurade",
+          "meaning": "ask God",
+          "language": "Fante"
+        }
+      ],
+      "relatedIds": [
+        "wri-asafo-adjei-sekondi-vehicle-landscape",
+        "wri-eshun-tarkwa-vehicle-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "Landscape of inscriptions on commercial vehicles in a Ghanaian city",
+          "institution": "Springer Nature, Discover Cities",
+          "url": "https://link.springer.com/article/10.1007/s44327-025-00100-3",
+          "license": "CC BY-NC-ND 4.0",
+          "year": "2025"
+        },
+        {
+          "title": "Communicating identity through inscriptions on vehicles in the Tarkwa-Nsuaem Municipality (MPhil thesis)",
+          "institution": "University of Education, Winneba",
+          "url": "https://ir.uew.edu.gh/bitstream/handle/123456789/1085/Communicating%20identity%20through%20inscriptions%20on%20vehicles%20in%20the%20Tarkwa-Nsuaem%20Municipality.pdf?isAllowed=y&sequence=1",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2018"
+        }
+      ],
+      "year": "2023"
+    },
+    {
+      "id": "trn-slogan-megyefo-te-ase",
+      "catalogCode": "GH-TRN-073",
+      "name": "Megyefo te ase",
+      "kind": "Slogan",
+      "regionIds": [
+        "reg-western"
+      ],
+      "peopleIds": [
+        "ppl-fante"
+      ],
+      "summary": "A Takoradi driver chose Megyefo te ase, my redeemer lives, after he survived a serious crash at Court Junction in 2021. He told researchers in 2023 that only God's help had kept him alive.",
+      "words": [
+        {
+          "term": "Megyefo te ase",
+          "meaning": "my redeemer lives",
+          "language": "Fante"
+        }
+      ],
+      "relatedIds": [
+        "wri-asafo-adjei-sekondi-vehicle-landscape"
+      ],
+      "sources": [
+        {
+          "title": "Landscape of inscriptions on commercial vehicles in a Ghanaian city",
+          "institution": "Springer Nature, Discover Cities",
+          "url": "https://link.springer.com/article/10.1007/s44327-025-00100-3",
+          "license": "CC BY-NC-ND 4.0",
+          "year": "2025"
+        }
+      ],
+      "year": "2023"
+    },
+    {
+      "id": "trn-slogan-nhyira-nka-boafo",
+      "catalogCode": "GH-TRN-074",
+      "name": "Nhyira nka boafo",
+      "kind": "Slogan",
+      "regionIds": [
+        "reg-western"
+      ],
+      "peopleIds": [
+        "ppl-fante"
+      ],
+      "summary": "A Takoradi taxi driver painted Nhyira nka boafo, blessed be the helper, to thank the person who lent him money to buy his car. He explained the choice to researchers in 2023.",
+      "words": [
+        {
+          "term": "Nhyira nka boafo",
+          "meaning": "blessed be the helper",
+          "language": "Fante"
+        }
+      ],
+      "relatedIds": [
+        "wri-asafo-adjei-sekondi-vehicle-landscape"
+      ],
+      "sources": [
+        {
+          "title": "Landscape of inscriptions on commercial vehicles in a Ghanaian city",
+          "institution": "Springer Nature, Discover Cities",
+          "url": "https://link.springer.com/article/10.1007/s44327-025-00100-3",
+          "license": "CC BY-NC-ND 4.0",
+          "year": "2025"
+        }
+      ],
+      "year": "2023"
+    },
+    {
+      "id": "trn-slogan-dwen-adwen-pa",
+      "catalogCode": "GH-TRN-075",
+      "name": "Dwen adwen pa ma wo nua",
+      "kind": "Slogan",
+      "regionIds": [
+        "reg-western"
+      ],
+      "peopleIds": [
+        "ppl-fante"
+      ],
+      "summary": "Dwen adwen pa ma wo nua asks people to wish their neighbours well. The Takoradi driver who chose it said there was too much hatred in society and people should look after one another.",
+      "words": [
+        {
+          "term": "Dwen adwen pa ma wo nua",
+          "meaning": "think good thoughts for your neighbour",
+          "language": "Fante"
+        }
+      ],
+      "relatedIds": [
+        "wri-asafo-adjei-sekondi-vehicle-landscape"
+      ],
+      "sources": [
+        {
+          "title": "Landscape of inscriptions on commercial vehicles in a Ghanaian city",
+          "institution": "Springer Nature, Discover Cities",
+          "url": "https://link.springer.com/article/10.1007/s44327-025-00100-3",
+          "license": "CC BY-NC-ND 4.0",
+          "year": "2025"
+        }
+      ],
+      "year": "2023"
+    },
+    {
+      "id": "trn-slogan-wo-ye-wo-ho-se-adofo",
+      "catalogCode": "GH-TRN-076",
+      "name": "Wo ye wo ho se adofo",
+      "kind": "Slogan",
+      "regionIds": [
+        "reg-western"
+      ],
+      "peopleIds": [
+        "ppl-fante"
+      ],
+      "summary": "A Takoradi driver picked Wo ye wo ho se adofo, you act as if you love me, for a neighbour who spoke ill of him every time they met. The slogan answers false friendship in public.",
+      "words": [
+        {
+          "term": "Wo ye wo ho se adofo",
+          "meaning": "you act as if you love me",
+          "language": "Fante"
+        }
+      ],
+      "relatedIds": [
+        "wri-asafo-adjei-sekondi-vehicle-landscape"
+      ],
+      "sources": [
+        {
+          "title": "Landscape of inscriptions on commercial vehicles in a Ghanaian city",
+          "institution": "Springer Nature, Discover Cities",
+          "url": "https://link.springer.com/article/10.1007/s44327-025-00100-3",
+          "license": "CC BY-NC-ND 4.0",
+          "year": "2025"
+        }
+      ],
+      "year": "2023"
+    },
+    {
+      "id": "trn-slogan-life-is-not-a-race",
+      "catalogCode": "GH-TRN-077",
+      "name": "Life is not a race",
+      "kind": "Slogan",
+      "regionIds": [
+        "reg-western"
+      ],
+      "peopleIds": [],
+      "summary": "The Takoradi driver behind Life is not a race said in 2023 that it was advice for young people, who are in too much of a hurry.",
+      "words": [
+        {
+          "term": "Life is not a race",
+          "meaning": "slow down; advice to the young",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "wri-asafo-adjei-sekondi-vehicle-landscape"
+      ],
+      "sources": [
+        {
+          "title": "Landscape of inscriptions on commercial vehicles in a Ghanaian city",
+          "institution": "Springer Nature, Discover Cities",
+          "url": "https://link.springer.com/article/10.1007/s44327-025-00100-3",
+          "license": "CC BY-NC-ND 4.0",
+          "year": "2025"
+        }
+      ],
+      "year": "2023"
+    },
+    {
+      "id": "trn-slogan-fear-not",
+      "catalogCode": "GH-TRN-078",
+      "name": "Fear not",
+      "kind": "Slogan",
+      "regionIds": [
+        "reg-western"
+      ],
+      "peopleIds": [],
+      "summary": "Fear not is shared by Christian and Muslim drivers. In Tarkwa a driver who painted Isaiah 41:10 came to be called Fear Not himself, and in Takoradi a driver who survived three crashes wrote Fear not, Allah is with you.",
+      "words": [
+        {
+          "term": "Fear not",
+          "meaning": "do not be afraid; from Isaiah 41:10, or with 'Allah is with you'",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "wri-eshun-tarkwa-vehicle-inscriptions",
+        "wri-asafo-adjei-sekondi-vehicle-landscape"
+      ],
+      "sources": [
+        {
+          "title": "Communicating identity through inscriptions on vehicles in the Tarkwa-Nsuaem Municipality (MPhil thesis)",
+          "institution": "University of Education, Winneba",
+          "url": "https://ir.uew.edu.gh/bitstream/handle/123456789/1085/Communicating%20identity%20through%20inscriptions%20on%20vehicles%20in%20the%20Tarkwa-Nsuaem%20Municipality.pdf?isAllowed=y&sequence=1",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2018"
+        },
+        {
+          "title": "Landscape of inscriptions on commercial vehicles in a Ghanaian city",
+          "institution": "Springer Nature, Discover Cities",
+          "url": "https://link.springer.com/article/10.1007/s44327-025-00100-3",
+          "license": "CC BY-NC-ND 4.0",
+          "year": "2025"
+        },
+        {
+          "title": "Por Por: Honk Horn Music of Ghana, liner notes (SFW40541)",
+          "institution": "Smithsonian Folkways Recordings",
+          "url": "https://folkways-media.si.edu/docs/folkways/artwork/SFW40541.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2007"
+        }
+      ]
+    },
+    {
+      "id": "trn-slogan-naagode-allah",
+      "catalogCode": "GH-TRN-079",
+      "name": "Naagode Allah",
+      "kind": "Slogan",
+      "regionIds": [
+        "reg-western"
+      ],
+      "peopleIds": [
+        "ppl-hausa-zongo"
+      ],
+      "summary": "Naagode Allah, thank you God, was recorded on vehicles in the Tarkwa-Nsuaem Municipality in 2018. The study notes that most Ghanaians take a Hausa slogan as a sign that the driver is Muslim.",
+      "words": [
+        {
+          "term": "Naagode Allah",
+          "meaning": "thank you, God",
+          "language": "Hausa"
+        }
+      ],
+      "relatedIds": [
+        "wri-eshun-tarkwa-vehicle-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "Communicating identity through inscriptions on vehicles in the Tarkwa-Nsuaem Municipality (MPhil thesis)",
+          "institution": "University of Education, Winneba",
+          "url": "https://ir.uew.edu.gh/bitstream/handle/123456789/1085/Communicating%20identity%20through%20inscriptions%20on%20vehicles%20in%20the%20Tarkwa-Nsuaem%20Municipality.pdf?isAllowed=y&sequence=1",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2018"
+        }
+      ],
+      "year": "2018"
+    },
+    {
+      "id": "trn-slogan-zaman-lafiya",
+      "catalogCode": "GH-TRN-080",
+      "name": "Zaman lafiya",
+      "kind": "Slogan",
+      "regionIds": [
+        "reg-western"
+      ],
+      "peopleIds": [
+        "ppl-hausa-zongo"
+      ],
+      "summary": "Zaman lafiya asks everyone in the community to live at peace with one another. It was recorded on a vehicle in Tarkwa in 2018.",
+      "words": [
+        {
+          "term": "Zaman lafiya",
+          "meaning": "living together in peace",
+          "language": "Hausa"
+        }
+      ],
+      "relatedIds": [
+        "wri-eshun-tarkwa-vehicle-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "Communicating identity through inscriptions on vehicles in the Tarkwa-Nsuaem Municipality (MPhil thesis)",
+          "institution": "University of Education, Winneba",
+          "url": "https://ir.uew.edu.gh/bitstream/handle/123456789/1085/Communicating%20identity%20through%20inscriptions%20on%20vehicles%20in%20the%20Tarkwa-Nsuaem%20Municipality.pdf?isAllowed=y&sequence=1",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2018"
+        }
+      ],
+      "year": "2018"
+    },
+    {
+      "id": "trn-slogan-allah-baka-lada",
+      "catalogCode": "GH-TRN-081",
+      "name": "Allah baka lada",
+      "kind": "Slogan",
+      "regionIds": [
+        "reg-western"
+      ],
+      "peopleIds": [
+        "ppl-hausa-zongo"
+      ],
+      "summary": "Allah baka lada, glossed by the Tarkwa study as God bless you, was painted on a vehicle together with the owner's name, Adizatu.",
+      "words": [
+        {
+          "term": "Allah baka lada",
+          "meaning": "God bless you",
+          "language": "Hausa"
+        }
+      ],
+      "relatedIds": [
+        "wri-eshun-tarkwa-vehicle-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "Communicating identity through inscriptions on vehicles in the Tarkwa-Nsuaem Municipality (MPhil thesis)",
+          "institution": "University of Education, Winneba",
+          "url": "https://ir.uew.edu.gh/bitstream/handle/123456789/1085/Communicating%20identity%20through%20inscriptions%20on%20vehicles%20in%20the%20Tarkwa-Nsuaem%20Municipality.pdf?isAllowed=y&sequence=1",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2018"
+        }
+      ],
+      "year": "2018"
+    },
+    {
+      "id": "trn-slogan-yesu-mo",
+      "catalogCode": "GH-TRN-082",
+      "name": "Yesu mo",
+      "kind": "Slogan",
+      "regionIds": [
+        "reg-western"
+      ],
+      "peopleIds": [
+        "ppl-wassa"
+      ],
+      "summary": "Yesu mo, thank you Jesus, shows how a slogan becomes a name: in Tarkwa both the vehicle and its driver were called Yesu mo in everyday talk.",
+      "words": [
+        {
+          "term": "Yesu mo",
+          "meaning": "thank you, Jesus",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-eshun-tarkwa-vehicle-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "Communicating identity through inscriptions on vehicles in the Tarkwa-Nsuaem Municipality (MPhil thesis)",
+          "institution": "University of Education, Winneba",
+          "url": "https://ir.uew.edu.gh/bitstream/handle/123456789/1085/Communicating%20identity%20through%20inscriptions%20on%20vehicles%20in%20the%20Tarkwa-Nsuaem%20Municipality.pdf?isAllowed=y&sequence=1",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2018"
+        }
+      ],
+      "year": "2018"
+    },
+    {
+      "id": "trn-slogan-if-7-plus-2-is-11",
+      "catalogCode": "GH-TRN-083",
+      "name": "If 7+2=11 who cares?",
+      "kind": "Slogan",
+      "regionIds": [
+        "reg-western"
+      ],
+      "peopleIds": [],
+      "summary": "If 7+2=11 who cares? was recorded in Tarkwa in 2018. A driver explained that nobody should be bothered about other people's affairs.",
+      "words": [
+        {
+          "term": "If 7+2=11 who cares?",
+          "meaning": "mind your own business",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "wri-eshun-tarkwa-vehicle-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "Communicating identity through inscriptions on vehicles in the Tarkwa-Nsuaem Municipality (MPhil thesis)",
+          "institution": "University of Education, Winneba",
+          "url": "https://ir.uew.edu.gh/bitstream/handle/123456789/1085/Communicating%20identity%20through%20inscriptions%20on%20vehicles%20in%20the%20Tarkwa-Nsuaem%20Municipality.pdf?isAllowed=y&sequence=1",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2018"
+        }
+      ],
+      "year": "2018"
+    },
+    {
+      "id": "trn-slogan-vote-for-god",
+      "catalogCode": "GH-TRN-084",
+      "name": "Vote for God",
+      "kind": "Slogan",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "Vote for God was among 438 slogans recorded at five Accra stations, from Abeka-Lapaz to Madina. The study sorted it with God dey and Trust in the Lord as statements of belief in God.",
+      "words": [
+        {
+          "term": "Vote for God",
+          "meaning": "choose God above every other loyalty",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "wri-kenin-ghanaian-values-in-motion"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian values in motion: A content analysis of slogans on commercial vehicles in Accra",
+          "institution": "Taylor & Francis, Journal for Cultural Research",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/14797585.2024.2364636",
+          "license": "CC BY-NC-ND 4.0",
+          "year": "2024"
+        }
+      ]
+    },
+    {
+      "id": "trn-slogan-god-dey",
+      "catalogCode": "GH-TRN-085",
+      "name": "God dey",
+      "kind": "Slogan",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "God dey, Pidgin for God is there, was recorded on commercial vehicles at Accra's main stations. Religious slogans made up most of the 438 the study collected.",
+      "words": [
+        {
+          "term": "God dey",
+          "meaning": "God is there",
+          "language": "Ghanaian Pidgin"
+        }
+      ],
+      "relatedIds": [
+        "wri-kenin-ghanaian-values-in-motion"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian values in motion: A content analysis of slogans on commercial vehicles in Accra",
+          "institution": "Taylor & Francis, Journal for Cultural Research",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/14797585.2024.2364636",
+          "license": "CC BY-NC-ND 4.0",
+          "year": "2024"
+        }
+      ]
+    },
+    {
+      "id": "trn-slogan-accra-stay-by-plan",
+      "catalogCode": "GH-TRN-086",
+      "name": "Accra stay by plan",
+      "kind": "Slogan",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "Accra stay by plan says that life in Accra runs on planning. The Accra study read it as a call to prudence.",
+      "words": [
+        {
+          "term": "Accra stay by plan",
+          "meaning": "life in Accra needs careful planning",
+          "language": "Ghanaian Pidgin"
+        }
+      ],
+      "relatedIds": [
+        "wri-kenin-ghanaian-values-in-motion"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian values in motion: A content analysis of slogans on commercial vehicles in Accra",
+          "institution": "Taylor & Francis, Journal for Cultural Research",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/14797585.2024.2364636",
+          "license": "CC BY-NC-ND 4.0",
+          "year": "2024"
+        }
+      ]
+    },
+    {
+      "id": "trn-slogan-no-food-for-lazy-man",
+      "catalogCode": "GH-TRN-087",
+      "name": "No food for lazy man",
+      "kind": "Slogan",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "No food for lazy man praises hard work. The Accra study points out that it echoes Paul's letter, he who does not work shall not eat, so even this everyday slogan has a religious root.",
+      "words": [
+        {
+          "term": "No food for lazy man",
+          "meaning": "whoever will not work should not eat",
+          "language": "Ghanaian Pidgin"
+        }
+      ],
+      "relatedIds": [
+        "wri-kenin-ghanaian-values-in-motion"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian values in motion: A content analysis of slogans on commercial vehicles in Accra",
+          "institution": "Taylor & Francis, Journal for Cultural Research",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/14797585.2024.2364636",
+          "license": "CC BY-NC-ND 4.0",
+          "year": "2024"
+        }
+      ]
+    },
+    {
+      "id": "trn-slogan-envy-no-man",
+      "catalogCode": "GH-TRN-088",
+      "name": "Envy no man",
+      "kind": "Slogan",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "Envy no man appears in Ampadu's 1985 list of new-car texts and was recorded again at Accra stations in a study published in 2024, which read it as a call to contentment.",
+      "words": [
+        {
+          "term": "Envy no man",
+          "meaning": "be content with what you have",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "wri-kenin-ghanaian-values-in-motion"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
+          "institution": "UvA-DARE, University of Amsterdam",
+          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        },
+        {
+          "title": "Ghanaian values in motion: A content analysis of slogans on commercial vehicles in Accra",
+          "institution": "Taylor & Francis, Journal for Cultural Research",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/14797585.2024.2364636",
+          "license": "CC BY-NC-ND 4.0",
+          "year": "2024"
+        }
+      ],
+      "year": "1985"
+    },
+    {
+      "id": "trn-slogan-alhamdu-lillah",
+      "catalogCode": "GH-TRN-089",
+      "name": "Alhamdu lillah",
+      "kind": "Slogan",
+      "regionIds": [
+        "reg-greater-accra",
+        "reg-western"
+      ],
+      "peopleIds": [
+        "ppl-hausa-zongo"
+      ],
+      "summary": "Alhamdu lillah, praise be to God, was recorded in Accra and, as Al-Hamdu Lillahi, in Tarkwa. Praise slogans like it often show the owner's faith at a glance.",
+      "words": [
+        {
+          "term": "Alhamdu lillah",
+          "meaning": "praise be to God",
+          "language": "Arabic"
+        }
+      ],
+      "relatedIds": [
+        "wri-kenin-ghanaian-values-in-motion",
+        "wri-eshun-tarkwa-vehicle-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian values in motion: A content analysis of slogans on commercial vehicles in Accra",
+          "institution": "Taylor & Francis, Journal for Cultural Research",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/14797585.2024.2364636",
+          "license": "CC BY-NC-ND 4.0",
+          "year": "2024"
+        },
+        {
+          "title": "Communicating identity through inscriptions on vehicles in the Tarkwa-Nsuaem Municipality (MPhil thesis)",
+          "institution": "University of Education, Winneba",
+          "url": "https://ir.uew.edu.gh/bitstream/handle/123456789/1085/Communicating%20identity%20through%20inscriptions%20on%20vehicles%20in%20the%20Tarkwa-Nsuaem%20Municipality.pdf?isAllowed=y&sequence=1",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2018"
+        }
+      ]
+    },
+    {
+      "id": "trn-slogan-mv-labadi",
+      "catalogCode": "GH-TRN-090",
+      "name": "M.V. Labadi",
+      "kind": "Slogan",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-la"
+      ],
+      "summary": "The pioneer La transport owner Ataa Anangbi Anangfio named his vehicles M.V. Labadi, linking La to the MV Aureol, a British passenger ship popular in the 1940s. The La Drivers Union Por Por Group's album has a track called M.V. Labadi.",
+      "words": [
+        {
+          "term": "M.V. Labadi",
+          "meaning": "motor vessel Labadi, after the ocean liner MV Aureol",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "wri-feld-por-por-liner-notes",
+        "trn-la-drivers-union-por-por"
+      ],
+      "sources": [
+        {
+          "title": "Por Por: Honk Horn Music of Ghana, liner notes (SFW40541)",
+          "institution": "Smithsonian Folkways Recordings",
+          "url": "https://folkways-media.si.edu/docs/folkways/artwork/SFW40541.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2007"
+        }
+      ]
+    },
+    {
+      "id": "trn-slogan-modin-sane",
+      "catalogCode": "GH-TRN-091",
+      "name": "Modin sane",
+      "kind": "Slogan",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "Modin sane, the black man's story, was the name of Ofoli Kuma's trotro. He was buried in a coffin made as a copy of it, one of the vehicle coffins Accra carpenters such as Paa Joe make.",
+      "words": [
+        {
+          "term": "Modin sane",
+          "meaning": "the black man's story",
+          "language": "Ga"
+        }
+      ],
+      "relatedIds": [
+        "wri-feld-por-por-liner-notes"
+      ],
+      "sources": [
+        {
+          "title": "Por Por: Honk Horn Music of Ghana, liner notes (SFW40541)",
+          "institution": "Smithsonian Folkways Recordings",
+          "url": "https://folkways-media.si.edu/docs/folkways/artwork/SFW40541.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2007"
+        }
+      ]
+    },
+    {
+      "id": "trn-slogan-no-condition-is-permanent",
+      "catalogCode": "GH-TRN-092",
+      "name": "No condition is permanent",
+      "kind": "Slogan",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "No condition is permanent belongs to the older tradition of mantle and tailgate names and could still be seen on Accra trotros in 2007. It shares its message with Ɛnyɛ sei ara na mɛyɛ.",
+      "words": [
+        {
+          "term": "No condition is permanent",
+          "meaning": "hard times and good times both pass",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "wri-feld-por-por-liner-notes"
+      ],
+      "sources": [
+        {
+          "title": "Por Por: Honk Horn Music of Ghana, liner notes (SFW40541)",
+          "institution": "Smithsonian Folkways Recordings",
+          "url": "https://folkways-media.si.edu/docs/folkways/artwork/SFW40541.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2007"
+        }
+      ]
+    },
+    {
+      "id": "trn-slogan-wages-of-sin-is-death",
+      "catalogCode": "GH-TRN-093",
+      "name": "The wages of sin is death",
+      "kind": "Slogan",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "A mammy truck carrying The wages of sin is death appears in a photograph printed under the heading Lorry Slogans in the newspaper Mate Wayo on 2 March 1971. The print is held by the Information Services Department in Accra.",
+      "words": [
+        {
+          "term": "The wages of sin is death",
+          "meaning": "a Bible verse (Romans 6:23)",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "wri-hart-african-automobility",
+        "trn-mammy-wagon"
+      ],
+      "sources": [
+        {
+          "title": "African Automobility: Mammy Trucks in Twentieth-Century Ghana",
+          "institution": "International Association for the History of Transport, Traffic and Mobility",
+          "url": "https://t2m.org/african-automobility-mammy-trucks-in-twentieth-century-ghana",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2018"
+        }
+      ],
+      "year": "1971"
+    }
+  ]
+}
