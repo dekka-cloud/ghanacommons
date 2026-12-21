@@ -69,7 +69,7 @@ const ITEMS: Item[] = [
   {
     q: "How do I get the data?",
     a: [`Every collection is a JSON file under ${SITE.url.replace("https://", "")}/api/v1, and all.json holds the whole library in one file. There is no key and no rate limit, and the files can be fetched from a page on any other site.`],
-    link: { href: "/open-data", label: "See the open data page" },
+    link: { href: "/developers", label: "See the page for developers" },
   },
   {
     q: "Can search engines and AI assistants use it?",

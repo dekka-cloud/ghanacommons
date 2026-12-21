@@ -23,7 +23,7 @@ There are twelve collections, each at its own address.
 - `/archives` points to outside archives, museums and collections.
 - `/reading` shelves books and papers on Ghanaian history and culture, and 36 that are out of copyright open in a reader on the site.
 
-The same records are published as JSON at `/api/v1/<collection>.json`, and `/open-data` explains the files and their licences.
+The same records are published as JSON at `/api/v1/<collection>.json`, and `/developers` explains the files and their licences.
 
 ## Running it
 

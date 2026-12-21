@@ -58,10 +58,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 An open library of Ghanaian culture, free to read and to reuse.
               </p>
               <p className="t-small t-mute" style={{ marginTop: 20, maxWidth: "46ch" }}>
+                Curated by{" "}
                 <a className="link" href="https://dekka.cloud" rel="noreferrer">
                   Dekka
-                </a>{" "}
-                put this library together while studying what personal data looks like in Ghana, when the open data we needed was spread over many separate sources. It is for anyone who builds for Ghana and wants to know the people they are building for.
+                </a>
+                .
               </p>
               <p className="t-small t-mute" style={{ marginTop: 12, maxWidth: "46ch" }}>
                 Text and data are CC BY-SA 4.0. Museum photographs are in the public domain or CC BY 4.0, and every picture carries its own credit.
@@ -82,7 +83,7 @@ An open library of Ghanaian culture, free to read and to reuse.
                 <h2>Project</h2>
                 <ul>
                   <li>
-                    <Link href="/open-data">Open data</Link>
+                    <Link href="/developers">For developers</Link>
                   </li>
                   <li>
                     <a href={SITE.repo} rel="noreferrer">

@@ -874,6 +874,59 @@ html.dark .rd-fig img { mix-blend-mode: normal; filter: grayscale(1) brightness(
 .legal li { padding-left: 22px; position: relative; }
 .legal li::before { content: ""; position: absolute; left: 0; top: 0.78em; width: 10px; height: 1.5px; background: var(--ink); }
 
+/* For developers: the facts of the API, a file to try, and tables of fields. */
+.dev-facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-block: 1px solid var(--line); }
+.dev-facts > div { padding: 18px 20px 20px 0; min-width: 0; }
+.dev-facts > div + div { padding-left: 20px; border-left: 1px solid var(--line); }
+.dev-facts dt { font-size: 14px; color: var(--mute); margin-bottom: 6px; }
+.dev-facts dd { font-size: 16px; overflow-wrap: anywhere; }
+.dev-facts code, .dev-table code, .dev-prefixes code, .api code, .api pre { font-family: var(--font-mono); font-size: 13.5px; }
+.api-pick { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.api-box { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.api-line { display: flex; align-items: center; gap: 14px; padding: 14px 18px; border-bottom: 1px solid var(--line); min-width: 0; }
+.api-line code { overflow-x: auto; white-space: nowrap; scrollbar-width: none; flex: 1; min-width: 0; }
+.api-verb { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.04em; padding: 3px 8px; border-radius: 5px; background: var(--ink); color: var(--bg); flex: none; }
+.api-meta { font-size: 14px; color: var(--mute); white-space: nowrap; flex: none; font-variant-numeric: tabular-nums; }
+.api-ask { border-bottom: 1px solid var(--line); }
+.api-langs { display: flex; align-items: center; gap: 4px; padding: 8px 10px 0; }
+.api-langs button { height: 32px; padding: 0 10px; border-radius: 7px; font-size: 14px; color: var(--mute); }
+.api-langs button[aria-pressed="true"] { color: var(--ink); background: var(--wash); }
+.api-langs .api-copy, .api-run { margin-left: auto; color: var(--ink); border: 1px solid var(--line); border-radius: 999px; height: 30px; padding: 0 14px; font-size: 14px; min-width: 68px; }
+.api pre { margin: 0; padding: 14px 18px 18px; overflow: auto; white-space: pre; line-height: 1.6; tab-size: 2; }
+.api-status { display: flex; align-items: center; gap: 12px; padding: 10px 10px 10px 18px; font-size: 14px; color: var(--mute); border-bottom: 1px solid var(--line); min-height: 51px; }
+.api-ok { font-family: var(--font-mono); font-size: 12px; padding: 3px 8px; border-radius: 5px; background: oklch(0.93 0.06 150); color: oklch(0.34 0.09 150); }
+html.dark .api-ok { background: oklch(0.32 0.06 150); color: oklch(0.86 0.1 150); }
+.api-ok[data-ok="false"] { background: var(--wash); color: var(--ink); }
+.api-answer pre { height: 380px; background: var(--wash); }
+.api-answer pre[data-empty="true"] { background: repeating-linear-gradient(180deg, var(--wash) 0 21.6px, transparent 21.6px 22px); opacity: 0.6; }
+@media (hover: hover) { .api-langs button:hover, .api-run:hover { color: var(--ink); border-color: var(--ink); } }
+.dev-table { width: 100%; border-collapse: collapse; font-size: 16px; }
+.dev-table th, .dev-table td { text-align: left; vertical-align: baseline; padding: 13px 0; border-top: 1px solid var(--line); font-weight: 400; }
+.dev-table tr:last-child th, .dev-table tr:last-child td { border-bottom: 1px solid var(--line); }
+.dev-table th { width: 11rem; padding-right: 20px; white-space: nowrap; }
+.dev-table td { color: var(--mute); }
+.dev-prefixes { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 24px; font-size: 15px; }
+.dev-prefixes li { display: flex; gap: 12px; align-items: baseline; }
+.dev-prefixes code { width: 3.6rem; flex: none; }
+.dev-prefixes span { color: var(--mute); }
+.dev-recipes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px clamp(20px, 3vw, 40px); }
+.dev-recipes > div { min-width: 0; }
+.dev-recipes h3 { font-size: 16px; font-weight: 500; margin-bottom: 12px; }
+.dev-recipes .code { padding-top: 52px; }
+.dev-credit .code { padding-right: 96px; white-space: pre-wrap; }
+@media (max-width: 1100px) { .dev-recipes { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 700px) {
+  .dev-facts { grid-template-columns: minmax(0, 1fr); }
+  .dev-facts > div, .dev-facts > div + div { padding: 14px 0; border-left: 0; }
+  .dev-facts > div + div { border-top: 1px solid var(--line); }
+  .api-pick { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: calc(var(--pad) * -1); padding-inline: var(--pad); }
+  .api-line { flex-wrap: wrap; gap: 8px 12px; }
+  .api-line code { flex-basis: 100%; order: 3; }
+  .api-answer pre { height: 300px; }
+  .dev-table th { width: auto; display: block; padding-bottom: 0; border-bottom: 0 !important; }
+  .dev-table td { display: block; border-top: 0; padding-top: 4px; }
+}
+
 /* Questions and answers: each question opens its answer. */
 .faq { max-width: 54rem; padding-bottom: clamp(24px, 4vw, 56px); interpolate-size: allow-keywords; }
 .faq details { border-top: 1px solid var(--line); }

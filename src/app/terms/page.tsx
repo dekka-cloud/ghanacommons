@@ -25,7 +25,7 @@ export default function Terms() {
           . You may copy them, change them and build on them, for money or not, as long as you credit Ghana Commons with a link to the page you used and share what you make from them under the same licence.
         </p>
         <p>
-          The same records are published as JSON files, described on the <Link className="link" href="/open-data">open data page</Link>. They need no key and have no rate limit. Please keep your own copy of a file if you need it often, so that the library stays quick for everyone.
+          The same records are published as JSON files, described on the <Link className="link" href="/developers">page for developers</Link>. They need no key and have no rate limit. Please keep your own copy of a file if you need it often, so that the library stays quick for everyone.
         </p>
 
         <h2>Pictures, drawings and books</h2>

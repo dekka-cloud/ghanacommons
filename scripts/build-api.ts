@@ -134,7 +134,7 @@ ${PAGES.map(([key, title, api, about]) => `- [${title}](${SITE_URL}/${key}/): ${
 
 ## Data
 
-- [Open data](${SITE_URL}/open-data/): how the files are laid out and how records link to each other.
+- [For developers](${SITE_URL}/developers/): how the files are laid out, how records link to each other, and code to start from.
 - [Index of the JSON files](${SITE_URL}/api/v1/index.json): every collection with its count and address.
 - [Everything in one file](${SITE_URL}/api/v1/all.json): all collections together.
 - [Sitemap](${SITE_URL}/sitemap.xml): every page.

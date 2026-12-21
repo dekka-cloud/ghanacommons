@@ -1,27 +1,88 @@
+import fs from "node:fs";
+import path from "node:path";
 import type { Metadata } from "next";
+import Link from "next/link";
+import { ApiExplorer, type Endpoint } from "@/components/ApiExplorer";
 import { CopyButton } from "@/components/CopyButton";
 import { JsonLd } from "@/components/parts";
 import { festivals } from "@/lib/data";
 import { collections, SITE, totalRecords } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Open data",
-  description: "The whole Ghana Commons archive as static JSON, with no key and no rate limit.",
+  title: "For developers",
+  description: "Every Ghana Commons record as JSON at a fixed address, with no key, no rate limit and open CORS.",
+  alternates: { canonical: "/developers/" },
 };
 
-const FETCH = `const res = await fetch("${SITE.url}/api/v1/festivals.json");
+const BASE = `${SITE.url}/api/v1`;
+const kb = (file: string) => {
+  try {
+    return Math.max(1, Math.round(fs.statSync(path.join(process.cwd(), "public", "api", "v1", file)).size / 1024));
+  } catch {
+    return 0;
+  }
+};
+const ENDPOINTS: Endpoint[] = [
+  ...collections.map((c) => ({ key: c.api, title: c.title, path: `/api/v1/${c.api}.json`, count: c.count, kb: kb(`${c.api}.json`) })),
+  { key: "all", title: "Everything", path: "/api/v1/all.json", kb: kb("all.json") },
+  { key: "index", title: "Index", path: "/api/v1/index.json", kb: kb("index.json") },
+];
+
+const MONTH = `const res = await fetch("${BASE}/festivals.json");
 const { data } = await res.json();
 
-// Every festival that falls in August
-data.filter((festival) => festival.months.includes(8));`;
+// Every festival kept in August
+const august = data.filter((festival) => festival.months.includes(8));`;
 
-const CURL = `curl ${SITE.url}/api/v1/all.json -o ghana-commons.json`;
+const LINKS = `const res = await fetch("${BASE}/all.json");
+const { collections } = await res.json();
+
+// One lookup for every record in the library
+const byId = new Map(Object.values(collections).flat().map((r) => [r.id, r]));
+
+const elmina = byId.get("plc-elmina");
+const related = elmina.relatedIds.map((id) => byId.get(id));
+// the records fest-bakatue and plc-cape-coast`;
+
+const PYTHON = `import requests
+
+names = requests.get("${BASE}/naming.json").json()["data"]
+
+# Akan day names, as (day, boy, girl)
+akan = [(n["trigger"], n["male"], n["female"])
+        for n in names
+        if n["tradition"] == "Akan" and n["category"] == "day"]`;
 
 const RECORD = JSON.stringify(
   (({ id, catalogCode, name, meaning, months, town, regionIds, peopleIds, relatedIds }) => ({ id, catalogCode, name, meaning, months, town, regionIds, peopleIds, relatedIds }))(festivals[0]),
   null,
   2
 );
+
+const CREDIT = `Ghana Commons (${SITE.url.replace("https://", "")}), CC BY-SA 4.0`;
+
+const ENVELOPE: Array<[string, string]> = [
+  ["collection", "The name of the file's collection."],
+  ["count", "How many records are in data."],
+  ["data", "The records, as a list."],
+  ["generatedAt", "When the file was last built, as an ISO 8601 time."],
+  ["license", "The licence of the text and data. Pictures carry their own."],
+  ["version", "Always v1 at these addresses."],
+];
+
+const PREFIXES: Array<[string, string]> = [
+  ["reg-", "Regions"],
+  ["ppl-", "Peoples"],
+  ["nam-", "Names"],
+  ["rhy-", "Rhythms"],
+  ["fest-", "Festivals"],
+  ["prv-", "Proverbs"],
+  ["art-", "Objects and symbols"],
+  ["food-", "Food"],
+  ["plc-", "Places"],
+  ["dir-", "Archives"],
+  ["wri-", "Reading"],
+];
 
 function Code({ code, label }: { code: string; label: string }) {
   return (
@@ -34,7 +95,7 @@ function Code({ code, label }: { code: string; label: string }) {
   );
 }
 
-export default function OpenData() {
+export default function Developers() {
   return (
     <>
       <JsonLd
@@ -42,85 +103,177 @@ export default function OpenData() {
           "@type": "Dataset",
           name: "Ghana Commons open data",
           description: `${totalRecords} cross-linked records on Ghanaian culture and heritage: regions, peoples, names, rhythms, festivals, proverbs, objects, symbols, food, places, archives and writings.`,
-          url: `${SITE.url}/open-data/`,
+          url: `${SITE.url}/developers/`,
           license: "https://creativecommons.org/licenses/by-sa/4.0/",
           isAccessibleForFree: true,
           spatialCoverage: { "@type": "Place", name: "Ghana" },
-          keywords: ["Ghana", "culture", "heritage", "Adinkra", "day names", "festivals", "proverbs", "open data"],
+          keywords: ["Ghana", "culture", "heritage", "Adinkra", "day names", "festivals", "proverbs", "open data", "API"],
           creator: { "@type": "Organization", name: "Dekka", url: "https://dekka.cloud" },
-          distribution: [{ "@type": "DataDownload", encodingFormat: "application/json", contentUrl: `${SITE.url}/api/v1/all.json` }, ...collections.map((c) => ({ "@type": "DataDownload", name: c.title, encodingFormat: "application/json", contentUrl: `${SITE.url}/api/v1/${c.api}.json` }))],
+          distribution: [{ "@type": "DataDownload", encodingFormat: "application/json", contentUrl: `${BASE}/all.json` }, ...collections.map((c) => ({ "@type": "DataDownload", name: c.title, encodingFormat: "application/json", contentUrl: `${BASE}/${c.api}.json` }))],
         }}
       />
       <header className="wrap page-head">
-        <h1 className="t-title">Open data</h1>
-        <p className="t-lede">All {totalRecords} records are published as static JSON at fixed addresses, with no key to request and no limit on calls. Text and data are CC BY-SA 4.0, and each drawing and photograph carries its own licence.</p>
+        <h1 className="t-title">For developers</h1>
+        <p className="t-lede">All {totalRecords.toLocaleString("en-GB")} records are JSON files at fixed addresses. There is no key to request and no limit on calls, and any site may fetch them from the browser.</p>
       </header>
-      <div className="wrap">
-        <div className="split">
-          <div className="a7">
-            <h2 className="t-h3" style={{ marginBottom: 16 }}>
-              Files
-            </h2>
-            <div className="rows">
-              {collections.map((c) => (
-                <a className="row" key={c.key} href={`/api/v1/${c.api}.json`} data-c={c.key}>
-                  <span className="c4 row-title">{c.title}</span>
-                  <span className="c2 t-mute" style={{ fontVariantNumeric: "tabular-nums" }}>
-                    {c.count} records
-                  </span>
-                  <code className="c6" style={{ fontFamily: "var(--font-mono)", fontSize: 14 }}>
-                    /api/v1/{c.api}.json
-                  </code>
-                </a>
-              ))}
-              <a className="row" href="/api/v1/all.json">
-                <span className="c4 row-title">Everything</span>
-                <span className="c2 t-mute">One file</span>
-                <code className="c6" style={{ fontFamily: "var(--font-mono)", fontSize: 14 }}>
-                  /api/v1/all.json
-                </code>
-              </a>
-            </div>
-            <p className="t-small t-mute" style={{ marginTop: 16, maxWidth: "60ch" }}>
-              Each file wraps its records in an object with <code className="inline">collection</code>, <code className="inline">count</code>, <code className="inline">license</code>, <code className="inline">generatedAt</code> and <code className="inline">data</code>. The list of files is at{" "}
-              <a className="link" href="/api/v1/index.json">
-                /api/v1/index.json
-              </a>
-              .
-            </p>
-          </div>
-          <div className="a5" style={{ display: "grid", gap: 32, gridTemplateColumns: "minmax(0, 1fr)" }}>
-            <div>
-              <h2 className="t-h3" style={{ marginBottom: 16 }}>
-                In JavaScript
-              </h2>
-              <Code code={FETCH} label="JavaScript example" />
-            </div>
-            <div>
-              <h2 className="t-h3" style={{ marginBottom: 16 }}>
-                From a terminal
-              </h2>
-              <Code code={CURL} label="Terminal example" />
-            </div>
-          </div>
-        </div>
 
-        <section className="part split">
+      <div className="wrap">
+        <dl className="dev-facts">
+          <div>
+            <dt>Base address</dt>
+            <dd>
+              <code>{BASE}</code>
+            </dd>
+          </div>
+          <div>
+            <dt>Method</dt>
+            <dd>GET, with no key or header</dd>
+          </div>
+          <div>
+            <dt>Cross-origin</dt>
+            <dd>
+              <code>Access-Control-Allow-Origin: *</code>
+            </dd>
+          </div>
+          <div>
+            <dt>Cache</dt>
+            <dd>One hour</dd>
+          </div>
+        </dl>
+
+        <section className="part" aria-labelledby="try">
+          <h2 className="t-h2" id="try" style={{ marginBottom: 20 }}>
+            Try a file
+          </h2>
+          <ApiExplorer base={SITE.url} endpoints={ENDPOINTS} />
+        </section>
+
+        <section className="part split" aria-labelledby="shape">
           <div className="a5 stack">
-            <h2 className="t-h3">How records link</h2>
+            <h2 className="t-h3" id="shape">
+              What comes back
+            </h2>
             <p className="t-body">
-              Every record has an <code className="inline">id</code> that says which collection it belongs to, and three lists that point at other records. <code className="inline">regionIds</code> and <code className="inline">peopleIds</code> place it, and <code className="inline">relatedIds</code> names anything else it touches, so Homowo points at kpokpoi and at the Ga-Adangbe.
+              A collection file is one object. Its records are in <code className="inline">data</code>, and the fields around them describe the file. <code className="inline">all.json</code> holds every collection under <code className="inline">collections</code>, keyed by name, and <code className="inline">index.json</code> lists the files with their counts.
             </p>
+          </div>
+          <div className="a7">
+            <table className="dev-table">
+              <tbody>
+                {ENVELOPE.map(([field, what]) => (
+                  <tr key={field}>
+                    <th scope="row">
+                      <code>{field}</code>
+                    </th>
+                    <td>{what}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section className="part split" aria-labelledby="links">
+          <div className="a5 stack">
+            <h2 className="t-h3" id="links">
+              How records link
+            </h2>
             <p className="t-body">
-              The source files are in the <code className="inline">data</code> folder on{" "}
-              <a href={SITE.repo} rel="noreferrer">
-                <span className="link ext">GitHub</span>
-              </a>
-              . To add or correct a record, edit the JSON and open a pull request. Running <code className="inline">npm run validate</code> checks the schema and every link between records before you send it.
+              Every record has an <code className="inline">id</code> whose prefix names its collection. <code className="inline">regionIds</code> and <code className="inline">peopleIds</code> place a record, <code className="inline">relatedIds</code> points at records in any collection, and <code className="inline">sources</code> lists where it was written from, each with a title, an institution, an address and a licence where one is stated.
             </p>
+            <ul className="dev-prefixes">
+              {PREFIXES.map(([prefix, name]) => (
+                <li key={prefix}>
+                  <code>{prefix}</code>
+                  <span>{name}</span>
+                </li>
+              ))}
+            </ul>
           </div>
           <div className="a7">
             <Code code={RECORD} label="A festival record" />
+          </div>
+        </section>
+
+        <section className="part" aria-labelledby="recipes">
+          <h2 className="t-h3" id="recipes" style={{ marginBottom: 20 }}>
+            Three things to start from
+          </h2>
+          <div className="dev-recipes">
+            <div>
+              <h3>Filter one collection</h3>
+              <Code code={MONTH} label="JavaScript: festivals in August" />
+            </div>
+            <div>
+              <h3>Follow the links between records</h3>
+              <Code code={LINKS} label="JavaScript: records related to Elmina Castle" />
+            </div>
+            <div>
+              <h3>Read it from Python</h3>
+              <Code code={PYTHON} label="Python: Akan day names" />
+            </div>
+          </div>
+        </section>
+
+        <section className="part split" aria-labelledby="terms">
+          <div className="a5 stack">
+            <h2 className="t-h3" id="terms">
+              Licence and credit
+            </h2>
+            <p className="t-body">
+              The text and data are under CC BY-SA 4.0, so you may use them in a product, paid or free, if you credit Ghana Commons and share what you build from the data under the same licence. Drawings and photographs keep the licence named in their own record. The <Link className="link" href="/terms">terms of use</Link> have the detail.
+            </p>
+            <div className="dev-credit">
+              <Code code={CREDIT} label="A credit line" />
+            </div>
+          </div>
+          <div className="a7 stack">
+            <h2 className="t-h3">Other files</h2>
+            <table className="dev-table">
+              <tbody>
+                <tr>
+                  <th scope="row">
+                    <a className="link" href="/llms.txt">
+                      <code>/llms.txt</code>
+                    </a>
+                  </th>
+                  <td>The library described for language models, with every collection and its address.</td>
+                </tr>
+                <tr>
+                  <th scope="row">
+                    <a className="link" href="/search.json">
+                      <code>/search.json</code>
+                    </a>
+                  </th>
+                  <td>The index behind the site&apos;s search: a title, a collection and an address for every record.</td>
+                </tr>
+                <tr>
+                  <th scope="row">
+                    <a className="link" href="/sitemap.xml">
+                      <code>/sitemap.xml</code>
+                    </a>
+                  </th>
+                  <td>Every page of the site.</td>
+                </tr>
+                <tr>
+                  <th scope="row">
+                    <a className="link" href={SITE.repo} rel="noreferrer">
+                      <code>GitHub</code>
+                    </a>
+                  </th>
+                  <td>
+                    The source files in <code className="inline">data</code>, the Zod schema in <code className="inline">src/lib/schema.ts</code> and the site itself. <code className="inline">npm run validate</code> checks the schema and every link between records.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+            <p className="t-small t-mute" style={{ maxWidth: "60ch" }}>
+              The addresses under <code className="inline">/api/v1</code> stay where they are. Records and fields are added as the library grows, and <code className="inline">generatedAt</code> tells you when a file last changed. Questions go to{" "}
+              <a className="link" href={`mailto:${SITE.email}`}>
+                {SITE.email}
+              </a>
+              .
+            </p>
           </div>
         </section>
       </div>
