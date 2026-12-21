@@ -8,7 +8,7 @@ import { historicPlaces, views, hrefFor, langCode, madeObjects, markets, MONTHS,
 import { bellName, BRANCHES, branchOf, dayNames, glossOf, isoDate, gridRhythm, mapRegions, marketPins, pinsFor, monthFestivals, orderedRhythms, placeKind, placePins, sentenceList, shortTown, spines } from "@/lib/view";
 import { LifeLine } from "./customs";
 import { MarketWeek } from "./markets";
-import { RouteMap } from "./transport";
+import { RouteMap, TrotroBack } from "./transport";
 import accraRoutes from "../../data/accra-routes.json";
 import { FestivalYear, Filtered, Fold, FoodAtlas, NameRules, NamesTool, Tabs, PeoplesExplorer, PlacesAtlas, Library, RegionsAtlas, RhythmExplorer, type RhythmView } from "./explorers";
 import { Faceted } from "./Faceted";
@@ -617,14 +617,6 @@ function Markets() {
 
 const STOP_RECORD: Record<string, string> = { Circle: "trn-circle-odawna-station", Kaneshie: "trn-kaneshie-station", Madina: "trn-madina-station", "Tema Station": "trn-tema-station-accra" };
 
-const sign = (t: (typeof transport)[number]) => (
-  <Link key={t.id} href={hrefFor(t.id)} className="slogan">
-    <b lang={langCode(t.words[0]?.language)}>{t.words[0]?.term ?? t.name}</b>
-    <span>{t.words[0]?.meaning}</span>
-    {t.words[0]?.language ? <small>{t.words[0].language}</small> : null}
-  </Link>
-);
-
 function Transport() {
   const slogans = transport.filter((t) => t.kind === "Slogan");
   const milestones = transport.filter((t) => t.kind === "Milestone").sort((a, b) => (a.year ?? "").localeCompare(b.year ?? ""));
@@ -644,13 +636,7 @@ function Transport() {
           <p className="t-body" style={{ maxWidth: "40em", marginTop: 16 }}>
             Drivers and owners paint a saying on their vehicle, often a prayer or a warning to whoever is jealous of it. Nana Ampadu sang a list of them in Driverfo in 1985.
           </p>
-          <div className="slogans">{slogans.slice(0, 15).map(sign)}</div>
-          {slogans.length > 15 ? (
-            <details className="slogans-more">
-              <summary>Show {slogans.length - 15} more</summary>
-              <div className="slogans">{slogans.slice(15).map(sign)}</div>
-            </details>
-          ) : null}
+          <TrotroBack slogans={slogans.map((t) => ({ id: t.id, term: t.words[0]?.term ?? t.name, meaning: t.words[0]?.meaning ?? "", language: t.words[0]?.language, href: hrefFor(t.id) }))} />
         </section>
         <section className="part">
           <h2 className="t-h2">Stations, vehicles and unions</h2>
