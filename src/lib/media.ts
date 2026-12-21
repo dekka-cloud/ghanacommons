@@ -14,6 +14,8 @@ export interface Picture {
   /** Short line under the title: maker, material, date or photographer. */
   detail: string;
   credit: string;
+  /** The museum that holds it, when the credit names the photographer instead. */
+  museum?: string;
   license: string;
   /** Where the original lives. */
   source: string;
@@ -54,6 +56,7 @@ function groupOf(title: string, medium: string, category: string): string {
   if (/weight|spoon/i.test(title)) return "Goldweights";
   if (/^gold/i.test(medium) || /pendant|sheath|ornament|knife/i.test(title)) return "Gold";
   if (/head|figure|akua/i.test(title)) return "Figures and heads";
+  if (/\b(pot|jar|bowl|basket|pipe)\b/i.test(title) || /^(clay|earthenware|terracotta|ceramic|fiber|fibre|grass|straw|twined)/i.test(medium)) return "Pots and baskets";
   return "Wood and brass";
 }
 
@@ -110,7 +113,13 @@ const OPEN: Record<string, string> = {
   Rijksmuseum: "public domain",
   "Wellcome Collection": "public domain",
   "Etnografiska museet, Stockholm": "CC BY 4.0",
+  "Världskulturmuseet, Göteborg": "CC BY 4.0",
+  "Yale University Art Gallery": "public domain",
+  "Princeton University Art Museum": "public domain",
 };
+
+/** CC BY photographs name their photographer: "Photo: Karl Zetterström, Statens museer för världskultur". */
+const photoCredit = (rights: string) => rights.match(/Photo: .+?(?=\.?$)/)?.[0];
 
 /** "1645 - 1647" becomes "1645 to 1647", and "19th-20th century" becomes "19th to 20th century". */
 const span = (period: string) => period.replace(/\s*[-–\/]\s*(?=\d{3,}|\d+(st|nd|rd|th)|early|late|mid)/g, " to ").replace(/^Late /, "late ");
@@ -127,12 +136,14 @@ const museumPictures: Picture[] = (museumRaw.objects as MuseumObject[]).map((o) 
     height: o.height,
     alt: o.alt,
     title,
-    detail: print ? `${lowerAfterFirst(o.medium)}, ${span(o.period)}.` : `${madeBy(o.culture)}, ${medium}, ${span(o.period)}.`,
-    brief: `${o.medium.split(/[,;(]/)[0].trim()}, ${span(o.period)}.`,
-    credit: o.institution,
+    // Some museums give no date, so the date is left off rather than leaving an empty clause.
+    detail: `${[print ? lowerAfterFirst(o.medium) : madeBy(o.culture), print ? "" : medium, span(o.period)].filter(Boolean).join(", ")}.`,
+    brief: `${[o.medium.split(/[,;(]/)[0].trim(), span(o.period)].filter(Boolean).join(", ")}.`,
+    credit: (OPEN[o.institution] === "CC BY 4.0" && photoCredit(o.rights)) || o.institution,
+    museum: o.institution,
     license: OPEN[o.institution] ?? "CC0",
     source: o.objectURL,
-    group: groupOf(o.title, o.medium, o.queryCategory),
+    group: groupOf(o.titleEnglish ?? o.title, o.medium, o.queryCategory),
     illustrates: o.illustrates,
   } satisfies Picture;
 });

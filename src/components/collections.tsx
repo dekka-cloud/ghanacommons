@@ -253,7 +253,8 @@ function Recordings() {
                 <span className="c4 t-mute rec-held">
                   {playsHere(r) ? <span className="rec-plays">{r.medium === "video" ? "Watch here" : "Listen here"}</span> : null}
                   <span>
-                    {r.holder}, {r.license}
+                    {r.holder}
+                    {/public domain/i.test(r.license) ? ", public domain" : /^CC /.test(r.license) ? `, ${r.license.split(/[.;]/)[0]}` : ""}
                   </span>
                 </span>
               </Link>
@@ -358,7 +359,7 @@ const NAMED_SETS: Array<{ title: string; test: RegExp; intro: string }> = [
 
 function Objects() {
   const kinds = madeObjects.filter((a) => !NAMED_SETS.some((set) => set.test.test(a.id)));
-  const museums = new Set(objectPictures.map((o) => o.credit)).size;
+  const museums = new Set(objectPictures.map((o) => o.museum ?? o.credit)).size;
   const gallery = (
     <Filtered
       label="Kind of object"
@@ -389,7 +390,7 @@ function Objects() {
   return (
     <>
       <PageHead k="objects">
-        {objectPictures.length} pieces of gold, brass, wood and cloth from {museums} museums that have put their photographs in the public domain. Underneath is what each kind of object is for, and the names that cloths, wall paintings and flags carry.
+        {objectPictures.length} pieces of gold, brass, wood and cloth from {museums} museums that let anyone reuse their photographs, each credited as the museum asks. Underneath is what each kind of object is for, and the names that cloths, wall paintings and flags carry.
       </PageHead>
       <div className="wrap" data-c="objects">
         {gallery}
