@@ -83,12 +83,17 @@ const PRIORITY = [
   "wri-cruickshank-eighteen-years",
 ];
 
-/** Per-book corrections where the automatic choice of first or last page is wrong. */
-const OVERRIDES: Record<string, { start?: number; end?: number }> = {
+/**
+ * Per-book corrections: where the automatic choice of first or last page is wrong,
+ * and where the scan itself has leaves out of order (`move`: leaves from–to are read before leaf `before`).
+ */
+const OVERRIDES: Record<string, { start?: number; end?: number; move?: [number, number, number][] }> = {
   // the scan is the 1969 Edinburgh reprint; n34 is Horton's own title page, after the modern introduction
   "wri-horton-west-african-countries": { start: 34 },
   // a 1970 photographic reprint of the 1890 edition: n6 and n7 are the reprinter's title page and notice
   "wri-ellis-ewe-speaking": { start: 8 },
+  // contents pages iv to vii were scanned after page 11 (pages 1 and 12 to 15 are missing from the scan altogether)
+  "wri-cruickshank-eighteen-years": { move: [[20, 23, 10]] },
 };
 
 // ───────────────────────────── types ─────────────────────────────
@@ -152,6 +157,7 @@ interface ManifestBook {
   chars: number;
   leaves: number;
   figures: number;
+  longS?: true; // printed with the long s, which the script has restored to s
   parts: ManifestPart[];
 }
 
@@ -159,11 +165,12 @@ interface ManifestBook {
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-async function get(url: string, tries = 3): Promise<Response> {
+/** `ms` bounds the whole exchange, body included, so a stalled connection cannot hang the run. */
+async function get(url: string, tries = 3, ms = 60_000): Promise<Response> {
   let lastErr: unknown;
   for (let i = 0; i < tries; i++) {
     try {
-      const res = await fetch(url, { headers: { "User-Agent": UA }, redirect: "follow" });
+      const res = await fetch(url, { headers: { "User-Agent": UA }, redirect: "follow", signal: AbortSignal.timeout(ms) });
       if (res.ok) return res;
       lastErr = new Error(`${res.status} ${url}`);
       if (res.status === 404) break;
@@ -270,7 +277,7 @@ function parseObject(block: string): RawPage {
 
 /** Streams the OCR file page by page; the file itself never touches the disk. */
 async function streamDjvuXml(url: string): Promise<RawPage[]> {
-  const res = await get(url);
+  const res = await get(url, 3, 600_000);
   const pages: RawPage[] = [];
   const decoder = new TextDecoder("utf-8");
   let buf = "";
@@ -316,7 +323,11 @@ async function loadPages(identifier: string, url: string): Promise<RawPage[]> {
       paras: paras.map((p) => p.map(([t, x0, x1, top, bot]) => ({ t, x0, x1, top, bot }))),
     }));
   }
-  const pages = await streamDjvuXml(url);
+  const pages = await streamDjvuXml(url).catch(async (err) => {
+    console.warn(`  ! text layer download broke off (${(err as Error).message}); trying once more`);
+    await sleep(5000);
+    return streamDjvuXml(url);
+  });
   if (!KEEP_RAW) return pages;
   fs.mkdirSync(dir, { recursive: true });
   const rows = pages.map((p) => [p.leaf, p.w, p.h, p.paras.map((q) => q.map((l) => [l.t, l.x0, l.x1, l.top, l.bot]))]);
@@ -349,7 +360,7 @@ async function makeProbe(identifier: string): Promise<Probe | null> {
   return async (n, y0, y1) => {
     if (!cache.has(n)) {
       try {
-        const res = await get(`https://archive.org/download/${identifier}/page/n${n}_w120.jpg`, 2);
+        const res = await get(`https://archive.org/download/${identifier}/page/n${n}_w120.jpg`, 2, 30_000);
         const { data, info } = await sharp!(Buffer.from(await res.arrayBuffer())).greyscale().raw().toBuffer({ resolveWithObject: true });
         cache.set(n, { data, W: info.width, H: info.height });
       } catch {
@@ -360,8 +371,9 @@ async function makeProbe(identifier: string): Promise<Probe | null> {
     const img = cache.get(n);
     if (!img) return null;
     const { data, W, H } = img;
-    const xa = Math.round(0.1 * W);
-    const xb = Math.round(0.9 * W);
+    // the outer 15% is left out: the shadow of the gutter falls there
+    const xa = Math.round(0.15 * W);
+    const xb = Math.round(0.85 * W);
     const all: number[] = [];
     for (let y = Math.round(0.06 * H); y < Math.round(0.94 * H); y++) for (let x = xa; x < xb; x++) all.push(data[y * W + x]);
     const paper = pct(all, 0.85);
@@ -631,17 +643,19 @@ function known(word: string, lx: Lexicon): boolean {
  * not printed with the long s. It ranks the readings of a long-s word: "fineft" is "finest", not "sinest".
  */
 let corpus: Map<string, number> | null = null;
+let corpusFor = ""; // the book being written, whose own earlier output must not count
 function corpusCounts(): Map<string, number> {
   if (corpus) return corpus;
   corpus = new Map();
-  let books: { id: string; lang: string; parts: { file: string }[] }[] = [];
+  let books: { id: string; lang: string; longS?: true; parts: { file: string }[] }[] = [];
   try {
     books = JSON.parse(fs.readFileSync(MANIFEST, "utf8"));
   } catch {
     return corpus;
   }
   for (const book of books) {
-    if (book.lang !== "en") continue;
+    // books of the long-s era are left out, repaired or not, so that their leftovers cannot vouch for themselves
+    if (book.lang !== "en" || book.longS || book.id === corpusFor) continue;
     const counts = new Map<string, number>();
     try {
       for (const part of book.parts) {
@@ -657,6 +671,12 @@ function corpusCounts(): Map<string, number> {
   return corpus;
 }
 
+/** Real words that, in a book printed with the long s, are nearly always the s-word misread. */
+const LONG_S_TWINS: Record<string, string> = {
+  fo: "so", fay: "say", fays: "says", faying: "saying", fee: "see", fees: "sees", feen: "seen", fet: "set", fets: "sets", fent: "sent",
+  loft: "lost", reft: "rest", weft: "west", fea: "sea", feas: "seas", fide: "side", fides: "sides", felf: "self", foon: "soon",
+  fooner: "sooner", lefs: "less", fuch: "such", alfo: "also", fince: "since", ufe: "use", ufed: "used",
+};
 const longSMemo = new Map<string, string>();
 function restoreLongS(word: string): string {
   const hit = longSMemo.get(word);
@@ -668,12 +688,13 @@ function restoreLongS(word: string): string {
 /** "fome" → "some", "coafl" → "coast", "prejent" → "present": only where the word as read is not a word and the swap makes one. */
 function swapLongS(word: string): string {
   if (!/[fj]/.test(word.slice(0, -1))) return word;
+  if (LONG_S_TWINS[word]) return LONG_S_TWINS[word];
   const freq = corpusCounts();
   const seen = (w: string) => freq.get(w.toLowerCase()) ?? 0;
-  if (seen(word) >= 3) return word;
-  // a dictionary word is left alone unless the other books never use it and use its s-reading all the time ("fo", "reft")
+  const own = seen(word);
+  // a dictionary word is left alone unless the other books never use it and use its s-reading all the time ("reft")
   const validAsRead = inDictionary(word);
-  if (validAsRead && freq.size < 20_000) return word;
+  if (validAsRead && (own >= 3 || freq.size < 20_000)) return word;
   const bases = new Set([word, word.replace(/fl(?=\p{L})/gu, "st").replace(/fl$/u, "st"), word.replace(/fli/g, "shi"), word.replace(/fh/g, "sh")]);
   let best = word;
   let bestScore = 0;
@@ -692,7 +713,12 @@ function swapLongS(word: string): string {
       });
       const cand = chars.join("");
       const n = seen(cand);
-      if (validAsRead ? n < 20 : !(inDictionary(cand) || n >= 5)) continue;
+      if (validAsRead) {
+        if (n < 20) continue;
+      } else if (own >= 3) {
+        // the other books do print the word as read (a name, or their own misreadings): only overwhelming odds change it
+        if (n < 50 * own) continue;
+      } else if (!(inDictionary(cand) || n >= 5)) continue;
       // commonness decides; with nothing to go on, the fuller swap, since the long s is far commoner than f
       const score = 1 + Math.log2(1 + n) * 10 + swaps * 0.1;
       if (score > bestScore) {
@@ -706,6 +732,7 @@ function swapLongS(word: string): string {
 
 /** Repairs one space-delimited token; returns "" when it is nothing but debris. */
 function repairToken(tok: string, lx: Lexicon): string {
+  if (lx.lang !== "fr" && /[«»].*[«»]/.test(tok)) return ""; // what the OCR makes of a smudge
   if (!/[\p{L}\d]/u.test(tok)) {
     // punctuation standing alone is kept, stray symbols are not
     // ("=", "+", "<" and ">" on their own are signs the grammars and word lists use)
@@ -722,7 +749,8 @@ function repairToken(tok: string, lx: Lexicon): string {
       const inside = i > 0 && i < core.length - 1 && /\p{L}/u.test(core[i - 1]) && /\p{L}/u.test(core[i + 1]);
       const junk = NEVER_TEXT.test(ch) || ODD_ASCII.test(ch);
       if (!junk && !inside) break; // "[sic]", "a + b", "$5" are ordinary
-      const options = [...(READ_AS[ch] ?? []), ""];
+      // in a long-s book a brace is most often the long s itself
+      const options = [...(lx.longS && ch === "{" ? ["s"] : []), ...(READ_AS[ch] ?? []), ""];
       if (NEVER_TEXT.test(ch) && !READ_AS[ch]) options.push(..."abcdefghijklmnopqrstuvwxyz");
       let best: string | null = null;
       let bestScore = 0;
@@ -733,7 +761,7 @@ function repairToken(tok: string, lx: Lexicon): string {
         const whole = known(plain, lx);
         const parts = cand.split("-").every((x) => known(x, lx));
         if (!whole && !parts) continue;
-        const score = 1 + (lx.counts.get(plain.toLowerCase()) ?? 0) + (o === (READ_AS[ch] ?? [])[0] ? 0.5 : 0);
+        const score = 1 + (lx.counts.get(plain.toLowerCase()) ?? 0) + (o === options[0] ? 0.5 : 0);
         if (score > bestScore) {
           bestScore = score;
           best = parts ? cand : plain;
@@ -742,7 +770,8 @@ function repairToken(tok: string, lx: Lexicon): string {
       if (best !== null) core = best;
       else if (junk) {
         // no reading makes a known word: keep the likeliest letter inside a word, drop a mark at its edge
-        const guess = "}€®©¢".includes(ch) && i > 1 ? READ_AS[ch][0] : "";
+        const afterLetters = i > 1 && /^\p{L}+$/u.test(core.slice(0, i));
+        const guess = "}€®©¢".includes(ch) && afterLetters && (i < core.length - 1 ? /\p{L}/u.test(core[i + 1]) : ch === "}") ? READ_AS[ch][0] : "";
         core = core.slice(0, i) + guess + core.slice(i + 1);
       } else break;
     }
@@ -769,7 +798,7 @@ function isDebris(text: string, lx: Lexicon): boolean {
   const digits = (solid.match(/\d/g) ?? []).length;
   if ((letters + digits) / solid.length < 0.5) return true;
   const odd = (solid.match(/[■□▪●•♦✓▼▲►◄®©™€¥¢¬¦¤|_~#@{}\\<>^«»]/gu) ?? []).length;
-  if (odd / solid.length > 0.2) return true;
+  if (odd / solid.length > 0.2 || (odd && solid.length <= 12)) return true;
   if (text.length <= 120 && odd >= 1 && (solid.length - letters - digits) / solid.length > 0.3) return true;
   if (text.length <= 90 && odd >= 2) {
     const words = text.match(/\p{L}{2,}/gu) ?? [];
@@ -790,6 +819,7 @@ function repairText(text: string, lx: Lexicon): string {
     .map((tok) => (SUSPECT.test(tok) || lx.longS || /\p{L}-\p{Ll}/u.test(tok) || !/[\p{L}\d]/u.test(tok) ? repairToken(tok, lx) : tok))
     .filter(Boolean)
     .join(" ");
+  if (lx.longS) s = s.replace(/\b([Tt]he|very|at the|of the) fame\b/g, "$1 same");
   return s;
 }
 
@@ -874,11 +904,15 @@ function headingCase(s: string): string {
     .join(" ");
 }
 
+const RE_KW_ARABIC = new RegExp(`^(${KW})\\.?\\s+\\d{1,3}\\.?$`, "i");
 function matchHeading(text: string): { label: string; tail: string } | null {
-  const t = text.replace(/\s+/g, " ").trim();
+  let t = text.replace(/\s+/g, " ").trim();
   if (t.length > 110) return null;
+  // "CHAPTEE III." and "OHAPTER IV.": the keyword misread by a letter
+  const kw = /^[\p{L}]{6,8}(?=\.?\s)/u.exec(t)?.[0];
+  if (kw && kw.toUpperCase() !== "CHAPTER" && upperRatio(kw) >= 0.8 && editDistance(kw.toUpperCase(), "CHAPTER") <= 1) t = `CHAPTER${t.slice(kw.length)}`;
   // "CHAP. II.] THE HEADMAN. 77" is a running head and "Chapter II … 12" a contents line
-  if (/\p{L}.*[\s.]\d{1,4}\.?$/u.test(t) || /[\]\[]/.test(t) || /…/.test(t)) return null;
+  if ((/\p{L}.*[\s.]\d{1,4}\.?$/u.test(t) && !RE_KW_ARABIC.test(t)) || /[\]\[]/.test(t) || /…/.test(t)) return null;
   let m = RE_SINGLE.exec(t);
   if (m) return { label: t, tail: "" };
   const garbled = RE_KW_REST.exec(t);
@@ -928,6 +962,7 @@ interface BookStats {
   headerBand: [number | null, number | null]; // top fraction of running headers, even and odd pages
   indents: boolean; // paragraphs open with an indent
   bareNext: number; // next chapter number, in books that head chapters with a bare numeral
+  displayTitles: boolean; // chapters open with a title in large type and no "Chapter" line
 }
 interface CleanPage {
   n: number;
@@ -994,7 +1029,7 @@ function bookStats(pages: CleanPage[]): BookStats {
       if (l.t.length >= 10) lengths.push(l.t.length);
     }
   }
-  return { H: median(heights) || 40, FL: pct(lengths, 0.6) || 60, headerBand: [null, null], indents: true, bareNext: 1 };
+  return { H: median(heights) || 40, FL: pct(lengths, 0.6) || 60, headerBand: [null, null], indents: true, bareNext: 1, displayTitles: false };
 }
 
 function headerCandidate(p: CleanPage, pages: CleanPage[], idx: number, st: BookStats): boolean {
@@ -1059,6 +1094,15 @@ function stripHeaderFooter(p: CleanPage, pages: CleanPage[], idx: number, st: Bo
     while (p.lines.length > 1 && p.lines[0].top < l.bot - 0.3 * st.H && p.lines[0].t.length <= 0.85 * st.FL) drop(0);
     if (!isPageNumber(l.t)) break;
   }
+  // a headline that changes from page to page: capitals with the page number beside them
+  if (p.lines.length > 4) {
+    const l = p.lines[0];
+    const core = stripEdgeNumbers(l.t);
+    if (l.top / p.raw.h < 0.16 && l.t.length <= 0.85 * st.FL && hasEdgeNumber(l.t) && upperRatio(core) >= 0.7 && countLetters(core) >= 4 && !matchHeading(l.t) && !/^[IVXLC]+\.?$/.test(l.t.split(" ").pop()!)) {
+      p.header = `${p.header ?? ""} ${l.t}`;
+      drop(0);
+    }
+  }
   // footer: page number and printer's signature mark
   for (let pass = 0; pass < 2 && p.lines.length > 1; pass++) {
     const i = p.lines.length - 1;
@@ -1117,25 +1161,43 @@ function buildParas(p: CleanPage, st: BookStats, lx: Lexicon, tocPage: boolean):
     let hm = g.length <= 6 ? matchHeading(first.t) : null;
     if (tocPage && !(hm && RE_CONTENTS.test(first.t))) hm = null;
     // Oxford style: a bare numeral at the head of a page, then the chapter title in capitals
-    const bare = gi === 0 && g.length === 1 && first.t.length <= 8 ? (lenientRoman(first.t.replace(/\.$/, "")) ?? "") : "";
+    // (the numeral opens the page, or follows only the book's title repeated above the first chapter)
+    const opensPage = gi === 0 || (gi <= 2 && groups.slice(0, gi).every((x) => x.length <= 2 && upperRatio(joinLines(x)) >= 0.7));
+    const bare = opensPage && g.length === 1 && first.t.length <= 8 ? (lenientRoman(first.t.replace(/\.$/, "")) ?? "") : "";
     const bareValue = bare ? fromRoman(bare) : 0;
     // the numeral may be misread, and one may be missed: allow the next few in the sequence
     if (!tocPage && bare && (bareValue === st.bareNext || (VALID_ROMAN.test(first.t.replace(/\.$/, "")) && bareValue > st.bareNext && bareValue <= st.bareNext + 3))) {
-      const next = groups[1];
+      const next = groups[gi + 1];
       const title = next ? joinLines(next) : "";
-      const capitals = (l: Line) => upperRatio(l.t) >= 0.7 || (/^\p{Lu}{4,}\b/u.test(l.t) && upperRatio(l.t) >= 0.35);
-      if (next && title.length <= 80 && next.every(capitals) && countLetters(title) >= 3) {
-        let text = `${bare}. ${headingCase(title)}`;
-        let used = 2;
-        const sub = groups[2];
+      const capitals = (l: Line) => upperRatio(l.t) >= 0.7 || (/^\p{Lu}{2,}\b/u.test(l.t) && upperRatio(l.t) >= 0.35);
+      // or a short title in ordinary type under a numeral that ends in a full stop: "I." / "Reasons for the Expedition."
+      const plainTitle = /\.$/.test(first.t) && !!next && next.length <= 2 && /^\p{Lu}/u.test(title) && next.every((l) => l.t.length <= 0.9 * st.FL);
+      if (next && title.length <= 80 && (next.every(capitals) || plainTitle) && countLetters(title) >= 3) {
+        const tidy = (upperRatio(title) >= 0.7 ? headingCase(title) : title.replace(/\p{Lu}{3,}/gu, (w) => w[0] + w.slice(1).toLowerCase()))
+          .replace(/\(\s+/g, "(")
+          .replace(/\s+\)/g, ")");
+        let text = `${bare}. ${tidy.replace(/\.$/, "")}`;
+        let used = gi + 2;
+        const sub = plainTitle ? undefined : groups[gi + 2];
         const subText = sub ? joinLines(sub).replace(/[\s.]+$/, "") : "";
         if (sub && sub.length <= 2 && subText.length <= 70 && text.length < 30 && (!p.marginsKnown || sub[0].x0 >= p.left + 0.05 * p.raw.w)) {
           text = `${text}. ${subText}`;
-          used = 3;
+          used = gi + 3;
         }
-        paras.push({ lines: groups.slice(0, used).flat(), text, note: false, heading: true });
+        paras.push({ lines: groups.slice(gi, used).flat(), text, note: false, heading: true });
         st.bareNext = bareValue + 1;
         gi = used - 1;
+        continue;
+      }
+    }
+    // a title in large type set low on the page, in a book that prints no "Chapter" lines
+    if (st.displayTitles && !tocPage && gi === 0 && !hm && g.length <= 3 && p.lines.length >= 12 && groups.length > 1) {
+      const text = joinLines(g);
+      const big = g.every((l) => l.bot - l.top >= 1.3 * st.H);
+      const sunk = first.top / p.raw.h >= 0.14;
+      const gap = groups[1][0].top - g[g.length - 1].bot >= 1.2 * st.H;
+      if (big && sunk && gap && text.length <= 130 && countLetters(text) >= 6 && !/[.,;:]$/.test(text)) {
+        paras.push({ lines: g, text: upperRatio(text) >= 0.7 ? headingCase(text) : text, note: false, heading: true });
         continue;
       }
     }
@@ -1269,9 +1331,13 @@ function findEnd(pages: CleanPage[], start: number): number {
 async function assemble(
   raw: RawPage[],
   meta: PageMeta[],
-  opts: { lang: string; title: string; titleIndex: number | null; start?: number; end?: number; probe: Probe | null },
+  opts: { lang: string; title: string; titleIndex: number | null; start?: number; end?: number; move?: [number, number, number][]; probe: Probe | null },
 ) {
   const pages = raw.map((r, n) => preparePage(r, n));
+  for (const [from, to, before] of opts.move ?? []) {
+    const taken = pages.splice(from, to - from + 1);
+    pages.splice(pages.findIndex((p) => p.n === before), 0, ...taken);
+  }
   const st = bookStats(pages);
   for (const p of pages) setMargins(p, st.FL);
   findHeaderBand(pages, st);
@@ -1283,6 +1349,20 @@ async function assemble(
     p.text = p.lines.map((l) => l.t).join(" ");
     p.letters = countLetters(p.text);
     p.wordlike = wordlikeRatio(p.text);
+  }
+  // a catchword (the next page's first word, printed alone at the foot of the page) is not text
+  const plainWord = (t: string) => t.toLowerCase().replace(/[^\p{L}]/gu, "");
+  for (let i = 0; i + 1 < pages.length; i++) {
+    const p = pages[i];
+    const last = p.lines[p.lines.length - 1];
+    const first = pages[i + 1].lines[0];
+    if (!last || !first || p.lines.length < 8 || / /.test(last.t) || last.t.length > 16) continue;
+    const word = plainWord(last.t);
+    if (word.length >= 2 && last.x0 > p.raw.w * 0.5 && plainWord(first.t.split(" ")[0]).startsWith(word)) {
+      p.lines.pop();
+      p.paraOf.pop();
+      p.text = p.lines.map((l) => l.t).join(" ");
+    }
   }
   for (const p of pages) classifyPage(p, st, true);
   const start = opts.start ?? findStart(pages, opts.title, opts.titleIndex);
@@ -1305,6 +1385,9 @@ async function assemble(
     classifyPage(p, st, i >= start && i <= frontEnd);
   });
   const end = opts.end ?? findEnd(pages, start);
+  const opensChapter = (p: CleanPage) =>
+    p.lines.slice(0, 2).some((l) => /^(chap|kapitel|capitel|lett|lect)/i.test(matchHeading(l.t)?.label ?? "")) || (!!p.lines[0] && VALID_ROMAN.test(p.lines[0].t.replace(/\.$/, "")));
+  st.displayTitles = pages.filter((p, i) => i > start && i <= end && p.keep && opensChapter(p)).length < 4;
   const lx = buildLexicon(pages.filter((p, i) => p.keep && i >= start && i <= end).map((p) => p.text), opts.lang);
 
   // plates, maps and pictures set in the text
@@ -1397,11 +1480,13 @@ async function assemble(
       continue;
     }
     const headingLines = p.lines.filter((l) => RE_NUMBERED.test(l.t) || RE_ORDINAL_FIRST.test(l.t)).length;
+    // no page of a book opens two chapters, so two chapter lines mean a list of them
+    const chapterLines = p.lines.filter((l) => /^(chap|kapitel|capitel|lett|lect)/i.test(matchHeading(l.t)?.label ?? "")).length;
     const leaderLines = p.lines.filter((l) => /(\.\s*){4,}|\s\d{1,3}$/.test(l.t)).length;
     const opensContents = p.lines.slice(0, 3).some((l) => RE_CONTENTS.test(l.t) && l.t.length < 40 && upperRatio(l.t) >= 0.6);
     const headedContents = RE_CONTENTS.test(headerKeyWords(p.header ?? ""));
     contentsZone = opensContents || headedContents || (contentsZone && !p.header && leaderLines / Math.max(1, p.lines.length) > 0.15);
-    const tocPage = contentsZone || headingLines >= 3 || (p.lines.length >= 8 && leaderLines / p.lines.length > 0.6);
+    const tocPage = contentsZone || headingLines >= 3 || chapterLines >= 2 || (p.lines.length >= 8 && leaderLines / p.lines.length > 0.6);
     const paras = buildParas(p, st, lx, tocPage);
     const inset = insets.get(i);
     if (!paras.length) {
@@ -1509,6 +1594,20 @@ async function assemble(
     lastSide = side;
   }
   for (const q of pendingNotes) flow.push({ t: q.text, leaf: flow[flow.length - 1]?.leaf ?? 0 });
+
+  // a short line of capitals that opens three or more pages is a running head the band test missed
+  const opens = (q: FlowPara) => !q.h && !q.fig && q.b?.length === 1 && q.b[0][0] === 0 && q.t.length <= 60 && upperRatio(q.t) >= 0.7 && countLetters(q.t) >= 4;
+  const heads = new Map<string, number>();
+  for (const q of flow) if (opens(q)) heads.set(headerKey(q.t), (heads.get(headerKey(q.t)) ?? 0) + 1);
+  for (let i = flow.length - 2; i >= 0; i--) {
+    const q = flow[i];
+    const next = flow[i + 1];
+    if (!opens(q) || (heads.get(headerKey(q.t)) ?? 0) < 3 || next.fig || next.h) continue;
+    if (next.b?.[0]?.[0] === 0) continue; // the next paragraph opens a page of its own
+    next.b = [q.b![0], ...(next.b ?? [])];
+    next.leaf = q.leaf;
+    flow.splice(i, 1);
+  }
   return { flow, leaves, figures, start, end, dropped, merges, notes, stats: st, longS: lx.longS };
 }
 
@@ -1543,6 +1642,25 @@ function cutParts(flow: FlowPara[]): Part[] {
         i++;
       }
     } else i = Math.max(j, i + 1);
+  }
+  // "Contents" printed again at the head of each of its pages
+  for (let i = parts.length - 1; i >= 1; i--) {
+    const title = parts[i].title;
+    if (!title || title !== parts[i - 1].title || !RE_CONTENTS.test(title)) continue;
+    parts[i - 1].paras.push(...parts[i].paras.filter((q, k) => !(k === 0 && q.h && !q.b)));
+    for (const q of parts[i].paras) delete q.h;
+    parts.splice(i, 1);
+  }
+  // a chapter that turns up twice: the earlier, shorter one is its entry in the contents
+  const labelOf = (part: Part) => /^(?:Chapter|Letter|Lecture|Kapitel|Capitel|Chapitre) [IVXLC\d]+/.exec(part.title ?? "")?.[0];
+  for (let i = parts.length - 2; i >= 1; i--) {
+    const label = labelOf(parts[i]);
+    if (!label || size(parts[i].paras) >= 8000) continue;
+    const twin = parts.slice(i + 1).find((part) => labelOf(part) === label);
+    if (!twin || size(twin.paras) <= size(parts[i].paras)) continue;
+    for (const q of parts[i].paras) delete q.h;
+    parts[i - 1].paras.push(...parts[i].paras);
+    parts.splice(i, 1);
   }
   // a half-title such as "Part I" goes with the chapter that follows it
   const joined: Part[] = [];
@@ -1678,6 +1796,9 @@ async function fetchBook(w: Writing, verify: boolean): Promise<ManifestBook | { 
   if (!meta.length) meta = raw.map(() => ({ num: null, type: null }));
   const titleIndex = titleLeaf === null ? null : raw.findIndex((r) => r.leaf === titleLeaf);
 
+  corpusFor = w.id;
+  corpus = null;
+  longSMemo.clear();
   const built = await assemble(raw, meta, {
     lang,
     title: w.title,
@@ -1685,6 +1806,21 @@ async function fetchBook(w: Writing, verify: boolean): Promise<ManifestBook | { 
     probe: await makeProbe(identifier),
     ...OVERRIDES[w.id],
   });
+  // a text layer that holds almost none of its language's commonest words was misread wholesale
+  const stop = STOPWORDS[lang];
+  if (stop) {
+    const words = built.flow.flatMap((q) => q.t.toLowerCase().match(/\p{L}+/gu) ?? []);
+    const share = words.filter((x) => stop.has(x)).length / Math.max(1, words.length);
+    if (share < 0.07) {
+      console.log(`  common words make up ${(share * 100).toFixed(1)}% of the text`);
+      return {
+        skipped:
+          lang === "de"
+            ? "The book is set in Gothic type, which the Internet Archive's text layer misreads, so it cannot be shown as text here."
+            : "The Internet Archive's text layer for this scan is too garbled to read, so the book cannot be shown as text here.",
+      };
+    }
+  }
   const parts = cutParts(built.flow);
   const width = parts.length > 99 ? 3 : 2;
   const files = parts.map((part, i) => {
@@ -1731,6 +1867,7 @@ async function fetchBook(w: Writing, verify: boolean): Promise<ManifestBook | { 
     chars,
     leaves: built.leaves,
     figures: built.figures,
+    ...(built.longS ? { longS: true as const } : {}),
     parts: files.map((f) => ({ file: f.name, title: f.title, chars: f.chars, firstLeaf: f.firstLeaf })),
   };
 }
@@ -1794,6 +1931,7 @@ async function main() {
     fs.rmSync(path.join(OUT_DIR, id), { recursive: true, force: true });
   };
 
+  const failed: string[] = [];
   for (const w of todo) {
     if (EXCLUDED[w.id]) {
       console.log(`– ${w.id}: left out (${EXCLUDED[w.id]})`);
@@ -1819,10 +1957,12 @@ async function main() {
       save();
     } catch (err) {
       console.error(`  failed: ${(err as Error).message}`);
+      failed.push(w.id);
     }
     await sleep(1200);
   }
   save();
+  if (failed.length) console.log(`failed, run again: ${failed.join(" ")}`);
   console.log(`${manifest.length} readable books in ${path.relative(ROOT, MANIFEST)}`);
 }
 
