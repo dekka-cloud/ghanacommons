@@ -143,8 +143,9 @@ const NAME_BRANCH: Array<[string, RegExp]> = [
   ["Akan", /^(Akan|Akuapem|Akyem|Asante|Bono|Denkyira|Fante|Kwahu|Nzema|Ahanta|Wassa|Sefwi)/],
   ["Ga-Dangme", /^(Ga|Dangme|Krobo|Ada|Shai)\b/],
   ["Ewe", /^Ewe/],
-  ["Mole-Dagbani", /^(Dagomba|Mamprusi|Nanumba|Dagaare|Dagara|Dagaaba|Buli|Builsa|Kusaal|Farefari|Frafra|Gurenɛ|Nankani|Talen|Waali|Wala|Bɩrfor|Birifor)/],
-  ["Grusi", /^(Kasem|Kasena|Sisaala|Sisaali|Nuni|Chakali|Tampulma|Vagla)/],
+  ["Mole-Dagbani", /^(Dagomba|Mamprusi|Nanumba|Dagaare|Dagara|Dagaaba|Buli|Builsa|Kusaal|Farefari|Frafra|Gurenɛ|Nankani|Talen|Waali|Wala|Bɩrfor|Birifor|Safaliba|Koma|Moore|Mossi)/],
+  ["Grusi", /^(Kasem|Kasena|Sisaala|Sisaali|Nuni|Chakali|Tampulma|Vagla|Kabiy)/],
+  ["Guang", /^(Gonja|Nawuri|Nchumburu|Krachi|Larteh|Efutu|Awutu)/],
   ["Gurma", /^(Bassari|Konkomba|Likpakpaln|Moba|Bimoba|Chokosi|Anufo)/],
 ];
 function nameBranch(tradition: string): string {
