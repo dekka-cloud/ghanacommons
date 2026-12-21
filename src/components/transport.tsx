@@ -65,23 +65,30 @@ export interface Slogan {
 }
 
 /** Splits a long saying into two painted lines, at the space nearest the middle. */
-function lines(s: string): string[] {
-  if (s.length <= 13) return [s];
+function lines(s: string, max = 13): string[] {
+  if (s.length <= max) return [s];
   const mid = s.length / 2;
   let cut = -1;
   for (let i = 0; i < s.length; i++) if (s[i] === " " && (cut < 0 || Math.abs(i - mid) < Math.abs(cut - mid))) cut = i;
   return cut < 0 ? [s] : [s.slice(0, cut), s.slice(cut + 1)];
 }
 
-const PIVOT = { x: 200, y: 154 };
+/**
+ * The photograph is of a Ford Transit trotro in Ho, taken square from behind, with the letters that were on its rear
+ * windows taken off. Every measure below is in the photograph's own pixels.
+ */
+const PHOTO = { src: "/img/transport/trotro-ho.webp", w: 1600, h: 1300 };
+/** The right-hand rear window, where the saying is lettered. */
+const GLASS = "M807 125h483q22 0 22 22v409q0 22-22 22H807q-22 0-22-22V147q0-22 22-22z";
+const PIVOT = { x: 1048, y: 586 };
 /** Far enough to take in the whole window: the line of the blade, carried on past its tip, is where the old saying ends. */
-const REACH = 240;
+const REACH = 1200;
 const SWEEP = 1150;
 /** A wiper's motor turns a crank, so the blade slows into each end of its stroke and is quickest in the middle. */
 const crank = (u: number) => 0.5 - 0.5 * Math.cos(Math.PI * u);
 const point = (deg: number) => {
   const a = (deg * Math.PI) / 180;
-  return `${(PIVOT.x - REACH * Math.cos(a)).toFixed(2)} ${(PIVOT.y - REACH * Math.sin(a)).toFixed(2)}`;
+  return `${(PIVOT.x - REACH * Math.cos(a)).toFixed(1)} ${(PIVOT.y - REACH * Math.sin(a)).toFixed(1)}`;
 };
 /** The wedge of glass between two angles of the blade, measured from the left side of the window over the top. */
 const wedge = (a: number, b: number) => {
@@ -90,19 +97,17 @@ const wedge = (a: number, b: number) => {
   return `M${PIVOT.x} ${PIVOT.y}L${point(lo)}A${REACH} ${REACH} 0 0 1 ${point(hi)}Z`;
 };
 
-const GLASS = "M88 56h224q14 0 15 14l4 76q1 14-13 14H82q-14 0-13-14l4-76q1-14 15-14z";
-
 function Saying({ s, clip }: { s: Slogan; clip?: string }) {
-  const rows = lines(s.term);
+  const rows = lines(s.term, 8);
   const longest = Math.max(...rows.map((r) => r.length));
-  const size = Math.min(rows.length === 1 ? 30 : 25, 176 / (longest * 0.55));
-  const lead = size * 1.12;
-  const first = 106 - ((rows.length - 1) * lead) / 2 + size * 0.36;
+  const size = Math.min(rows.length === 1 ? 124 : 104, 450 / (longest * 0.58));
+  const lead = size * 1.04;
+  const first = 345 - ((rows.length - 1) * lead) / 2 + size * 0.36;
   const lang = s.language === "Twi" || s.language === "Fante" ? "ak" : s.language === "Ga" ? "gaa" : s.language === "Hausa" ? "ha" : s.language === "Ewe" ? "ee" : "en";
   return (
     <g lang={lang} clipPath={clip ? `url(#${clip})` : undefined} fontSize={size} className="tv-words">
       {rows.map((r, i) => (
-        <text key={i} x="200" y={first + i * lead}>
+        <text key={i} x="1050" y={first + i * lead}>
           {r}
         </text>
       ))}
@@ -111,10 +116,9 @@ function Saying({ s, clip }: { s: Slogan; clip?: string }) {
 }
 
 /**
- * The back of a trotro, drawn as the vans are seen from the next seat in the queue, with a saying lettered across the
- * rear window. Every few seconds the wiper makes one stroke across the glass and leaves the next saying behind it. It
- * rests where the stroke ends, and the next stroke goes back the other way. Choosing a saying from the list sends the
- * wiper across for that one.
+ * The back of a trotro, with a saying lettered across its rear window the way the vans carry them. Every few seconds
+ * the wiper makes one stroke across the glass and leaves the next saying behind it. It rests where the stroke ends,
+ * and the next stroke goes back the other way. Choosing a saying from the list sends the wiper across for that one.
  */
 export function TrotroBack({ slogans }: { slogans: Slogan[] }) {
   const [at, setAt] = useState(0);
@@ -165,44 +169,38 @@ export function TrotroBack({ slogans }: { slogans: Slogan[] }) {
   const s = slogans[at];
   return (
     <div className="trotro" onPointerEnter={(e) => e.pointerType === "mouse" && setHeld(true)} onPointerLeave={() => setHeld(false)}>
-      <svg viewBox="0 0 400 332" className="trotro-van" role="img" aria-label={`The back of a trotro with ${s.term} on the rear window`}>
-        <defs>
-          <clipPath id={`${id}new`}>
-            <path ref={fresh} d={wedge(0, 0)} />
-          </clipPath>
-          <clipPath id={`${id}old`}>
-            <path ref={stale} d={wedge(0, 180)} />
-          </clipPath>
-          <clipPath id={`${id}glass`}>
-            <path d={GLASS} />
-          </clipPath>
-        </defs>
-        <path d="M0 326.500H400" className="tv-ground" />
-        <path d="M92 40V30h216v10M132 30v10M168 30v10M232 30v10M268 30v10" className="tv-line" />
-        <path d="M58 40h284q20 0 22 20l8 206q0 14-14 14H42q-14 0-14-14l8-206q2-20 22-20z" className="tv-line tv-body" />
-        <path d={GLASS} className="tv-glass" />
-        <g clipPath={`url(#${id}glass)`}>
-          <path d="M112 56 92 100M138 56l-30 70" className="tv-shine" />
-          {from !== null ? <Saying key={`old${from}`} s={slogans[from]} clip={`${id}old`} /> : null}
-          <Saying key={`new${at}`} s={s} clip={from !== null ? `${id}new` : undefined} />
-        </g>
-        <g ref={arm} transform={`rotate(0 ${PIVOT.x} ${PIVOT.y})`}>
-          <path d="M200 154H148" className="tv-line" />
-          <path d="M194 154H104" className="tv-blade" />
-          <circle cx="200" cy="154" r="3.500" className="tv-line tv-body" />
-        </g>
-        <path d="M200 162v86" className="tv-line tv-thin" />
-        <path d="M186 176h28" className="tv-line" />
-        <rect x="40" y="178" width="15" height="62" rx="3" className="tv-line" />
-        <rect x="345" y="178" width="15" height="62" rx="3" className="tv-line" />
-        <path d="M40 224h15M345 224h15" className="tv-line tv-thin" />
-        <rect x="160" y="248" width="80" height="20" rx="2" className="tv-line tv-body" />
-        <text x="200" y="262" className="tv-plate">
-          GW 2417-19
-        </text>
-        <path d="M20 280h360v14q0 6-6 6H26q-6 0-6-6z" className="tv-line tv-body" />
-        <path d="M62 300v22q0 4 4 4h34q4 0 4-4v-22M296 300v22q0 4 4 4h34q4 0 4-4v-22" className="tv-line tv-body" />
-      </svg>
+      <figure className="trotro-photo">
+        <svg viewBox={`0 0 ${PHOTO.w} ${PHOTO.h}`} role="img" aria-label={`The back of a trotro in Ho with ${s.term} on its rear window`}>
+          <defs>
+            <clipPath id={`${id}new`}>
+              <path ref={fresh} d={wedge(0, 0)} />
+            </clipPath>
+            <clipPath id={`${id}old`}>
+              <path ref={stale} d={wedge(0, 180)} />
+            </clipPath>
+            <clipPath id={`${id}glass`}>
+              <path d={GLASS} />
+            </clipPath>
+            <filter id={`${id}shadow`} x="-20%" y="-20%" width="140%" height="140%">
+              <feDropShadow dx="3" dy="6" stdDeviation="4" floodColor="#000" floodOpacity="0.35" />
+            </filter>
+          </defs>
+          <image href={PHOTO.src} width={PHOTO.w} height={PHOTO.h} />
+          <g clipPath={`url(#${id}glass)`}>
+            {from !== null ? <Saying key={`old${from}`} s={slogans[from]} clip={`${id}old`} /> : null}
+            <Saying key={`new${at}`} s={s} clip={from !== null ? `${id}new` : undefined} />
+          </g>
+          <g ref={arm} transform={`rotate(0 ${PIVOT.x} ${PIVOT.y})`} filter={`url(#${id}shadow)`}>
+            <path d={`M${PIVOT.x} ${PIVOT.y}H${PIVOT.x - 150}`} className="tv-arm" />
+            <path d={`M${PIVOT.x - 34} ${PIVOT.y}H${PIVOT.x - 252}`} className="tv-blade" />
+            <circle cx={PIVOT.x} cy={PIVOT.y} r="15" className="tv-pivot" />
+          </g>
+        </svg>
+        <figcaption className="t-small t-mute">
+          A trotro in Ho, photographed by{" "}
+          <a href="https://commons.wikimedia.org/wiki/File:Buses_06.jpg">Selorm18</a> in 2020, CC BY-SA 4.0. The stickers on its rear windows have been taken off so the sayings can be lettered in their place.
+        </figcaption>
+      </figure>
       <div className="trotro-say" aria-live="polite">
         <Link href={s.href} className="trotro-term">
           {s.term}

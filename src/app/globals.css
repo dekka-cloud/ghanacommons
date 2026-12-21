@@ -1166,17 +1166,14 @@ html.dark .api-ok { background: oklch(0.32 0.06 150); color: oklch(0.86 0.1 150)
 .routes a.stop:hover text { fill: var(--accent); }
 .routes figcaption { margin-top: 16px; }
 @media (prefers-reduced-motion: reduce) { .routes path { transition: none; } }
-.trotro { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 80px); align-items: center; margin-top: clamp(24px, 4vw, 48px); }
-.trotro-van { display: block; width: 100%; max-width: 520px; height: auto; overflow: visible; }
-.tv-line { fill: none; stroke: var(--ink); stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; }
-.tv-body { fill: var(--bg); }
-.tv-thin { stroke-width: 0.75; opacity: 0.5; }
-.tv-glass { fill: var(--wash); stroke: var(--ink); stroke-width: 1.25; }
-.tv-shine { stroke: var(--line); stroke-width: 1; fill: none; stroke-linecap: round; }
-.tv-blade { stroke: var(--ink); stroke-width: 2.5; stroke-linecap: round; }
-.tv-ground { stroke: var(--line); stroke-width: 1; }
-.tv-plate { font-size: 9px; text-anchor: middle; fill: var(--ink); letter-spacing: 0.04em; font-variant-numeric: tabular-nums; }
-.tv-words { font-weight: 500; letter-spacing: -0.02em; text-anchor: middle; fill: var(--accent); }
+.trotro { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 80px); align-items: center; margin-top: clamp(24px, 4vw, 48px); }
+.trotro-photo { margin: 0; display: grid; gap: 12px; }
+.trotro-photo svg { display: block; width: 100%; height: auto; border-radius: 3px; background: var(--wash); }
+.trotro-photo figcaption a { text-decoration: underline; text-underline-offset: 2px; }
+.tv-words { font-weight: 800; letter-spacing: -0.01em; text-anchor: middle; fill: #e7b92a; }
+.tv-arm { stroke: #1c1d1e; stroke-width: 9; stroke-linecap: round; fill: none; }
+.tv-blade { stroke: #0c0c0d; stroke-width: 13; stroke-linecap: round; fill: none; }
+.tv-pivot { fill: #2b2c2d; stroke: #4a4b4c; stroke-width: 3; }
 .trotro-say { display: grid; gap: 10px; align-content: start; }
 .trotro-term { font-size: clamp(30px, 3.4vw, 48px); letter-spacing: -0.025em; line-height: 1.05; }
 .trotro-term:hover { color: var(--accent); }
@@ -1191,7 +1188,7 @@ html.dark .api-ok { background: oklch(0.32 0.06 150); color: oklch(0.86 0.1 150)
 .trotro-list b { font-weight: 500; }
 .trotro-list span { color: var(--mute); }
 .trotro-list button[aria-pressed="true"] b, .trotro-list button:hover b { color: var(--accent); }
-@media (max-width: 760px) { .trotro { grid-template-columns: 1fr; } .trotro-van { max-width: 400px; margin-inline: auto; } .trotro-list { columns: 1; } }
+@media (max-width: 760px) { .trotro { grid-template-columns: 1fr; } .trotro-list { columns: 1; } }
 .years { list-style: none; margin-top: 28px; border-left: 1px solid var(--line); padding-left: clamp(20px, 3vw, 40px); display: grid; gap: 26px; max-width: 52em; }
 .years li { position: relative; display: grid; gap: 4px; }
 .years li::before { content: ""; position: absolute; left: calc(-1 * clamp(20px, 3vw, 40px) - 4px); top: 0.6em; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
