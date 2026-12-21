@@ -865,6 +865,31 @@ html.dark .rd-fig img { mix-blend-mode: normal; filter: grayscale(1) brightness(
 @media (prefers-reduced-motion: reduce) { .rd-flow.slide, .rd-sheet, .rd-drawer, .rd-edge { transition: none; } .rd-ribbon, .rd-tool { animation: none; } }
 @media (forced-colors: active) { .rd-flow mark { background: Mark; color: MarkText; } .rd-ribbon { background: Highlight; } .rd-edge { border: 1px solid CanvasText; } }
 
+/* Terms and privacy: a column of plain reading. */
+.legal { max-width: 46rem; padding-bottom: clamp(24px, 4vw, 56px); font-size: 17px; line-height: 1.6; }
+.legal h2 { font-size: clamp(22px, 2vw, 28px); letter-spacing: -0.03em; line-height: 1.2; font-weight: 500; margin: 2.4em 0 0.7em; }
+.legal h2:first-child { margin-top: 0; }
+.legal p + p, .legal ul + p, .legal p + ul { margin-top: 1em; }
+.legal ul { list-style: none; display: grid; gap: 0.7em; }
+.legal li { padding-left: 22px; position: relative; }
+.legal li::before { content: ""; position: absolute; left: 0; top: 0.78em; width: 10px; height: 1.5px; background: var(--ink); }
+
+/* Questions and answers: each question opens its answer. */
+.faq { max-width: 54rem; padding-bottom: clamp(24px, 4vw, 56px); interpolate-size: allow-keywords; }
+.faq details { border-top: 1px solid var(--line); }
+.faq details:last-child { border-bottom: 1px solid var(--line); }
+.faq summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 28px; padding: 24px 0; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary h2 { font-size: clamp(20px, 1.9vw, 26px); letter-spacing: -0.03em; line-height: 1.25; font-weight: 400; }
+.faq summary::after { content: ""; flex: none; width: 16px; height: 16px; background: linear-gradient(var(--ink), var(--ink)) center / 100% 1.5px no-repeat, linear-gradient(var(--ink), var(--ink)) center / 1.5px 100% no-repeat; transition: transform 0.4s var(--out); }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+.faq .ans { max-width: 42rem; padding: 0 0 28px; font-size: 17px; line-height: 1.6; color: var(--mute); display: grid; gap: 0.9em; }
+.faq .ans .link { color: var(--ink); }
+.faq details::details-content { block-size: 0; overflow: clip; transition: block-size 0.45s var(--out), content-visibility 0.45s allow-discrete; }
+.faq details[open]::details-content { block-size: auto; }
+@media (prefers-reduced-motion: reduce) { .faq details::details-content, .faq summary::after { transition: none; } }
+
 /* ---------- phones ----------
    A phone gets its own layout: one line of choices that scrolls sideways, the first few items of a list with a button for the rest,
    pictures in a strip, and none of the notes that explain what a mouse can do. */

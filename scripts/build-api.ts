@@ -138,6 +138,9 @@ ${PAGES.map(([key, title, api, about]) => `- [${title}](${SITE_URL}/${key}/): ${
 - [Index of the JSON files](${SITE_URL}/api/v1/index.json): every collection with its count and address.
 - [Everything in one file](${SITE_URL}/api/v1/all.json): all collections together.
 - [Sitemap](${SITE_URL}/sitemap.xml): every page.
+- [Questions and answers](${SITE_URL}/faq/): what the library is, who made it, where its records come from and how to cite, correct or add to them.
+- [Terms of use](${SITE_URL}/terms/): the licences for text, data, pictures and code, and how to ask for a correction.
+- [Privacy](${SITE_URL}/privacy/): what the site keeps in the browser and what its server records.
 
 ## How records link
 

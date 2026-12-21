@@ -99,6 +99,15 @@ An open library of Ghanaian culture, free to read and to reuse.
                       <span className="ext">Report an error</span>
                     </a>
                   </li>
+                  <li>
+                    <Link href="/faq">Questions and answers</Link>
+                  </li>
+                  <li>
+                    <Link href="/terms">Terms of use</Link>
+                  </li>
+                  <li>
+                    <Link href="/privacy">Privacy</Link>
+                  </li>
                 </ul>
               </div>
             </div>
