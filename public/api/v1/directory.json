@@ -4,8 +4,8 @@
   "license": "CC BY-SA 4.0 / CC0 (see individual record sources)",
   "version": "v1",
   "collection": "directory",
-  "count": 242,
-  "generatedAt": "2026-12-21T10:39:02.174Z",
+  "count": 268,
+  "generatedAt": "2026-12-21T11:04:55.085Z",
   "data": [
     {
       "id": "dir-ghanaiansymbols",
@@ -4699,6 +4699,513 @@
         "Dagbani names and meanings",
         "Kings from Naa Nyagsi",
         "Folk tales with audio"
+      ],
+      "location": "Online"
+    },
+    {
+      "id": "dir-accra-trotro-gtfs-2015",
+      "catalogCode": "GH-DIR-243",
+      "name": "Accra trotro routes and stops, 2015",
+      "organization": "World Bank Data Catalog",
+      "url": "https://datacatalog.worldbank.org/search/dataset/0038230/accra-ghana-general-transit-feed-specification-gtfs",
+      "medium": "Digital Archive",
+      "access": "Open Access / CC0",
+      "pillars": [
+        "Transport",
+        "Historic places"
+      ],
+      "summary": "A map-ready file of Accra's trotro network in the GTFS format, built from a field survey in May and June 2015 and released under the Creative Commons Attribution 4.0 licence. It holds 651 routes and 2,565 stops, and each route names the operator that loads it, almost all of them branches of the Ghana Private Road Transport Union, with some run by cooperatives and by PROTOA. The fare table lists 31 fares from 0.5 to 9, though its currency code reads CAD by mistake.",
+      "highlights": [
+        "651 routes and 2,565 stops",
+        "Routes named by GPRTU branch",
+        "CC BY 4.0"
+      ],
+      "location": "Online"
+    },
+    {
+      "id": "dir-ama-trotro-gtfs-osm",
+      "catalogCode": "GH-DIR-244",
+      "name": "Accra trotro network from OpenStreetMap",
+      "organization": "DigitalTransport4Africa and the AMA Department of Transport",
+      "url": "https://gitlab.com/digitaltransport/data/africa/accra",
+      "medium": "Digital Archive",
+      "access": "Free & Open Source",
+      "pillars": [
+        "Transport"
+      ],
+      "summary": "A second GTFS feed for Accra, published by the Accra Metropolitan Assembly's Department of Transport and generated from the trotro lines that the AccraMobile3 project mapped into OpenStreetMap between July and September 2017, with the Jungle Bus team, the French Development Agency, Transitec and OpenStreetMap Ghana. It has 277 routes and 4,171 stops with route shapes and departure frequencies, and was valid from March 2019 to January 2020. The repository carries the Open Database Licence, and the Mobility Database lists the same feed as mdb-881.",
+      "highlights": [
+        "277 routes and 4,171 stops",
+        "Mapped in OpenStreetMap in 2017",
+        "Open Database Licence"
+      ],
+      "location": "Online"
+    },
+    {
+      "id": "dir-osm-trotro-route-relations",
+      "catalogCode": "GH-DIR-245",
+      "name": "Trotro routes in OpenStreetMap",
+      "organization": "OpenStreetMap contributors",
+      "url": "https://wiki.openstreetmap.org/wiki/AccraMobile3",
+      "medium": "Digital Archive",
+      "access": "Free & Open Source",
+      "pillars": [
+        "Transport"
+      ],
+      "summary": "OpenStreetMap holds 567 bus route relations in Ghana, and 547 of them carry the network tag trô trô. Most are Accra lines named by number and ends, such as Trotro 414 from Nima Station to Madina, and the operator tag names the union branch that runs each one: about 400 belong to GPRTU branches such as Achimota GPRTU Main Branch and Kaneshie No. 2 Branch, and 31 to PROTOA. The data can be queried at any time and is open under the Open Database Licence with credit to OpenStreetMap.",
+      "highlights": [
+        "547 routes tagged trô trô",
+        "About 100 union branches named",
+        "Open Database Licence"
+      ],
+      "location": "Online"
+    },
+    {
+      "id": "dir-kumasi-trotro-gtfs",
+      "catalogCode": "GH-DIR-246",
+      "name": "Kumasi trotro routes and stops",
+      "organization": "DigitalTransport4Africa",
+      "url": "https://gitlab.com/digitaltransport/data/africa/kumasi",
+      "medium": "Digital Archive",
+      "access": "Free Online Archive",
+      "pillars": [
+        "Transport"
+      ],
+      "summary": "A route file for Kumasi with 668 route directions, which is roughly 334 routes each way, and 704 stops with their shapes. It was supplied in 2022 by INGEROP, the firm preparing the Kumasi Sustainable Urban Mobility Plan, from data gathered for a 2019 bus rapid transit feasibility study. The routes carry survey codes such as 3304_AB rather than place names, and the repository states no licence.",
+      "highlights": [
+        "704 stops in Kumasi",
+        "From a 2019 survey",
+        "No licence stated"
+      ],
+      "location": "Online"
+    },
+    {
+      "id": "dir-gss-transport-surveys",
+      "catalogCode": "GH-DIR-247",
+      "name": "National transport household surveys, 2007 and 2012",
+      "organization": "Ghana Statistical Service",
+      "url": "https://microdata.statsghana.gov.gh/index.php/catalog/82",
+      "medium": "Research & Publishing",
+      "access": "Free Online Archive",
+      "pillars": [
+        "Transport"
+      ],
+      "summary": "Two national surveys of how households travel, each of about 6,000 households in 400 enumeration areas. The first ran from October 2007 to March 2008 with DANIDA funding and the second from September to December 2012 with the European Union and the transport ministries. They record how people reach school, work, clinics and markets, how long they wait at stops, what they spend on transport each month and how farmers get produce to market. The data is free after registering on the Statistical Service's microdata site, which forbids passing the files on.",
+      "highlights": [
+        "6,000 households a round",
+        "Waiting times and fares",
+        "Free after registering"
+      ],
+      "location": "Online"
+    },
+    {
+      "id": "dir-gesma-soundscapes",
+      "catalogCode": "GH-DIR-248",
+      "name": "GESMA: Ghanaian environmental soundscapes",
+      "organization": "Responsible Artificial Intelligence Lab, KNUST",
+      "url": "https://doi.org/10.5281/zenodo.18315044",
+      "medium": "Audio & Field Recordings",
+      "access": "Open Access / CC0",
+      "pillars": [
+        "Transport"
+      ],
+      "summary": "22,193 sound recordings made on phones in the Ashanti Region and published on Zenodo in January 2026 under the Creative Commons Attribution 4.0 licence. Among the labelled classes are 398 clips of trotro mates shouting destinations, 1,331 car horns, 2,136 public announcement systems, 839 vendor calls and 466 market scenes. The recorders kept short public calls such as destination shouts and cut any clip with a private conversation in it. The full set is about 18 GB in five files.",
+      "highlights": [
+        "398 trotro mates' calls",
+        "Vendor calls and market sounds",
+        "CC BY 4.0"
+      ],
+      "location": "Kumasi / Online"
+    },
+    {
+      "id": "dir-commons-trotro",
+      "catalogCode": "GH-DIR-249",
+      "name": "Trotro (Ghana) on Wikimedia Commons",
+      "organization": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/Category:Trotro_(Ghana)",
+      "medium": "Digital Archive",
+      "access": "Open Access / CC0",
+      "pillars": [
+        "Transport"
+      ],
+      "summary": "A category of 35 freely licensed photographs of trotros, sitting under Public transport in Ghana beside a category of 119 photographs of taxis. Pictures of stations such as Nkrumah Circle and the lorry station at Wa sit one level up in Transport in Ghana. Each file page gives its own licence and author.",
+      "highlights": [
+        "35 trotro photographs",
+        "119 taxi photographs nearby",
+        "Licence on each file"
+      ],
+      "location": "Online"
+    },
+    {
+      "id": "dir-ghana-on-the-go-blog",
+      "catalogCode": "GH-DIR-250",
+      "name": "Ghana on the Go",
+      "organization": "Jennifer Hart",
+      "url": "https://ghanaonthego.com/",
+      "medium": "Research & Publishing",
+      "access": "Free Online Archive",
+      "pillars": [
+        "Transport",
+        "Historic places"
+      ],
+      "summary": "The blog of Jennifer Hart, the historian of Ghanaian motor transport, named after her book. Its posts from 2015 describe Accra Mobile, her plan for an interactive map of the trotro system whose lorry parks would open onto photographs and life stories of drivers and passengers. Except where a post says otherwise, the blog is under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 licence.",
+      "highlights": [
+        "Posts on trotro history",
+        "Accra Mobile map project",
+        "CC BY-NC-SA 4.0"
+      ],
+      "location": "Online"
+    },
+    {
+      "id": "dir-mit-atlas-popular-transport-accra",
+      "catalogCode": "GH-DIR-251",
+      "name": "From tro-tros to pragyas: Accra in the Atlas of Popular Transport",
+      "organization": "Civic Data Design Lab, Massachusetts Institute of Technology",
+      "url": "https://atlasofpopulartransport.mit.edu/accra",
+      "medium": "Research & Publishing",
+      "access": "Free Online Archive",
+      "pillars": [
+        "Transport"
+      ],
+      "summary": "A profile of Accra's informal transport that covers trotros, okada motorbike taxis and the three-wheeled pragya, and the Aayalolo bus service that stopped in 2018. It follows Angela Teyvi, who led the GUMAP field mapping of 2020 to 2022 with GPS traces, passenger counts and checks of stops, paid for by Switzerland's SECO through the Ministry of Local Government. The page gives no licence.",
+      "highlights": [
+        "Trotro, okada and pragya",
+        "GUMAP mapping, 2020 to 2022",
+        "No licence stated"
+      ],
+      "location": "Online"
+    },
+    {
+      "id": "dir-langlois-highlife-repertoire",
+      "catalogCode": "GH-DIR-252",
+      "name": "Ghana's Highlife Music: A Digital Repertoire of Recordings and Pop Art",
+      "organization": "Gramophone Records Museum and Research Centre of Ghana, with the Daniel Langlois Foundation",
+      "url": "https://www.fondation-langlois.org/html/e/page.php?NumPage=97",
+      "medium": "Audio & Field Recordings",
+      "access": "Free Online Archive",
+      "pillars": [
+        "Music and rhythms"
+      ],
+      "summary": "An online selection from Kwame Sarpong's Gramophone Records Museum in Cape Coast, which holds more than 18,000 78 rpm records, 2,500 45 rpm records and reel-to-reel oral histories. From 2003 the Daniel Langlois Foundation paid for 500 discs, about 1,000 songs, to be digitised with their labels and sleeves, and the result was published in 2014 with essays on highlife's places and artists, band biographies and sleeve images from E. T. Mensah, C. K. Mann and the Broadway Dance Band.",
+      "highlights": [
+        "Digitised labels and record sleeves",
+        "Essays on highlife venues and bands",
+        "In English and French"
+      ],
+      "location": "Cape Coast, Ghana (online)"
+    },
+    {
+      "id": "dir-commons-afrofuture-chale-wote",
+      "catalogCode": "GH-DIR-253",
+      "name": "AfroFuture and Chale Wote on Wikimedia Commons",
+      "organization": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/Category:AfroFuture",
+      "medium": "Digital Archive",
+      "access": "Open Access / CC0",
+      "pillars": [
+        "Festivals",
+        "Music and rhythms"
+      ],
+      "summary": "Freely licensed photographs of Accra's festival and night culture. The AfroFuture category holds 51 photographs of the December festival, all under CC BY-SA 4.0, and the Chale Wote category has yearly subcategories from 2011 to 2022, with more than 60 photographs from 2019 alone. Smaller categories cover Oxford Street in Osu, the beaches of Labadi, highlife and kpanlogo.",
+      "highlights": [
+        "51 AfroFuture photographs",
+        "Chale Wote from 2011 to 2022",
+        "CC BY-SA licences"
+      ],
+      "location": "Online"
+    },
+    {
+      "id": "dir-nmafa-ga-coffins",
+      "catalogCode": "GH-DIR-254",
+      "name": "Ga figurative coffins at the National Museum of African Art",
+      "organization": "Smithsonian National Museum of African Art",
+      "url": "https://collections.si.edu/search/results.htm?q=coffin+Ghana",
+      "medium": "Museum Open Access",
+      "access": "Open Access / CC0",
+      "pillars": [
+        "Textiles and artifacts",
+        "Funerals and faith"
+      ],
+      "summary": "The Smithsonian holds at least three Ga coffins made in Teshie and Nungua, with full catalogue records and IIIF images. Two by Paa Joe, a coffin in the form of Fort William at Anomabu and a spotted elephant bought from his Teshie-Nungua workshop, carry CC0 images. A coffin in the form of a Nokia phone by Samuel Narh Nartey, made in Nungua in 2007, has images under restricted terms.",
+      "highlights": [
+        "Paa Joe, Fort William, Anomabu (2014-14-1), CC0",
+        "Paa Joe, spotted elephant coffin (2010-9-1), CC0",
+        "Samuel Narh Nartey, Nokia phone coffin, 2007 (2009-3-1)"
+      ],
+      "location": "Washington, D.C. / Online"
+    },
+    {
+      "id": "dir-british-museum-ga-coffins",
+      "catalogCode": "GH-DIR-255",
+      "name": "Ga coffins at the British Museum",
+      "organization": "British Museum",
+      "url": "https://www.britishmuseum.org/collection/search?keyword=coffin&keyword=ghana",
+      "medium": "Museum Open Access",
+      "access": "Free Online Archive",
+      "pillars": [
+        "Textiles and artifacts",
+        "Funerals and faith"
+      ],
+      "summary": "The museum bought figurative coffins from Teshie workshops in 2000 and 2006: two from the workshop of Paa Willie, two from Paa Joe's, and coffins and coffin models designed by Daniel Oblie. Each has a catalogue record and most have photographs.",
+      "highlights": [
+        "Af2000,06.1 to 4: Paa Willie and Paa Joe workshops, 2000",
+        "Af2006,12.1 to 6: coffins and models by Daniel Oblie, 2006",
+        "Records name the maker, workshop and place"
+      ],
+      "location": "London / Online"
+    },
+    {
+      "id": "dir-kassel-paa-joe-coffins",
+      "catalogCode": "GH-DIR-256",
+      "name": "Twenty-eight coffins from the workshop of Paa Joe",
+      "organization": "Museum für Sepulkralkultur, Kassel",
+      "url": "https://www.sepulkralmuseum.de/en/sammlungen/einblicke-in-die-sammlung/28-fantastische-saerge-aus-ghana",
+      "medium": "Museum Open Access",
+      "access": "Free Online Archive",
+      "pillars": [
+        "Textiles and artifacts",
+        "Funerals and faith"
+      ],
+      "summary": "The German museum of funeral culture received 28 figurative coffins from Paa Joe's workshop in December 2018 as the Hermann Krause Collection. Its page on them names earlier coffin makers, among them Ataa Oko Addo, Ataa Owuo, Paa Willy, Daniel Mensah, Eric Kpakpo, Eric Adjetey Anang and Kudjoe Affutu, and notes that coffins made for collectors are never used for burial.",
+      "highlights": [
+        "28 coffins from Paa Joe's workshop, the Hermann Krause Collection",
+        "Shown in the exhibition By public bus to the afterlife",
+        "Short history of Ga figurative coffins and their makers"
+      ],
+      "location": "Kassel / Online"
+    },
+    {
+      "id": "dir-powerhouse-kane-kwei-coffins",
+      "catalogCode": "GH-DIR-257",
+      "name": "Kane Kwei Studio coffins at the Powerhouse",
+      "organization": "Powerhouse Museum, Sydney",
+      "url": "https://collection.powerhouse.com.au/object/525197",
+      "medium": "Museum Open Access",
+      "access": "Free Online Archive",
+      "pillars": [
+        "Textiles and artifacts",
+        "Funerals and faith"
+      ],
+      "summary": "A set of coffins commissioned from the Kane Kwei studio in 1996 by the Ray Hughes Gallery and given to the museum in 2015. The records carry photographs from several angles and note that the studio replaced mahogany with the lighter wawa wood in 1992. Text is under CC BY-NC-ND 4.0; images are under the museum's copyright.",
+      "highlights": [
+        "Crab coffin, object 2015/47/3, with 18 photographs",
+        "Curator's notes on Ga coffins and funerals",
+        "Text CC BY-NC-ND 4.0"
+      ],
+      "location": "Sydney / Online"
+    },
+    {
+      "id": "dir-commons-funerals-ghana",
+      "catalogCode": "GH-DIR-258",
+      "name": "Funerals in Ghana on Wikimedia Commons",
+      "organization": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/Category:Funerals_in_Ghana",
+      "medium": "Digital Archive",
+      "access": "Open Access / CC0",
+      "pillars": [
+        "Festivals",
+        "Funerals and faith"
+      ],
+      "summary": "A category of about a hundred photographs and videos of funerals in Ghana, each under its own free licence. It includes a series on a one-week celebration of the dead, royal burial colours, warriors at a chief's funeral in the north, and the 1963 state funeral of W. E. B. Du Bois in Accra.",
+      "highlights": [
+        "About 100 files",
+        "Videos of warriors at northern funerals",
+        "Subcategories for processions and hearses"
+      ],
+      "location": "Online"
+    },
+    {
+      "id": "dir-commons-fantasy-coffins",
+      "catalogCode": "GH-DIR-259",
+      "name": "Fantasy coffins on Wikimedia Commons",
+      "organization": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/Category:Fantasy_coffins",
+      "medium": "Digital Archive",
+      "access": "Open Access / CC0",
+      "pillars": [
+        "Textiles and artifacts",
+        "Funerals and faith"
+      ],
+      "summary": "Ten photographs of coffins from Paa Joe's workshop, finished and in the making, among them a chameleon, a cocoa pod, a Coca-Cola bottle and a pair of shoes. Each file carries its own free licence.",
+      "highlights": [
+        "Ten photographs from Paa Joe's workshop",
+        "Coffins in the making",
+        "Free licences, file by file"
+      ],
+      "location": "Online"
+    },
+    {
+      "id": "dir-van-der-geest-papers",
+      "catalogCode": "GH-DIR-260",
+      "name": "Sjaak van der Geest's papers on death and funerals in Kwahu",
+      "organization": "Sjaak van der Geest, University of Amsterdam",
+      "url": "https://www.sjaakvandergeest.socsci.uva.nl/",
+      "medium": "Research & Publishing",
+      "access": "Academic Open Repository",
+      "pillars": [
+        "Funerals and faith"
+      ],
+      "summary": "The medical anthropologist Sjaak van der Geest has worked in Kwahu Tafo since 1969 and posts his articles on his own site as free PDFs. Those on ageing, dying and funerals describe how mortuaries, money and relatives abroad changed Akan funerals over fifty years.",
+      "highlights": [
+        "Funerals for the Living (2000)",
+        "Dying Peacefully (2004)",
+        "Between Death and Funeral: Mortuaries (2006)"
+      ],
+      "location": "Amsterdam / Online"
+    },
+    {
+      "id": "dir-arda-ghana",
+      "catalogCode": "GH-DIR-261",
+      "name": "World religion profile of Ghana",
+      "organization": "Association of Religion Data Archives (ARDA)",
+      "url": "https://thearda.com/world-religion/national-profiles?u=91c",
+      "medium": "Research & Publishing",
+      "access": "Free Online Archive",
+      "pillars": [
+        "Funerals and faith"
+      ],
+      "summary": "ARDA's profile sets Ghana's religious make-up beside West Africa and the world, from the World Religion Database, the Religion and State project and the World Factbook. It estimates 71.29 per cent of Ghanaians as Christian and lists the country's churches and other faiths.",
+      "highlights": [
+        "Shares of each faith, with regional and world comparisons",
+        "Religion and State measures from 1990 to 2014",
+        "Sources named for every figure"
+      ],
+      "location": "Online"
+    },
+    {
+      "id": "dir-wfp-food-prices-ghana",
+      "catalogCode": "GH-DIR-262",
+      "name": "Ghana food prices (World Food Programme)",
+      "organization": "World Food Programme, on the Humanitarian Data Exchange",
+      "url": "https://data.humdata.org/dataset/wfp-food-prices-for-ghana",
+      "medium": "Research & Publishing",
+      "access": "Free & Open Source",
+      "pillars": [
+        "Food",
+        "Historic places"
+      ],
+      "summary": "Food prices collected by the World Food Programme in Ghanaian markets from 2006 to 2023, published under the CC BY-IGO licence. A companion file lists the 93 markets it tracks, from Accra, Kumasi and Techiman to Fumbisi, Nyoli, Kpassa and Sapeliga, with their region, district and coordinates.",
+      "highlights": [
+        "Food prices from 2006 to 2023",
+        "93 markets with coordinates",
+        "CC BY-IGO"
+      ],
+      "location": "Online"
+    },
+    {
+      "id": "dir-worldbank-rtfp-ghana",
+      "catalogCode": "GH-DIR-263",
+      "name": "Monthly food price estimates by product and market, Ghana",
+      "organization": "World Bank Microdata Library",
+      "url": "https://microdata.worldbank.org/catalog/8646",
+      "medium": "Research & Publishing",
+      "access": "Free & Open Source",
+      "pillars": [
+        "Food"
+      ],
+      "summary": "Monthly food price estimates for 44 Ghanaian markets from January 2007, updated each month, which fill gaps in the reported prices with a machine-learning model. The files are open to download and must be cited as Andrée, B. P. J. (2021), Monthly food price estimates by product and market, World Bank Microdata Library.",
+      "highlights": [
+        "44 markets from 2007",
+        "Updated monthly",
+        "Open data access"
+      ],
+      "location": "Online"
+    },
+    {
+      "id": "dir-srid-commodity-prices",
+      "catalogCode": "GH-DIR-264",
+      "name": "Agricultural commodity prices (MoFA SRID)",
+      "organization": "Statistics, Research and Information Directorate, Ministry of Food and Agriculture",
+      "url": "https://srid.mofa.gov.gh/node/18",
+      "medium": "Research & Publishing",
+      "access": "Free Online Archive",
+      "pillars": [
+        "Food"
+      ],
+      "summary": "Retail and wholesale prices of farm produce in selected markets across Ghana, published as a downloadable CSV by the Market Services Unit of the Ministry of Food and Agriculture and marked as public. No licence is stated.",
+      "highlights": [
+        "Retail and wholesale prices",
+        "Selected markets nationwide",
+        "CSV download"
+      ],
+      "location": "Online"
+    },
+    {
+      "id": "dir-mofa-district-profiles",
+      "catalogCode": "GH-DIR-265",
+      "name": "District agricultural profiles (Ministry of Food and Agriculture)",
+      "organization": "Ministry of Food and Agriculture, Ghana",
+      "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates",
+      "medium": "Digital Archive",
+      "access": "Free Online Archive",
+      "pillars": [
+        "Historic places",
+        "Food"
+      ],
+      "summary": "About 170 profiles of the ministry's district offices, written around 2010 and 2011, each describing the district's farming, fishing and livestock. Many include a table of the district's markets with their market days and the produce sold, which together make the widest open record of market days in Ghana outside the north. No licence is stated.",
+      "highlights": [
+        "About 170 district profiles",
+        "Market-day tables",
+        "Produce sold in each market"
+      ],
+      "location": "Online"
+    },
+    {
+      "id": "dir-hotosm-ghana-poi",
+      "catalogCode": "GH-DIR-266",
+      "name": "Points of interest of Ghana (OpenStreetMap export)",
+      "organization": "Humanitarian OpenStreetMap Team, on the Humanitarian Data Exchange",
+      "url": "https://data.humdata.org/dataset/hotosm_gha_points_of_interest",
+      "medium": "Digital Archive",
+      "access": "Free & Open Source",
+      "pillars": [
+        "Historic places"
+      ],
+      "summary": "A regular export of OpenStreetMap points of interest in Ghana, including about 380 marketplaces, of which some 270 are named, under the Open Database Licence. A few entries record market days, such as Damongo's Saturday market and Nyoli's six-day cycle.",
+      "highlights": [
+        "About 380 marketplaces",
+        "Updated exports",
+        "ODbL"
+      ],
+      "location": "Online"
+    },
+    {
+      "id": "dir-marketday-gh",
+      "catalogCode": "GH-DIR-267",
+      "name": "MarketDay GH",
+      "organization": "TekCrafters Hub",
+      "url": "https://marketdaygh.com/",
+      "medium": "Research & Publishing",
+      "access": "Free Online Archive",
+      "pillars": [
+        "Historic places",
+        "Food"
+      ],
+      "summary": "A free website that forecasts market days by combining the Gregorian, Hijri and local calendars, starting with the six-day markets of Dagbon such as Tamale, Kating (Tolon), Savelugu, Yendi, Vogu, Gushegu and Kumbungu, and lists prices reported for them. The content is copyright of its makers.",
+      "highlights": [
+        "Market-day calendar",
+        "Dagbani market names",
+        "Reported prices"
+      ],
+      "location": "Online"
+    },
+    {
+      "id": "dir-commons-markets-ghana",
+      "catalogCode": "GH-DIR-268",
+      "name": "Markets in Ghana on Wikimedia Commons",
+      "organization": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/Category:Markets_in_Ghana",
+      "medium": "Digital Archive",
+      "access": "Free & Open Source",
+      "pillars": [
+        "Historic places",
+        "Food"
+      ],
+      "summary": "More than 150 openly licensed photographs of Ghanaian markets, sorted by town: 68 from Accra, 27 from Funsi, 20 from Tamale, 15 of market women in Kumasi, and smaller sets from Wa, Tema, Elmina, Damongo and Mankessim. Each file carries its own Creative Commons or public domain licence.",
+      "highlights": [
+        "Photographs by town",
+        "Market women in Kumasi",
+        "Creative Commons licences"
       ],
       "location": "Online"
     }

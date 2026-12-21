@@ -4,8 +4,8 @@
   "license": "CC BY-SA 4.0 / CC0 (see individual record sources)",
   "version": "v1",
   "collection": "places",
-  "count": 210,
-  "generatedAt": "2026-12-21T10:39:02.170Z",
+  "count": 235,
+  "generatedAt": "2026-12-21T11:04:55.078Z",
   "data": [
     {
       "id": "plc-larabanga",
@@ -7441,6 +7441,1010 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Kintampo_waterfalls",
           "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-kejetia-market",
+      "catalogCode": "GH-PLC-212",
+      "name": "Kumasi Central Market (Kejetia Market)",
+      "town": "Kumasi",
+      "coordinates": "6.6986° N, 1.6191° W",
+      "era": "Market sheds of the 1920s, rebuilt from 2014",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "summary": "Kumasi's first market stood near the Asantehene's palace and, by oral tradition, was called the Queen Mother's Market after Nana Hemaa Nyarko Kusiamoa, the first queen mother of Asante. British troops burnt the town and its market in 1874. The colonial government later built a market on British lines that took the name Kumasi Central Market, and the Kejetia lorry terminal was laid out beside it. It grew into the largest open-air market in Ghana, a wholesale centre for foodstuffs and imported goods with more than 8,000 stores and stalls and about 20,000 traders. Each commodity group of traders elects its own leader, or queen, and the anthropologist Gracia Clark has recorded the lives of its market women since 1978.",
+      "architecturalNotes": "Phase one of the redevelopment, a multi-storey market with about 8,420 stores beside the Kejetia lorry terminal, was completed in late 2018. Wikipedia dates the founding of the colonial market to 1924; the Edinburgh study shows photographs of Kumasi Central Market in 1928 and of the Kejetia terminal in 1929.",
+      "relatedIds": [
+        "plc-kumasi-railway-station",
+        "plc-kumasi-fort",
+        "wri-clark-onions-are-my-husband",
+        "rec-kumasi-life-1"
+      ],
+      "sources": [
+        {
+          "title": "Kejetia Market",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kejetia_Market",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Urban Governance and Contested Market Redevelopment in Ghana (chapter 1, Kumasi and Kejetia Market)",
+          "institution": "Edinburgh University Press",
+          "url": "https://edinburghuniversitypress.com/pub/media/ebooks/9781399531757.pdf",
+          "year": "2026",
+          "license": "CC BY-NC-ND"
+        },
+        {
+          "title": "Gender Fictions and Gender Tensions Involving \"Traditional\" Asante Market Women",
+          "institution": "African Studies Quarterly, University of Florida",
+          "url": "https://asq.africa.ufl.edu/wp-content/uploads/sites/168/Clark-Vol11Is2-3.pdf",
+          "year": "2010",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-techiman-market",
+      "catalogCode": "GH-PLC-213",
+      "name": "Techiman Market",
+      "town": "Techiman",
+      "coordinates": "7.5824° N, 1.9446° W",
+      "era": "Founded 1944",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-bono-east"
+      ],
+      "peopleIds": [
+        "ppl-techiman",
+        "ppl-bono"
+      ],
+      "summary": "The Techimanhene Oseadeeyo Akumfi Ameyaw I, who had traded in the north and in neighbouring countries, opened a small market in the forecourt of his palace in 1944. When few people came, he bought up whatever the traders failed to sell and gave the food to the poor, so that sellers knew nothing would go to waste. By the 1970s it had become a wholesale market for yam, plantain, cassava, cocoyam and grain that supplied the whole country. It first met from Wednesday to Friday and Friday is still the busiest day, though trade now runs all week. Women run most of it, organised since the late 1960s into associations of yam, maize, fish, cassava, palm oil and cloth sellers, each led by a queen.",
+      "architecturalNotes": "The market lies in the centre of the town on the Kumasi to Tamale highway, which brings traders from Nigeria, Burkina Faso, Togo, Benin, Mali and Côte d'Ivoire. The traditional council handed it to the municipal assembly but still has a say in running it.",
+      "relatedIds": [
+        "plc-bono-manso"
+      ],
+      "sources": [
+        {
+          "title": "Techiman Market: Trading post for West Africa",
+          "institution": "Graphic Online",
+          "url": "https://www.graphic.com.gh/news/general-news/ghana-news-techiman-market-trading-post-for-west-africa.html",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Techiman Market (way 240463644)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/240463644",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-agbogbloshie-market",
+      "catalogCode": "GH-PLC-214",
+      "name": "Agbogbloshie market and the Konkomba yam market",
+      "town": "Agbogbloshie, Accra",
+      "coordinates": "5.5450° N, 0.2250° W",
+      "era": "Accra's main yam market; onion traders moved out in 2021",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-konkomba",
+        "ppl-dagomba",
+        "ppl-ga"
+      ],
+      "summary": "Agbogbloshie lies on the banks of the Korle Lagoon close to central Accra and is best known for its food market, where many of the traders are migrants from the northern regions. The Accra Metropolitan Assembly divides it into three zones: the Nzema Market and Dagomba Lane, the Konkomba Yam Market, and the Cargo Station. Lorries of yam are counted out and bundled for sale here, and the yam sellers and tomato sellers each have their own association. For more than twenty years it was also the centre of the onion trade, until the government moved the onion sellers to Adjen Kotoku off the Nsawam road in July 2021; some later set up a new onion market at Gomoa Dominase.",
+      "architecturalNotes": "Most stalls are built of wood. The government has said that a later phase of the clearance of the area would move the Konkomba yam market as well.",
+      "relatedIds": [
+        "plc-korle-lagoon",
+        "plc-makola-market"
+      ],
+      "sources": [
+        {
+          "title": "North-South Migration and Problems of Migrant Traders in Agbogbloshie",
+          "institution": "African Human Mobility Review (SciELO South Africa)",
+          "url": "http://www.scielo.org.za/scielo.php?lng=en&nrm=iso&pid=S2410-79722017000300005&script=sci_arttext&tlng=en",
+          "year": "2017",
+          "license": "CC BY 4.0"
+        },
+        {
+          "title": "Fragmented Urbanisation in Accra: Tracing the Evolution of Agbogbloshie in the Context of Global and Local Dynamics",
+          "institution": "Journal of Central and Eastern European African Studies",
+          "url": "https://jceeas.bdi.uni-obuda.hu/index.php/jceeas/article/download/142/211/696",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Boom in onion sales at Gomoa Dominase as traders appeal for speedy development of market",
+          "institution": "GBC Ghana Online",
+          "url": "https://www.gbcghanaonline.com/general/boom-in-onion-sales-at-gomoa-dominase-as-traders-appeal-for-speedy-development-of-market/2021",
+          "year": "2021",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Agbogbloshie market (Q4691661)",
+          "institution": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4691661",
+          "license": "CC0"
+        }
+      ]
+    },
+    {
+      "id": "plc-kaneshie-market",
+      "catalogCode": "GH-PLC-215",
+      "name": "Kaneshie Market",
+      "town": "Kaneshie, Accra",
+      "coordinates": "5.5665° N, 0.2366° W",
+      "era": "Market complex built in the 1970s",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "Kaneshie means \"under the lamp\", a name kept from the market's beginnings as a night market. The market complex was built in the 1970s on the main road west out of Accra and sells much the same range of goods as Makola. Trotros and long-distance buses load and unload beside it. The market was flooded and shut in the Accra floods of 2015, and a fire on 20 December 2020 destroyed part of the central market. In 2018 its market queen, Lydia Akor Akwei, spoke out about the rubbish neighbouring communities were dumping there.",
+      "architecturalNotes": "A market complex surrounded by stalls, street vendors, fuel stations, pharmacies and vehicle dealers.",
+      "relatedIds": [
+        "plc-makola-market",
+        "plc-agbogbloshie-market"
+      ],
+      "sources": [
+        {
+          "title": "Kaneshie market",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kaneshie_market",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Kaneshie Market Complex (way 276981508)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/276981508",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-kantamanto-market",
+      "catalogCode": "GH-PLC-216",
+      "name": "Kantamanto Market",
+      "town": "Central Accra",
+      "coordinates": "5.5495° N, 0.2131° W",
+      "era": "Second-hand clothing market",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "Kantamanto in the business district of Accra is the city's largest market for second-hand clothing, and at its peak was the largest in West Africa. Bales of used clothes from abroad are opened and sorted here, and campaigners for sustainable fashion have pointed to it as a place where the waste of fast fashion ends up, since before the COVID-19 pandemic about 40 per cent of the garments sorted were thrown away. More than 30,000 traders sell clothing, food, car parts and other goods. Fires in April 2011, May 2013, December 2020 and January 2025 each destroyed large parts of it.",
+      "architecturalNotes": "Densely packed stalls without fire hydrants, which has made each fire harder to put out.",
+      "relatedIds": [
+        "plc-makola-market",
+        "plc-accra-central-station"
+      ],
+      "sources": [
+        {
+          "title": "Kantamanto Market",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kantamanto_Market",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Kantamanto Market (way 666914878)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/666914878",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-tamale-central-market",
+      "catalogCode": "GH-PLC-217",
+      "name": "Tamale Central Market",
+      "town": "Tamale",
+      "coordinates": "9.4046° N, 0.8427° W",
+      "era": "Big market day every six days",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-northern"
+      ],
+      "peopleIds": [
+        "ppl-dagomba"
+      ],
+      "summary": "Tamale's market is the largest in northern Ghana and the head of the six-day market cycle of Dagbon, in which each town's market falls on its own day of a six-day round. The drummer Alhaji Ibrahim Abdulai recalled that in the old days people seldom walked to it and regarded it as a tindana's market, and that it was the coming of lorries that made it the great market of Dagbon. On its market day lorries arrive from Gushegu, Karaga, Yendi, Salaga, Bawku, Bolgatanga, Damongo and Bole, and he said every kind of goods could be bought there except horses and donkeys. Fire damaged it in 1979 and burnt it down in 1982; it was rebuilt under Jerry Rawlings and renovated again in 2015 with World Bank funds.",
+      "architecturalNotes": "Two parts: the Aboabo market, where most wholesale and retail trade in food is done, and the old market side called Dakurili, with crafts and clothing. At night, traders spread clothes, sandals, phone accessories and food under the streetlights around the Aboabo lorry station.",
+      "relatedIds": [
+        "plc-yendi-market",
+        "plc-savelugu-market"
+      ],
+      "sources": [
+        {
+          "title": "Tamale Central Market",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tamale_Central_Market",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "A Drummer's Testament, Chapter III-6: Markets in Dagbon",
+          "institution": "John M. Chernoff and Alhaji Ibrahim Abdulai",
+          "url": "https://adrummerstestament.com/3/3-06_Markets_in_Dagbon_web_chapter.html",
+          "license": "© John M. Chernoff. May be copied for personal or educational use without modification."
+        },
+        {
+          "title": "Tamale never sleeps: night traders cash in, businesses boom",
+          "institution": "Graphic Online",
+          "url": "https://www.graphic.com.gh/news/general-news/ghana-news-tamale-never-sleeps-night-traders-cash-in-businesses-boom.html",
+          "year": "2026",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-yendi-market",
+      "catalogCode": "GH-PLC-218",
+      "name": "Yendi market (Champuu)",
+      "town": "Yendi",
+      "coordinates": "9.4408° N, 0.0078° W",
+      "era": "On the six-day Dagbon market cycle",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-northern"
+      ],
+      "peopleIds": [
+        "ppl-dagomba",
+        "ppl-konkomba"
+      ],
+      "summary": "In Dagbani the Yendi market is called Champuu. In the six-day round of Dagbon markets it falls the day after Savelugu, on the same day as the Voggo and Tampion markets. Alhaji Ibrahim Abdulai described it as a big market that belongs above all to the Konkomba, who come in numbers too great to count, men and wives together, and stay until night falls, joined by Dagbamba and by people from Bimbilla, Wuli, Gushegu and the other towns on the Yendi side.",
+      "architecturalNotes": "OpenStreetMap marks it as the General Market on Bunfong Avenue.",
+      "relatedIds": [
+        "plc-tamale-central-market",
+        "plc-yendi-german-cemetery"
+      ],
+      "sources": [
+        {
+          "title": "A Drummer's Testament, Chapter III-6: Markets in Dagbon",
+          "institution": "John M. Chernoff and Alhaji Ibrahim Abdulai",
+          "url": "https://adrummerstestament.com/3/3-06_Markets_in_Dagbon_web_chapter.html",
+          "license": "© John M. Chernoff. May be copied for personal or educational use without modification."
+        },
+        {
+          "title": "General Market, Yendi (way 218967472)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/218967472",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-savelugu-market",
+      "catalogCode": "GH-PLC-219",
+      "name": "Savelugu market (Kinkaŋa daa)",
+      "town": "Savelugu",
+      "coordinates": "9.6280° N, 0.8288° W",
+      "era": "On the six-day Dagbon market cycle",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-northern"
+      ],
+      "peopleIds": [
+        "ppl-dagomba"
+      ],
+      "summary": "The Savelugu market is called Kinkaŋa daa, the kinkaŋa market, after the kinkaŋa tree under which it began. It falls the day after the Tolon market, Katiŋ daa or \"far market\", in the six-day round of Dagbon markets, and traders from Bawku and the Upper East come to it in numbers.",
+      "architecturalNotes": "An open market in the town centre on the Tamale to Bolgatanga road.",
+      "relatedIds": [
+        "plc-tamale-central-market",
+        "plc-yendi-market"
+      ],
+      "sources": [
+        {
+          "title": "A Drummer's Testament, Chapter III-6: Markets in Dagbon",
+          "institution": "John M. Chernoff and Alhaji Ibrahim Abdulai",
+          "url": "https://adrummerstestament.com/3/3-06_Markets_in_Dagbon_web_chapter.html",
+          "license": "© John M. Chernoff. May be copied for personal or educational use without modification."
+        },
+        {
+          "title": "Savelugu Market (way 244834756)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/244834756",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-bolgatanga-market",
+      "catalogCode": "GH-PLC-220",
+      "name": "Bolgatanga market",
+      "town": "Bolgatanga",
+      "coordinates": "10.7870° N, 0.8459° W",
+      "era": "Market every three days",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-upper-east"
+      ],
+      "peopleIds": [
+        "ppl-frafra",
+        "ppl-gurensi"
+      ],
+      "summary": "The main market of Bolgatanga meets on a three-day cycle, and its market days draw farmers and traders from far away to sell farm produce and buy manufactured goods. Navrongo, Bolgatanga and Sandema form a linked three-day round that dominates trade in the area. It is known for baskets, leather goods and smocks. Alhaji Ibrahim Abdulai of Tamale noted that the markets of Bolgatanga, Bawku and Navrongo come round every three days, twice as often as the Dagbon markets, and that they even hold night markets.",
+      "architecturalNotes": "The municipal assembly calls the main market the new market; the old market and a small market at Sumbrungu also serve the town.",
+      "relatedIds": [
+        "plc-bawku-market",
+        "plc-tamale-central-market"
+      ],
+      "sources": [
+        {
+          "title": "Composite Budget for 2020-2023, Bolgatanga Municipal Assembly",
+          "institution": "Ministry of Finance, Ghana",
+          "url": "https://mofep.gov.gh/sites/default/files/composite-budget/2020/UE/Bolgatanga.pdf",
+          "year": "2020",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Kassena-Nankana Municipal: social infrastructure",
+          "institution": "Ghana Districts",
+          "url": "http://www.ghanadistricts.com/Home/LinkDataDistrict/3483",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Markets in Ghana: Makola, Kejetia and Market Days",
+          "institution": "Visit Ghana",
+          "url": "https://visitghana.app/markets",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "A Drummer's Testament, Chapter III-6: Markets in Dagbon",
+          "institution": "John M. Chernoff and Alhaji Ibrahim Abdulai",
+          "url": "https://adrummerstestament.com/3/3-06_Markets_in_Dagbon_web_chapter.html",
+          "license": "© John M. Chernoff. May be copied for personal or educational use without modification."
+        },
+        {
+          "title": "New Market, Bolgatanga (way 441133715)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/441133715",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-bawku-market",
+      "catalogCode": "GH-PLC-221",
+      "name": "Bawku Central Market",
+      "town": "Bawku",
+      "coordinates": "11.0608° N, 0.2410° W",
+      "era": "Market every three days",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-upper-east"
+      ],
+      "peopleIds": [
+        "ppl-kusasi"
+      ],
+      "summary": "Bawku sits close to the borders of Burkina Faso and Togo and within reach of Mali and Niger, and trade has long been its main business. The municipal assembly calls it the commercial nerve of the Upper East, comparing it with Techiman. Its markets run on a three-day cycle and trade in foodstuffs, livestock and manufactured goods. Besides the central market there are five satellite markets in the municipality.",
+      "architecturalNotes": "One built market with stalls; the assembly reports that most of the satellite markets are not developed.",
+      "relatedIds": [
+        "plc-bolgatanga-market"
+      ],
+      "sources": [
+        {
+          "title": "Composite Budget for 2026-2029, Bawku Municipal Assembly",
+          "institution": "Ministry of Finance, Ghana",
+          "url": "https://mofep.gov.gh/sites/default/files/composite-budget/2026/UE/Bawku.pdf",
+          "year": "2026",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Composite Budget for 2019-2022, Bawku Municipal Assembly",
+          "institution": "Ministry of Finance, Ghana",
+          "url": "https://www.mofep.gov.gh/sites/default/files/composite-budget/2019/UE/Bawku.pdf",
+          "year": "2019",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Bawku Central Market (way 224215817)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/224215817",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-fumbisi-market",
+      "catalogCode": "GH-PLC-222",
+      "name": "Fumbisi market",
+      "town": "Fumbisi",
+      "coordinates": "10.4528° N, 1.3071° W",
+      "era": "Market every six days",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-upper-east"
+      ],
+      "peopleIds": [
+        "ppl-builsa"
+      ],
+      "summary": "Fumbisi in Builsa South holds its market every six days, while nearby Sandema keeps a three-day cycle. Staple foods are cheap at Fumbisi, and buyers come to it from all over the country. The Ministry of Food and Agriculture collects its price information for the Builsa area from these two markets, and the World Food Programme has also tracked food prices at Fumbisi.",
+      "architecturalNotes": "Most stalls in the Builsa markets are of mud with thatched roofs, which strong winds and fire often bring down.",
+      "relatedIds": [
+        "plc-bolgatanga-market"
+      ],
+      "sources": [
+        {
+          "title": "Builsa district profile",
+          "institution": "Ministry of Food and Agriculture, Ghana",
+          "url": "https://mofa.gov.gh/site/index.php/directorates/61-district-directorates/district-upper-east/262-builsa",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Ghana - Markets (WFP food price markets)",
+          "institution": "World Food Programme on the Humanitarian Data Exchange",
+          "url": "https://data.humdata.org/dataset/wfp-food-prices-for-ghana",
+          "license": "CC BY-IGO"
+        }
+      ]
+    },
+    {
+      "id": "plc-nandom-market",
+      "catalogCode": "GH-PLC-223",
+      "name": "Nandom market",
+      "town": "Nandom",
+      "coordinates": "10.8532° N, 2.7571° W",
+      "era": "Market every six days",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-upper-west"
+      ],
+      "peopleIds": [
+        "ppl-dagaaba"
+      ],
+      "summary": "Nandom's market is counted the second largest in the Upper West after the Wa Central Market. Like the other markets of the region it keeps a six-day cycle rather than a fixed weekday, so its market day falls one weekday earlier each week. It draws people from the surrounding villages and from across the border in Burkina Faso.",
+      "architecturalNotes": "Trading takes place among makeshift sheds.",
+      "relatedIds": [
+        "plc-nandom-basilica"
+      ],
+      "sources": [
+        {
+          "title": "People and Places: Nandom Market",
+          "institution": "Graphic Online",
+          "url": "https://www.graphic.com.gh/features/features/people-and-places-nandom-market.html",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Lambussie-Karni district profile",
+          "institution": "Ministry of Food and Agriculture, Ghana",
+          "url": "https://mofa.gov.gh/site/index.php/directorates/62-district-directorates/district-upper-west/285-lambussie-karni",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Nandom Market (node 6504341900)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/node/6504341900",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-ho-central-market",
+      "catalogCode": "GH-PLC-224",
+      "name": "Ho Central Market (Ho Asigame)",
+      "town": "Ho",
+      "coordinates": "6.6201° N, 0.4724° E",
+      "era": "Moved to its present site in the early 1970s",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-asogli",
+        "ppl-ewe"
+      ],
+      "summary": "Ho Central Market is the biggest market in the Volta Region and is called Ho Asigame, the big market of Ho. The first market stood on the site of today's Ho Civic Centre and moved to its present site in the early 1970s. Every day used to be a market day, but traders had no time to prepare, so a market day every four days was brought in: a Monday market is followed by one on Friday. Traders come from Abutia, Tsito-Awudome, Kpedze, Adidome, Kete Krachi and Dambai, from Hohoe, Keta and Aflao, and from Togo, and drivers call market day their pay day.",
+      "architecturalNotes": "The market has been redeveloped and enlarged with support from national and donor urban programmes.",
+      "relatedIds": [
+        "plc-kpando-market",
+        "plc-dzodze-market"
+      ],
+      "sources": [
+        {
+          "title": "Ho Asigame, centre of attraction on market days",
+          "institution": "Graphic Online",
+          "url": "https://www.graphic.com.gh/news/general-news/ho-asigame-centre-of-attraction-on-market-days.html",
+          "year": "2022",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Urban Governance and Contested Market Redevelopment in Ghana (chapter 1, Ho and Ho Central Market)",
+          "institution": "Edinburgh University Press",
+          "url": "https://edinburghuniversitypress.com/pub/media/ebooks/9781399531757.pdf",
+          "year": "2026",
+          "license": "CC BY-NC-ND"
+        },
+        {
+          "title": "Ho Central Market (way 1164702714)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/1164702714",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-kpando-market",
+      "catalogCode": "GH-PLC-225",
+      "name": "Kpando market and Torkor fish market",
+      "town": "Kpando",
+      "coordinates": "6.9954° N, 0.2940° E",
+      "era": "Market every five days",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "summary": "Kpando market covers more than 1.5 hectares and meets every five days, drawing traders from Jasikan, Hohoe, Ho and Biakoye and from parts of the Eastern and Greater Accra regions. The second market of the municipality is at Torkor on the shore of Volta Lake, which grew out of the fishing trade and was at its busiest in the 1980s and 1990s. Torkor sells lake fish fresh, smoked, dried and fried.",
+      "architecturalNotes": "About 60 per cent of the Kpando market stalls are permanent structures and 40 per cent temporary.",
+      "relatedIds": [
+        "plc-kpando-pottery",
+        "plc-dzemeni-market",
+        "plc-ho-central-market"
+      ],
+      "sources": [
+        {
+          "title": "About: Economic infrastructure and services",
+          "institution": "Kpando Municipal Assembly",
+          "url": "https://kpma.gov.gh/about",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Ho Asigame, centre of attraction on market days",
+          "institution": "Graphic Online",
+          "url": "https://www.graphic.com.gh/news/general-news/ho-asigame-centre-of-attraction-on-market-days.html",
+          "year": "2022",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Kpando Market Centre (way 213212234)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/213212234",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-dzemeni-market",
+      "catalogCode": "GH-PLC-226",
+      "name": "Dzemeni market",
+      "town": "Dzemeni",
+      "coordinates": "6.6003° N, 0.1641° E",
+      "era": "Lakeside market",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "summary": "Dzemeni on the shore of Volta Lake in South Dayi is one of the great fish markets of the Volta Region, selling lake fish fresh, smoked, dried and fried. Boats bring charcoal and cattle across the lake from the Afram Plains, and traders come from all over the country. The sources disagree on its market day: the district assembly calls it a weekly market, while the Ministry of Food and Agriculture says it comes every five days and also names Thursday.",
+      "architecturalNotes": "The district assembly reports that its stalls and sanitation fall well short of the trade it carries.",
+      "relatedIds": [
+        "plc-kpando-market"
+      ],
+      "sources": [
+        {
+          "title": "South Dayi District: social infrastructure",
+          "institution": "Ghana Districts",
+          "url": "https://ghanadistricts.com/Home/LinkDataDistrict/4985",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "South Dayi district profile",
+          "institution": "Ministry of Food and Agriculture, Ghana",
+          "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/303-south-dayi",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Ho Asigame, centre of attraction on market days",
+          "institution": "Graphic Online",
+          "url": "https://www.graphic.com.gh/news/general-news/ho-asigame-centre-of-attraction-on-market-days.html",
+          "year": "2022",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-dzodze-market",
+      "catalogCode": "GH-PLC-227",
+      "name": "Dzodze market",
+      "town": "Dzodze",
+      "coordinates": "6.2326° N, 0.9968° E",
+      "era": "Market every four days",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-dzodze",
+        "ppl-ewe"
+      ],
+      "summary": "Dzodze is the main market town of Ketu North, and its market meets on a rotating cycle every four days. It deals in farm produce and in smoked fish, above all herrings, and it is one of the places buyers go for palm oil; the market at nearby Dzodze Penyi is known for gari. Smaller satellite markets meet at Weta, Afife, Penyi and Tadzewu.",
+      "architecturalNotes": "The town lies on the Akatsi to Akanu road, close to the Togo border crossing at Akanu.",
+      "relatedIds": [
+        "plc-ho-central-market"
+      ],
+      "sources": [
+        {
+          "title": "District Economy",
+          "institution": "Ketu North Municipal Assembly",
+          "url": "https://knma.gov.gh/district-economy",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Ho Asigame, centre of attraction on market days",
+          "institution": "Graphic Online",
+          "url": "https://www.graphic.com.gh/news/general-news/ho-asigame-centre-of-attraction-on-market-days.html",
+          "year": "2022",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Dzodze Market (way 546230900)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/546230900",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-mafi-kumase-market",
+      "catalogCode": "GH-PLC-228",
+      "name": "Mafi Kumase market",
+      "town": "Mafi Kumase",
+      "coordinates": "6.2736° N, 0.5696° E",
+      "era": "Periodic market",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-mafi",
+        "ppl-ewe"
+      ],
+      "summary": "Mafi Kumase in Central Tongu is one of the markets buyers in the Volta Region go to for gari. Farmers in neighbouring Adaklu process their cassava into gari for it and bring pepper from Aziedukope and Ahlihave to sell on its market days.",
+      "architecturalNotes": "An open market in the town.",
+      "relatedIds": [
+        "plc-ho-central-market"
+      ],
+      "sources": [
+        {
+          "title": "Ho Asigame, centre of attraction on market days",
+          "institution": "Graphic Online",
+          "url": "https://www.graphic.com.gh/news/general-news/ho-asigame-centre-of-attraction-on-market-days.html",
+          "year": "2022",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Adaklu Anyigbe district profile",
+          "institution": "Ministry of Food and Agriculture, Ghana",
+          "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/274-adaklu-anyigbe",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Mafi Kumase Market (node 8969013656)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/node/8969013656",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-yeji-market",
+      "catalogCode": "GH-PLC-229",
+      "name": "Yeji market",
+      "town": "Yeji",
+      "coordinates": "8.2286° N, 0.6489° W",
+      "era": "Weekly market, Sunday to Tuesday",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-bono-east"
+      ],
+      "peopleIds": [
+        "ppl-yeji"
+      ],
+      "summary": "Yeji stands where the road from Ejura to Tamale crosses Volta Lake by ferry, and its weekly market runs from Sunday to Tuesday with Monday as the main day. Smoked and salted fish from the lake pass through it in large quantities, and the Ministry of Food and Agriculture has recorded the fish passing through it and checked fish prices there every Monday. A study of the 43 market centres along the lake in 2013 ranked Yeji first and Dambai second.",
+      "architecturalNotes": "A lakeside market town linked by ferry to Makango on the northern shore, from where roads lead to Salaga.",
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "Pru district profile",
+          "institution": "Ministry of Food and Agriculture, Ghana",
+          "url": "https://mofa.gov.gh/site/index.php/directorates/56-district-directorates/district-brong-ahafo/182-pru",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Hierarchy of market centres along the Volta Lake in Ghana: a regional development framework",
+          "institution": "Journal of Geography and Regional Planning, Academic Journals",
+          "url": "https://academicjournals.org/journal/JGRP/article-full-text-pdf/EA4A79541536",
+          "year": "2013",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "History of Yeji",
+          "institution": "Day Break Newspaper",
+          "url": "https://daybreakgh.org/history-of-yeji",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-kintampo-market",
+      "catalogCode": "GH-PLC-230",
+      "name": "Kintampo market",
+      "town": "Kintampo",
+      "coordinates": "8.0544° N, 1.7296° W",
+      "era": "Wednesday market",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-bono-east"
+      ],
+      "peopleIds": [],
+      "summary": "Kintampo's weekly market falls on Wednesday and is listed among the main street markets of the country. Villages around the town hold their own weekly markets on other days, at Babatorkuma, Dawadawa, Gulumpe, New Longoro and Kunsu, and people from all the communities of the area come to them. The municipal assembly sends a revenue task force to the Wednesday market each week.",
+      "architecturalNotes": "Kintampo and Babatorkuma are the only built markets in the municipality.",
+      "relatedIds": [
+        "plc-kintampo",
+        "plc-kintampo-waterfalls",
+        "plc-techiman-market"
+      ],
+      "sources": [
+        {
+          "title": "Kintampo Municipal: social infrastructure",
+          "institution": "Ghana Districts",
+          "url": "https://ghanadistricts.com/Home/LinkDataDistrict/2435",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Kintampo Municipal Medium-Term Development Plan 2018-2021",
+          "institution": "National Development Planning Commission, Ghana",
+          "url": "https://www.ndpc.gov.gh/media/Kintampo.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Markets in Ghana",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Markets_in_Ghana",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Kintampo Old Market (node 11418168155)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/node/11418168155",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-ejura-market",
+      "catalogCode": "GH-PLC-231",
+      "name": "Ejura market",
+      "town": "Ejura",
+      "coordinates": "7.3810° N, 1.3655° W",
+      "era": "Monday market",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "summary": "Ejura grew as a market for maize, yams, cowpea, groundnuts and vegetables, and its Monday market is the main trading day of the district, which grows more maize and yam than any other in Ashanti. Sekyedumase holds the second market on Thursday and Anyinasu the third on Tuesday. Buyers come from Ashanti, the Bono regions and the north, and footwear, used clothing, cloth and farm tools come in from Accra, Kumasi and Mampong.",
+      "architecturalNotes": "Besides the three weekly markets, most communities in the district have a small daily market.",
+      "relatedIds": [
+        "plc-techiman-market"
+      ],
+      "sources": [
+        {
+          "title": "Ejura-Sekyedumase district profile",
+          "institution": "Ministry of Food and Agriculture, Ghana",
+          "url": "https://mofa.gov.gh/site/index.php/directorates/55-district-directorates/district-ashanti/164-ejura-sekyeredumase",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Ejura Market (node 3880608226)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/node/3880608226",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-asesewa-market",
+      "catalogCode": "GH-PLC-232",
+      "name": "Asesewa market",
+      "town": "Asesewa",
+      "coordinates": "6.3969° N, 0.1423° W",
+      "era": "Mondays and Fridays",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-krobo",
+        "ppl-manya-krobo"
+      ],
+      "summary": "Asesewa, capital of Upper Manya Krobo, holds the busiest market of the district on Mondays and Fridays. Women bring cassava, maize, yam, cocoyam, garden eggs, corn and cassava dough and livestock from Akateng, Sekesua and the farming villages, and market women from Accra, Tema, Kasoa, Ashaiman and Koforidua buy in bulk to sell in the cities. Akateng holds its market on Wednesdays and Thursdays and Sekesua on Wednesdays.",
+      "architecturalNotes": "The market ground is unpaved and most of its old concrete stalls have fallen into disrepair, so most traders sell on the ground or under umbrellas.",
+      "relatedIds": [
+        "plc-agomanya-market"
+      ],
+      "sources": [
+        {
+          "title": "Market days at Asesewa; the affordable market",
+          "institution": "Graphic Online",
+          "url": "https://www.graphic.com.gh/features/features/market-days-at-asesewa-the-affordable-market.html",
+          "year": "2013",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Upper Manya Krobo district profile",
+          "institution": "Ministry of Food and Agriculture, Ghana",
+          "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/238-upper-manya-krobo",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-mankessim-market",
+      "catalogCode": "GH-PLC-233",
+      "name": "Mankessim market",
+      "town": "Mankessim",
+      "coordinates": "5.2672° N, 1.0180° W",
+      "era": "Founded 1910",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-fante",
+        "ppl-mankessim"
+      ],
+      "summary": "Mankessim market on the Accra to Cape Coast road was founded in 1910 by Nana Edu, and stalls were first built there in the 1950s under the Nkrumah government. It is the largest market in Mfantseman and was counted in 1998 and 1999 as one of the largest in the Central Region. Wednesday is the main market day and Saturday the second, with smaller trade every day. Traders from far away arrive the night before, and trade runs from about six in the morning to seven at night, busiest between August and December.",
+      "architecturalNotes": "Stalls, a car park, toilets and a slaughterhouse, with a clinic, banks and cold stores nearby. The coordinates are those of the town centre.",
+      "relatedIds": [
+        "plc-mankessim-posuban",
+        "plc-nananom-mpow"
+      ],
+      "sources": [
+        {
+          "title": "A Gazetteer of Markets and Roads Serving Gomoa District (DFID Crop Post-Harvest Programme, project R7149)",
+          "institution": "University of Durham for the UK Department for International Development",
+          "url": "https://assets.publishing.service.gov.uk/media/57a08d7b40f0b649740018a4/R7149d.pdf",
+          "year": "1999",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Mfantsiman Municipal district profile",
+          "institution": "Ministry of Food and Agriculture, Ghana",
+          "url": "https://mofa.gov.gh/site/index.php/directorates/57-district-directorates/district-central/214-mfantsiman-municipal",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-osu-night-market",
+      "catalogCode": "GH-PLC-234",
+      "name": "Osu Night Market",
+      "town": "Osu, Accra",
+      "coordinates": "5.5523° N, 0.1807° W",
+      "era": "Started 1982",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga",
+        "ppl-osu"
+      ],
+      "summary": "Mary Esi Appiah began the Osu Night Market in 1982 by smoking fresh fish for sale, and other women joined her selling kenkey, banku, rice, fried yam, kelewele, fufu, pork and porridge. Cooking runs from about three in the afternoon until two in the morning. Her daughter Theodora Akuoko Tetteh is now its queen mother. In 2018 the local MP brought in researchers from KNUST and Bauhaus University, and clean cookstoves and fish-smoking ovens with chimneys replaced the smoky old ones. The Ghana Tourism Authority now brings its Accra by Night bus tours here.",
+      "architecturalNotes": "Rows of simple sheds and mobile carts on Basel Street, off Oxford Street. The coordinates are those of Basel Street in OpenStreetMap.",
+      "relatedIds": [
+        "plc-osu-ebenezer-church",
+        "plc-osu-castle"
+      ],
+      "sources": [
+        {
+          "title": "Women, traders battle Osu Night market smoke: Korle Klottey MP to the rescue",
+          "institution": "Graphic Online",
+          "url": "https://www.graphic.com.gh/features/features/women-traders-battle-osu-night-market-smoke-korle-klottey-mp-to-the-rescue.html",
+          "year": "2022",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Osu Night Market: Where Accra comes alive after dark",
+          "institution": "Graphic Online",
+          "url": "https://www.graphic.com.gh/features/opinion/ghana-news-osu-night-market-where-accra-comes-alive-after-dark.html",
+          "year": "2026",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Osu Night Market",
+          "institution": "Mira audio tours",
+          "url": "https://www.mira.tours/places/en-US/ghana/greater-accra/accra/christiansborg/osu-night-market",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-madina-market",
+      "catalogCode": "GH-PLC-235",
+      "name": "Madina Market",
+      "town": "Madina, Accra",
+      "coordinates": "5.6791° N, 0.1695° W",
+      "era": "Trading for more than four decades",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga",
+        "ppl-hausa-zongo"
+      ],
+      "summary": "Madina Market grew over more than forty years from a small trading post into one of the busiest markets of Accra, serving Adenta, Legon and Oyarifa with food brought daily from farming areas such as Sefwi and Asante Akyem. A plantain seller who has traded there since 1986 dates its great expansion to 1999. Wednesday and Saturday are its busiest days, when stalls spill onto the roads, overhead structures and the edge of the highway. Two queen mothers, Mercy Yeboah and Eunice Quao, settle disputes, speak for the traders before the La Nkwantanang Madina assembly and support welfare schemes for traders.",
+      "architecturalNotes": "Narrow paths between stalls, sheds and umbrellas, with trading spreading onto the roads around the market.",
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "Madina Market grapples with congestion, after decades of growth",
+          "institution": "Graphic Online",
+          "url": "https://www.graphic.com.gh/lifestyle/life/madina-market-grapples-with-congestion-after-decades-of-growth.html",
+          "year": "2026",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Madina Market (way 419698151)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/419698151",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-nima-market",
+      "catalogCode": "GH-PLC-236",
+      "name": "Nima market (Kasoa Mamudu)",
+      "town": "Nima, Accra",
+      "coordinates": "5.5803° N, 0.1990° W",
+      "era": "Wednesday is the main market day",
+      "category": "Historic Trail & Defence Site",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-hausa-zongo"
+      ],
+      "summary": "Nima market, known locally as Kasoa Mamudu, is the main market of the Nima zongo in Accra. It is open every day, but Wednesday is the main market day, when fresh produce arrives from farms and villages across the country.",
+      "architecturalNotes": "An open market in a crowded residential quarter.",
+      "relatedIds": [
+        "plc-madina-market"
+      ],
+      "sources": [
+        {
+          "title": "Nima market",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nima_market",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Nima Market (node 5291947251)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/node/5291947251",
+          "license": "ODbL 1.0"
         }
       ]
     }
