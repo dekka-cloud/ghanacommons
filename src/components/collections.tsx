@@ -1,0 +1,444 @@
+import Link from "next/link";
+import { directory, festivals, food, naming, peoples, places, proverbs, writings } from "@/lib/data";
+import { objectPictures, photosOf } from "@/lib/media";
+import { hrefFor, langCode, madeObjects, MONTHS, peopleName, plainCase, regionName, symbols, type CollectionKey } from "@/lib/site";
+import { bellName, BRANCHES, branchOf, dayNames, glossOf, isoDate, gridRhythm, mapRegions, monthFestivals, orderedRhythms, placeKind, placePins, sentenceList, shortTown, spines } from "@/lib/view";
+import { FestivalYear, Filtered, Fold, FoodAtlas, NameRules, NamesTool, Tabs, PeoplesExplorer, PlacesAtlas, Library, RegionsAtlas, RhythmExplorer, type RhythmView } from "./explorers";
+import { Gloss } from "./instruments";
+import { PageHead } from "./parts";
+
+const bare = (s: string) => s.replace(/\s*\(.*\)$/, "");
+
+export const rhythmViews: RhythmView[] = orderedRhythms.map((r) => ({
+  ...gridRhythm(r),
+  href: hrefFor(r.id),
+  people: `The ${sentenceList(r.peopleIds.map(peopleName))}`,
+  occasion: r.occasion,
+}));
+
+function Regions() {
+  return (
+    <>
+      <PageHead k="regions" />
+      <div className="wrap">
+        <RegionsAtlas regions={mapRegions} />
+      </div>
+    </>
+  );
+}
+
+function Peoples() {
+  return (
+    <>
+      <PageHead k="peoples">{peoples.length} peoples, listed by the branch of languages they speak, with the regions they live in and a greeting where one is on record.</PageHead>
+      <div className="wrap">
+        <PeoplesExplorer
+          regions={mapRegions}
+          groups={BRANCHES}
+          peoples={peoples.map((p) => ({
+            id: p.id,
+            name: peopleName(p.id),
+            href: hrefFor(p.id),
+            regionIds: p.regionIds,
+            where: sentenceList(p.regionIds.map(regionName)),
+            languages: sentenceList(p.languages.map(bare).slice(0, 3)),
+            greetings: p.greetings,
+            lang: langCode(p.languages[0]),
+            group: branchOf(p),
+            autonym: p.autonym,
+          }))}
+        />
+      </div>
+    </>
+  );
+}
+
+function Names() {
+  return (
+    <>
+      <PageHead k="names">In much of Ghana the day you are born gives you your first name. Pick a day to see what you would be called, then read the rules for birth order, twins and circumstance.</PageHead>
+      <div className="wrap">
+        <NamesTool days={dayNames} buildDay={new Date().getDay()} buildDate={isoDate(new Date())} />
+        <section className="part" data-c="names">
+          <h2 className="t-h2">Naming rules</h2>
+          <NameRules
+            rules={naming.map((n) => ({
+              id: n.id,
+              tradition: n.tradition,
+              kind: n.category,
+              trigger: n.trigger,
+              first: n.unisex ?? n.male ?? "",
+              second: n.female,
+              meaning: n.meaning,
+              notes: n.notes ?? "",
+            }))}
+          />
+        </section>
+      </div>
+    </>
+  );
+}
+
+function Rhythms() {
+  return (
+    <>
+      <PageHead k="rhythms">Most Ghanaian ensemble music is built on a short repeating bell pattern that every other part listens to. Choose a rhythm, press play, and drop parts out to hear how they fit.</PageHead>
+      <div className="wrap">
+        <RhythmExplorer rhythms={rhythmViews} />
+        <section className="part" data-c="rhythms">
+          <h2 className="t-h2">Every rhythm</h2>
+          <div className="rows">
+            {orderedRhythms.map((r) => (
+              <Link className="row" key={r.id} href={hrefFor(r.id)}>
+                <span className="c3 row-title">{r.name}</span>
+                <span className="c2">{sentenceList(r.peopleIds.map(peopleName))}</span>
+                <span className="c2 t-mute">
+                  {r.meter}, {bellName(r).toLowerCase()}
+                </span>
+                <span className="c5 t-mute">{r.occasion}</span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      </div>
+    </>
+  );
+}
+
+function Festivals() {
+  return (
+    <>
+      <PageHead k="festivals">Most festivals follow the harvest, so the second half of the year is the full one. Choose a month on the wheel to see who is celebrating.</PageHead>
+      <div className="wrap">
+        <FestivalYear
+          buildMonth={new Date().getMonth()}
+          months={monthFestivals.map((list) =>
+            list.map((f) => ({
+              name: f.name,
+              href: hrefFor(f.id),
+              where: shortTown(f.town),
+              when: f.timingNote,
+            })),
+          )}
+        />
+      </div>
+    </>
+  );
+}
+
+function Proverbs() {
+  return (
+    <>
+      <PageHead k="proverbs">Each proverb is given in its own language with its literal wording underneath, word by word where a gloss exists, and the sense people take from it alongside. Choose a language to read its proverbs.</PageHead>
+      <div className="wrap" data-c="proverbs">
+        <Filtered
+          label="Language"
+          all={false}
+          items={proverbs.map((p) => ({
+            id: p.id,
+            group: p.language,
+            node: (
+              <Link className="row" href={hrefFor(p.id)} style={{ paddingBlock: 28 }}>
+                <span className="c7">
+                  <Gloss {...glossOf(p)} className="t-h2" />
+                </span>
+                <span className="c5">{p.meaning}</span>
+              </Link>
+            ),
+          }))}
+        />
+      </div>
+    </>
+  );
+}
+
+const SYMBOL_SETS: Array<{ key: string; name: string; note: string; test: RegExp; intro: string }> = [
+  {
+    key: "akan",
+    name: "Akan",
+    note: "Adinkra",
+    test: /^art-adinkra-/,
+    intro: "Adinkra are stamped on cloth and carved, cast and painted wherever a saying needs a shape.",
+  },
+  {
+    key: "ewe",
+    name: "Ewe",
+    note: "Dzesiwo",
+    test: /^art-dzesi-/,
+    intro: "Dzesiwo are the signs Ewe weavers work into kete cloth and carvers cut into stools, each one standing for a saying.",
+  },
+  {
+    key: "ga",
+    name: "Ga",
+    note: "Samai",
+    test: /^art-samai-/,
+    intro: "Samai are painted on Ga fishing canoes and carved at the palaces, and each has a saying behind it.",
+  },
+  {
+    key: "dagomba",
+    name: "Dagomba",
+    note: "Proverb symbols",
+    test: /^art-dagbani-/,
+    intro: "These are new designs. Moses Salifu Cudjoe drew a symbol for each of forty Dagbani proverbs in a 2022 thesis at KNUST, and twenty-nine of them are shown here under their proverbs.",
+  },
+];
+
+function Symbols() {
+  return (
+    <>
+      <PageHead k="symbols">Four peoples of Ghana have a set of symbols on record here, and Adinkra is only the best known of them. Choose a people to see theirs.</PageHead>
+      <div className="wrap" data-c="symbols">
+        <Tabs
+          label="Whose symbols"
+          tabs={SYMBOL_SETS.map((set) => {
+            const all = symbols.filter((s) => set.test.test(s.id));
+            const drawn = all.filter((s) => s.svgMarkup);
+            const named = all.filter((s) => !s.svgMarkup);
+            return {
+              key: set.key,
+              name: set.name,
+              note: set.note,
+              node: (
+                <>
+                  <p className="tab-intro">{set.intro}</p>
+                  {drawn.length ? (
+                    <div className="glyphs">
+                      {drawn.map((s) => (
+                        <Link key={s.id} href={hrefFor(s.id)}>
+                          <span className="glyph" aria-hidden="true" style={{ "--g": `url(/img/symbols/${s.id.replace(/^art-/, "")}.svg)` } as React.CSSProperties} />
+                          <b>{bare(s.name)}</b>
+                          <span>{s.meaning}</span>
+                        </Link>
+                      ))}
+                    </div>
+                  ) : null}
+                  {named.length ? (
+                    <>
+                      <p className="t-mute t-small" style={{ marginTop: drawn.length ? 64 : 0, marginBottom: 16 }}>
+                        {drawn.length ? "No drawing of these under an open licence has been found yet." : "Drawings of these exist, but none is under an open licence yet, so they are listed by name."}
+                      </p>
+                      <div className="rows">
+                        {named.map((s) => (
+                          <Link className="row" key={s.id} href={hrefFor(s.id)}>
+                            <span className="c5 row-title">{s.name}</span>
+                            <span className="c7 t-mute">{s.meaning}</span>
+                          </Link>
+                        ))}
+                      </div>
+                    </>
+                  ) : null}
+                </>
+              ),
+            };
+          })}
+        />
+      </div>
+    </>
+  );
+}
+
+const NAMED_SETS: Array<{ title: string; test: RegExp; intro: string }> = [
+  { title: "Kente cloths", test: /^art-kente-(?!adwenasa$)/, intro: "Asante weavers name each cloth, and the name is a saying, a person or an event." },
+  { title: "Sirigu wall motifs", test: /^art-sirigu-(?!mural$)/, intro: "The women of Sirigu paint these on the walls of their houses." },
+  { title: "Asafo flag motifs", test: /^art-asafo-(?!flag$)/, intro: "Fante asafo companies sew these figures onto their flags, each one a boast or a warning." },
+];
+
+function Objects() {
+  const kinds = madeObjects.filter((a) => !NAMED_SETS.some((set) => set.test.test(a.id)));
+  const museums = new Set(objectPictures.map((o) => o.credit)).size;
+  const gallery = (
+    <Filtered
+      label="Kind of object"
+      className="gallery"
+      all={false}
+      items={objectPictures.map((o) => ({
+        id: o.src,
+        group: o.group ?? "Other",
+        node: (
+          <a href={o.source} rel="noreferrer">
+            <figure>
+              <div className="fig">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={o.src} width={o.width} height={o.height} alt={o.alt} className="cut" loading="lazy" decoding="async" />
+              </div>
+              <figcaption>
+                <b>{o.title}</b>
+                {o.detail} {o.credit}, {o.license}.
+              </figcaption>
+            </figure>
+          </a>
+        ),
+      }))}
+    />
+  );
+  return (
+    <>
+      <PageHead k="objects">
+        {objectPictures.length} pieces of gold, brass, wood and cloth from {museums} museums that have put their photographs in the public domain. Underneath is what each kind of object is for, and the names that cloths, wall paintings and flags carry.
+      </PageHead>
+      <div className="wrap" data-c="objects">
+        {gallery}
+        <section className="part">
+          <div className="section-head">
+            <h2 className="t-h2">What they are</h2>
+            <p className="t-mute">The kinds of thing Ghanaians make, and what each one is for.</p>
+          </div>
+          <div className="rows">
+            {kinds.map((a) => (
+              <Link className="row" key={a.id} href={hrefFor(a.id)}>
+                <span className="c5 row-title">{bare(a.name)}</span>
+                <span className="c7 t-mute">{a.meaning}</span>
+              </Link>
+            ))}
+          </div>
+        </section>
+        <section className="part">
+          <div className="section-head">
+            <h2 className="t-h2">Named patterns</h2>
+            <p className="t-mute">Cloths, wall paintings and flags whose patterns have names of their own.</p>
+          </div>
+          {NAMED_SETS.map((set) => {
+            const rows = madeObjects.filter((a) => set.test.test(a.id) && !kinds.includes(a));
+            if (!rows.length) return null;
+            return (
+              <div className="group" key={set.title}>
+                <h3>{set.title}</h3>
+                <div className="rows">
+                  {rows.map((a) => (
+                    <Link className="row" key={a.id} href={hrefFor(a.id)}>
+                      <span className="c5 row-title">{bare(a.name)}</span>
+                      <span className="c7 t-mute">{a.meaning}</span>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            );
+          })}
+        </section>
+      </div>
+    </>
+  );
+}
+
+const FOOD_KINDS: Record<string, string> = {
+  "Staple & Stew": "Staples and stews",
+  "Festival Dish": "Festival dishes",
+  "Street & Snack": "Street food and snacks",
+  "Indigenous Ingredient": "Ingredients",
+  Drink: "Drinks",
+  "Porridge & Breakfast": "Porridges and breakfast",
+  Sweet: "Sweets",
+};
+
+function Food() {
+  return (
+    <>
+      <PageHead k="food">What Ghana eats, by where it is eaten. Choose a region on the map to see its dishes, and open any dish to read how it is made, what goes into it and who eats it.</PageHead>
+      <div className="wrap">
+        <FoodAtlas
+          regions={mapRegions}
+          foods={food.map((f) => ({
+            id: f.id,
+            name: bare(f.name),
+            local: f.localName && bare(f.localName).toLowerCase() !== bare(f.name).toLowerCase() ? f.localName : undefined,
+            href: hrefFor(f.id),
+            category: FOOD_KINDS[f.category] ?? f.category,
+            regionIds: f.regionIds,
+            where: f.regionIds.length ? sentenceList(f.regionIds.map(regionName)) : "all of Ghana",
+            peoples: f.peopleIds.map((id) => ({ name: peopleName(id), href: hrefFor(id) })),
+            summary: f.summary,
+            ingredients: f.keyIngredients,
+            role: f.culturalRole,
+          }))}
+        />
+      </div>
+    </>
+  );
+}
+
+function Places() {
+  return (
+    <>
+      <PageHead k="places" />
+      <div className="wrap" data-c="places">
+        <PlacesAtlas
+          regions={mapRegions}
+          pins={placePins}
+          places={places.map((p) => ({
+            id: p.id,
+            name: bare(p.name),
+            href: hrefFor(p.id),
+            town: shortTown(p.town),
+            region: p.regionIds.map(regionName).join(" "),
+            era: p.era,
+            kind: placeKind(p),
+            photos: photosOf(p.id).map((x) => ({ src: x.src, width: x.width, height: x.height, alt: x.alt, title: x.title || undefined, year: x.year, era: x.era, credit: x.credit, license: x.license })),
+          }))}
+        />
+      </div>
+    </>
+  );
+}
+
+function Archives() {
+  return (
+    <>
+      <PageHead k="archives">Ghana Commons is small, and these collections are where the depth is. Every link was checked, and each entry says what you will find there and on what terms. Choose a kind of archive, then open one to read about it.</PageHead>
+      <div className="wrap" data-c="archives">
+        <Filtered
+          label="Kind of archive"
+          all={false}
+          className="folds"
+          items={directory.map((d) => ({
+            id: d.id,
+            group: plainCase(d.medium),
+            node: (
+              <Fold id={d.id} title={d.name} aside={d.organization}>
+                <p className="says">{d.summary}</p>
+                <p className="t-small t-mute" style={{ marginTop: 14 }}>
+                  {d.location}, {plainCase(d.access).toLowerCase().replace("cc0", "CC0")}.
+                </p>
+                <p style={{ marginTop: 18 }}>
+                  <a href={d.url} rel="noreferrer">
+                    <span className="link ext">Open {d.name}</span>
+                  </a>
+                </p>
+              </Fold>
+            ),
+          }))}
+        />
+      </div>
+    </>
+  );
+}
+
+function Reading() {
+  return (
+    <>
+      <PageHead k="reading" />
+      <div className="wrap">
+        <Library books={spines} />
+      </div>
+    </>
+  );
+}
+
+const BODIES: Record<CollectionKey, () => React.ReactNode> = {
+  regions: Regions,
+  peoples: Peoples,
+  names: Names,
+  rhythms: Rhythms,
+  festivals: Festivals,
+  proverbs: Proverbs,
+  objects: Objects,
+  food: Food,
+  places: Places,
+  symbols: Symbols,
+  archives: Archives,
+  reading: Reading,
+};
+
+export function CollectionBody({ k }: { k: CollectionKey }) {
+  const Body = BODIES[k];
+  return <Body />;
+}

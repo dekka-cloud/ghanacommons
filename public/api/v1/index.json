@@ -1,0 +1,71 @@
+{
+  "project": "Ghana Commons",
+  "homepage": "https://ghanacommons.org",
+  "description": "Static Open Data API for Ghanaian cultural heritage, atlas, naming systems, rhythms, proverbs, textiles, food, and curated archives.",
+  "license": "CC BY-SA 4.0 / CC0",
+  "version": "v1",
+  "generatedAt": "2026-12-21T03:58:51.652Z",
+  "endpoints": [
+    {
+      "collection": "regions",
+      "count": 16,
+      "endpoint": "/api/v1/regions.json"
+    },
+    {
+      "collection": "peoples",
+      "count": 68,
+      "endpoint": "/api/v1/peoples.json"
+    },
+    {
+      "collection": "naming",
+      "count": 241,
+      "endpoint": "/api/v1/naming.json"
+    },
+    {
+      "collection": "artifacts",
+      "count": 38,
+      "endpoint": "/api/v1/artifacts.json"
+    },
+    {
+      "collection": "festivals",
+      "count": 124,
+      "endpoint": "/api/v1/festivals.json"
+    },
+    {
+      "collection": "rhythms",
+      "count": 22,
+      "endpoint": "/api/v1/rhythms.json"
+    },
+    {
+      "collection": "proverbs",
+      "count": 203,
+      "endpoint": "/api/v1/proverbs.json"
+    },
+    {
+      "collection": "food",
+      "count": 129,
+      "endpoint": "/api/v1/food.json"
+    },
+    {
+      "collection": "places",
+      "count": 124,
+      "endpoint": "/api/v1/places.json"
+    },
+    {
+      "collection": "directory",
+      "count": 132,
+      "endpoint": "/api/v1/directory.json"
+    },
+    {
+      "collection": "writings",
+      "count": 137,
+      "endpoint": "/api/v1/writings.json"
+    },
+    {
+      "collection": "symbols",
+      "count": 222,
+      "endpoint": "/api/v1/symbols.json"
+    }
+  ],
+  "fullBundle": "/api/v1/all.json"
+}

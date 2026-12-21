@@ -1,0 +1,2830 @@
+{
+  "project": "Ghana Commons",
+  "homepage": "https://ghanacommons.org",
+  "license": "CC BY-SA 4.0 / CC0 (see individual record sources)",
+  "version": "v1",
+  "collection": "rhythms",
+  "count": 22,
+  "generatedAt": "2026-12-21T03:58:51.622Z",
+  "data": [
+    {
+      "id": "rhy-kpanlogo",
+      "catalogCode": "GH-RHY-001",
+      "name": "Kpanlogo",
+      "phonetic": "[kpàn-lò-gò]",
+      "meter": "4/4",
+      "stepCount": 16,
+      "bpm": 116,
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga-adangbe"
+      ],
+      "occasion": "Urban celebrations, youth gatherings, weddings, and Homowo festivities",
+      "summary": "Created in the Bukom and Ga Mashie quarters of Accra in the early 1960s, Kpanlogo combines older Ga Gome and Oge drum phrasing with post-independence popular dance. A 16-step bell pattern on the nono drives three peg drums and a gourd shaker.",
+      "instruments": [
+        "Nono (Iron Bell)",
+        "Fao (Gourd Shaker)",
+        "Kpanlogo Peg Drums (3 sizes)"
+      ],
+      "tracks": [
+        {
+          "instrument": "Iron Bell",
+          "localName": "Nono / Gankogui",
+          "role": "bell",
+          "steps": [
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "instrument": "Gourd Shaker",
+          "localName": "Fao / Axatse",
+          "role": "shaker",
+          "steps": [
+            2,
+            0,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "instrument": "Support Drum",
+          "localName": "Kpanlogo Bass",
+          "role": "support",
+          "steps": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "instrument": "Lead Drum",
+          "localName": "Master Kpanlogo",
+          "role": "lead",
+          "steps": [
+            0,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            2,
+            0,
+            0,
+            1,
+            2,
+            0
+          ]
+        }
+      ],
+      "relatedIds": [
+        "ppl-ga-adangbe",
+        "fest-homowo"
+      ],
+      "sources": [
+        {
+          "title": "Ghana Music and Dance Initiative",
+          "institution": "CDIL, University of Idaho",
+          "url": "https://www.lib.uidaho.edu/"
+        }
+      ]
+    },
+    {
+      "id": "rhy-agbadza",
+      "catalogCode": "GH-RHY-002",
+      "name": "Agbadza",
+      "phonetic": "[à-gbà-dzà]",
+      "meter": "12/8",
+      "stepCount": 12,
+      "bpm": 128,
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "occasion": "Social celebrations, funerals, Hogbetsotso, and community gatherings",
+      "summary": "A recreational music and shoulder-movement dance of the Anlo-Ewe, adapted from the older war dance Atrikpui. The gankogui double bell carries a 12/8 timeline while kagan, kidi, and sogo lock together underneath.",
+      "instruments": [
+        "Gankogui (Double Bell)",
+        "Axatse (Beaded Gourd)",
+        "Kagan (High Drum)",
+        "Kidi and Sogo"
+      ],
+      "tracks": [
+        {
+          "instrument": "Double Bell",
+          "localName": "Gankogui",
+          "role": "bell",
+          "steps": [
+            2,
+            0,
+            1,
+            0,
+            1,
+            2,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "instrument": "Beaded Gourd",
+          "localName": "Axatse",
+          "role": "shaker",
+          "steps": [
+            2,
+            0,
+            1,
+            1,
+            1,
+            2,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "instrument": "High Ostinato",
+          "localName": "Kagan",
+          "role": "support",
+          "steps": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "instrument": "Lead Conversation",
+          "localName": "Sogo",
+          "role": "lead",
+          "steps": [
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            2,
+            0,
+            1,
+            0,
+            2,
+            0
+          ]
+        }
+      ],
+      "relatedIds": [
+        "ppl-ewe",
+        "fest-hogbetsotso",
+        "art-ewe-adanudo"
+      ],
+      "sources": [
+        {
+          "title": "James Koetting Ghana Field Recording Collection",
+          "institution": "Brown University Library",
+          "url": "https://library.brown.edu/cds/koetting"
+        }
+      ]
+    },
+    {
+      "id": "rhy-adowa",
+      "catalogCode": "GH-RHY-003",
+      "name": "Adowa",
+      "phonetic": "[à-dò-wà]",
+      "meter": "12/8",
+      "stepCount": 12,
+      "bpm": 112,
+      "regionIds": [
+        "reg-ashanti",
+        "reg-eastern",
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "occasion": "Royal durbars, Akwasidae, funerals, weddings, and enstoolments",
+      "summary": "Akan court and funeral music in which dancers form spoken proverbs with hand, wrist, and foot gestures in dialogue with the atumpan talking drums and the boat-shaped dawuro iron bell.",
+      "instruments": [
+        "Dawuro (Boat Bell)",
+        "Torowa (Rattle)",
+        "Apentemma and Petia",
+        "Atumpan (Talking Drums)"
+      ],
+      "tracks": [
+        {
+          "instrument": "Boat Bell",
+          "localName": "Dawuro",
+          "role": "bell",
+          "steps": [
+            2,
+            0,
+            1,
+            0,
+            1,
+            0,
+            2,
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "instrument": "Gourd Rattle",
+          "localName": "Torowa",
+          "role": "shaker",
+          "steps": [
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            2,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "instrument": "Hand Drum",
+          "localName": "Apentemma",
+          "role": "support",
+          "steps": [
+            0,
+            0,
+            1,
+            2,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "instrument": "Talking Drums",
+          "localName": "Atumpan",
+          "role": "lead",
+          "steps": [
+            2,
+            0,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            1,
+            0,
+            2,
+            0
+          ]
+        }
+      ],
+      "relatedIds": [
+        "ppl-akan",
+        "fest-akwasidae",
+        "art-kente-adwenasa"
+      ],
+      "sources": [
+        {
+          "title": "Akan Adowa Court Music",
+          "institution": "CDIL, University of Idaho",
+          "url": "https://www.lib.uidaho.edu/"
+        }
+      ]
+    },
+    {
+      "id": "rhy-bamaya",
+      "catalogCode": "GH-RHY-004",
+      "name": "Bamaya",
+      "phonetic": "[bà-mà-jà]",
+      "meter": "4/4",
+      "stepCount": 16,
+      "bpm": 124,
+      "regionIds": [
+        "reg-northern"
+      ],
+      "peopleIds": [
+        "ppl-mole-dagbani"
+      ],
+      "occasion": "Harvest thanksgiving, Damba, funerals, and communal festivals",
+      "summary": "A Dagomba circle dance whose name translates as 'the valley is wet', first danced to welcome rain at the end of a drought. Performers wear waist skirts and ankle jingles while lunga hourglass drums and the double-headed gungon bass drum drive the pulse.",
+      "instruments": [
+        "Chakaya (Ankle Jingles)",
+        "Lunga (Hourglass Drum)",
+        "Gungon (Double-Headed Bass)",
+        "Kaligu (Flute)"
+      ],
+      "tracks": [
+        {
+          "instrument": "Metal Bell",
+          "localName": "Dawule",
+          "role": "bell",
+          "steps": [
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "instrument": "Ankle Jingles",
+          "localName": "Chakaya",
+          "role": "shaker",
+          "steps": [
+            1,
+            0,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "instrument": "Bass Drum",
+          "localName": "Gungon",
+          "role": "support",
+          "steps": [
+            2,
+            0,
+            0,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "instrument": "Hourglass Drum",
+          "localName": "Lunga",
+          "role": "lead",
+          "steps": [
+            0,
+            1,
+            2,
+            0,
+            0,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            2,
+            2,
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "relatedIds": [
+        "ppl-mole-dagbani",
+        "fest-damba",
+        "art-fugu-smock"
+      ],
+      "sources": [
+        {
+          "title": "Dagbon Music and Dance Traditions",
+          "institution": "Brown University Library (Koetting Collection)",
+          "url": "https://library.brown.edu/cds/koetting"
+        }
+      ]
+    },
+    {
+      "id": "rhy-borborbor",
+      "catalogCode": "GH-RHY-005",
+      "name": "Borborbor",
+      "phonetic": "[bɔ̀-bɔ̀-bɔ̀]",
+      "meter": "4/4",
+      "stepCount": 16,
+      "bpm": 114,
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "occasion": "Celebrations, funerals, church harvests, and social dances in central and northern Volta",
+      "summary": "Started in the Kpando area of central Volta in the 1950s by Francis Kojo Nuadro, Borborbor combines circular handkerchief dancing, call-and-response choral singing, bugle calls, castanets, and four-part percussion.",
+      "instruments": [
+        "Akaye (Rattle)",
+        "Toke (Bell / Castanet)",
+        "Asivui and Vuvi",
+        "Vuga (Master Drum)"
+      ],
+      "tracks": [
+        {
+          "instrument": "Iron Bell",
+          "localName": "Toke",
+          "role": "bell",
+          "steps": [
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "instrument": "Rattle",
+          "localName": "Akaye",
+          "role": "shaker",
+          "steps": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "instrument": "Support Drum",
+          "localName": "Asivui",
+          "role": "support",
+          "steps": [
+            2,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "instrument": "Master Drum",
+          "localName": "Vuga",
+          "role": "lead",
+          "steps": [
+            0,
+            0,
+            2,
+            0,
+            0,
+            1,
+            2,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "relatedIds": [
+        "ppl-ewe"
+      ],
+      "sources": [
+        {
+          "title": "Central Ewe Borborbor Archive",
+          "institution": "CDIL, University of Idaho",
+          "url": "https://www.lib.uidaho.edu/"
+        }
+      ]
+    },
+    {
+      "id": "rhy-fontomfrom",
+      "catalogCode": "GH-RHY-006",
+      "name": "Fontomfrom",
+      "phonetic": "[fɔ̀n-tɔ̀m-frɔ̀m]",
+      "meter": "12/8",
+      "stepCount": 12,
+      "bpm": 96,
+      "regionIds": [
+        "reg-ashanti",
+        "reg-eastern",
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "occasion": "Paramount royal processions, Akwasidae, and state ceremonies",
+      "summary": "The royal drum ensemble of Akan paramount stools, named after its tall twin standing drums (bommaa). Played at a measured 12/8 pace, the ensemble speaks proverbs of sovereignty during state processions.",
+      "instruments": [
+        "Dawuro (Iron Gong)",
+        "Atumpan",
+        "Bommaa (Twin Giant Drums)",
+        "Brenko"
+      ],
+      "tracks": [
+        {
+          "instrument": "Iron Gong",
+          "localName": "Dawuro",
+          "role": "bell",
+          "steps": [
+            2,
+            0,
+            1,
+            0,
+            1,
+            2,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "instrument": "Support Pulse",
+          "localName": "Brenko",
+          "role": "shaker",
+          "steps": [
+            2,
+            0,
+            0,
+            2,
+            0,
+            0,
+            2,
+            0,
+            0,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "instrument": "Giant Drum Pair",
+          "localName": "Bommaa",
+          "role": "support",
+          "steps": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "instrument": "Talking Drums",
+          "localName": "Atumpan",
+          "role": "lead",
+          "steps": [
+            0,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            2,
+            0,
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "relatedIds": [
+        "ppl-akan",
+        "fest-akwasidae",
+        "plc-manhyia"
+      ],
+      "sources": [
+        {
+          "title": "Akan Royal Court Percussion",
+          "institution": "Brown University Library (Koetting Collection)",
+          "url": "https://library.brown.edu/cds/koetting"
+        }
+      ]
+    },
+    {
+      "id": "rhy-takai",
+      "catalogCode": "GH-RHY-007",
+      "name": "Takai",
+      "phonetic": "[tà-káj]",
+      "meter": "4/4",
+      "stepCount": 16,
+      "bpm": 104,
+      "regionIds": [
+        "reg-northern"
+      ],
+      "peopleIds": [
+        "ppl-mole-dagbani"
+      ],
+      "occasion": "Damba festival, royal ceremonies, and chiefly installations",
+      "summary": "A royal circle dance of Dagbon princes and warriors in wide-cut fugu smocks. Dancers turn in unison so their smocks flare outward while striking short iron rods against each other to the beat of lunga and gungon drums.",
+      "instruments": [
+        "Iron Rods (Takai)",
+        "Lunga (Hourglass Drum)",
+        "Gungon (Bass Drum)"
+      ],
+      "tracks": [
+        {
+          "instrument": "Iron Rods",
+          "localName": "Takai Rods",
+          "role": "bell",
+          "steps": [
+            2,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            2,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "instrument": "Rattle Accent",
+          "localName": "Siyalim",
+          "role": "shaker",
+          "steps": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "instrument": "Bass Drum",
+          "localName": "Gungon",
+          "role": "support",
+          "steps": [
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            2,
+            0,
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "instrument": "Hourglass Drum",
+          "localName": "Lunga",
+          "role": "lead",
+          "steps": [
+            0,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            2,
+            0,
+            1,
+            2,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "relatedIds": [
+        "ppl-mole-dagbani",
+        "fest-damba",
+        "art-fugu-smock"
+      ],
+      "sources": [
+        {
+          "title": "Dagbon Royal Dances",
+          "institution": "Brown University Library",
+          "url": "https://library.brown.edu/cds/koetting"
+        }
+      ]
+    },
+    {
+      "id": "rhy-apatampa",
+      "catalogCode": "GH-RHY-008",
+      "name": "Apatampa",
+      "phonetic": "[à-pà-tàm-pá]",
+      "meter": "4/4",
+      "stepCount": 16,
+      "bpm": 118,
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "occasion": "Fante community celebrations, Fetu Afahye, and women's association dances",
+      "summary": "A Fante recreational music and dance tradition from Cape Coast and Saltpond in which dancers slap hands against thighs and chest in syncopated counterpoint to the iron bell, wooden clappers, and tall frame drums.",
+      "instruments": [
+        "Dawuro (Iron Bell)",
+        "Mfirikywa (Castanet)",
+        "Pati and Tamalin (Frame Drums)"
+      ],
+      "tracks": [
+        {
+          "instrument": "Iron Bell",
+          "localName": "Dawuro",
+          "role": "bell",
+          "steps": [
+            2,
+            0,
+            1,
+            0,
+            0,
+            1,
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            2,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "instrument": "Castanet",
+          "localName": "Mfirikywa",
+          "role": "shaker",
+          "steps": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "instrument": "Frame Drum",
+          "localName": "Tamalin",
+          "role": "support",
+          "steps": [
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            2,
+            0,
+            2,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "instrument": "Lead Drum",
+          "localName": "Pati",
+          "role": "lead",
+          "steps": [
+            0,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            2,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            2,
+            0
+          ]
+        }
+      ],
+      "relatedIds": [
+        "ppl-akan",
+        "fest-fetu"
+      ],
+      "sources": [
+        {
+          "title": "Rhythms of Life, Songs of Wisdom: Akan Music from Ghana",
+          "institution": "Smithsonian Folkways",
+          "url": "https://folkways-media.si.edu/docs/folkways/artwork/SFW40463.pdf"
+        }
+      ]
+    },
+    {
+      "id": "rhy-kete",
+      "catalogCode": "GH-RHY-009",
+      "name": "Kete",
+      "phonetic": "[kè-té]",
+      "meter": "12/8",
+      "stepCount": 12,
+      "bpm": 120,
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "occasion": "Royal court appearances, Akwasidae, and state funerals at Manhyia Palace",
+      "summary": "One of the oldest Asante royal drum and bamboo-flute ensembles, led by the kwadum master drum in crisp 12/8 call-and-response with donno hourglass drums, apentemma, and odurugya cane flutes.",
+      "instruments": [
+        "Dawuro (Iron Bell)",
+        "Torowa (Rattle)",
+        "Apentemma and Donno",
+        "Kwadum (Master Drum)"
+      ],
+      "tracks": [
+        {
+          "instrument": "Iron Bell",
+          "localName": "Dawuro",
+          "role": "bell",
+          "steps": [
+            2,
+            0,
+            1,
+            0,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "instrument": "Gourd Rattle",
+          "localName": "Torowa",
+          "role": "shaker",
+          "steps": [
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            2,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "instrument": "Support Drum",
+          "localName": "Aburukuwa",
+          "role": "support",
+          "steps": [
+            0,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "instrument": "Master Drum",
+          "localName": "Kwadum",
+          "role": "lead",
+          "steps": [
+            2,
+            0,
+            1,
+            0,
+            2,
+            1,
+            0,
+            0,
+            2,
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "relatedIds": [
+        "ppl-akan",
+        "fest-akwasidae",
+        "plc-manhyia"
+      ],
+      "sources": [
+        {
+          "title": "J.H. Kwabena Nketia Archives",
+          "institution": "Institute of African Studies, University of Ghana",
+          "url": "https://ias.ug.edu.gh/content/jh-kwabena-nketia-archives"
+        }
+      ]
+    },
+    {
+      "id": "rhy-gahu",
+      "catalogCode": "GH-RHY-010",
+      "name": "Gahu",
+      "phonetic": "[gah-HOO]",
+      "meter": "4/4",
+      "stepCount": 16,
+      "bpm": 120,
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "occasion": "Parties, funerals and other celebrations",
+      "summary": "Gahu is a recreational dance of the Ewe of south-eastern Ghana, Togo and Benin. It descends from a Yoruba style called Kokosawa, and its name is glossed as money drum. The gankogui plays five strokes to the cycle and begins on its low bell, the axatse follows it and adds an upstroke on each of the other beats, and the kagan, kidi and sogo each keep a short repeating figure under the lead drum.",
+      "instruments": [
+        "Gankogui (double bell)",
+        "Axatse (gourd rattle)",
+        "Kagan (high drum)",
+        "Kidi and Sogo",
+        "Gboba (lead drum)"
+      ],
+      "tracks": [
+        {
+          "instrument": "Double bell",
+          "localName": "Gankogui",
+          "role": "bell",
+          "steps": [
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "instrument": "Gourd rattle",
+          "localName": "Axatse",
+          "role": "shaker",
+          "steps": [
+            2,
+            0,
+            0,
+            2,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "instrument": "High drum",
+          "localName": "Kagan",
+          "role": "support",
+          "steps": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "instrument": "Middle drum",
+          "localName": "Kidi",
+          "role": "support",
+          "steps": [
+            2,
+            2,
+            0,
+            1,
+            1,
+            0,
+            2,
+            0,
+            2,
+            2,
+            0,
+            1,
+            1,
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "instrument": "Low drum",
+          "localName": "Sogo",
+          "role": "support",
+          "steps": [
+            1,
+            0,
+            0,
+            0,
+            2,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            2,
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "relatedIds": [
+        "ppl-ewe",
+        "rhy-agbadza"
+      ],
+      "sources": [
+        {
+          "title": "Gahu Drumming Patterns (full score)",
+          "institution": "Josh Emanuel",
+          "url": "http://joshemanuel.com/wp-content/uploads/2016/08/Gahu-Notation-Full-Score.pdf",
+          "year": "2016"
+        },
+        {
+          "title": "Gahu: Part One",
+          "institution": "Mark Powers, World Percussion & Rhythm vol. 8 no. 1",
+          "url": "https://powerspercussion.com/wp-content/uploads/2015/07/gahuArticle.pdf",
+          "year": "2006"
+        },
+        {
+          "title": "Bell pattern",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bell_pattern",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "rhy-sikyi",
+      "catalogCode": "GH-RHY-011",
+      "name": "Sikyi",
+      "meter": "4/4",
+      "stepCount": 16,
+      "bpm": 120,
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante",
+        "ppl-akan"
+      ],
+      "occasion": "Recreational dancing and social gatherings",
+      "summary": "Sikyi is a recreational dance music of the Asante whose songs, steps and drum rhythms act out flirting between men and women, and it is often played very fast. The frikyiwa castanet bell and the ntorwa rattle sound only the offbeats after the second, third and fourth beats. Under them the donno, the small agyegyewa, three tamalin frame drums and the apentemma hand drum fill the bar while the oprenten master drum improvises.",
+      "instruments": [
+        "Frikyiwa (metal castanet bell)",
+        "Ntorwa (gourd rattle)",
+        "Donno (hourglass drum)",
+        "Agyegyewa (small drum)",
+        "Tamalin (frame drums)",
+        "Apentemma (hand drum)",
+        "Oprenten (master drum)"
+      ],
+      "tracks": [
+        {
+          "instrument": "Castanet bell",
+          "localName": "Frikyiwa",
+          "role": "bell",
+          "steps": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "instrument": "Gourd rattle",
+          "localName": "Ntorwa",
+          "role": "shaker",
+          "steps": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "instrument": "Hourglass drum",
+          "localName": "Donno",
+          "role": "support",
+          "steps": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "instrument": "Small drum",
+          "localName": "Agyegyewa",
+          "role": "support",
+          "steps": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "instrument": "Low frame drum",
+          "localName": "Tamalin",
+          "role": "support",
+          "steps": [
+            2,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "instrument": "Hand drum",
+          "localName": "Apentemma",
+          "role": "support",
+          "steps": [
+            0,
+            2,
+            0,
+            2,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            2,
+            2,
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      ],
+      "relatedIds": [
+        "ppl-akan",
+        "rhy-adowa"
+      ],
+      "sources": [
+        {
+          "title": "West African Rhythms for Drumset, chapter one: Sikyi rhythms of the Ashanti people of Ghana",
+          "institution": "Royal Hartigan, Alfred Publishing",
+          "url": "https://royalhart.com/PDFs/west%20african%20rhythms%20for%20drumset.pdf",
+          "year": "1995"
+        }
+      ]
+    },
+    {
+      "id": "rhy-husago",
+      "catalogCode": "GH-RHY-012",
+      "name": "Husago",
+      "meter": "12/8",
+      "stepCount": 12,
+      "bpm": 160,
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "occasion": "Ceremonies of the Yewe religious order",
+      "summary": "Husago is the first of the Yewevu pieces, the drumming of the Yewe religious order among the Ewe of Ghana and Togo. It is remembered as the music played when the Ewe set out from central Togo for the country they live in now. In David Locke's notation of Godwin Agbeli's arrangement the bell, the rattle and one high drum share a three-stroke figure in each half of the cycle, a second high drum fills the pulses between, and the response drum answers with two open strokes and two muted ones.",
+      "instruments": [
+        "Bell",
+        "Rattle",
+        "Two high-pitched drums",
+        "Response drum",
+        "Lead drum"
+      ],
+      "tracks": [
+        {
+          "instrument": "Bell",
+          "localName": "Gankogui",
+          "role": "bell",
+          "steps": [
+            2,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "instrument": "Rattle",
+          "localName": "Axatse",
+          "role": "shaker",
+          "steps": [
+            2,
+            0,
+            0,
+            2,
+            1,
+            0,
+            2,
+            0,
+            0,
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "instrument": "High-pitched drum 1",
+          "localName": "Kagan",
+          "role": "support",
+          "steps": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "instrument": "High-pitched drum 2",
+          "localName": "Kagan",
+          "role": "support",
+          "steps": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "instrument": "Response drum",
+          "localName": "Kidi",
+          "role": "support",
+          "steps": [
+            0,
+            2,
+            2,
+            0,
+            1,
+            1,
+            0,
+            2,
+            2,
+            0,
+            1,
+            1
+          ]
+        }
+      ],
+      "relatedIds": [
+        "ppl-ewe"
+      ],
+      "sources": [
+        {
+          "title": "Yewevu in the Metric Matrix",
+          "institution": "Music Theory Online 16.4, Society for Music Theory",
+          "url": "https://mtosmt.org/issues/mto.10.16.4/mto.10.16.4.locke.html",
+          "year": "2010"
+        },
+        {
+          "title": "Yewevu in the Metric Matrix: examples",
+          "institution": "Music Theory Online 16.4, Society for Music Theory",
+          "url": "https://mtosmt.org/issues/mto.10.16.4/locke_examples.pdf",
+          "year": "2010"
+        }
+      ]
+    },
+    {
+      "id": "rhy-davu",
+      "catalogCode": "GH-RHY-013",
+      "name": "Davu",
+      "meter": "4/4",
+      "stepCount": 16,
+      "bpm": 138,
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "occasion": "Ceremonies of the Yewe religious order for Da",
+      "summary": "Davu is the Yewevu piece played for the order of Da, a spiritual force whose symbol is the royal python. The bell plays three strokes to the beat pair, two long and one short, and the rattle follows it with one upstroke. The two high drums take turns, the first on the front of each beat and the second on the back, while the response drum plays three open strokes and two muted ones.",
+      "instruments": [
+        "Bell",
+        "Rattle",
+        "Two high-pitched drums",
+        "Response drum",
+        "Lead drum"
+      ],
+      "tracks": [
+        {
+          "instrument": "Bell",
+          "localName": "Gankogui",
+          "role": "bell",
+          "steps": [
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "instrument": "Rattle",
+          "localName": "Axatse",
+          "role": "shaker",
+          "steps": [
+            2,
+            0,
+            0,
+            2,
+            1,
+            0,
+            2,
+            0,
+            2,
+            0,
+            0,
+            2,
+            1,
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "instrument": "High-pitched drum 1",
+          "localName": "Kagan",
+          "role": "support",
+          "steps": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "instrument": "High-pitched drum 2",
+          "localName": "Kagan",
+          "role": "support",
+          "steps": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "instrument": "Response drum",
+          "localName": "Kidi",
+          "role": "support",
+          "steps": [
+            2,
+            2,
+            0,
+            1,
+            1,
+            0,
+            2,
+            0,
+            2,
+            2,
+            0,
+            1,
+            1,
+            0,
+            2,
+            0
+          ]
+        }
+      ],
+      "relatedIds": [
+        "ppl-ewe",
+        "rhy-sohu"
+      ],
+      "sources": [
+        {
+          "title": "Yewevu in the Metric Matrix",
+          "institution": "Music Theory Online 16.4, Society for Music Theory",
+          "url": "https://mtosmt.org/issues/mto.10.16.4/mto.10.16.4.locke.html",
+          "year": "2010"
+        },
+        {
+          "title": "Yewevu in the Metric Matrix: examples",
+          "institution": "Music Theory Online 16.4, Society for Music Theory",
+          "url": "https://mtosmt.org/issues/mto.10.16.4/locke_examples.pdf",
+          "year": "2010"
+        }
+      ]
+    },
+    {
+      "id": "rhy-sohu",
+      "catalogCode": "GH-RHY-014",
+      "name": "Sohu",
+      "meter": "4/4",
+      "stepCount": 16,
+      "bpm": 138,
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "occasion": "Ceremonies of the Yewe religious order for So",
+      "summary": "Sohu is the Yewevu piece played for the order of So, a spiritual force whose symbol is thunder. It keeps the bell and rattle of Davu, which comes before it, but one high drum now runs without a break and the other plays on the back of every beat. The response drum begins its figure with a muted stroke and puts its two open strokes in the middle.",
+      "instruments": [
+        "Bell",
+        "Rattle",
+        "Two high-pitched drums",
+        "Response drum",
+        "Lead drum"
+      ],
+      "tracks": [
+        {
+          "instrument": "Bell",
+          "localName": "Gankogui",
+          "role": "bell",
+          "steps": [
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "instrument": "Rattle",
+          "localName": "Axatse",
+          "role": "shaker",
+          "steps": [
+            2,
+            0,
+            0,
+            2,
+            1,
+            0,
+            2,
+            0,
+            2,
+            0,
+            0,
+            2,
+            1,
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "instrument": "High-pitched drum 1",
+          "localName": "Kagan",
+          "role": "support",
+          "steps": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "instrument": "High-pitched drum 2",
+          "localName": "Kagan",
+          "role": "support",
+          "steps": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "instrument": "Response drum",
+          "localName": "Kidi",
+          "role": "support",
+          "steps": [
+            1,
+            0,
+            2,
+            2,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            2,
+            2,
+            1,
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "relatedIds": [
+        "ppl-ewe",
+        "rhy-davu"
+      ],
+      "sources": [
+        {
+          "title": "Yewevu in the Metric Matrix",
+          "institution": "Music Theory Online 16.4, Society for Music Theory",
+          "url": "https://mtosmt.org/issues/mto.10.16.4/mto.10.16.4.locke.html",
+          "year": "2010"
+        },
+        {
+          "title": "Yewevu in the Metric Matrix: examples",
+          "institution": "Music Theory Online 16.4, Society for Music Theory",
+          "url": "https://mtosmt.org/issues/mto.10.16.4/locke_examples.pdf",
+          "year": "2010"
+        }
+      ]
+    },
+    {
+      "id": "rhy-adavu",
+      "catalogCode": "GH-RHY-015",
+      "name": "Adavu",
+      "meter": "4/4",
+      "stepCount": 16,
+      "bpm": 144,
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "occasion": "Points in Yewe ceremonies when initiates threaten to press children into the order",
+      "summary": "Godwin Agbeli translated Adavu as a drum of seriousness. It is played at the points in Yewe ceremonies when initiated members threaten to press children into the service of the order. The bell and rattle give up their usual phrase and strike evenly, two strokes to the beat, so the shape of the music comes from the drums.",
+      "instruments": [
+        "Bell",
+        "Rattle",
+        "Two high-pitched drums",
+        "Response drum",
+        "Lead drum"
+      ],
+      "tracks": [
+        {
+          "instrument": "Bell",
+          "localName": "Gankogui",
+          "role": "bell",
+          "steps": [
+            2,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "instrument": "Rattle",
+          "localName": "Axatse",
+          "role": "shaker",
+          "steps": [
+            2,
+            0,
+            2,
+            0,
+            2,
+            0,
+            2,
+            0,
+            2,
+            0,
+            2,
+            0,
+            2,
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "instrument": "High-pitched drum 1",
+          "localName": "Kagan",
+          "role": "support",
+          "steps": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "instrument": "High-pitched drum 2",
+          "localName": "Kagan",
+          "role": "support",
+          "steps": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "instrument": "Response drum",
+          "localName": "Kidi",
+          "role": "support",
+          "steps": [
+            2,
+            2,
+            1,
+            0,
+            2,
+            2,
+            1,
+            0,
+            2,
+            0,
+            2,
+            2,
+            1,
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "relatedIds": [
+        "ppl-ewe",
+        "rhy-husago"
+      ],
+      "sources": [
+        {
+          "title": "Yewevu in the Metric Matrix",
+          "institution": "Music Theory Online 16.4, Society for Music Theory",
+          "url": "https://mtosmt.org/issues/mto.10.16.4/mto.10.16.4.locke.html",
+          "year": "2010"
+        },
+        {
+          "title": "Yewevu in the Metric Matrix: examples",
+          "institution": "Music Theory Online 16.4, Society for Music Theory",
+          "url": "https://mtosmt.org/issues/mto.10.16.4/locke_examples.pdf",
+          "year": "2010"
+        }
+      ]
+    },
+    {
+      "id": "rhy-afovu",
+      "catalogCode": "GH-RHY-016",
+      "name": "Afovu",
+      "meter": "12/8",
+      "stepCount": 12,
+      "bpm": 160,
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "occasion": "Social dancing by members of the Yewe order near the shrine compound",
+      "summary": "Afovu means foot drum, after the kicking gesture in its dance, and members of the Yewe order play it when they dance for enjoyment in an open space near the shrine compound. Its bell is the seven-stroke phrase heard across Ewe music, and the rattle sounds every bell stroke on the downstroke with upstrokes between. One high drum plays pairs against the beat and the other plays the two pulses after each beat.",
+      "instruments": [
+        "Bell",
+        "Rattle",
+        "Two high-pitched drums",
+        "Response drum",
+        "Lead drum"
+      ],
+      "tracks": [
+        {
+          "instrument": "Bell",
+          "localName": "Gankogui",
+          "role": "bell",
+          "steps": [
+            2,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "instrument": "Rattle",
+          "localName": "Axatse",
+          "role": "shaker",
+          "steps": [
+            2,
+            0,
+            2,
+            1,
+            2,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "instrument": "High-pitched drum 1",
+          "localName": "Kagan",
+          "role": "support",
+          "steps": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "instrument": "High-pitched drum 2",
+          "localName": "Kagan",
+          "role": "support",
+          "steps": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1
+          ]
+        }
+      ],
+      "relatedIds": [
+        "ppl-ewe",
+        "rhy-agbadza"
+      ],
+      "sources": [
+        {
+          "title": "Yewevu in the Metric Matrix",
+          "institution": "Music Theory Online 16.4, Society for Music Theory",
+          "url": "https://mtosmt.org/issues/mto.10.16.4/mto.10.16.4.locke.html",
+          "year": "2010"
+        },
+        {
+          "title": "Yewevu in the Metric Matrix: examples",
+          "institution": "Music Theory Online 16.4, Society for Music Theory",
+          "url": "https://mtosmt.org/issues/mto.10.16.4/locke_examples.pdf",
+          "year": "2010"
+        }
+      ]
+    },
+    {
+      "id": "rhy-atsiagbekor",
+      "catalogCode": "GH-RHY-017",
+      "name": "Atsiagbekɔ (Agbekor)",
+      "phonetic": "[ah-CHAHG-beh-kaw]",
+      "meter": "12/8",
+      "stepCount": 12,
+      "bpm": 100,
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "occasion": "Warrior dance performances at community gatherings",
+      "summary": "Atsiagbekɔ is a warrior drum and dance of the Ewe of the Volta Region. The master drummer Emmanuel Agbeli of Kopeyia tells it as the story of a small village that beat off the army of a larger town more than five hundred years ago. Seven instruments play it, the gankogui, axatse, kagan, kidi, kroboto, totodzi and the atsimevu lead drum, and the six supporting parts never leave their figures because the calls pass between the lead drum and the dancers. In the slow section the bell plays its seven-stroke phrase with the low bell on the first beat.",
+      "instruments": [
+        "Gankogui (two-tone bell)",
+        "Axatse (gourd rattle)",
+        "Kagan",
+        "Kidi",
+        "Kroboto",
+        "Totodzi",
+        "Atsimevu (lead drum)"
+      ],
+      "tracks": [
+        {
+          "instrument": "Two-tone bell",
+          "localName": "Gankogui",
+          "role": "bell",
+          "steps": [
+            2,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "instrument": "Gourd rattle",
+          "localName": "Axatse",
+          "role": "shaker",
+          "steps": [
+            2,
+            0,
+            2,
+            1,
+            2,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ]
+        }
+      ],
+      "relatedIds": [
+        "ppl-ewe",
+        "rhy-agbadza"
+      ],
+      "sources": [
+        {
+          "title": "Bell pattern",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bell_pattern",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Great Grooves #3: Agbekor (slow)",
+          "institution": "ThisWorldMusic",
+          "url": "https://thisworldmusic.com/agbekor-african-drumming-and-dance-from-ghana/"
+        },
+        {
+          "title": "MUS 320 study guide: Ghanaian rhythms",
+          "institution": "University of Victoria School of Music",
+          "url": "https://web.uvic.ca/~aschloss/course_mat/MU320/Global%20Rhtyhm%20and%20Human%20Consciousness/quiz1.html"
+        }
+      ]
+    },
+    {
+      "id": "rhy-damba-mangli",
+      "catalogCode": "GH-RHY-018",
+      "name": "Damba Maŋgli",
+      "meter": "4/4",
+      "stepCount": 16,
+      "bpm": 96,
+      "regionIds": [
+        "reg-northern"
+      ],
+      "peopleIds": [
+        "ppl-dagomba",
+        "ppl-mole-dagbani"
+      ],
+      "occasion": "Lively dancing at the Damba festival",
+      "summary": "Damba is the festival held in Dagbon in the eleventh month of the lunar calendar for the birth of the Prophet Muhammad, when people pay homage to their chiefs. Two pieces carry its name. Damba Sochɛndi, walking Damba, is slow and suits processions, and Damba Maŋgli, real Damba, is the quick one for dancing. In Maŋgli the lead luŋa sounds three beats of every four, the answer luŋa keeps to the offbeats, and the guŋ-gɔŋ closes each phrase with a different stroke.",
+      "instruments": [
+        "Luŋa (hourglass drum), lead and answer",
+        "Guŋ-gɔŋ (bass drum with snare)"
+      ],
+      "tracks": [
+        {
+          "instrument": "Lead hourglass drum",
+          "localName": "Lead luŋa",
+          "role": "lead",
+          "steps": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "instrument": "Answer hourglass drum",
+          "localName": "Answer luŋa",
+          "role": "support",
+          "steps": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "instrument": "Bass drum",
+          "localName": "Guŋ-gɔŋ",
+          "role": "support",
+          "steps": [
+            2,
+            0,
+            0,
+            0,
+            2,
+            0,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "relatedIds": [
+        "fest-damba",
+        "rhy-takai",
+        "rhy-bamaya"
+      ],
+      "sources": [
+        {
+          "title": "Damba Sochendi (Damba 1) and Damba Mangli",
+          "institution": "Dagomba Dance Drumming, Tufts University (David Locke with Alhaji Abubakari Lunna)",
+          "url": "https://sites.tufts.edu/dagomba/damba-sochendi-damba-1/"
+        },
+        {
+          "title": "Damba Maŋgli rhythm notation",
+          "institution": "Tufts Digital Library",
+          "url": "https://dl.tufts.edu/file_assets/tufts:MS122.002.020.00034"
+        }
+      ]
+    },
+    {
+      "id": "rhy-zambalantong",
+      "catalogCode": "GH-RHY-019",
+      "name": "Zambalantɔŋ",
+      "meter": "4/4",
+      "stepCount": 16,
+      "bpm": 108,
+      "regionIds": [
+        "reg-northern"
+      ],
+      "peopleIds": [
+        "ppl-dagomba",
+        "ppl-mole-dagbani"
+      ],
+      "occasion": "Praise-name drumming and dancing in Dagbon",
+      "summary": "Zambalantɔŋ is the drummed appellation of a man named Bukali. The story goes that a chief gave him a royal smock, which he never wore because he feared it, and when he handed it to the chief's own son to try, the son died soon after putting it on. The drum language speaks of a person who sets a trap and is caught in it. The lead luŋa plays a quick offbeat figure that the answer luŋa and guŋ-gɔŋ complete in the second half of the phrase.",
+      "instruments": [
+        "Luŋa (hourglass drum), lead and answer",
+        "Guŋ-gɔŋ (bass drum with snare)"
+      ],
+      "tracks": [
+        {
+          "instrument": "Lead hourglass drum",
+          "localName": "Lead luŋa",
+          "role": "lead",
+          "steps": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "instrument": "Answer hourglass drum",
+          "localName": "Answer luŋa",
+          "role": "support",
+          "steps": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "instrument": "Bass drum",
+          "localName": "Guŋ-gɔŋ",
+          "role": "support",
+          "steps": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            2,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            2
+          ]
+        }
+      ],
+      "relatedIds": [
+        "rhy-takai",
+        "rhy-damba-mangli"
+      ],
+      "sources": [
+        {
+          "title": "Zambalantong",
+          "institution": "Dagomba Dance Drumming, Tufts University (David Locke with Alhaji Abubakari Lunna)",
+          "url": "https://sites.tufts.edu/dagomba/the-repertory/zambalantong/"
+        },
+        {
+          "title": "Zambalantɔŋ rhythm notation",
+          "institution": "Tufts Digital Library",
+          "url": "https://dl.tufts.edu/file_assets/tufts:MS122.002.013.00017"
+        }
+      ]
+    },
+    {
+      "id": "rhy-ayiko-tora",
+      "catalogCode": "GH-RHY-020",
+      "name": "Ayiko (Tora)",
+      "meter": "12/8",
+      "stepCount": 12,
+      "bpm": 108,
+      "regionIds": [
+        "reg-northern"
+      ],
+      "peopleIds": [
+        "ppl-dagomba",
+        "ppl-mole-dagbani"
+      ],
+      "occasion": "Procession of Tora dancers to the dance ground",
+      "summary": "Tora is a game-like dance of Dagomba girls and young women. Two dancers at a time knock their buttocks together on the cadence of the drumming, twice each, and then the one who was in the ring goes to the back of the line. Ayiko is its slow opening section, now played while the dancers walk to the performance area, and the usual order is Ayiko, Tora, Nyaɣboli and Ayiko again. The dancers take their timing from the guŋ-gɔŋ.",
+      "instruments": [
+        "Luŋa (hourglass drum), lead and answer",
+        "Guŋ-gɔŋ (bass drum with snare)"
+      ],
+      "tracks": [
+        {
+          "instrument": "Lead hourglass drum",
+          "localName": "Lead luŋa",
+          "role": "lead",
+          "steps": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "instrument": "Answer hourglass drum",
+          "localName": "Answer luŋa",
+          "role": "support",
+          "steps": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "instrument": "Bass drum",
+          "localName": "Guŋ-gɔŋ",
+          "role": "support",
+          "steps": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "relatedIds": [
+        "rhy-takai",
+        "rhy-bamaya"
+      ],
+      "sources": [
+        {
+          "title": "Ayiko (Tora 1)",
+          "institution": "Dagomba Dance Drumming, Tufts University (David Locke with Alhaji Abubakari Lunna)",
+          "url": "https://sites.tufts.edu/dagomba/the-repertory/ayiko-tora-1/"
+        },
+        {
+          "title": "Ayiko rhythm notation",
+          "institution": "Tufts Digital Library",
+          "url": "https://dl.tufts.edu/file_assets/tufts:MS122.002.002.00030"
+        }
+      ]
+    },
+    {
+      "id": "rhy-kpatsa",
+      "catalogCode": "GH-RHY-021",
+      "name": "Kpatsa",
+      "meter": "4/4",
+      "stepCount": 16,
+      "bpm": 110,
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga-adangbe"
+      ],
+      "occasion": "Puberty rite events and community dancing",
+      "summary": "Kpatsa is a dance of the Ga-Adangme of southern Ghana. A story says that hunters learned it from dwarfs, and the steps copy the dwarfs' uneven walk. It is danced at puberty rite events and has become a common teaching piece in Ghana and in the United States. The bell plays seven strokes across the bar, the rattle follows it, the kidi answers on the last two pulses of every beat and the sogo plays bass strokes beneath.",
+      "instruments": [
+        "Gankogui (double bell)",
+        "Axatse (gourd rattle)",
+        "Kidi",
+        "Kagan",
+        "Sogo",
+        "Master drum"
+      ],
+      "tracks": [
+        {
+          "instrument": "Double bell",
+          "localName": "Gankogui",
+          "role": "bell",
+          "steps": [
+            2,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "instrument": "Gourd rattle",
+          "localName": "Axatse",
+          "role": "shaker",
+          "steps": [
+            2,
+            0,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            2,
+            0,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "instrument": "High stick drum",
+          "localName": "Kidi",
+          "role": "support",
+          "steps": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "instrument": "Low drum",
+          "localName": "Sogo",
+          "role": "support",
+          "steps": [
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            2,
+            0,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            2,
+            0
+          ]
+        }
+      ],
+      "relatedIds": [
+        "ppl-ga-adangbe",
+        "rhy-kpanlogo"
+      ],
+      "sources": [
+        {
+          "title": "Trommelrhythmus Kpatsa aus Ghana (notation)",
+          "institution": "KLANG BILD, djembe-total.at",
+          "url": "https://djembe-total.at/djemberhythmen-trommelnoten/kpatsa/",
+          "year": "2017"
+        },
+        {
+          "title": "Kpatsa: An Examination of a Ghanaian Dance in the United States",
+          "institution": "Bowling Green State University, OhioLINK ETD Center",
+          "url": "https://rave.ohiolink.edu/etdc/view?acc_num=bgsu1214242024",
+          "year": "2008"
+        },
+        {
+          "title": "Ghana Month: Genre and dance of the Ga Adamgbe",
+          "institution": "MyJoyOnline",
+          "url": "https://www.myjoyonline.com/ghana-month-genre-and-dance-of-the-ga-adamgbe/",
+          "year": "2022"
+        }
+      ]
+    },
+    {
+      "id": "rhy-gota",
+      "catalogCode": "GH-RHY-022",
+      "name": "Gota",
+      "meter": "4/4",
+      "stepCount": 16,
+      "bpm": 120,
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "occasion": "Social gatherings of Ewe youth",
+      "summary": "Gota is a social dance of Ewe young people in the Volta Region, usually danced by a man and a woman with loose movements of the torso and hips. Now and then the master drummer stops the whole ensemble and the dancers freeze, and that silence is part of the piece. The bell marks the first two beats and then doubles its pace to the end of the bar, the kidi keeps the beat and the kagan fills in between.",
+      "instruments": [
+        "Gankogui (double bell)",
+        "Kidi",
+        "Kagan"
+      ],
+      "tracks": [
+        {
+          "instrument": "Double bell",
+          "localName": "Gankogui",
+          "role": "bell",
+          "steps": [
+            2,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "instrument": "Middle drum",
+          "localName": "Kidi",
+          "role": "support",
+          "steps": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "instrument": "High drum",
+          "localName": "Kagan",
+          "role": "support",
+          "steps": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "relatedIds": [
+        "ppl-ewe",
+        "rhy-borborbor"
+      ],
+      "sources": [
+        {
+          "title": "Gota",
+          "institution": "WAP-pages, Paul Nas",
+          "url": "https://www.paulnas.nl/wap/pdfen/Gota%20en.pdf",
+          "year": "2010"
+        },
+        {
+          "title": "Cultural dance and their meaning: the Gota dance",
+          "institution": "Tsirkormpam Dance Theatre",
+          "url": "https://tsirkormpam.org/cultural-dance-and-their-meaning-the-gota-dance/"
+        }
+      ]
+    }
+  ]
+}

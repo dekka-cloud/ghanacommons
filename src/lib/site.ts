@@ -1,0 +1,206 @@
+import {
+  allEntries,
+  artifacts,
+  directory,
+  festivals,
+  food,
+  naming,
+  peoples,
+  places,
+  proverbs,
+  regions,
+  rhythms,
+  stats,
+  writings,
+  type EntryKind,
+  type UnifiedEntry,
+} from "./data";
+
+export type CollectionKey =
+  | "regions"
+  | "peoples"
+  | "names"
+  | "rhythms"
+  | "festivals"
+  | "proverbs"
+  | "objects"
+  | "symbols"
+  | "food"
+  | "places"
+  | "archives"
+  | "reading";
+
+export interface Collection {
+  key: CollectionKey;
+  title: string;
+  count: number;
+  /** Hue angle for the collection's one colour. */
+  hue: number;
+  /** One sentence, shown under the title and in captions. */
+  blurb: string;
+  /** File name under /api/v1. */
+  api: string;
+}
+
+/** Symbols are stored with the other artifacts and shown as a collection of their own. */
+export const symbols = artifacts.filter((a) => a.medium === "Symbol");
+export const madeObjects = artifacts.filter((a) => a.medium !== "Symbol");
+const SYMBOL_IDS = new Set(symbols.map((s) => s.id));
+
+export const collections: Collection[] = [
+  { key: "regions", title: "Regions", count: regions.length, hue: 149, api: "regions", blurb: "Sixteen regions, each linked to its capital, languages, peoples, festivals and food." },
+  { key: "peoples", title: "Peoples", count: peoples.length, hue: 18, api: "peoples", blurb: "The peoples of Ghana, with their languages, greetings and the regions they live in." },
+  { key: "names", title: "Names", count: naming.length, hue: 280, api: "naming", blurb: "How a child is named by day of birth, birth order and circumstance among the Akan, Ga, Ewe, Dagomba, Nzema and others." },
+  { key: "rhythms", title: "Rhythms", count: rhythms.length, hue: 215, api: "rhythms", blurb: "Bell patterns and drum parts you can play in the browser, with the dances and occasions they belong to." },
+  { key: "festivals", title: "Festivals", count: festivals.length, hue: 345, api: "festivals", blurb: "Festivals around the year, with their towns, rites and the months they fall in." },
+  { key: "proverbs", title: "Proverbs", count: proverbs.length, hue: 313, api: "proverbs", blurb: "Proverbs in fifteen languages, from Twi and Ga to Gonja and Kasem, each with its literal wording and the sense people take from it." },
+  { key: "objects", title: "Objects", count: madeObjects.length, hue: 84, api: "artifacts", blurb: "Goldweights, cloth, stools and regalia photographed by the museums that hold them, with what each kind of object is for." },
+  { key: "symbols", title: "Symbols", count: symbols.length, hue: 0, api: "symbols", blurb: "Adinkra and the symbols of the Ewe, Ga and Dagomba, each with its meaning and a drawing where an open one exists." },
+  { key: "food", title: "Food", count: food.length, hue: 116, api: "food", blurb: "Dishes and ingredients, with the regions and festivals they belong to." },
+  { key: "places", title: "Places", count: places.length, hue: 247, api: "places", blurb: "Forts, palaces, mosques and shrines, from Larabanga in the north to the castles on the coast." },
+  { key: "archives", title: "Archives", count: directory.length, hue: 182, api: "directory", blurb: "Outside archives, museums and datasets worth knowing, each one checked and linked." },
+  { key: "reading", title: "Reading", count: writings.length, hue: 51, api: "writings", blurb: "Books, journals and essays on Ghanaian history and culture. The ones out of copyright open here to read page by page, and the others link to a copy you can read or borrow." },
+];
+
+export const totalRecords = stats.totalRecords;
+
+export function getCollection(key: string): Collection | undefined {
+  return collections.find((c) => c.key === key);
+}
+
+/** Collections whose records have their own page. */
+export const KIND_TO_COLLECTION: Record<EntryKind, CollectionKey> = {
+  region: "regions",
+  people: "peoples",
+  artifact: "objects",
+  festival: "festivals",
+  rhythm: "rhythms",
+  proverb: "proverbs",
+  food: "food",
+  place: "places",
+};
+
+const PREFIX: Array<[string, CollectionKey, boolean]> = [
+  ["reg-", "regions", true],
+  ["ppl-", "peoples", true],
+  ["art-", "objects", true],
+  ["fest-", "festivals", true],
+  ["rhy-", "rhythms", true],
+  ["prv-", "proverbs", true],
+  ["food-", "food", true],
+  ["plc-", "places", true],
+  ["nam-", "names", false],
+  ["dir-", "archives", false],
+  ["wri-", "reading", true],
+];
+
+/** The collection a record is shown in. */
+export function collectionFor(e: { id: string; kind: EntryKind }): CollectionKey {
+  return SYMBOL_IDS.has(e.id) ? "symbols" : KIND_TO_COLLECTION[e.kind];
+}
+
+export function slugOf(id: string): string {
+  const hit = PREFIX.find(([p]) => id.startsWith(p));
+  return hit ? id.slice(hit[0].length) : id;
+}
+
+export function collectionOf(id: string): CollectionKey | undefined {
+  if (SYMBOL_IDS.has(id)) return "symbols";
+  return PREFIX.find(([p]) => id.startsWith(p))?.[1];
+}
+
+/** The page for a record, or the anchor on its collection page when it has no page of its own. */
+export function hrefFor(id: string): string {
+  const hit = PREFIX.find(([p]) => id.startsWith(p));
+  if (!hit) return "/";
+  if (SYMBOL_IDS.has(id)) return `/symbols/${slugOf(id)}`;
+  return hit[2] ? `/${hit[1]}/${slugOf(id)}` : `/${hit[1]}#${id}`;
+}
+
+export function entryFor(collection: string, slug: string): UnifiedEntry | undefined {
+  return allEntries.find((e) => collectionFor(e) === collection && slugOf(e.id) === slug);
+}
+
+export function entriesIn(collection: CollectionKey): UnifiedEntry[] {
+  return allEntries.filter((e) => collectionFor(e) === collection);
+}
+
+export function regionName(id: string): string {
+  return regions.find((r) => r.id === id)?.name ?? id;
+}
+
+/** How a region reads inside a sentence ("in the Upper East", "in Ashanti"). */
+export function regionPhrase(id: string): string {
+  const name = regionName(id);
+  if (["Upper West", "Upper East", "North East"].includes(name)) return `the ${name}`;
+  if (["Northern", "Eastern", "Volta", "Western", "Central"].includes(name)) return `the ${name} Region`;
+  return name;
+}
+
+export function peopleName(id: string): string {
+  const full = peoples.find((p) => p.id === id)?.name ?? id;
+  return full.replace(/\s*\(.*\)$/, "");
+}
+
+/** Category values are stored in Title Case; on the page they read as plain words ("Sacred and vernacular architecture"). */
+export function plainCase(value: string): string {
+  return value.replace(/\s*&\s*/g, " and ").replace(/(?<=.)\b[A-Z][a-z]+/g, (word) => word.toLowerCase());
+}
+
+const LANGUAGE_CODES: Array<[RegExp, string]> = [
+  [/fante/i, "fat"],
+  [/twi/i, "tw"],
+  [/akan|asante|akuapem|bono/i, "ak"],
+  [/dangme|krobo|\bada\b/i, "ada"],
+  [/\bga\b/i, "gaa"],
+  [/ewe/i, "ee"],
+  [/dagbani|dagomba/i, "dag"],
+  [/gurene|gurune|frafra|farefare/i, "gur"],
+  [/dagaare|dagaaba/i, "dga"],
+  [/nzema/i, "nzi"],
+  [/mampruli|mamprusi/i, "maw"],
+  [/konkomba|likpakpaln/i, "xon"],
+  [/kusaal|kusasi/i, "kus"],
+  [/kasem|kasena/i, "xsm"],
+  [/buli|builsa/i, "bwu"],
+  [/gonja/i, "gjn"],
+  [/hausa/i, "ha"],
+];
+
+/** The language tag for a Ghanaian language name, so screen readers and translators know the text is not English. */
+export function langCode(language: string | undefined): string | undefined {
+  if (!language) return undefined;
+  return LANGUAGE_CODES.find(([pattern]) => pattern.test(language))?.[1];
+}
+
+/** Open Graph and X card fields for a page, with the share card of its collection. */
+export function shareCard(card: string, title: string, description: string, path: string) {
+  const image = { url: `/og/${card}.png`, width: 1200, height: 630, alt: card === "home" ? "Ghana Commons, an open library of Ghanaian culture" : `${title}, Ghana Commons` };
+  return {
+    alternates: { canonical: path },
+    openGraph: { title, description, url: path, siteName: "Ghana Commons", type: "website" as const, images: [image] },
+    twitter: { card: "summary_large_image" as const, title, description, images: [image.url] },
+  };
+}
+
+export const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+export const WEEKDAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+
+/** First spelling of a name field such as "Kojo / Kwadwo". */
+export function firstName(value?: string): string {
+  return (value ?? "").split("/")[0].trim();
+}
+
+/** Decimal degrees from a string such as "9.2178° N, 1.8594° W". */
+export function parseCoordinates(value: string): { lat: number; lon: number } | null {
+  const m = value.match(/([\d.]+)°\s*([NS]),\s*([\d.]+)°\s*([EW])/);
+  if (!m) return null;
+  return { lat: Number(m[1]) * (m[2] === "S" ? -1 : 1), lon: Number(m[3]) * (m[4] === "W" ? -1 : 1) };
+}
+
+export const SITE = {
+  name: "Ghana Commons",
+  url: "https://ghanacommons.org",
+  repo: "https://github.com/dekka-cloud/ghanacommons",
+  description: "An open library of Ghanaian culture, with records from all sixteen regions that are free to read and to reuse.",
+};

@@ -1,0 +1,492 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-21T02:20:19+00:00",
+  "title": "Design System: Ghana Commons",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "primary",
+        "displayName": "Ink",
+        "canonical": "oklch(14.5% 0.003 286)",
+        "tonalRamp": [
+          "oklch(15% 0.003 286)",
+          "oklch(27% 0.003 286)",
+          "oklch(39% 0.003 286)",
+          "oklch(51% 0.003 286)",
+          "oklch(63% 0.003 286)",
+          "oklch(75% 0.003 286)",
+          "oklch(87% 0.003 286)",
+          "oklch(95% 0.003 286)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "oklch(100% 0 0)",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "mute": {
+        "role": "neutral",
+        "displayName": "Mute",
+        "canonical": "oklch(52% 0.005 100)",
+        "tonalRamp": [
+          "oklch(15% 0.005 100)",
+          "oklch(27% 0.005 100)",
+          "oklch(39% 0.005 100)",
+          "oklch(51% 0.005 100)",
+          "oklch(63% 0.005 100)",
+          "oklch(75% 0.005 100)",
+          "oklch(87% 0.005 100)",
+          "oklch(95% 0.005 100)"
+        ]
+      },
+      "dim": {
+        "role": "neutral",
+        "displayName": "Dim",
+        "canonical": "oklch(55% 0.005 100)",
+        "tonalRamp": [
+          "oklch(15% 0.005 100)",
+          "oklch(27% 0.005 100)",
+          "oklch(39% 0.005 100)",
+          "oklch(51% 0.005 100)",
+          "oklch(63% 0.005 100)",
+          "oklch(75% 0.005 100)",
+          "oklch(87% 0.005 100)",
+          "oklch(95% 0.005 100)"
+        ]
+      },
+      "faint": {
+        "role": "neutral",
+        "displayName": "Faint",
+        "canonical": "oklch(86% 0.006 100)",
+        "tonalRamp": [
+          "oklch(15% 0.006 100)",
+          "oklch(27% 0.006 100)",
+          "oklch(39% 0.006 100)",
+          "oklch(51% 0.006 100)",
+          "oklch(63% 0.006 100)",
+          "oklch(75% 0.006 100)",
+          "oklch(87% 0.006 100)",
+          "oklch(95% 0.006 100)"
+        ]
+      },
+      "wash": {
+        "role": "neutral",
+        "displayName": "Wash",
+        "canonical": "oklch(96.5% 0.003 100)",
+        "tonalRamp": [
+          "oklch(15% 0.003 100)",
+          "oklch(27% 0.003 100)",
+          "oklch(39% 0.003 100)",
+          "oklch(51% 0.003 100)",
+          "oklch(63% 0.003 100)",
+          "oklch(75% 0.003 100)",
+          "oklch(87% 0.003 100)",
+          "oklch(95% 0.003 100)"
+        ]
+      },
+      "night": {
+        "role": "neutral",
+        "displayName": "Night",
+        "canonical": "oklch(15% 0.003 286)",
+        "tonalRamp": [
+          "oklch(15% 0.003 286)",
+          "oklch(27% 0.003 286)",
+          "oklch(39% 0.003 286)",
+          "oklch(51% 0.003 286)",
+          "oklch(63% 0.003 286)",
+          "oklch(75% 0.003 286)",
+          "oklch(87% 0.003 286)",
+          "oklch(95% 0.003 286)"
+        ]
+      },
+      "night-ink": {
+        "role": "neutral",
+        "displayName": "Night ink",
+        "canonical": "oklch(95.5% 0.006 95)",
+        "tonalRamp": [
+          "oklch(15% 0.006 95)",
+          "oklch(27% 0.006 95)",
+          "oklch(39% 0.006 95)",
+          "oklch(51% 0.006 95)",
+          "oklch(63% 0.006 95)",
+          "oklch(75% 0.006 95)",
+          "oklch(87% 0.006 95)",
+          "oklch(95% 0.006 95)"
+        ]
+      },
+      "regions": {
+        "role": "secondary",
+        "displayName": "Region green",
+        "canonical": "oklch(0.56 0.17 149)",
+        "tonalRamp": [
+          "oklch(15% 0.17 149)",
+          "oklch(27% 0.17 149)",
+          "oklch(39% 0.17 149)",
+          "oklch(51% 0.17 149)",
+          "oklch(63% 0.17 149)",
+          "oklch(75% 0.17 149)",
+          "oklch(87% 0.17 149)",
+          "oklch(95% 0.17 149)"
+        ]
+      },
+      "peoples": {
+        "role": "secondary",
+        "displayName": "Peoples red",
+        "canonical": "oklch(0.56 0.17 18)",
+        "tonalRamp": [
+          "oklch(15% 0.17 18)",
+          "oklch(27% 0.17 18)",
+          "oklch(39% 0.17 18)",
+          "oklch(51% 0.17 18)",
+          "oklch(63% 0.17 18)",
+          "oklch(75% 0.17 18)",
+          "oklch(87% 0.17 18)",
+          "oklch(95% 0.17 18)"
+        ]
+      },
+      "names": {
+        "role": "secondary",
+        "displayName": "Names violet",
+        "canonical": "oklch(0.56 0.17 280)",
+        "tonalRamp": [
+          "oklch(15% 0.17 280)",
+          "oklch(27% 0.17 280)",
+          "oklch(39% 0.17 280)",
+          "oklch(51% 0.17 280)",
+          "oklch(63% 0.17 280)",
+          "oklch(75% 0.17 280)",
+          "oklch(87% 0.17 280)",
+          "oklch(95% 0.17 280)"
+        ]
+      },
+      "rhythms": {
+        "role": "secondary",
+        "displayName": "Rhythm blue",
+        "canonical": "oklch(0.56 0.17 215)",
+        "tonalRamp": [
+          "oklch(15% 0.17 215)",
+          "oklch(27% 0.17 215)",
+          "oklch(39% 0.17 215)",
+          "oklch(51% 0.17 215)",
+          "oklch(63% 0.17 215)",
+          "oklch(75% 0.17 215)",
+          "oklch(87% 0.17 215)",
+          "oklch(95% 0.17 215)"
+        ]
+      },
+      "festivals": {
+        "role": "secondary",
+        "displayName": "Festival rose",
+        "canonical": "oklch(0.56 0.17 345)",
+        "tonalRamp": [
+          "oklch(15% 0.17 345)",
+          "oklch(27% 0.17 345)",
+          "oklch(39% 0.17 345)",
+          "oklch(51% 0.17 345)",
+          "oklch(63% 0.17 345)",
+          "oklch(75% 0.17 345)",
+          "oklch(87% 0.17 345)",
+          "oklch(95% 0.17 345)"
+        ]
+      },
+      "proverbs": {
+        "role": "secondary",
+        "displayName": "Proverb magenta",
+        "canonical": "oklch(0.56 0.17 313)",
+        "tonalRamp": [
+          "oklch(15% 0.17 313)",
+          "oklch(27% 0.17 313)",
+          "oklch(39% 0.17 313)",
+          "oklch(51% 0.17 313)",
+          "oklch(63% 0.17 313)",
+          "oklch(75% 0.17 313)",
+          "oklch(87% 0.17 313)",
+          "oklch(95% 0.17 313)"
+        ]
+      },
+      "objects": {
+        "role": "secondary",
+        "displayName": "Object ochre",
+        "canonical": "oklch(0.56 0.17 84)",
+        "tonalRamp": [
+          "oklch(15% 0.17 84)",
+          "oklch(27% 0.17 84)",
+          "oklch(39% 0.17 84)",
+          "oklch(51% 0.17 84)",
+          "oklch(63% 0.17 84)",
+          "oklch(75% 0.17 84)",
+          "oklch(87% 0.17 84)",
+          "oklch(95% 0.17 84)"
+        ]
+      },
+      "food": {
+        "role": "secondary",
+        "displayName": "Food leaf",
+        "canonical": "oklch(0.56 0.17 116)",
+        "tonalRamp": [
+          "oklch(15% 0.17 116)",
+          "oklch(27% 0.17 116)",
+          "oklch(39% 0.17 116)",
+          "oklch(51% 0.17 116)",
+          "oklch(63% 0.17 116)",
+          "oklch(75% 0.17 116)",
+          "oklch(87% 0.17 116)",
+          "oklch(95% 0.17 116)"
+        ]
+      },
+      "places": {
+        "role": "secondary",
+        "displayName": "Places indigo",
+        "canonical": "oklch(0.56 0.17 247)",
+        "tonalRamp": [
+          "oklch(15% 0.17 247)",
+          "oklch(27% 0.17 247)",
+          "oklch(39% 0.17 247)",
+          "oklch(51% 0.17 247)",
+          "oklch(63% 0.17 247)",
+          "oklch(75% 0.17 247)",
+          "oklch(87% 0.17 247)",
+          "oklch(95% 0.17 247)"
+        ]
+      },
+      "archives": {
+        "role": "secondary",
+        "displayName": "Archive teal",
+        "canonical": "oklch(0.56 0.17 182)",
+        "tonalRamp": [
+          "oklch(15% 0.17 182)",
+          "oklch(27% 0.17 182)",
+          "oklch(39% 0.17 182)",
+          "oklch(51% 0.17 182)",
+          "oklch(63% 0.17 182)",
+          "oklch(75% 0.17 182)",
+          "oklch(87% 0.17 182)",
+          "oklch(95% 0.17 182)"
+        ]
+      },
+      "reading": {
+        "role": "secondary",
+        "displayName": "Reading rust",
+        "canonical": "oklch(0.56 0.17 51)",
+        "tonalRamp": [
+          "oklch(15% 0.17 51)",
+          "oklch(27% 0.17 51)",
+          "oklch(39% 0.17 51)",
+          "oklch(51% 0.17 51)",
+          "oklch(63% 0.17 51)",
+          "oklch(75% 0.17 51)",
+          "oklch(87% 0.17 51)",
+          "oklch(95% 0.17 51)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Page titles and the sentence on the home page."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Row titles, picks and small headings."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "The paragraph beside a page title."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, held to 68ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Captions, facts and the second line of a row."
+      }
+    },
+    "shadows": [
+      {
+        "name": "object",
+        "value": "0 18px 20px rgba(0, 0, 0, 0.1)",
+        "purpose": "Under a cut-out museum object or a book cover in the light theme."
+      },
+      {
+        "name": "object-night",
+        "value": "0 18px 24px rgba(0, 0, 0, 0.55)",
+        "purpose": "The same shadow in the dark theme."
+      }
+    ],
+    "motion": [
+      {
+        "name": "out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Settling movements: the plate tilt, the calendar band, a place mark growing when it is chosen."
+      },
+      {
+        "name": "press",
+        "value": "0.12s ease-out",
+        "purpose": "Buttons shrinking under a press."
+      },
+      {
+        "name": "state",
+        "value": "0.15s ease-out",
+        "purpose": "Colour and underline changes on hover and selection."
+      },
+      {
+        "name": "reel",
+        "value": "34px a second, linear",
+        "purpose": "The collection names moving along the bottom of the home page. It stops on hover, focus, audio, the pause button and reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "560px"
+      },
+      {
+        "name": "narrow-nav",
+        "value": "760px"
+      },
+      {
+        "name": "single-column",
+        "value": "860px"
+      },
+      {
+        "name": "six-across",
+        "value": "1100px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Play button",
+      "kind": "button",
+      "refersTo": "button-play",
+      "description": "Starts and stops a rhythm. The only filled control on most screens.",
+      "html": "<button class=\"ds-play\" aria-label=\"Play Agbadza\"><svg viewBox=\"0 0 10 10\" aria-hidden=\"true\"><path d=\"M2 1v8l7-4z\"/></svg></button>",
+      "css": ".ds-play { width: 64px; height: 64px; border-radius: 50%; border: 0; background: var(--ink, #0b0b0c); color: var(--bg, #fff); display: grid; place-items: center; cursor: pointer; transition: transform 0.12s ease-out; } .ds-play svg { width: 28%; height: 28%; fill: currentColor; } .ds-play:active { transform: scale(0.93); } .ds-play:focus-visible { outline: 2px solid var(--ink, #0b0b0c); outline-offset: 4px; }"
+    },
+    {
+      "name": "Solid button",
+      "kind": "button",
+      "refersTo": "button-solid",
+      "description": "The main action on a page, such as a download.",
+      "html": "<button class=\"ds-btn\">Download everything</button>",
+      "css": ".ds-btn { height: 44px; padding: 0 20px; border: 0; border-radius: 999px; background: var(--ink, #0b0b0c); color: var(--bg, #fff); font: 400 15px Onest, system-ui, sans-serif; cursor: pointer; transition: transform 0.12s ease-out; } .ds-btn:active { transform: scale(0.97); } .ds-btn:focus-visible { outline: 2px solid var(--ink, #0b0b0c); outline-offset: 3px; }"
+    },
+    {
+      "name": "Ghost button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "A secondary action beside a figure, such as Download SVG.",
+      "html": "<button class=\"ds-btn-ghost\">Download SVG</button>",
+      "css": ".ds-btn-ghost { height: 44px; padding: 0 20px; border-radius: 999px; background: transparent; color: var(--ink, #0b0b0c); border: 1px solid var(--line, rgba(11,11,12,0.14)); font: 400 15px Onest, system-ui, sans-serif; cursor: pointer; transition: border-color 0.12s ease-out, transform 0.12s ease-out; } .ds-btn-ghost:hover { border-color: var(--ink, #0b0b0c); } .ds-btn-ghost:active { transform: scale(0.97); } .ds-btn-ghost:focus-visible { outline: 2px solid var(--ink, #0b0b0c); outline-offset: 3px; }"
+    },
+    {
+      "name": "Stepper",
+      "kind": "custom",
+      "refersTo": "button-round",
+      "description": "Moves through the items of a plate and says where you are.",
+      "html": "<div class=\"ds-stepper\"><button class=\"ds-round\" aria-label=\"Previous object\"><svg viewBox=\"0 0 12 12\" aria-hidden=\"true\"><path d=\"M7.5 2 3.5 6l4 4\"/></svg></button><span>3 of 14</span><button class=\"ds-round\" aria-label=\"Next object\"><svg viewBox=\"0 0 12 12\" aria-hidden=\"true\"><path d=\"M4.5 2l4 4-4 4\"/></svg></button></div>",
+      "css": ".ds-stepper { display: inline-flex; align-items: center; gap: 10px; font: 400 14px Onest, system-ui, sans-serif; color: var(--mute, #6b6b68); font-variant-numeric: tabular-nums; } .ds-round { width: 36px; height: 36px; border-radius: 50%; background: transparent; color: var(--ink, #0b0b0c); border: 1px solid var(--line, rgba(11,11,12,0.14)); display: inline-grid; place-items: center; cursor: pointer; transition: border-color 0.12s ease-out, transform 0.12s ease-out; } .ds-round svg { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 1.6; } .ds-round:hover { border-color: var(--ink, #0b0b0c); } .ds-round:active { transform: scale(0.93); } .ds-round:focus-visible { outline: 2px solid var(--ink, #0b0b0c); outline-offset: 3px; }"
+    },
+    {
+      "name": "Picks",
+      "kind": "chip",
+      "refersTo": "pick",
+      "description": "A line of names that chooses a rhythm or filters a list, with no boxes around them.",
+      "html": "<div class=\"ds-picks\"><button class=\"ds-pick\" aria-pressed=\"true\">Agbadza</button><button class=\"ds-pick\" aria-pressed=\"false\">Kpanlogo</button><button class=\"ds-pick\" aria-pressed=\"false\">Adowa</button></div>",
+      "css": ".ds-picks { display: flex; flex-wrap: wrap; gap: 2px 24px; } .ds-pick { background: none; border: 0; padding: 8px 0; font: 400 24px/1.2 Onest, system-ui, sans-serif; letter-spacing: -0.03em; color: var(--dim, #737370); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.22em; text-decoration-color: transparent; cursor: pointer; transition: color 0.15s ease-out, text-decoration-color 0.15s ease-out; } .ds-pick:hover { color: var(--ink, #0b0b0c); } .ds-pick[aria-pressed=\"true\"] { color: var(--ink, #0b0b0c); text-decoration-color: oklch(0.56 0.17 215); } .ds-pick:focus-visible { outline: 2px solid var(--ink, #0b0b0c); outline-offset: 3px; }"
+    },
+    {
+      "name": "Row",
+      "kind": "custom",
+      "refersTo": "row",
+      "description": "One record in a list: a hairline, a title and its details.",
+      "html": "<a class=\"ds-row\" href=\"#\"><span class=\"ds-row-title\">Homowo</span><span class=\"ds-row-meta\">Accra</span><span class=\"ds-row-meta\">August and September</span></a>",
+      "css": ".ds-row { display: grid; grid-template-columns: 5fr 3fr 4fr; gap: 24px; align-items: baseline; padding: 20px 0; border-top: 1px solid var(--line, rgba(11,11,12,0.14)); color: var(--ink, #0b0b0c); text-decoration: none; font: 400 16px/1.5 Onest, system-ui, sans-serif; } .ds-row-title { font-size: 26px; line-height: 1.14; letter-spacing: -0.03em; } .ds-row-meta { color: var(--mute, #6b6b68); } .ds-row:hover .ds-row-title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.16em; } .ds-row:focus-visible { outline: 2px solid var(--ink, #0b0b0c); outline-offset: 3px; }"
+    },
+    {
+      "name": "Score staff",
+      "kind": "custom",
+      "refersTo": "row",
+      "description": "One part of a rhythm as its waveform: thin round-ended bars about a centre line that fill with the collection hue as it plays.",
+      "html": "<div class=\"ds-staff\"><i class=\"ds-v2\"></i><i class=\"ds-v0\"></i><i class=\"ds-v1\"></i><i class=\"ds-v0\"></i><i class=\"ds-v1\"></i><i class=\"ds-v2\"></i><i class=\"ds-v0\"></i><i class=\"ds-v1\"></i><i class=\"ds-v0\"></i><i class=\"ds-v1\"></i><i class=\"ds-v0\"></i><i class=\"ds-v1\"></i></div>",
+      "css": ".ds-staff { height: 72px; width: 420px; max-width: 100%; display: grid; grid-template-columns: repeat(12, 1fr); border-bottom: 1px solid var(--line, rgba(11,11,12,0.14)); } .ds-staff i { position: relative; } .ds-staff i::before { content: \"\"; position: absolute; left: 0; bottom: 0; } .ds-v1::before { width: 3px; height: 34%; background: var(--ink, #0b0b0c); } .ds-v2::before { width: 7px; height: 74%; background: oklch(0.56 0.17 215); } .ds-v0::before { width: 1px; height: 5px; background: var(--dim, #737370); }"
+    },
+    {
+      "name": "Text field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "The year in the birth calendar and the search box.",
+      "html": "<input class=\"ds-field\" type=\"text\" value=\"1994\" aria-label=\"Year of birth\">",
+      "css": ".ds-field { height: 44px; width: 120px; padding: 0 14px; border: 1px solid var(--line, rgba(11,11,12,0.14)); border-radius: 8px; background: var(--bg, #fff); color: var(--ink, #0b0b0c); font: 400 16px Onest, system-ui, sans-serif; } .ds-field:focus-visible { border-color: var(--ink, #0b0b0c); outline: 2px solid var(--ink, #0b0b0c); outline-offset: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Field Guide",
+    "overview": "**Creative North Star: \"The Field Guide\"**\n\nGhana Commons works the way a good field guide does: each thing is shown as itself and named beside the picture. Sound is a waveform that fills with colour as it plays. A place is a small drawing of what stands there, a fort, a mosque, a shrine or a stool for a palace, set on the map where it is. A count is a bar chart with the number written on every bar, a dish is a photograph of the dish, and a book is its cover. Nothing on the page asks the reader to learn a code first.\n\nThe page is quiet so that the records are loud. There are no cards, panels or tinted boxes, and sections are separated by hairlines and by space. Colour is rationed to one hue per collection, used for the mark that matters in a diagram and for the selected state of a control. Museum objects are cut out of their backgrounds and sit straight on the page with a soft shadow, as a thing laid on a table would.",
+    "keyCharacteristics": [
+      "One typeface, Onest, at weight 400 for everything except the wordmark.",
+      "Strokes on a line are the drawing vocabulary for every diagram.",
+      "Hairlines and space divide the page, and nothing sits in a box.",
+      "One hue per collection, and ink for the Symbols collection.",
+      "Interactive diagrams start in a useful state, so a visitor sees what pressing will do before pressing."
+    ],
+    "rules": [
+      {
+        "name": "The One Hue Rule",
+        "body": "A screen region carries the hue of the collection it belongs to and no other. Set it with `data-c` on the section and read it as the accent.",
+        "section": "colors"
+      },
+      {
+        "name": "The Accent Is a Mark Rule",
+        "body": "The hue colours a mark or a state. It never fills a background behind text, and body text is never coloured.",
+        "section": "colors"
+      },
+      {
+        "name": "The Sentence Case Rule",
+        "body": "Every heading, button and label is in sentence case, including values that the data stores in title case.",
+        "section": "typography"
+      },
+      {
+        "name": "The No Eyebrow Rule",
+        "body": "Nothing small sits above a heading. If a heading needs a label over it, the heading is wrong.",
+        "section": "typography"
+      },
+      {
+        "name": "The Laid on the Table Rule",
+        "body": "A shadow means a real object. Interface elements never cast one.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do show the thing itself: a waveform for sound, a drawing of the building for a place, a photograph for a dish or an object, and words for everything else.",
+      "Do separate things with a hairline or with space.",
+      "Do open every interactive diagram with a selection made and a stepper or caption that shows it can change.",
+      "Do give every image an `alt`, every diagram a text equivalent, and every piece of Ghanaian-language text a `lang` attribute.",
+      "Do keep hover effects inside `@media (hover: hover)` and stop all movement under `prefers-reduced-motion`.",
+      "Do credit the maker and name the licence beside every photograph."
+    ],
+    "donts": [
+      "Don't stand abstract marks in for things. Dots, tally strokes, stacked dashes and plain square pins were all rejected because none could be read without an explanation.",
+      "Don't put content in cards, tinted panels or pills, and don't put a count beside a collection name.",
+      "Don't set anything in a serif, on cream paper, or in uppercase with wide tracking.",
+      "Don't use kente, flag colours or adinkra as borders or wallpaper. A symbol appears as a record with its name and meaning.",
+      "Don't put photographs with their own backgrounds in the home page plates. Plates are drawn, and museum pieces appear only as cut-outs.",
+      "Don't lead with the JSON or the repository. They belong in the footer and on the open data page."
+    ]
+  }
+}

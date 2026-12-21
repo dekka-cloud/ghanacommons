@@ -1,0 +1,306 @@
+[
+  {
+    "id": "reg-upper-west",
+    "catalogCode": "GH-REG-001",
+    "name": "Upper West",
+    "capital": "Wa",
+    "zone": "Northern",
+    "coordinates": "10.0601° N, 2.5099° W",
+    "summary": "Home to the Wala, Dagaaba, and Sissala peoples. The region is known for Sudano-Sahelian earthen buildings such as the Wa Naa's Palace, gyil xylophone music, and the Kobine harvest festival.",
+    "majorLanguages": ["Dagaare", "Waale", "Sissali"],
+    "svgPath": "M 48 42 L 176 42 L 182 142 L 42 150 Z",
+    "labelPos": { "x": 112, "y": 98 },
+    "sources": [
+      {
+        "title": "Ghana Statistical Service Administrative Regions",
+        "institution": "Ghana Statistical Service",
+        "url": "https://statsghana.gov.gh/"
+      }
+    ]
+  },
+  {
+    "id": "reg-upper-east",
+    "catalogCode": "GH-REG-002",
+    "name": "Upper East",
+    "capital": "Bolgatanga",
+    "zone": "Northern",
+    "coordinates": "10.7856° N, 0.8514° W",
+    "summary": "Known for elephant-grass baskets woven around Bolgatanga, painted compound walls in Sirigu, the granite sanctuaries of the Tongo Hills, the Pikworo site near Paga, and the Feok and Golib festivals.",
+    "majorLanguages": ["Gurene (Frafra)", "Kusaal", "Kasem", "Buli"],
+    "svgPath": "M 176 42 L 328 28 L 348 88 L 180 100 Z",
+    "labelPos": { "x": 260, "y": 67 },
+    "sources": [
+      {
+        "title": "Ghana Statistical Service Administrative Regions",
+        "institution": "Ghana Statistical Service",
+        "url": "https://statsghana.gov.gh/"
+      }
+    ]
+  },
+  {
+    "id": "reg-north-east",
+    "catalogCode": "GH-REG-003",
+    "name": "North East",
+    "capital": "Nalerigu",
+    "zone": "Northern",
+    "coordinates": "10.5284° N, 0.3694° W",
+    "summary": "Seat of the historic Mamprugu Kingdom along the Gambaga Escarpment, including the 16th-century Nalerigu Defence Wall and Mole-Dagbani court traditions.",
+    "majorLanguages": ["Mampruli", "Bimoba", "Konkomba"],
+    "svgPath": "M 180 100 L 348 88 L 360 148 L 182 142 Z",
+    "labelPos": { "x": 270, "y": 122 },
+    "sources": [
+      {
+        "title": "Ghana Statistical Service Administrative Regions",
+        "institution": "Ghana Statistical Service",
+        "url": "https://statsghana.gov.gh/"
+      }
+    ]
+  },
+  {
+    "id": "reg-savannah",
+    "catalogCode": "GH-REG-004",
+    "name": "Savannah",
+    "capital": "Damongo",
+    "zone": "Northern",
+    "coordinates": "9.0844° N, 1.8186° W",
+    "summary": "Ghana's largest region by land area and the seat of the Gonja Kingdom. It contains the Larabanga Mosque, Mole National Park, and the 18th-century trading town of Salaga.",
+    "majorLanguages": ["Gonja", "Vagla", "Safalba", "Mo"],
+    "svgPath": "M 42 150 L 182 142 L 222 152 L 246 276 L 146 296 L 60 286 Z",
+    "labelPos": { "x": 146, "y": 225 },
+    "sources": [
+      {
+        "title": "Ghana Statistical Service Administrative Regions",
+        "institution": "Ghana Statistical Service",
+        "url": "https://statsghana.gov.gh/"
+      }
+    ]
+  },
+  {
+    "id": "reg-northern",
+    "catalogCode": "GH-REG-005",
+    "name": "Northern",
+    "capital": "Tamale",
+    "zone": "Northern",
+    "coordinates": "9.4034° N, 0.8424° W",
+    "summary": "Center of the Dagbon Kingdom, where weavers sew hand-loomed fugu smocks and lunsi drummers keep royal history in Dagbani. Communities across Tamale and Yendi hold the Damba and Bugum Chugu festivals and dance Bamaya and Takai.",
+    "majorLanguages": ["Dagbani", "Likpakpaaln (Konkomba)", "Anufo"],
+    "svgPath": "M 222 152 L 360 148 L 372 266 L 246 276 Z",
+    "labelPos": { "x": 300, "y": 212 },
+    "sources": [
+      {
+        "title": "Ghana Statistical Service Administrative Regions",
+        "institution": "Ghana Statistical Service",
+        "url": "https://statsghana.gov.gh/"
+      }
+    ]
+  },
+  {
+    "id": "reg-bono",
+    "catalogCode": "GH-REG-006",
+    "name": "Bono",
+    "capital": "Sunyani",
+    "zone": "Middle",
+    "coordinates": "7.3349° N, 2.3123° W",
+    "summary": "Home to early Akan polities and gold-dust trading networks that linked forest towns to northern caravan routes.",
+    "majorLanguages": ["Bono Twi", "Nafaanra"],
+    "svgPath": "M 54 286 L 146 296 L 142 384 L 44 374 Z",
+    "labelPos": { "x": 96, "y": 338 },
+    "sources": [
+      {
+        "title": "Ghana Statistical Service Administrative Regions",
+        "institution": "Ghana Statistical Service",
+        "url": "https://statsghana.gov.gh/"
+      }
+    ]
+  },
+  {
+    "id": "reg-bono-east",
+    "catalogCode": "GH-REG-007",
+    "name": "Bono East",
+    "capital": "Techiman",
+    "zone": "Middle",
+    "coordinates": "7.5909° N, 1.9344° W",
+    "summary": "Home to Techiman, one of West Africa's oldest agricultural markets, along with Kintampo archaeological sites, the Boabeng-Fiema monkey sanctuary, and Apoɔ festivals where residents speak public critiques to chiefs.",
+    "majorLanguages": ["Bono Twi", "Mo", "Nchumuru"],
+    "svgPath": "M 146 296 L 246 276 L 280 274 L 266 376 L 142 384 Z",
+    "labelPos": { "x": 208, "y": 332 },
+    "sources": [
+      {
+        "title": "Ghana Statistical Service Administrative Regions",
+        "institution": "Ghana Statistical Service",
+        "url": "https://statsghana.gov.gh/"
+      }
+    ]
+  },
+  {
+    "id": "reg-oti",
+    "catalogCode": "GH-REG-008",
+    "name": "Oti",
+    "capital": "Dambai",
+    "zone": "Eastern & Volta",
+    "coordinates": "8.0684° N, 0.1793° E",
+    "summary": "Bordered by Lake Volta on the west and Togo on the east, Oti brings together Guan, Krachi, Nchumuru, Buem, Adele, and Bassari communities.",
+    "majorLanguages": ["Krachi", "Lelemi (Buem)", "Ewe", "Likpakpaaln"],
+    "svgPath": "M 280 274 L 372 266 L 382 388 L 298 386 Z",
+    "labelPos": { "x": 338, "y": 332 },
+    "sources": [
+      {
+        "title": "Ghana Statistical Service Administrative Regions",
+        "institution": "Ghana Statistical Service",
+        "url": "https://statsghana.gov.gh/"
+      }
+    ]
+  },
+  {
+    "id": "reg-ahafo",
+    "catalogCode": "GH-REG-009",
+    "name": "Ahafo",
+    "capital": "Goaso",
+    "zone": "Middle",
+    "coordinates": "6.8037° N, 2.5173° W",
+    "summary": "A forest-belt region centered on Goaso, with cocoa farming communities, Akan stools, and forest-plant cuisine.",
+    "majorLanguages": ["Asante Twi", "Bono Twi"],
+    "svgPath": "M 44 374 L 142 384 L 136 436 L 56 436 Z",
+    "labelPos": { "x": 94, "y": 408 },
+    "sources": [
+      {
+        "title": "Ghana Statistical Service Administrative Regions",
+        "institution": "Ghana Statistical Service",
+        "url": "https://statsghana.gov.gh/"
+      }
+    ]
+  },
+  {
+    "id": "reg-ashanti",
+    "catalogCode": "GH-REG-010",
+    "name": "Ashanti",
+    "capital": "Kumasi",
+    "zone": "Middle",
+    "coordinates": "6.6885° N, 1.6244° W",
+    "summary": "Seat of the Asantehene at Manhyia Palace in Kumasi. The region includes the Bonwire Kente looms, Ntonso Adinkra stamping workshops, ten UNESCO-listed Asante traditional shrine houses, Fontomfrom and Adowa ensembles, and the 42-day Akwasidae cycle.",
+    "majorLanguages": ["Asante Twi"],
+    "svgPath": "M 142 384 L 266 376 L 254 476 L 136 472 L 136 436 Z",
+    "labelPos": { "x": 198, "y": 428 },
+    "sources": [
+      {
+        "title": "Asante Traditional Buildings",
+        "institution": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/35/"
+      }
+    ]
+  },
+  {
+    "id": "reg-eastern",
+    "catalogCode": "GH-REG-011",
+    "name": "Eastern",
+    "capital": "Koforidua",
+    "zone": "Eastern & Volta",
+    "coordinates": "6.0941° N, 0.2591° W",
+    "summary": "Encompasses Akuapem, Akyem, Kwahu, and Krobo communities, including Krobo powder-glass bead workshops in Odumase and Somanya, the Odwira and Ngmayem festivals, Aburi Botanical Gardens, and the Akosombo Gorge.",
+    "majorLanguages": ["Akuapem Twi", "Krobo (Dangme)", "Akyem Twi", "Guan (Larteh/Kyerepong)"],
+    "svgPath": "M 266 376 L 298 386 L 336 462 L 324 504 L 254 494 L 254 476 Z",
+    "labelPos": { "x": 292, "y": 445 },
+    "sources": [
+      {
+        "title": "Ghana Statistical Service Administrative Regions",
+        "institution": "Ghana Statistical Service",
+        "url": "https://statsghana.gov.gh/"
+      }
+    ]
+  },
+  {
+    "id": "reg-volta",
+    "catalogCode": "GH-REG-012",
+    "name": "Volta",
+    "capital": "Ho",
+    "zone": "Eastern & Volta",
+    "coordinates": "6.6008° N, 0.4713° E",
+    "summary": "Homeland of the Ewe people from the Akwapim-Togo mountains down to the Keta Lagoon. Weavers in Kpetoe and Agotime produce Ewe Kete cloth, while communities perform Agbadza and Borborbor and hold the Hogbetsotso festival each November.",
+    "majorLanguages": ["Ewe", "Avatime", "Logba", "Nyagbo"],
+    "svgPath": "M 298 386 L 382 388 L 414 522 L 352 532 L 324 504 L 336 462 Z",
+    "labelPos": { "x": 366, "y": 462 },
+    "sources": [
+      {
+        "title": "Ghana Statistical Service Administrative Regions",
+        "institution": "Ghana Statistical Service",
+        "url": "https://statsghana.gov.gh/"
+      }
+    ]
+  },
+  {
+    "id": "reg-western-north",
+    "catalogCode": "GH-REG-013",
+    "name": "Western North",
+    "capital": "Sefwi Wiawso",
+    "zone": "Middle",
+    "coordinates": "6.2059° N, 2.4894° W",
+    "summary": "Forest homeland of the Sefwi and Bia-basin communities around Sefwi Wiawso, where towns gather for the annual Alluolue yam festival.",
+    "majorLanguages": ["Sefwi (Sehwi)", "Twi"],
+    "svgPath": "M 56 436 L 136 436 L 136 502 L 60 510 Z",
+    "labelPos": { "x": 96, "y": 472 },
+    "sources": [
+      {
+        "title": "Ghana Statistical Service Administrative Regions",
+        "institution": "Ghana Statistical Service",
+        "url": "https://statsghana.gov.gh/"
+      }
+    ]
+  },
+  {
+    "id": "reg-western",
+    "catalogCode": "GH-REG-014",
+    "name": "Western",
+    "capital": "Sekondi-Takoradi",
+    "zone": "Coastal",
+    "coordinates": "4.9016° N, 1.7831° W",
+    "summary": "Reaches south to Cape Three Points across Nzema and Ahanta coastal towns, home to the Nzulezo stilt village on Lake Tadane, the rolling Kundum harvest festival, and coastal stone forts.",
+    "majorLanguages": ["Nzema", "Ahanta", "Wassa", "Fante"],
+    "svgPath": "M 60 510 L 136 502 L 154 574 L 116 610 L 66 588 Z",
+    "labelPos": { "x": 106, "y": 556 },
+    "sources": [
+      {
+        "title": "Forts and Castles, Volta, Greater Accra, Central and Western Regions",
+        "institution": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/34/"
+      }
+    ]
+  },
+  {
+    "id": "reg-central",
+    "catalogCode": "GH-REG-015",
+    "name": "Central",
+    "capital": "Cape Coast",
+    "zone": "Coastal",
+    "coordinates": "5.1053° N, 1.2466° W",
+    "summary": "Coastal heart of Fante and Effutu towns, including Elmina and Cape Coast Castles, Asafo company posuban shrines and appliquéd flags, and the Aboakyir, Bakatue, and Fetu Afahye festivals.",
+    "majorLanguages": ["Fante", "Effutu (Guan)", "Awutu"],
+    "svgPath": "M 136 472 L 254 476 L 264 538 L 154 574 L 136 502 Z",
+    "labelPos": { "x": 198, "y": 520 },
+    "sources": [
+      {
+        "title": "Forts and Castles, Volta, Greater Accra, Central and Western Regions",
+        "institution": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/34/"
+      }
+    ]
+  },
+  {
+    "id": "reg-greater-accra",
+    "catalogCode": "GH-REG-016",
+    "name": "Greater Accra",
+    "capital": "Accra",
+    "zone": "Coastal",
+    "coordinates": "5.6037° N, 0.1870° W",
+    "summary": "Coastal homeland of the Ga and Ada-Dangme peoples and the national capital. It spans Jamestown and Usshertown, the Homowo and Asafotufiam festivals, Kpanlogo percussion, Ga Samai symbols, and contemporary arts institutions.",
+    "majorLanguages": ["Ga", "Dangme", "Twi", "English"],
+    "svgPath": "M 254 494 L 324 504 L 352 532 L 264 538 Z",
+    "labelPos": { "x": 302, "y": 520 },
+    "sources": [
+      {
+        "title": "Building Early Accra",
+        "institution": "Accra Archive",
+        "url": "https://www.accraarchive.com/"
+      }
+    ]
+  }
+]

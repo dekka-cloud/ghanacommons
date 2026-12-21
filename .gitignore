@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Environment variables (never commit API keys)
+.env
+.env.local
+.env.*.local
+
+# Local agent skills, raw crawl dumps & review captures
+.agents/
+.ui-review/
+data/crawled/
+skills-lock.json
+
+.DS_Store
+*.log
+
+# Design sketches, discarded prototype and review captures
+.impeccable/mocks/
+.impeccable/discarded-prototype/
+.impeccable/review/
+
+# Build caches
+tsconfig.tsbuildinfo
