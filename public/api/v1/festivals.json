@@ -4,8 +4,8 @@
   "license": "CC BY-SA 4.0 / CC0 (see individual record sources)",
   "version": "v1",
   "collection": "festivals",
-  "count": 302,
-  "generatedAt": "2026-12-21T11:04:55.050Z",
+  "count": 303,
+  "generatedAt": "2026-12-21T11:31:33.732Z",
   "data": [
     {
       "id": "fest-homowo",
@@ -13086,6 +13086,40 @@
           "url": "https://www.mint.gov.gh/public-holidays-and-commemorative-days-in-ghana",
           "license": "No licence stated",
           "year": "2025"
+        }
+      ]
+    },
+    {
+      "id": "fest-black-star-film-festival",
+      "catalogCode": "GH-FEST-303",
+      "name": "Black Star International Film Festival",
+      "meaning": "An English name; the festival is known by its initials, BSIFF",
+      "months": [
+        8
+      ],
+      "timingNote": "About a week, usually in August",
+      "town": "Accra and Kumasi",
+      "regionIds": [
+        "reg-greater-accra",
+        "reg-ashanti"
+      ],
+      "peopleIds": [],
+      "summary": "A yearly film festival founded by Juliet Asante in 2015. The first edition ran from 25 to 28 August 2016 at the Silverbird Cinemas in Kumasi, with panels on YouTube and web production and on Kumawood and Nollywood. The 2017 and 2018 editions moved to Accra, with screenings at cinemas and at Mantse Agbona in James Town, and in 2020 the festival was held online. It has an education programme, BSIFF-Edu, for new filmmakers.",
+      "keyRites": [
+        "Daily film screenings",
+        "Workshops and panel sessions",
+        "An African film market",
+        "A music concert and an awards night"
+      ],
+      "relatedIds": [
+        "fest-chale-wote"
+      ],
+      "sources": [
+        {
+          "title": "Black Star International Film Festival",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Black_Star_International_Film_Festival",
+          "license": "CC BY-SA 4.0"
         }
       ]
     }

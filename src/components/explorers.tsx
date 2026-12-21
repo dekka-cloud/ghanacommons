@@ -448,7 +448,7 @@ export interface PlaceView {
 }
 
 /** Places on the map or in photographs. A search box and the key narrow both, and a long list opens with its first twenty. */
-export function PlacesAtlas({ places, pins, regions }: { places: PlaceView[]; pins: MapPin[]; regions: MapRegion[] }) {
+export function PlacesAtlas({ places, pins, regions, c = "places" }: { places: PlaceView[]; pins: MapPin[]; regions: MapRegion[]; c?: string }) {
   const [on, setOn] = useState<string | null>(null);
   const [kind, setKind] = useState<PlaceKind | null>(null);
   const [query, setQuery] = useState("");
@@ -470,7 +470,7 @@ export function PlacesAtlas({ places, pins, regions }: { places: PlaceView[]; pi
   const tilesShown = rowsShown.reduce((n, row) => n + row.tiles.length, 0);
   const historic = places.some((p) => p.photos.some((x) => x.era === "historic"));
   return (
-    <div data-c="places">
+    <div data-c={c}>
       <div className="finder">
         <div className="switch" role="group" aria-label="How to look at the places">
           <button type="button" aria-pressed={view === "map"} onClick={() => setView("map")}>

@@ -1,6 +1,9 @@
 import {
   allEntries,
   artifacts,
+  customs,
+  sport,
+  transport,
   directory,
   festivals,
   food,
@@ -32,7 +35,11 @@ export type CollectionKey =
   | "places"
   | "recordings"
   | "archives"
-  | "reading";
+  | "reading"
+  | "customs"
+  | "markets"
+  | "transport"
+  | "sport";
 
 export interface Collection {
   key: CollectionKey;
@@ -50,6 +57,10 @@ export interface Collection {
 export const symbols = artifacts.filter((a) => a.medium === "Symbol");
 export const madeObjects = artifacts.filter((a) => a.medium !== "Symbol");
 const SYMBOL_IDS = new Set(symbols.map((s) => s.id));
+/** Markets are stored with the other places and shown as a collection of their own. */
+export const markets = places.filter((p) => p.category === "Market");
+export const historicPlaces = places.filter((p) => p.category !== "Market");
+const MARKET_IDS = new Set(markets.map((m) => m.id));
 
 const every: Collection[] = [
   { key: "regions", title: "Regions", count: regions.length, hue: 149, api: "regions", blurb: "Sixteen regions, each linked to its capital, languages, peoples, festivals and food." },
@@ -62,7 +73,11 @@ const every: Collection[] = [
   { key: "objects", title: "Objects", count: madeObjects.length, hue: 84, api: "artifacts", blurb: "Goldweights, cloth, stools and regalia photographed by the museums that hold them, with what each kind of object is for." },
   { key: "symbols", title: "Symbols", count: symbols.length, hue: 0, api: "symbols", blurb: "Adinkra and the symbols of the Ewe, Ga and Dagomba, each with its meaning and a drawing where an open one exists." },
   { key: "food", title: "Food", count: food.length, hue: 116, api: "food", blurb: "Dishes and ingredients, with the regions and festivals they belong to." },
-  { key: "places", title: "Places", count: places.length, hue: 247, api: "places", blurb: "Forts, palaces, mosques and shrines, from Larabanga in the north to the castles on the coast." },
+  { key: "customs", title: "Customs", count: customs.length, hue: 264, api: "customs", blurb: "Outdoorings, puberty rites, marriages, funerals and the games and celebrations in between, recorded people by people." },
+  { key: "places", title: "Places", count: historicPlaces.length, hue: 247, api: "places", blurb: "Forts, palaces, mosques and shrines, from Larabanga in the north to the castles on the coast." },
+  { key: "markets", title: "Markets", count: markets.length, hue: 66, api: "markets", blurb: "Markets and the days they meet, from Kejetia and Makola to the six-day round of Dagbon and the three-day round of the Upper East." },
+  { key: "transport", title: "Transport", count: transport.length, hue: 165, api: "transport", blurb: "Trotros, lorry stations and the slogans painted on them, with the routes of Accra mapped from open survey data." },
+  { key: "sport", title: "Sport", count: sport.length, hue: 132, api: "sport", blurb: "The matches, fights and athletes Ghana remembers, from the Africa Cup wins of the 1960s to the boxers of Bukom." },
   { key: "recordings", title: "Recordings", count: recordings.length, hue: 198, api: "recordings", blurb: "Songs, drumming, speeches and newsreels from the Gold Coast and Ghana. Each is linked to the archive that holds it, and plays here where its licence allows." },
   { key: "archives", title: "Archives", count: directory.length, hue: 182, api: "directory", blurb: "Outside archives, museums and datasets worth knowing, each one checked and linked." },
   { key: "reading", title: "Reading", count: writings.length, hue: 51, api: "writings", blurb: "Books, journals and essays on Ghanaian history and culture. The ones out of copyright open here to read page by page, and the others link to a copy you can read or borrow." },
@@ -90,6 +105,9 @@ export const KIND_TO_COLLECTION: Record<EntryKind, CollectionKey> = {
   place: "places",
   story: "stories",
   recording: "recordings",
+  custom: "customs",
+  sport: "sport",
+  transport: "transport",
 };
 
 const PREFIX: Array<[string, CollectionKey, boolean]> = [
@@ -106,11 +124,14 @@ const PREFIX: Array<[string, CollectionKey, boolean]> = [
   ["wri-", "reading", true],
   ["sto-", "stories", true],
   ["rec-", "recordings", true],
+  ["cus-", "customs", true],
+  ["spt-", "sport", true],
+  ["trn-", "transport", true],
 ];
 
 /** The collection a record is shown in. */
 export function collectionFor(e: { id: string; kind: EntryKind }): CollectionKey {
-  return SYMBOL_IDS.has(e.id) ? "symbols" : KIND_TO_COLLECTION[e.kind];
+  return SYMBOL_IDS.has(e.id) ? "symbols" : MARKET_IDS.has(e.id) ? "markets" : KIND_TO_COLLECTION[e.kind];
 }
 
 export function slugOf(id: string): string {
@@ -120,6 +141,7 @@ export function slugOf(id: string): string {
 
 export function collectionOf(id: string): CollectionKey | undefined {
   if (SYMBOL_IDS.has(id)) return "symbols";
+  if (MARKET_IDS.has(id)) return "markets";
   return PREFIX.find(([p]) => id.startsWith(p))?.[1];
 }
 
@@ -128,6 +150,7 @@ export function hrefFor(id: string): string {
   const hit = PREFIX.find(([p]) => id.startsWith(p));
   if (!hit) return "/";
   if (SYMBOL_IDS.has(id)) return `/symbols/${slugOf(id)}`;
+  if (MARKET_IDS.has(id)) return `/markets/${slugOf(id)}`;
   return hit[2] ? `/${hit[1]}/${slugOf(id)}` : `/${hit[1]}#${id}`;
 }
 

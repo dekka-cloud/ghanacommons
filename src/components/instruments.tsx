@@ -44,7 +44,10 @@ export type PlaceKind =
   | "wall"
   | "village"
   | "grove"
-  | "site";
+  | "site"
+  | "market"
+  | "craft"
+  | "night";
 
 /** Each kind of place drawn after the buildings themselves, on a 24 by 24 grid and standing on the line y = 21. `d` is the body, and `hi` is the one detail picked out in colour. */
 export const PLACE_KINDS: Record<
@@ -105,6 +108,27 @@ export const PLACE_KINDS: Record<
     label: "Groves, ponds and hills",
     one: "Sacred place",
     d: "M12 2a5 5 0 0 1 4.8 3.600A4.2 4.2 0 0 1 18 13.500H6a4.2 4.2 0 0 1 1.2-7.900A5 5 0 0 1 12 2zM10.7 14.500h2.600L14.5 21h-5z",
+  },
+  // A trader's stall: a wide umbrella over a table, with a basin of goods on each side.
+  market: {
+    label: "Markets",
+    one: "Market",
+    d: "M2.5 9.500a9.500 5 0 0 1 19 0zM11.300 9.500h1.400v6.500h-1.400zM3.500 16h17v1.600h-17zM4.700 17.600h1.400V21H4.700zM17.900 17.600h1.400V21h-1.400z",
+    hi: "M5 13h4.600l-.7 3H5.700zM14.400 13H19l-.7 3h-3.200z",
+  },
+  // The same stall with strings of beads and cloth hung from the umbrella.
+  craft: {
+    label: "Bead and cloth markets",
+    one: "Bead and cloth market",
+    d: "M2.5 9.500a9.500 5 0 0 1 19 0zM11.300 9.500h1.400v6.500h-1.400zM3.500 16h17v1.600h-17zM4.700 17.600h1.400V21H4.700zM17.900 17.600h1.400V21h-1.400z",
+    hi: "M5.200 10h1.200v1.600H5.200zM5.200 12.200h1.200v1.600H5.200zM17.600 10h1.200v1.600h-1.200zM17.600 12.200h1.200v1.600h-1.200zM8 13.400h3v2.600H8zM13 13.400h3v2.600h-3z",
+  },
+  // A stall after dark, with its lamp hanging from the umbrella's edge.
+  night: {
+    label: "Night markets",
+    one: "Night market",
+    d: "M2.5 9.500a9.500 5 0 0 1 19 0zM11.300 9.500h1.400v6.500h-1.400zM3.500 16h17v1.600h-17zM4.700 17.600h1.400V21H4.700zM17.900 17.600h1.400V21h-1.400z",
+    hi: "M18.300 9.500h.6v1.300h-.6zM18.600 10.800a1.600 1.600 0 1 1 0 3.200 1.600 1.600 0 0 1 0-3.200z",
   },
   // A memorial stone on its steps.
   site: {

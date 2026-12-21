@@ -20,6 +20,10 @@ const files = [
   "writings.json",
   "stories.json",
   "recordings.json",
+  "customs.json",
+  "market-days.json",
+  "sport.json",
+  "transport.json",
 ].filter((file) => JSON.parse(fs.readFileSync(path.join(DATA_DIR, file), "utf8")).length > 0);
 
 const bundle: Record<string, unknown> = {};
@@ -27,11 +31,13 @@ const endpoints: Array<{ collection: string; count: number; endpoint: string }> 
 
 const everyArtifact = JSON.parse(fs.readFileSync(path.join(DATA_DIR, "artifacts.json"), "utf8")) as Array<{ medium: string }>;
 
-for (const file of [...files, "symbols.json"]) {
+for (const file of [...files, "symbols.json", "markets.json"]) {
   const key = file.replace(".json", "");
   // Symbols are kept in artifacts.json and published as a file of their own.
   const data =
-    key === "symbols"
+    key === "markets"
+      ? JSON.parse(fs.readFileSync(path.join(DATA_DIR, "places.json"), "utf8")).filter((p: { category: string }) => p.category === "Market")
+      : key === "symbols"
       ? everyArtifact.filter((a) => a.medium === "Symbol")
       : key === "artifacts"
         ? everyArtifact.filter((a) => a.medium !== "Symbol")
@@ -124,6 +130,10 @@ const PAGES: Array<[string, string, string, string]> = [
   ["reading", "Reading", "writings", "Books and papers on Ghanaian history and culture, some readable on the site."],
   ["stories", "Stories", "stories", "Ananse tales, origin stories and legends, with the full text where the printed source is out of copyright."],
   ["recordings", "Recordings", "recordings", "Sound and film from the Gold Coast and Ghana, each with its holder, its licence and where to play it."],
+  ["customs", "Customs", "customs", "Birth, naming, puberty, marriage, chieftaincy, funeral and belief customs, people by people, with the words each people uses."],
+  ["markets", "Markets", "markets", "Markets with their history and coordinates. The days each market meets are at /api/v1/market-days.json."],
+  ["transport", "Transport", "transport", "Trotros, lorry stations, unions and the slogans painted on vehicles."],
+  ["sport", "Sport", "sport", "Matches, titles, teams and athletes in football, boxing and athletics."],
 ];
 const countOf = (api: string) => endpoints.find((e) => e.collection === api)?.count ?? (bundle[api] as unknown[] | undefined)?.length ?? 0;
 const llms = `# Ghana Commons
@@ -149,7 +159,7 @@ ${PAGES.filter(([, , api]) => countOf(api) > 0).map(([key, title, api, about]) =
 
 ## How records link
 
-Each record has an \`id\` whose prefix names its collection (\`reg-\`, \`ppl-\`, \`nam-\`, \`rhy-\`, \`fest-\`, \`prv-\`, \`art-\`, \`food-\`, \`plc-\`, \`dir-\`, \`wri-\`). \`regionIds\` and \`peopleIds\` place a record, and \`relatedIds\` points at records in any collection.
+Each record has an \`id\` whose prefix names its collection (\`reg-\`, \`ppl-\`, \`nam-\`, \`rhy-\`, \`fest-\`, \`prv-\`, \`art-\`, \`food-\`, \`plc-\`, \`dir-\`, \`wri-\`, \`sto-\`, \`rec-\`, \`cus-\`, \`spt-\`, \`trn-\`). \`regionIds\` and \`peopleIds\` place a record, and \`relatedIds\` points at records in any collection.
 
 ## Source
 

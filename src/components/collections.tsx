@@ -1,10 +1,13 @@
 import { Cap } from "./Cap";
 import Link from "next/link";
-import { directory, festivals, food, naming, peoples, places, proverbs, recordings, stories, writings } from "@/lib/data";
+import { customs, directory, festivals, food, marketDays, naming, peoples, proverbs, recordings, sport, stageWord, stories, transport, writings } from "@/lib/data";
+import { CUSTOM_STAGES } from "@/lib/schema";
 import { branchFor, countedOrder, dateWords, decadeOf, mediumWord, minutes, playsHere, recordingsByDate, sharedOpening, shelvedStories, storyKind, tellers } from "@/lib/tales";
 import { objectPictures, photosOf } from "@/lib/media";
-import { hrefFor, langCode, madeObjects, MONTHS, peopleName, plainCase, regionName, symbols, type CollectionKey } from "@/lib/site";
-import { bellName, BRANCHES, branchOf, dayNames, glossOf, isoDate, gridRhythm, mapRegions, monthFestivals, orderedRhythms, placeKind, placePins, sentenceList, shortTown, spines } from "@/lib/view";
+import { historicPlaces, hrefFor, langCode, madeObjects, markets, MONTHS, peopleName, plainCase, regionName, symbols, type CollectionKey } from "@/lib/site";
+import { bellName, BRANCHES, branchOf, dayNames, glossOf, isoDate, gridRhythm, mapRegions, marketPins, monthFestivals, orderedRhythms, placeKind, placePins, sentenceList, shortTown, spines } from "@/lib/view";
+import { LifeLine } from "./customs";
+import { MarketWeek } from "./markets";
 import { FestivalYear, Filtered, Fold, FoodAtlas, NameRules, NamesTool, Tabs, PeoplesExplorer, PlacesAtlas, Library, RegionsAtlas, RhythmExplorer, type RhythmView } from "./explorers";
 import { Faceted } from "./Faceted";
 import { Gloss } from "./instruments";
@@ -482,7 +485,7 @@ function Places() {
         <PlacesAtlas
           regions={mapRegions}
           pins={placePins}
-          places={places.map((p) => ({
+          places={historicPlaces.map((p) => ({
             id: p.id,
             name: bare(p.name),
             href: hrefFor(p.id),
@@ -543,6 +546,136 @@ function Reading() {
   );
 }
 
+/** The first sentence of a summary, which does not end at an initial such as "L." or "D. K.". */
+const firstSentence = (t: string) => (t.match(/^.+?(?<!\b[A-Z])[.!?](?=\s|$)/)?.[0] ?? t).trim();
+
+function Customs() {
+  const stages = CUSTOM_STAGES.filter((s) => customs.some((c) => c.stage === s)).map(stageWord);
+  const order = (ids: string[]) => BRANCHES.indexOf(branchFor(ids));
+  return (
+    <>
+      <PageHead k="customs">The same moment of a life is kept differently from one people to the next. Choose a stop on the line to set the customs of the Akan, Ga, Ewe, Dagomba, Kasena and others side by side.</PageHead>
+      <div className="wrap" data-c="customs">
+        <LifeLine
+          stages={stages}
+          customs={[...customs]
+            .sort((a, b) => order(a.peopleIds) - order(b.peopleIds))
+            .map((c) => ({
+              id: c.id,
+              name: c.name,
+              href: hrefFor(c.id),
+              stage: stageWord(c.stage),
+              people: c.peopleIds.length ? sentenceList(c.peopleIds.slice(0, 3).map(peopleName)) : "Across Ghana",
+              first: firstSentence(c.summary),
+              words: c.words.slice(0, 2).map((w) => w.term),
+            }))}
+        />
+      </div>
+    </>
+  );
+}
+
+function Markets() {
+  return (
+    <>
+      <PageHead k="markets">Some markets open every day and others on a count of their own, so a town's market day moves round the week. Find the markets meeting on any day, and open one to read its history.</PageHead>
+      <div className="wrap">
+        <PlacesAtlas
+          c="markets"
+          regions={mapRegions}
+          pins={marketPins}
+          places={markets.map((p) => ({
+            id: p.id,
+            name: bare(p.name),
+            href: hrefFor(p.id),
+            town: shortTown(p.town),
+            region: p.regionIds.map(regionName).join(" "),
+            era: p.era,
+            kind: placeKind(p),
+            photos: photosOf(p.id).map((x) => ({ src: x.src, width: x.width, height: x.height, alt: x.alt, title: x.title || undefined, year: x.year, era: x.era, credit: x.credit, license: x.license })),
+          }))}
+        />
+        <MarketWeek
+          rows={marketDays.map((m) => ({
+            market: m.market,
+            region: regionName(m.regionId),
+            schedule: m.schedule,
+            note: m.note,
+            href: m.placeId ? hrefFor(m.placeId) : undefined,
+            source: m.source.url,
+          }))}
+        />
+        <p className="t-small t-mute" style={{ marginTop: 40, maxWidth: "44em" }}>
+          Most market days come from the Ministry of Food and Agriculture's district profiles of 2010 and 2011 and from John Chernoff's account of the markets of Dagbon, so some will have moved since. Write to ghanacommons@dekka.cloud with a correction.
+        </p>
+      </div>
+    </>
+  );
+}
+
+function Transport() {
+  return (
+    <>
+      <PageHead k="transport" />
+      <div className="wrap" data-c="transport">
+        <Faceted
+          noun="records"
+          page={12}
+          facets={[{ label: "Kind", values: ["Station", "Vehicle", "Slogan", "Union", "Milestone"].filter((k) => transport.some((t) => t.kind === k)) }]}
+          items={transport.map((t) => ({
+            id: t.id,
+            tags: [t.kind],
+            node: (
+              <Link className="row" href={hrefFor(t.id)}>
+                <span className="c4 row-title">{t.name}</span>
+                <span className="c3">{[t.town, t.year].filter(Boolean).join(", ")}</span>
+                <span className="c5 t-mute">{firstSentence(t.summary)}</span>
+              </Link>
+            ),
+          }))}
+        />
+      </div>
+    </>
+  );
+}
+
+function Sport() {
+  return (
+    <>
+      <PageHead k="sport" />
+      <div className="wrap" data-c="sport">
+        <Faceted
+          noun="records"
+          page={12}
+          facets={[
+            { label: "Sport", values: [...new Set(sport.map((x) => x.sport))] },
+            { label: "Kind", values: ["Moment", "Title", "Person", "Team"].filter((k) => sport.some((x) => x.kind === k)) },
+          ]}
+          items={[...sport]
+            .sort((a, b) => (a.date ?? "9999").localeCompare(b.date ?? "9999"))
+            .map((x) => ({
+              id: x.id,
+              tags: [x.sport, x.kind],
+              node: (
+                <Link className="row sport-row" href={hrefFor(x.id)}>
+                  <span className="c4 row-title">{x.name}</span>
+                  <span className="c3">{[dateWords(x.date), x.place].filter(Boolean).join(", ")}</span>
+                  <span className="c4 t-mute">{firstSentence(x.summary)}</span>
+                  <span className="c1 thumb">
+                    {photosOf(x.id)[0] ? (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img src={photosOf(x.id)[0].src} alt="" width={96} height={72} loading="lazy" decoding="async" />
+                    ) : null}
+                  </span>
+                </Link>
+              ),
+            }))}
+        />
+      </div>
+    </>
+  );
+}
+
 const BODIES: Record<CollectionKey, () => React.ReactNode> = {
   regions: Regions,
   peoples: Peoples,
@@ -558,6 +691,10 @@ const BODIES: Record<CollectionKey, () => React.ReactNode> = {
   reading: Reading,
   stories: Stories,
   recordings: Recordings,
+  customs: Customs,
+  markets: Markets,
+  transport: Transport,
+  sport: Sport,
 };
 
 export function CollectionBody({ k }: { k: CollectionKey }) {

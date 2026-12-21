@@ -174,7 +174,11 @@ export const PlaceSchema = z.object({
     "Coastal Fort & Castle",
     "Royal Palace & Craft Centre",
     "Historic Trail & Defence Site",
+    "Market",
+    "Sport & Leisure Venue",
   ]),
+  /** For a market: the days it meets, in words ("every six days, with Tamale", "Monday and Thursday"). */
+  marketDays: z.string().optional(),
   unescoStatus: z.string().optional(),
   regionIds: z.array(z.string()),
   peopleIds: z.array(z.string()),
@@ -277,6 +281,70 @@ export const RecordingSchema = z.object({
   sources: z.array(SourceSchema).min(1),
 });
 
+/** How a people marks a stage of life, keeps a belief or celebrates: one custom of one people. */
+export const CUSTOM_STAGES = ["birth", "naming", "coming-of-age", "marriage", "chieftaincy", "death", "belief", "celebration", "everyday"] as const;
+export const CustomSchema = z.object({
+  id: z.string(),
+  catalogCode: z.string(),
+  name: z.string(),
+  otherNames: z.array(z.string()).default([]),
+  stage: z.enum(CUSTOM_STAGES),
+  peopleIds: z.array(z.string()),
+  regionIds: z.array(z.string()),
+  summary: z.string(),
+  rites: z.array(z.string()).default([]),
+  objects: z.array(z.string()).default([]),
+  words: z.array(z.object({ term: z.string(), meaning: z.string() })).default([]),
+  today: z.string().optional(),
+  relatedIds: z.array(z.string()).default([]),
+  sources: z.array(SourceSchema).min(1),
+});
+
+/** A market and the day it meets. Most rows come from district profiles; a market with a history of its own is also a place. */
+export const MarketDaySchema = z.object({
+  market: z.string(),
+  district: z.string(),
+  regionId: z.string(),
+  schedule: z.string(),
+  note: z.string().default(""),
+  placeId: z.string().optional(),
+  source: z.object({ title: z.string(), url: z.string().url() }),
+});
+
+/** A moment, title, athlete or team in Ghanaian sport. */
+export const SportSchema = z.object({
+  id: z.string(),
+  catalogCode: z.string(),
+  name: z.string(),
+  kind: z.enum(["Moment", "Person", "Team", "Title"]),
+  sport: z.string(),
+  date: z.string().optional(),
+  place: z.string().optional(),
+  regionIds: z.array(z.string()).default([]),
+  peopleIds: z.array(z.string()).default([]),
+  summary: z.string(),
+  people: z.array(z.object({ name: z.string(), role: z.string() })).default([]),
+  relatedIds: z.array(z.string()).default([]),
+  sources: z.array(SourceSchema).min(1),
+});
+
+/** A station, vehicle, slogan, union or dated milestone of public transport. */
+export const TransportSchema = z.object({
+  id: z.string(),
+  catalogCode: z.string(),
+  name: z.string(),
+  kind: z.enum(["Station", "Vehicle", "Slogan", "Union", "Milestone"]),
+  town: z.string().optional(),
+  coordinates: z.string().optional(),
+  year: z.string().optional(),
+  regionIds: z.array(z.string()).default([]),
+  peopleIds: z.array(z.string()).default([]),
+  summary: z.string(),
+  words: z.array(z.object({ term: z.string(), meaning: z.string(), language: z.string().optional() })).default([]),
+  relatedIds: z.array(z.string()).default([]),
+  sources: z.array(SourceSchema).min(1),
+});
+
 export type Source = z.infer<typeof SourceSchema>;
 export type Region = z.infer<typeof RegionSchema>;
 export type People = z.infer<typeof PeopleSchema>;
@@ -289,5 +357,9 @@ export type Food = z.infer<typeof FoodSchema>;
 export type Place = z.infer<typeof PlaceSchema>;
 export type DirectoryResource = z.infer<typeof DirectoryResourceSchema>;
 export type Writing = z.infer<typeof WritingSchema>;
+export type Custom = z.infer<typeof CustomSchema>;
+export type MarketDay = z.infer<typeof MarketDaySchema>;
+export type Sport = z.infer<typeof SportSchema>;
+export type Transport = z.infer<typeof TransportSchema>;
 export type Story = z.infer<typeof StorySchema>;
 export type Recording = z.infer<typeof RecordingSchema>;

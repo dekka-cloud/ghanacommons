@@ -4,7 +4,7 @@
   "description": "Static Open Data API for Ghanaian cultural heritage, atlas, naming systems, rhythms, proverbs, textiles, food, and curated archives.",
   "license": "CC BY-SA 4.0 / CC0",
   "version": "v1",
-  "generatedAt": "2026-12-21T11:04:55.136Z",
+  "generatedAt": "2026-12-21T11:31:33.812Z",
   "endpoints": [
     {
       "collection": "regions",
@@ -28,7 +28,7 @@
     },
     {
       "collection": "festivals",
-      "count": 302,
+      "count": 303,
       "endpoint": "/api/v1/festivals.json"
     },
     {
@@ -48,17 +48,17 @@
     },
     {
       "collection": "places",
-      "count": 235,
+      "count": 244,
       "endpoint": "/api/v1/places.json"
     },
     {
       "collection": "directory",
-      "count": 268,
+      "count": 280,
       "endpoint": "/api/v1/directory.json"
     },
     {
       "collection": "writings",
-      "count": 392,
+      "count": 469,
       "endpoint": "/api/v1/writings.json"
     },
     {
@@ -68,13 +68,33 @@
     },
     {
       "collection": "recordings",
-      "count": 797,
+      "count": 817,
       "endpoint": "/api/v1/recordings.json"
+    },
+    {
+      "collection": "customs",
+      "count": 177,
+      "endpoint": "/api/v1/customs.json"
+    },
+    {
+      "collection": "market-days",
+      "count": 151,
+      "endpoint": "/api/v1/market-days.json"
+    },
+    {
+      "collection": "sport",
+      "count": 43,
+      "endpoint": "/api/v1/sport.json"
     },
     {
       "collection": "symbols",
       "count": 222,
       "endpoint": "/api/v1/symbols.json"
+    },
+    {
+      "collection": "markets",
+      "count": 31,
+      "endpoint": "/api/v1/markets.json"
     }
   ],
   "fullBundle": "/api/v1/all.json"

@@ -10,16 +10,19 @@ Every record names its sources. The text and data are under CC BY-SA 4.0, and ea
 - [Peoples](https://ghanacommons.org/peoples/): The peoples of Ghana, with their languages, greetings and home regions. 206 records, as JSON at https://ghanacommons.org/api/v1/peoples.json
 - [Names](https://ghanacommons.org/names/): Day names and the rules for naming by birth order, twins and circumstance in more than forty traditions. 752 records, as JSON at https://ghanacommons.org/api/v1/naming.json
 - [Rhythms](https://ghanacommons.org/rhythms/): Drum and bell rhythms as step patterns for each instrument, with tempo and metre. 38 records, as JSON at https://ghanacommons.org/api/v1/rhythms.json
-- [Festivals](https://ghanacommons.org/festivals/): Festivals by month, with the town, the people who keep them and what happens. 302 records, as JSON at https://ghanacommons.org/api/v1/festivals.json
+- [Festivals](https://ghanacommons.org/festivals/): Festivals by month, with the town, the people who keep them and what happens. 303 records, as JSON at https://ghanacommons.org/api/v1/festivals.json
 - [Proverbs](https://ghanacommons.org/proverbs/): Proverbs in their own language with a word-for-word gloss and meaning. 1178 records, as JSON at https://ghanacommons.org/api/v1/proverbs.json
 - [Objects](https://ghanacommons.org/objects/): Cloth, gold, stools and regalia in open museum collections. 38 records, as JSON at https://ghanacommons.org/api/v1/artifacts.json
 - [Symbols](https://ghanacommons.org/symbols/): Adinkra and the symbols of the Ewe, Ga and Dagomba, each with its meaning. 222 records, as JSON at https://ghanacommons.org/api/v1/symbols.json
 - [Food](https://ghanacommons.org/food/): Dishes and ingredients by region. 303 records, as JSON at https://ghanacommons.org/api/v1/food.json
-- [Places](https://ghanacommons.org/places/): Forts, mosques, shrines, palaces and other historic places, with coordinates. 235 records, as JSON at https://ghanacommons.org/api/v1/places.json
-- [Archives](https://ghanacommons.org/archives/): Outside archives, museums and collections that hold Ghanaian material. 268 records, as JSON at https://ghanacommons.org/api/v1/directory.json
-- [Reading](https://ghanacommons.org/reading/): Books and papers on Ghanaian history and culture, some readable on the site. 392 records, as JSON at https://ghanacommons.org/api/v1/writings.json
+- [Places](https://ghanacommons.org/places/): Forts, mosques, shrines, palaces and other historic places, with coordinates. 244 records, as JSON at https://ghanacommons.org/api/v1/places.json
+- [Archives](https://ghanacommons.org/archives/): Outside archives, museums and collections that hold Ghanaian material. 280 records, as JSON at https://ghanacommons.org/api/v1/directory.json
+- [Reading](https://ghanacommons.org/reading/): Books and papers on Ghanaian history and culture, some readable on the site. 469 records, as JSON at https://ghanacommons.org/api/v1/writings.json
 - [Stories](https://ghanacommons.org/stories/): Ananse tales, origin stories and legends, with the full text where the printed source is out of copyright. 258 records, as JSON at https://ghanacommons.org/api/v1/stories.json
-- [Recordings](https://ghanacommons.org/recordings/): Sound and film from the Gold Coast and Ghana, each with its holder, its licence and where to play it. 797 records, as JSON at https://ghanacommons.org/api/v1/recordings.json
+- [Recordings](https://ghanacommons.org/recordings/): Sound and film from the Gold Coast and Ghana, each with its holder, its licence and where to play it. 817 records, as JSON at https://ghanacommons.org/api/v1/recordings.json
+- [Customs](https://ghanacommons.org/customs/): Birth, naming, puberty, marriage, chieftaincy, funeral and belief customs, people by people, with the words each people uses. 177 records, as JSON at https://ghanacommons.org/api/v1/customs.json
+- [Markets](https://ghanacommons.org/markets/): Markets with their history and coordinates. The days each market meets are at /api/v1/market-days.json. 31 records, as JSON at https://ghanacommons.org/api/v1/markets.json
+- [Sport](https://ghanacommons.org/sport/): Matches, titles, teams and athletes in football, boxing and athletics. 43 records, as JSON at https://ghanacommons.org/api/v1/sport.json
 
 ## Data
 
@@ -34,7 +37,7 @@ Every record names its sources. The text and data are under CC BY-SA 4.0, and ea
 
 ## How records link
 
-Each record has an `id` whose prefix names its collection (`reg-`, `ppl-`, `nam-`, `rhy-`, `fest-`, `prv-`, `art-`, `food-`, `plc-`, `dir-`, `wri-`). `regionIds` and `peopleIds` place a record, and `relatedIds` points at records in any collection.
+Each record has an `id` whose prefix names its collection (`reg-`, `ppl-`, `nam-`, `rhy-`, `fest-`, `prv-`, `art-`, `food-`, `plc-`, `dir-`, `wri-`, `sto-`, `rec-`, `cus-`, `spt-`, `trn-`). `regionIds` and `peopleIds` place a record, and `relatedIds` points at records in any collection.
 
 ## Source
 

@@ -11,6 +11,7 @@ import { z } from "zod";
 import {
   ArtifactSchema, DirectoryResourceSchema, FestivalSchema, FoodSchema, NamingEntrySchema, PeopleSchema,
   PlaceSchema, ProverbSchema, RecordingSchema, RegionSchema, RhythmSchema, StorySchema, WritingSchema,
+  CustomSchema, SportSchema, TransportSchema,
 } from "../src/lib/schema";
 
 const DATA = path.join(process.cwd(), "data");
@@ -20,6 +21,7 @@ const FILES: Record<string, z.ZodTypeAny> = {
   festivals: FestivalSchema, rhythms: RhythmSchema, proverbs: ProverbSchema, food: FoodSchema,
   places: PlaceSchema, directory: DirectoryResourceSchema, writings: WritingSchema,
   stories: StorySchema, recordings: RecordingSchema,
+  customs: CustomSchema, sport: SportSchema, transport: TransportSchema,
   // Film and broadcasts are staged apart from sound and join data/recordings.json when they are merged.
   footage: RecordingSchema,
 };

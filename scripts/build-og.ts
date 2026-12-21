@@ -126,6 +126,25 @@ function photo(src: string, w: number, hgt: number, fit: "cover" | "contain"): N
   return h("img", { src, width: w, height: hgt, style: { objectFit: fit, borderRadius: fit === "cover" ? 2 : 0 } });
 }
 
+/** The stops of a life as dots on one line, with the customs collection's own words under the first and last. */
+const life = (accent: string): Node =>
+  h(
+    "div",
+    { style: { display: "flex", flexDirection: "column", width: 470, gap: 18 } },
+    h(
+      "div",
+      { style: { display: "flex", alignItems: "center", justifyContent: "space-between", width: 470, height: 24, borderTop: `2px solid ${accent}`, marginTop: 12 } },
+      ...["Birth", "Naming", "Coming of age", "Marriage", "Death"].map((_, i) => h("div", { key: i, style: { display: "flex", width: 22, height: 22, borderRadius: 11, marginTop: -24, background: i === 0 ? accent : PAPER, border: `2px solid ${accent}` } }))
+    ),
+    h(
+      "div",
+      { style: { display: "flex", justifyContent: "space-between", width: 470, fontSize: 24, color: INK } },
+      h("div", { style: { display: "flex" } }, "Birth"),
+      h("div", { style: { display: "flex" } }, "Marriage"),
+      h("div", { style: { display: "flex" } }, "Death")
+    )
+  );
+
 /** The first few archives as a list, the top one picked out. */
 const holdings = (accent: string): Node =>
   listed(
@@ -265,7 +284,7 @@ const rhythm = (id: string) => rhythms.find((r) => r.id === id) ?? rhythms[0];
 const agbadza = rhythm("rhy-agbadza");
 const soft = (hue: number) => hueHex(hue, 0.94, 0.04);
 
-type Pictures = { object: string };
+type Pictures = { object: string; market: string; match: string };
 
 const MARKS: Record<string, (accent: string, hue: number, pictures: Pictures) => Node | null> = {
   regions: (a) => map(a, { on: "reg-ashanti" }),
@@ -282,6 +301,9 @@ const MARKS: Record<string, (accent: string, hue: number, pictures: Pictures) =>
   reading: (a) => cover(a),
   stories: (a) => tales(a),
   recordings: (a) => reels(a),
+  customs: (a) => life(a),
+  markets: (_a, _hue, pictures) => photo(pictures.market, 470, 330, "cover"),
+  sport: (_a, _hue, pictures) => photo(pictures.match, 470, 330, "cover"),
 };
 
 /** Reads a picture from public/img as a PNG the renderer can draw. */
@@ -318,7 +340,11 @@ async function main() {
     )
   );
 
-  const pictures: Pictures = { object: await picture("objects/1935.306.webp", 360, 400, "contain") };
+  const pictures: Pictures = {
+    object: await picture("objects/1935.306.webp", 360, 400, "contain"),
+    market: await picture("places/plc-makola-market.webp", 470, 330, "cover"),
+    match: await picture("places/spt-2010-uruguay-quarter-final-1.webp", 470, 330, "cover"),
+  };
   for (const c of collections) {
     const accent = c.key === "symbols" ? INK : hueHex(c.hue);
     await write(c.key, card(c.title, MARKS[c.key]?.(accent, c.hue, pictures) ?? null, 132));

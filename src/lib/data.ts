@@ -11,10 +11,18 @@ import directoryRaw from "../../data/directory.json";
 import writingsRaw from "../../data/writings.json";
 import storiesRaw from "../../data/stories.json";
 import recordingsRaw from "../../data/recordings.json";
+import customsRaw from "../../data/customs.json";
+import sportRaw from "../../data/sport.json";
+import transportRaw from "../../data/transport.json";
+import marketDaysRaw from "../../data/market-days.json";
 
 import type {
   Artifact,
+  Custom,
   DirectoryResource,
+  MarketDay,
+  Sport,
+  Transport,
   Festival,
   Food,
   NamingEntry,
@@ -40,6 +48,13 @@ export const food = foodRaw as Food[];
 export const places = placesRaw as Place[];
 export const directory = directoryRaw as DirectoryResource[];
 export const writings = writingsRaw as Writing[];
+// JSON with no records yet reads as never[], so the empty files are typed through unknown.
+export const customs = (customsRaw as Array<Partial<Custom> & Pick<Custom, "id" | "catalogCode" | "name" | "stage" | "peopleIds" | "regionIds" | "summary" | "sources">>).map(
+  (c): Custom => ({ ...c, otherNames: c.otherNames ?? [], rites: c.rites ?? [], objects: c.objects ?? [], words: c.words ?? [], relatedIds: c.relatedIds ?? [] }),
+);
+export const sport = (sportRaw as unknown as Sport[]).map((x) => ({ ...x, regionIds: x.regionIds ?? [], peopleIds: x.peopleIds ?? [], people: x.people ?? [], relatedIds: x.relatedIds ?? [] }));
+export const transport = (transportRaw as unknown as Transport[]).map((x) => ({ ...x, regionIds: x.regionIds ?? [], peopleIds: x.peopleIds ?? [], words: x.words ?? [], relatedIds: x.relatedIds ?? [] }));
+export const marketDays = marketDaysRaw as MarketDay[];
 // Researchers leave out a list they have nothing for, so the lists are filled in here and the pages can count on them.
 export const stories = (storiesRaw as Array<Partial<Story> & Pick<Story, "id" | "title" | "language" | "kind" | "summary" | "sources">>).map(
   (t): Story => ({ ...t, peopleIds: t.peopleIds ?? [], regionIds: t.regionIds ?? [], characters: t.characters ?? [], relatedIds: t.relatedIds ?? [] }),
@@ -58,7 +73,10 @@ export type EntryKind =
   | "food"
   | "place"
   | "story"
-  | "recording";
+  | "recording"
+  | "custom"
+  | "sport"
+  | "transport";
 
 export interface UnifiedEntry {
   id: string;
@@ -84,8 +102,17 @@ export interface UnifiedEntry {
     | Food
     | Place
     | Story
-    | Recording;
+    | Recording
+    | Custom
+    | Sport
+    | Transport;
 }
+
+const STAGE_WORDS: Record<Custom["stage"], string> = {
+  birth: "Birth", naming: "Naming", "coming-of-age": "Coming of age", marriage: "Marriage", chieftaincy: "Chieftaincy",
+  death: "Death and mourning", belief: "Belief", celebration: "Celebration", everyday: "Everyday life",
+};
+export const stageWord = (s: Custom["stage"]) => STAGE_WORDS[s];
 
 export const allEntries: UnifiedEntry[] = [
   ...regions.map((r) => ({
@@ -204,8 +231,8 @@ export const allEntries: UnifiedEntry[] = [
     id: p.id,
     catalogCode: p.catalogCode,
     kind: "place" as const,
-    pillarLabel: "Historic Places",
-    pillarHref: "/places",
+    pillarLabel: p.category === "Market" ? "Markets" : "Historic Places",
+    pillarHref: p.category === "Market" ? "/markets" : "/places",
     title: p.name,
     subtitle: `${p.town}, ${p.era}`,
     summary: p.summary,
@@ -247,6 +274,54 @@ export const allEntries: UnifiedEntry[] = [
     tags: [r.kind, r.medium, ...(r.language ? [r.language] : []), ...r.people.map((x) => x.name)],
     sources: r.sources,
     raw: r,
+  })),
+  ...customs.map((c) => ({
+    id: c.id,
+    catalogCode: c.catalogCode,
+    kind: "custom" as const,
+    pillarLabel: "Customs",
+    pillarHref: "/customs",
+    title: c.name,
+    subtitle: stageWord(c.stage),
+    summary: c.summary,
+    regionIds: c.regionIds,
+    peopleIds: c.peopleIds,
+    relatedIds: c.relatedIds,
+    tags: [stageWord(c.stage), ...c.otherNames, ...c.words.map((w) => w.term)],
+    sources: c.sources,
+    raw: c,
+  })),
+  ...sport.map((x) => ({
+    id: x.id,
+    catalogCode: x.catalogCode,
+    kind: "sport" as const,
+    pillarLabel: "Sport",
+    pillarHref: "/sport",
+    title: x.name,
+    subtitle: [x.date, x.place].filter(Boolean).join(", "),
+    summary: x.summary,
+    regionIds: x.regionIds,
+    peopleIds: x.peopleIds,
+    relatedIds: x.relatedIds,
+    tags: [x.sport, x.kind, ...x.people.map((p) => p.name)],
+    sources: x.sources,
+    raw: x,
+  })),
+  ...transport.map((x) => ({
+    id: x.id,
+    catalogCode: x.catalogCode,
+    kind: "transport" as const,
+    pillarLabel: "Transport",
+    pillarHref: "/transport",
+    title: x.name,
+    subtitle: [x.kind, x.town, x.year].filter(Boolean).join(", "),
+    summary: x.summary,
+    regionIds: x.regionIds,
+    peopleIds: x.peopleIds,
+    relatedIds: x.relatedIds,
+    tags: [x.kind, ...x.words.map((w) => w.term)],
+    sources: x.sources,
+    raw: x,
   })),
 ];
 
@@ -308,6 +383,9 @@ export const stats = {
   writings: writings.length,
   stories: stories.length,
   recordings: recordings.length,
+  customs: customs.length,
+  sport: sport.length,
+  transport: transport.length,
   totalRecords:
     regions.length +
     peoples.length +
@@ -321,5 +399,8 @@ export const stats = {
     directory.length +
     writings.length +
     stories.length +
-    recordings.length,
+    recordings.length +
+    customs.length +
+    sport.length +
+    transport.length,
 };

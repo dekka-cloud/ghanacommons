@@ -1,0 +1,1692 @@
+{
+  "project": "Ghana Commons",
+  "homepage": "https://ghanacommons.org",
+  "license": "CC BY-SA 4.0 / CC0 (see individual record sources)",
+  "version": "v1",
+  "collection": "market-days",
+  "count": 151,
+  "generatedAt": "2026-12-21T11:31:33.800Z",
+  "data": [
+    {
+      "market": "Tamale",
+      "district": "Tamale",
+      "regionId": "reg-northern",
+      "schedule": "six-day cycle, day 1",
+      "note": "Karaga market falls on the same day",
+      "source": {
+        "title": "A Drummer's Testament, chapter III-6: Markets in Dagbon",
+        "url": "https://adrummerstestament.com/3/3-06_Markets_in_Dagbon_web_chapter.html"
+      },
+      "placeId": "plc-tamale-central-market"
+    },
+    {
+      "market": "Karaga",
+      "district": "Karaga",
+      "regionId": "reg-northern",
+      "schedule": "six-day cycle, day 1 (with Tamale)",
+      "note": "",
+      "source": {
+        "title": "A Drummer's Testament, chapter III-6: Markets in Dagbon",
+        "url": "https://adrummerstestament.com/3/3-06_Markets_in_Dagbon_web_chapter.html"
+      }
+    },
+    {
+      "market": "Tolon (Katiŋ daa)",
+      "district": "Tolon",
+      "regionId": "reg-northern",
+      "schedule": "six-day cycle, day 2",
+      "note": "held beyond Tali, not at Tolon itself",
+      "source": {
+        "title": "A Drummer's Testament, chapter III-6: Markets in Dagbon",
+        "url": "https://adrummerstestament.com/3/3-06_Markets_in_Dagbon_web_chapter.html"
+      }
+    },
+    {
+      "market": "Savelugu (Kinkaŋa daa)",
+      "district": "Savelugu",
+      "regionId": "reg-northern",
+      "schedule": "six-day cycle, day 3",
+      "note": "",
+      "source": {
+        "title": "A Drummer's Testament, chapter III-6: Markets in Dagbon",
+        "url": "https://adrummerstestament.com/3/3-06_Markets_in_Dagbon_web_chapter.html"
+      },
+      "placeId": "plc-savelugu-market"
+    },
+    {
+      "market": "Yendi (Champuu)",
+      "district": "Yendi",
+      "regionId": "reg-northern",
+      "schedule": "six-day cycle, day 4",
+      "note": "",
+      "source": {
+        "title": "A Drummer's Testament, chapter III-6: Markets in Dagbon",
+        "url": "https://adrummerstestament.com/3/3-06_Markets_in_Dagbon_web_chapter.html"
+      },
+      "placeId": "plc-yendi-market"
+    },
+    {
+      "market": "Voggo",
+      "district": "Kumbungu",
+      "regionId": "reg-northern",
+      "schedule": "six-day cycle, day 4",
+      "note": "strongest festival markets after the Praying and Chimsi festivals",
+      "source": {
+        "title": "A Drummer's Testament, chapter III-6: Markets in Dagbon",
+        "url": "https://adrummerstestament.com/3/3-06_Markets_in_Dagbon_web_chapter.html"
+      }
+    },
+    {
+      "market": "Tampion",
+      "district": "Tolon",
+      "regionId": "reg-northern",
+      "schedule": "six-day cycle, day 4",
+      "note": "",
+      "source": {
+        "title": "A Drummer's Testament, chapter III-6: Markets in Dagbon",
+        "url": "https://adrummerstestament.com/3/3-06_Markets_in_Dagbon_web_chapter.html"
+      }
+    },
+    {
+      "market": "Sankpala",
+      "district": "Central Gonja",
+      "regionId": "reg-savannah",
+      "schedule": "six-day cycle, day 4",
+      "note": "on the Yapei road, counted as a Gonja market",
+      "source": {
+        "title": "A Drummer's Testament, chapter III-6: Markets in Dagbon",
+        "url": "https://adrummerstestament.com/3/3-06_Markets_in_Dagbon_web_chapter.html"
+      }
+    },
+    {
+      "market": "Gushegu",
+      "district": "Gushegu",
+      "regionId": "reg-northern",
+      "schedule": "six-day cycle, day 5",
+      "note": "",
+      "source": {
+        "title": "A Drummer's Testament, chapter III-6: Markets in Dagbon",
+        "url": "https://adrummerstestament.com/3/3-06_Markets_in_Dagbon_web_chapter.html"
+      }
+    },
+    {
+      "market": "Nyankpala",
+      "district": "Tolon",
+      "regionId": "reg-northern",
+      "schedule": "six-day cycle, day 5",
+      "note": "",
+      "source": {
+        "title": "A Drummer's Testament, chapter III-6: Markets in Dagbon",
+        "url": "https://adrummerstestament.com/3/3-06_Markets_in_Dagbon_web_chapter.html"
+      }
+    },
+    {
+      "market": "Kumbungu",
+      "district": "Kumbungu",
+      "regionId": "reg-northern",
+      "schedule": "six-day cycle, day 6",
+      "note": "",
+      "source": {
+        "title": "A Drummer's Testament, chapter III-6: Markets in Dagbon",
+        "url": "https://adrummerstestament.com/3/3-06_Markets_in_Dagbon_web_chapter.html"
+      }
+    },
+    {
+      "market": "Bolgatanga",
+      "district": "Bolgatanga",
+      "regionId": "reg-upper-east",
+      "schedule": "three-day cycle",
+      "note": "",
+      "source": {
+        "title": "Bolgatanga Municipal composite budget 2020",
+        "url": "https://mofep.gov.gh/sites/default/files/composite-budget/2020/UE/Bolgatanga.pdf"
+      },
+      "placeId": "plc-bolgatanga-market"
+    },
+    {
+      "market": "Navrongo",
+      "district": "Kassena-Nankana",
+      "regionId": "reg-upper-east",
+      "schedule": "three-day cycle, linked with Bolgatanga and Sandema",
+      "note": "",
+      "source": {
+        "title": "Ghana Districts, Kassena-Nankana",
+        "url": "http://www.ghanadistricts.com/Home/LinkDataDistrict/3483"
+      }
+    },
+    {
+      "market": "Chiana",
+      "district": "Kassena-Nankana West",
+      "regionId": "reg-upper-east",
+      "schedule": "Fridays",
+      "note": "",
+      "source": {
+        "title": "Ghana Districts, Kassena-Nankana",
+        "url": "http://www.ghanadistricts.com/Home/LinkDataDistrict/3483"
+      }
+    },
+    {
+      "market": "Sandema",
+      "district": "Builsa North",
+      "regionId": "reg-upper-east",
+      "schedule": "three-day cycle",
+      "note": "",
+      "source": {
+        "title": "MOFA, Builsa district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/61-district-directorates/district-upper-east/262-builsa"
+      }
+    },
+    {
+      "market": "Fumbisi",
+      "district": "Builsa South",
+      "regionId": "reg-upper-east",
+      "schedule": "six-day cycle",
+      "note": "cheap staples, buyers from all over the country",
+      "source": {
+        "title": "MOFA, Builsa district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/61-district-directorates/district-upper-east/262-builsa"
+      },
+      "placeId": "plc-fumbisi-market"
+    },
+    {
+      "market": "Bawku",
+      "district": "Bawku",
+      "regionId": "reg-upper-east",
+      "schedule": "three-day cycle",
+      "note": "foodstuffs, livestock, manufactured goods",
+      "source": {
+        "title": "Bawku Municipal composite budget 2026",
+        "url": "https://mofep.gov.gh/sites/default/files/composite-budget/2026/UE/Bawku.pdf"
+      },
+      "placeId": "plc-bawku-market"
+    },
+    {
+      "market": "Jirapa",
+      "district": "Jirapa",
+      "regionId": "reg-upper-west",
+      "schedule": "Sundays",
+      "note": "other markets in the municipality rotate with no fixed day",
+      "source": {
+        "title": "Jirapa Municipal composite budget 2026",
+        "url": "https://jirapama.gov.gh/wp-content/uploads/2025/11/JMA-2026-PBB-NARATIVE-FINAL-NEW2.pdf"
+      }
+    },
+    {
+      "market": "Nandom",
+      "district": "Nandom",
+      "regionId": "reg-upper-west",
+      "schedule": "six-day cycle",
+      "note": "",
+      "source": {
+        "title": "Graphic Online, Nandom Market, 2023",
+        "url": "https://www.graphic.com.gh/features/features/people-and-places-nandom-market.html"
+      },
+      "placeId": "plc-nandom-market"
+    },
+    {
+      "market": "Hamile, Piina, Karni and Samoa",
+      "district": "Lambussie-Karni",
+      "regionId": "reg-upper-west",
+      "schedule": "six-day cycle, one weekday earlier each week",
+      "note": "",
+      "source": {
+        "title": "MOFA, Lambussie-Karni district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/62-district-directorates/district-upper-west/285-lambussie-karni"
+      }
+    },
+    {
+      "market": "Techiman",
+      "district": "Techiman",
+      "regionId": "reg-bono-east",
+      "schedule": "Wednesday to Friday originally; Friday busiest",
+      "note": "",
+      "source": {
+        "title": "Graphic Online, Techiman Market, 2023",
+        "url": "https://www.graphic.com.gh/news/general-news/ghana-news-techiman-market-trading-post-for-west-africa.html"
+      },
+      "placeId": "plc-techiman-market"
+    },
+    {
+      "market": "Kintampo",
+      "district": "Kintampo",
+      "regionId": "reg-bono-east",
+      "schedule": "Wednesdays",
+      "note": "",
+      "source": {
+        "title": "Ghana Districts, Kintampo",
+        "url": "https://ghanadistricts.com/Home/LinkDataDistrict/2435"
+      },
+      "placeId": "plc-kintampo-market"
+    },
+    {
+      "market": "Yeji",
+      "district": "Pru East",
+      "regionId": "reg-bono-east",
+      "schedule": "weekly, Sunday to Tuesday; Monday main day",
+      "note": "smoked and salted fish",
+      "source": {
+        "title": "MOFA, Pru district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/56-district-directorates/district-brong-ahafo/182-pru"
+      },
+      "placeId": "plc-yeji-market"
+    },
+    {
+      "market": "Kenyasi",
+      "district": "Asutifi",
+      "regionId": "reg-ahafo",
+      "schedule": "Thursdays",
+      "note": "major",
+      "source": {
+        "title": "MOFA, Asutifi district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/56-district-directorates/district-brong-ahafo/140-asutifi"
+      }
+    },
+    {
+      "market": "Hwidiem",
+      "district": "Asutifi",
+      "regionId": "reg-ahafo",
+      "schedule": "Tuesdays",
+      "note": "major",
+      "source": {
+        "title": "MOFA, Asutifi district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/56-district-directorates/district-brong-ahafo/140-asutifi"
+      }
+    },
+    {
+      "market": "Nkasiem",
+      "district": "Asutifi",
+      "regionId": "reg-ahafo",
+      "schedule": "Fridays",
+      "note": "minor",
+      "source": {
+        "title": "MOFA, Asutifi district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/56-district-directorates/district-brong-ahafo/140-asutifi"
+      }
+    },
+    {
+      "market": "Dadisoaba",
+      "district": "Asutifi",
+      "regionId": "reg-ahafo",
+      "schedule": "Fridays",
+      "note": "minor",
+      "source": {
+        "title": "MOFA, Asutifi district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/56-district-directorates/district-brong-ahafo/140-asutifi"
+      }
+    },
+    {
+      "market": "Acherensua",
+      "district": "Asutifi",
+      "regionId": "reg-ahafo",
+      "schedule": "Tuesdays",
+      "note": "minor",
+      "source": {
+        "title": "MOFA, Asutifi district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/56-district-directorates/district-brong-ahafo/140-asutifi"
+      }
+    },
+    {
+      "market": "New Edubiase",
+      "district": "Adansi South",
+      "regionId": "reg-ashanti",
+      "schedule": "Tuesdays and Fridays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Adansi South district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/55-district-directorates/district-ashanti/139-adansi-south"
+      }
+    },
+    {
+      "market": "Fumso",
+      "district": "Adansi",
+      "regionId": "reg-ashanti",
+      "schedule": "Thursdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Adansi South district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/55-district-directorates/district-ashanti/139-adansi-south"
+      }
+    },
+    {
+      "market": "Nyinahin",
+      "district": "Atwima Mponua",
+      "regionId": "reg-ashanti",
+      "schedule": "Tuesdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Atwima Mponua district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/55-district-directorates/district-ashanti/153-atwima-mponua"
+      }
+    },
+    {
+      "market": "Nkawie",
+      "district": "Atwima Nwabiagya",
+      "regionId": "reg-ashanti",
+      "schedule": "Wednesdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Atwima Nwabiagya district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/55-district-directorates/district-ashanti/154-atwima-nwabiagya"
+      }
+    },
+    {
+      "market": "Nsuta (Bosome Freho)",
+      "district": "Bosome Freho",
+      "regionId": "reg-ashanti",
+      "schedule": "Wednesdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Bosome Freho district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/55-district-directorates/district-ashanti/159-bosome-freho"
+      }
+    },
+    {
+      "market": "Asiwa",
+      "district": "Bosome Freho",
+      "regionId": "reg-ashanti",
+      "schedule": "Thursdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Bosome Freho district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/55-district-directorates/district-ashanti/159-bosome-freho"
+      }
+    },
+    {
+      "market": "Ejisu",
+      "district": "Ejisu",
+      "regionId": "reg-ashanti",
+      "schedule": "Sundays and Thursdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Ejisu-Juaben district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/55-district-directorates/district-ashanti/162-ejisu-juaben"
+      }
+    },
+    {
+      "market": "Juaben",
+      "district": "Juaben",
+      "regionId": "reg-ashanti",
+      "schedule": "Tuesdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Ejisu-Juaben district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/55-district-directorates/district-ashanti/162-ejisu-juaben"
+      }
+    },
+    {
+      "market": "Boamadumasi",
+      "district": "Ejisu",
+      "regionId": "reg-ashanti",
+      "schedule": "Fridays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Ejisu-Juaben district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/55-district-directorates/district-ashanti/162-ejisu-juaben"
+      }
+    },
+    {
+      "market": "Ejura",
+      "district": "Ejura-Sekyedumase",
+      "regionId": "reg-ashanti",
+      "schedule": "Mondays",
+      "note": "maize, yams, cowpea, groundnuts",
+      "source": {
+        "title": "MOFA, Ejura-Sekyedumase district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/55-district-directorates/district-ashanti/164-ejura-sekyeredumase"
+      },
+      "placeId": "plc-ejura-market"
+    },
+    {
+      "market": "Anyinasu",
+      "district": "Ejura-Sekyedumase",
+      "regionId": "reg-ashanti",
+      "schedule": "Tuesdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Ejura-Sekyedumase district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/55-district-directorates/district-ashanti/164-ejura-sekyeredumase"
+      }
+    },
+    {
+      "market": "Sekyedumase",
+      "district": "Ejura-Sekyedumase",
+      "regionId": "reg-ashanti",
+      "schedule": "Thursdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Ejura-Sekyedumase district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/55-district-directorates/district-ashanti/164-ejura-sekyeredumase"
+      }
+    },
+    {
+      "market": "Nkenkaasu",
+      "district": "Offinso North",
+      "regionId": "reg-ashanti",
+      "schedule": "Wednesdays",
+      "note": "plantain, maize, yams, tomatoes",
+      "source": {
+        "title": "MOFA, Offinso North district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/55-district-directorates/district-ashanti/174-offinso-north"
+      }
+    },
+    {
+      "market": "Darso",
+      "district": "Offinso North",
+      "regionId": "reg-ashanti",
+      "schedule": "Sundays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Offinso North district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/55-district-directorates/district-ashanti/174-offinso-north"
+      }
+    },
+    {
+      "market": "Akomadan",
+      "district": "Offinso North",
+      "regionId": "reg-ashanti",
+      "schedule": "Tuesdays",
+      "note": "tomatoes, cocoyam, plantain",
+      "source": {
+        "title": "MOFA, Offinso North district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/55-district-directorates/district-ashanti/174-offinso-north"
+      }
+    },
+    {
+      "market": "Nsuta (Sekyere Central)",
+      "district": "Sekyere Central",
+      "regionId": "reg-ashanti",
+      "schedule": "Thursdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Sekyere Central district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/55-district-directorates/district-ashanti/177-sekyere-central"
+      }
+    },
+    {
+      "market": "Kwamang",
+      "district": "Sekyere Central",
+      "regionId": "reg-ashanti",
+      "schedule": "Sundays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Sekyere Central district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/55-district-directorates/district-ashanti/177-sekyere-central"
+      }
+    },
+    {
+      "market": "Jeduako",
+      "district": "Sekyere Central",
+      "regionId": "reg-ashanti",
+      "schedule": "Tuesdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Sekyere Central district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/55-district-directorates/district-ashanti/177-sekyere-central"
+      }
+    },
+    {
+      "market": "Mpraeso",
+      "district": "Kwahu South",
+      "regionId": "reg-eastern",
+      "schedule": "Mondays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Kwahu South district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/197-kwahu-south"
+      }
+    },
+    {
+      "market": "Bepong",
+      "district": "Kwahu South",
+      "regionId": "reg-eastern",
+      "schedule": "Tuesdays and Fridays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Kwahu South district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/197-kwahu-south"
+      }
+    },
+    {
+      "market": "Ntomem",
+      "district": "Kwahu South",
+      "regionId": "reg-eastern",
+      "schedule": "Mondays and Thursdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Kwahu South district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/197-kwahu-south"
+      }
+    },
+    {
+      "market": "Nketepa",
+      "district": "Kwahu South",
+      "regionId": "reg-eastern",
+      "schedule": "Saturdays",
+      "note": "fish, pepper, sweet potatoes",
+      "source": {
+        "title": "MOFA, Kwahu South district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/197-kwahu-south"
+      }
+    },
+    {
+      "market": "Osubeng",
+      "district": "Kwahu South",
+      "regionId": "reg-eastern",
+      "schedule": "Wednesdays and Sundays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Kwahu South district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/197-kwahu-south"
+      }
+    },
+    {
+      "market": "Asikam",
+      "district": "Kwahu South",
+      "regionId": "reg-eastern",
+      "schedule": "Wednesdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Kwahu South district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/197-kwahu-south"
+      }
+    },
+    {
+      "market": "Kwahu Praso",
+      "district": "Kwahu South",
+      "regionId": "reg-eastern",
+      "schedule": "Mondays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Kwahu South district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/197-kwahu-south"
+      }
+    },
+    {
+      "market": "Akim Oda",
+      "district": "Birim Central",
+      "regionId": "reg-eastern",
+      "schedule": "Mondays and Thursdays",
+      "note": "1.3 hectares, the largest in the municipality",
+      "source": {
+        "title": "MOFA, Birim Central district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/200-birim-central-municipal"
+      }
+    },
+    {
+      "market": "Akim Akroso",
+      "district": "Birim Central",
+      "regionId": "reg-eastern",
+      "schedule": "Tuesdays and Fridays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Birim Central district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/200-birim-central-municipal"
+      }
+    },
+    {
+      "market": "Akwatia",
+      "district": "Denkyembour",
+      "regionId": "reg-eastern",
+      "schedule": "Mondays and Thursdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Kwaebibirem district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/203-kwaebibrem"
+      }
+    },
+    {
+      "market": "Asuom",
+      "district": "Kwaebibirem",
+      "regionId": "reg-eastern",
+      "schedule": "Tuesdays and Fridays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Kwaebibirem district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/203-kwaebibrem"
+      }
+    },
+    {
+      "market": "Kade",
+      "district": "Kwaebibirem",
+      "regionId": "reg-eastern",
+      "schedule": "Tuesdays and Fridays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Kwaebibirem district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/203-kwaebibrem"
+      }
+    },
+    {
+      "market": "Takyimang",
+      "district": "Kwaebibirem",
+      "regionId": "reg-eastern",
+      "schedule": "Mondays and Thursdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Kwaebibirem district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/203-kwaebibrem"
+      }
+    },
+    {
+      "market": "Kotoso",
+      "district": "Kwahu East",
+      "regionId": "reg-eastern",
+      "schedule": "Tuesdays and Fridays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Kwahu East district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/205-kwahu-east"
+      }
+    },
+    {
+      "market": "Miaso, Hweehwee, Sempoa, Onyimso",
+      "district": "Kwahu East",
+      "regionId": "reg-eastern",
+      "schedule": "Thursdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Kwahu East district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/205-kwahu-east"
+      }
+    },
+    {
+      "market": "Suminakese",
+      "district": "Kwahu East",
+      "regionId": "reg-eastern",
+      "schedule": "Mondays and Wednesdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Kwahu East district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/205-kwahu-east"
+      }
+    },
+    {
+      "market": "Oframase",
+      "district": "Kwahu East",
+      "regionId": "reg-eastern",
+      "schedule": "Wednesdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Kwahu East district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/205-kwahu-east"
+      }
+    },
+    {
+      "market": "Agomanya",
+      "district": "Lower Manya Krobo",
+      "regionId": "reg-eastern",
+      "schedule": "Wednesdays and Saturdays",
+      "note": "bead section",
+      "source": {
+        "title": "MOFA, Lower Manya Krobo district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/207-lower-manya-krobo"
+      },
+      "placeId": "plc-agomanya-market"
+    },
+    {
+      "market": "Asamankese, Abamkrom, Adeiso, Mepom",
+      "district": "West Akim",
+      "regionId": "reg-eastern",
+      "schedule": "Mondays and Thursdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, West Akim district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/211-west-akim"
+      }
+    },
+    {
+      "market": "Pabi",
+      "district": "West Akim",
+      "regionId": "reg-eastern",
+      "schedule": "Tuesdays and Fridays",
+      "note": "",
+      "source": {
+        "title": "MOFA, West Akim district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/211-west-akim"
+      }
+    },
+    {
+      "market": "Akanteng",
+      "district": "West Akim",
+      "regionId": "reg-eastern",
+      "schedule": "Sundays and Wednesdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, West Akim district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/211-west-akim"
+      }
+    },
+    {
+      "market": "Osenase",
+      "district": "West Akim",
+      "regionId": "reg-eastern",
+      "schedule": "Sundays",
+      "note": "",
+      "source": {
+        "title": "MOFA, West Akim district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/211-west-akim"
+      }
+    },
+    {
+      "market": "Agogo (Yilo Krobo)",
+      "district": "Yilo Krobo",
+      "regionId": "reg-eastern",
+      "schedule": "Tuesdays and Fridays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Yilo Krobo district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/213-land-acquisition-and-data-on-plantation-crops"
+      }
+    },
+    {
+      "market": "Nkurakan",
+      "district": "Yilo Krobo",
+      "regionId": "reg-eastern",
+      "schedule": "Mondays and Thursdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Yilo Krobo district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/213-land-acquisition-and-data-on-plantation-crops"
+      }
+    },
+    {
+      "market": "Somanya",
+      "district": "Yilo Krobo",
+      "regionId": "reg-eastern",
+      "schedule": "Wednesdays and Saturdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Yilo Krobo district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/213-land-acquisition-and-data-on-plantation-crops"
+      }
+    },
+    {
+      "market": "Anyinam",
+      "district": "Atiwa",
+      "regionId": "reg-eastern",
+      "schedule": "Tuesdays and Fridays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Atiwa district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/221-atiwa"
+      }
+    },
+    {
+      "market": "Asamama",
+      "district": "Atiwa",
+      "regionId": "reg-eastern",
+      "schedule": "Tuesdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Atiwa district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/221-atiwa"
+      }
+    },
+    {
+      "market": "Kwabeng",
+      "district": "Atiwa",
+      "regionId": "reg-eastern",
+      "schedule": "Fridays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Atiwa district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/221-atiwa"
+      }
+    },
+    {
+      "market": "Abomosu",
+      "district": "Atiwa",
+      "regionId": "reg-eastern",
+      "schedule": "Fridays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Atiwa district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/221-atiwa"
+      }
+    },
+    {
+      "market": "Subriso",
+      "district": "Atiwa",
+      "regionId": "reg-eastern",
+      "schedule": "Wednesdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Atiwa district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/221-atiwa"
+      }
+    },
+    {
+      "market": "Jejeti",
+      "district": "Atiwa",
+      "regionId": "reg-eastern",
+      "schedule": "Fridays",
+      "note": "palm oil",
+      "source": {
+        "title": "MOFA, Atiwa district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/221-atiwa"
+      }
+    },
+    {
+      "market": "Ehiamankyene",
+      "district": "Fanteakwa",
+      "regionId": "reg-eastern",
+      "schedule": "Saturdays and Tuesdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Fanteakwa district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/225-fanteakwa"
+      }
+    },
+    {
+      "market": "Obooho",
+      "district": "Fanteakwa",
+      "regionId": "reg-eastern",
+      "schedule": "Thursdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Fanteakwa district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/225-fanteakwa"
+      }
+    },
+    {
+      "market": "Ahomahomasu",
+      "district": "Fanteakwa",
+      "regionId": "reg-eastern",
+      "schedule": "Wednesdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Fanteakwa district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/225-fanteakwa"
+      }
+    },
+    {
+      "market": "Begoro",
+      "district": "Fanteakwa",
+      "regionId": "reg-eastern",
+      "schedule": "Fridays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Fanteakwa district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/225-fanteakwa"
+      }
+    },
+    {
+      "market": "Miaso (Fanteakwa)",
+      "district": "Fanteakwa",
+      "regionId": "reg-eastern",
+      "schedule": "Thursdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Fanteakwa district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/225-fanteakwa"
+      }
+    },
+    {
+      "market": "Abuorso",
+      "district": "Fanteakwa",
+      "regionId": "reg-eastern",
+      "schedule": "Saturdays and Tuesdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Fanteakwa district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/225-fanteakwa"
+      }
+    },
+    {
+      "market": "Bosuso",
+      "district": "Fanteakwa",
+      "regionId": "reg-eastern",
+      "schedule": "Fridays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Fanteakwa district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/225-fanteakwa"
+      }
+    },
+    {
+      "market": "Asesewa",
+      "district": "Upper Manya Krobo",
+      "regionId": "reg-eastern",
+      "schedule": "Mondays and Fridays",
+      "note": "",
+      "source": {
+        "title": "Graphic Online, Asesewa, 2013",
+        "url": "https://www.graphic.com.gh/features/features/market-days-at-asesewa-the-affordable-market.html"
+      },
+      "placeId": "plc-asesewa-market"
+    },
+    {
+      "market": "Akateng",
+      "district": "Upper Manya Krobo",
+      "regionId": "reg-eastern",
+      "schedule": "Wednesdays and Thursdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Upper Manya Krobo district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/238-upper-manya-krobo"
+      }
+    },
+    {
+      "market": "Sekesua",
+      "district": "Upper Manya Krobo",
+      "regionId": "reg-eastern",
+      "schedule": "Wednesdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Upper Manya Krobo district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/238-upper-manya-krobo"
+      }
+    },
+    {
+      "market": "Mankessim",
+      "district": "Mfantseman",
+      "regionId": "reg-central",
+      "schedule": "Wednesdays (main) and Saturdays",
+      "note": "founded 1910",
+      "source": {
+        "title": "A Gazetteer of Markets and Roads Serving Gomoa District (DFID R7149), 1998-9",
+        "url": "https://assets.publishing.service.gov.uk/media/57a08d7b40f0b649740018a4/R7149d.pdf"
+      },
+      "placeId": "plc-mankessim-market"
+    },
+    {
+      "market": "Kasoa",
+      "district": "Awutu Senya East",
+      "regionId": "reg-central",
+      "schedule": "Tuesdays and Fridays (1998-9)",
+      "note": "",
+      "source": {
+        "title": "A Gazetteer of Markets and Roads Serving Gomoa District (DFID R7149), 1998-9",
+        "url": "https://assets.publishing.service.gov.uk/media/57a08d7b40f0b649740018a4/R7149d.pdf"
+      }
+    },
+    {
+      "market": "Swedru",
+      "district": "Agona West",
+      "regionId": "reg-central",
+      "schedule": "Mondays and Thursdays (1998-9)",
+      "note": "founded 1935",
+      "source": {
+        "title": "A Gazetteer of Markets and Roads Serving Gomoa District (DFID R7149), 1998-9",
+        "url": "https://assets.publishing.service.gov.uk/media/57a08d7b40f0b649740018a4/R7149d.pdf"
+      }
+    },
+    {
+      "market": "Bawjiase",
+      "district": "Awutu Senya",
+      "regionId": "reg-central",
+      "schedule": "Tuesdays and Fridays (1998-9)",
+      "note": "",
+      "source": {
+        "title": "A Gazetteer of Markets and Roads Serving Gomoa District (DFID R7149), 1998-9",
+        "url": "https://assets.publishing.service.gov.uk/media/57a08d7b40f0b649740018a4/R7149d.pdf"
+      }
+    },
+    {
+      "market": "Dawurampong",
+      "district": "Gomoa",
+      "regionId": "reg-central",
+      "schedule": "Tuesdays, also Fridays (1998-9)",
+      "note": "",
+      "source": {
+        "title": "A Gazetteer of Markets and Roads Serving Gomoa District (DFID R7149), 1998-9",
+        "url": "https://assets.publishing.service.gov.uk/media/57a08d7b40f0b649740018a4/R7149d.pdf"
+      }
+    },
+    {
+      "market": "Kyiren Nkwanta",
+      "district": "Gomoa",
+      "regionId": "reg-central",
+      "schedule": "Tuesdays and Fridays (1998-9)",
+      "note": "",
+      "source": {
+        "title": "A Gazetteer of Markets and Roads Serving Gomoa District (DFID R7149), 1998-9",
+        "url": "https://assets.publishing.service.gov.uk/media/57a08d7b40f0b649740018a4/R7149d.pdf"
+      }
+    },
+    {
+      "market": "Apam",
+      "district": "Gomoa West",
+      "regionId": "reg-central",
+      "schedule": "daily; Monday busiest (1998-9)",
+      "note": "",
+      "source": {
+        "title": "A Gazetteer of Markets and Roads Serving Gomoa District (DFID R7149), 1998-9",
+        "url": "https://assets.publishing.service.gov.uk/media/57a08d7b40f0b649740018a4/R7149d.pdf"
+      }
+    },
+    {
+      "market": "Bibiani",
+      "district": "Bibiani-Anhwiaso-Bekwai",
+      "regionId": "reg-western-north",
+      "schedule": "Fridays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Bibiani-Anhwiaso-Bekwai district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/64-district-directorates/district-western/309-bibiani-anhwiaso-bewai"
+      }
+    },
+    {
+      "market": "Sefwi Bekwai",
+      "district": "Bibiani-Anhwiaso-Bekwai",
+      "regionId": "reg-western-north",
+      "schedule": "Wednesdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Bibiani-Anhwiaso-Bekwai district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/64-district-directorates/district-western/309-bibiani-anhwiaso-bewai"
+      }
+    },
+    {
+      "market": "Ho (Ho Asigame)",
+      "district": "Ho",
+      "regionId": "reg-volta",
+      "schedule": "every four days (Monday, then Friday)",
+      "note": "",
+      "source": {
+        "title": "Graphic Online, Ho Asigame, 2022",
+        "url": "https://www.graphic.com.gh/news/general-news/ho-asigame-centre-of-attraction-on-market-days.html"
+      },
+      "placeId": "plc-ho-central-market"
+    },
+    {
+      "market": "Kpando",
+      "district": "Kpando",
+      "regionId": "reg-volta",
+      "schedule": "every five days",
+      "note": "",
+      "source": {
+        "title": "Kpando Municipal Assembly, About",
+        "url": "https://kpma.gov.gh/about"
+      },
+      "placeId": "plc-kpando-market"
+    },
+    {
+      "market": "Dzodze",
+      "district": "Ketu North",
+      "regionId": "reg-volta",
+      "schedule": "every four days",
+      "note": "produce, smoked herrings, palm oil",
+      "source": {
+        "title": "Ketu North Municipal Assembly, District Economy",
+        "url": "https://knma.gov.gh/district-economy"
+      },
+      "placeId": "plc-dzodze-market"
+    },
+    {
+      "market": "Kpeve",
+      "district": "South Dayi",
+      "regionId": "reg-volta",
+      "schedule": "Tuesdays and Fridays",
+      "note": "",
+      "source": {
+        "title": "MOFA, South Dayi district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/303-south-dayi"
+      }
+    },
+    {
+      "market": "Peki",
+      "district": "South Dayi",
+      "regionId": "reg-volta",
+      "schedule": "every five days",
+      "note": "",
+      "source": {
+        "title": "MOFA, South Dayi district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/303-south-dayi"
+      }
+    },
+    {
+      "market": "Dzemeni",
+      "district": "South Dayi",
+      "regionId": "reg-volta",
+      "schedule": "disputed: every five days, Thursdays, or weekly",
+      "note": "fish, charcoal, cattle",
+      "source": {
+        "title": "MOFA, South Dayi district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/303-south-dayi"
+      },
+      "placeId": "plc-dzemeni-market"
+    },
+    {
+      "market": "Kpetoe",
+      "district": "Agotime-Ziope",
+      "regionId": "reg-volta",
+      "schedule": "every five days",
+      "note": "",
+      "source": {
+        "title": "MOFA, Adaklu Anyigbe district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/274-adaklu-anyigbe"
+      }
+    },
+    {
+      "market": "Ziope",
+      "district": "Agotime-Ziope",
+      "regionId": "reg-volta",
+      "schedule": "every five days",
+      "note": "",
+      "source": {
+        "title": "MOFA, Adaklu Anyigbe district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/274-adaklu-anyigbe"
+      }
+    },
+    {
+      "market": "Adaklu Waya",
+      "district": "Adaklu",
+      "regionId": "reg-volta",
+      "schedule": "every five days",
+      "note": "",
+      "source": {
+        "title": "MOFA, Adaklu Anyigbe district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/274-adaklu-anyigbe"
+      }
+    },
+    {
+      "market": "Hohoe Central",
+      "district": "Hohoe",
+      "regionId": "reg-volta",
+      "schedule": "Mondays and Fridays",
+      "note": "",
+      "source": {
+        "title": "Hohoe Municipal composite budget 2026",
+        "url": "https://mofep.gov.gh/sites/default/files/composite-budget/2026/VR/Hohoe.pdf"
+      }
+    },
+    {
+      "market": "Koloenu",
+      "district": "Hohoe",
+      "regionId": "reg-volta",
+      "schedule": "Fridays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Hohoe Municipal district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/281-hohoe-municipal"
+      }
+    },
+    {
+      "market": "Logba",
+      "district": "Afadzato South",
+      "regionId": "reg-volta",
+      "schedule": "every five days",
+      "note": "",
+      "source": {
+        "title": "MOFA, Hohoe Municipal district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/281-hohoe-municipal"
+      }
+    },
+    {
+      "market": "Have",
+      "district": "Afadzato South",
+      "regionId": "reg-volta",
+      "schedule": "Mondays and Thursdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Hohoe Municipal district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/281-hohoe-municipal"
+      }
+    },
+    {
+      "market": "Lolobi",
+      "district": "Guan",
+      "regionId": "reg-oti",
+      "schedule": "Wednesdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Hohoe Municipal district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/281-hohoe-municipal"
+      }
+    },
+    {
+      "market": "Likpe Bala",
+      "district": "Guan",
+      "regionId": "reg-oti",
+      "schedule": "Fridays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Hohoe Municipal district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/281-hohoe-municipal"
+      }
+    },
+    {
+      "market": "Wli",
+      "district": "Hohoe",
+      "regionId": "reg-volta",
+      "schedule": "Wednesdays",
+      "note": "",
+      "source": {
+        "title": "Hohoe Municipal composite budget 2026",
+        "url": "https://mofep.gov.gh/sites/default/files/composite-budget/2026/VR/Hohoe.pdf"
+      }
+    },
+    {
+      "market": "Fodome Helu",
+      "district": "Hohoe",
+      "regionId": "reg-volta",
+      "schedule": "Thursdays",
+      "note": "",
+      "source": {
+        "title": "Hohoe Municipal composite budget 2026",
+        "url": "https://mofep.gov.gh/sites/default/files/composite-budget/2026/VR/Hohoe.pdf"
+      }
+    },
+    {
+      "market": "Fodome Amle",
+      "district": "Hohoe",
+      "regionId": "reg-volta",
+      "schedule": "Wednesdays",
+      "note": "",
+      "source": {
+        "title": "Hohoe Municipal composite budget 2026",
+        "url": "https://mofep.gov.gh/sites/default/files/composite-budget/2026/VR/Hohoe.pdf"
+      }
+    },
+    {
+      "market": "Akpafu Mempeasem",
+      "district": "Guan",
+      "regionId": "reg-oti",
+      "schedule": "Wednesdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Hohoe Municipal district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/281-hohoe-municipal"
+      }
+    },
+    {
+      "market": "Santrokofi",
+      "district": "Guan",
+      "regionId": "reg-oti",
+      "schedule": "Saturdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Hohoe Municipal district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/281-hohoe-municipal"
+      }
+    },
+    {
+      "market": "New Ayoma",
+      "district": "Jasikan",
+      "regionId": "reg-oti",
+      "schedule": "every five days",
+      "note": "",
+      "source": {
+        "title": "MOFA, Jasikan district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/283-jasikan"
+      }
+    },
+    {
+      "market": "Ketsi Nkwanta",
+      "district": "Jasikan",
+      "regionId": "reg-oti",
+      "schedule": "Tuesdays and Fridays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Jasikan district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/283-jasikan"
+      }
+    },
+    {
+      "market": "Jasikan",
+      "district": "Jasikan",
+      "regionId": "reg-oti",
+      "schedule": "Fridays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Jasikan district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/283-jasikan"
+      }
+    },
+    {
+      "market": "Kute",
+      "district": "Jasikan",
+      "regionId": "reg-oti",
+      "schedule": "Tuesdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Jasikan district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/283-jasikan"
+      }
+    },
+    {
+      "market": "Odumase",
+      "district": "Jasikan",
+      "regionId": "reg-oti",
+      "schedule": "Thursdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Jasikan district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/283-jasikan"
+      }
+    },
+    {
+      "market": "Dodo-Amanfrom",
+      "district": "Kadjebi",
+      "regionId": "reg-oti",
+      "schedule": "Thursdays",
+      "note": "busiest in the district",
+      "source": {
+        "title": "MOFA, Kadjebi district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/284-kadjebi"
+      }
+    },
+    {
+      "market": "Kadjebi",
+      "district": "Kadjebi",
+      "regionId": "reg-oti",
+      "schedule": "Tuesdays and Fridays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Kadjebi district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/284-kadjebi"
+      }
+    },
+    {
+      "market": "Ahamansu",
+      "district": "Kadjebi",
+      "regionId": "reg-oti",
+      "schedule": "Mondays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Kadjebi district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/284-kadjebi"
+      }
+    },
+    {
+      "market": "Poase-Cement",
+      "district": "Kadjebi",
+      "regionId": "reg-oti",
+      "schedule": "Wednesdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Kadjebi district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/284-kadjebi"
+      }
+    },
+    {
+      "market": "Pampawie",
+      "district": "Kadjebi",
+      "regionId": "reg-oti",
+      "schedule": "Wednesdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Kadjebi district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/284-kadjebi"
+      }
+    },
+    {
+      "market": "Pepesu",
+      "district": "Kadjebi",
+      "regionId": "reg-oti",
+      "schedule": "Fridays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Kadjebi district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/284-kadjebi"
+      }
+    },
+    {
+      "market": "Dapaa",
+      "district": "Kadjebi",
+      "regionId": "reg-oti",
+      "schedule": "Thursdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Kadjebi district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/284-kadjebi"
+      }
+    },
+    {
+      "market": "Wawaso",
+      "district": "Kadjebi",
+      "regionId": "reg-oti",
+      "schedule": "Fridays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Kadjebi district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/284-kadjebi"
+      }
+    },
+    {
+      "market": "Kete Krachi",
+      "district": "Krachi West",
+      "regionId": "reg-oti",
+      "schedule": "Mondays and Thursdays",
+      "note": "yams, fish, maize, sheep and goats",
+      "source": {
+        "title": "MOFA, Krachi West district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/294-krachi-west"
+      }
+    },
+    {
+      "market": "Chinderi",
+      "district": "Krachi Nchumuru",
+      "regionId": "reg-oti",
+      "schedule": "Mondays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Krachi West district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/294-krachi-west"
+      }
+    },
+    {
+      "market": "Zongo-Macheri",
+      "district": "Krachi West",
+      "regionId": "reg-oti",
+      "schedule": "Wednesdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Krachi West district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/294-krachi-west"
+      }
+    },
+    {
+      "market": "Borae",
+      "district": "Krachi West",
+      "regionId": "reg-oti",
+      "schedule": "Fridays",
+      "note": "maize, yams, fish for Accra",
+      "source": {
+        "title": "MOFA, Krachi West district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/294-krachi-west"
+      }
+    },
+    {
+      "market": "Banda (Krachi)",
+      "district": "Krachi West",
+      "regionId": "reg-oti",
+      "schedule": "Thursdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Krachi West district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/294-krachi-west"
+      }
+    },
+    {
+      "market": "Kwaakue",
+      "district": "Krachi West",
+      "regionId": "reg-oti",
+      "schedule": "Fridays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Krachi West district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/294-krachi-west"
+      }
+    },
+    {
+      "market": "Ntewusae",
+      "district": "Krachi West",
+      "regionId": "reg-oti",
+      "schedule": "Wednesdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Krachi West district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/294-krachi-west"
+      }
+    },
+    {
+      "market": "Ehjamankyene",
+      "district": "Krachi West",
+      "regionId": "reg-oti",
+      "schedule": "Tuesdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Krachi West district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/294-krachi-west"
+      }
+    },
+    {
+      "market": "Kpassa and Damanko",
+      "district": "Nkwanta North",
+      "regionId": "reg-oti",
+      "schedule": "six-day cycle, same day",
+      "note": "",
+      "source": {
+        "title": "MOFA, Nkwanta North district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/296-nkwanta-north"
+      }
+    },
+    {
+      "market": "Sibi, Nabu, Danlare, Mamakura",
+      "district": "Nkwanta North",
+      "regionId": "reg-oti",
+      "schedule": "six-day cycle",
+      "note": "",
+      "source": {
+        "title": "MOFA, Nkwanta North district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/296-nkwanta-north"
+      }
+    },
+    {
+      "market": "Kabonwule",
+      "district": "Nkwanta North",
+      "regionId": "reg-oti",
+      "schedule": "Tuesdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Nkwanta North district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/296-nkwanta-north"
+      }
+    },
+    {
+      "market": "Tinjase",
+      "district": "Nkwanta North",
+      "regionId": "reg-oti",
+      "schedule": "disputed: Thursdays or six-day cycle",
+      "note": "",
+      "source": {
+        "title": "MOFA, Nkwanta North district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/296-nkwanta-north"
+      }
+    },
+    {
+      "market": "Nkwanta",
+      "district": "Nkwanta South",
+      "regionId": "reg-oti",
+      "schedule": "Mondays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Nkwanta South district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/300-nkwanta-south"
+      }
+    },
+    {
+      "market": "Kabiti",
+      "district": "Nkwanta South",
+      "regionId": "reg-oti",
+      "schedule": "Wednesdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Nkwanta South district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/300-nkwanta-south"
+      }
+    },
+    {
+      "market": "Bonakye",
+      "district": "Nkwanta South",
+      "regionId": "reg-oti",
+      "schedule": "Saturdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Nkwanta South district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/300-nkwanta-south"
+      }
+    },
+    {
+      "market": "Brewaniase",
+      "district": "Nkwanta South",
+      "regionId": "reg-oti",
+      "schedule": "Fridays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Nkwanta South district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/300-nkwanta-south"
+      }
+    },
+    {
+      "market": "Kue",
+      "district": "Nkwanta South",
+      "regionId": "reg-oti",
+      "schedule": "Tuesdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Nkwanta South district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/300-nkwanta-south"
+      }
+    },
+    {
+      "market": "Pawa",
+      "district": "Nkwanta South",
+      "regionId": "reg-oti",
+      "schedule": "Thursdays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Nkwanta South district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/300-nkwanta-south"
+      }
+    },
+    {
+      "market": "Keri",
+      "district": "Nkwanta South",
+      "regionId": "reg-oti",
+      "schedule": "Sundays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Nkwanta South district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/300-nkwanta-south"
+      }
+    },
+    {
+      "market": "Kecheibi",
+      "district": "Nkwanta South",
+      "regionId": "reg-oti",
+      "schedule": "Fridays",
+      "note": "",
+      "source": {
+        "title": "MOFA, Nkwanta South district profile",
+        "url": "https://mofa.gov.gh/site/index.php/directorates/63-district-directorates/district-volta/300-nkwanta-south"
+      }
+    },
+    {
+      "market": "Madina",
+      "district": "La Nkwantanang Madina",
+      "regionId": "reg-greater-accra",
+      "schedule": "daily; Wednesdays and Saturdays busiest",
+      "note": "",
+      "source": {
+        "title": "Graphic Online, Madina Market, 2026",
+        "url": "https://www.graphic.com.gh/lifestyle/life/madina-market-grapples-with-congestion-after-decades-of-growth.html"
+      },
+      "placeId": "plc-madina-market"
+    },
+    {
+      "market": "Nima (Kasoa Mamudu)",
+      "district": "Ayawaso East",
+      "regionId": "reg-greater-accra",
+      "schedule": "daily; Wednesday main day",
+      "note": "",
+      "source": {
+        "title": "Wikipedia, Nima market",
+        "url": "https://en.wikipedia.org/wiki/Nima_market"
+      },
+      "placeId": "plc-nima-market"
+    }
+  ]
+}

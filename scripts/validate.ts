@@ -15,6 +15,10 @@ import {
   RegionSchema,
   RhythmSchema,
   WritingSchema,
+  CustomSchema,
+  SportSchema,
+  TransportSchema,
+  MarketDaySchema,
 } from "../src/lib/schema";
 
 const DATA_DIR = path.join(process.cwd(), "data");
@@ -38,6 +42,9 @@ const collections = [
   { name: "writings", file: "writings.json", schema: z.array(WritingSchema) },
   { name: "stories", file: "stories.json", schema: z.array(StorySchema) },
   { name: "recordings", file: "recordings.json", schema: z.array(RecordingSchema) },
+  { name: "customs", file: "customs.json", schema: z.array(CustomSchema) },
+  { name: "sport", file: "sport.json", schema: z.array(SportSchema) },
+  { name: "transport", file: "transport.json", schema: z.array(TransportSchema) },
 ] as const;
 
 let hasErrors = false;
@@ -107,6 +114,21 @@ for (const [colName, items] of Object.entries(parsed)) {
         }
       }
     }
+  }
+}
+
+// The market-day calendar has no ids of its own: each row names a region and, where the market is also a place, that place.
+{
+  const result = z.array(MarketDaySchema).safeParse(loadJson("market-days.json"));
+  if (!result.success) {
+    console.error("❌ Schema error in data/market-days.json:", result.error.format());
+    hasErrors = true;
+  } else {
+    for (const m of result.data) {
+      if (!regionIds.has(m.regionId)) { console.error(`❌ market-days/${m.market} references unknown regionId: ${m.regionId}`); hasErrors = true; }
+      if (m.placeId && !allIds.has(m.placeId)) { console.error(`❌ market-days/${m.market} references unknown placeId: ${m.placeId}`); hasErrors = true; }
+    }
+    console.log(`✓ data/market-days.json (${result.data.length} markets)`);
   }
 }
 

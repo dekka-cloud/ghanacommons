@@ -6,10 +6,10 @@ import { RhythmExplorer } from "@/components/explorers";
 import { GhanaMap, Gloss, type PlaceKind } from "@/components/instruments";
 import { Connected, Facts, Glyph, JsonLd, Photo, Sources } from "@/components/parts";
 import { Player } from "@/components/Player";
-import { allEntries, getConnectedEntries, getEntriesForRegion, type UnifiedEntry } from "@/lib/data";
+import { allEntries, getConnectedEntries, getEntriesForRegion, marketDays, stageWord, type UnifiedEntry } from "@/lib/data";
 import { project } from "@/lib/geo";
 import { photosOf, pictureFor, picturesOf } from "@/lib/media";
-import type { Artifact, Festival, Food, People, Place, Proverb, Recording, Region, Rhythm, Story } from "@/lib/schema";
+import type { Artifact, Custom, Festival, Food, People, Place, Proverb, Recording, Region, Rhythm, Sport, Story, Transport } from "@/lib/schema";
 import { collectionFor, entryFor, shareCard, getCollection, hrefFor, langCode, MONTHS, parseCoordinates, peopleName, plainCase, regionName, SITE, slugOf } from "@/lib/site";
 import { dateWords, formulas, minutes, paragraphs } from "@/lib/tales";
 import { glossOf, mapRegions, placeKind, sentenceList } from "@/lib/view";
@@ -210,6 +210,7 @@ function Aside({ e }: { e: UnifiedEntry }) {
               ["Town", p.town],
               ["Date", p.era],
               ["Kind", plainCase(p.category)],
+              ["Market days", p.marketDays ?? marketDays.find((m) => m.placeId === p.id)?.schedule],
               ["Listing", p.unescoStatus],
               ["Coordinates", p.coordinates],
               ["Regions", <RegionLinks key="r" ids={p.regionIds} />],
@@ -264,7 +265,71 @@ function Aside({ e }: { e: UnifiedEntry }) {
         />
       );
     }
+    case "custom": {
+      const x = e.raw as Custom;
+      return (
+        <>
+          <MiniMap lit={x.regionIds} label={`Regions where ${x.name} is kept`} />
+          <Facts
+            rows={[
+              ["Stage of life", stageWord(x.stage)],
+              ["Also called", x.otherNames.length ? x.otherNames.join(", ") : null],
+              ["Peoples", x.peopleIds.length ? <PeopleLinks key="p" ids={x.peopleIds} /> : "Across Ghana"],
+              ["Regions", x.regionIds.length ? <RegionLinks key="r" ids={x.regionIds} /> : null],
+            ]}
+          />
+        </>
+      );
+    }
+    case "sport": {
+      const x = e.raw as Sport;
+      return (
+        <Facts
+          rows={[
+            ["Sport", x.sport],
+            ["Date", dateWords(x.date)],
+            ["Place", x.place],
+            ...x.people.map((p): [string, React.ReactNode] => [p.role.charAt(0).toUpperCase() + p.role.slice(1), p.name]),
+            ["Regions", x.regionIds.length ? <RegionLinks key="r" ids={x.regionIds} /> : null],
+          ]}
+        />
+      );
+    }
+    case "transport": {
+      const x = e.raw as Transport;
+      const at = x.coordinates ? parseCoordinates(x.coordinates) : null;
+      return (
+        <>
+          {at && <MiniMap pin={{ ...project(at.lat, at.lon), kind: "site" }} label={`${x.name} on the map of Ghana`} />}
+          <Facts
+            rows={[
+              ["Kind", x.kind],
+              ["Town", x.town],
+              ["Year", x.year],
+              ["Regions", x.regionIds.length ? <RegionLinks key="r" ids={x.regionIds} /> : null],
+            ]}
+          />
+        </>
+      );
+    }
   }
+}
+
+function Words({ words }: { words: Array<{ term: string; meaning: string; language?: string }> }) {
+  if (!words.length) return null;
+  return (
+    <section className="part">
+      <h2 className="t-h3">In their words</h2>
+      <dl className="words">
+        {words.map((w) => (
+          <div key={w.term}>
+            <dt lang={langCode(w.language)}>{w.term}</dt>
+            <dd>{w.meaning}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+  );
 }
 
 function Body({ e }: { e: UnifiedEntry }) {
@@ -338,11 +403,49 @@ function Body({ e }: { e: UnifiedEntry }) {
         </section>
       );
     }
+    case "custom": {
+      const x = e.raw as Custom;
+      return (
+        <>
+          {x.rites.length ? (
+            <section className="part">
+              <h2 className="t-h3">What happens</h2>
+              <ol className="plain steps">
+                {x.rites.map((r) => (
+                  <li key={r}>{r}</li>
+                ))}
+              </ol>
+            </section>
+          ) : null}
+          {x.objects.length ? (
+            <section className="part">
+              <h2 className="t-h3">What is used</h2>
+              <ul className="plain">
+                {x.objects.map((o) => (
+                  <li key={o}>{o}</li>
+                ))}
+              </ul>
+            </section>
+          ) : null}
+          <Words words={x.words} />
+          {x.today ? (
+            <section className="part stack">
+              <h2 className="t-h3">Today</h2>
+              <p className="t-body">{x.today}</p>
+            </section>
+          ) : null}
+        </>
+      );
+    }
+    case "transport": {
+      const x = e.raw as Transport;
+      return <Words words={x.words} />;
+    }
     case "place": {
       const p = e.raw as Place;
       return (
         <section className="part stack">
-          <h2 className="t-h3">The building</h2>
+          <h2 className="t-h3">{p.category === "Market" ? "The market" : "The building"}</h2>
           <p className="t-body">{p.architecturalNotes}</p>
         </section>
       );
@@ -415,7 +518,7 @@ export default async function RecordPage({ params }: { params: Params }) {
   if (!e || !c) notFound();
 
   const connected = e.kind === "region" ? getEntriesForRegion(e.id) : getConnectedEntries(e).filter((x) => x.kind !== "region");
-  const photos = e.kind === "place" ? photosOf(e.id) : [];
+  const photos = e.kind === "place" || e.kind === "sport" ? photosOf(e.id) : [];
   const picture = photos[0] ?? pictureFor(e.id);
   const proverb = e.kind === "proverb" ? (e.raw as Proverb) : null;
   const rhythm = e.kind === "rhythm" ? rhythmViews.find((r) => r.id === e.id) : null;

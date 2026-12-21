@@ -181,6 +181,7 @@ export function glossOf(p: Proverb): { words: string[]; gloss: string[]; lang?: 
 /** What kind of place a record is, read from its name, which picks the drawing that marks it on the map. */
 export function placeKind(p: { name: string; category: string }): PlaceKind {
   const n = p.name;
+  if (p.category === "Market") return /night/i.test(n) ? "night" : /bead|kente|cloth|kantamanto/i.test(n) ? "craft" : "market";
   if (/mosque/i.test(n)) return "mosque";
   if (/cathedral|basilica|church/i.test(n)) return "church";
   if (/palace/i.test(n)) return "palace";
@@ -234,7 +235,8 @@ const truePins: MapPin[] = places.flatMap((p) => {
   return [{ id: p.id, ...project(at.lat, at.lon), kind: placeKind(p), name, town: shortTown(p.town), label: `${name}, ${shortTown(p.town)}`, href: hrefFor(p.id) }];
 });
 
-export const placePins: MapPin[] = spread(truePins, 25, 40);
+export const placePins: MapPin[] = spread(truePins.filter((p) => !p.id || places.find((x) => x.id === p.id)?.category !== "Market"), 25, 40);
+export const marketPins: MapPin[] = spread(truePins.filter((p) => places.find((x) => x.id === p.id)?.category === "Market"), 25, 40);
 
 /** A dozen places for the home page map, chosen to take in every kind and every part of the country. */
 const TOUR = ["plc-larabanga", "plc-elmina", "plc-manhyia", "plc-tongo-hills", "plc-nzulezo", "plc-wa-naa-palace", "plc-navrongo-cathedral", "plc-salaga", "plc-fort-prinzenstein", "plc-nalerigu-wall", "plc-tano-boase", "plc-osu-castle", "plc-gbewaa-palace", "plc-shiare"];
