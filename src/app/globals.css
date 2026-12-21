@@ -1168,25 +1168,15 @@ html.dark .api-ok { background: oklch(0.32 0.06 150); color: oklch(0.86 0.1 150)
 @media (prefers-reduced-motion: reduce) { .routes path { transition: none; } }
 .trotro { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 80px); align-items: center; margin-top: clamp(24px, 4vw, 48px); }
 .trotro-van { display: block; width: 100%; max-width: 520px; height: auto; overflow: visible; }
-.tv-shell { fill: var(--bg); stroke: var(--ink); stroke-width: 1.6; }
-.tv-line { fill: none; stroke: var(--ink); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
-.tv-thin { stroke-width: 1; opacity: 0.45; }
-.tv-load { fill: var(--wash); stroke: var(--ink); stroke-width: 1.4; }
-.tv-tyre { fill: #17191b; stroke: var(--ink); stroke-width: 1.2; }
-.tv-glass { fill: #1d2124; stroke: var(--ink); stroke-width: 1.6; }
-.tv-shine { stroke: #fff; stroke-width: 7; opacity: 0.07; stroke-linecap: round; }
-.tv-arm { stroke: #2a2d30; stroke-width: 3; stroke-linecap: round; }
-.tv-blade { stroke: #0e0f10; stroke-width: 4.5; stroke-linecap: round; }
-.tv-pivot { fill: #2a2d30; stroke: #5a5f63; stroke-width: 1; }
-.tv-lamp { fill: #b8322a; stroke: var(--ink); stroke-width: 1.2; }
-.tv-amber { fill: #e0a030; stroke: var(--ink); stroke-width: 1.2; }
-.tv-band { stroke: var(--accent); stroke-width: 5; }
-.tv-plate { fill: #f4f1e6; stroke: var(--ink); stroke-width: 1.2; }
-.tv-plate-text { font-size: 11px; font-weight: 600; text-anchor: middle; fill: #0b0b0c; letter-spacing: 0.06em; font-variant-numeric: tabular-nums; }
-.tv-bumper { fill: #17191b; stroke: var(--ink); stroke-width: 1.2; }
-.tv-shadow { fill: var(--ink); opacity: 0.08; }
-.tv-words { font-weight: 700; letter-spacing: -0.01em; text-anchor: middle; fill: #f6efd9; }
-.tv-shade { fill: oklch(0.62 0.15 165); }
+.tv-line { fill: none; stroke: var(--ink); stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; }
+.tv-body { fill: var(--bg); }
+.tv-thin { stroke-width: 0.75; opacity: 0.5; }
+.tv-glass { fill: var(--wash); stroke: var(--ink); stroke-width: 1.25; }
+.tv-shine { stroke: var(--line); stroke-width: 1; fill: none; stroke-linecap: round; }
+.tv-blade { stroke: var(--ink); stroke-width: 2.5; stroke-linecap: round; }
+.tv-ground { stroke: var(--line); stroke-width: 1; }
+.tv-plate { font-size: 9px; text-anchor: middle; fill: var(--ink); letter-spacing: 0.04em; font-variant-numeric: tabular-nums; }
+.tv-words { font-weight: 500; letter-spacing: -0.02em; text-anchor: middle; fill: var(--accent); }
 .trotro-say { display: grid; gap: 10px; align-content: start; }
 .trotro-term { font-size: clamp(30px, 3.4vw, 48px); letter-spacing: -0.025em; line-height: 1.05; }
 .trotro-term:hover { color: var(--accent); }
