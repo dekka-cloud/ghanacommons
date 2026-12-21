@@ -12,6 +12,7 @@ export function Faceted({
   page = 12,
   noun,
   className = "rows",
+  initial,
 }: {
   /** `tags[i]` is the item's value under `facets[i]`. */
   items: Array<{ id: string; tags: string[]; node: React.ReactNode }>;
@@ -19,8 +20,10 @@ export function Faceted({
   page?: number;
   noun: string;
   className?: string;
+  /** The choice each row starts on, when the page should open on one part of the list. */
+  initial?: string[];
 }) {
-  const [picked, setPicked] = useState<string[]>(() => facets.map(() => ""));
+  const [picked, setPicked] = useState<string[]>(() => facets.map((_, i) => initial?.[i] ?? ""));
   const [pages, setPages] = useState(1);
   const shown = useMemo(() => items.filter((it) => picked.every((p, i) => !p || it.tags[i] === p)), [items, picked]);
   const pick = (i: number, value: string) => {

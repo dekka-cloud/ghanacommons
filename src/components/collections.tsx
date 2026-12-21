@@ -236,6 +236,7 @@ function Recordings() {
         <Faceted
           noun="recordings"
           page={14}
+          initial={["Sound"]}
           facets={[
             { label: "Sound or film", values: ["Sound", "Film"].filter((m) => list.some((r) => mediumWord(r) === m)) },
             { label: "Decade", values: Array.from(new Set(list.map((r) => decadeOf(r.date)).filter(Boolean))) },
