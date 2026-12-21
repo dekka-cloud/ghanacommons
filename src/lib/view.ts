@@ -181,6 +181,7 @@ export function glossOf(p: Proverb): { words: string[]; gloss: string[]; lang?: 
 /** What kind of place a record is, read from its name, which picks the drawing that marks it on the map. */
 export function placeKind(p: { name: string; category: string }): PlaceKind {
   const n = p.name;
+  if (p.category === "Gallery & Art Space") return "gallery";
   if (p.category === "Market") return /night/i.test(n) ? "night" : /bead|kente|cloth|kantamanto/i.test(n) ? "craft" : "market";
   if (/mosque/i.test(n)) return "mosque";
   if (/cathedral|basilica|church/i.test(n)) return "church";
@@ -236,6 +237,8 @@ const truePins: MapPin[] = places.flatMap((p) => {
 });
 
 export const placePins: MapPin[] = spread(truePins.filter((p) => !p.id || places.find((x) => x.id === p.id)?.category !== "Market"), 25, 40);
+/** Pins for a chosen set of places, such as the galleries in Art or the weaving towns in Fashion. */
+export const pinsFor = (ids: Set<string>): MapPin[] => spread(truePins.filter((p) => ids.has(p.id)), 25, 40);
 export const marketPins: MapPin[] = spread(truePins.filter((p) => places.find((x) => x.id === p.id)?.category === "Market"), 25, 40);
 
 /** A dozen places for the home page map, chosen to take in every kind and every part of the country. */

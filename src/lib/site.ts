@@ -1,3 +1,4 @@
+import viewsRaw from "../../data/views.json";
 import {
   allEntries,
   artifacts,
@@ -39,7 +40,9 @@ export type CollectionKey =
   | "customs"
   | "markets"
   | "transport"
-  | "sport";
+  | "sport"
+  | "art"
+  | "fashion";
 
 export interface Collection {
   key: CollectionKey;
@@ -61,6 +64,8 @@ const SYMBOL_IDS = new Set(symbols.map((s) => s.id));
 export const markets = places.filter((p) => p.category === "Market");
 export const historicPlaces = places.filter((p) => p.category !== "Market");
 const MARKET_IDS = new Set(markets.map((m) => m.id));
+/** Art and Fashion gather records that keep their own pages in other collections. */
+export const views = viewsRaw as { art: string[]; fashion: string[] };
 
 const every: Collection[] = [
   { key: "regions", title: "Regions", count: regions.length, hue: 149, api: "regions", blurb: "Sixteen regions, each linked to its capital, languages, peoples, festivals and food." },
@@ -77,6 +82,8 @@ const every: Collection[] = [
   { key: "places", title: "Places", count: historicPlaces.length, hue: 247, api: "places", blurb: "Forts, palaces, mosques and shrines, from Larabanga in the north to the castles on the coast." },
   { key: "markets", title: "Markets", count: markets.length, hue: 66, api: "markets", blurb: "Markets and the days they meet, from Kejetia and Makola to the six-day round of Dagbon and the three-day round of the Upper East." },
   { key: "transport", title: "Transport", count: transport.length, hue: 165, api: "transport", blurb: "Trotros, lorry stations and the slogans painted on them, with the routes of Accra mapped from open survey data." },
+  { key: "art", title: "Art", count: views.art.length, hue: 296, api: "art", blurb: "Carvers and painters, coffin makers and the artists of today, with the galleries where their work is shown and their own words about it." },
+  { key: "fashion", title: "Fashion", count: views.fashion.length, hue: 8, api: "fashion", blurb: "Kente, smocks, beads, wax prints and hair, from the weaving towns and bead markets to the fashion weeks of Accra." },
   { key: "sport", title: "Sport", count: sport.length, hue: 132, api: "sport", blurb: "The matches, fights and athletes Ghana remembers, from the Africa Cup wins of the 1960s to the boxers of Bukom." },
   { key: "recordings", title: "Recordings", count: recordings.length, hue: 198, api: "recordings", blurb: "Songs, drumming, speeches and newsreels from the Gold Coast and Ghana. Each is linked to the archive that holds it, and plays here where its licence allows." },
   { key: "archives", title: "Archives", count: directory.length, hue: 182, api: "directory", blurb: "Outside archives, museums and datasets worth knowing, each one checked and linked." },

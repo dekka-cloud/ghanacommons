@@ -176,6 +176,8 @@ export const PlaceSchema = z.object({
     "Historic Trail & Defence Site",
     "Market",
     "Sport & Leisure Venue",
+    "Gallery & Art Space",
+    "Textile Works",
   ]),
   /** For a market: the days it meets, in words ("every six days, with Tamale", "Monday and Thursday"). */
   marketDays: z.string().optional(),

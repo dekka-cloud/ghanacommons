@@ -132,6 +132,16 @@ for (const [colName, items] of Object.entries(parsed)) {
   }
 }
 
+// Art and Fashion gather records that live in other collections, so each name in their lists must be a record.
+{
+  const views = loadJson("views.json") as Record<string, string[]>;
+  for (const [view, ids] of Object.entries(views)) {
+    for (const id of ids) if (!allIds.has(id)) { console.error(`❌ views/${view} names an unknown record: ${id}`); hasErrors = true; }
+    if (new Set(ids).size !== ids.length) { console.error(`❌ views/${view} names a record twice`); hasErrors = true; }
+    console.log(`✓ data/views.json ${view} (${ids.length} records)`);
+  }
+}
+
 // Rhythm track step-length check
 for (const r of parsed.rhythms) {
   const stepCount = Number(r.stepCount);

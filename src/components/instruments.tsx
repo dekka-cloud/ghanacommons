@@ -47,7 +47,8 @@ export type PlaceKind =
   | "site"
   | "market"
   | "craft"
-  | "night";
+  | "night"
+  | "gallery";
 
 /** Each kind of place drawn after the buildings themselves, on a 24 by 24 grid and standing on the line y = 21. `d` is the body, and `hi` is the one detail picked out in colour. */
 export const PLACE_KINDS: Record<
@@ -129,6 +130,13 @@ export const PLACE_KINDS: Record<
     one: "Night market",
     d: "M2.5 9.500a9.500 5 0 0 1 19 0zM11.300 9.500h1.400v6.500h-1.400zM3.500 16h17v1.600h-17zM4.700 17.600h1.400V21H4.700zM17.900 17.600h1.400V21h-1.400z",
     hi: "M18.300 9.500h.6v1.300h-.6zM18.600 10.800a1.600 1.600 0 1 1 0 3.200 1.600 1.600 0 0 1 0-3.200z",
+  },
+  // A framed picture hung on a wall, on its cord.
+  gallery: {
+    label: "Galleries and studios",
+    one: "Gallery",
+    d: "M12 2.500 6.500 8h1.700L12 4.200 15.800 8h1.700zM3 8.500h18V21H3zM5 10.500v8.500h14v-8.500z",
+    hi: "M7 17.500l3.500-4.500 2.500 3 1.800-2 2.700 3.500z",
   },
   // A memorial stone on its steps.
   site: {
@@ -417,7 +425,7 @@ export function PlayButton({
       style={style}
       aria-pressed={playing}
       aria-label={playing ? `Stop ${name}` : `Play ${name}`}
-      onClick={() => toggle(playable)}
+      onClick={() => toggle(playable, { name })}
     >
       <svg viewBox="0 0 10 10" aria-hidden="true">
         {playing ? (

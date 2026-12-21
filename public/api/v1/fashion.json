@@ -1,0 +1,3018 @@
+{
+  "project": "Ghana Commons",
+  "homepage": "https://ghanacommons.org",
+  "license": "CC BY-SA 4.0 / CC0 (see individual record sources)",
+  "version": "v1",
+  "collection": "fashion",
+  "count": 84,
+  "generatedAt": "2026-12-21T12:00:00.993Z",
+  "data": [
+    {
+      "id": "plc-bonwire",
+      "catalogCode": "GH-PLC-010",
+      "name": "Bonwire Kente Weaving Village",
+      "town": "Bonwire",
+      "coordinates": "6.7875° N, 1.4711° W",
+      "era": "17th century to present",
+      "category": "Royal Palace & Craft Centre",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Historic center of Asante Kente weaving northeast of Kumasi, where weavers operate narrow-strip double-heddle looms in open community pavilions.",
+      "architecturalNotes": "Open-sided weaving sheds aligned so warp threads stretch across the yard to weighted dragstones.",
+      "relatedIds": [
+        "art-kente-adwenasa",
+        "plc-manhyia"
+      ],
+      "sources": [
+        {
+          "title": "The Global Registry of Kente Weavers and Cloth",
+          "institution": "The Kente Registry",
+          "url": "https://www.kenteregistry.org/"
+        }
+      ]
+    },
+    {
+      "id": "plc-adanwomase",
+      "catalogCode": "GH-PLC-099",
+      "name": "Adanwomase kente village",
+      "town": "Adanwomase",
+      "coordinates": "6.8125° N, 1.4757° W",
+      "era": "Weaving since 1697 by tradition",
+      "category": "Royal Palace & Craft Centre",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante",
+        "ppl-akan"
+      ],
+      "summary": "Adanwomase is a kente weaving town about two kilometres from Bonwire, and around half its people work in the craft. Its tradition says that in 1697 the Asantehene had weavers from Adanwomase, Asotwe, Bonwire and Wonoo sent to learn strip weaving at Bontuku, in what is now Ivory Coast. They came back with pattern samples called sesea, which are still kept in the kente chief's house. Five weaving houses here weave for the Asantehene alone, and their weavers swear an oath to keep his designs secret.",
+      "architecturalNotes": "In the community workshop visitors can try spinning, warping and weaving. The tour goes on to the chief's palace, a healer's shrine and a house said to be more than 300 years old.",
+      "relatedIds": [
+        "plc-bonwire",
+        "art-kente-adwenasa",
+        "plc-ntonso",
+        "plc-manhyia"
+      ],
+      "sources": [
+        {
+          "title": "Adanwomase",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Adanwomase",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Adanwomase Kente Village",
+          "institution": "Visit Ghana (Ghana Tourism Authority)",
+          "url": "https://visitghana.com/adanwomase-kente-village/",
+          "year": "2025"
+        },
+        {
+          "title": "The Sasea and Royal Kente Weavers of Adanwomase",
+          "institution": "Adanwomase Kente Weavers",
+          "url": "https://adanwomase.com/the-sasea-and-royal-kente-weavers-of-adanwomase/",
+          "year": "2019"
+        }
+      ]
+    },
+    {
+      "id": "plc-sakora-wonoo",
+      "catalogCode": "GH-PLC-255",
+      "name": "Sakora Wonoo kente village",
+      "town": "Sakora Wonoo",
+      "coordinates": "6.7958° N, 1.5028° W",
+      "era": "Weaving village",
+      "category": "Royal Palace & Craft Centre",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante",
+        "ppl-akan"
+      ],
+      "summary": "Sakora Wonoo, in the Kwabre East district north-east of Kumasi, is one of the Asante kente weaving towns, with Bonwire, Adanwomase and Ntonso nearby. When kente gained geographical indication status in September 2025, Sakora Wonoo was named with Bonwire and Agotime Kpetoe as a town where kente is traditionally woven. Its weavers and their apprentices were among those studied in a survey of kente and modern fashion, and an Open University film crew recorded weaving there.",
+      "architecturalNotes": "Weavers work on narrow-strip treadle looms, and the strips are sewn edge to edge into cloth.",
+      "relatedIds": [
+        "plc-bonwire",
+        "plc-adanwomase",
+        "plc-ntonso",
+        "plc-kpetoe"
+      ],
+      "sources": [
+        {
+          "title": "Sakora Wonoo",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sakora_Wonoo",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Kente cloth",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kente_cloth",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "The impact of kente weaving on the development of contemporary fashion in Ghana: a case study of Bonwire, Adanwomase, Sakora Wonoo",
+          "institution": "University of Education, Winneba, Institutional Repository",
+          "url": "https://ir.uew.edu.gh/bitstream/handle/123456789/2939/The%20impact%20of%20kente%20weaving%20on%20the%20development%20of%20contemporary%20fashion%20in%20Ghana%20%28casestudy%20of%20bonwire%2c%20adanwomase%2c%20sakora%20wonoo%20in%20Ashanti%20Region%29.pdf?isAllowed=y&sequence=1",
+          "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-ntonso",
+      "catalogCode": "GH-PLC-098",
+      "name": "Ntonso adinkra village",
+      "town": "Ntonso",
+      "coordinates": "6.8297° N, 1.5200° W",
+      "era": "Adinkra printing centre",
+      "category": "Royal Palace & Craft Centre",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante",
+        "ppl-akan"
+      ],
+      "summary": "Ntonso, about 15 kilometres north of Kumasi, is the country's largest producer of adinkra cloth and the one place where it is still made from start to finish by local methods. The cloth was first worn only at funerals in Asante, in black, brown and red. It is now made in every colour and worn across Ghana.",
+      "architecturalNotes": "The town has a visitor centre. On the walking tour visitors prepare dye, dye cloth, stamp it with adinkra symbols and embroider the stamped cloth.",
+      "relatedIds": [
+        "plc-bonwire",
+        "plc-adanwomase",
+        "plc-ahwiaa"
+      ],
+      "sources": [
+        {
+          "title": "Ntonso Adinkra Cloth Village",
+          "institution": "Visit Ghana (Ghana Tourism Authority)",
+          "url": "https://visitghana.com/ntonso-adinkra-cloth-village/",
+          "year": "2025"
+        },
+        {
+          "title": "Ntonso",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ntonso",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-kpetoe",
+      "catalogCode": "GH-PLC-103",
+      "name": "Agotime Kpetoe kente weaving",
+      "town": "Kpetoe",
+      "coordinates": "6.5472° N, 0.6972° E",
+      "era": "Weaving for about 300 years by tradition",
+      "category": "Royal Palace & Craft Centre",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [],
+      "summary": "Kpetoe is a town in Agotime-Ziope District. The 37 towns and villages of the Agotime Traditional Area hold that kente weaving began with them some 300 years ago. Weavers here count more than 150 named patterns, among them Tritriku, Trekake, Atixali and Fatia. Since 1995 the area has held Agbamevorza, the kente festival, every year, with a weaving competition.",
+      "architecturalNotes": "In 2019 Agotime-Ziope District began building a kente village as one place to see and buy the cloth.",
+      "relatedIds": [
+        "art-ewe-adanudo",
+        "plc-agbozume"
+      ],
+      "sources": [
+        {
+          "title": "Agotime, land of rich kente",
+          "institution": "Graphic Online",
+          "url": "https://www.graphic.com.gh/features/features/agotime-land-of-rich-kente.html",
+          "year": "2019"
+        },
+        {
+          "title": "Kpetoe",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kpetoe",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-tafi-abuife",
+      "catalogCode": "GH-PLC-254",
+      "name": "Tafi Abuife kente village",
+      "town": "Tafi Abuife",
+      "coordinates": "6.8616° N, 0.3544° E",
+      "era": "Weaving village; Kente-Keporte festival held for about ten years",
+      "category": "Royal Palace & Craft Centre",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-tafi",
+        "ppl-ewe"
+      ],
+      "summary": "Tafi Abuife is one of the four Tafi towns in the Afadzato South District, a Guan and Ewe community whose living comes largely from weaving Ewe-style kente on narrow-strip looms. Visitors can watch the weavers and buy cloth, and many walk the seven kilometres of trail from the monkey sanctuary at Tafi Atome. In 2026 its chief, Togbe Kasu IV, asked the government to rebuild the village weaving centre as a modern workshop with a visitor centre, and Tafi Abuife weavers joined those of Agbozume and Anlo-Afiadenyigba in Ho to plan how to protect hand-woven kente from printed imitations.",
+      "architecturalNotes": "Weavers work on horizontal treadle looms, and the narrow strips are sewn edge to edge into cloth.",
+      "relatedIds": [
+        "rec-art-of-ewe-kente-tafi-abuife",
+        "plc-agbozume",
+        "plc-kpetoe",
+        "fest-tafi-atome-monkey"
+      ],
+      "sources": [
+        {
+          "title": "Togbe Kasu IV calls for investment in Tafi Abuife Kente tourism",
+          "institution": "GhanaWeb",
+          "url": "https://www.ghanaweb.com/GhanaHomePage/regional/Togbe-Kasu-IV-calls-for-investment-in-Tafi-Abuife-Kente-tourism-2051475",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2026"
+        },
+        {
+          "title": "Foreign imitations cannot collapse kente, elderly weaver assures",
+          "institution": "Ghana News Agency",
+          "url": "http://gna.org.gh/2026/11/foreign-imitations-cannot-collapse-kente-elderly-weaver-assures",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2026"
+        },
+        {
+          "title": "Tafi Abuipe and Ewe kente",
+          "institution": "Ghana-Net",
+          "url": "https://www.ghana-net.com/tafi-abuipe",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Tafi Abuife (map data)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/search?query=Tafi%20Abuife",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-agbozume",
+      "catalogCode": "GH-PLC-104",
+      "name": "Agbozume kente market",
+      "town": "Agbozume",
+      "coordinates": "6.0737° N, 1.0375° E",
+      "era": "Kente market town",
+      "category": "Market",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "summary": "Agbozume is the traditional capital of the Somey Ewe and has the largest kente market in the region, which sells to buyers from most of West Africa. About 95 percent of its households have a loom, and children start weaving at four or five. Weavers told a Victoria and Albert Museum project in 2023 that most workshops now weave Asante designs on Ewe looms, and that few young people will learn the harder Ewe techniques such as novi-akpedo.",
+      "architecturalNotes": "Looms stand in the family houses, and the cloth is sold in the town market.",
+      "relatedIds": [
+        "art-ewe-adanudo",
+        "plc-kpetoe"
+      ],
+      "sources": [
+        {
+          "title": "The State of the Weave: Ewe Kente in Agbozume",
+          "institution": "Victoria and Albert Museum",
+          "url": "https://www.vam.ac.uk/blog/projects/the-state-of-the-weave-ewe-kente-in-agbozume",
+          "year": "2023"
+        },
+        {
+          "title": "About Us",
+          "institution": "Agbozume Kente Weavers",
+          "url": "https://agbozumekenteweavers.org/about-us/"
+        }
+      ]
+    },
+    {
+      "id": "plc-daboya",
+      "catalogCode": "GH-PLC-069",
+      "name": "Daboya weaving and dyeing town",
+      "town": "Daboya",
+      "coordinates": "9.5303° N, 1.3837° W",
+      "era": "Settled from about 1000 BC",
+      "category": "Royal Palace & Craft Centre",
+      "regionIds": [
+        "reg-savannah"
+      ],
+      "peopleIds": [
+        "ppl-gonja",
+        "ppl-gonja-guan"
+      ],
+      "summary": "Daboya is a Gonja town on the White Volta where most of the cloth for northern Ghana's smocks is woven and dyed. Its indigo dyeing goes back more than three centuries. Women and children gather wild indigo leaves, called gara, pound them and dry them in balls, and the dyers steep thread in pits in the ground. The town grew before 1500 on its salt trade, and slave raiders destroyed it in 1890.",
+      "architecturalNotes": "Each dye pit is cleared and filled with water before a batch, and a clay called zata goes into the mixture. Excavations by Peter Shinnie in the 1970s found burial mounds, comb-decorated pottery and a mosque of the 16th or 17th century, on a site first occupied around 1000 BC.",
+      "relatedIds": [
+        "art-fugu-smock",
+        "plc-old-buipe",
+        "plc-salaga"
+      ],
+      "sources": [
+        {
+          "title": "Archaeological Sites and other sites of historical-cultural relevance to Ghana",
+          "institution": "Ghana Museums and Monuments Board",
+          "url": "https://gmmb.gov.gh/archaeological-sites-and-other-sites-of-historical-cultural-relevance-to-ghana/"
+        },
+        {
+          "title": "Indigo Textile Dyeing in Daboya, Ghana",
+          "institution": "Humanities Across Borders",
+          "url": "https://humanitiesacrossborders.org/stories-toolkit/indigo-textile-dyeing-daboya-ghana",
+          "year": "2022"
+        }
+      ]
+    },
+    {
+      "id": "plc-odumase-krobo-beads",
+      "catalogCode": "GH-PLC-083",
+      "name": "Cedi Beads workshop",
+      "town": "Odumase Krobo",
+      "coordinates": "6.1325° N, 0.0127° E",
+      "era": "Krobo bead making",
+      "category": "Royal Palace & Craft Centre",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-krobo",
+        "ppl-ga-adangbe"
+      ],
+      "summary": "Odumase Krobo is a bead-making town. Nomoda Ebenezer Djaba, the bead maker known as Cedi, has made glass beads since he was a boy and runs a family workshop here that takes visitors through the whole process and lets them try it. The bead market at nearby Agomanya is held on Wednesdays and Saturdays.",
+      "architecturalNotes": "The workshop stands in landscaped grounds. Every bead is made by hand from recycled glass that is ground to powder and fired.",
+      "relatedIds": [
+        "art-krobo-beads",
+        "plc-krobo-mountain",
+        "fest-ngmayem"
+      ],
+      "sources": [
+        {
+          "title": "Cedi Bead Factory",
+          "institution": "GhanaTRVL",
+          "url": "https://ghanatrvl.com/places-to-see/adventure-and-outdoors/cedi-bead-factory/",
+          "year": "2024"
+        },
+        {
+          "title": "Beads and Crafts Tour",
+          "institution": "Blastours",
+          "url": "https://blastours.com/tours/beads-crafts-tour/",
+          "year": "2022"
+        }
+      ]
+    },
+    {
+      "id": "plc-koforidua-bead-market",
+      "catalogCode": "GH-PLC-197",
+      "name": "Koforidua bead market",
+      "town": "Koforidua",
+      "coordinates": "6.0787° N, 0.2513° W",
+      "era": "Held every Thursday since 1928",
+      "category": "Market",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-krobo",
+        "ppl-akyem"
+      ],
+      "summary": "The bead market at Koforidua has met every Thursday since 1928. Traders set up at dawn and sell powder-glass beads made by hand in the Krobo towns, old trade beads and other crafts. The New Juaben South Municipal Assembly provides the ground and calls it one of the largest bead markets in Africa. It is held in the Galloway quarter beside Jubilee Park.",
+      "architecturalNotes": "An open market ground filled with tables and stalls on market day.",
+      "relatedIds": [
+        "plc-odumase-krobo-beads",
+        "plc-agomanya-market",
+        "plc-jackson-park-koforidua"
+      ],
+      "sources": [
+        {
+          "title": "This bead market in Ghana has been taking place every Thursday since 1928",
+          "institution": "Vagabond",
+          "url": "http://vagabond.africa/blog/heritage/this-bead-market-in-ghana-has-been-taking-place-every-thursday-since-1928.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Koforidua Beads Market",
+          "institution": "VisitGhana.app",
+          "url": "https://visitghana.app/attractions/koforidua-beads-market",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "plc-agomanya-market",
+      "catalogCode": "GH-PLC-199",
+      "name": "Agomanya bead market",
+      "town": "Agomanya",
+      "coordinates": "6.1472° N, 0.0154° E",
+      "era": "Held on Wednesdays and Saturdays",
+      "category": "Market",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-krobo"
+      ],
+      "summary": "Agomanya lies in the string of Krobo towns that runs without a break from Somanya to Kpong. Its large market meets twice a week, on Wednesdays and Saturdays, and one section of it is given to the bead sellers, who lay out strings of Krobo powder-glass beads made in the workshops nearby. Funerals on Saturdays can leave some of the bead stalls empty.",
+      "architecturalNotes": "The bead stalls are one part of a large and crowded general market.",
+      "relatedIds": [
+        "plc-odumase-krobo-beads",
+        "plc-koforidua-bead-market",
+        "plc-krobo-mountain",
+        "fest-dipo"
+      ],
+      "sources": [
+        {
+          "title": "Agomanya Market",
+          "institution": "Travels in Ghana",
+          "url": "https://ghanatravels.wordpress.com/2010/01/14/agomanya-market/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2010"
+        },
+        {
+          "title": "Krobo-Odumase market and traditional bead making workshop",
+          "institution": "Textile Candy",
+          "url": "http://textilecandy.blogspot.com/2017/02/krobo-odumase-market-traditional-bead.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2017"
+        }
+      ]
+    },
+    {
+      "id": "plc-kantamanto-market",
+      "catalogCode": "GH-PLC-216",
+      "name": "Kantamanto Market",
+      "town": "Central Accra",
+      "coordinates": "5.5495° N, 0.2131° W",
+      "era": "Second-hand clothing market",
+      "category": "Market",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "Kantamanto in the business district of Accra is the city's largest market for second-hand clothing, and at its peak was the largest in West Africa. Bales of used clothes from abroad are opened and sorted here, and campaigners for sustainable fashion have pointed to it as a place where the waste of fast fashion ends up, since before the COVID-19 pandemic about 40 per cent of the garments sorted were thrown away. More than 30,000 traders sell clothing, food, car parts and other goods. Fires in April 2011, May 2013, December 2020 and January 2025 each destroyed large parts of it.",
+      "architecturalNotes": "Densely packed stalls without fire hydrants, which has made each fire harder to put out.",
+      "relatedIds": [
+        "plc-makola-market",
+        "plc-accra-central-station"
+      ],
+      "sources": [
+        {
+          "title": "Kantamanto Market",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kantamanto_Market",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Kantamanto Market (way 666914878)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/666914878",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-gtp-tema",
+      "catalogCode": "GH-PLC-256",
+      "name": "Ghana Textile Printing (Tex Styles Ghana) factory",
+      "town": "Tema",
+      "coordinates": "5.6637° N, 0.0035° W",
+      "era": "Opened 1966",
+      "category": "Textile Works",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "The factory of Ghana Textile Printing, now Tex Styles Ghana and owned by the Dutch firm Vlisco, stands in Community 4 of Tema. The United Africa Company and Unilever agreed with the government in July 1964 to build it, and the company was incorporated on 17 January 1966, the month its GTP brand went on sale. The firm inherited Vlisco's wax printing process but now prints its wax designs on rotary screen machines, and in 2023 it made about 20 million yards of cloth a year and employed 730 people. Its managers credited the Friday wear campaign with lifting output to about 20 million yards in 2008.",
+      "architecturalNotes": "An industrial printing and dyeing works in Community 4, Tema's factory district. A 2012 study shows workers there adding extra colours to the cloth by hand with blocks.",
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "Celebrating GTP at 50",
+          "institution": "Modern Ghana",
+          "url": "https://www.modernghana.com/news/669806/celebrating-gtp-at-50-md-kofi-boateng-shares-success-stori.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2016"
+        },
+        {
+          "title": "Making Borders: Engaging the threat of Chinese textiles in Ghana",
+          "institution": "Stockholm University, DiVA",
+          "url": "https://www.diva-portal.org/smash/get/diva2%3A551083/FULLTEXT01.pdf",
+          "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
+          "year": "2012"
+        },
+        {
+          "title": "Sector systems analysis of textiles and clothing subsector in Ghana",
+          "institution": "International Labour Organization",
+          "url": "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/%40ed_emp/%40emp_ent/%40ifp_seed/documents/publication/wcms_906974.pdf",
+          "license": "CC BY 4.0",
+          "year": "2023"
+        },
+        {
+          "title": "GTP (map data)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/search?query=GTP%20Tema",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-akosombo-textiles",
+      "catalogCode": "GH-PLC-257",
+      "name": "Akosombo Textiles factory",
+      "town": "Akosombo",
+      "coordinates": "6.2691° N, 0.0676° E",
+      "era": "Founded 1967",
+      "category": "Textile Works",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [],
+      "summary": "Akosombo Textiles Limited, now Akosombo Industrial Company Limited, was founded in 1967 and prints wax and fancy cloth at its factory near Akosombo. For fifty years it printed two families of design, ABC Wax designs drawn and printed in England and Java designs made in Ghana, and since 2018 it has printed both in Ghana. By 2022 its designs numbered 19,837. In 2011 it bought cotton from Ejura, Nsuta, Kwamang and Afrancho in the savannah.",
+      "architecturalNotes": "A textile mill on the Volta near the Akosombo dam, in the Asuogyaman district.",
+      "relatedIds": [
+        "plc-akosombo-dam"
+      ],
+      "sources": [
+        {
+          "title": "African Wax Print Fabric Design and Production History of Akosombo Textiles Limited in Ghana",
+          "institution": "Journal of African Arts and Culture, University of Education, Winneba",
+          "url": "https://journals.uew.edu.gh/index.php/jaac/article/view/568",
+          "license": "CC BY-NC 4.0",
+          "year": "2023"
+        },
+        {
+          "title": "About Akosombo Industrial Company Limited",
+          "institution": "Akosombo Industrial Company Limited",
+          "url": "http://akosombotextiles.com/About2.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "An investigation into strategies and policies to expand the textile industry in Ghana",
+          "institution": "Ashesi Institutional Repository",
+          "url": "https://air.ashesi.edu.gh/server/api/core/bitstreams/eee2b0d2-b34b-41cb-9680-e986ccb508f9/content",
+          "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
+          "year": "2011"
+        },
+        {
+          "title": "Akosombo Textiles Limited (map data)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/search?query=Akosombo%20Textiles",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "fest-bonwire-kente",
+      "catalogCode": "GH-FEST-079",
+      "name": "Bonwire kente festival",
+      "meaning": "Festival of the kente weavers of Bonwire",
+      "months": [
+        10,
+        12
+      ],
+      "timingNote": "A week with no fixed month. In 2019 it ran from 23 to 29 December and in 2024 from 14 to 20 October. Older listings give January.",
+      "town": "Bonwire",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante",
+        "ppl-akan"
+      ],
+      "summary": "Bonwire has set a week aside for kente since 1998. The town's own account is that two of its men watched a spider spin its web in the forest at Bonwire-Korankye and worked out the weave from it. During the festival the chiefs and the whole town dress in kente of their own making.",
+      "keyRites": [
+        "Chiefs and townspeople wear kente in many designs",
+        "Durbar of the chief and people of Bonwire"
+      ],
+      "relatedIds": [
+        "ppl-asante",
+        "ppl-akan"
+      ],
+      "sources": [
+        {
+          "title": "MTN supports 2024 Bonwire Kente Festival",
+          "institution": "Ghana News Agency",
+          "url": "https://gna.org.gh/2024/10/mtn-supports-2024-bonwire-kente-festival/",
+          "year": "2024"
+        },
+        {
+          "title": "Bonwire Kente Festival to promote Ghana's culture",
+          "institution": "Graphic Online",
+          "url": "https://www.graphic.com.gh/news/general-news/bonwire-kente-festival-to-promote-ghana-s-culture.html",
+          "year": "2019"
+        },
+        {
+          "title": "Kente Festival",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kente_Festival",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "fest-agbamevoza",
+      "catalogCode": "GH-FEST-049",
+      "name": "Agbamevoza",
+      "meaning": "Loom cloth festival (the Agotime kente festival)",
+      "months": [
+        8
+      ],
+      "timingNote": "August, with the durbar on a Saturday. Some years it runs into early September.",
+      "town": "Agotime Kpetoe",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ga-adangbe",
+        "ppl-ewe"
+      ],
+      "summary": "The Agotime, a people of Dangme origin settled east of Ho, hold that they brought kente weaving to Ghana, and Agbamevoza is their yearly display of the cloth. The thirty-first festival was held at Kpetoe in 2026.",
+      "keyRites": [
+        "Weaving competitions, with the best weaver crowned",
+        "Display of the kinds of kente by chiefs and people",
+        "Selection of Miss Kente in the evening",
+        "Grand durbar in kente"
+      ],
+      "relatedIds": [
+        "ppl-ga-adangbe",
+        "ppl-ewe"
+      ],
+      "sources": [
+        {
+          "title": "Agortime celebrates 31st Kente Festival",
+          "institution": "Ghana News Agency",
+          "url": "https://gna.org.gh/2026/08/agortime-celebrates-31st-kente-festival-with-call-to-preserve-heritage-empower-youth/",
+          "year": "2026"
+        },
+        {
+          "title": "Agbamevo Festival",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Agbamevo_Festival",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Agbamevoza: the Kente Festival of Agotime-Kpetoe",
+          "institution": "GhanaNice",
+          "url": "https://www.ghananice.com/festivals/agbamevoza/"
+        }
+      ]
+    },
+    {
+      "id": "fest-kente-keporte",
+      "catalogCode": "GH-FEST-306",
+      "name": "Kente-Keporte",
+      "meaning": "Kente festival of Tafi Abuife",
+      "months": [
+        9
+      ],
+      "timingNote": "Early September. The 2026 festival ran in the week from 31 August, with its durbar on Saturday 5 September.",
+      "town": "Tafi Abuife, Afadzato South District",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-tafi",
+        "ppl-ewe"
+      ],
+      "summary": "The chiefs and people of Tafi Abuife have held the Kente-Keporte festival for about ten years to draw visitors to the town's kente weaving, keep its heritage alive and raise money for the community. In July 2026 the regent and elders went to Ho to invite the Volta Regional Minister. The 2026 festival took the theme Kente Beyond Culture: A Tool for Economic Transformation, and at its durbar the chief, Togbe Kasu IV, asked the government to rebuild the weaving centre as a modern workshop with a visitor centre and lodging.",
+      "keyRites": [
+        "Durbar of chiefs",
+        "Kente weaving displays and sales",
+        "Speeches on kente and tourism"
+      ],
+      "relatedIds": [
+        "rec-art-of-ewe-kente-tafi-abuife",
+        "fest-agbamevoza",
+        "fest-tafi-atome-monkey"
+      ],
+      "sources": [
+        {
+          "title": "Chiefs of Tafi pay courtesy call on Volta Regional Minister",
+          "institution": "Modern Ghana",
+          "url": "https://www.modernghana.com/news/1515056/tafi-abuife-chiefs-invite-volta-regional-minister.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2026"
+        },
+        {
+          "title": "Togbe Kasu IV calls for investment in Tafi Abuife Kente tourism",
+          "institution": "GhanaWeb",
+          "url": "https://www.ghanaweb.com/GhanaHomePage/regional/Togbe-Kasu-IV-calls-for-investment-in-Tafi-Abuife-Kente-tourism-2051475",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2026"
+        }
+      ]
+    },
+    {
+      "id": "fest-batakari-festival",
+      "catalogCode": "GH-FEST-305",
+      "name": "Batakari Festival",
+      "meaning": "A festival of music and the woven smock, batakari",
+      "months": [
+        1,
+        3
+      ],
+      "timingNote": "Held once a year since 2013 on dates that vary. The 2017 edition was at the Alliance Française in Accra at the end of January, and the 2020 edition at Kona bar in Osu in March.",
+      "town": "Accra",
+      "regionIds": [
+        "reg-greater-accra",
+        "reg-upper-east"
+      ],
+      "peopleIds": [
+        "ppl-frafra"
+      ],
+      "summary": "The kologo musician King Ayisoba started the festival in 2013 at the National Theatre in Accra to change how people see the batakari, the hand-woven smock of the Upper East Region, and to get more Ghanaians to wear it. Ayisoba and his kologo players head the bill, and the guest musicians, among them Wiyaala, Wanlov the Kubolor and Kwaw Kese, perform in batakari. Sources differ on the count: one report called the January 2017 show the fourth festival and another the third Batakari Night.",
+      "keyRites": [
+        "Kologo music by King Ayisoba and his band",
+        "Guest musicians performing in batakari",
+        "Audience dressed in smocks"
+      ],
+      "relatedIds": [
+        "rec-king-ayisoba-batakari-2020",
+        "rec-xylophone-batakari-2020",
+        "art-fugu-smock"
+      ],
+      "sources": [
+        {
+          "title": "Batakari Festival",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Batakari_Festival",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Alliance Francaise launches 2017 Batakari Festival",
+          "institution": "Ghana Business News",
+          "url": "https://www.ghanabusinessnews.com/2017/01/30/alliance-francaise-launches-2017-batakari-festival",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2017"
+        },
+        {
+          "title": "Kwaw Kese, Yaa Pono, Atongo, others for King Ayisoba's Batakari Night, January 28",
+          "institution": "AmeyawDebrah.com",
+          "url": "https://ameyawdebrah.com/kwaw-kese-yaa-pono-atongo-others-king-ayisobas-batakari-night-january-28-2",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2017"
+        }
+      ]
+    },
+    {
+      "id": "fest-winneba-fancy-dress",
+      "catalogCode": "GH-FEST-024",
+      "name": "Winneba Fancy Dress (Kakamotobi)",
+      "meaning": "Masquerade of the new year",
+      "months": [
+        1
+      ],
+      "timingNote": "1 January each year, with the masquerade season opening at Christmas",
+      "town": "Winneba",
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-efutu"
+      ],
+      "summary": "Masked troupes in costume parade Winneba to brass band music on New Year's Day and then compete before judges. The custom grew from Dutch and British traders' Christmas masking at the port, and the first town troupe, the Nobles, was formed around 1923.",
+      "keyRites": [
+        "Street dancing through Winneba from the morning of New Year's Day",
+        "Parade of the fancy dress groups with their brass bands",
+        "Competition at the park in a march past and three dances",
+        "Judges crown the winning group"
+      ],
+      "relatedIds": [
+        "ppl-efutu",
+        "fest-aboakyir"
+      ],
+      "sources": [
+        {
+          "title": "Festivals",
+          "institution": "Central Regional Coordinating Council",
+          "url": "https://crcc.gov.gh/festivals/"
+        },
+        {
+          "title": "Kaakaamotobi: Fancy Dress and Masqueraders Festival",
+          "institution": "Graphic Online",
+          "url": "https://www.graphic.com.gh/news/general-news/kaakaamotobi-fancy-dress-and-masqueraders-festival.html",
+          "year": "2022"
+        },
+        {
+          "title": "Fancy Dress Festival",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Fancy_Dress_Festival",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "fest-accra-fashion-week",
+      "catalogCode": "GH-FEST-307",
+      "name": "Accra Fashion Week",
+      "meaning": "A trade fashion week for African designers",
+      "months": [
+        10,
+        12
+      ],
+      "timingNote": "The first edition ran from 5 to 9 October 2016 at the Trade Fair Centre. The 2020 edition was moved from March to October, and the twelfth edition ran from 16 to 21 December 2025.",
+      "town": "Accra",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "The fashion news site FashionGHANA started Accra Fashion Week in 2016, and its founder, Nana Addo Tamakloe, still runs it. It sets out to be a trade event as much as a show, with attention to marketing, buyers, manufacturing and distribution. The first edition promised designers from 23 African countries. In December 2025 the main runway shows were held at Silver Star Towers in Airport City, with designers from more than twenty countries.",
+      "keyRites": [
+        "Runway shows",
+        "Talks on the fashion trade",
+        "Designer showroom and sales"
+      ],
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "Press release: Fashion Ghana launches fashion week and announces dates",
+          "institution": "The HotJem",
+          "url": "https://thehotjem.com/press-release-fashion-ghana-launches-fashion-week-and-announces-dates",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2016"
+        },
+        {
+          "title": "Accra Fashion Week: an event where African fashion is not only a show but also a business",
+          "institution": "FashionUnited",
+          "url": "https://fashionunited.com/news/fashion/accra-fashion-week-an-event-where-african-fashion-is-not-only-a-show-but-also-a-business/2020032432755",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        },
+        {
+          "title": "Accra Fashion Week marks decade milestone with international showcase",
+          "institution": "NewsGhana",
+          "url": "https://newsghana.com.gh/accra-fashion-week-marks-decade-milestone-with-international-showcase",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2025"
+        }
+      ]
+    },
+    {
+      "id": "fest-glitz-africa-fashion-week",
+      "catalogCode": "GH-FEST-308",
+      "name": "Glitz Africa Fashion Week",
+      "meaning": "A fashion week run by Glitz Africa magazine",
+      "months": [
+        8,
+        11
+      ],
+      "timingNote": "The first edition ran from 17 to 19 August 2012 at the Accra International Conference Centre. The tenth was held in 2022, and the 2026 edition was set for November.",
+      "town": "Accra",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "Claudia Lumor, founder and editor of the Ghanaian lifestyle magazine Glitz Africa, launched the fashion week in 2012 as a three-day event of ten shows, with designers of African origin from Ghana, Britain, the United States and across the continent. It reached its tenth edition in 2022.",
+      "keyRites": [
+        "Runway shows",
+        "Designers from Ghana and abroad",
+        "Seminars and exhibition"
+      ],
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "Glitz Africa Magazine launches inaugural fashion week in Accra, Ghana",
+          "institution": "Ladybrille Magazine",
+          "url": "https://ladybrille.com/glitz-africa-magazine-launches-inaugural-fashion-week-in-accra-ghana-africanfashion",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2012"
+        },
+        {
+          "title": "10 years of economic impact and capacity building in the fashion and beauty industry: Claudia Lumor speaks on GAFW22",
+          "institution": "Glitz Africa Magazine",
+          "url": "https://www.glitzafrica.com/10-years-of-economic-impact-and-capacity-building-in-the-fashion-and-beauty-industry-claudia-lumor-speaks-on-gafw22",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2022"
+        },
+        {
+          "title": "Glitz Africa Fashion Week",
+          "institution": "Glitz Africa",
+          "url": "https://glitzafrica.com/events/gafw",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2026"
+        }
+      ]
+    },
+    {
+      "id": "art-kente-adwenasa",
+      "catalogCode": "GH-ART-001",
+      "name": "Adwenasa (Kente)",
+      "localName": "Adwenasa ('my skill is exhausted')",
+      "medium": "Kente & Weave",
+      "era": "18th century to present",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "An Asante double-weave Kente pattern from Bonwire filled so densely with alternating weft floats and geometric inlay that its weaver named it 'adwene asa', meaning every known motif had been used.",
+      "meaning": "Associated with royalty, craft mastery, and completeness; historically commissioned for the Asantehene and paramount chiefs at state assemblies.",
+      "proverb": "Adwene asa: all motifs have been poured out with nothing held back.",
+      "materials": [
+        "Hand-spun cotton",
+        "Unraveled silk or rayon"
+      ],
+      "palette": [
+        "#C59B27",
+        "#8B261D",
+        "#1E4D3B",
+        "#1A1817"
+      ],
+      "license": "No photograph or drawing under an open licence yet.",
+      "relatedIds": [
+        "plc-bonwire",
+        "fest-akwasidae",
+        "ppl-akan",
+        "rhy-adowa"
+      ],
+      "sources": [
+        {
+          "title": "The Global Registry of Kente Weavers and Cloth",
+          "institution": "The Kente Registry",
+          "url": "https://www.kenteregistry.org/"
+        },
+        {
+          "title": "Kente Cloth",
+          "institution": "Smarthistory",
+          "url": "https://smarthistory.org/"
+        }
+      ]
+    },
+    {
+      "id": "art-ewe-adanudo",
+      "catalogCode": "GH-ART-002",
+      "name": "Adanudo (Ewe Kete)",
+      "localName": "Adanudo ('cloth of skill')",
+      "medium": "Kente & Weave",
+      "era": "18th century to present",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "summary": "Ewe strip-woven cloth from Kpetoe, Agotime, and Keta. Unlike Asante Kente, Adanudo often uses indigo or earth-toned grounds inlaid with supplementary weft figures such as stools, combs, hands, drums, and keys.",
+      "meaning": "Each woven figure carries a proverb, family memory, or blessing chosen for the person who wears the cloth.",
+      "proverb": "Ame ɖeka meɖoa kete o: one person alone does not complete a great cloth.",
+      "materials": [
+        "Indigo-dyed cotton",
+        "Supplementary colored cotton weft"
+      ],
+      "palette": [
+        "#1E344B",
+        "#C89B3C",
+        "#9E3B2E",
+        "#E9E1D2"
+      ],
+      "license": "No photograph or drawing under an open licence yet.",
+      "relatedIds": [
+        "ppl-ewe",
+        "fest-hogbetsotso",
+        "rhy-agbadza"
+      ],
+      "sources": [
+        {
+          "title": "West African Strip-Woven Textiles",
+          "institution": "Cornell University Library",
+          "url": "https://library.cornell.edu/"
+        }
+      ]
+    },
+    {
+      "id": "art-fugu-smock",
+      "catalogCode": "GH-ART-003",
+      "name": "Fugu / Batakari smock",
+      "localName": "Bingmaa / Fugu (Dagbani / Gur)",
+      "medium": "Northern Smock",
+      "era": "16th century to present",
+      "regionIds": [
+        "reg-northern",
+        "reg-upper-east",
+        "reg-upper-west",
+        "reg-savannah"
+      ],
+      "peopleIds": [
+        "ppl-mole-dagbani",
+        "ppl-frafra"
+      ],
+      "summary": "Heavy hand-loomed cotton strips (tani) sewn edge-to-edge and embroidered around the neck and chest. Worn across Northern, Upper East, Upper West, and Savannah regions for royal courts and Damba, and worn by Kwame Nkrumah on 6 March 1957 at Ghana's independence declaration.",
+      "meaning": "Stripe layouts and embroidery patterns vary by weaving center across Tamale, Yendi, Bolgatanga, and Wa.",
+      "materials": [
+        "Hand-spun thick cotton",
+        "Natural indigo and charcoal dyes",
+        "Hand-embroidered cotton thread"
+      ],
+      "palette": [
+        "#1E2B3C",
+        "#F3EDE2",
+        "#6E5D4F",
+        "#A63D2F"
+      ],
+      "license": "No photograph or drawing under an open licence yet.",
+      "relatedIds": [
+        "ppl-mole-dagbani",
+        "fest-damba",
+        "rhy-bamaya",
+        "rhy-takai"
+      ],
+      "sources": [
+        {
+          "title": "Northern Ghanaian Smock Weaving",
+          "institution": "Smithsonian National Museum of African Art",
+          "url": "https://africa.si.edu/"
+        }
+      ]
+    },
+    {
+      "id": "art-krobo-beads",
+      "catalogCode": "GH-ART-009",
+      "name": "Krobo powder-glass beads",
+      "localName": "Koli / Bodom / Akoso",
+      "medium": "Pottery & Beads",
+      "era": "17th century to present",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-ga-adangbe"
+      ],
+      "summary": "In Odumase-Krobo and Somanya, beadmakers pound recycled glass bottles into fine powder, layer mineral dyes inside clay molds pierced with cassava stems, and fire them in wood-burning mud kilns.",
+      "meaning": "Worn during Krobo Dipo coming-of-age ceremonies, marriages, and royal installations across southern Ghana.",
+      "materials": [
+        "Recycled powdered glass",
+        "Kaolin clay molds",
+        "Cassava stems",
+        "Mineral pigments"
+      ],
+      "palette": [
+        "#D29D2B",
+        "#1F4F73",
+        "#9F3526",
+        "#EDE6D6"
+      ],
+      "license": "No photograph or drawing under an open licence yet.",
+      "relatedIds": [
+        "ppl-ga-adangbe",
+        "fest-ngmayem"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian Glass Beadmaking",
+          "institution": "Smithsonian National Museum of African Art",
+          "url": "https://africa.si.edu/"
+        }
+      ]
+    },
+    {
+      "id": "dir-kente-registry",
+      "catalogCode": "GH-DIR-015",
+      "name": "The Global Registry of Kente Weavers and Cloth",
+      "organization": "The Kente Registry",
+      "url": "https://www.kenteregistry.org/",
+      "medium": "Symbols & Textiles",
+      "access": "Free Online Archive",
+      "pillars": [
+        "Textiles and artifacts"
+      ],
+      "summary": "Digital registry recording named Kente cloths, strip structures, weaving lineages, and living master weavers across Ghana.",
+      "highlights": [
+        "Named cloth histories",
+        "Master weaver records",
+        "Weave structure notes"
+      ],
+      "location": "Ghana / Online"
+    },
+    {
+      "id": "dir-princeton-kente",
+      "catalogCode": "GH-DIR-293",
+      "name": "Kente in the Princeton University Art Museum",
+      "organization": "Princeton University Art Museum",
+      "url": "https://artmuseum.princeton.edu/art/collections/objects/37057",
+      "medium": "Museum Open Access",
+      "access": "Free Online Archive",
+      "pillars": [
+        "Textiles and artifacts"
+      ],
+      "summary": "The museum's online collection includes twentieth-century Asante men's kente wrappers from the bequest of John B. Elliott. The record for a 27-strip wrapper names the weft patterns woven into it, nnwötoa, snail's bottom, and nkyɛmfrɛ, broken pots, as the museum spells them. Images of works in the public domain can be downloaded free.",
+      "highlights": [
+        "Kente wrappers with named patterns",
+        "Free public-domain image downloads",
+        "Asante wrappers from one bequest"
+      ],
+      "location": "Princeton / Online"
+    },
+    {
+      "id": "dir-commons-kente",
+      "catalogCode": "GH-DIR-054",
+      "name": "Kente on Wikimedia Commons",
+      "organization": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/Category:Kente",
+      "medium": "Symbols & Textiles",
+      "access": "Open Access / CC0",
+      "pillars": [
+        "Textiles and artifacts"
+      ],
+      "summary": "Freely licensed photographs and other files on kente cloth, collected in one category that anyone can download from or add to.",
+      "highlights": [
+        "Photographs of kente cloth",
+        "Free licences for reuse",
+        "Open to new uploads"
+      ],
+      "location": "Online"
+    },
+    {
+      "id": "dir-commons-adinkra",
+      "catalogCode": "GH-DIR-053",
+      "name": "Adinkra on Wikimedia Commons",
+      "organization": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/Category:Adinkra",
+      "medium": "Symbols & Textiles",
+      "access": "Open Access / CC0",
+      "pillars": [
+        "Proverbs",
+        "Textiles and artifacts"
+      ],
+      "summary": "The adinkra category on Wikimedia Commons holds 54 symbols drawn as SVG files, which can be scaled to any size, and a set of 106 subcategories that sort photographs and drawings by the name of the symbol. Every file states its licence and can be downloaded.",
+      "highlights": [
+        "54 SVG drawings of symbols",
+        "106 symbols sorted by name",
+        "Free licences for reuse"
+      ],
+      "location": "Online"
+    },
+    {
+      "id": "dir-commons-krobo-beads",
+      "catalogCode": "GH-DIR-287",
+      "name": "Krobo beads on Wikimedia Commons",
+      "organization": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/Category:Krobo_beads",
+      "medium": "Symbols & Textiles",
+      "access": "Open Access / CC0",
+      "pillars": [
+        "Textiles and artifacts"
+      ],
+      "summary": "A category of 117 freely licensed photographs of Krobo glass beads, with a subcategory, Traditional bead craft of Eastern Ghana, that holds 301 more files. Among them are short videos filmed in March 2025 of each step of making powder-glass beads, from filling clay moulds with crushed glass to firing and piercing, and a documentary of about ninety minutes filmed in November 2025.",
+      "highlights": [
+        "Over 400 photographs and videos",
+        "Every step of bead making on film",
+        "Free licences for reuse"
+      ],
+      "location": "Online"
+    },
+    {
+      "id": "dir-africa-online-museum-krobo",
+      "catalogCode": "GH-DIR-197",
+      "name": "Krobo coming of age: the magic of bodum beads",
+      "organization": "Africa Online Museum",
+      "url": "https://africaonlinemuseum.org/map/ghana/krobo-coming-of-age/intro/",
+      "medium": "Digital Archive",
+      "access": "Free Online Archive",
+      "pillars": [
+        "Festivals",
+        "Textiles and artifacts"
+      ],
+      "summary": "A photographic feature on Dipo, the rites by which Krobo and Shai girls around Odumasi and Somanya become women under the earth goddess Nene Kloweki. It follows the initiates through three weeks of seclusion and teaching, the final test at the sacred stone Tekpete and the beads they wear.",
+      "highlights": [
+        "Photographs of Dipo",
+        "Odumasi and Somanya",
+        "Krobo beads"
+      ],
+      "location": "Online"
+    },
+    {
+      "id": "dir-commons-ghanaian-smocks",
+      "catalogCode": "GH-DIR-288",
+      "name": "Ghanaian smocks on Wikimedia Commons",
+      "organization": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/Category:Ghanaian_smocks",
+      "medium": "Symbols & Textiles",
+      "access": "Open Access / CC0",
+      "pillars": [
+        "Textiles and artifacts"
+      ],
+      "summary": "A category of 44 freely licensed photographs of the woven smock of northern Ghana, called fugu or batakari, worn by men and women at home and at public events.",
+      "highlights": [
+        "44 photographs of fugu and batakari",
+        "Free licences for reuse",
+        "Open to new uploads"
+      ],
+      "location": "Online"
+    },
+    {
+      "id": "dir-commons-hair-fashion-ghana",
+      "catalogCode": "GH-DIR-289",
+      "name": "Hair fashion in Ghana on Wikimedia Commons",
+      "organization": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/Category:Hair_fashion_in_Ghana",
+      "medium": "Digital Archive",
+      "access": "Open Access / CC0",
+      "pillars": [
+        "Textiles and artifacts"
+      ],
+      "summary": "A category of 38 freely licensed photographs of hairstyles in Ghana, with subcategories for combs and for hairdressing shops. It sits within a wider category, Fashion of Ghana, which also gathers costume jewellery, handbags, modelling and textile designs.",
+      "highlights": [
+        "38 photographs of hairstyles",
+        "Hairdressing shops and combs",
+        "Free licences for reuse"
+      ],
+      "location": "Online"
+    },
+    {
+      "id": "dir-openlearn-textiles-ghana",
+      "catalogCode": "GH-DIR-290",
+      "name": "Textiles in Ghana, a free course",
+      "organization": "The Open University, OpenLearn",
+      "url": "https://www.open.edu/openlearn/history-the-arts/visual-art/textiles-ghana",
+      "medium": "Research & Publishing",
+      "access": "Free Online Archive",
+      "pillars": [
+        "Textiles and artifacts"
+      ],
+      "summary": "A free short course, first published in 2012, built around video clips filmed for an Open University art history course at Bonwire, where kente is woven, Ntonso, where adinkra is printed, Wonoo, and the cloth market in Kumasi. The art historian John Picton walks through Kumasi market explaining wax and fancy prints, and master weavers and adinkra printers explain their work. Every clip has a transcript and can be downloaded, and the same films are offered as an eight-track podcast. The material is copyright of the Open University.",
+      "highlights": [
+        "Films at Bonwire, Ntonso and Kumasi market",
+        "Transcripts for every clip",
+        "John Picton on wax print"
+      ],
+      "location": "Milton Keynes / Online"
+    },
+    {
+      "id": "dir-trc-leiden-vlisco",
+      "catalogCode": "GH-DIR-291",
+      "name": "Vlisco and West African printed textiles, Textile Research Centre",
+      "organization": "Textile Research Centre, Leiden",
+      "url": "https://trc-leiden.nl/trc-digital-exhibition/index.php/textile-travels/item/275-vlisco-and-west-african-printed-textiles",
+      "medium": "Symbols & Textiles",
+      "access": "Free Online Archive",
+      "pillars": [
+        "Textiles and artifacts"
+      ],
+      "summary": "A page of the centre's online exhibition Textile Travels on the Dutch firm Vlisco, founded at Helmond in 1846, and its wax cloth for West Africa. It notes that Vlisco cloth was traded on the West African coast by about 1852, that Gold Coast soldiers in the Dutch East Indies army between 1837 and 1872 brought batik home, and that since 1963 every Vlisco cloth carries the words Guaranteed Dutch Wax Vlisco and a design number on its selvedge. Each cloth shown links to its record in the centre's collection database.",
+      "highlights": [
+        "Vlisco cloths with collection numbers",
+        "Selvedge marks and design numbers",
+        "History of wax print in West Africa"
+      ],
+      "location": "Leiden / Online"
+    },
+    {
+      "id": "dir-weltmuseum-wien-ghana-signs",
+      "catalogCode": "GH-DIR-292",
+      "name": "Ghanaian barbershop and hairdresser signs, Weltmuseum Wien",
+      "organization": "Weltmuseum Wien",
+      "url": "https://www.weltmuseumwien.at/en/objects/hairdresser-sign-414081",
+      "medium": "Museum Open Access",
+      "access": "Free Online Archive",
+      "pillars": [
+        "Textiles and artifacts"
+      ],
+      "summary": "The Vienna museum of world cultures holds a group of hand-painted barbershop and hairdresser signs from Ghana, painted on wood or chipboard. One, signed by Tony-Best Arts of Kumasi, came from the Grazer Kunstverein in Graz in 1991, and another came from the collector Reinhold Mittersakschmöller in 1998. Others advertise shops such as T.D.K. Barbering Studios. Each sign has its own online record with photographs, and some are on show in the museum's room 26.",
+      "highlights": [
+        "Signs from Kumasi sign painters",
+        "Records with photographs",
+        "Some on display in Vienna"
+      ],
+      "location": "Vienna / Online"
+    },
+    {
+      "id": "wri-ross-wrapped-in-pride",
+      "catalogCode": "GH-WRI-018",
+      "title": "Wrapped in Pride: Ghanaian Kente and African American Identity",
+      "author": "Doran H. Ross",
+      "year": "1998",
+      "publisher": "UCLA Fowler Museum of Cultural History, Los Angeles",
+      "kind": "Book",
+      "subject": "Music and art",
+      "language": "English",
+      "summary": "This is the catalogue of an exhibition shown at the UCLA Fowler Museum of Cultural History and the Newark Museum. It follows kente from the Asante and Ewe weavers who make it in Ghana to its adoption in the United States as a sign of African American identity.",
+      "regionIds": [
+        "reg-ashanti",
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-akan",
+        "ppl-ewe"
+      ],
+      "relatedIds": [
+        "art-kente-adwenasa",
+        "art-ewe-adanudo",
+        "plc-bonwire"
+      ],
+      "access": "Borrow online",
+      "url": "https://archive.org/details/wrappedinpridegh00ross",
+      "urlLabel": "Internet Archive",
+      "sources": [
+        {
+          "title": "Wrapped in Pride (catalogue record)",
+          "institution": "Internet Archive",
+          "url": "https://archive.org/details/wrappedinpridegh00ross"
+        }
+      ]
+    },
+    {
+      "id": "wri-lamb-west-african-weaving",
+      "catalogCode": "GH-WRI-112",
+      "title": "West African Weaving",
+      "author": "Venice Lamb",
+      "year": "1975",
+      "publisher": "Duckworth, London",
+      "kind": "Book",
+      "subject": "Music and art",
+      "language": "English",
+      "summary": "Lamb surveys narrow-strip weaving on the horizontal loom across West Africa, from Dakar east to Cameroon, with its history, its techniques and its trade. She gives the most detailed treatment to the Asante and Ewe weavers. The book has 228 large pages.",
+      "regionIds": [
+        "reg-ashanti",
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-asante",
+        "ppl-ewe"
+      ],
+      "relatedIds": [
+        "art-kente-adwenasa",
+        "art-ewe-adanudo",
+        "plc-bonwire"
+      ],
+      "access": "Borrow online",
+      "url": "https://archive.org/details/westafricanweavi0000lamb",
+      "urlLabel": "Internet Archive",
+      "sources": [
+        {
+          "title": "West African Weaving (catalogue record)",
+          "institution": "Internet Archive",
+          "url": "https://archive.org/details/westafricanweavi0000lamb"
+        },
+        {
+          "title": "West African weaving",
+          "institution": "De Textielbibliotheek",
+          "url": "https://textielbibliotheek.nl/bibliotheek/boek/16474"
+        }
+      ]
+    },
+    {
+      "id": "wri-arthur-cloth-as-metaphor",
+      "catalogCode": "GH-WRI-281",
+      "title": "Cloth as Metaphor: (Re)reading the Adinkra Cloth Symbols of the Akan of Ghana",
+      "author": "G. F. Kojo Arthur",
+      "year": "2001",
+      "publisher": "Centre for Indigenous Knowledge Systems, Legon",
+      "kind": "Book",
+      "subject": "Music and art",
+      "language": "English",
+      "summary": "A study that reads the adinkra symbols printed on Akan cloth as a system of writing, published by the Centre for Indigenous Knowledge Systems at Legon. A second edition appeared in 2017.",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-akan",
+        "ppl-asante"
+      ],
+      "relatedIds": [],
+      "access": "Borrow online",
+      "url": "https://archive.org/details/clothasmetaphorr0000arth",
+      "urlLabel": "Internet Archive",
+      "sources": [
+        {
+          "title": "Cloth as Metaphor: (Re)reading the Adinkra Cloth Symbols of the Akan of Ghana (catalogue record)",
+          "institution": "Internet Archive",
+          "url": "https://archive.org/details/clothasmetaphorr0000arth",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    },
+    {
+      "id": "wri-ghartey-essel-atl-wax-print-history",
+      "catalogCode": "GH-WRI-482",
+      "title": "African Wax Print Fabric Design and Production History of Akosombo Textiles Limited in Ghana",
+      "author": "Kow Eduam Ghartey and Osuanyi Quaicoo Essel",
+      "year": "2023",
+      "publisher": "Journal of African Arts and Culture, vol. 6 no. 1, University of Education, Winneba",
+      "kind": "Essay",
+      "subject": "Music and art",
+      "language": "English",
+      "summary": "A history of the designs printed at Akosombo Textiles Limited, now Akosombo Industrial Company Limited, built from interviews with sixteen of its designers, production managers and sales staff. From 1967 to 2018 the firm printed two families of cloth: ABC Wax designs, drawn and printed in England, and Java designs, drawn and printed in Ghana. By 2022 it had reached design number 19,837, and since 2018 both kinds have been made in Ghana. The authors ask the company to publish a catalogue of its designs since 1967.",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [],
+      "relatedIds": [
+        "plc-akosombo-textiles"
+      ],
+      "access": "Free online",
+      "url": "https://journals.uew.edu.gh/index.php/jaac/article/view/568",
+      "urlLabel": "University of Education, Winneba",
+      "sources": [
+        {
+          "title": "African Wax Print Fabric Design and Production History of Akosombo Textiles Limited in Ghana",
+          "institution": "Journal of African Arts and Culture, University of Education, Winneba",
+          "url": "https://journals.uew.edu.gh/index.php/jaac/article/view/568",
+          "license": "CC BY-NC 4.0",
+          "year": "2023"
+        }
+      ]
+    },
+    {
+      "id": "wri-grosfilley-global-trade-wax-fabric",
+      "catalogCode": "GH-WRI-483",
+      "title": "The Global Trade of the Wax Fabric",
+      "author": "Anne Grosfilley",
+      "year": "2023",
+      "publisher": "The Routledge History of Fashion and Dress, 1800 to the Present, Routledge",
+      "kind": "Essay",
+      "subject": "Music and art",
+      "language": "English",
+      "summary": "A chapter on how a cloth modelled on Indonesian batik and printed in the Netherlands and Britain became a West African dress. It notes that Gold Coast soldiers who served the Dutch in Java brought batik home. Ghanaian women wore their wrappers to the ankle, so traders added a strip to the cloth and the standard width became 48 inches. Among the designs it discusses is an open hand holding twelve shillings, first drawn in 1895. It also traces the founding of Ghana Textile Printing with Vlisco's support and the link between ABC and Akosombo Textiles.",
+      "regionIds": [
+        "reg-greater-accra",
+        "reg-eastern"
+      ],
+      "peopleIds": [],
+      "relatedIds": [
+        "plc-gtp-tema",
+        "plc-akosombo-textiles"
+      ],
+      "access": "Free online",
+      "url": "https://www.taylorfrancis.com/chapters/oa-edit/10.4324/9780429295607-6/global-trade-wax-fabric-anne-grosfilley",
+      "urlLabel": "Taylor & Francis (open access)",
+      "sources": [
+        {
+          "title": "The Global Trade of the Wax Fabric",
+          "institution": "Routledge, Taylor & Francis",
+          "url": "https://www.taylorfrancis.com/chapters/oa-edit/10.4324/9780429295607-6/global-trade-wax-fabric-anne-grosfilley",
+          "license": "CC BY-NC-ND",
+          "year": "2023"
+        }
+      ]
+    },
+    {
+      "id": "wri-gerlich-waxprints-ghana",
+      "catalogCode": "GH-WRI-484",
+      "title": "Waxprints im soziokulturellen Kontext Ghanas",
+      "author": "Gabriele Gerlich",
+      "year": "2005",
+      "publisher": "Institut für Ethnologie und Afrikastudien, Johannes Gutenberg-Universität Mainz (Arbeitspapiere 54)",
+      "kind": "Book",
+      "subject": "Music and art",
+      "language": "German",
+      "summary": "A Mainz working paper in German on wax print in its social setting in Ghana: how the cloth is made, the grades it is sold in, and the words people use for it. The author visited the Ghana Textile Printing factory at Tema.",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "relatedIds": [
+        "plc-gtp-tema"
+      ],
+      "access": "Free online",
+      "url": "https://www.ifeas.uni-mainz.de/wp-content/uploads/sites/396/2025/04/AP_54.pdf",
+      "urlLabel": "Johannes Gutenberg-Universität Mainz",
+      "sources": [
+        {
+          "title": "Waxprints im soziokulturellen Kontext Ghanas (Arbeitspapiere Nr. 54)",
+          "institution": "Institut für Ethnologie und Afrikastudien, Johannes Gutenberg-Universität Mainz",
+          "url": "https://www.ifeas.uni-mainz.de/wp-content/uploads/sites/396/2025/04/AP_54.pdf",
+          "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
+          "year": "2005"
+        }
+      ]
+    },
+    {
+      "id": "wri-axelsson-making-borders",
+      "catalogCode": "GH-WRI-485",
+      "title": "Making Borders: Engaging the Threat of Chinese Textiles in Ghana",
+      "author": "Linn Axelsson",
+      "year": "2012",
+      "publisher": "Department of Human Geography, Stockholm University (doctoral thesis)",
+      "kind": "Book",
+      "subject": "Peoples and society",
+      "language": "English",
+      "summary": "A doctoral thesis on Ghana's response to cheap Chinese copies of African print in the 2000s, which many feared would close the country's mills. It follows how traders, the state and the mills worked to keep the copies out without closing Ghana's open market. It also tells how the United Africa Company and Unilever agreed with the government in July 1964 to build the Ghana Textile Printing factory at Tema.",
+      "regionIds": [
+        "reg-greater-accra",
+        "reg-western"
+      ],
+      "peopleIds": [],
+      "relatedIds": [
+        "plc-gtp-tema",
+        "plc-akosombo-textiles",
+        "wri-axelsson-wearing-ghanaian-border"
+      ],
+      "access": "Free online",
+      "url": "https://su.diva-portal.org/smash/record.jsf?pid=diva2%3A551083",
+      "urlLabel": "DiVA, Stockholm University",
+      "sources": [
+        {
+          "title": "Making Borders: Engaging the threat of Chinese textiles in Ghana",
+          "institution": "Stockholm University, DiVA",
+          "url": "https://su.diva-portal.org/smash/record.jsf?pid=diva2%3A551083",
+          "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
+          "year": "2012"
+        }
+      ]
+    },
+    {
+      "id": "wri-axelsson-wearing-ghanaian-border",
+      "catalogCode": "GH-WRI-486",
+      "title": "Wearing the Ghanaian Border: Performing Borders through the National Friday Wear Programme",
+      "author": "Linn Axelsson",
+      "year": "2021",
+      "publisher": "Space and Polity, vol. 25 no. 1",
+      "kind": "Essay",
+      "subject": "Peoples and society",
+      "language": "English",
+      "summary": "An article on the National Friday Wear programme, through which the government asked civil servants and other office workers to wear clothes of Ghanaian-made cloth on Fridays. The author argues that the programme turned workers' bodies into a defence of the national textile market against imported cloth, and draws on Ministry of Trade and Industry papers of 2004, 2005 and 2009.",
+      "regionIds": [],
+      "peopleIds": [],
+      "relatedIds": [
+        "wri-axelsson-making-borders",
+        "wri-adadewa-fianu-friday-wear"
+      ],
+      "access": "Free online",
+      "url": "https://www.diva-portal.org/smash/record.jsf?pid=diva2%3A1535093",
+      "urlLabel": "DiVA, Stockholm University",
+      "sources": [
+        {
+          "title": "Wearing the Ghanaian border: Performing borders through the National Friday Wear programme",
+          "institution": "Stockholm University, DiVA",
+          "url": "https://www.diva-portal.org/smash/record.jsf?pid=diva2%3A1535093",
+          "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
+          "year": "2021"
+        },
+        {
+          "title": "National Friday Wear Programme launched",
+          "institution": "Ghana News Agency, via GhanaWeb",
+          "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/National-Friday-Wear-Programme-launched-69720",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2004"
+        }
+      ]
+    },
+    {
+      "id": "wri-adadewa-fianu-friday-wear",
+      "catalogCode": "GH-WRI-487",
+      "title": "Views and the National Friday Wear",
+      "author": "A. O. Adadewa and D. A. G. Fianu",
+      "year": "2009",
+      "publisher": "International Journal of Home Economics Research",
+      "kind": "Essay",
+      "subject": "Peoples and society",
+      "language": "English",
+      "summary": "A survey of 180 students aged between 18 and about 28 on the National Friday Wear programme, launched by the Ministry of Trade, Industry and the President's Special Initiative on 12 November 2004. About 93 per cent thought the programme worthwhile for cultural or economic reasons, and 85.6 per cent knew of it, but only 41.5 per cent took part, and the authors link the gap to money.",
+      "regionIds": [],
+      "peopleIds": [],
+      "relatedIds": [
+        "wri-axelsson-wearing-ghanaian-border"
+      ],
+      "access": "Free online",
+      "url": "https://ugspace.ug.edu.gh/items/a7d53661-ee97-4621-ba0d-dbcb0a6bd6c7",
+      "urlLabel": "UGSpace, University of Ghana",
+      "sources": [
+        {
+          "title": "Views and the National Friday Wear",
+          "institution": "UGSpace, University of Ghana",
+          "url": "https://ugspace.ug.edu.gh/items/a7d53661-ee97-4621-ba0d-dbcb0a6bd6c7",
+          "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
+          "year": "2009"
+        },
+        {
+          "title": "National Friday Wear Programme launched",
+          "institution": "Ghana News Agency, via GhanaWeb",
+          "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/National-Friday-Wear-Programme-launched-69720",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2004"
+        }
+      ]
+    },
+    {
+      "id": "wri-tordzro-decolonising-african-textiles",
+      "catalogCode": "GH-WRI-488",
+      "title": "Decolonising African Costume and Textiles: Naming, Symbols and Meaning in the Ghanaian Context",
+      "author": "Naa Densua Tordzro",
+      "year": "2021",
+      "publisher": "University of Glasgow (MPhil thesis)",
+      "kind": "Book",
+      "subject": "Music and art",
+      "language": "English",
+      "summary": "A thesis on the names and meanings of Ghanaian cloth: kente, adinkra, tie and dye, and the wax and roller prints made in Ghana. Its second half is a catalogue of print patterns and their names, many drawn from proverbs, and it shows the part market traders play in naming and selling new designs. One example is the print sold as Nyame Bekyere, God will make a way.",
+      "regionIds": [],
+      "peopleIds": [],
+      "relatedIds": [],
+      "access": "Free online",
+      "url": "https://theses.gla.ac.uk/82319/",
+      "urlLabel": "Enlighten, University of Glasgow",
+      "sources": [
+        {
+          "title": "Decolonising African costume and textiles: Naming, symbols and meaning in the Ghanaian context",
+          "institution": "Enlighten Theses, University of Glasgow",
+          "url": "https://theses.gla.ac.uk/82319/",
+          "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
+          "year": "2021"
+        }
+      ]
+    },
+    {
+      "id": "wri-lartey-fabric-nameology",
+      "catalogCode": "GH-WRI-489",
+      "title": "The Art of Fabric Nameology in the Ghanaian Culture",
+      "author": "Abigail Anorkor Lartey",
+      "year": "2018",
+      "publisher": "University of Education, Winneba (thesis)",
+      "kind": "Book",
+      "subject": "Language and proverbs",
+      "language": "English",
+      "summary": "A study of how Ghanaian wax prints get their names, separating old classic names such as nsubura from names given to newer prints within a year or two of their release. It shows how a motif in a design often suggests the name that buyers and sellers give it.",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "relatedIds": [
+        "wri-boateng-print-fabric-names-akan"
+      ],
+      "access": "Free online",
+      "url": "https://ir.uew.edu.gh/bitstream/handle/123456789/4351/The%20art%20of%20fabric%20Nameology%20in%20the%20Ghanaian%20culture.pdf?isAllowed=y&sequence=1",
+      "urlLabel": "UEW Institutional Repository",
+      "sources": [
+        {
+          "title": "The art of fabric nameology in the Ghanaian culture",
+          "institution": "University of Education, Winneba, Institutional Repository",
+          "url": "https://ir.uew.edu.gh/bitstream/handle/123456789/4351/The%20art%20of%20fabric%20Nameology%20in%20the%20Ghanaian%20culture.pdf?isAllowed=y&sequence=1",
+          "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
+          "year": "2018"
+        }
+      ]
+    },
+    {
+      "id": "wri-boateng-print-fabric-names-akan",
+      "catalogCode": "GH-WRI-490",
+      "title": "A Morpho-Syntactic Analysis of Some Selected African Print Fabric Names in Akan",
+      "author": "Emmanuel Boateng",
+      "year": "2024",
+      "publisher": "Ghana Journal of Languages, Linguistics and Literature, vol. 2 no. 1, University of Education, Winneba",
+      "kind": "Essay",
+      "subject": "Language and proverbs",
+      "language": "English",
+      "summary": "A linguistic study of the Akan names of fifty classic wax prints, collected at Kejetia market in Kumasi. It sorts the names by their grammar, from single words such as Aniwa to whole proverbs such as Sɛ wobɛka meho asɛm a fa akonwa tena so.",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-akan",
+        "ppl-asante"
+      ],
+      "relatedIds": [
+        "wri-lartey-fabric-nameology",
+        "wri-ampa-korsah-fabric-names"
+      ],
+      "access": "Free online",
+      "url": "https://journals.uew.edu.gh/index.php/gjolll/issue/download/34/24",
+      "urlLabel": "University of Education, Winneba",
+      "sources": [
+        {
+          "title": "A morpho-syntactic analysis of some selected African print fabric names in Akan",
+          "institution": "Ghana Journal of Languages, Linguistics and Literature",
+          "url": "https://journals.uew.edu.gh/index.php/gjolll/issue/download/34/24",
+          "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
+          "year": "2024"
+        }
+      ]
+    },
+    {
+      "id": "wri-ampa-korsah-fabric-names",
+      "catalogCode": "GH-WRI-491",
+      "title": "Consumers Knowledge of Symbolic Names and Meanings of Ghanaian Fabrics",
+      "author": "Hagar Ampa-Korsah, Josephine Aboagyewaa-Ntiri, Vida Adu-Gyamfi and Akwasi Yeboah",
+      "year": "2022",
+      "publisher": "International Journal of African Society, Cultures and Traditions, vol. 10 no. 2",
+      "kind": "Essay",
+      "subject": "Language and proverbs",
+      "language": "English",
+      "summary": "A survey of how well buyers know the names of Ghanaian prints. The article lists common names and their meanings, among them Sika Wo Ntaban, money has wings, Efie mmosea, gravel in the house, and Nsubra, a deep well, as well as prints named after people such as Yaw Donkor and Ama Serwaa.",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "relatedIds": [
+        "wri-boateng-print-fabric-names-akan"
+      ],
+      "access": "Free online",
+      "url": "https://eajournals.org/wp-content/uploads/Consumers-Knowledge-of-Symbolic-Names-and-Meanings.pdf",
+      "urlLabel": "European-American Journals",
+      "sources": [
+        {
+          "title": "Consumers Knowledge of Symbolic Names and Meanings of Ghanaian Fabrics",
+          "institution": "International Journal of African Society, Cultures and Traditions",
+          "url": "https://eajournals.org/wp-content/uploads/Consumers-Knowledge-of-Symbolic-Names-and-Meanings.pdf",
+          "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
+          "year": "2022"
+        }
+      ]
+    },
+    {
+      "id": "wri-smith-ayavoro-cross-cultural-textiles",
+      "catalogCode": "GH-WRI-492",
+      "title": "Cross Cultural Textiles: Linking Manchester to West Africa through Textiles",
+      "author": "Alex Smith and Joseph Ayavoro",
+      "year": "2016",
+      "publisher": "Creative Hands Foundation, Manchester",
+      "kind": "Book",
+      "subject": "Music and art",
+      "language": "English",
+      "summary": "A free book from a Heritage Lottery project on the wax print trade between Manchester and West Africa. ABC Wax, the last of the forty-six firms of the old British calico printing industry, holds a large archive of wax print designs, and its production has moved to Akosombo Textiles in Ghana. It explains the motifs and names of many cloths, such as Wafa me nwa, You have taken me for a snail.",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "relatedIds": [
+        "plc-akosombo-textiles",
+        "wri-ghartey-essel-atl-wax-print-history"
+      ],
+      "access": "Free online",
+      "url": "https://creativehandsfoundation.org/wp-content/uploads/2015/10/cross-cultural-textiles1.pdf",
+      "urlLabel": "Creative Hands Foundation",
+      "sources": [
+        {
+          "title": "Heritage Lottery Project: Cross Cultural Textiles",
+          "institution": "Creative Hands Foundation",
+          "url": "https://creativehandsfoundation.org/hlf-project",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2016"
+        }
+      ]
+    },
+    {
+      "id": "wri-waddington-onumah-ilo-textiles-ghana",
+      "catalogCode": "GH-WRI-493",
+      "title": "Sector Systems Analysis of Textiles and Clothing Subsector in Ghana",
+      "author": "Richard Waddington and Justina Adwoa Onumah",
+      "year": "2023",
+      "publisher": "International Labour Organization, Geneva",
+      "kind": "Book",
+      "subject": "Peoples and society",
+      "language": "English",
+      "summary": "An ILO report on Ghana's textile and garment trade, with figures. About 120 million yards of traditional and wax print are sold in Ghana each year, and some estimates put half of it down to the three print mills, Vlisco-owned Tex Styles Ghana, Akosombo Textiles and Printex. Tex Styles makes about 20 million yards a year and employs 730 people, and buys part of its grey cloth from Volta Star at Juapong, whose looms date from the 1950s. More than 500,000 small tailoring and dressmaking businesses sew mostly wax print, and the tailors' and dressmakers' association counts about 120,000 members. Chinese copies smuggled across the Togo border sell at about 40 per cent less, and Kantamanto market in Accra receives over 70 per cent of the country's second-hand clothing.",
+      "regionIds": [
+        "reg-greater-accra",
+        "reg-eastern",
+        "reg-volta"
+      ],
+      "peopleIds": [],
+      "relatedIds": [
+        "plc-gtp-tema",
+        "plc-akosombo-textiles"
+      ],
+      "access": "Free online",
+      "url": "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/%40ed_emp/%40emp_ent/%40ifp_seed/documents/publication/wcms_906974.pdf",
+      "urlLabel": "International Labour Organization",
+      "sources": [
+        {
+          "title": "Sector systems analysis of textiles and clothing subsector in Ghana",
+          "institution": "International Labour Organization",
+          "url": "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/%40ed_emp/%40emp_ent/%40ifp_seed/documents/publication/wcms_906974.pdf",
+          "license": "CC BY 4.0",
+          "year": "2023"
+        }
+      ]
+    },
+    {
+      "id": "wri-korley-textile-industry-gtp-atl",
+      "catalogCode": "GH-WRI-494",
+      "title": "An Investigation into Strategies and Policies to Expand the Textile Industry in Ghana: A Case Study Using Akosombo Textile Limited (ATL) and Ghana Textile Product (GTP)",
+      "author": "Helen Korley",
+      "year": "2011",
+      "publisher": "Ashesi University College (undergraduate thesis)",
+      "kind": "Book",
+      "subject": "Peoples and society",
+      "language": "English",
+      "summary": "A study of the decline of Ghana's textile mills. In the mid-1970s about forty medium and large firms produced 130 million yards a year and employed about 25,000 people; by 2010 three remained. The government's Industrial Development Corporation agreed with Unilever in 1960 to build the Tema factory, and Akosombo Textiles was founded in 1967. Managers at GTP said the Friday wear campaign lifted their output to about 20 million yards in 2008.",
+      "regionIds": [
+        "reg-greater-accra",
+        "reg-eastern"
+      ],
+      "peopleIds": [],
+      "relatedIds": [
+        "plc-gtp-tema",
+        "plc-akosombo-textiles"
+      ],
+      "access": "Free online",
+      "url": "https://air.ashesi.edu.gh/server/api/core/bitstreams/eee2b0d2-b34b-41cb-9680-e986ccb508f9/content",
+      "urlLabel": "Ashesi Institutional Repository",
+      "sources": [
+        {
+          "title": "An investigation into strategies and policies to expand the textile industry in Ghana",
+          "institution": "Ashesi Institutional Repository",
+          "url": "https://air.ashesi.edu.gh/server/api/core/bitstreams/eee2b0d2-b34b-41cb-9680-e986ccb508f9/content",
+          "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
+          "year": "2011"
+        }
+      ]
+    },
+    {
+      "id": "wri-richards-models-for-africa-chez-julie",
+      "catalogCode": "GH-WRI-495",
+      "title": "The Models for Africa: Accra's Independence-Era Fashion Culture and the Creations of Chez Julie",
+      "author": "Christopher Richards",
+      "year": "2016",
+      "publisher": "African Arts, vol. 49 no. 3, MIT Press",
+      "kind": "Essay",
+      "subject": "Music and art",
+      "language": "English",
+      "summary": "An article on Accra's fashion culture in the 1950s and 1960s and on the designer Juliana Norteye, who returned from the Ecole Guerre-Lavigne in Paris in January 1961 and founded Chez Julie. Her designs included the akwadzan and a kaba made of kente.",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "relatedIds": [
+        "wri-richards-cosmopolitanism-womens-fashion"
+      ],
+      "access": "Free online",
+      "url": "https://direct.mit.edu/afar/article/49/3/8/54920/The-Models-for-Africa-Accra-s-Independence-Era",
+      "urlLabel": "MIT Press Direct",
+      "sources": [
+        {
+          "title": "The Models for Africa: Accra's Independence-Era Fashion Culture and the Creations of Chez Julie",
+          "institution": "African Arts, MIT Press",
+          "url": "https://direct.mit.edu/afar/article/49/3/8/54920/The-Models-for-Africa-Accra-s-Independence-Era",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2016"
+        }
+      ]
+    },
+    {
+      "id": "wri-richards-cosmopolitanism-womens-fashion",
+      "catalogCode": "GH-WRI-496",
+      "title": "Cosmopolitanism and Women's Fashion in Ghana: History, Artistry and Nationalist Inspirations",
+      "author": "Christopher Richards",
+      "year": "2021",
+      "publisher": "Routledge, London",
+      "kind": "Book",
+      "subject": "Music and art",
+      "language": "English",
+      "summary": "A book on Ghana's women fashion designers from before independence to the present, treating particular garments as works of art. It shows how designers reworked established dress, challenged gendered forms of dress and made statements about women's sexuality.",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "relatedIds": [
+        "wri-richards-models-for-africa-chez-julie"
+      ],
+      "access": "In print",
+      "url": "https://www.taylorfrancis.com/books/mono/10.4324/9781003148340/cosmopolitanism-women-fashion-ghana-christopher-richards",
+      "urlLabel": "Taylor & Francis",
+      "sources": [
+        {
+          "title": "Cosmopolitanism and Women's Fashion in Ghana",
+          "institution": "Routledge, Taylor & Francis",
+          "url": "https://www.taylorfrancis.com/books/mono/10.4324/9781003148340/cosmopolitanism-women-fashion-ghana-christopher-richards",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        }
+      ]
+    },
+    {
+      "id": "wri-gott-life-fashion-goes-on",
+      "catalogCode": "GH-WRI-497",
+      "title": "Life ('Fashion') Goes On: Revitalizing Ghana's Grassroots Fashion System with New Digital Media Technologies",
+      "author": "Suzanne Gott",
+      "year": "2023",
+      "publisher": "Ghana Studies, vol. 25, University of Wisconsin Press",
+      "kind": "Essay",
+      "subject": "Music and art",
+      "language": "English",
+      "summary": "An article on the made-to-order dressmaking trade of Kumasi, where women call the three-piece kaba and slit, a sewn blouse, a skirt and a second cloth, their national costume. After years of hardship it revived in the early 2000s on cheaper African prints made in China and on printed fashion calendars of new styles, with titles such as New Generation and Living Young and Free. The author first studied Kumasi's fashion culture in 1989.",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "relatedIds": [
+        "wri-kuma-kpobee-slit-and-kaba"
+      ],
+      "access": "Library only",
+      "url": "https://gs.uwpress.org/content/25/1/162",
+      "urlLabel": "Ghana Studies",
+      "sources": [
+        {
+          "title": "Life ('Fashion') Goes On",
+          "institution": "Ghana Studies, University of Wisconsin Press",
+          "url": "https://gs.uwpress.org/content/25/1/162",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2023"
+        }
+      ]
+    },
+    {
+      "id": "wri-kuma-kpobee-slit-and-kaba",
+      "catalogCode": "GH-WRI-498",
+      "title": "The Evolution and Current Manufacturing Practice Applied to the Traditional Dress of Women in Ghana",
+      "author": "Mercy Afi Kuma-Kpobee",
+      "year": "2013",
+      "publisher": "International Journal of Technology and Management Research, vol. 1 no. 2, Koforidua Technical University",
+      "kind": "Essay",
+      "subject": "Peoples and society",
+      "language": "English",
+      "summary": "An article by a member of the fashion design department at Ho Polytechnic on how the women's dress of slit and kaba developed, and how dressmakers make it today.",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [],
+      "relatedIds": [
+        "wri-gott-life-fashion-goes-on"
+      ],
+      "access": "Free online",
+      "url": "https://ijtmr.ktu.edu.gh/index.php/ijtmr/article/view/24",
+      "urlLabel": "Koforidua Technical University",
+      "sources": [
+        {
+          "title": "The Evolution and Current Manufacturing Practice Applied to the traditional Dress of Women in Ghana",
+          "institution": "International Journal of Technology and Management Research",
+          "url": "https://ijtmr.ktu.edu.gh/index.php/ijtmr/article/view/24",
+          "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
+          "year": "2013"
+        }
+      ]
+    },
+    {
+      "id": "wri-essel-amissah-smock-fashion",
+      "catalogCode": "GH-WRI-499",
+      "title": "Smock Fashion Culture in Ghana's Dress Identity-Making",
+      "author": "Osuanyi Quaicoo Essel and Emmanuel R. K. Amissah",
+      "year": "2015",
+      "publisher": "Historical Research Letter, vol. 18, IISTE",
+      "kind": "Essay",
+      "subject": "Music and art",
+      "language": "English",
+      "summary": "An article on the origin, kinds and colours of the smock woven in northern Ghana, and on how its appearance at a turning point in the independence struggle made it a sign of self-rule. The authors treat it as a garment that joined north and south.",
+      "regionIds": [
+        "reg-northern",
+        "reg-upper-east",
+        "reg-upper-west"
+      ],
+      "peopleIds": [
+        "ppl-mole-dagbani"
+      ],
+      "relatedIds": [
+        "art-fugu-smock",
+        "wri-acquaah-smock-aesthetics",
+        "wri-abaah-fugu-weaving"
+      ],
+      "access": "Free online",
+      "url": "https://iiste.org/Journals/index.php/HRL/article/view/20560",
+      "urlLabel": "IISTE",
+      "sources": [
+        {
+          "title": "Smock Fashion Culture in Ghana's Dress Identity-Making",
+          "institution": "Historical Research Letter, IISTE",
+          "url": "https://iiste.org/Journals/index.php/HRL/article/view/20560",
+          "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
+          "year": "2015"
+        }
+      ]
+    },
+    {
+      "id": "wri-acquaah-smock-aesthetics",
+      "catalogCode": "GH-WRI-500",
+      "title": "Dress Aesthetics of Smock in Northern Ghana: Form, Function, and Context",
+      "author": "Samuel Acquaah, Emmanuel R. K. Amissah and Patrique de Graft Yankson",
+      "year": "2017",
+      "publisher": "Journal of Textile Engineering and Fashion Technology, vol. 1 no. 2, MedCrave",
+      "kind": "Essay",
+      "subject": "Music and art",
+      "language": "English",
+      "summary": "A study of the forms of the northern smock, what each is worn for and when, written by a member of staff of the Ghana Museums and Monuments Board and two lecturers at the University of Education, Winneba. It uses interviews and close looking at garments and ends with proposals for keeping the craft alive.",
+      "regionIds": [
+        "reg-northern",
+        "reg-upper-east",
+        "reg-upper-west"
+      ],
+      "peopleIds": [
+        "ppl-mole-dagbani"
+      ],
+      "relatedIds": [
+        "art-fugu-smock",
+        "wri-essel-amissah-smock-fashion"
+      ],
+      "access": "Free online",
+      "url": "https://medcraveonline.com/JTEFT/dress-aesthetics-of-smock-in-northern-ghana-form-function-and-context.html",
+      "urlLabel": "MedCrave",
+      "sources": [
+        {
+          "title": "Dress aesthetics of smock in northern Ghana: Form, function, and context",
+          "institution": "Journal of Textile Engineering and Fashion Technology, MedCrave",
+          "url": "https://medcraveonline.com/JTEFT/dress-aesthetics-of-smock-in-northern-ghana-form-function-and-context.html",
+          "license": "Creative Commons Attribution License",
+          "year": "2017"
+        }
+      ]
+    },
+    {
+      "id": "wri-abaah-fugu-weaving",
+      "catalogCode": "GH-WRI-501",
+      "title": "Indigenous Fabric Weaving Tradition in Northern Ghana: A Case Study of Fugu Weaving Processes, Fugu Fabric and its End Uses",
+      "author": "Ann Asibi Abaah, Nana Afia Amponsaa Opoku-Asare and Isaac Butias Yakubu",
+      "year": "2024",
+      "publisher": "Arts and Design Studies, vol. 109, IISTE",
+      "kind": "Essay",
+      "subject": "Music and art",
+      "language": "English",
+      "summary": "A study of how the strip cloth for fugu is woven in three northern communities, Daboya, Sambolgo and Tindamba, with the tools, steps and uses of each kind of cloth, drawn from interviews with weavers and watching them work.",
+      "regionIds": [
+        "reg-savannah"
+      ],
+      "peopleIds": [
+        "ppl-gonja"
+      ],
+      "relatedIds": [
+        "plc-daboya",
+        "art-fugu-smock",
+        "wri-essel-amissah-smock-fashion"
+      ],
+      "access": "Free online",
+      "url": "https://iiste.org/Journals/index.php/ADS/article/view/62255",
+      "urlLabel": "IISTE",
+      "sources": [
+        {
+          "title": "Indigenous Fabric Weaving Tradition in Northern Ghana",
+          "institution": "Arts and Design Studies, IISTE",
+          "url": "https://iiste.org/Journals/index.php/ADS/article/view/62255",
+          "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
+          "year": "2024"
+        }
+      ]
+    },
+    {
+      "id": "wri-affum-beads-krobo-culture",
+      "catalogCode": "GH-WRI-502",
+      "title": "Beads in the Krobo Culture",
+      "author": "Malek Appiah Affum",
+      "year": "2009",
+      "publisher": "Kwame Nkrumah University of Science and Technology, Kumasi (MA thesis)",
+      "kind": "Book",
+      "subject": "Peoples and society",
+      "language": "English",
+      "summary": "A master's thesis on how beads are made in the Yilo Krobo district and what they are used for and mean, above all at the Dipo rites and the Ngmayem festival.",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-krobo",
+        "ppl-yilo-krobo"
+      ],
+      "relatedIds": [
+        "art-krobo-beads",
+        "fest-dipo",
+        "fest-ngmayem",
+        "plc-odumase-krobo-beads",
+        "wri-francis-where-beads-are-loved"
+      ],
+      "access": "Free online",
+      "url": "https://ir.knust.edu.gh/server/api/core/bitstreams/8c541ea9-4863-43ec-b448-872d382c2381/content",
+      "urlLabel": "KNUST Institutional Repository",
+      "sources": [
+        {
+          "title": "Beads in the Krobo culture",
+          "institution": "KNUST Institutional Repository",
+          "url": "https://ir.knust.edu.gh/server/api/core/bitstreams/8c541ea9-4863-43ec-b448-872d382c2381/content",
+          "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ]
+    },
+    {
+      "id": "wri-francis-where-beads-are-loved",
+      "catalogCode": "GH-WRI-503",
+      "title": "Where Beads Are Loved (Ghana, West Africa)",
+      "author": "Peter Francis, Jr.",
+      "year": "1993",
+      "publisher": "Lapis Route Books and the Center for Bead Research, Lake Placid (Beads and People Series 2)",
+      "kind": "Book",
+      "subject": "Peoples and society",
+      "language": "English",
+      "summary": "A short illustrated study of beads in Ghana by a bead historian. It covers the glass beads that came by trade from Venice, the Czech lands, France and Germany, and the beads made in Ghana, above all the Krobo powder-glass beads, made by crushing glass and heating it until the grains fuse. It describes the early Thursday morning wholesale bead market at Koforidua, the weekly markets in the Krobo towns and the shops in Kumasi that sell Asante beads.",
+      "regionIds": [
+        "reg-eastern",
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-krobo",
+        "ppl-asante"
+      ],
+      "relatedIds": [
+        "art-krobo-beads",
+        "plc-koforidua-bead-market",
+        "plc-agomanya-market",
+        "wri-affum-beads-krobo-culture"
+      ],
+      "access": "Free online",
+      "url": "https://beadresearch.org/wp-content/uploads/Repeating_Material/CBR/Ghana_Where_Beads_are_Loved.pdf",
+      "urlLabel": "Society of Bead Researchers",
+      "sources": [
+        {
+          "title": "Ghana: Where Beads Are Loved",
+          "institution": "Society of Bead Researchers",
+          "url": "https://beadresearch.org/wp-content/uploads/Repeating_Material/CBR/Ghana_Where_Beads_are_Loved.pdf",
+          "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
+          "year": "1993"
+        }
+      ]
+    },
+    {
+      "id": "wri-lawer-beadmaking-pedagogical-site",
+      "catalogCode": "GH-WRI-504",
+      "title": "Beadmaking as a Pedagogical Site: Transcending the Traditional Walls between the Academy and the Community",
+      "author": "Eric Tamatey Lawer, Samuel Aniegye Ntewusu, Irene Appeaning Addo, Kojo Opoku Aidoo and others",
+      "year": "2025",
+      "publisher": "Cultural Studies of Science Education, vol. 20, Springer",
+      "kind": "Essay",
+      "subject": "Peoples and society",
+      "language": "English",
+      "summary": "An article on Krobo beadmaking as a body of knowledge that universities can learn from and teach, across the usual line between academy and community.",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-krobo"
+      ],
+      "relatedIds": [
+        "art-krobo-beads"
+      ],
+      "access": "Library only",
+      "url": "https://link.springer.com/article/10.1007/s11422-025-10250-w",
+      "urlLabel": "Springer Nature Link",
+      "sources": [
+        {
+          "title": "Beadmaking as a pedagogical site",
+          "institution": "Cultural Studies of Science Education, Springer",
+          "url": "https://link.springer.com/article/10.1007/s11422-025-10250-w",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2025"
+        }
+      ]
+    },
+    {
+      "id": "wri-essah-fashioning-the-nation-hairdressing",
+      "catalogCode": "GH-WRI-505",
+      "title": "Fashioning the Nation: Hairdressing, Professionalism and the Performance of Gender in Ghana, 1900-2006",
+      "author": "Doris S. Essah",
+      "year": "2008",
+      "publisher": "University of Michigan (PhD dissertation)",
+      "kind": "Book",
+      "subject": "History",
+      "language": "English",
+      "summary": "A history of hairdressing in southern Ghana through the twentieth century: the ceremonial hairstyles of different peoples, the arguments about hair among workers and elites, and the rise of hairdressing as a trade with salons, schools and associations. It draws on newspapers and advertisements among other sources, and describes salons such as Bea's Beauty Palace on Ring Road Central in Accra, opened in 1961 with sections for wigs, hairdressing, manicure and massage, and barbering.",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "relatedIds": [],
+      "access": "Library only",
+      "url": "https://www.semanticscholar.org/paper/Fashioning-the-Nation:-Hairdressing,-and-the-of-in-Essah/024bbdd18d7a2df695f2b3dab81d07b1bd969161",
+      "urlLabel": "Semantic Scholar record",
+      "sources": [
+        {
+          "title": "Fashioning the Nation: Hairdressing, Professionalism and the Performance of Gender in Ghana, 1900-2006",
+          "institution": "Semantic Scholar",
+          "url": "https://www.semanticscholar.org/paper/Fashioning-the-Nation:-Hairdressing,-and-the-of-in-Essah/024bbdd18d7a2df695f2b3dab81d07b1bd969161",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2008"
+        }
+      ]
+    },
+    {
+      "id": "wri-botsio-makai-hairstyle-elmina",
+      "catalogCode": "GH-WRI-506",
+      "title": "Historical Roots of Makai Hairstyle of Elmina People of Ghana",
+      "author": "Lydia Botsio, Osuanyi Quaicoo Essel and Emmanuel R. K. Amissah",
+      "year": "2023",
+      "publisher": "International Journal of Arts and Social Science, vol. 6 no. 10",
+      "kind": "Essay",
+      "subject": "Peoples and society",
+      "language": "English",
+      "summary": "A history of makai, the hairstyle worn at Bakatue, the annual festival of Elmina, drawn from interviews with nine people, among them hairdressers with twenty to thirty-five years in the trade, opinion leaders and historians of the town. The authors propose an online gallery of makai styles.",
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-fante"
+      ],
+      "relatedIds": [],
+      "access": "Free online",
+      "url": "https://www.ijassjournal.com/2023/V6I10/4146663681.pdf",
+      "urlLabel": "International Journal of Arts and Social Science",
+      "sources": [
+        {
+          "title": "Historical Roots of Makai Hairstyle of Elmina People of Ghana",
+          "institution": "University of Education, Winneba",
+          "url": "https://uew.edu.gh/node/31091",
+          "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
+          "year": "2023"
+        }
+      ]
+    },
+    {
+      "id": "wri-quampah-threaded-hairstyles",
+      "catalogCode": "GH-WRI-507",
+      "title": "Unveiling the Art of Indigenous Threaded Hairstyles in Some Selected Areas in Ghana",
+      "author": "B. Quampah",
+      "year": "2024",
+      "publisher": "African Journal of Applied Research, vol. 10 no. 2",
+      "kind": "Essay",
+      "subject": "Peoples and society",
+      "language": "English",
+      "summary": "A study of hair threading in the Ga and Kumasi traditional areas, based on interviews with hairdressers, artists and people who wear the styles. It records four threaded styles, two Ga and two from Kumasi, and finds them shown mostly on the body itself and now and then in pottery and wood carving.",
+      "regionIds": [
+        "reg-greater-accra",
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-ga",
+        "ppl-asante"
+      ],
+      "relatedIds": [
+        "wri-quampah-asante-hairstyles"
+      ],
+      "access": "Free online",
+      "url": "https://www.ajaronline.com/index.php/AJAR/article/view/814",
+      "urlLabel": "African Journal of Applied Research",
+      "sources": [
+        {
+          "title": "Unveiling the art of Indigenous threaded hairstyles in some selected areas in Ghana",
+          "institution": "African Journal of Applied Research",
+          "url": "https://www.ajaronline.com/index.php/AJAR/article/view/814",
+          "license": "CC BY-NC 4.0",
+          "year": "2024"
+        }
+      ]
+    },
+    {
+      "id": "wri-quampah-asante-hairstyles",
+      "catalogCode": "GH-WRI-508",
+      "title": "Indigenous Hairstyles as Asante Art and Culture",
+      "author": "Bernice Quampah",
+      "year": "2023",
+      "publisher": "University of Cape Coast (thesis)",
+      "kind": "Book",
+      "subject": "Peoples and society",
+      "language": "English",
+      "summary": "A thesis on the old hairstyles of the Asante and what they communicate, drawn from interviews with fifty-five people, among them chiefs, queen mothers, priests and priestesses, a historian, a curator, staff of the Centre for National Culture in Kumasi, hairdressers and barbers. It finds the styles kept in sculpture and on the body, and many Asante turning to other styles.",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "relatedIds": [
+        "wri-quampah-threaded-hairstyles"
+      ],
+      "access": "Library only",
+      "url": "https://ir.ucc.edu.gh/items/d2a70cf0-eda5-4b9c-b969-c69d3e83c0cf",
+      "urlLabel": "UCC Institutional Repository",
+      "sources": [
+        {
+          "title": "Indigenous Hairstyles as Asante Art and Culture",
+          "institution": "University of Cape Coast Institutional Repository",
+          "url": "https://ir.ucc.edu.gh/items/d2a70cf0-eda5-4b9c-b969-c69d3e83c0cf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2023"
+        }
+      ]
+    },
+    {
+      "id": "wri-asenso-dansinkran-hairstyle",
+      "catalogCode": "GH-WRI-509",
+      "title": "Dansinkran Hairstyle Fashion and Its Socio-Cultural Significance in Akan Traditional Ruling",
+      "author": "Kennedy Asenso",
+      "year": "2019",
+      "publisher": "Journal of Culture, Society and Development, vol. 49, IISTE",
+      "kind": "Essay",
+      "subject": "Peoples and society",
+      "language": "English",
+      "summary": "A case study of dansinkran, the hairstyle of Akan queen mothers, darkened with charcoal. The author reports the belief that the charcoal draws chemicals out of the hair and helps the queen mother think clearly, and asks that the history of hairdressing be written into the country's history.",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "relatedIds": [],
+      "access": "Free online",
+      "url": "https://www.iiste.org/Journals/index.php/JCSD/article/download/48285/49886",
+      "urlLabel": "IISTE",
+      "sources": [
+        {
+          "title": "Dansinkran Hairstyle Fashion and Its Socio-Cultural Significance in Akan Traditional Ruling",
+          "institution": "Journal of Culture, Society and Development, IISTE",
+          "url": "https://www.iiste.org/Journals/index.php/JCSD/article/download/48285/49886",
+          "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
+          "year": "2019"
+        }
+      ]
+    },
+    {
+      "id": "rec-2005-carvin-kente-weavers-bonwire",
+      "title": "Kente weavers of Ashanti",
+      "kind": "documentary",
+      "medium": "video",
+      "date": "2005-07-23",
+      "place": "Bonwire",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "people": [
+        {
+          "name": "Andy Carvin",
+          "role": "recordist"
+        },
+        {
+          "name": "Obo Addy",
+          "role": "musician"
+        }
+      ],
+      "duration": "2:33",
+      "summary": "A short film made in 2005 by Andy Carvin in Bonwire, the old kente weaving village near Kumasi, showing three weavers at their looms, with music by the Ghanaian drummer Obo Addy.",
+      "holder": "Internet Archive",
+      "pageUrl": "https://archive.org/details/KenteWeavers-fullvideo",
+      "mediaUrl": "https://archive.org/download/KenteWeavers-fullvideo/kenteweavers-full.mp4",
+      "embedUrl": "https://archive.org/embed/KenteWeavers-fullvideo",
+      "canEmbed": true,
+      "license": "CC BY-NC-SA 3.0 US",
+      "relatedIds": [
+        "plc-bonwire"
+      ],
+      "sources": [
+        {
+          "title": "Kente Weavers of Ashanti",
+          "institution": "Internet Archive",
+          "url": "https://archive.org/details/KenteWeavers-fullvideo",
+          "license": "CC BY-NC-SA 3.0 US",
+          "year": "2005"
+        }
+      ]
+    },
+    {
+      "id": "rec-2019-kwasi-asare-kente-folklife",
+      "title": "Kwasi Asare, kente master weaver, at the Smithsonian Folklife Festival",
+      "kind": "documentary",
+      "medium": "video",
+      "date": "2019",
+      "place": "Washington DC",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "people": [
+        {
+          "name": "Kwasi Asare",
+          "role": "weaver"
+        },
+        {
+          "name": "Montgomery College Television",
+          "role": "recordist"
+        }
+      ],
+      "duration": "00:28",
+      "summary": "A half-minute clip of the Ghanaian master weaver Kwasi Asare demonstrating kente weaving and teaching children at the Smithsonian Folklife Festival in Washington, filmed by Roberto Martinez and Jose De Jesus Garcia for Montgomery College Television.",
+      "holder": "Internet Archive",
+      "pageUrl": "https://archive.org/details/mctvafmd-Kwasi_Asare-_Kente_Cloth_Master_Smithsonian_Folklife_Festival",
+      "mediaUrl": "https://archive.org/download/mctvafmd-Kwasi_Asare-_Kente_Cloth_Master_Smithsonian_Folklife_Festival/Kwasi_Asare-_Kente_Cloth_Master_Smithsonian_Folklife_Festival.mp4",
+      "canEmbed": false,
+      "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
+      "relatedIds": [
+        "plc-bonwire"
+      ],
+      "sources": [
+        {
+          "title": "Kwasi Asare: Kente Cloth Master, Smithsonian Folklife Festival",
+          "institution": "Internet Archive",
+          "url": "https://archive.org/details/mctvafmd-Kwasi_Asare-_Kente_Cloth_Master_Smithsonian_Folklife_Festival",
+          "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
+          "year": "2019"
+        }
+      ]
+    },
+    {
+      "id": "rec-2023-nfb-kente-unesco-nomination",
+      "title": "Craftsmanship of traditional woven textile kente",
+      "kind": "documentary",
+      "medium": "video",
+      "date": "2023",
+      "place": "Ghana",
+      "regionIds": [
+        "reg-ashanti",
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-asante",
+        "ppl-ewe"
+      ],
+      "people": [
+        {
+          "name": "National Folklore Board, Ghana",
+          "role": "producer"
+        }
+      ],
+      "summary": "The film that Ghana's National Folklore Board made in 2023 for the nomination of kente weaving to UNESCO's Representative List of the Intangible Cultural Heritage of Humanity. UNESCO inscribed the craft in December 2024. The nomination describes kente as strips woven of silk, cotton or rayon on horizontal looms, with colours and designs chosen by age, status and gender, and finished cloths named after proverbs and events.",
+      "holder": "UNESCO Intangible Cultural Heritage",
+      "pageUrl": "https://ich.unesco.org/en/video/73125",
+      "canEmbed": false,
+      "license": "© National Folklore Board (NFB), Ghana, 2023. Listed with credit and a link to the holder's page.",
+      "relatedIds": [
+        "dir-unesco-ich-ghana",
+        "plc-bonwire",
+        "plc-agbozume"
+      ],
+      "sources": [
+        {
+          "title": "Video: Craftsmanship of traditional woven textile Kente",
+          "institution": "UNESCO Intangible Cultural Heritage",
+          "url": "https://ich.unesco.org/en/video/73125",
+          "license": "© National Folklore Board (NFB), Ghana, 2023",
+          "year": "2023"
+        },
+        {
+          "title": "Craftsmanship of traditional woven textile Kente (nomination file 02130)",
+          "institution": "UNESCO Intangible Cultural Heritage",
+          "url": "https://ich.unesco.org/en/RL/craftsmanship-of-traditional-woven-textile-kente-02130",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2024"
+        }
+      ]
+    },
+    {
+      "id": "rec-2024-designing-kente-bonwire",
+      "title": "Printing adinkra symbols on kente strips at Bonwire",
+      "kind": "documentary",
+      "medium": "video",
+      "date": "2024-03-01",
+      "place": "Bonwire",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "people": [
+        {
+          "name": "Mwintirew",
+          "role": "recordist"
+        }
+      ],
+      "duration": "1:19",
+      "summary": "At Bonwire, a craftsman prints adinkra symbols onto woven kente strips through a screen, pressing through it a dye made from the bark of the badie tree.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Designing_Kente.webm",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/Designing_Kente.webm",
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/95/Designing_Kente.webm/Designing_Kente.webm.480p.vp9.webm",
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/95/Designing_Kente.webm/Designing_Kente.webm.360p.mpeg4.mov"
+      ],
+      "canEmbed": false,
+      "license": "CC BY 4.0",
+      "relatedIds": [
+        "plc-bonwire",
+        "plc-ntonso"
+      ],
+      "sources": [
+        {
+          "title": "File:Designing Kente.webm",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Designing_Kente.webm",
+          "license": "CC BY 4.0",
+          "year": "2024"
+        }
+      ]
+    },
+    {
+      "id": "rec-2010-kente-tailor-adanwomase",
+      "title": "A tailor making kente clothes at Adanwomase",
+      "kind": "documentary",
+      "medium": "video",
+      "date": "2010-08-11",
+      "place": "Adanwomase",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "people": [
+        {
+          "name": "Shawn Zamechek",
+          "role": "recordist"
+        }
+      ],
+      "duration": "00:11",
+      "summary": "A short clip of a tailor in the kente village of Adanwomase sewing a garment from kente cloth, filmed in August 2010.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Akan_Kente_clothing_tailor_preparing_Kente_attire_%28Video%29.ogv",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Akan_Kente_clothing_tailor_preparing_Kente_attire_%28Video%29.ogv",
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/75/Akan_Kente_clothing_tailor_preparing_Kente_attire_%28Video%29.ogv/Akan_Kente_clothing_tailor_preparing_Kente_attire_%28Video%29.ogv.480p.vp9.webm",
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/75/Akan_Kente_clothing_tailor_preparing_Kente_attire_%28Video%29.ogv/Akan_Kente_clothing_tailor_preparing_Kente_attire_%28Video%29.ogv.360p.mpeg4.mov"
+      ],
+      "canEmbed": false,
+      "license": "CC BY 2.0",
+      "relatedIds": [
+        "plc-adanwomase",
+        "plc-bonwire"
+      ],
+      "sources": [
+        {
+          "title": "File:Akan Kente clothing tailor preparing Kente attire (Video).ogv",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Akan_Kente_clothing_tailor_preparing_Kente_attire_%28Video%29.ogv",
+          "license": "CC BY 2.0",
+          "year": "2010"
+        }
+      ]
+    },
+    {
+      "id": "rec-art-of-ewe-kente-tafi-abuife",
+      "title": "The art of Ewe kente: weavers of Tafi Abuife",
+      "kind": "oral history",
+      "medium": "video",
+      "date": "2024-05-04",
+      "place": "Tafi Abuife",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "language": "Ewe",
+      "people": [
+        {
+          "name": "Mwintirew",
+          "role": "recordist"
+        }
+      ],
+      "duration": "36:30",
+      "summary": "A thirty-six minute documentary in which master weavers of Tafi Abuife in the Volta Region tell how they learned kente weaving, how it is done, and what the cloth means to them.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Art_of_Ewe_Kente.webm",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/The_Art_of_Ewe_Kente.webm",
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bc/The_Art_of_Ewe_Kente.webm/The_Art_of_Ewe_Kente.webm.480p.vp9.webm",
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bc/The_Art_of_Ewe_Kente.webm/The_Art_of_Ewe_Kente.webm.360p.mpeg4.mov"
+      ],
+      "canEmbed": false,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "title": "File:The Art of Ewe Kente.webm",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:The_Art_of_Ewe_Kente.webm",
+          "year": "2024",
+          "license": "CC BY 4.0"
+        }
+      ]
+    },
+    {
+      "id": "rec-1949-pathe-weaving-in-togoland",
+      "title": "Weaving in Togoland",
+      "kind": "newsreel",
+      "medium": "video",
+      "date": "1949",
+      "place": "British Togoland",
+      "regionIds": [
+        "reg-volta",
+        "reg-oti"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "language": "Silent",
+      "people": [],
+      "duration": "03:04",
+      "summary": "Silent film from British Togoland, now part of Ghana's Volta Region: a paramount chief and villagers watch a demonstration of a new hand loom, then children march into school and dancers perform.",
+      "holder": "British Pathé",
+      "pageUrl": "https://www.britishpathe.com/asset/73211/",
+      "embedUrl": "https://www.youtube.com/embed/MX_2S6Du4ao",
+      "canEmbed": true,
+      "license": "British Pathé. All rights reserved; free to watch on britishpathe.com and its official YouTube channel.",
+      "sources": [
+        {
+          "title": "WEAVING IN TOGOLAND. CHILDREN INTO SCHOOL & NATIVE DANCING aka SCHOOL IN TOGOLAND",
+          "institution": "British Pathé",
+          "url": "https://www.britishpathe.com/asset/73211/",
+          "license": "British Pathé. All rights reserved; free to watch on britishpathe.com and its official YouTube channel."
+        },
+        {
+          "title": "Weaving In Togoland. Children Into School & Native Dancing AKA School In Togoland (1949)",
+          "institution": "British Pathé (YouTube)",
+          "url": "https://www.youtube.com/watch?v=MX_2S6Du4ao",
+          "license": "British Pathé. All rights reserved; free to watch on britishpathe.com and its official YouTube channel."
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "rec-1950s-huntley-weaving-gold-coast-village",
+      "title": "Weaving in a Gold Coast village",
+      "kind": "documentary",
+      "medium": "video",
+      "date": "1950s",
+      "place": "Amajofi",
+      "regionIds": [],
+      "peopleIds": [],
+      "people": [],
+      "duration": "09:31",
+      "summary": "A 1950s film made at Amajofi village: cotton picked and spun, the old loom and new floor looms, a loom being built, the cloth dyed, then the market, the school, and women dancing in a circle.",
+      "holder": "Huntley Film Archives",
+      "pageUrl": "https://www.youtube.com/watch?v=T33dKmhEN18",
+      "embedUrl": "https://www.youtube.com/embed/T33dKmhEN18",
+      "canEmbed": true,
+      "license": "Huntley Film Archives. All rights reserved; free to watch on its official YouTube channel.",
+      "sources": [
+        {
+          "title": "Weaving in a Gold Coast Village, 1950's - Film 33706",
+          "institution": "HuntleyFilmArchives",
+          "url": "https://www.youtube.com/watch?v=T33dKmhEN18",
+          "year": "2015",
+          "license": "Huntley Film Archives. All rights reserved; free to watch on its official YouTube channel."
+        }
+      ],
+      "relatedIds": []
+    },
+    {
+      "id": "rec-smock-weavers-wa-2026",
+      "title": "Smock weavers of Wa talk about their work",
+      "kind": "interview",
+      "medium": "audio",
+      "date": "2026-11-14",
+      "place": "Wa",
+      "regionIds": [
+        "reg-upper-west"
+      ],
+      "peopleIds": [
+        "ppl-dagaaba"
+      ],
+      "language": "Dagaare",
+      "people": [
+        {
+          "name": "Yambutigra",
+          "role": "recordist"
+        }
+      ],
+      "duration": "07:06",
+      "summary": "Seven minutes in which traditional smock weavers in Wa talk in Dagaare about their craft, recorded in November 2026 for the Ghana Oral Heritage Initiative.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Smock_Weavers_interview_in_Dagaare_in_the_Upper_West_Region,_Wa.wav",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Smock_Weavers_interview_in_Dagaare_in_the_Upper_West_Region%2C_Wa.wav",
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2d/Smock_Weavers_interview_in_Dagaare_in_the_Upper_West_Region%2C_Wa.wav/Smock_Weavers_interview_in_Dagaare_in_the_Upper_West_Region%2C_Wa.wav.mp3"
+      ],
+      "canEmbed": false,
+      "license": "CC BY 4.0",
+      "sources": [
+        {
+          "title": "File:Smock Weavers interview in Dagaare in the Upper West Region, Wa.wav",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Smock_Weavers_interview_in_Dagaare_in_the_Upper_West_Region,_Wa.wav",
+          "year": "2026",
+          "license": "CC BY 4.0"
+        }
+      ]
+    },
+    {
+      "id": "rec-2020-king-ayisoba-explains-batakari-festival",
+      "title": "King Ayisoba explains why he started the Batakari festival",
+      "kind": "speech",
+      "medium": "video",
+      "date": "2020-03-01",
+      "place": "Kona bar, Osu, Accra",
+      "regionIds": [
+        "reg-greater-accra",
+        "reg-upper-east"
+      ],
+      "peopleIds": [
+        "ppl-frafra"
+      ],
+      "language": "English",
+      "people": [
+        {
+          "name": "King Ayisoba",
+          "role": "speaker"
+        },
+        {
+          "name": "Warmglow",
+          "role": "recordist"
+        }
+      ],
+      "duration": "1:02",
+      "summary": "At the 2020 Batakari festival at Kona bar in Osu, King Ayisoba tells the audience why he began the festival and urges Ghanaians to take pride in their own heritage and dress.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:King_Ayisoba_addresses_audience.webm",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/King_Ayisoba_addresses_audience.webm",
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/08/King_Ayisoba_addresses_audience.webm/King_Ayisoba_addresses_audience.webm.480p.vp9.webm"
+      ],
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [
+        "rec-king-ayisoba-batakari-2020",
+        "rec-xylophone-batakari-2020",
+        "art-fugu-smock"
+      ],
+      "sources": [
+        {
+          "title": "File:King Ayisoba addresses audience.webm",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:King_Ayisoba_addresses_audience.webm",
+          "license": "CC BY-SA 4.0",
+          "year": "2020"
+        }
+      ]
+    },
+    {
+      "id": "rec-2020-wiyaala-batakari-festival",
+      "title": "Wiyaala at the Batakari festival",
+      "kind": "music",
+      "medium": "video",
+      "date": "2020-03-01",
+      "place": "Kona bar, Osu, Accra",
+      "regionIds": [
+        "reg-greater-accra",
+        "reg-upper-west"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Wiyaala",
+          "role": "performer"
+        },
+        {
+          "name": "Warmglow",
+          "role": "recordist"
+        }
+      ],
+      "duration": "00:40",
+      "summary": "The singer Wiyaala, from the Upper West Region, performs live at the 2020 Batakari festival at Kona bar in Osu.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Wiyaala_Performing_at_Batakari_festival.webm",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/Wiyaala_Performing_at_Batakari_festival.webm",
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/90/Wiyaala_Performing_at_Batakari_festival.webm/Wiyaala_Performing_at_Batakari_festival.webm.480p.vp9.webm",
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/90/Wiyaala_Performing_at_Batakari_festival.webm/Wiyaala_Performing_at_Batakari_festival.webm.360p.mpeg4.mov"
+      ],
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [
+        "rec-king-ayisoba-batakari-2020",
+        "art-fugu-smock"
+      ],
+      "sources": [
+        {
+          "title": "File:Wiyaala Performing at Batakari festival.webm",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Wiyaala_Performing_at_Batakari_festival.webm",
+          "license": "CC BY-SA 4.0",
+          "year": "2020"
+        }
+      ]
+    },
+    {
+      "id": "rec-2025-traditional-bead-making-ghana",
+      "title": "Traditional bead making in Ghana",
+      "kind": "documentary",
+      "medium": "video",
+      "date": "2025-11-15",
+      "place": "Eastern Region",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-krobo"
+      ],
+      "people": [
+        {
+          "name": "Sunkanmi12",
+          "role": "recordist"
+        }
+      ],
+      "duration": "1:29:39",
+      "summary": "A documentary of almost an hour and a half that follows the making of Krobo glass beads step by step, filmed in November 2025 for the Global Open Initiative.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Traditional_Bead_Making_in_Ghana.webm",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/Traditional_Bead_Making_in_Ghana.webm",
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/14/Traditional_Bead_Making_in_Ghana.webm/Traditional_Bead_Making_in_Ghana.webm.480p.vp9.webm",
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/14/Traditional_Bead_Making_in_Ghana.webm/Traditional_Bead_Making_in_Ghana.webm.360p.mpeg4.mov"
+      ],
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [
+        "art-krobo-beads",
+        "plc-odumase-krobo-beads",
+        "plc-agomanya-market"
+      ],
+      "sources": [
+        {
+          "title": "File:Traditional Bead Making in Ghana.webm",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Traditional_Bead_Making_in_Ghana.webm",
+          "license": "CC BY-SA 4.0",
+          "year": "2025"
+        }
+      ]
+    },
+    {
+      "id": "rec-2025-piercing-powder-glass-beads",
+      "title": "Piercing powder-glass beads in the mould",
+      "kind": "documentary",
+      "medium": "video",
+      "date": "2025-03-30",
+      "place": "Eastern Region",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-krobo"
+      ],
+      "people": [
+        {
+          "name": "MohammedT10",
+          "role": "recordist"
+        }
+      ],
+      "duration": "00:30",
+      "summary": "A bead maker pierces each bead with a pointed stick while the glass is still soft in the hot clay mould. It is one of a set of short clips filmed in March 2025 that show each stage of Krobo bead making, from filling the moulds with crushed glass to firing them in a wood kiln.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Glass_artist_02.webm",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Glass_artist_02.webm",
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/89/Glass_artist_02.webm/Glass_artist_02.webm.480p.vp9.webm",
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/89/Glass_artist_02.webm/Glass_artist_02.webm.360p.mpeg4.mov"
+      ],
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [
+        "art-krobo-beads",
+        "plc-odumase-krobo-beads"
+      ],
+      "sources": [
+        {
+          "title": "File:Glass artist 02.webm",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Glass_artist_02.webm",
+          "license": "CC BY-SA 4.0",
+          "year": "2025"
+        }
+      ]
+    },
+    {
+      "id": "rec-2025-bead-colour-pigments",
+      "title": "Colour pigments for beads",
+      "kind": "documentary",
+      "medium": "video",
+      "date": "2025-03-30",
+      "place": "Eastern Region",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-krobo"
+      ],
+      "people": [
+        {
+          "name": "MohammedT10",
+          "role": "recordist"
+        }
+      ],
+      "duration": "00:38",
+      "summary": "The colours a Krobo bead maker uses to paint patterns and designs onto beads, filmed in March 2025 with the same maker's clips of moulding and firing.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bead_colour_pigments.webm",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Bead_colour_pigments.webm",
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d9/Bead_colour_pigments.webm/Bead_colour_pigments.webm.480p.vp9.webm",
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d9/Bead_colour_pigments.webm/Bead_colour_pigments.webm.360p.mpeg4.mov"
+      ],
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [
+        "art-krobo-beads"
+      ],
+      "sources": [
+        {
+          "title": "File:Bead colour pigments.webm",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Bead_colour_pigments.webm",
+          "license": "CC BY-SA 4.0",
+          "year": "2025"
+        }
+      ]
+    },
+    {
+      "id": "rec-2024-bead-maker-arts-centre-accra",
+      "title": "A bead maker at the Arts Centre in Accra",
+      "kind": "documentary",
+      "medium": "video",
+      "date": "2024-04-11",
+      "place": "National Centre for Culture and Arts, Accra",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "daSupremo",
+          "role": "recordist"
+        }
+      ],
+      "duration": "4:47",
+      "summary": "Almost five minutes of a young man stringing and making hand beads at the National Centre for Culture and Arts in Accra, filmed for Wiki Loves Africa 2024.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Beads_maker_2.webm",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Beads_maker_2.webm",
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2b/Beads_maker_2.webm/Beads_maker_2.webm.480p.vp9.webm",
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2b/Beads_maker_2.webm/Beads_maker_2.webm.360p.mpeg4.mov"
+      ],
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [
+        "art-krobo-beads"
+      ],
+      "sources": [
+        {
+          "title": "File:Beads maker 2.webm",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Beads_maker_2.webm",
+          "license": "CC BY-SA 4.0",
+          "year": "2024"
+        }
+      ]
+    },
+    {
+      "id": "rec-2024-ghanaian-tailor-sewing",
+      "title": "A Ghanaian tailor at work",
+      "kind": "documentary",
+      "medium": "video",
+      "date": "2024-04-24",
+      "place": "Ghana",
+      "regionIds": [],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Amuzujoe",
+          "role": "recordist"
+        }
+      ],
+      "duration": "00:40",
+      "summary": "Forty seconds of a Ghanaian tailor sewing clothes at a treadle machine, filmed for Wiki Loves Africa 2024.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Sewing_09.webm",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Sewing_09.webm",
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cb/Sewing_09.webm/Sewing_09.webm.480p.vp9.webm",
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cb/Sewing_09.webm/Sewing_09.webm.360p.mpeg4.mov"
+      ],
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "File:Sewing 09.webm",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Sewing_09.webm",
+          "license": "CC BY-SA 4.0",
+          "year": "2024"
+        }
+      ]
+    },
+    {
+      "id": "rec-openlearn-kumasi-market-wax-prints",
+      "title": "Wax prints and fancy prints in Kumasi market",
+      "kind": "documentary",
+      "medium": "video",
+      "place": "Kumasi Central Market",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "John Picton",
+          "role": "presenter"
+        },
+        {
+          "name": "The Open University",
+          "role": "producer"
+        }
+      ],
+      "language": "English",
+      "summary": "The art historian John Picton walks through the cloth sections of Kumasi's great market. He explains how Dutch makers first copied Indonesian batik for sale in Asia, how the wax print came to West Africa, and how Ghanaian factories copy new Dutch designs as soon as they sell. A shopkeeper explains why a Dutch print costs more than a Ghanaian one, and a young cloth seller describes how the wax is printed. The clip comes from the Open University's free course Textiles in Ghana, with a full transcript.",
+      "holder": "The Open University, OpenLearn",
+      "pageUrl": "https://www.open.edu/openlearn/history-the-arts/visual-art/textiles-ghana/content-section-6.2",
+      "mediaUrl": "https://open.edu/openlearn/pluginfile.php/468397/mod_oucontent/oucontent/18268/cefa8b8a/2e564574/a216_2_017v.mp4",
+      "canEmbed": false,
+      "license": "Copyright The Open University. Free to watch and download for study; not openly licensed.",
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "Textiles in Ghana: 6.2 The marketing of prints in Kumasi market",
+          "institution": "The Open University, OpenLearn",
+          "url": "https://www.open.edu/openlearn/history-the-arts/visual-art/textiles-ghana/content-section-6.2",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ]
+    }
+  ]
+}

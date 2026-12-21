@@ -1,11 +1,11 @@
 import { Cap } from "./Cap";
 import Link from "next/link";
-import { customs, directory, festivals, food, marketDays, naming, peoples, proverbs, recordings, sport, stageWord, stories, transport, writings } from "@/lib/data";
+import { customs, directory, festivals, food, marketDays, places, naming, peoples, proverbs, recordings, sport, stageWord, stories, transport, writings } from "@/lib/data";
 import { CUSTOM_STAGES } from "@/lib/schema";
 import { branchFor, countedOrder, dateWords, decadeOf, mediumWord, minutes, playsHere, recordingsByDate, sharedOpening, shelvedStories, storyKind, tellers } from "@/lib/tales";
 import { objectPictures, photosOf } from "@/lib/media";
-import { historicPlaces, hrefFor, langCode, madeObjects, markets, MONTHS, peopleName, plainCase, regionName, symbols, type CollectionKey } from "@/lib/site";
-import { bellName, BRANCHES, branchOf, dayNames, glossOf, isoDate, gridRhythm, mapRegions, marketPins, monthFestivals, orderedRhythms, placeKind, placePins, sentenceList, shortTown, spines } from "@/lib/view";
+import { historicPlaces, views, hrefFor, langCode, madeObjects, markets, MONTHS, peopleName, plainCase, regionName, symbols, type CollectionKey } from "@/lib/site";
+import { bellName, BRANCHES, branchOf, dayNames, glossOf, isoDate, gridRhythm, mapRegions, marketPins, pinsFor, monthFestivals, orderedRhythms, placeKind, placePins, sentenceList, shortTown, spines } from "@/lib/view";
 import { LifeLine } from "./customs";
 import { MarketWeek } from "./markets";
 import { RouteMap } from "./transport";
@@ -729,6 +729,156 @@ function Sport() {
   );
 }
 
+/** A collection made of records that keep their own pages elsewhere: pictures first, then where to go, what to watch, what to read and who holds more. */
+function Gathered({ k, lead, intro }: { k: "art" | "fashion"; lead: typeof objectPictures; intro: string }) {
+  const ids = new Set(views[k]);
+  const here = <T extends { id: string }>(list: T[]) => views[k].flatMap((id) => list.filter((x) => x.id === id));
+  const ps = here(places);
+  const fs = here(festivals);
+  const rs = here(recordings);
+  const ws = spines.filter((b) => ids.has(b.id));
+  const ds = here(directory);
+  const things = here(madeObjects);
+  return (
+    <>
+      <PageHead k={k}>{intro}</PageHead>
+      <div className="wrap" data-c={k}>
+        <div className="gallery">
+          {lead.map((o) => (
+            <a key={o.src} href={o.source} rel="noreferrer">
+              <figure>
+                <div className="fig">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={o.src} width={o.width} height={o.height} alt={o.alt} className="cut" loading="lazy" decoding="async" />
+                </div>
+                <figcaption>
+                  <b>{o.title}</b>
+                  {o.detail} {o.credit}, {o.license}.
+                </figcaption>
+              </figure>
+            </a>
+          ))}
+        </div>
+        {things.length ? (
+          <section className="part">
+            <h2 className="t-h2">By name</h2>
+            <div className="rows" style={{ marginTop: 24 }}>
+              {things.map((a) => (
+                <Link key={a.id} className="row" href={hrefFor(a.id)}>
+                  <span className="c4 row-title">{bare(a.name)}</span>
+                  <span className="c8 t-mute">{firstSentence(a.summary)}</span>
+                </Link>
+              ))}
+            </div>
+          </section>
+        ) : null}
+        {ps.length ? (
+          <section className="part">
+            <h2 className="t-h2">{k === "art" ? "Where it is made and shown" : "Where it is made and sold"}</h2>
+            <div style={{ marginTop: 28 }}>
+              <PlacesAtlas
+                c={k}
+                regions={mapRegions}
+                pins={pinsFor(new Set(ps.map((p) => p.id)))}
+                places={ps.map((p) => ({
+                  id: p.id,
+                  name: bare(p.name),
+                  href: hrefFor(p.id),
+                  town: shortTown(p.town),
+                  region: p.regionIds.map(regionName).join(" "),
+                  era: p.era,
+                  kind: placeKind(p),
+                  photos: photosOf(p.id).map((x) => ({ src: x.src, width: x.width, height: x.height, alt: x.alt, title: x.title || undefined, year: x.year, era: x.era, credit: x.credit, license: x.license })),
+                }))}
+              />
+            </div>
+          </section>
+        ) : null}
+        {fs.length ? (
+          <section className="part">
+            <h2 className="t-h2">{k === "art" ? "Festivals and shows" : "Festivals and fashion weeks"}</h2>
+            <div className="rows" style={{ marginTop: 24 }}>
+              {fs.map((f) => (
+                <Link key={f.id} className="row" href={hrefFor(f.id)}>
+                  <span className="c4 row-title">{bare(f.name)}</span>
+                  <span className="c3">{[f.town, f.months.map((m) => MONTHS[m - 1]).join(" and ")].filter(Boolean).join(", ")}</span>
+                  <span className="c5 t-mute">{firstSentence(f.summary)}</span>
+                </Link>
+              ))}
+            </div>
+          </section>
+        ) : null}
+        {rs.length ? (
+          <section className="part">
+            <h2 className="t-h2">{k === "art" ? "The artists on their work" : "Weavers, bead makers and tailors at work"}</h2>
+            <div className="rows" style={{ marginTop: 24 }}>
+              {rs.map((r) => (
+                <Link key={r.id} className="row rec-row" href={hrefFor(r.id)}>
+                  <span className="c2 rec-date">{dateWords(r.date)}</span>
+                  <span className="c6">
+                    <span className="row-title">{r.title}</span>
+                  </span>
+                  <span className="c4 t-mute rec-held">
+                    {playsHere(r) ? <span className="rec-plays">{r.medium === "video" ? "Watch here" : "Listen here"}</span> : null}
+                    <span>{r.holder}</span>
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </section>
+        ) : null}
+        {ws.length ? (
+          <section className="part">
+            <h2 className="t-h2">To read</h2>
+            <div style={{ marginTop: 28 }}>
+              <Library books={ws} />
+            </div>
+          </section>
+        ) : null}
+        {ds.length ? (
+          <section className="part">
+            <h2 className="t-h2">Who holds more</h2>
+            <div className="folds" style={{ marginTop: 24 }}>
+              {ds.map((d) => (
+                <Fold key={d.id} id={d.id} title={d.name} aside={d.organization}>
+                  <p className="says">{d.summary}</p>
+                  <p style={{ marginTop: 18 }}>
+                    <a href={d.url} rel="noreferrer">
+                      <span className="link ext">Open {d.name}</span>
+                    </a>
+                  </p>
+                </Fold>
+              ))}
+            </div>
+          </section>
+        ) : null}
+      </div>
+    </>
+  );
+}
+
+const CLOTH = /cloth|kente|adinkra|bead|smock|robe|tunic|textile|wrapper/i;
+
+function Art() {
+  return (
+    <Gathered
+      k="art"
+      lead={objectPictures.filter((o) => o.group === "Figures and heads").slice(0, 12)}
+      intro="Ghanaian art runs from the carved akua'ba and the clay memorial heads of the Akan to the fantasy coffins of Teshie and the bottle-top hangings of El Anatsui. Here are the pieces in open museum collections, the galleries and studios where artists work today, and the artists talking about what they make."
+    />
+  );
+}
+
+function Fashion() {
+  return (
+    <Gathered
+      k="fashion"
+      lead={objectPictures.filter((o) => (o.group === "Cloth" || CLOTH.test(o.title)) && !/flag/i.test(o.title)).slice(0, 15)}
+      intro="What Ghanaians wear has a history in every thread, from kente woven in strips at Bonwire and Agotime to the smocks of the north, Krobo beads, the wax prints named in the market and the hairstyles of Elmina and Asante. Start with the cloth in museum collections, then the towns where it is still made."
+    />
+  );
+}
+
 const BODIES: Record<CollectionKey, () => React.ReactNode> = {
   regions: Regions,
   peoples: Peoples,
@@ -748,6 +898,8 @@ const BODIES: Record<CollectionKey, () => React.ReactNode> = {
   markets: Markets,
   transport: Transport,
   sport: Sport,
+  art: Art,
+  fashion: Fashion,
 };
 
 export function CollectionBody({ k }: { k: CollectionKey }) {

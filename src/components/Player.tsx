@@ -20,6 +20,12 @@ function Sound({ urls, title }: { urls: string[]; title: string }) {
   /** "live" reads the sound, "plain" plays it without reading it, "failed" could not play it at all. */
   const [mode, setMode] = useState<"live" | "plain" | "failed">("live");
 
+  // On a phone the sound goes straight to the speaker, unread, because a phone stops sound that passes through the
+  // page's own audio graph when the screen locks. Played plain, it carries on in a pocket.
+  useEffect(() => {
+    if (window.matchMedia("(pointer: coarse)").matches) setMode((m) => (m === "live" ? "plain" : m));
+  }, []);
+
   useEffect(() => {
     const el = audio.current;
     const cv = canvas.current;
@@ -126,6 +132,11 @@ function Sound({ urls, title }: { urls: string[]; title: string }) {
     }
     await graph.current?.ctx.resume().catch(() => {});
     el.play().catch(() => {});
+    if ("mediaSession" in navigator) {
+      navigator.mediaSession.metadata = new MediaMetadata({ title, artist: "Ghana Commons", album: "Recordings" });
+      navigator.mediaSession.setActionHandler("play", () => void el.play());
+      navigator.mediaSession.setActionHandler("pause", () => el.pause());
+    }
   };
 
   return (

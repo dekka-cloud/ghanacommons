@@ -62,6 +62,8 @@ html.dark {
 [data-c="markets"] { --hue: 66; }
 [data-c="transport"] { --hue: 165; }
 [data-c="sport"] { --hue: 132; }
+[data-c="art"] { --hue: 296; }
+[data-c="fashion"] { --hue: 8; }
 /* The accent is worked out wherever a hue is set, so each collection carries its own. */
 :root, [data-c] { --accent: oklch(0.56 0.17 var(--hue)); --accent-soft: oklch(0.94 0.04 var(--hue)); }
 html.dark, html.dark [data-c] { --accent: oklch(0.76 0.14 var(--hue)); --accent-soft: oklch(0.3 0.05 var(--hue)); }
@@ -1112,9 +1114,10 @@ html.dark .api-ok { background: oklch(0.32 0.06 150); color: oklch(0.86 0.1 150)
 }
 
 /* ------------------------------------------------------------------ customs: a life as one line */
-.life-line { position: relative; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(96px, 1fr); margin: 8px 0 clamp(36px, 5vw, 64px); overflow-x: auto; scrollbar-width: none; padding-bottom: 4px; }
+.life-line { margin: 0 0 clamp(36px, 5vw, 64px); overflow-x: auto; scrollbar-width: none; }
+.life-stops { position: relative; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(104px, 1fr); padding: 8px 0 4px 4px; }
 .life-line::-webkit-scrollbar { display: none; }
-.life-track { position: absolute; left: 7px; right: 7px; top: 7px; height: 1px; background: var(--line); pointer-events: none; }
+.life-track { position: absolute; left: 11px; top: 15.5px; height: 1px; background: var(--line); pointer-events: none; }
 .life-track span { display: block; height: 100%; background: var(--accent); transition: width 0.6s var(--out); }
 .life-stop { position: relative; display: grid; justify-items: start; gap: 14px; text-align: left; padding-right: 16px; color: var(--dim); }
 .life-stop i { width: 15px; height: 15px; border-radius: 50%; background: var(--bg); border: 1px solid var(--line); transition: background 0.3s var(--out), border-color 0.3s var(--out), transform 0.3s var(--out); }

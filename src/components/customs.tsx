@@ -24,15 +24,21 @@ export function LifeLine({ stages, customs }: { stages: string[]; customs: Custo
   return (
     <div className="life">
       <div className="life-line" role="group" aria-label="Stage of life">
-        <span className="life-track" aria-hidden="true">
+        <div className="life-stops">
+        {/* The line runs from the first stop to the last, and fills as far as the stop that is chosen. */}
+        <span className="life-track" aria-hidden="true" style={{ width: `calc((100% - 4px) * ${(stages.length - 1) / stages.length})` }}>
           <span style={{ width: `${(at / Math.max(1, stages.length - 1)) * 100}%` }} />
         </span>
         {stages.map((s, i) => (
-          <button key={s} type="button" className="life-stop" aria-pressed={s === on} data-past={i < at || undefined} onClick={() => setOn(s)}>
+          <button key={s} type="button" className="life-stop" aria-pressed={s === on} data-past={i < at || undefined} onClick={(e) => {
+              setOn(s);
+              e.currentTarget.scrollIntoView({ inline: "center", block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+            }}>
             <i aria-hidden="true" />
             <span>{s}</span>
           </button>
         ))}
+        </div>
       </div>
       <div className="life-grid swap" key={on}>
         {shown.map((c) => (
