@@ -312,13 +312,16 @@ const MARKS: Record<string, (accent: string, hue: number, pictures: Pictures) =>
   faith: (_a, _hue, pictures) => photo(pictures.mosque, 470, 330, "cover"),
 };
 
+/** Raised when a photograph can't be fetched, as in a build network that can't reach the media server. */
+class Offline extends Error {}
+
 /** Reads a picture as a PNG the renderer can draw: from public/img when it is there, otherwise from the library's bucket. */
 async function picture(file: string, w: number, hgt: number, fit: "cover" | "contain"): Promise<string> {
   const local = path.join(process.cwd(), "public", "img", file);
   let input: string | Buffer = local;
   if (!fs.existsSync(local)) {
-    const res = await fetch(mediaUrl(`/img/${file}`));
-    if (!res.ok) throw new Error(`${file}: ${res.status} from the media server`);
+    const res = await fetch(mediaUrl(`/img/${file}`), { signal: AbortSignal.timeout(20000) }).catch(() => null);
+    if (!res?.ok) throw new Offline(`${file}: ${res ? res.status : "no answer"} from the media server`);
     input = Buffer.from(await res.arrayBuffer());
   }
   const png = await sharp(input)
@@ -386,6 +389,11 @@ async function main() {
 }
 
 main().catch((error) => {
+  // The cards are committed with the photographs they show, so a build that can't fetch them keeps the committed ones.
+  if (error instanceof Offline) {
+    console.warn(`Share cards kept as committed: ${error.message}`);
+    process.exit(0);
+  }
   console.error(error);
   process.exit(1);
 });
