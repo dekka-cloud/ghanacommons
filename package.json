@@ -17,7 +17,8 @@
     "build:thumbs": "tsx scripts/build-thumbs.ts",
     "crawl": "tsx scripts/crawl-firecrawl.ts",
     "fetch:cc0": "tsx scripts/fetch-cc0-media.ts",
-    "fetch:books": "tsx scripts/fetch-books.ts"
+    "fetch:books": "tsx scripts/fetch-books.ts",
+    "indexnow": "tsx scripts/indexnow.ts"
   },
   "dependencies": {
     "lenis": "^1.3.32",
