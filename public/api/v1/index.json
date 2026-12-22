@@ -4,7 +4,7 @@
   "description": "Static Open Data API for Ghanaian cultural heritage, atlas, naming systems, rhythms, proverbs, textiles, food, and curated archives.",
   "license": "CC BY-SA 4.0 / CC0",
   "version": "v1",
-  "generatedAt": "2026-12-22T15:28:33.294Z",
+  "generatedAt": "2026-12-22T16:13:47.058Z",
   "endpoints": [
     {
       "collection": "regions",
@@ -93,7 +93,7 @@
     },
     {
       "collection": "music",
-      "count": 74,
+      "count": 205,
       "endpoint": "/api/v1/music.json"
     },
     {
@@ -103,7 +103,7 @@
     },
     {
       "collection": "dance",
-      "count": 40,
+      "count": 89,
       "endpoint": "/api/v1/dance.json"
     },
     {
@@ -113,12 +113,12 @@
     },
     {
       "collection": "lives",
-      "count": 78,
+      "count": 334,
       "endpoint": "/api/v1/lives.json"
     },
     {
       "collection": "kingdoms",
-      "count": 51,
+      "count": 201,
       "endpoint": "/api/v1/kingdoms.json"
     },
     {
@@ -140,6 +140,51 @@
       "collection": "schools",
       "count": 241,
       "endpoint": "/api/v1/schools.json"
+    },
+    {
+      "collection": "languages",
+      "count": 105,
+      "endpoint": "/api/v1/languages.json"
+    },
+    {
+      "collection": "history",
+      "count": 148,
+      "endpoint": "/api/v1/history.json"
+    },
+    {
+      "collection": "words",
+      "count": 241,
+      "endpoint": "/api/v1/words.json"
+    },
+    {
+      "collection": "cloth",
+      "count": 171,
+      "endpoint": "/api/v1/cloth.json"
+    },
+    {
+      "collection": "place-names",
+      "count": 297,
+      "endpoint": "/api/v1/place-names.json"
+    },
+    {
+      "collection": "architecture",
+      "count": 118,
+      "endpoint": "/api/v1/architecture.json"
+    },
+    {
+      "collection": "money",
+      "count": 96,
+      "endpoint": "/api/v1/money.json"
+    },
+    {
+      "collection": "diaspora",
+      "count": 77,
+      "endpoint": "/api/v1/diaspora.json"
+    },
+    {
+      "collection": "press",
+      "count": 106,
+      "endpoint": "/api/v1/press.json"
     },
     {
       "collection": "symbols",
