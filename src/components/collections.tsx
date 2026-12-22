@@ -1010,7 +1010,7 @@ const TOPIC_INTRO: Record<TopicKey, string> = {
   languages: "The languages of Ghana, from Twi, Ewe, Dagbani and Ga to Buli, Nkonya and the sign languages, with where each is spoken and how people greet in it.",
   history: "Ghana's history in dated events, from the first forts on the coast and the Atlantic trade to independence, the coups and the Fourth Republic.",
   words: "Chale, dumsor, abrokyire and the other words of Ghanaian English and Pidgin, with what they mean and the languages they came from.",
-  cloth: "Kente designs, wax prints, adinkra cloth and smocks by the names Ghanaians gave them, with what each name means.",
+  cloth: "Ghanaian women name the cloths they buy, so a print can carry a proverb, a warning to a rival or a promise between husband and wife. Here are wax prints by the names they are given at Kejetia in Kumasi and in the markets of Accra and the Volta, the named kente cloths, the adinkra mourning cloths and the smocks of Dagbon, each with what its name means.",
   "place-names": "What the names of Ghana's towns and neighbourhoods mean, from Nkran, the ants that gave Accra its name, to the kum tree of Kumasi.",
   architecture: "Asante shrine houses, the mud mosques of the north, painted compounds, Jamestown's Brazilian houses and the modern buildings of Accra, with their architects.",
   money: "Gold dust and cowries, the pound and every cedi, and the stamps Ghana has printed since 1957, with who and what is on them.",
