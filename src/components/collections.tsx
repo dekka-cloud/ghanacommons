@@ -3,13 +3,14 @@ import Link from "next/link";
 import { customs, directory, festivals, food, marketDays, places, naming, peoples, proverbs, recordings, sport, stageWord, stories, transport, writings } from "@/lib/data";
 import { CUSTOM_STAGES } from "@/lib/schema";
 import { branchFor, countedOrder, dateWords, decadeOf, mediumWord, minutes, playsHere, recordingsByDate, sharedOpening, shelvedStories, storyKind, tellers } from "@/lib/tales";
-import { objectPictures, photosOf } from "@/lib/media";
+import { objectPictures, photosOf, pictureFor } from "@/lib/media";
 import { historicPlaces, views, hrefFor, langCode, madeObjects, markets, MONTHS, peopleName, plainCase, regionName, symbols, type CollectionKey } from "@/lib/site";
 import { bellName, BRANCHES, branchOf, dayNames, glossOf, isoDate, gridRhythm, mapRegions, marketPins, pinsFor, monthFestivals, orderedRhythms, placeKind, placePins, sentenceList, shortTown, spines } from "@/lib/view";
 import { LifeLine } from "./customs";
 import { MarketWeek } from "./markets";
 import { RouteMap, TrotroBack } from "./transport";
 import accraRoutes from "../../data/accra-routes.json";
+import faithYears from "../../data/faith-years.json";
 import { FestivalYear, Filtered, Fold, FoodAtlas, NameRules, NamesTool, Tabs, PeoplesExplorer, PlacesAtlas, Library, RegionsAtlas, RhythmExplorer, type RhythmView } from "./explorers";
 import { Faceted } from "./Faceted";
 import { Gloss } from "./instruments";
@@ -844,6 +845,155 @@ function Gathered({ k, lead, intro }: { k: "art" | "fashion"; lead: typeof objec
   );
 }
 
+/** Faith gathers mosques, churches, shrines, rites, recordings and books that keep their own pages in other collections. */
+const FAITH_LEAD = ["plc-larabanga", "plc-navrongo-cathedral", "plc-tongo-hills"];
+
+function Faith() {
+  const ids = new Set(views.faith);
+  const here = <T extends { id: string }>(list: T[]) => views.faith.flatMap((id) => list.filter((x) => x.id === id));
+  const ps = here(places);
+  const cs = here(customs);
+  const fs = here(festivals);
+  const rs = here(recordings);
+  const ws = spines.filter((b) => ids.has(b.id));
+  const ds = here(directory);
+  const lead = FAITH_LEAD.flatMap((id) => {
+    const pic = pictureFor(id) ?? photosOf(id)[0];
+    const p = places.find((x) => x.id === id);
+    return pic && p ? [{ id, pic, name: bare(p.name) }] : [];
+  });
+  return (
+    <>
+      <PageHead k="faith">Most Ghanaians are Christian and about one in five is Muslim, and the gods of the land are still kept at shrines, groves and rivers across the country. Here is how each faith came, the places people pray, the rites they keep and the recordings and books that tell the rest.</PageHead>
+      <div className="wrap" data-c="faith">
+        <div className="faith-lead">
+          {lead.map(({ id, pic, name }) => (
+            <Link key={id} href={hrefFor(id)} className="month-photo">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={pic.src} width={pic.width} height={pic.height} alt={pic.alt} loading="lazy" decoding="async" />
+              <span className="t-small">{name}</span>
+              <span className="t-small t-mute">
+                {pic.credit}, {pic.license}
+              </span>
+            </Link>
+          ))}
+        </div>
+        <section className="part">
+          <h2 className="t-h2">How each faith came</h2>
+          <Cap cap={5} desk={10} noun="moments" className="rows" style={{ marginTop: 24 }}>
+            {faithYears.map((y) =>
+              y.relatedId ? (
+                <Link key={y.year + y.text} className="row" href={hrefFor(y.relatedId)}>
+                  <span className="c2 t-mute">{y.year}</span>
+                  <span className="c10">{y.text}</span>
+                </Link>
+              ) : (
+                <div key={y.year + y.text} className="row">
+                  <span className="c2 t-mute">{y.year}</span>
+                  <span className="c10">{y.text}</span>
+                </div>
+              ),
+            )}
+          </Cap>
+        </section>
+        {ps.length ? (
+          <section className="part">
+            <h2 className="t-h2">Where people pray</h2>
+            <div style={{ marginTop: 28 }}>
+              <PlacesAtlas
+                c="faith"
+                regions={mapRegions}
+                pins={pinsFor(new Set(ps.map((p) => p.id)))}
+                places={ps.map((p) => ({
+                  id: p.id,
+                  name: bare(p.name),
+                  href: hrefFor(p.id),
+                  town: shortTown(p.town),
+                  region: p.regionIds.map(regionName).join(" "),
+                  era: p.era,
+                  kind: placeKind(p),
+                  photos: photosOf(p.id).map((x) => ({ src: x.src, width: x.width, height: x.height, alt: x.alt, title: x.title || undefined, year: x.year, era: x.era, credit: x.credit, license: x.license })),
+                }))}
+              />
+            </div>
+          </section>
+        ) : null}
+        {cs.length ? (
+          <section className="part">
+            <h2 className="t-h2">What people do</h2>
+            <Cap cap={6} desk={12} noun="customs" className="rows" style={{ marginTop: 24 }}>
+              {cs.map((c) => (
+                <Link key={c.id} className="row" href={hrefFor(c.id)}>
+                  <span className="c4 row-title">{bare(c.name)}</span>
+                  <span className="c8 t-mute">{firstSentence(c.summary)}</span>
+                </Link>
+              ))}
+            </Cap>
+          </section>
+        ) : null}
+        {fs.length ? (
+          <section className="part">
+            <h2 className="t-h2">Holy days</h2>
+            <div className="rows" style={{ marginTop: 24 }}>
+              {fs.map((f) => (
+                <Link key={f.id} className="row" href={hrefFor(f.id)}>
+                  <span className="c4 row-title">{bare(f.name)}</span>
+                  <span className="c3">{[shortTown(f.town), f.months.length > 3 ? "all year" : f.months.map((m) => MONTHS[m - 1]).join(" and ")].filter(Boolean).join(", ")}</span>
+                  <span className="c5 t-mute">{firstSentence(f.summary)}</span>
+                </Link>
+              ))}
+            </div>
+          </section>
+        ) : null}
+        {rs.length ? (
+          <section className="part">
+            <h2 className="t-h2">Sermons, choirs and the faithful in their own words</h2>
+            <Cap cap={6} desk={12} noun="recordings" className="rows" style={{ marginTop: 24 }}>
+              {rs.map((r) => (
+                <Link key={r.id} className="row rec-row" href={hrefFor(r.id)}>
+                  <span className="c2 rec-date">{dateWords(r.date)}</span>
+                  <span className="c6">
+                    <span className="row-title">{r.title}</span>
+                  </span>
+                  <span className="c4 t-mute rec-held">
+                    {playsHere(r) ? <span className="rec-plays">{r.medium === "video" ? "Watch here" : "Listen here"}</span> : null}
+                    <span>{r.holder}</span>
+                  </span>
+                </Link>
+              ))}
+            </Cap>
+          </section>
+        ) : null}
+        {ws.length ? (
+          <section className="part">
+            <h2 className="t-h2">To read</h2>
+            <div style={{ marginTop: 28 }}>
+              <Library books={ws} />
+            </div>
+          </section>
+        ) : null}
+        {ds.length ? (
+          <section className="part">
+            <h2 className="t-h2">Who holds more</h2>
+            <div className="folds" style={{ marginTop: 24 }}>
+              {ds.map((d) => (
+                <Fold key={d.id} id={d.id} title={d.name} aside={d.organization}>
+                  <p className="says">{d.summary}</p>
+                  <p style={{ marginTop: 18 }}>
+                    <a href={d.url} rel="noreferrer">
+                      <span className="link ext">Open {d.name}</span>
+                    </a>
+                  </p>
+                </Fold>
+              ))}
+            </div>
+          </section>
+        ) : null}
+      </div>
+    </>
+  );
+}
+
 const CLOTH = /cloth|kente|adinkra|bead|smock|robe|tunic|textile|wrapper/i;
 
 function Art() {
@@ -887,6 +1037,7 @@ const BODIES: Record<CollectionKey, () => React.ReactNode> = {
   sport: Sport,
   art: Art,
   fashion: Fashion,
+  faith: Faith,
 };
 
 export function CollectionBody({ k }: { k: CollectionKey }) {

@@ -64,6 +64,7 @@ html.dark {
 [data-c="sport"] { --hue: 132; }
 [data-c="art"] { --hue: 296; }
 [data-c="fashion"] { --hue: 8; }
+[data-c="faith"] { --hue: 232; }
 /* The accent is worked out wherever a hue is set, so each collection carries its own. */
 :root, [data-c] { --accent: oklch(0.56 0.17 var(--hue)); --accent-soft: oklch(0.94 0.04 var(--hue)); }
 html.dark, html.dark [data-c] { --accent: oklch(0.76 0.14 var(--hue)); --accent-soft: oklch(0.3 0.05 var(--hue)); }
@@ -456,6 +457,8 @@ a.row .go, .row .go { justify-self: end; transition: transform 0.25s var(--out);
 .wheel .hub b { font-weight: 500; font-size: clamp(15px, 4.2cqi, 22px); letter-spacing: -0.03em; line-height: 1.1; color: var(--accent); animation: hub-in 0.35s var(--out) both; }
 .wheel .hub span { font-size: clamp(11px, 2.8cqi, 13px); color: var(--mute); font-variant-numeric: tabular-nums; }
 .wheel { container-type: inline-size; }
+.faith-lead { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(12px, 2vw, 24px); }
+@media (max-width: 640px) { .faith-lead { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 78%; overflow-x: auto; scrollbar-width: none; scroll-snap-type: x mandatory; } .faith-lead .month-photo { scroll-snap-align: start; } }
 .month-photos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 28px; }
 .month-photo { display: grid; gap: 2px; align-content: start; color: inherit; text-decoration: none; }
 .month-photo img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 2px; margin-bottom: 8px; background: var(--line); transition: opacity 0.2s var(--out); }

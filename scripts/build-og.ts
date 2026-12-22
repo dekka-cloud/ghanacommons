@@ -284,7 +284,7 @@ const rhythm = (id: string) => rhythms.find((r) => r.id === id) ?? rhythms[0];
 const agbadza = rhythm("rhy-agbadza");
 const soft = (hue: number) => hueHex(hue, 0.94, 0.04);
 
-type Pictures = { object: string; market: string; match: string; routes: string; head: string; cloth: string };
+type Pictures = { object: string; market: string; match: string; routes: string; head: string; cloth: string; mosque: string };
 
 const MARKS: Record<string, (accent: string, hue: number, pictures: Pictures) => Node | null> = {
   regions: (a) => map(a, { on: "reg-ashanti" }),
@@ -307,6 +307,7 @@ const MARKS: Record<string, (accent: string, hue: number, pictures: Pictures) =>
   transport: (_a, _hue, pictures) => photo(pictures.routes, 470, 336, "contain"),
   art: (_a, _hue, pictures) => photo(pictures.head, 360, 400, "contain"),
   fashion: (_a, _hue, pictures) => photo(pictures.cloth, 300, 440, "contain"),
+  faith: (_a, _hue, pictures) => photo(pictures.mosque, 470, 330, "cover"),
 };
 
 /** Reads a picture from public/img as a PNG the renderer can draw. */
@@ -357,6 +358,7 @@ async function main() {
     routes: routeMap(hueHex(165)),
     head: await picture("objects/1990.22.webp", 360, 400, "contain"),
     cloth: await picture("objects/mia-99-91.webp", 300, 440, "contain"),
+    mosque: await picture("places/plc-larabanga.webp", 470, 330, "cover"),
   };
   for (const c of collections) {
     const accent = c.key === "symbols" ? INK : hueHex(c.hue);

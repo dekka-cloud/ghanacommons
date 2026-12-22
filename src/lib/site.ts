@@ -42,7 +42,8 @@ export type CollectionKey =
   | "transport"
   | "sport"
   | "art"
-  | "fashion";
+  | "fashion"
+  | "faith";
 
 export interface Collection {
   key: CollectionKey;
@@ -64,8 +65,8 @@ const SYMBOL_IDS = new Set(symbols.map((s) => s.id));
 export const markets = places.filter((p) => p.category === "Market");
 export const historicPlaces = places.filter((p) => p.category !== "Market");
 const MARKET_IDS = new Set(markets.map((m) => m.id));
-/** Art and Fashion gather records that keep their own pages in other collections. */
-export const views = viewsRaw as { art: string[]; fashion: string[] };
+/** Art, Fashion and Faith gather records that keep their own pages in other collections. */
+export const views = viewsRaw as { art: string[]; fashion: string[]; faith: string[] };
 
 const every: Collection[] = [
   { key: "regions", title: "Regions", count: regions.length, hue: 149, api: "regions", blurb: "Sixteen regions, each linked to its capital, languages, peoples, festivals and food." },
@@ -79,6 +80,7 @@ const every: Collection[] = [
   { key: "symbols", title: "Symbols", count: symbols.length, hue: 0, api: "symbols", blurb: "Adinkra and the symbols of the Ewe, Ga and Dagomba, each with its meaning and a drawing where an open one exists." },
   { key: "food", title: "Food", count: food.length, hue: 116, api: "food", blurb: "Dishes and ingredients, with the regions and festivals they belong to." },
   { key: "customs", title: "Customs", count: customs.length, hue: 264, api: "customs", blurb: "Outdoorings, puberty rites, marriages, funerals and the games and celebrations in between, recorded people by people." },
+  { key: "faith", title: "Faith", count: views.faith.length, hue: 232, api: "faith", blurb: "Mosques, churches and shrines, how Islam and Christianity came, and the rites, prayers and holy days people keep." },
   { key: "places", title: "Places", count: historicPlaces.length, hue: 247, api: "places", blurb: "Forts, palaces, mosques and shrines, from Larabanga in the north to the castles on the coast." },
   { key: "markets", title: "Markets", count: markets.length, hue: 66, api: "markets", blurb: "Markets and the days they meet, from Kejetia and Makola to the six-day round of Dagbon and the three-day round of the Upper East." },
   { key: "transport", title: "Transport", count: transport.length, hue: 165, api: "transport", blurb: "Trotros, lorry stations and the slogans painted on them, with the routes of Accra mapped from open survey data." },

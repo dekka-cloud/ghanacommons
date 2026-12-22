@@ -36,11 +36,11 @@ const views = JSON.parse(fs.readFileSync(path.join(DATA_DIR, "views.json"), "utf
 const byId = new Map<string, unknown>();
 for (const file of files) for (const r of JSON.parse(fs.readFileSync(path.join(DATA_DIR, file), "utf8")) as Array<{ id?: string }>) if (r.id) byId.set(r.id, r);
 
-for (const file of [...files, "symbols.json", "markets.json", "art.json", "fashion.json"]) {
+for (const file of [...files, "symbols.json", "markets.json", "art.json", "fashion.json", "faith.json"]) {
   const key = file.replace(".json", "");
   // Symbols are kept in artifacts.json and published as a file of their own.
   const data =
-    key === "art" || key === "fashion"
+    key === "art" || key === "fashion" || key === "faith"
       ? views[key].map((id) => byId.get(id))
       : key === "markets"
       ? JSON.parse(fs.readFileSync(path.join(DATA_DIR, "places.json"), "utf8")).filter((p: { category: string }) => p.category === "Market")
@@ -142,6 +142,7 @@ const PAGES: Array<[string, string, string, string]> = [
   ["transport", "Transport", "transport", "Trotros, lorry stations, unions and the slogans painted on vehicles."],
   ["art", "Art", "art", "Carving, painting, coffins and contemporary art, with galleries, artists' talks, writing and the collections that hold more. Each record also sits in its own collection."],
   ["fashion", "Fashion", "fashion", "Kente, smocks, beads, wax prints and hairstyles, with weaving towns, bead markets, fashion weeks, films and writing. Each record also sits in its own collection."],
+  ["faith", "Faith", "faith", "Mosques, churches, shrines and sacred groves, the rites and holy days of each faith, recordings, books and the archives that hold more. Each record also sits in its own collection."],
   ["sport", "Sport", "sport", "Matches, titles, teams and athletes in football, boxing and athletics."],
 ];
 const countOf = (api: string) => endpoints.find((e) => e.collection === api)?.count ?? (bundle[api] as unknown[] | undefined)?.length ?? 0;

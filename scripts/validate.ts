@@ -142,6 +142,19 @@ for (const [colName, items] of Object.entries(parsed)) {
   }
 }
 
+// The Faith page's history: each moment has its year and source, and names a record only if it exists.
+{
+  const FaithYear = z.object({ year: z.string().min(3), text: z.string().min(20), relatedId: z.string().nullable(), source: z.object({ title: z.string(), institution: z.string(), url: z.string().url() }) });
+  const result = z.array(FaithYear).safeParse(loadJson("faith-years.json"));
+  if (!result.success) {
+    console.error("❌ Schema error in data/faith-years.json:", result.error.format());
+    hasErrors = true;
+  } else {
+    for (const y of result.data) if (y.relatedId && !allIds.has(y.relatedId)) { console.error(`❌ faith-years/${y.year} names an unknown record: ${y.relatedId}`); hasErrors = true; }
+    console.log(`✓ data/faith-years.json (${result.data.length} moments)`);
+  }
+}
+
 // Rhythm track step-length check
 for (const r of parsed.rhythms) {
   const stepCount = Number(r.stepCount);
