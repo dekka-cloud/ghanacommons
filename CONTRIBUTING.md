@@ -1,29 +1,16 @@
 # Contributing to Ghana Commons
 
-Ghana Commons is built to be **pan-Ghanaian, cited, and community-stewarded**. Corrections, regional additions, orthography refinements, audio references, and new curated external archives are warmly welcomed.
+## Corrections and suggestions
 
-## How to Contribute an Entry
+If something in the library is wrong, missing or spelled the wrong way, email ghanacommons@dekka.cloud. Say which page it is on, what it should say, and where you know it from (a book, a museum, a person in the community). You don't need a GitHub account.
+
+## Editing the data yourself
+
+Every record lives in a JSON file under `data/`, one file per collection, such as `data/festivals.json`, `data/places.json` or `data/music.json`.
 
 1. Fork [dekka-cloud/ghanacommons](https://github.com/dekka-cloud/ghanacommons) and create a branch.
-2. Edit the relevant collection under `data/`:
-   - `data/regions.json`
-   - `data/peoples.json`
-   - `data/naming.json`
-   - `data/artifacts.json`
-   - `data/festivals.json`
-   - `data/rhythms.json`
-   - `data/proverbs.json`
-   - `data/food.json`
-   - `data/places.json`
-   - `data/directory.json`
-3. Follow these editorial standards:
-   - **Cite primary sources** in `sources[]` (museum catalog, academic work, local archive, or community institution).
-   - **Respect indigenous orthography** (e.g., `ɛ`, `ɔ`, `ŋ`, `ɖ`, `ʋ`, `ɣ` where standard).
-   - **Cross-link thoughtfully** using existing `regionIds`, `peopleIds`, and `relatedIds`.
-   - **Clear licensing:** Only submit original diagrams/text or verified CC0 / Public Domain assets.
-4. Run validation and static build locally:
-   ```bash
-   npm run validate
-   npm run build
-   ```
-5. Open a Pull Request describing your additions and sources.
+2. Edit the record in its file under `data/`. Cite every fact in its `sources`, write names in their own orthography (ɛ, ɔ, ŋ, ɖ, ʋ, ɣ), and link related records through `regionIds`, `peopleIds` and `relatedIds`.
+3. Run `npm run validate`, which checks every record against the schema and every link against the other files.
+4. Open a pull request that says what you changed and where it comes from.
+
+Photographs are kept in the library's storage, not in this repository. To suggest one, give its Wikimedia Commons page, or another page that states its licence, in your pull request or email.
