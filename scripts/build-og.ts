@@ -16,6 +16,7 @@ import { petals } from "../src/lib/wheel";
 import { collections, symbols } from "../src/lib/site";
 import { tourPins } from "../src/lib/view";
 import { PLACE_KINDS } from "../src/components/instruments";
+import { LINES } from "../src/lib/art";
 import { drawing } from "./og-art";
 
 const OUT = path.join(process.cwd(), "public", "og");
@@ -129,39 +130,6 @@ function glyph(): Node | null {
 /* ------------------------------------------------------------------ cards */
 
 /** One line under each title, short enough to read in a feed. */
-const LINES: Record<string, string> = {
-  regions: "Sixteen regions, with their capitals, peoples, festivals and food.",
-  peoples: "The peoples of Ghana, their languages, greetings and homelands.",
-  names: "Day names, birth-order names and the names given for what happened.",
-  rhythms: "Bell patterns and drum parts you can play in the browser.",
-  festivals: "Festivals around the year, with their towns, rites and months.",
-  proverbs: "Proverbs in nineteen languages, word by word and as people mean them.",
-  stories: "Ananse tales, origin stories and legends, many of them in full.",
-  objects: "Goldweights, cloth, stools and regalia from the museums that hold them.",
-  symbols: "Adinkra and the symbols of the Ewe, Ga and Dagomba, with their meanings.",
-  food: "Dishes and ingredients, with the regions and festivals they belong to.",
-  customs: "Outdoorings, puberty rites, marriages and funerals, people by people.",
-  faith: "Mosques, churches and shrines, and the rites and holy days people keep.",
-  places: "Forts, palaces, mosques and shrines, from Larabanga to the coast.",
-  markets: "Markets and the days they meet, from Makola to the rounds of Dagbon.",
-  transport: "Trotros, lorry stations and the slogans painted on them.",
-  art: "Carvers, painters, coffin makers and the artists working today.",
-  fashion: "Kente, smocks, beads, wax prints and hair.",
-  sport: "The matches, fights and athletes Ghana remembers.",
-  music: "Palm-wine and highlife through to hiplife and Kumasi drill.",
-  film: "The Gold Coast Film Unit, Kumawood, the Concert Party and radio.",
-  dance: "Adowa, kete, agbadza, bamaya and kpanlogo, and who dances them.",
-  games: "Oware, ampe, chaskele and the games of compounds and schoolyards.",
-  lives: "The people Ghana remembers, from Okomfo Anokye to Efua Sutherland.",
-  kingdoms: "Asante, Dagbon, Gonja, Anlo and the other states, with their rulers.",
-  crafts: "Weaving, carving, beadmaking, pottery and smithing, town by town.",
-  nature: "Sacred groves and animals, healing plants, the Volta and the coast.",
-  schools: "Mfantsipim, Achimota and the other schools, colleges and universities.",
-  data: "Censuses, surveys and open data about Ghana, and where to get each.",
-  recordings: "Songs, drumming, speeches and newsreels from the Gold Coast and Ghana.",
-  archives: "Archives, museums and datasets worth knowing, each one checked.",
-  reading: "Books and essays on Ghanaian history, many free to read here.",
-};
 
 function card(title: string, line: string, mark: Node | null): Node {
   return h(

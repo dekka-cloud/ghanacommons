@@ -540,14 +540,30 @@ a.row .go, .row .go { justify-self: end; transition: transform 0.25s var(--out);
 .code { font-family: var(--font-mono); font-size: 13.5px; line-height: 1.6; background: var(--wash); padding: 16px 18px; overflow-x: auto; white-space: pre; border-radius: 8px; tab-size: 2; }
 code.inline { font-family: var(--font-mono); font-size: 0.9em; background: var(--wash); padding: 2px 6px; border-radius: 4px; }
 
-.footer { margin-top: clamp(96px, 12vw, 176px); border-top: 1px solid var(--line); padding-block: 40px 48px; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 32px clamp(20px, 3vw, 48px); font-size: 15px; }
-.footer .about { grid-column: span 5; }
-.footer .cols { grid-column: 7 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
-.footer ul { list-style: none; display: grid; gap: 6px; }
-@media (pointer: coarse) { .footer ul { gap: 0; } .footer li a { display: inline-block; padding-block: 11px; } }
-.footer h2 { font-size: 14px; color: var(--mute); margin-bottom: 10px; }
-@media (hover: hover) { .footer a:hover { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; } }
-@media (max-width: 860px) { .footer .about, .footer .cols { grid-column: 1 / -1; } .footer .cols { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.foot { margin-top: clamp(96px, 12vw, 176px); border-top: 1px solid var(--line); padding-block: 40px 40px; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 40px clamp(20px, 3vw, 48px); align-items: start; }
+.foot-art { grid-column: 1 / span 4; display: grid; grid-template-columns: 128px 1fr; gap: 20px; align-items: center; color: var(--ink); }
+.foot-art svg { width: 128px; height: 128px; display: block; }
+.foot-art figcaption { display: grid; gap: 6px; font-size: 15px; line-height: 1.45; }
+.foot-title { font-size: 20px; letter-spacing: -0.02em; color: var(--accent); }
+.foot-art .stroke { stroke-dasharray: 1; animation: foot-draw 0.7s var(--out) both; }
+.foot-art [fill^="var(--accent)"] { animation: foot-fill 0.5s ease-out 0.25s both; }
+@keyframes foot-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes foot-fill { from { fill-opacity: 0; } to { fill-opacity: 1; } }
+.foot-index { grid-column: 6 / -1; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.6; letter-spacing: -0.015em; }
+.foot-index p { display: inline; }
+.foot-index p + p::before { content: ""; display: inline-block; width: 0.9em; }
+.foot-head { color: var(--mute); margin-right: 0.15em; white-space: nowrap; }
+.foot-index a { margin-right: 0.45em; white-space: nowrap; transition: color 0.15s ease-out; }
+.foot-index a[aria-current="page"] { color: var(--accent); }
+@media (hover: hover) { .foot-index a:hover { color: var(--accent); } }
+.foot-base { grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 20px; display: flex; flex-wrap: wrap; gap: 8px 32px; align-items: baseline; }
+.foot-base p:first-child { flex: 1 1 32ch; }
+.foot-base p.t-mute { flex: 1 1 46ch; }
+.foot-base ul { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 20px; }
+@media (hover: hover) { .foot-base a:hover { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; } }
+@media (pointer: coarse) { .foot-index { line-height: 2.3; } .foot-base li a { display: inline-block; padding-block: 11px; } }
+@media (max-width: 860px) { .foot-art { display: none; } .foot-index { grid-column: 1 / -1; } }
+@media (prefers-reduced-motion: reduce) { .foot-art .stroke, .foot-art [fill^="var(--accent)"] { animation: none; } }
 
 /* ---------- search ---------- */
 dialog.search-dialog { margin: 10vh auto 0; width: min(680px, calc(100vw - 32px)); max-height: min(70vh, calc(100dvh - 2rem)); padding: 0; border: 1px solid var(--line); border-radius: 14px; background: var(--bg); color: var(--ink); box-shadow: 0 30px 80px rgba(0, 0, 0, 0.25); overflow: hidden; }
@@ -1119,7 +1135,7 @@ html.dark .api-ok { background: oklch(0.32 0.06 150); color: oklch(0.86 0.1 150)
   /* Maps take less of the screen. */
   .split .sticky > svg, .split .sticky .map svg { max-height: 52vh; width: auto; max-width: 100%; margin-inline: auto; display: block; }
 
-  .footer { margin-top: 72px; }
+  .foot { margin-top: 72px; }
 }
 
 /* ------------------------------------------------------------------ customs: a life as one line */

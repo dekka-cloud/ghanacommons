@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import "./globals.css";
+import { Footer } from "@/components/Footer";
 import { Nav } from "@/components/Nav";
 import { JsonLd } from "@/components/parts";
 import { SmoothScroll } from "@/components/SmoothScroll";
@@ -52,59 +53,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </a>
         <Nav menu={menu} />
         <main id="main">{children}</main>
-        <footer className="wrap">
-          <div className="footer">
-            <div className="about">
-              <p className="t-h3" style={{ maxWidth: "20em" }}>
-An open library of Ghanaian culture, free to read and to reuse.
-              </p>
-              <p className="t-small t-mute" style={{ marginTop: 20, maxWidth: "46ch" }}>
-                Curated by{" "}
-                <a className="link" href="https://dekka.cloud" rel="noreferrer">
-                  Dekka
-                </a>
-                .
-              </p>
-              <p className="t-small t-mute" style={{ marginTop: 12, maxWidth: "46ch" }}>
-                Text and data are CC BY-SA 4.0. Museum photographs are in the public domain or CC BY 4.0, and every picture carries its own credit.
-              </p>
-            </div>
-            <div className="cols">
-              <div style={{ gridColumn: "span 2" }}>
-                <h2>Collections</h2>
-                <ul style={{ gridTemplateColumns: "1fr 1fr", columnGap: 24 }}>
-                  {collections.map((c) => (
-                    <li key={c.key}>
-                      <Link href={`/${c.key}`}>{c.title}</Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-              <div>
-                <h2>Project</h2>
-                <ul>
-                  <li>
-                    <Link href="/developers">For developers</Link>
-                  </li>
-                  <li>
-                    <a href={SITE.repo} rel="noreferrer">
-                      <span className="ext">GitHub</span>
-                    </a>
-                  </li>
-                  <li>
-                    <Link href="/faq">Questions and answers</Link>
-                  </li>
-                  <li>
-                    <Link href="/terms">Terms of use</Link>
-                  </li>
-                  <li>
-                    <Link href="/privacy">Privacy</Link>
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </footer>
+        <Footer collections={menu} repo={SITE.repo} />
       </body>
     </html>
   );
