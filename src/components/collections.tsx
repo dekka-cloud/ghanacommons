@@ -1021,9 +1021,27 @@ function topicGroup(k: TopicKey, t: Topic): string {
   return TOPIC_PLURAL[t.kind] ?? t.kind;
 }
 
+// Pinned records go to the top of their own group, and the groups keep their order.
+function pinFirstInGroup<T extends { id: string }>(items: T[], pinned: string[], groupOf: (t: T) => string): T[] {
+  const firstSeen = new Map<string, number>();
+  items.forEach((t, i) => {
+    if (!firstSeen.has(groupOf(t))) firstSeen.set(groupOf(t), i);
+  });
+  const rank = (t: T) => (pinned.includes(t.id) ? pinned.indexOf(t.id) : pinned.length);
+  return items
+    .map((t, i) => ({ t, i }))
+    .sort((a, b) => firstSeen.get(groupOf(a.t))! - firstSeen.get(groupOf(b.t))! || rank(a.t) - rank(b.t) || a.i - b.i)
+    .map(({ t }) => t);
+}
+
 function TopicIndex({ k }: { k: TopicKey }) {
-  const list = k === "lives" ? [...topics[k]].sort((a, b) => (yearOf(a.era) || 9999) - (yearOf(b.era) || 9999)) : topics[k];
   const pinned = TOPIC_LEAD[k] ?? [];
+  const list =
+    k === "lives"
+      ? [...topics[k]].sort((a, b) => (yearOf(a.era) || 9999) - (yearOf(b.era) || 9999))
+      : k === "schools"
+        ? pinFirstInGroup(topics[k], pinned, (t) => topicGroup(k, t))
+        : topics[k];
   const lead = [...pinned.flatMap((id) => list.filter((t) => t.id === id)), ...list.filter((t) => !pinned.includes(t.id))].flatMap((t) => {
     const pic = photosOf(t.id)[0];
     return pic ? [{ t, pic }] : [];
