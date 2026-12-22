@@ -4,15 +4,15 @@ description: An open library of Ghanaian culture, set in one typeface on a white
 colors:
   paper: "#ffffff"
   ink: "#0b0b0c"
-  mute: "#6b6b68"
-  dim: "#737370"
+  mute: "#484845"
+  dim: "#5a5a57"
   faint: "#d3d3cf"
   line: "rgba(11, 11, 12, 0.14)"
   wash: "#f4f4f2"
   night: "#0c0c0d"
   night-ink: "#f2f1ed"
-  night-mute: "#a3a39e"
-  night-dim: "#8f8f8a"
+  night-mute: "#c4c4be"
+  night-dim: "#adada7"
   night-faint: "#3b3b39"
   night-line: "rgba(242, 241, 237, 0.18)"
   night-wash: "#171718"
@@ -148,7 +148,7 @@ The palette is black type on white paper with eleven hues of equal weight, one f
 - **Mute** (`mute`): secondary text such as captions, glosses and the second column of a row.
 - **Dim** (`dim`): unselected names in the reel and in pick lists, dark enough to pass contrast on paper.
 - **Faint** (`faint`): the lake on the map, scrollbars and resting underlines.
-- **Line** (`line`): every hairline.
+- **Line** (`line`): the outline of every control. Hairlines between rows and sections use `--rule`, which is thicker and fainter: 2px of ink at 7%, or 9% in dark.
 - **Wash** (`wash`): the one soft fill, used for the lightest book cover and for skeleton states.
 - **Night** (`night`, `night-ink`, `night-mute`, `night-dim`, `night-faint`, `night-line`, `night-wash`): the same roles in the dark theme.
 
@@ -180,9 +180,9 @@ The palette is black type on white paper with eleven hues of equal weight, one f
 
 ## Layout
 
-Pages run the full width of the window with a side padding of `clamp(20px, 3.4vw, 48px)` and no maximum width. Content sits on a twelve-column grid with gutters of `clamp(20px, 3vw, 48px)`. A page opens with its title on the left seven columns and its lede on the right five, and most sections split the same way, with the list on one side and the diagram it drives on the other, the diagram held in view while the list scrolls.
+Pages run the full width of the window with a side padding of `clamp(20px, 3.4vw, 48px)` and no maximum width. Lists stop at 1200px so their columns stay close together. Content sits on a twelve-column grid with gutters of `clamp(20px, 3vw, 48px)`. A page opens with its title on the left seven columns and its lede on the right five, and most sections split the same way, with the list on one side and the diagram it drives on the other, the diagram held in view while the list scrolls.
 
-Lists are rows: a hairline on top, 20px of padding, a title in the first columns and mute detail in the rest. Sections are separated by `clamp(48px, 6vw, 88px)`.
+Lists are rows: a hairline between each one but none above the first or below the last, 20px of padding, a title in the first columns and mute detail in the rest. A table of three or more columns has a full hairline, a list of one or two columns has one that fades out to the right, and rows that open in place are divided by dashes. The short lists inside a record have none. Sections are separated by `clamp(48px, 6vw, 88px)`.
 
 The home page fills the first screen. The sentence takes the left, a plate for the current collection takes the right behind a single vertical hairline, and the collection names run along the bottom in a reel that moves by itself, can be dragged or scrolled, and can be paused. Below 860px the split collapses to one column and the order becomes sentence, reel, plate. Below 560px the rhythm score keeps its part names beside the staves at a smaller size.
 
@@ -198,7 +198,7 @@ The system is flat. Depth appears in two places only, both on things that are ph
 
 ## Shapes
 
-Edges are square and lines are one pixel. The only round forms are controls a finger presses: the play button, the stepper buttons and the solid and ghost buttons are full circles or pills (999px), and text fields have 8px corners. Map pins are squares, and bullets are short strokes 10px wide. Diagrams are built from rectangles and straight lines, and the one circle in the system is the rim of the bowl on the food plate.
+Edges are square. Outlines are one pixel, and the lines between rows and sections are two. The only round forms are controls a finger presses: the play button, the stepper buttons and the solid and ghost buttons are full circles or pills (999px), and text fields have 8px corners. Map pins are squares, and bullets are short strokes 10px wide. Diagrams are built from rectangles and straight lines, and the one circle in the system is the rim of the bowl on the food plate.
 
 ## Components
 
@@ -213,7 +213,7 @@ Edges are square and lines are one pixel. The only round forms are controls a fi
 - **State:** the selected name turns ink and takes a one-pixel underline in the collection hue. Picks choose a rhythm and filter proverbs by language.
 
 ### Rows
-- **Style:** a hairline above, 20px padding, the title at title size and details in mute across the remaining columns.
+- **Style:** a hairline above every row but the first, 20px padding, the title at title size and details in mute across the remaining columns.
 - **State:** on hover the title underlines. The current row turns its top line ink and its title the collection hue.
 
 ### Inputs
