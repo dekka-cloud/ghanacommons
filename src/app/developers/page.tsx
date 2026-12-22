@@ -230,6 +230,14 @@ export default function Developers() {
                 </tr>
                 <tr>
                   <th scope="row">
+                    <a className="link" href="/openapi.json">
+                      <code>/openapi.json</code>
+                    </a>
+                  </th>
+                  <td>Every endpoint in OpenAPI 3.1, ready to load as a custom GPT&apos;s actions or an agent&apos;s tools. The same files are listed at <code className="inline">/.well-known/api-catalog</code>.</td>
+                </tr>
+                <tr>
+                  <th scope="row">
                     <a className="link" href="/llms-full.txt">
                       <code>/llms-full.txt</code>
                     </a>

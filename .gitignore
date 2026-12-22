@@ -32,3 +32,5 @@ tsconfig.tsbuildinfo
 # Markdown copies of record pages, written at build time by scripts/build-agents.ts
 /public/*/*.md
 /public/llms-full.txt
+/public/.well-known/
+/public/openapi.json

@@ -13,6 +13,8 @@ The text and data are under CC BY-SA 4.0. Photographs and recordings each carry 
 - [Every record as JSON](https://ghanacommons.org/api/v1/all.json): all the fields of every record, in one file.
 - [Index of the JSON files](https://ghanacommons.org/api/v1/index.json): each collection with its count and address.
 - [Sitemap](https://ghanacommons.org/sitemap.xml): every page.
+- [OpenAPI description](https://ghanacommons.org/openapi.json): every endpoint, for tools that call APIs such as a custom GPT's actions or an agent's tool list.
+- [API catalog](https://ghanacommons.org/.well-known/api-catalog): the same files listed at the standard address (RFC 9727).
 
 ## Collections
 
