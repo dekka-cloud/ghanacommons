@@ -1,4 +1,5 @@
 import viewsRaw from "../../data/views.json";
+import type { TopicKey } from "./schema";
 import {
   allEntries,
   artifacts,
@@ -17,6 +18,7 @@ import {
   rhythms,
   stats,
   stories,
+  topics,
   writings,
   type EntryKind,
   type UnifiedEntry,
@@ -43,7 +45,8 @@ export type CollectionKey =
   | "sport"
   | "art"
   | "fashion"
-  | "faith";
+  | "faith"
+  | TopicKey;
 
 export interface Collection {
   key: CollectionKey;
@@ -87,6 +90,14 @@ const every: Collection[] = [
   { key: "art", title: "Art", count: views.art.length, hue: 296, api: "art", blurb: "Carvers and painters, coffin makers and the artists of today, with the galleries where their work is shown and their own words about it." },
   { key: "fashion", title: "Fashion", count: views.fashion.length, hue: 8, api: "fashion", blurb: "Kente, smocks, beads, wax prints and hair, from the weaving towns and bead markets to the fashion weeks of Accra." },
   { key: "sport", title: "Sport", count: sport.length, hue: 132, api: "sport", blurb: "The matches, fights and athletes Ghana remembers, from the Africa Cup wins of the 1960s to the boxers of Bukom." },
+  { key: "music", title: "Music", count: topics.music.length, hue: 322, api: "music", blurb: "Palm-wine and highlife, gospel, hiplife, azonto and Kumasi drill, with the musicians, the records and the halls where they played." },
+  { key: "film", title: "Film and radio", count: topics.film.length, hue: 205, api: "film", blurb: "The Gold Coast Film Unit, Kumawood and the painted posters, the Concert Party, GBC and the radio stations people grew up with." },
+  { key: "dance", title: "Dance", count: topics.dance.length, hue: 356, api: "dance", blurb: "Adowa, kete, agbadza, bamaya, takai, kpanlogo and azonto: who dances them, when, and the rhythms they move to." },
+  { key: "games", title: "Games", count: topics.games.length, hue: 100, api: "games", blurb: "Oware, ampe, chaskele and the other games played in compounds, schoolyards and on the street, with their rules and words." },
+  { key: "lives", title: "Lives", count: topics.lives.length, hue: 42, api: "lives", blurb: "The people Ghana remembers, from Okomfo Anokye and Yaa Asantewaa to Philip Quaque, Efua Sutherland and Theodosia Okoh." },
+  { key: "kingdoms", title: "Kingdoms", count: topics.kingdoms.length, hue: 58, api: "kingdoms", blurb: "Asante, Dagbon, Gonja, Akwamu, Anlo and the other states, with their founders, stools and skins, rulers and palaces." },
+  { key: "crafts", title: "Crafts", count: topics.crafts.length, hue: 74, api: "crafts", blurb: "Weaving, carving, beadmaking, pottery, smithing and coffin making, with the towns where each is done and the words for the work." },
+  { key: "nature", title: "Nature", count: topics.nature.length, hue: 140, api: "nature", blurb: "Sacred groves and animals, healing plants, the parks, the Volta and the coast, and what people believe about them." },
   { key: "recordings", title: "Recordings", count: recordings.length, hue: 198, api: "recordings", blurb: "Songs, drumming, speeches and newsreels from the Gold Coast and Ghana. Each is linked to the archive that holds it, and plays here where its licence allows." },
   { key: "archives", title: "Archives", count: directory.length, hue: 182, api: "directory", blurb: "Outside archives, museums and datasets worth knowing, each one checked and linked." },
   { key: "reading", title: "Reading", count: writings.length, hue: 51, api: "writings", blurb: "Books, journals and essays on Ghanaian history and culture. The ones out of copyright open here to read page by page, and the others link to a copy you can read or borrow." },
@@ -117,6 +128,14 @@ export const KIND_TO_COLLECTION: Record<EntryKind, CollectionKey> = {
   custom: "customs",
   sport: "sport",
   transport: "transport",
+  music: "music",
+  film: "film",
+  dance: "dance",
+  games: "games",
+  lives: "lives",
+  kingdoms: "kingdoms",
+  crafts: "crafts",
+  nature: "nature",
 };
 
 const PREFIX: Array<[string, CollectionKey, boolean]> = [
@@ -136,6 +155,14 @@ const PREFIX: Array<[string, CollectionKey, boolean]> = [
   ["cus-", "customs", true],
   ["spt-", "sport", true],
   ["trn-", "transport", true],
+  ["mus-", "music", true],
+  ["flm-", "film", true],
+  ["dnc-", "dance", true],
+  ["gam-", "games", true],
+  ["lif-", "lives", true],
+  ["kng-", "kingdoms", true],
+  ["crf-", "crafts", true],
+  ["nat-", "nature", true],
 ];
 
 /** The collection a record is shown in. */

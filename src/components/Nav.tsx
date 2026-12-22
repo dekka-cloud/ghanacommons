@@ -169,9 +169,18 @@ function Search({ menu }: { menu: MenuItem[] }) {
   );
 }
 
+/** The collections menu in four groups, so every name fits on one screen. A collection missing here joins the last group. */
+const GROUPS: Array<{ title: string; keys: string[] }> = [
+  { title: "Land and people", keys: ["regions", "peoples", "kingdoms", "places", "markets", "transport", "nature"] },
+  { title: "Life and belief", keys: ["lives", "faith", "customs", "festivals", "names", "food", "games", "sport"] },
+  { title: "Sound and making", keys: ["rhythms", "music", "dance", "film", "art", "fashion", "crafts", "objects"] },
+  { title: "Words and archives", keys: ["proverbs", "stories", "symbols", "reading", "recordings", "archives"] },
+];
+
 export function Nav({ menu }: { menu: MenuItem[] }) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  const [tip, setTip] = useState<string | null>(null);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const here = menu.find((m) => pathname === `/${m.key}` || pathname.startsWith(`/${m.key}/`));
   useEffect(() => setOpen(false), [pathname]);
@@ -231,12 +240,39 @@ export function Nav({ menu }: { menu: MenuItem[] }) {
       <div id="collections-menu" className="shelf" inert={!open}>
         <div>
           <div className="wrap shelf-in">
-            {menu.map((m, i) => (
-              <Link key={m.key} href={`/${m.key}`} data-c={m.key} aria-current={here?.key === m.key ? "page" : undefined} style={{ "--i": i } as React.CSSProperties} onClick={() => setOpen(false)}>
-                <b>{m.title}</b>
-                <span>{m.blurb}</span>
-              </Link>
-            ))}
+            {GROUPS.map((g, gi) => {
+              const grouped = new Set(GROUPS.flatMap((x) => x.keys));
+              const keys = gi === GROUPS.length - 1 ? [...g.keys, ...menu.map((m) => m.key).filter((k) => !grouped.has(k))] : g.keys;
+              const items = keys.flatMap((k) => menu.filter((m) => m.key === k));
+              return items.length ? (
+                <div key={g.title} className="shelf-group">
+                  <p className="shelf-head">{g.title}</p>
+                  <ul>
+                    {items.map((m, i) => (
+                      <li key={m.key}>
+                        <Link
+                          href={`/${m.key}`}
+                          data-c={m.key}
+                          aria-current={here?.key === m.key ? "page" : undefined}
+                          aria-describedby="shelf-tip"
+                          style={{ "--i": gi * 2 + i } as React.CSSProperties}
+                          onPointerEnter={() => setTip(m.key)}
+                          onFocus={() => setTip(m.key)}
+                          onClick={() => setOpen(false)}
+                        >
+                          {m.title}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ) : null;
+            })}
+          </div>
+          <div className="wrap">
+            <p id="shelf-tip" className="shelf-tip">
+            {(menu.find((m) => m.key === tip) ?? here)?.blurb ?? "Choose a collection, or press / to search the whole library."}
+          </p>
           </div>
         </div>
       </div>

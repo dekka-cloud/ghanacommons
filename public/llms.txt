@@ -41,7 +41,7 @@ Every record names its sources. The text and data are under CC BY-SA 4.0, and ea
 
 ## How records link
 
-Each record has an `id` whose prefix names its collection (`reg-`, `ppl-`, `nam-`, `rhy-`, `fest-`, `prv-`, `art-`, `food-`, `plc-`, `dir-`, `wri-`, `sto-`, `rec-`, `cus-`, `spt-`, `trn-`). `regionIds` and `peopleIds` place a record, and `relatedIds` points at records in any collection.
+Each record has an `id` whose prefix names its collection (`reg-`, `ppl-`, `nam-`, `rhy-`, `fest-`, `prv-`, `art-`, `food-`, `plc-`, `dir-`, `wri-`, `sto-`, `rec-`, `cus-`, `spt-`, `trn-`, `mus-`, `flm-`, `dnc-`, `gam-`, `lif-`, `kng-`, `crf-`, `nat-`). `regionIds` and `peopleIds` place a record, and `relatedIds` points at records in any collection.
 
 ## Source
 

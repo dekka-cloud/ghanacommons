@@ -15,6 +15,7 @@ import { still, surface, swell, type Voice } from "../src/lib/wave";
 import { GEO } from "../src/lib/geo";
 import { petals } from "../src/lib/wheel";
 import { collections, symbols } from "../src/lib/site";
+import { TOPIC_PREFIX } from "../src/lib/schema";
 import { glossOf, tourPins } from "../src/lib/view";
 import { PLACE_KINDS } from "../src/components/instruments";
 
@@ -360,6 +361,15 @@ async function main() {
     cloth: await picture("objects/mia-99-91.webp", 300, 440, "contain"),
     mosque: await picture("places/plc-larabanga.webp", 470, 330, "cover"),
   };
+  // The subject collections show the first landscape photograph of one of their records, when they have one.
+  const gallery = JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "place-photos.json"), "utf8")) as Array<{ placeId: string; src: string; width: number; height: number }>;
+  for (const [key, prefix] of Object.entries(TOPIC_PREFIX)) {
+    const pic = gallery.find((g) => g.placeId.startsWith(prefix) && g.width > g.height);
+    if (pic && !MARKS[key]) {
+      const src = await picture(pic.src.replace(/^\/img\//, ""), 470, 330, "cover");
+      MARKS[key] = () => photo(src, 470, 330, "cover");
+    }
+  }
   for (const c of collections) {
     const accent = c.key === "symbols" ? INK : hueHex(c.hue);
     await write(c.key, card(c.title, MARKS[c.key]?.(accent, c.hue, pictures) ?? null, 132));

@@ -1,6 +1,7 @@
 import { Cap } from "./Cap";
 import Link from "next/link";
-import { customs, directory, festivals, food, marketDays, places, naming, peoples, proverbs, recordings, sport, stageWord, stories, transport, writings } from "@/lib/data";
+import { customs, directory, festivals, food, marketDays, places, naming, peoples, proverbs, recordings, sport, stageWord, stories, topics, transport, writings } from "@/lib/data";
+import type { Topic, TopicKey } from "@/lib/schema";
 import { CUSTOM_STAGES } from "@/lib/schema";
 import { branchFor, countedOrder, dateWords, decadeOf, mediumWord, minutes, playsHere, recordingsByDate, sharedOpening, shelvedStories, storyKind, tellers } from "@/lib/tales";
 import { objectPictures, photosOf, pictureFor } from "@/lib/media";
@@ -994,6 +995,86 @@ function Faith() {
   );
 }
 
+/** The words above each subject collection. */
+const TOPIC_INTRO: Record<TopicKey, string> = {
+  music: "Ghanaian popular music grew out of palm-wine guitar songs and the brass of the coastal dance bands, and it has gone on changing with every generation, from highlife to gospel, hiplife and the drill of Kumasi. Here are the styles, the musicians, the records and the places they played.",
+  film: "Ghana made films in the Gold Coast Film Unit from 1948, then on video from the 1980s, when Accra and Kumasi studios began selling their own features with hand-painted posters. Radio came in 1935 and television in 1965. Here are the films, the people who made them and the stations and programmes people remember.",
+  dance: "Most dances in Ghana belong to a people and an occasion, so a dance tells you whose funeral, festival or durbar you are at. Choose a group to see its dances, with the rhythms they are danced to.",
+  games: "Children and adults play in compounds, schoolyards and on the street, with boards carved for oware, a handful of stones or nothing at all. Each game here has its rules, its words and the places it is played.",
+  lives: "The people Ghana remembers, from the founders of states and the priests who advised them to the writers, scientists, artists and athletes of the last two centuries. Choose a period to read their lives.",
+  kingdoms: "Long before the colony, the land that is now Ghana was ruled by kingdoms and chiefdoms, many of which still have a king on the stool or skin. Here are the states, the offices of chieftaincy and the events that shaped them.",
+  crafts: "Kente comes from Bonwire and Agotime, beads from Krobo, carvings from Ahwiaa, pots from Sirigu and coffins from Teshie. Each craft here has its towns, its makers and how the work is done.",
+  nature: "Many forests, rivers and animals in Ghana are protected by the people who live beside them, because a god lives there or an ancestor was saved by them. Here are the groves, animals, plants and parks, and what people believe about them.",
+};
+const TOPIC_PLURAL: Record<string, string> = { Genre: "Genres", Musician: "Musicians", Band: "Bands", Record: "Records", Venue: "Venues", Film: "Films", Filmmaker: "Filmmakers", Studio: "Studios", Station: "Stations", Programme: "Programmes", Theatre: "Theatres", Kingdom: "Kingdoms", Office: "Offices", Event: "Events", Craft: "Crafts", Town: "Towns", Maker: "Makers", Animal: "Animals", Plant: "Plants", Park: "Parks", Water: "Rivers, lakes and coast", Grove: "Groves" };
+const yearOf = (era?: string) => Number(era?.match(/\b(1[0-9]{3}|20[0-9]{2})\b/)?.[1] ?? NaN);
+function topicGroup(k: TopicKey, t: Topic): string {
+  if (k === "lives") {
+    const y = yearOf(t.era);
+    return !y ? "Undated" : y < 1800 ? "Before 1800" : y < 1900 ? "Born in the 1800s" : y < 1940 ? "Born 1900 to 1939" : "Born since 1940";
+  }
+  if (k === "dance" || k === "games") return branchFor(t.peopleIds) || "Across Ghana";
+  return TOPIC_PLURAL[t.kind] ?? t.kind;
+}
+
+function TopicIndex({ k }: { k: TopicKey }) {
+  const list = k === "lives" ? [...topics[k]].sort((a, b) => (yearOf(a.era) || 9999) - (yearOf(b.era) || 9999)) : topics[k];
+  const lead = list.flatMap((t) => {
+    const pic = photosOf(t.id)[0];
+    return pic ? [{ t, pic }] : [];
+  });
+  const groups = new Set(list.map((t) => topicGroup(k, t)));
+  return (
+    <>
+      <PageHead k={k}>{TOPIC_INTRO[k]}</PageHead>
+      <div className="wrap" data-c={k}>
+        {lead.length >= 3 ? (
+          <div className="faith-lead" style={{ marginBottom: "clamp(40px, 5vw, 72px)" }}>
+            {lead.slice(0, 3).map(({ t, pic }) => (
+              <Link key={t.id} href={hrefFor(t.id)} className="month-photo">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={pic.src} width={pic.width} height={pic.height} alt={pic.alt} loading="lazy" decoding="async" />
+                <span className="t-small">{t.name}</span>
+                <span className="t-small t-mute">
+                  {pic.credit}, {pic.license}
+                </span>
+              </Link>
+            ))}
+          </div>
+        ) : null}
+        <Filtered
+          label={k === "lives" ? "Period" : k === "dance" || k === "games" ? "People" : "Kind"}
+          all={groups.size > 1}
+          cap={8}
+          desk={24}
+          noun={TOPIC_TITLES_LOWER[k]}
+          items={list.map((t) => {
+            const pic = photosOf(t.id)[0];
+            return {
+              id: t.id,
+              group: topicGroup(k, t),
+              node: (
+                <Link key={t.id} id={t.id} className="row topic-row" href={hrefFor(t.id)}>
+                  <span className="c2 t-mute">{t.era}</span>
+                  <span className="c4 row-title">{t.name}</span>
+                  <span className="c5 t-mute">{firstSentence(t.summary)}</span>
+                  <span className="c1 thumb">
+                    {pic ? (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img src={pic.src} width={pic.width} height={pic.height} alt="" loading="lazy" decoding="async" />
+                    ) : null}
+                  </span>
+                </Link>
+              ),
+            };
+          })}
+        />
+      </div>
+    </>
+  );
+}
+const TOPIC_TITLES_LOWER: Record<TopicKey, string> = { music: "records", film: "records", dance: "dances", games: "games", lives: "lives", kingdoms: "records", crafts: "records", nature: "records" };
+
 const CLOTH = /cloth|kente|adinkra|bead|smock|robe|tunic|textile|wrapper/i;
 
 function Art() {
@@ -1038,6 +1119,14 @@ const BODIES: Record<CollectionKey, () => React.ReactNode> = {
   art: Art,
   fashion: Fashion,
   faith: Faith,
+  music: () => <TopicIndex k="music" />,
+  film: () => <TopicIndex k="film" />,
+  dance: () => <TopicIndex k="dance" />,
+  games: () => <TopicIndex k="games" />,
+  lives: () => <TopicIndex k="lives" />,
+  kingdoms: () => <TopicIndex k="kingdoms" />,
+  crafts: () => <TopicIndex k="crafts" />,
+  nature: () => <TopicIndex k="nature" />,
 };
 
 export function CollectionBody({ k }: { k: CollectionKey }) {

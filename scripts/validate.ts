@@ -19,6 +19,10 @@ import {
   SportSchema,
   TransportSchema,
   MarketDaySchema,
+  TopicSchema,
+  TOPIC_KINDS,
+  TOPIC_PREFIX,
+  type TopicKey,
 } from "../src/lib/schema";
 
 const DATA_DIR = path.join(process.cwd(), "data");
@@ -45,7 +49,8 @@ const collections = [
   { name: "customs", file: "customs.json", schema: z.array(CustomSchema) },
   { name: "sport", file: "sport.json", schema: z.array(SportSchema) },
   { name: "transport", file: "transport.json", schema: z.array(TransportSchema) },
-] as const;
+  ...(Object.keys(TOPIC_KINDS) as TopicKey[]).map((k) => ({ name: k, file: `${k}.json`, schema: z.array(TopicSchema) })),
+];
 
 let hasErrors = false;
 const parsed: Record<string, Array<Record<string, unknown>>> = {};
@@ -65,6 +70,14 @@ for (const col of collections) {
 
 if (hasErrors) {
   process.exit(1);
+}
+
+// Each subject collection keeps to its own prefix and kinds.
+for (const k of Object.keys(TOPIC_KINDS) as TopicKey[]) {
+  for (const t of parsed[k] ?? []) {
+    if (!String(t.id).startsWith(TOPIC_PREFIX[k])) { console.error(`❌ ${k}/${t.id} should start with ${TOPIC_PREFIX[k]}`); hasErrors = true; }
+    if (!(TOPIC_KINDS[k] as readonly string[]).includes(String(t.kind))) { console.error(`❌ ${k}/${t.id} has an unknown kind: ${t.kind}`); hasErrors = true; }
+  }
 }
 
 // Referential integrity check across the knowledge graph

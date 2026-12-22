@@ -15,6 +15,14 @@ import customsRaw from "../../data/customs.json";
 import sportRaw from "../../data/sport.json";
 import transportRaw from "../../data/transport.json";
 import marketDaysRaw from "../../data/market-days.json";
+import musicRaw from "../../data/music.json";
+import filmRaw from "../../data/film.json";
+import danceRaw from "../../data/dance.json";
+import gamesRaw from "../../data/games.json";
+import livesRaw from "../../data/lives.json";
+import kingdomsRaw from "../../data/kingdoms.json";
+import craftsRaw from "../../data/crafts.json";
+import natureRaw from "../../data/nature.json";
 
 import type {
   Artifact,
@@ -34,8 +42,11 @@ import type {
   Rhythm,
   Source,
   Story,
+  Topic,
+  TopicKey,
   Writing,
 } from "./schema";
+import { TOPIC_KINDS } from "./schema";
 
 export const regions = regionsRaw as Region[];
 export const peoples = peoplesRaw as People[];
@@ -55,6 +66,30 @@ export const customs = (customsRaw as Array<Partial<Custom> & Pick<Custom, "id" 
 export const sport = (sportRaw as unknown as Sport[]).map((x) => ({ ...x, regionIds: x.regionIds ?? [], peopleIds: x.peopleIds ?? [], people: x.people ?? [], relatedIds: x.relatedIds ?? [] }));
 export const transport = (transportRaw as unknown as Transport[]).map((x) => ({ ...x, regionIds: x.regionIds ?? [], peopleIds: x.peopleIds ?? [], words: x.words ?? [], relatedIds: x.relatedIds ?? [] }));
 export const marketDays = marketDaysRaw as MarketDay[];
+const topicList = (raw: unknown): Topic[] =>
+  (raw as Array<Partial<Topic> & Pick<Topic, "id" | "catalogCode" | "name" | "kind" | "summary" | "sources">>).map((t) => ({
+    ...t,
+    otherNames: t.otherNames ?? [],
+    regionIds: t.regionIds ?? [],
+    peopleIds: t.peopleIds ?? [],
+    body: t.body ?? [],
+    steps: t.steps ?? [],
+    words: t.words ?? [],
+    people: t.people ?? [],
+    relatedIds: t.relatedIds ?? [],
+  }));
+/** The subject collections, each a list of records in the one shared shape. */
+export const topics: Record<TopicKey, Topic[]> = {
+  music: topicList(musicRaw),
+  film: topicList(filmRaw),
+  dance: topicList(danceRaw),
+  games: topicList(gamesRaw),
+  lives: topicList(livesRaw),
+  kingdoms: topicList(kingdomsRaw),
+  crafts: topicList(craftsRaw),
+  nature: topicList(natureRaw),
+};
+export const TOPIC_TITLES: Record<TopicKey, string> = { music: "Music", film: "Film and radio", dance: "Dance", games: "Games", lives: "Lives", kingdoms: "Kingdoms", crafts: "Crafts", nature: "Nature" };
 // Researchers leave out a list they have nothing for, so the lists are filled in here and the pages can count on them.
 export const stories = (storiesRaw as Array<Partial<Story> & Pick<Story, "id" | "title" | "language" | "kind" | "summary" | "sources">>).map(
   (t): Story => ({ ...t, peopleIds: t.peopleIds ?? [], regionIds: t.regionIds ?? [], characters: t.characters ?? [], relatedIds: t.relatedIds ?? [] }),
@@ -76,7 +111,8 @@ export type EntryKind =
   | "recording"
   | "custom"
   | "sport"
-  | "transport";
+  | "transport"
+  | TopicKey;
 
 export interface UnifiedEntry {
   id: string;
@@ -105,7 +141,8 @@ export interface UnifiedEntry {
     | Recording
     | Custom
     | Sport
-    | Transport;
+    | Transport
+    | Topic;
 }
 
 const STAGE_WORDS: Record<Custom["stage"], string> = {
@@ -323,6 +360,24 @@ export const allEntries: UnifiedEntry[] = [
     sources: x.sources,
     raw: x,
   })),
+  ...(Object.keys(TOPIC_KINDS) as TopicKey[]).flatMap((k) =>
+    topics[k].map((x) => ({
+      id: x.id,
+      catalogCode: x.catalogCode,
+      kind: k,
+      pillarLabel: TOPIC_TITLES[k],
+      pillarHref: `/${k}`,
+      title: x.name,
+      subtitle: [x.kind, x.era, x.place].filter(Boolean).join(", "),
+      summary: x.summary,
+      regionIds: x.regionIds,
+      peopleIds: x.peopleIds,
+      relatedIds: x.relatedIds,
+      tags: [x.kind, ...x.otherNames, ...x.words.map((w) => w.term), ...x.people.map((p) => p.name)],
+      sources: x.sources,
+      raw: x,
+    })),
+  ),
 ];
 
 const entryMap = new Map<string, UnifiedEntry>(allEntries.map((e) => [e.id, e]));
@@ -386,6 +441,7 @@ export const stats = {
   customs: customs.length,
   sport: sport.length,
   transport: transport.length,
+  topics: Object.values(topics).reduce((n, l) => n + l.length, 0),
   totalRecords:
     regions.length +
     peoples.length +
@@ -402,5 +458,6 @@ export const stats = {
     recordings.length +
     customs.length +
     sport.length +
-    transport.length,
+    transport.length +
+    Object.values(topics).reduce((n, l) => n + l.length, 0),
 };
