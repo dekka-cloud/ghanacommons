@@ -518,7 +518,7 @@ export default async function RecordPage({ params }: { params: Params }) {
   if (!e || !c) notFound();
 
   const connected = e.kind === "region" ? getEntriesForRegion(e.id) : getConnectedEntries(e).filter((x) => x.kind !== "region");
-  const photos = e.kind === "place" || e.kind === "sport" ? photosOf(e.id) : [];
+  const photos = e.kind === "place" || e.kind === "sport" || e.kind === "festival" ? photosOf(e.id) : [];
   const picture = photos[0] ?? pictureFor(e.id);
   const proverb = e.kind === "proverb" ? (e.raw as Proverb) : null;
   const rhythm = e.kind === "rhythm" ? rhythmViews.find((r) => r.id === e.id) : null;

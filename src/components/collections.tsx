@@ -135,6 +135,7 @@ function Festivals() {
               href: hrefFor(f.id),
               where: shortTown(f.town),
               when: f.timingNote,
+              photo: photosOf(f.id)[0],
             })),
           )}
         />
