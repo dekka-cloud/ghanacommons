@@ -1008,13 +1008,13 @@ const TOPIC_INTRO: Record<TopicKey, string> = {
   schools: "Mission schools on the coast trained clerks and teachers from the 19th century, and Mfantsipim, Achimota and Wesley Girls' grew out of them. Here are the universities, technical universities, colleges and senior high schools, with who founded each, its motto and who studied there.",
   data: "The Gold Coast first counted its people in 1891, and Ghana has surveyed its households since the fertility survey of 1979. Most of what was collected can be downloaded today. Here are the censuses, surveys, datasets, maps and portals, with who made each, what it covers and how to get it.",
   languages: "The languages of Ghana, from Twi, Ewe, Dagbani and Ga to Buli, Nkonya and the sign languages, with where each is spoken and how people greet in it.",
-  history: "Ghana's history in dated events, from the first forts on the coast and the Atlantic trade to independence, the coups and the Fourth Republic.",
+  history: "Ghana's history in dated events, from the Kintampo farmers of 2500 BC and the forts of the Atlantic trade to independence, the coups, every election of the Fourth Republic and the return of the Asante gold in 2024.",
   words: "Chale, dumsor, abrokyire and the other words of Ghanaian English and Pidgin, with what they mean and the languages they came from.",
   cloth: "Ghanaian women name the cloths they buy, so a print can carry a proverb, a warning to a rival or a promise between husband and wife. Here are wax prints by the names they are given at Kejetia in Kumasi and in the markets of Accra and the Volta, the named kente cloths, the adinkra mourning cloths and the smocks of Dagbon, each with what its name means.",
   "place-names": "What the names of Ghana's towns and neighbourhoods mean, from Nkran, the ants that gave Accra its name, to the kum tree of Kumasi.",
   architecture: "Asante shrine houses, the mud mosques of the north, painted compounds, Jamestown's Brazilian houses and the modern buildings of Accra, with their architects.",
   money: "Gold dust and cowries, the pound and every cedi, and the stamps Ghana has printed since 1957, with who and what is on them.",
-  diaspora: "The Tabom of Jamestown, Du Bois and Angelou in Accra, Ghanaians in London and the Bronx, and the Year of Return.",
+  diaspora: "Du Bois and Angelou in Accra, the Rastafari of Ghana, Ghanaians in London and the Bronx, and the Year of Return.",
   press: "Ghana's newspapers and magazines from the Royal Gold Coast Gazette of 1822 to the Daily Graphic, with the publishers and journalists who made them.",
   nature: "Many forests, rivers and animals in Ghana are protected by the people who live beside them, because a god lives there or an ancestor was saved by them. Here are the groves, animals, plants and parks, and what people believe about them.",
 };
@@ -1022,13 +1022,26 @@ const TOPIC_PLURAL: Record<string, string> = { Genre: "Genres", Musician: "Music
 /** Records whose photographs open a collection, when the first ones in order would show a building or a lawn instead of the subject. */
 const TOPIC_LEAD: Partial<Record<TopicKey, string[]>> = { lives: ["lif-kwame-nkrumah", "lif-osei-tutu-ii", "lif-kofi-annan"], schools: ["sch-mfantsipim-school", "sch-university-of-ghana", "sch-achimota-school"] };
 const yearOf = (era?: string) => Number(era?.match(/\b(1[0-9]{3}|20[0-9]{2})\b/)?.[1] ?? NaN);
+const ORDINAL: Record<string, number> = { first: 1, second: 2, third: 3, fourth: 4, fifth: 5 };
+/** The year an event starts, reading BC dates, millennia and centuries ("about 2500 to 1400 BC", "11th century"). */
+function startYear(era?: string): number {
+  if (!era) return NaN;
+  const bc = /\bBC\b/.test(era) && !/\bAD\b/.test(era.split(/\bto\b/)[0]);
+  const sign = bc ? -1 : 1;
+  const mil = era.match(/\b(first|second|third|fourth|fifth) millennium\b/i);
+  if (mil) return sign * ORDINAL[mil[1].toLowerCase()] * 1000;
+  const cent = era.match(/\b(\d{1,2})(?:st|nd|rd|th) century\b/);
+  const n = era.match(/\b(\d{1,4})\b/);
+  if (cent && n && era.indexOf(cent[0]) <= era.indexOf(n[0])) return sign * (Number(cent[1]) - 1) * 100;
+  return n ? sign * Number(n[1]) : NaN;
+}
 function topicGroup(k: TopicKey, t: Topic): string {
   if (k === "lives") {
     const y = yearOf(t.era);
     return !y ? "Undated" : y < 1800 ? "Before 1800" : y < 1900 ? "Born in the 1800s" : y < 1940 ? "Born 1900 to 1939" : "Born since 1940";
   }
   if (k === "history") {
-    const y = yearOf(t.era);
+    const y = startYear(t.era);
     return !y ? "Undated" : y < 1800 ? "Before 1800" : y < 1900 ? "The 1800s" : y < 1957 ? "1900 to independence" : y < 1993 ? "1957 to 1992" : "The Fourth Republic";
   }
   if (k === "dance" || k === "games") return branchFor(t.peopleIds) || "Across Ghana";
@@ -1051,8 +1064,10 @@ function pinFirstInGroup<T extends { id: string }>(items: T[], pinned: string[],
 function TopicIndex({ k }: { k: TopicKey }) {
   const pinned = TOPIC_LEAD[k] ?? [];
   const list =
-    k === "lives" || k === "history"
+    k === "lives"
       ? [...topics[k]].sort((a, b) => (yearOf(a.era) || 9999) - (yearOf(b.era) || 9999))
+      : k === "history"
+        ? [...topics[k]].sort((a, b) => (Number.isNaN(startYear(a.era)) ? 9999 : startYear(a.era)) - (Number.isNaN(startYear(b.era)) ? 9999 : startYear(b.era)))
       : k === "schools"
         ? pinFirstInGroup(topics[k], pinned, (t) => topicGroup(k, t))
         : topics[k];
