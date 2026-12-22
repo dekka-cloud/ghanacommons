@@ -1,10 +1,10 @@
 // Serves the library's photographs from its private Dekka bucket. The bucket's address and keys come from the
-// service's variables, which reference the bucket, so no key is written anywhere. Only GET and HEAD under /img/ are
-// answered; everything else is a 404. Each request is signed with AWS Signature Version 4 and streamed through.
+// service's variables, which reference the bucket, so no key is written anywhere. Only GET and HEAD under /img/, and
+// the daily report at /status/data.json, are answered; everything else is a 404. Each request is signed with AWS Signature Version 4 and streamed through.
 import { createServer } from "node:http";
 import { createHash, createHmac } from "node:crypto";
-import { request as httpsRequest } from "node:https";
-import { request as httpRequest } from "node:http";
+import { Agent as HttpsAgent, request as httpsRequest } from "node:https";
+import { Agent as HttpAgent, request as httpRequest } from "node:http";
 
 const env = (k) => process.env[k] ?? "";
 const ENDPOINT = new URL(env("S3_ENDPOINT") || env("AWS_ENDPOINT_URL_S3"));
@@ -14,6 +14,8 @@ const KEY_ID = env("S3_ACCESS_KEY_ID") || env("AWS_ACCESS_KEY_ID");
 const SECRET = env("S3_SECRET_ACCESS_KEY") || env("AWS_SECRET_ACCESS_KEY");
 const PATH_STYLE = env("S3_FORCE_PATH_STYLE") !== "false";
 const PORT = Number(env("PORT") || 3000);
+// Connections to the bucket are kept open between requests, so each photo skips a new TLS handshake.
+const AGENT = ENDPOINT.protocol === "http:" ? new HttpAgent({ keepAlive: true, maxSockets: 64 }) : new HttpsAgent({ keepAlive: true, maxSockets: 64 });
 
 const sha256 = (s) => createHash("sha256").update(s).digest("hex");
 const hmac = (k, s) => createHmac("sha256", k).update(s).digest();
@@ -51,14 +53,15 @@ createServer((req, res) => {
   } catch {
     key = "";
   }
-  if (!method || !key.startsWith("img/") || key.includes("..")) return void res.writeHead(404, { "content-type": "text/plain" }).end("Not found");
+  const report = key === "status/data.json";
+  if (!method || !(key.startsWith("img/") || report) || key.includes("..")) return void res.writeHead(404, { "content-type": "text/plain" }).end("Not found");
   const s = signed(method, key);
   const send = ENDPOINT.protocol === "http:" ? httpRequest : httpsRequest;
-  const up = send({ host: s.host, port: ENDPOINT.port || undefined, path: s.path, method, headers: s.headers, timeout: 20000 }, (r) => {
+  const up = send({ host: s.host, port: ENDPOINT.port || undefined, path: s.path, method, headers: s.headers, timeout: 20000, agent: AGENT }, (r) => {
     const ok = r.statusCode === 200;
     const out = { "access-control-allow-origin": "*", "x-content-type-options": "nosniff" };
     for (const h of PASS) if (r.headers[h]) out[h] = r.headers[h];
-    out["cache-control"] = ok ? "public, max-age=604800, stale-while-revalidate=86400" : "no-store";
+    out["cache-control"] = !ok ? "no-store" : report ? "public, max-age=600" : "public, max-age=604800, stale-while-revalidate=86400";
     if (req.headers["if-none-match"] && r.headers.etag && req.headers["if-none-match"] === r.headers.etag) {
       r.resume();
       return void res.writeHead(304, out).end();

@@ -251,6 +251,14 @@ export default function Developers() {
                 </tr>
                 <tr>
                   <th scope="row">
+                    <a className="link" href="https://media.ghanacommons.org/status/data.json">
+                      <code>status/data.json</code>
+                    </a>
+                  </th>
+                  <td>A check of every record in the Data collection, made each morning: whether its download link works, when the source last changed it and, where the source has an API, the address to query it live.</td>
+                </tr>
+                <tr>
+                  <th scope="row">
                     <a className="link" href="/sitemap.xml">
                       <code>/sitemap.xml</code>
                     </a>
