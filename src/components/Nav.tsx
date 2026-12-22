@@ -174,7 +174,7 @@ const GROUPS: Array<{ title: string; keys: string[] }> = [
   { title: "Land and people", keys: ["regions", "peoples", "kingdoms", "places", "markets", "transport", "nature"] },
   { title: "Life and belief", keys: ["lives", "faith", "customs", "festivals", "names", "food", "games", "sport"] },
   { title: "Sound and making", keys: ["rhythms", "music", "dance", "film", "art", "fashion", "crafts", "objects"] },
-  { title: "Words and archives", keys: ["proverbs", "stories", "symbols", "reading", "recordings", "archives"] },
+  { title: "Words and archives", keys: ["proverbs", "stories", "symbols", "reading", "recordings", "archives", "data"] },
 ];
 
 export function Nav({ menu }: { menu: MenuItem[] }) {

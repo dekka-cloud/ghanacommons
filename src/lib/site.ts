@@ -98,6 +98,7 @@ const every: Collection[] = [
   { key: "kingdoms", title: "Kingdoms", count: topics.kingdoms.length, hue: 58, api: "kingdoms", blurb: "Asante, Dagbon, Gonja, Akwamu, Anlo and the other states, with their founders, stools and skins, rulers and palaces." },
   { key: "crafts", title: "Crafts", count: topics.crafts.length, hue: 74, api: "crafts", blurb: "Weaving, carving, beadmaking, pottery, smithing and coffin making, with the towns where each is done and the words for the work." },
   { key: "nature", title: "Nature", count: topics.nature.length, hue: 140, api: "nature", blurb: "Sacred groves and animals, healing plants, the parks, the Volta and the coast, and what people believe about them." },
+  { key: "data", title: "Data", count: topics.data.length, hue: 182, api: "data", blurb: "Censuses from 1891 to 2021, household and health surveys, election results, maps and open data portals, with where to download each." },
   { key: "recordings", title: "Recordings", count: recordings.length, hue: 198, api: "recordings", blurb: "Songs, drumming, speeches and newsreels from the Gold Coast and Ghana. Each is linked to the archive that holds it, and plays here where its licence allows." },
   { key: "archives", title: "Archives", count: directory.length, hue: 182, api: "directory", blurb: "Outside archives, museums and datasets worth knowing, each one checked and linked." },
   { key: "reading", title: "Reading", count: writings.length, hue: 51, api: "writings", blurb: "Books, journals and essays on Ghanaian history and culture. The ones out of copyright open here to read page by page, and the others link to a copy you can read or borrow." },
@@ -136,6 +137,7 @@ export const KIND_TO_COLLECTION: Record<EntryKind, CollectionKey> = {
   kingdoms: "kingdoms",
   crafts: "crafts",
   nature: "nature",
+  data: "data",
 };
 
 const PREFIX: Array<[string, CollectionKey, boolean]> = [
@@ -163,6 +165,7 @@ const PREFIX: Array<[string, CollectionKey, boolean]> = [
   ["kng-", "kingdoms", true],
   ["crf-", "crafts", true],
   ["nat-", "nature", true],
+  ["dat-", "data", true],
 ];
 
 /** The collection a record is shown in. */

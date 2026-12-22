@@ -1004,9 +1004,10 @@ const TOPIC_INTRO: Record<TopicKey, string> = {
   lives: "The people Ghana remembers, from the founders of states and the priests who advised them to the writers, scientists, artists and athletes of the last two centuries. Choose a period to read their lives.",
   kingdoms: "Long before the colony, the land that is now Ghana was ruled by kingdoms and chiefdoms, many of which still have a king on the stool or skin. Here are the states, the offices of chieftaincy and the events that shaped them.",
   crafts: "Kente comes from Bonwire and Agotime, beads from Krobo, carvings from Ahwiaa, pots from Sirigu and coffins from Teshie. Each craft here has its towns, its makers and how the work is done.",
+  data: "The Gold Coast first counted its people in 1891, and Ghana has surveyed its households since the fertility survey of 1979. Most of what was collected can be downloaded today. Here are the censuses, surveys, datasets, maps and portals, with who made each, what it covers and how to get it.",
   nature: "Many forests, rivers and animals in Ghana are protected by the people who live beside them, because a god lives there or an ancestor was saved by them. Here are the groves, animals, plants and parks, and what people believe about them.",
 };
-const TOPIC_PLURAL: Record<string, string> = { Genre: "Genres", Musician: "Musicians", Band: "Bands", Record: "Records", Venue: "Venues", Film: "Films", Filmmaker: "Filmmakers", Studio: "Studios", Station: "Stations", Programme: "Programmes", Theatre: "Theatres", Kingdom: "Kingdoms", Office: "Offices", Event: "Events", Craft: "Crafts", Town: "Towns", Maker: "Makers", Animal: "Animals", Plant: "Plants", Park: "Parks", Water: "Rivers, lakes and coast", Grove: "Groves" };
+const TOPIC_PLURAL: Record<string, string> = { Genre: "Genres", Musician: "Musicians", Band: "Bands", Record: "Records", Venue: "Venues", Film: "Films", Filmmaker: "Filmmakers", Studio: "Studios", Station: "Stations", Programme: "Programmes", Theatre: "Theatres", Kingdom: "Kingdoms", Office: "Offices", Event: "Events", Craft: "Crafts", Town: "Towns", Maker: "Makers", Animal: "Animals", Plant: "Plants", Park: "Parks", Water: "Rivers, lakes and coast", Grove: "Groves", Census: "Censuses", Survey: "Surveys", Dataset: "Datasets", "Map data": "Map data", Portal: "Portals" };
 /** Records whose photographs open a collection, when the first ones in order would show a building or a lawn instead of the subject. */
 const TOPIC_LEAD: Partial<Record<TopicKey, string[]>> = { lives: ["lif-kwame-nkrumah", "lif-osei-tutu-ii", "lif-kofi-annan"] };
 const yearOf = (era?: string) => Number(era?.match(/\b(1[0-9]{3}|20[0-9]{2})\b/)?.[1] ?? NaN);
@@ -1076,7 +1077,7 @@ function TopicIndex({ k }: { k: TopicKey }) {
     </>
   );
 }
-const TOPIC_TITLES_LOWER: Record<TopicKey, string> = { music: "records", film: "records", dance: "dances", games: "games", lives: "lives", kingdoms: "records", crafts: "records", nature: "records" };
+const TOPIC_TITLES_LOWER: Record<TopicKey, string> = { music: "records", film: "records", dance: "dances", games: "games", lives: "lives", kingdoms: "records", crafts: "records", nature: "records", data: "sets" };
 
 const CLOTH = /cloth|kente|adinkra|bead|smock|robe|tunic|textile|wrapper/i;
 
@@ -1130,6 +1131,7 @@ const BODIES: Record<CollectionKey, () => React.ReactNode> = {
   kingdoms: () => <TopicIndex k="kingdoms" />,
   crafts: () => <TopicIndex k="crafts" />,
   nature: () => <TopicIndex k="nature" />,
+  data: () => <TopicIndex k="data" />,
 };
 
 export function CollectionBody({ k }: { k: CollectionKey }) {

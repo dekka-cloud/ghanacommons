@@ -358,7 +358,7 @@ function Body({ e }: { e: UnifiedEntry }) {
   if (isTopic(e.kind)) {
     const x = e.raw as Topic;
     const STEPS: Record<string, string> = { games: "How it is played", dance: "How it is danced", crafts: "How it is made" };
-    const PEOPLE: Record<string, string> = { kingdoms: "Rulers and holders", music: "Who made it", film: "Who made it" };
+    const PEOPLE: Record<string, string> = { kingdoms: "Rulers and holders", music: "Who made it", film: "Who made it", data: "Who collects it" };
     return (
       <>
         {x.body.length ? (
@@ -394,6 +394,37 @@ function Body({ e }: { e: UnifiedEntry }) {
           </section>
         ) : null}
         <Words words={x.words} />
+        {x.access ? (
+          <section className="part">
+            <h2 className="t-h3">Get the data</h2>
+            <dl className="words people-list">
+              <div>
+                <dt>Where</dt>
+                <dd>
+                  <a className="link ext" href={x.access.url} rel="noreferrer">
+                    {new URL(x.access.url).hostname.replace(/^www\./, "")}
+                  </a>
+                </dd>
+              </div>
+              {x.access.registration ? (
+                <div>
+                  <dt>Access</dt>
+                  <dd className="t-mute">{{ none: "Open to anyone", "free account": "Needs a free account", application: "Needs an application, which is free" }[x.access.registration]}</dd>
+                </div>
+              ) : null}
+              <div>
+                <dt>Licence</dt>
+                <dd className="t-mute">{x.access.licence}</dd>
+              </div>
+              {x.access.formats.length ? (
+                <div>
+                  <dt>Formats</dt>
+                  <dd className="t-mute">{x.access.formats.join(", ")}</dd>
+                </div>
+              ) : null}
+            </dl>
+          </section>
+        ) : null}
       </>
     );
   }

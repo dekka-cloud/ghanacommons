@@ -357,9 +357,10 @@ export const TOPIC_KINDS = {
   kingdoms: ["Kingdom", "Office", "Event"],
   crafts: ["Craft", "Town", "Maker"],
   nature: ["Animal", "Plant", "Park", "Water", "Grove"],
+  data: ["Census", "Survey", "Dataset", "Map data", "Portal"],
 } as const;
 export type TopicKey = keyof typeof TOPIC_KINDS;
-export const TOPIC_PREFIX: Record<TopicKey, string> = { music: "mus-", film: "flm-", dance: "dnc-", games: "gam-", lives: "lif-", kingdoms: "kng-", crafts: "crf-", nature: "nat-" };
+export const TOPIC_PREFIX: Record<TopicKey, string> = { music: "mus-", film: "flm-", dance: "dnc-", games: "gam-", lives: "lif-", kingdoms: "kng-", crafts: "crf-", nature: "nat-", data: "dat-" };
 
 /** A genre, film, dance, game, life, kingdom, craft or living thing: one shape for the subject collections. */
 export const TopicSchema = z.object({
@@ -380,6 +381,8 @@ export const TopicSchema = z.object({
   people: z.array(z.object({ name: z.string(), role: z.string() })).default([]),
   relatedIds: z.array(z.string()).default([]),
   sources: z.array(SourceSchema).min(1),
+  /** Where a dataset is opened or downloaded, under what terms. Only the Data collection uses it. */
+  access: z.object({ url: z.string().url(), licence: z.string(), formats: z.array(z.string()).default([]), registration: z.enum(["none", "free account", "application"]).optional() }).optional(),
 });
 
 export type Source = z.infer<typeof SourceSchema>;
