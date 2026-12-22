@@ -1,24 +1,22 @@
 /**
  * Draws the share cards that appear when a page is posted to X, LinkedIn or
  * a chat: one for the site and one for each collection, 1200 by 630, written
- * to public/og/<key>.png. Each card is the wordmark, a title and one thing
- * from the collection: a map, a name, a waveform, a photograph.
+ * to public/og/<key>.png. Each card is the wordmark, the collection's title,
+ * one line about it and a drawing of something in it. Cards hold no photographs.
  *
  *   npm run build:og
  */
 import fs from "node:fs";
 import path from "node:path";
 import { ImageResponse } from "next/og";
-import sharp from "sharp";
-import { directory, festivals, food, peoples, proverbs, recordings, rhythms, stories, writings, naming } from "../src/lib/data";
+import { festivals, rhythms } from "../src/lib/data";
 import { still, surface, swell, type Voice } from "../src/lib/wave";
 import { GEO } from "../src/lib/geo";
 import { petals } from "../src/lib/wheel";
 import { collections, symbols } from "../src/lib/site";
-import { TOPIC_PREFIX } from "../src/lib/schema";
-import { photo as mediaUrl } from "../src/lib/photo";
-import { glossOf, tourPins } from "../src/lib/view";
+import { tourPins } from "../src/lib/view";
 import { PLACE_KINDS } from "../src/components/instruments";
+import { drawing } from "./og-art";
 
 const OUT = path.join(process.cwd(), "public", "og");
 const FONTS = path.join(process.cwd(), "scripts", "fonts");
@@ -27,8 +25,6 @@ const H = 630;
 const PAD = 76;
 const INK = "#0b0b0c";
 const MUTE = "#6b6b68";
-const DIM = "#9a9a96";
-const LINE = "#dcdcda";
 const PAPER = "#ffffff";
 
 type Node = { type: string; props: Record<string, unknown> };
@@ -58,7 +54,6 @@ function hueHex(hue: number, L = 0.56, C = 0.17): string {
 
 const f = (n: number) => Math.round(n * 10) / 10;
 const svg = (w: number, hgt: number, viewBox: string, ...kids: Child[]) => h("svg", { width: w, height: hgt, viewBox, xmlns: "http://www.w3.org/2000/svg" }, ...kids);
-const bar = (x: number, y: number, w: number, hgt: number, fill: string) => h("rect", { x: f(x), y: f(y), width: f(w), height: f(hgt), fill });
 
 /* ------------------------------------------------------------------ marks */
 
@@ -123,141 +118,6 @@ function yearBars(accent: string): Node {
   );
 }
 
-/** A photograph from the collection, set square or as a cut-out on the paper. */
-function photo(src: string, w: number, hgt: number, fit: "cover" | "contain"): Node {
-  return h("img", { src, width: w, height: hgt, style: { objectFit: fit, borderRadius: fit === "cover" ? 2 : 0 } });
-}
-
-/** The stops of a life as dots on one line, with the customs collection's own words under the first and last. */
-const life = (accent: string): Node =>
-  h(
-    "div",
-    { style: { display: "flex", flexDirection: "column", width: 470, gap: 18 } },
-    h(
-      "div",
-      { style: { display: "flex", alignItems: "center", justifyContent: "space-between", width: 470, height: 24, borderTop: `2px solid ${accent}`, marginTop: 12 } },
-      ...["Birth", "Naming", "Coming of age", "Marriage", "Death"].map((_, i) => h("div", { key: i, style: { display: "flex", width: 22, height: 22, borderRadius: 11, marginTop: -24, background: i === 0 ? accent : PAPER, border: `2px solid ${accent}` } }))
-    ),
-    h(
-      "div",
-      { style: { display: "flex", justifyContent: "space-between", width: 470, fontSize: 24, color: INK } },
-      h("div", { style: { display: "flex" } }, "Birth"),
-      h("div", { style: { display: "flex" } }, "Marriage"),
-      h("div", { style: { display: "flex" } }, "Death")
-    )
-  );
-
-/** The first few archives as a list, the top one picked out. */
-const holdings = (accent: string): Node =>
-  listed(
-    directory
-      .map((d) => d.name.replace(/\s*\(.*\)$/, ""))
-      .filter((name) => name.length <= 30)
-      .slice(0, 4),
-    accent
-  );
-
-/** Four tales by their titles, which are half the pleasure of them. */
-const tales = (accent: string): Node =>
-  listed(
-    ["sto-gold-coast-anansi-and-nothing", "sto-gold-coast-thunder-and-anansi", "sto-asante-how-the-leopards-body-became-spotted", "sto-gold-coast-tit-for-tat"]
-      .flatMap((id) => stories.filter((t) => t.id === id))
-      .concat(stories.filter((t) => t.title.length <= 28))
-      .filter((t, i, all) => all.findIndex((x) => x.id === t.id) === i && t.title.length <= 38)
-      .map((t) => t.title)
-      .slice(0, 4),
-    accent
-  );
-
-/** Four recordings, oldest first, each with its year. */
-const reels = (accent: string): Node =>
-  listed(
-    recordings
-      .filter((r) => /\d{4}/.test(r.date ?? "") && r.title.length <= 24)
-      .sort((a, b) => (a.date ?? "").localeCompare(b.date ?? ""))
-      .filter((r, i, all) => i % Math.max(1, Math.floor(all.length / 4)) === 0)
-      .slice(0, 4)
-      .map((r) => `${/\d{4}/.exec(r.date ?? "")![0]}  ${r.title}`),
-    accent
-  );
-
-/** Five dishes by name, since a dish is better named than drawn. */
-const menu = (accent: string): Node =>
-  listed(
-    ["food-waakye", "food-banku", "food-tuo-zaafi", "food-red-red", "food-light-soup"].flatMap((id) => food.filter((f) => f.id === id).map((f) => f.name.replace(/\s*\(.*\)$/, ""))).slice(0, 4),
-    accent
-  );
-
-function listed(names: string[], accent: string): Node {
-  return h(
-    "div",
-    { style: { display: "flex", flexDirection: "column", width: 470 } },
-    names.map((name, i) =>
-      h("div", { style: { display: "flex", fontSize: 30, letterSpacing: -0.9, lineHeight: 1.2, padding: "17px 0", borderTop: `2px solid ${i === 0 ? accent : LINE}`, color: i === 0 ? INK : DIM } }, name)
-    )
-  );
-}
-
-function cover(accent: string): Node {
-  const book = writings.find((x) => /Fanti Customary Laws/.test(x.title)) ?? writings[0];
-  return h(
-    "div",
-    { style: { display: "flex", flexDirection: "column", justifyContent: "space-between", width: 290, height: 410, padding: 30, background: accent, color: PAPER } },
-    h("div", { style: { fontSize: 19, letterSpacing: 1.5 } }, String(book.year)),
-    h("div", { style: { display: "flex", flexDirection: "column" } }, h("div", { style: { fontSize: 38, lineHeight: 1.08, letterSpacing: -1.2 } }, book.title), h("div", { style: { fontSize: 19, marginTop: 20 } }, book.author))
-  );
-}
-
-function week(accent: string, soft: string): Node {
-  const akan = (day: string) => naming.find((n) => n.category === "day" && n.tradition === "Akan" && n.trigger.startsWith(day));
-  const sat = akan("Saturday");
-  const first = (s?: string) => (s ?? "").split(/[,/(]/)[0].trim();
-  const letters = ["S", "M", "T", "W", "T", "F", "S"];
-  return h(
-    "div",
-    { style: { display: "flex", flexDirection: "column", alignItems: "flex-end" } },
-    h(
-      "div",
-      { style: { display: "flex" } },
-      letters.map((letter, i) =>
-        h("div", { style: { display: "flex", width: 62, height: 62, alignItems: "center", justifyContent: "center", fontSize: 26, borderRadius: 31, color: i === 6 ? accent : DIM, background: i === 6 ? soft : "transparent", fontWeight: i === 6 ? 600 : 400 } }, letter)
-      )
-    ),
-    h("div", { style: { fontSize: 76, letterSpacing: -3, lineHeight: 1, marginTop: 34 } }, first(sat?.male) || "Kwame"),
-    h("div", { style: { fontSize: 76, letterSpacing: -3, lineHeight: 1.1, color: accent } }, first(sat?.female) || "Ama")
-  );
-}
-
-/** A list of names with one chosen, the way the site lets you pick from an index. */
-function index(accent: string): Node {
-  const want = ["Asante", "Ewe", "Ga", "Dagomba", "Fante", "Gonja", "Kasena", "Nzema", "Krobo", "Dagaaba"];
-  const have = new Set(peoples.map((p) => p.name));
-  const names = want.filter((n) => have.has(n));
-  const list = names.length >= 6 ? names : peoples.slice(0, 8).map((p) => p.name.replace(/\s*\(.*$/, ""));
-  return h(
-    "div",
-    { style: { display: "flex", flexWrap: "wrap", justifyContent: "flex-end", width: 440 } },
-    list.map((name, i) =>
-      h("div", { style: { display: "flex", fontSize: 44, letterSpacing: -1.5, lineHeight: 1.5, marginLeft: 30, color: i === 1 ? INK : DIM, borderBottom: `3px solid ${i === 1 ? accent : "transparent"}` } }, name)
-    )
-  );
-}
-
-function gloss(): Node {
-  const short = proverbs
-    .map((p) => glossOf(p))
-    .filter((g) => g.words.length >= 3 && g.words.length <= 4 && g.words.join(" ").length <= 22)
-    .map((g) => ({ ...g, words: g.words.map((w, i) => (i === g.words.length - 1 ? w.replace(/[.,;!]+$/, "") : w)) }))
-    .sort((a, b) => a.words.length - b.words.length)[0] ?? { words: ["Obi", "nkyerɛ", "abɔfra", "Nyame"], gloss: ["nobody", "shows", "a child", "God"] };
-  return h(
-    "div",
-    { style: { display: "flex", alignItems: "flex-start", marginBottom: 8 } },
-    short.words.map((word, i) =>
-      h("div", { style: { display: "flex", flexDirection: "column", marginLeft: i ? 20 : 0 } }, h("div", { style: { fontSize: 46, letterSpacing: -1.6, lineHeight: 1.1 } }, word), h("div", { style: { fontSize: 19, color: MUTE, marginTop: 8 } }, short.gloss[i]))
-    )
-  );
-}
-
 function glyph(): Node | null {
   const gye = symbols.find((s) => /gye-nyame/.test(s.id) && s.svgMarkup) ?? symbols.find((s) => s.svgMarkup && /currentColor/.test(s.svgMarkup));
   if (!gye?.svgMarkup) return null;
@@ -268,7 +128,42 @@ function glyph(): Node | null {
 
 /* ------------------------------------------------------------------ cards */
 
-function card(title: string, mark: Node | null, size: number): Node {
+/** One line under each title, short enough to read in a feed. */
+const LINES: Record<string, string> = {
+  regions: "Sixteen regions, with their capitals, peoples, festivals and food.",
+  peoples: "The peoples of Ghana, their languages, greetings and homelands.",
+  names: "Day names, birth-order names and the names given for what happened.",
+  rhythms: "Bell patterns and drum parts you can play in the browser.",
+  festivals: "Festivals around the year, with their towns, rites and months.",
+  proverbs: "Proverbs in nineteen languages, word by word and as people mean them.",
+  stories: "Ananse tales, origin stories and legends, many of them in full.",
+  objects: "Goldweights, cloth, stools and regalia from the museums that hold them.",
+  symbols: "Adinkra and the symbols of the Ewe, Ga and Dagomba, with their meanings.",
+  food: "Dishes and ingredients, with the regions and festivals they belong to.",
+  customs: "Outdoorings, puberty rites, marriages and funerals, people by people.",
+  faith: "Mosques, churches and shrines, and the rites and holy days people keep.",
+  places: "Forts, palaces, mosques and shrines, from Larabanga to the coast.",
+  markets: "Markets and the days they meet, from Makola to the rounds of Dagbon.",
+  transport: "Trotros, lorry stations and the slogans painted on them.",
+  art: "Carvers, painters, coffin makers and the artists working today.",
+  fashion: "Kente, smocks, beads, wax prints and hair.",
+  sport: "The matches, fights and athletes Ghana remembers.",
+  music: "Palm-wine and highlife through to hiplife and Kumasi drill.",
+  film: "The Gold Coast Film Unit, Kumawood, the Concert Party and radio.",
+  dance: "Adowa, kete, agbadza, bamaya and kpanlogo, and who dances them.",
+  games: "Oware, ampe, chaskele and the games of compounds and schoolyards.",
+  lives: "The people Ghana remembers, from Okomfo Anokye to Efua Sutherland.",
+  kingdoms: "Asante, Dagbon, Gonja, Anlo and the other states, with their rulers.",
+  crafts: "Weaving, carving, beadmaking, pottery and smithing, town by town.",
+  nature: "Sacred groves and animals, healing plants, the Volta and the coast.",
+  schools: "Mfantsipim, Achimota and the other schools, colleges and universities.",
+  data: "Censuses, surveys and open data about Ghana, and where to get each.",
+  recordings: "Songs, drumming, speeches and newsreels from the Gold Coast and Ghana.",
+  archives: "Archives, museums and datasets worth knowing, each one checked.",
+  reading: "Books and essays on Ghanaian history, many free to read here.",
+};
+
+function card(title: string, line: string, mark: Node | null): Node {
   return h(
     "div",
     { style: { display: "flex", flexDirection: "column", justifyContent: "space-between", width: W, height: H, padding: PAD, background: PAPER, color: INK, fontFamily: "Onest" } },
@@ -276,7 +171,12 @@ function card(title: string, mark: Node | null, size: number): Node {
     h(
       "div",
       { style: { display: "flex", alignItems: "flex-end", justifyContent: "space-between" } },
-      h("div", { style: { display: "flex", fontSize: size, letterSpacing: size * -0.045, lineHeight: 1, maxWidth: mark ? 620 : 1000, marginBottom: size * -0.1 } }, title),
+      h(
+        "div",
+        { style: { display: "flex", flexDirection: "column", maxWidth: 600 } },
+        h("div", { style: { display: "flex", fontSize: 112, letterSpacing: -5, lineHeight: 1 } }, title),
+        h("div", { style: { display: "flex", fontSize: 30, letterSpacing: -0.4, lineHeight: 1.3, color: MUTE, marginTop: 28 } }, line)
+      ),
       mark
     )
   );
@@ -284,59 +184,15 @@ function card(title: string, mark: Node | null, size: number): Node {
 
 const rhythm = (id: string) => rhythms.find((r) => r.id === id) ?? rhythms[0];
 const agbadza = rhythm("rhy-agbadza");
-const soft = (hue: number) => hueHex(hue, 0.94, 0.04);
 
-type Pictures = { object: string; market: string; match: string; routes: string; head: string; cloth: string; mosque: string };
-
-const MARKS: Record<string, (accent: string, hue: number, pictures: Pictures) => Node | null> = {
+/** The collections whose card shows one of the site's own drawings: the map, the rhythm, the year, a symbol. */
+const MARKS: Record<string, (accent: string) => Node | null> = {
   regions: (a) => map(a, { on: "reg-ashanti" }),
-  peoples: (a) => index(a),
-  names: (a, hue) => week(a, soft(hue)),
-  rhythms: (a) => wave(agbadza.tracks, a, 470, 250),
-  festivals: (a) => yearBars(a),
-  proverbs: () => gloss(),
-  objects: (_a, _hue, pictures) => photo(pictures.object, 360, 400, "contain"),
-  symbols: () => glyph(),
-  food: (a) => menu(a),
   places: (a) => map(a, { pins: true }),
-  archives: (a) => holdings(a),
-  reading: (a) => cover(a),
-  stories: (a) => tales(a),
-  recordings: (a) => reels(a),
-  customs: (a) => life(a),
-  markets: (_a, _hue, pictures) => photo(pictures.market, 470, 330, "cover"),
-  sport: (_a, _hue, pictures) => photo(pictures.match, 470, 330, "cover"),
-  transport: (_a, _hue, pictures) => photo(pictures.routes, 470, 336, "contain"),
-  art: (_a, _hue, pictures) => photo(pictures.head, 360, 400, "contain"),
-  fashion: (_a, _hue, pictures) => photo(pictures.cloth, 300, 440, "contain"),
-  faith: (_a, _hue, pictures) => photo(pictures.mosque, 470, 330, "cover"),
+  rhythms: (a) => wave(agbadza.tracks, a, 440, 240),
+  festivals: (a) => yearBars(a),
+  symbols: () => glyph(),
 };
-
-/** Raised when a photograph can't be fetched, as in a build network that can't reach the media server. */
-class Offline extends Error {}
-
-/** Reads a picture as a PNG the renderer can draw: from public/img when it is there, otherwise from the library's bucket. */
-async function picture(file: string, w: number, hgt: number, fit: "cover" | "contain"): Promise<string> {
-  const local = path.join(process.cwd(), "public", "img", file);
-  let input: string | Buffer = local;
-  if (!fs.existsSync(local)) {
-    const res = await fetch(mediaUrl(`/img/${file}`), { signal: AbortSignal.timeout(20000) }).catch(() => null);
-    if (!res?.ok) throw new Offline(`${file}: ${res ? res.status : "no answer"} from the media server`);
-    input = Buffer.from(await res.arrayBuffer());
-  }
-  const png = await sharp(input)
-    .resize(w * 2, hgt * 2, { fit, background: { r: 255, g: 255, b: 255, alpha: 0 } })
-    .png()
-    .toBuffer();
-  return `data:image/png;base64,${png.toString("base64")}`;
-}
-
-/** Accra's trotro routes from data/accra-routes.json, as an SVG the renderer can draw. */
-function routeMap(accent: string): string {
-  const r = JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "accra-routes.json"), "utf8")) as { w: number; h: number; routes: string[] };
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${r.w} ${r.h}">${r.routes.map((d) => `<path d="${d}" fill="none" stroke="${accent}" stroke-width="2.2" stroke-opacity="0.5" stroke-linecap="round" stroke-linejoin="round"/>`).join("")}</svg>`;
-  return `data:image/svg+xml;base64,${Buffer.from(svg).toString("base64")}`;
-}
 
 async function main() {
   fs.mkdirSync(OUT, { recursive: true });
@@ -363,37 +219,18 @@ async function main() {
     )
   );
 
-  const pictures: Pictures = {
-    object: await picture("objects/1935.306.webp", 360, 400, "contain"),
-    market: await picture("places/plc-makola-market.webp", 470, 330, "cover"),
-    match: await picture("places/spt-2010-uruguay-quarter-final-1.webp", 470, 330, "cover"),
-    routes: routeMap(hueHex(165)),
-    head: await picture("objects/1990.22.webp", 360, 400, "contain"),
-    cloth: await picture("objects/mia-99-91.webp", 300, 440, "contain"),
-    mosque: await picture("places/plc-larabanga.webp", 470, 330, "cover"),
-  };
-  // The subject collections show the first landscape photograph of one of their records, when they have one.
-  const gallery = JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "place-photos.json"), "utf8")) as Array<{ placeId: string; src: string; width: number; height: number }>;
-  for (const [key, prefix] of Object.entries(TOPIC_PREFIX)) {
-    const pic = gallery.find((g) => g.placeId.startsWith(prefix) && g.width > g.height);
-    if (pic && !MARKS[key]) {
-      const src = await picture(pic.src.replace(/^\/img\//, ""), 470, 330, "cover");
-      MARKS[key] = () => photo(src, 470, 330, "cover");
-    }
-  }
   for (const c of collections) {
     const accent = c.key === "symbols" ? INK : hueHex(c.hue);
-    await write(c.key, card(c.title, MARKS[c.key]?.(accent, c.hue, pictures) ?? null, 132));
+    const art = drawing(c.key, accent, 400);
+    const mark = MARKS[c.key]?.(accent) ?? (art ? h("img", { src: art, width: 400, height: 400 }) : null);
+    const line = LINES[c.key];
+    if (!line) throw new Error(`No share card line for ${c.key}`);
+    await write(c.key, card(c.title, line, mark));
   }
   console.log(`Share cards written: home and ${collections.length} collections, in public/og/`);
 }
 
 main().catch((error) => {
-  // The cards are committed with the photographs they show, so a build that can't fetch them keeps the committed ones.
-  if (error instanceof Offline) {
-    console.warn(`Share cards kept as committed: ${error.message}`);
-    process.exit(0);
-  }
   console.error(error);
   process.exit(1);
 });
