@@ -374,4 +374,93 @@ export const SCENES: Record<string, () => Scene> = {
       ink(`<rect x="70" y="108" width="18" height="24" rx="2" fill="${P}"/>`),
       ground(),
     ),
+
+  /* Two neighbours greet across the morning, each in their own language. */
+  languages: () =>
+    join(
+      person(70, 212, 150, { r: [70, 100], wrap: true, tint: true }),
+      person(170, 212, 146, { l: [70, 100] }),
+      ink(`${text(26, 46, "Maakye", 17, -6)}${text(146, 40, "Desiba", 17, 5)}`),
+      ground(),
+    ),
+
+  /* Midnight on 6 March 1957: a speaker on the platform, his arm raised, and the crowd below him. */
+  history: () =>
+    join(
+      tint(`<path d="M40 44 H200 V70 H40 Z"/>`),
+      ink(`<path d="M40 44 H200 V70 H40 Z" fill="none"/>${text(56, 63, "Freedom and justice", 14)}<path d="M50 70 V150 M190 70 V150 M70 150 H170 V170 H70 Z"/>`),
+      person(120, 150, 70, { r: [160, 175], l: [20, 30] }),
+      ink(`${[22, 56, 90, 124, 158, 192, 222].map((x, i) => `<circle cx="${x}" cy="${i % 2 ? 186 : 192}" r="11" fill="${P}"/><path d="M${x - 16} 214 Q${x} ${i % 2 ? 196 : 202} ${x + 16} 214" fill="${P}"/>`).join("")}`),
+    ),
+
+  /* Two friends meet on the street and the first word is chale. */
+  words: () =>
+    join(
+      tint(`<path d="M20 30 H118 V76 H60 L44 92 L48 76 H20 Z"/>`),
+      ink(`<path d="M20 30 H118 V76 H60 L44 92 L48 76 H20 Z" fill="none"/>${text(30, 62, "Chale!", 26, -3)}${text(160, 70, "Ei!", 24, 6)}`),
+      person(70, 212, 120, { r: [100, 140] }),
+      person(168, 212, 128, { l: [120, 160], wrap: true }),
+      ground(),
+    ),
+
+  /* A cloth seller holds up a wax print by the name the market gave it. */
+  cloth: () =>
+    join(
+      tint(`<path d="M110 52 H210 V168 H110 Z"/>`),
+      ink(`<path d="M110 52 H210 V168 H110 Z" fill="none"/>${[[134, 80], [174, 80], [154, 112], [134, 144], [174, 144]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="11" fill="${P}"/><circle cx="${x}" cy="${y}" r="4" fill="currentColor"/>`).join("")}<path d="M150 168 v14 h40 v-14" fill="${P}"/>${text(152, 180, "Nsubra", 11)}`),
+      person(66, 212, 150, { r: [120, 120], l: [40, 20], wrap: true }),
+      ink(`<path d="M14 190 h34 v22 h-34 z M18 184 h26 M22 178 h18" fill="${P}"/>`),
+      ground(),
+    ),
+
+  /* A traveller reaches the sign at the edge of town, the kum tree beside it. */
+  "place-names": () =>
+    join(
+      tint(`<circle cx="186" cy="80" r="40"/>`),
+      ink(`<path d="M186 212 V112"/>${[[-22, 4, 22], [0, -14, 26], [24, 2, 22], [-8, 20, 18], [14, 20, 18]].map(([dx, dy, r]) => `<circle cx="${186 + dx}" cy="${80 + dy}" r="${r}" fill="${P}"/>`).join("")}${[[-22, 4, 22], [0, -14, 26], [24, 2, 22], [-8, 20, 18], [14, 20, 18]].map(([dx, dy, r]) => `<circle cx="${186 + dx}" cy="${80 + dy}" r="${r - 3}" fill="${P}" stroke="none"/>`).join("")}`),
+      ink(`<path d="M106 212 V120 M142 212 V120"/><rect x="92" y="88" width="66" height="36" fill="${P}"/>${text(98, 106, "Akwaaba", 11)}${text(98, 120, "Kumasi", 13)}`),
+      person(50, 212, 132, { r: [40, 70] }),
+      ink(`<path d="M74 150 q10 0 12 12 v20 h-14 z" fill="${P}"/>`),
+      ground(),
+    ),
+
+  /* Masons replaster a mud mosque, standing on the timbers that stick out of its walls. */
+  architecture: () =>
+    join(
+      tint(`<path d="M60 212 L66 100 H176 L182 212 Z M44 212 L58 56 Q66 40 74 56 L88 212 Z"/>`),
+      ink(`<path d="M60 212 L66 100 H176 L182 212"/>${[78, 98, 118, 138, 158].map((x) => `<path d="M${x} 100 L${x + 6} 86 L${x + 12} 100" fill="${P}"/>`).join("")}<path d="M44 212 L58 56 Q66 40 74 56 L88 212 Z" fill="none"/><path d="M66 46 V34"/>${[[52, 96], [84, 96], [50, 140], [86, 140], [48, 184], [88, 184], [70, 120], [70, 164], [120, 130], [150, 130], [120, 170], [150, 170]].map(([x, y]) => `<path d="M${x - 7} ${y} h14" stroke-width="4"/>`).join("")}<path d="M120 212 V180 Q132 166 144 180 V212"/>`),
+      person(212, 212, 104, { l: [130, 140] }),
+      ground(),
+    ),
+
+  /* The susu collector marks a trader's card at her stall. */
+  money: () =>
+    join(
+      tint(`<rect x="96" y="96" width="44" height="58" rx="3"/>`),
+      seated(52, 176, 124, 1, { r: [60, 100], wrap: true }),
+      ink(`<path d="M84 176 H150 M92 176 V212 M144 176 V212"/><path d="M96 154 q8 -10 16 0 q8 -10 16 0" fill="${P}"/>`),
+      ink(`<rect x="96" y="96" width="44" height="58" rx="3" fill="none"/>${text(102, 114, "Susu", 13, -4)}<path d="M104 124 h28 M104 132 h28 M104 140 h20"/>${[0, 1, 2, 3].map((i) => `<path d="M${105 + i * 7} 145 l3 4 l4 -7"/>`).join("")}`),
+      person(188, 212, 140, { l: [60, 110] }),
+      ground(),
+    ),
+
+  /* Someone home after a long time away, and the embrace at the gate. */
+  diaspora: () =>
+    join(
+      tint(`<circle cx="120" cy="96" r="44"/>`),
+      person(104, 212, 148, { r: [85, 20], wrap: true }),
+      person(140, 212, 152, { l: [85, 20] }),
+      ink(`<rect x="176" y="168" width="40" height="44" rx="4" fill="${P}"/><path d="M188 168 v-8 h16 v8 M176 186 h40"/><path d="M24 212 V120 H40 V212 M24 140 H40"/>`),
+      ground(),
+    ),
+
+  /* A vendor holds up the day's paper at the traffic light. */
+  press: () =>
+    join(
+      tint(`<path d="M120 60 L196 52 L202 128 L126 136 Z"/>`),
+      ink(`<path d="M120 60 L196 52 L202 128 L126 136 Z" fill="${P}"/>${text(126, 78, "Gold Coast", 13, -6)}${text(127, 94, "Leader", 15, -6)}<path d="M130 108 L192 101 M131 116 L193 109 M132 124 L170 120"/>`),
+      person(80, 212, 150, { r: [100, 150], l: [20, 40] }),
+      ink(`<path d="M30 160 h24 v52 h-24 z" fill="${P}"/><path d="M34 168 h16 M34 176 h16 M34 184 h16"/>`),
+      ground(),
+    ),
 };

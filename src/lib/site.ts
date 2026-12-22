@@ -100,6 +100,15 @@ const every: Collection[] = [
   { key: "nature", title: "Nature", count: topics.nature.length, hue: 140, api: "nature", blurb: "Sacred groves and animals, healing plants, the parks, the Volta and the coast, and what people believe about them." },
   { key: "schools", title: "Schools", count: topics.schools.length, hue: 28, api: "schools", blurb: "Mfantsipim, Achimota, Wesley Girls' and 130 other senior high schools, with the universities and colleges, their founders, mottoes and alumni." },
   { key: "data", title: "Data", count: topics.data.length, hue: 182, api: "data", blurb: "Censuses from 1891 to 2021, household and health surveys, election results, maps and open data portals, with where to download each." },
+  { key: "languages", title: "Languages", count: topics.languages.length, hue: 262, api: "languages", blurb: "The languages of Ghana, from Twi, Ewe, Dagbani and Ga to Buli, Nkonya and the sign languages, with where each is spoken and how people greet in it." },
+  { key: "history", title: "History", count: topics.history.length, hue: 24, api: "history", blurb: "Ghana's history in dated events, from the first forts on the coast and the Atlantic trade to independence, the coups and the Fourth Republic." },
+  { key: "words", title: "Words", count: topics.words.length, hue: 300, api: "words", blurb: "Chale, dumsor, abrokyire and the other words of Ghanaian English and Pidgin, with what they mean and the languages they came from." },
+  { key: "cloth", title: "Cloth", count: topics.cloth.length, hue: 12, api: "cloth", blurb: "Kente designs, wax prints, adinkra cloth and smocks by the names Ghanaians gave them, with what each name means." },
+  { key: "place-names", title: "Place names", count: topics["place-names"].length, hue: 190, api: "place-names", blurb: "What the names of Ghana's towns and neighbourhoods mean, from Nkran, the ants that gave Accra its name, to the kum tree of Kumasi." },
+  { key: "architecture", title: "Architecture", count: topics.architecture.length, hue: 36, api: "architecture", blurb: "Asante shrine houses, the mud mosques of the north, painted compounds, Jamestown's Brazilian houses and the modern buildings of Accra, with their architects." },
+  { key: "money", title: "Stamps and money", count: topics.money.length, hue: 92, api: "money", blurb: "Gold dust and cowries, the pound and every cedi, and the stamps Ghana has printed since 1957, with who and what is on them." },
+  { key: "diaspora", title: "Diaspora", count: topics.diaspora.length, hue: 226, api: "diaspora", blurb: "The Tabom of Jamestown, Du Bois and Angelou in Accra, Ghanaians in London and the Bronx, and the Year of Return." },
+  { key: "press", title: "Newspapers", count: topics.press.length, hue: 50, api: "press", blurb: "Ghana's newspapers and magazines from the Royal Gold Coast Gazette of 1822 to the Daily Graphic, with the publishers and journalists who made them." },
   { key: "recordings", title: "Recordings", count: recordings.length, hue: 198, api: "recordings", blurb: "Songs, drumming, speeches and newsreels from the Gold Coast and Ghana. Each is linked to the archive that holds it, and plays here where its licence allows." },
   { key: "archives", title: "Archives", count: directory.length, hue: 182, api: "directory", blurb: "Outside archives, museums and datasets worth knowing, each one checked and linked." },
   { key: "reading", title: "Reading", count: writings.length, hue: 51, api: "writings", blurb: "Books, journals and essays on Ghanaian history and culture. The ones out of copyright open here to read page by page, and the others link to a copy you can read or borrow." },
@@ -140,6 +149,15 @@ export const KIND_TO_COLLECTION: Record<EntryKind, CollectionKey> = {
   nature: "nature",
   data: "data",
   schools: "schools",
+  languages: "languages",
+  history: "history",
+  words: "words",
+  cloth: "cloth",
+  "place-names": "place-names",
+  architecture: "architecture",
+  money: "money",
+  diaspora: "diaspora",
+  press: "press",
 };
 
 const PREFIX: Array<[string, CollectionKey, boolean]> = [
@@ -169,6 +187,15 @@ const PREFIX: Array<[string, CollectionKey, boolean]> = [
   ["nat-", "nature", true],
   ["dat-", "data", true],
   ["sch-", "schools", true],
+  ["lng-", "languages", true],
+  ["his-", "history", true],
+  ["wrd-", "words", true],
+  ["clo-", "cloth", true],
+  ["pln-", "place-names", true],
+  ["arc-", "architecture", true],
+  ["mny-", "money", true],
+  ["dia-", "diaspora", true],
+  ["prs-", "press", true],
 ];
 
 /** The collection a record is shown in. */

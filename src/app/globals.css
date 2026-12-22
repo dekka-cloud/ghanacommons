@@ -70,6 +70,25 @@ html.dark {
 [data-c="art"] { --hue: 296; }
 [data-c="fashion"] { --hue: 8; }
 [data-c="faith"] { --hue: 232; }
+[data-c="music"] { --hue: 322; }
+[data-c="film"] { --hue: 205; }
+[data-c="dance"] { --hue: 356; }
+[data-c="games"] { --hue: 100; }
+[data-c="lives"] { --hue: 42; }
+[data-c="kingdoms"] { --hue: 58; }
+[data-c="crafts"] { --hue: 74; }
+[data-c="nature"] { --hue: 140; }
+[data-c="schools"] { --hue: 28; }
+[data-c="data"] { --hue: 182; }
+[data-c="languages"] { --hue: 262; }
+[data-c="history"] { --hue: 24; }
+[data-c="words"] { --hue: 300; }
+[data-c="cloth"] { --hue: 12; }
+[data-c="place-names"] { --hue: 190; }
+[data-c="architecture"] { --hue: 36; }
+[data-c="money"] { --hue: 92; }
+[data-c="diaspora"] { --hue: 226; }
+[data-c="press"] { --hue: 50; }
 /* The accent is worked out wherever a hue is set, so each collection carries its own. */
 :root, [data-c] { --accent: oklch(0.56 0.17 var(--hue)); --accent-soft: oklch(0.94 0.04 var(--hue)); }
 html.dark, html.dark [data-c] { --accent: oklch(0.76 0.14 var(--hue)); --accent-soft: oklch(0.3 0.05 var(--hue)); }

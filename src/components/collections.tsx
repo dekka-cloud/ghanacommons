@@ -1007,9 +1007,18 @@ const TOPIC_INTRO: Record<TopicKey, string> = {
   crafts: "Kente comes from Bonwire and Agotime, beads from Krobo, carvings from Ahwiaa, pots from Sirigu and coffins from Teshie. Each craft here has its towns, its makers and how the work is done.",
   schools: "Mission schools on the coast trained clerks and teachers from the 19th century, and Mfantsipim, Achimota and Wesley Girls' grew out of them. Here are the universities, technical universities, colleges and senior high schools, with who founded each, its motto and who studied there.",
   data: "The Gold Coast first counted its people in 1891, and Ghana has surveyed its households since the fertility survey of 1979. Most of what was collected can be downloaded today. Here are the censuses, surveys, datasets, maps and portals, with who made each, what it covers and how to get it.",
+  languages: "The languages of Ghana, from Twi, Ewe, Dagbani and Ga to Buli, Nkonya and the sign languages, with where each is spoken and how people greet in it.",
+  history: "Ghana's history in dated events, from the first forts on the coast and the Atlantic trade to independence, the coups and the Fourth Republic.",
+  words: "Chale, dumsor, abrokyire and the other words of Ghanaian English and Pidgin, with what they mean and the languages they came from.",
+  cloth: "Kente designs, wax prints, adinkra cloth and smocks by the names Ghanaians gave them, with what each name means.",
+  "place-names": "What the names of Ghana's towns and neighbourhoods mean, from Nkran, the ants that gave Accra its name, to the kum tree of Kumasi.",
+  architecture: "Asante shrine houses, the mud mosques of the north, painted compounds, Jamestown's Brazilian houses and the modern buildings of Accra, with their architects.",
+  money: "Gold dust and cowries, the pound and every cedi, and the stamps Ghana has printed since 1957, with who and what is on them.",
+  diaspora: "The Tabom of Jamestown, Du Bois and Angelou in Accra, Ghanaians in London and the Bronx, and the Year of Return.",
+  press: "Ghana's newspapers and magazines from the Royal Gold Coast Gazette of 1822 to the Daily Graphic, with the publishers and journalists who made them.",
   nature: "Many forests, rivers and animals in Ghana are protected by the people who live beside them, because a god lives there or an ancestor was saved by them. Here are the groves, animals, plants and parks, and what people believe about them.",
 };
-const TOPIC_PLURAL: Record<string, string> = { Genre: "Genres", Musician: "Musicians", Band: "Bands", Record: "Records", Venue: "Venues", Film: "Films", Filmmaker: "Filmmakers", Studio: "Studios", Station: "Stations", Programme: "Programmes", Theatre: "Theatres", Kingdom: "Kingdoms", Office: "Offices", Event: "Events", Craft: "Crafts", Town: "Towns", Maker: "Makers", Animal: "Animals", Plant: "Plants", Park: "Parks", Water: "Rivers, lakes and coast", Grove: "Groves", Census: "Censuses", Survey: "Surveys", Dataset: "Datasets", "Map data": "Map data", Portal: "Portals", University: "Universities", "Technical university": "Technical universities", "College of education": "Colleges of education", "Health college": "Health colleges", "Other college": "Other colleges", "Senior high school": "Senior high schools", "Special school": "Special schools" };
+const TOPIC_PLURAL: Record<string, string> = { Genre: "Genres", Musician: "Musicians", Band: "Bands", Record: "Records", Venue: "Venues", Film: "Films", Filmmaker: "Filmmakers", Studio: "Studios", Station: "Stations", Programme: "Programmes", Theatre: "Theatres", Kingdom: "Kingdoms", Office: "Offices", Event: "Events", Craft: "Crafts", Town: "Towns", Maker: "Makers", Animal: "Animals", Plant: "Plants", Park: "Parks", Water: "Rivers, lakes and coast", Grove: "Groves", Census: "Censuses", Survey: "Surveys", Dataset: "Datasets", "Map data": "Map data", Portal: "Portals", University: "Universities", "Technical university": "Technical universities", "College of education": "Colleges of education", "Health college": "Health colleges", "Other college": "Other colleges", "Senior high school": "Senior high schools", "Special school": "Special schools", "Language": "Languages", "Dialect": "Dialects", "Sign language": "Sign languages", "Script": "Scripts", "Period": "Periods", "Document": "Documents", "Word": "Words", "Phrase": "Phrases", "Saying": "Sayings", "Kente design": "Kente designs", "Wax print": "Wax prints", "Adinkra cloth": "Adinkra cloths", "Smock": "Smocks", "Cloth": "Other cloth", "City": "Cities", "Village": "Villages", "District": "Districts", "Landmark": "Landmarks", "Building": "Buildings", "Style": "Styles", "Architect": "Architects", "Currency": "Currencies", "Banknote": "Banknotes", "Coin": "Coins", "Stamp": "Stamps", "Person": "People", "Community": "Communities", "Place": "Places", "Newspaper": "Newspapers", "Magazine": "Magazines", "Publisher": "Publishers", "Journalist": "Journalists" };
 /** Records whose photographs open a collection, when the first ones in order would show a building or a lawn instead of the subject. */
 const TOPIC_LEAD: Partial<Record<TopicKey, string[]>> = { lives: ["lif-kwame-nkrumah", "lif-osei-tutu-ii", "lif-kofi-annan"], schools: ["sch-mfantsipim-school", "sch-university-of-ghana", "sch-achimota-school"] };
 const yearOf = (era?: string) => Number(era?.match(/\b(1[0-9]{3}|20[0-9]{2})\b/)?.[1] ?? NaN);
@@ -1017,6 +1026,10 @@ function topicGroup(k: TopicKey, t: Topic): string {
   if (k === "lives") {
     const y = yearOf(t.era);
     return !y ? "Undated" : y < 1800 ? "Before 1800" : y < 1900 ? "Born in the 1800s" : y < 1940 ? "Born 1900 to 1939" : "Born since 1940";
+  }
+  if (k === "history") {
+    const y = yearOf(t.era);
+    return !y ? "Undated" : y < 1800 ? "Before 1800" : y < 1900 ? "The 1800s" : y < 1957 ? "1900 to independence" : y < 1993 ? "1957 to 1992" : "The Fourth Republic";
   }
   if (k === "dance" || k === "games") return branchFor(t.peopleIds) || "Across Ghana";
   return TOPIC_PLURAL[t.kind] ?? t.kind;
@@ -1038,7 +1051,7 @@ function pinFirstInGroup<T extends { id: string }>(items: T[], pinned: string[],
 function TopicIndex({ k }: { k: TopicKey }) {
   const pinned = TOPIC_LEAD[k] ?? [];
   const list =
-    k === "lives"
+    k === "lives" || k === "history"
       ? [...topics[k]].sort((a, b) => (yearOf(a.era) || 9999) - (yearOf(b.era) || 9999))
       : k === "schools"
         ? pinFirstInGroup(topics[k], pinned, (t) => topicGroup(k, t))
@@ -1067,7 +1080,7 @@ function TopicIndex({ k }: { k: TopicKey }) {
           </div>
         ) : null}
         <Filtered
-          label={k === "lives" ? "Period" : k === "dance" || k === "games" ? "People" : "Kind"}
+          label={k === "lives" || k === "history" ? "Period" : k === "dance" || k === "games" ? "People" : "Kind"}
           all={groups.size > 1}
           cap={8}
           desk={24}
@@ -1097,7 +1110,7 @@ function TopicIndex({ k }: { k: TopicKey }) {
     </>
   );
 }
-const TOPIC_TITLES_LOWER: Record<TopicKey, string> = { music: "records", film: "records", dance: "dances", games: "games", lives: "lives", kingdoms: "records", crafts: "records", nature: "records", data: "sets", schools: "schools" };
+const TOPIC_TITLES_LOWER: Record<TopicKey, string> = { music: "records", film: "records", dance: "dances", games: "games", lives: "lives", kingdoms: "records", crafts: "records", nature: "records", data: "sets", schools: "schools", languages: "languages", history: "events", words: "words", cloth: "cloths", "place-names": "places", architecture: "buildings", money: "records", diaspora: "records", press: "records" };
 
 const CLOTH = /cloth|kente|adinkra|bead|smock|robe|tunic|textile|wrapper/i;
 
@@ -1153,6 +1166,15 @@ const BODIES: Record<CollectionKey, () => React.ReactNode> = {
   nature: () => <TopicIndex k="nature" />,
   data: () => <TopicIndex k="data" />,
   schools: () => <TopicIndex k="schools" />,
+  languages: () => <TopicIndex k="languages" />,
+  history: () => <TopicIndex k="history" />,
+  words: () => <TopicIndex k="words" />,
+  cloth: () => <TopicIndex k="cloth" />,
+  "place-names": () => <TopicIndex k="place-names" />,
+  architecture: () => <TopicIndex k="architecture" />,
+  money: () => <TopicIndex k="money" />,
+  diaspora: () => <TopicIndex k="diaspora" />,
+  press: () => <TopicIndex k="press" />,
 };
 
 export function CollectionBody({ k }: { k: CollectionKey }) {

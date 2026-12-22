@@ -34,6 +34,15 @@ const files = [
   "nature.json",
   "data.json",
   "schools.json",
+  "languages.json",
+  "history.json",
+  "words.json",
+  "cloth.json",
+  "place-names.json",
+  "architecture.json",
+  "money.json",
+  "diaspora.json",
+  "press.json",
 ].filter((file) => JSON.parse(fs.readFileSync(path.join(DATA_DIR, file), "utf8")).length > 0);
 
 const bundle: Record<string, unknown> = {};
@@ -163,6 +172,15 @@ const PAGES: Array<[string, string, string, string]> = [
   ["crafts", "Crafts", "crafts", "Weaving, beads, carving, pottery and smithing, with the towns that make them and how the work is done."],
   ["nature", "Nature", "nature", "Sacred groves, animals, plants, rivers and parks, and what people believe about them."],
   ["schools", "Schools", "schools", "Universities, technical universities, colleges and senior high schools, with founders, mottoes and alumni."],
+  ["languages", "Languages", "languages", "Languages, dialects, sign languages and scripts of Ghana, with families, speakers, where each is spoken and a greeting."],
+  ["history", "History", "history", "Dated events, periods and documents of Ghana's history, from the earliest evidence to today."],
+  ["words", "Words", "words", "Words and phrases of Ghanaian English and Ghanaian Pidgin, with meanings, examples and the languages they came from."],
+  ["cloth", "Cloth", "cloth", "Named kente designs, wax prints, adinkra cloths and smocks, with the meaning of each name."],
+  ["place-names", "Place names", "place-names", "Towns, neighbourhoods, districts and landmarks of Ghana, with what each name means and where it comes from."],
+  ["architecture", "Architecture", "architecture", "Buildings, building traditions and architects of Ghana, from Asante shrine houses to tropical modernism."],
+  ["money", "Stamps and money", "money", "Currencies, banknotes, coins and postage stamps of the Gold Coast and Ghana, with what each shows."],
+  ["diaspora", "Diaspora", "diaspora", "People, communities, events and places that tie Ghana to Africans abroad and to Ghanaians abroad."],
+  ["press", "Newspapers", "press", "Newspapers, magazines, publishers and journalists of the Gold Coast and Ghana."],
   ["data", "Data", "data", "Censuses, surveys, election results, maps and the other open data about Ghana, with where to download each."],
 ];
 const countOf = (api: string) => endpoints.find((e) => e.collection === api)?.count ?? (bundle[api] as unknown[] | undefined)?.length ?? 0;

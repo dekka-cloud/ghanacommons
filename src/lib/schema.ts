@@ -359,9 +359,18 @@ export const TOPIC_KINDS = {
   nature: ["Animal", "Plant", "Park", "Water", "Grove"],
   data: ["Census", "Survey", "Dataset", "Map data", "Portal"],
   schools: ["University", "Technical university", "College of education", "Health college", "Other college", "Senior high school", "Special school"],
+  languages: ["Language", "Dialect", "Sign language", "Script"],
+  history: ["Event", "Period", "Document"],
+  words: ["Word", "Phrase", "Saying"],
+  cloth: ["Kente design", "Wax print", "Adinkra cloth", "Smock", "Cloth"],
+  "place-names": ["Town", "City", "Village", "District", "Landmark"],
+  architecture: ["Building", "Style", "Architect"],
+  money: ["Currency", "Banknote", "Coin", "Stamp", "Event"],
+  diaspora: ["Person", "Community", "Event", "Place"],
+  press: ["Newspaper", "Magazine", "Publisher", "Journalist", "Event"],
 } as const;
 export type TopicKey = keyof typeof TOPIC_KINDS;
-export const TOPIC_PREFIX: Record<TopicKey, string> = { music: "mus-", film: "flm-", dance: "dnc-", games: "gam-", lives: "lif-", kingdoms: "kng-", crafts: "crf-", nature: "nat-", data: "dat-", schools: "sch-" };
+export const TOPIC_PREFIX: Record<TopicKey, string> = { music: "mus-", film: "flm-", dance: "dnc-", games: "gam-", lives: "lif-", kingdoms: "kng-", crafts: "crf-", nature: "nat-", data: "dat-", schools: "sch-", languages: "lng-", history: "his-", words: "wrd-", cloth: "clo-", "place-names": "pln-", architecture: "arc-", money: "mny-", diaspora: "dia-", press: "prs-" };
 
 /** A genre, film, dance, game, life, kingdom, craft or living thing: one shape for the subject collections. */
 export const TopicSchema = z.object({
