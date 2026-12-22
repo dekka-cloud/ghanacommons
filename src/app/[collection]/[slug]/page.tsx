@@ -559,11 +559,11 @@ export default async function RecordPage({ params }: { params: Params }) {
       </p>
       <header style={{ paddingBlock: "clamp(28px, 5vw, 72px) clamp(32px, 4vw, 56px)" }}>
         {proverb ? (
-          <h1 className="t-title" style={{ fontSize: "var(--fs-title)", lineHeight: 1.06 }}>
+          <h1 className="t-title" style={{ fontSize: "clamp(32px, 5vw, 76px)", lineHeight: 1.06 }}>
             <Gloss {...glossOf(proverb)} />
           </h1>
         ) : (
-          <h1 className="t-title" style={long ? { maxWidth: "22em", fontSize: "clamp(26px, 2.8vw, 38px)", lineHeight: 1.04, textWrap: "balance" } : { maxWidth: "14em" }}>
+          <h1 className="t-title" style={long ? { maxWidth: "22em", fontSize: "clamp(30px, 3.9vw, 58px)", lineHeight: 1.04, textWrap: "balance" } : { maxWidth: "14em" }}>
             {headline(e)}
           </h1>
         )}

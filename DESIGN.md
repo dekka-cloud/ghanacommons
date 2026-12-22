@@ -30,31 +30,25 @@ colors:
 typography:
   display:
     fontFamily: "Onest, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(32px, 3.6vw, 48px)"
+    fontSize: "clamp(40px, 6.2vw, 92px)"
     fontWeight: 400
-    lineHeight: 1.08
+    lineHeight: 0.98
     letterSpacing: "-0.04em"
   headline:
     fontFamily: "Onest, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(24px, 2.2vw, 30px)"
-    fontWeight: 500
-    lineHeight: 1.15
-    letterSpacing: "-0.015em"
-  subhead:
-    fontFamily: "Onest, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(20px, 1.6vw, 22px)"
-    fontWeight: 500
-    lineHeight: 1.08
-    letterSpacing: "-0.015em"
+    fontSize: "clamp(28px, 3vw, 44px)"
+    fontWeight: 400
+    lineHeight: 1.04
+    letterSpacing: "-0.036em"
   title:
     fontFamily: "Onest, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "18px"
-    fontWeight: 500
-    lineHeight: 1.3
-    letterSpacing: "-0.015em"
+    fontSize: "clamp(22px, 1.9vw, 28px)"
+    fontWeight: 400
+    lineHeight: 1.12
+    letterSpacing: "-0.03em"
   lede:
     fontFamily: "Onest, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "18px"
+    fontSize: "clamp(18px, 1.45vw, 21px)"
     fontWeight: 400
     lineHeight: 1.42
     letterSpacing: "-0.012em"
@@ -76,11 +70,9 @@ rounded:
   full: "999px"
 spacing:
   page: "clamp(20px, 3.4vw, 48px)"
-  list: "1200px"
   gutter: "clamp(20px, 3vw, 48px)"
-  section: "clamp(72px, 7.5vw, 112px)"
-  part: "clamp(56px, 5.6vw, 80px)"
-  row: "18px"
+  section: "clamp(48px, 6vw, 88px)"
+  row: "20px"
 components:
   button-play:
     backgroundColor: "{colors.ink}"
@@ -113,7 +105,7 @@ components:
   row:
     textColor: "{colors.ink}"
     typography: "{typography.title}"
-    padding: "18px 0"
+    padding: "20px 0"
   field:
     backgroundColor: "{colors.paper}"
     textColor: "{colors.ink}"
@@ -130,14 +122,14 @@ components:
 
 Ghana Commons works the way a good field guide does: each thing is shown as itself and named beside the picture. Sound is a waveform that fills with colour as it plays. A place is a small drawing of what stands there, a fort, a mosque, a shrine or a stool for a palace, set on the map where it is. A count is a bar chart with the number written on every bar, a dish is a photograph of the dish, and a book is its cover. Nothing on the page asks the reader to learn a code first.
 
-The page is quiet so that the records are loud. There are no cards, panels or tinted boxes, and rows and sections are separated by space alone. Colour is rationed to one hue per collection, used for the mark that matters in a diagram and for the selected state of a control. Museum objects are cut out of their backgrounds and sit straight on the page with a soft shadow, as a thing laid on a table would.
+The page is quiet so that the records are loud. There are no cards, panels or tinted boxes, and sections are separated by hairlines and by space. Colour is rationed to one hue per collection, used for the mark that matters in a diagram and for the selected state of a control. Museum objects are cut out of their backgrounds and sit straight on the page with a soft shadow, as a thing laid on a table would.
 
 Light is the first theme and dark is a full second one behind the toggle. Four looks are ruled out by the owner: cream paper with serif headings, tourist-board Ghana (kente borders, flag colours, adinkra as wallpaper), the hushed dark museum, and the startup landing page. Dots were tried for the diagrams and rejected.
 
 **Key Characteristics:**
-- One typeface, Onest, at weight 400 for text and 500 for headings and row titles.
+- One typeface, Onest, at weight 400 for everything except the wordmark.
 - Strokes on a line are the drawing vocabulary for every diagram.
-- Space divides the page. There are no separator lines, and nothing sits in a box.
+- Hairlines and space divide the page, and nothing sits in a box.
 - One hue per collection, and ink for the Symbols collection.
 - Interactive diagrams start in a useful state, so a visitor sees what pressing will do before pressing.
 
@@ -156,7 +148,7 @@ The palette is black type on white paper with eleven hues of equal weight, one f
 - **Mute** (`mute`): secondary text such as captions, glosses and the second column of a row.
 - **Dim** (`dim`): unselected names in the reel and in pick lists, dark enough to pass contrast on paper.
 - **Faint** (`faint`): the lake on the map, scrollbars and resting underlines.
-- **Line** (`line`): the outline of a control or a player, and the track of a timeline. Never a separator.
+- **Line** (`line`): the outline of every control. Hairlines between rows and sections use `--rule`, which is thicker and fainter: 2px of ink at 7%, or 9% in dark.
 - **Wash** (`wash`): the one soft fill, used for the lightest book cover and for skeleton states.
 - **Night** (`night`, `night-ink`, `night-mute`, `night-dim`, `night-faint`, `night-line`, `night-wash`): the same roles in the dark theme.
 
@@ -171,32 +163,28 @@ The palette is black type on white paper with eleven hues of equal weight, one f
 **Body Font:** Onest
 **Label/Mono Font:** the system monospace stack, for code on the open data page only
 
-**Character:** Onest is a plain grotesque with open counters and full support for the letters Ghanaian languages need (ɔ, ɛ, ŋ, ɖ, ƒ) with their tone marks. It is self-hosted as a variable font. Text is weight 400, and headings and row titles are 500.
+**Character:** Onest is a plain grotesque with open counters and full support for the letters Ghanaian languages need (ɔ, ɛ, ŋ, ɖ, ƒ) with their tone marks. It is self-hosted as a variable font and set at weight 400 almost everywhere, so hierarchy comes from size and space.
 
 ### Hierarchy
-Six sizes, held as `--fs-*` variables in `globals.css`. Use one of them for interface text.
-
-- **Display** (`--fs-title`, 32 to 48px, weight 400): page titles.
-- **Headline** (`--fs-head`, 24 to 30px, weight 500): section headings on the home and collection pages.
-- **Subhead** (`--fs-sub`, 20 to 22px, weight 500): section headings on a record page, proverbs and day names.
-- **Title** (`--fs-row`, 18px, weight 500): row titles. Ledes and picks use the same size at weight 400.
-- **Body** (`--fs-body`, 16px): running text, held to 68ch.
-- **Label** (`--fs-small`, 14px): captions, facts and the second line of a row, usually in mute.
+- **Display** (400, `clamp(40px, 6.2vw, 92px)`, 0.98): page titles and the sentence on the home page.
+- **Headline** (400, `clamp(28px, 3vw, 44px)`, 1.04): section headings.
+- **Title** (400, `clamp(22px, 1.9vw, 28px)`, 1.12): row titles, picks and small headings.
+- **Lede** (400, `clamp(18px, 1.45vw, 21px)`, 1.42): the paragraph beside a page title, held to 34em.
+- **Body** (400, 16px, 1.55): running text, held to 68ch.
+- **Label** (400, 14px, 1.45): captions, facts and the second line of a row, usually in mute.
 
 ### Named Rules
-**The Close Sizes Rule.** Text that sits side by side is never more than two steps apart. Make a title stand out with weight before size.
-
 **The Sentence Case Rule.** Every heading, button and label is in sentence case, including values that the data stores in title case.
 
 **The No Eyebrow Rule.** Nothing small sits above a heading. If a heading needs a label over it, the heading is wrong.
 
 ## Layout
 
-Pages run the full width of the window with a side padding of `clamp(20px, 3.4vw, 48px)`. Lists stop at 1200px so their columns stay close together. Content sits on a twelve-column grid with gutters of `clamp(20px, 3vw, 48px)`. A page opens with its title and the lede directly under it. Sections with a diagram split in two, with the list on one side and the diagram it drives on the other, the diagram held in view while the list scrolls.
+Pages run the full width of the window with a side padding of `clamp(20px, 3.4vw, 48px)` and no maximum width. Lists stop at 1200px so their columns stay close together. Content sits on a twelve-column grid with gutters of `clamp(20px, 3vw, 48px)`. A page opens with its title on the left seven columns and its lede on the right five, and most sections split the same way, with the list on one side and the diagram it drives on the other, the diagram held in view while the list scrolls.
 
-Lists are rows: 18px of padding above and below, no line between them, a title in the first columns and mute detail in the rest. A section starts with a heading and the space above it: `clamp(72px, 7.5vw, 112px)` on collection pages and `clamp(56px, 5.6vw, 80px)` on record pages.
+Lists are rows: a hairline between each one but none above the first or below the last, 20px of padding, a title in the first columns and mute detail in the rest. A table of three or more columns has a full hairline, a list of one or two columns has one that fades out to the right, and rows that open in place are divided by dashes. The short lists inside a record have none. Sections are separated by `clamp(48px, 6vw, 88px)`.
 
-The home page fills the first screen. The sentence takes the left, a plate for the current collection takes the right with a wide gutter between them, and the collection names run along the bottom in a reel that moves by itself, can be dragged or scrolled, and can be paused. Below 860px the split collapses to one column and the order becomes sentence, reel, plate. Below 560px the rhythm score keeps its part names beside the staves at a smaller size.
+The home page fills the first screen. The sentence takes the left, a plate for the current collection takes the right behind a single vertical hairline, and the collection names run along the bottom in a reel that moves by itself, can be dragged or scrolled, and can be paused. Below 860px the split collapses to one column and the order becomes sentence, reel, plate. Below 560px the rhythm score keeps its part names beside the staves at a smaller size.
 
 ## Elevation & Depth
 
@@ -210,7 +198,7 @@ The system is flat. Depth appears in two places only, both on things that are ph
 
 ## Shapes
 
-Edges are square and lines are one pixel. The only round forms are controls a finger presses: the play button, the stepper buttons and the solid and ghost buttons are full circles or pills (999px), and text fields have 8px corners. Map pins are squares, and bullets are short strokes 10px wide. Diagrams are built from rectangles and straight lines, and the one circle in the system is the rim of the bowl on the food plate.
+Edges are square. Outlines are one pixel, and the lines between rows and sections are two. The only round forms are controls a finger presses: the play button, the stepper buttons and the solid and ghost buttons are full circles or pills (999px), and text fields have 8px corners. Map pins are squares, and bullets are short strokes 10px wide. Diagrams are built from rectangles and straight lines, and the one circle in the system is the rim of the bowl on the food plate.
 
 ## Components
 
@@ -225,8 +213,8 @@ Edges are square and lines are one pixel. The only round forms are controls a fi
 - **State:** the selected name turns ink and takes a one-pixel underline in the collection hue. Picks choose a rhythm and filter proverbs by language.
 
 ### Rows
-- **Style:** 18px padding above and below, the title at title size and details in mute across the remaining columns.
-- **State:** on hover the title underlines. The current row turns its title the collection hue.
+- **Style:** a hairline above every row but the first, 20px padding, the title at title size and details in mute across the remaining columns.
+- **State:** on hover the title underlines. The current row turns its top line ink and its title the collection hue.
 
 ### Inputs
 - **Style:** 44px high, a hairline border, 8px corners, paper background.
@@ -252,14 +240,13 @@ The right half of the home page. Every collection has one drawn plate, such as t
 ### Do:
 - **Do** show the thing itself: a waveform for sound, a drawing of the building for a place, a photograph for a dish or an object, and words for everything else.
 - **Do** write the number or the name on any chart or mark, so that nobody has to work out what a shape stands for.
-- **Do** separate things with space.
+- **Do** separate things with a hairline or with space.
 - **Do** open every interactive diagram with a selection made and a stepper or caption that shows it can change.
 - **Do** give every image an `alt`, every diagram a text equivalent, and every piece of Ghanaian-language text a `lang` attribute.
 - **Do** keep hover effects inside `@media (hover: hover)` and stop all movement under `prefers-reduced-motion`.
 - **Do** credit the maker and name the licence beside every photograph.
 
 ### Don't:
-- **Don't** draw a line between rows, columns or sections. If two things run together, add space.
 - **Don't** stand abstract marks in for things. Dots, tally strokes, stacked dashes and plain square pins were all tried and rejected by the owner, because none of them could be read without an explanation.
 - **Don't** illustrate food. Use a photograph of the dish or use its name.
 - **Don't** put content in cards, tinted panels or pills, and don't put a count beside a collection name.

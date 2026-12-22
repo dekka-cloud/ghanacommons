@@ -68,7 +68,7 @@ export default async function BookPage({ params }: { params: Params }) {
       </p>
       <div className="split" style={{ paddingTop: "clamp(28px, 5vw, 72px)" }}>
         <div className="a7">
-          <h1 className="t-title" style={{ maxWidth: "13em", fontSize: "var(--fs-title)", lineHeight: 1.04 }}>
+          <h1 className="t-title" style={{ maxWidth: "13em", fontSize: "clamp(34px, 5vw, 76px)", lineHeight: 1.04 }}>
             {head}
           </h1>
           {sub ? (
