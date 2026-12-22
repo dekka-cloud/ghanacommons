@@ -24,6 +24,7 @@ import kingdomsRaw from "../../data/kingdoms.json";
 import craftsRaw from "../../data/crafts.json";
 import natureRaw from "../../data/nature.json";
 import dataRaw from "../../data/data.json";
+import schoolsRaw from "../../data/schools.json";
 
 import type {
   Artifact,
@@ -90,8 +91,9 @@ export const topics: Record<TopicKey, Topic[]> = {
   crafts: topicList(craftsRaw),
   nature: topicList(natureRaw),
   data: topicList(dataRaw),
+  schools: topicList(schoolsRaw),
 };
-export const TOPIC_TITLES: Record<TopicKey, string> = { music: "Music", film: "Film and radio", dance: "Dance", games: "Games", lives: "Lives", kingdoms: "Kingdoms", crafts: "Crafts", nature: "Nature", data: "Data" };
+export const TOPIC_TITLES: Record<TopicKey, string> = { music: "Music", film: "Film and radio", dance: "Dance", games: "Games", lives: "Lives", kingdoms: "Kingdoms", crafts: "Crafts", nature: "Nature", data: "Data", schools: "Schools" };
 // Researchers leave out a list they have nothing for, so the lists are filled in here and the pages can count on them.
 export const stories = (storiesRaw as Array<Partial<Story> & Pick<Story, "id" | "title" | "language" | "kind" | "summary" | "sources">>).map(
   (t): Story => ({ ...t, peopleIds: t.peopleIds ?? [], regionIds: t.regionIds ?? [], characters: t.characters ?? [], relatedIds: t.relatedIds ?? [] }),

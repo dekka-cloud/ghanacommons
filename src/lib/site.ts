@@ -98,6 +98,7 @@ const every: Collection[] = [
   { key: "kingdoms", title: "Kingdoms", count: topics.kingdoms.length, hue: 58, api: "kingdoms", blurb: "Asante, Dagbon, Gonja, Akwamu, Anlo and the other states, with their founders, stools and skins, rulers and palaces." },
   { key: "crafts", title: "Crafts", count: topics.crafts.length, hue: 74, api: "crafts", blurb: "Weaving, carving, beadmaking, pottery, smithing and coffin making, with the towns where each is done and the words for the work." },
   { key: "nature", title: "Nature", count: topics.nature.length, hue: 140, api: "nature", blurb: "Sacred groves and animals, healing plants, the parks, the Volta and the coast, and what people believe about them." },
+  { key: "schools", title: "Schools", count: topics.schools.length, hue: 28, api: "schools", blurb: "Mfantsipim, Achimota, Wesley Girls' and 130 other senior high schools, with the universities and colleges, their founders, mottoes and alumni." },
   { key: "data", title: "Data", count: topics.data.length, hue: 182, api: "data", blurb: "Censuses from 1891 to 2021, household and health surveys, election results, maps and open data portals, with where to download each." },
   { key: "recordings", title: "Recordings", count: recordings.length, hue: 198, api: "recordings", blurb: "Songs, drumming, speeches and newsreels from the Gold Coast and Ghana. Each is linked to the archive that holds it, and plays here where its licence allows." },
   { key: "archives", title: "Archives", count: directory.length, hue: 182, api: "directory", blurb: "Outside archives, museums and datasets worth knowing, each one checked and linked." },
@@ -138,6 +139,7 @@ export const KIND_TO_COLLECTION: Record<EntryKind, CollectionKey> = {
   crafts: "crafts",
   nature: "nature",
   data: "data",
+  schools: "schools",
 };
 
 const PREFIX: Array<[string, CollectionKey, boolean]> = [
@@ -166,6 +168,7 @@ const PREFIX: Array<[string, CollectionKey, boolean]> = [
   ["crf-", "crafts", true],
   ["nat-", "nature", true],
   ["dat-", "data", true],
+  ["sch-", "schools", true],
 ];
 
 /** The collection a record is shown in. */

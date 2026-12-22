@@ -33,6 +33,7 @@ const files = [
   "crafts.json",
   "nature.json",
   "data.json",
+  "schools.json",
 ].filter((file) => JSON.parse(fs.readFileSync(path.join(DATA_DIR, file), "utf8")).length > 0);
 
 const bundle: Record<string, unknown> = {};
@@ -161,6 +162,7 @@ const PAGES: Array<[string, string, string, string]> = [
   ["kingdoms", "Kingdoms", "kingdoms", "The states and chiefdoms before the colony, the offices of chieftaincy and the events that shaped them."],
   ["crafts", "Crafts", "crafts", "Weaving, beads, carving, pottery and smithing, with the towns that make them and how the work is done."],
   ["nature", "Nature", "nature", "Sacred groves, animals, plants, rivers and parks, and what people believe about them."],
+  ["schools", "Schools", "schools", "Universities, technical universities, colleges and senior high schools, with founders, mottoes and alumni."],
   ["data", "Data", "data", "Censuses, surveys, election results, maps and the other open data about Ghana, with where to download each."],
 ];
 const countOf = (api: string) => endpoints.find((e) => e.collection === api)?.count ?? (bundle[api] as unknown[] | undefined)?.length ?? 0;

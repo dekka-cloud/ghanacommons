@@ -358,7 +358,7 @@ function Body({ e }: { e: UnifiedEntry }) {
   if (isTopic(e.kind)) {
     const x = e.raw as Topic;
     const STEPS: Record<string, string> = { games: "How it is played", dance: "How it is danced", crafts: "How it is made" };
-    const PEOPLE: Record<string, string> = { kingdoms: "Rulers and holders", music: "Who made it", film: "Who made it", data: "Who collects it" };
+    const PEOPLE: Record<string, string> = { kingdoms: "Rulers and holders", music: "Who made it", film: "Who made it", data: "Who collects it", schools: "People who studied or taught there" };
     return (
       <>
         {x.body.length ? (

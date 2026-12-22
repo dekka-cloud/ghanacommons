@@ -358,9 +358,10 @@ export const TOPIC_KINDS = {
   crafts: ["Craft", "Town", "Maker"],
   nature: ["Animal", "Plant", "Park", "Water", "Grove"],
   data: ["Census", "Survey", "Dataset", "Map data", "Portal"],
+  schools: ["University", "Technical university", "College of education", "Health college", "Other college", "Senior high school", "Special school"],
 } as const;
 export type TopicKey = keyof typeof TOPIC_KINDS;
-export const TOPIC_PREFIX: Record<TopicKey, string> = { music: "mus-", film: "flm-", dance: "dnc-", games: "gam-", lives: "lif-", kingdoms: "kng-", crafts: "crf-", nature: "nat-", data: "dat-" };
+export const TOPIC_PREFIX: Record<TopicKey, string> = { music: "mus-", film: "flm-", dance: "dnc-", games: "gam-", lives: "lif-", kingdoms: "kng-", crafts: "crf-", nature: "nat-", data: "dat-", schools: "sch-" };
 
 /** A genre, film, dance, game, life, kingdom, craft or living thing: one shape for the subject collections. */
 export const TopicSchema = z.object({
