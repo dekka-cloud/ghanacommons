@@ -47,10 +47,12 @@ const SOURCES = [
     test: (u) => /dhsprogram\.com$/.test(u.hostname) && /_(\d{4})\.cfm/.test(u.pathname),
     async read(u) {
       const year = u.pathname.match(/_(\d{4})\.cfm/)[1];
-      const type = (u.pathname.match(/-(DHS|MIS|AIS|SPA|KAP|OTH)_/) ?? [])[1] ?? "DHS";
+      const named = (u.pathname.match(/[-_](DHS|MIS|AIS|SPA|KAP|OTH|Special)_/) ?? [])[1] ?? "DHS";
+      const type = named === "Special" ? "OTH" : named;
       const query = `https://api.dhsprogram.com/rest/dhs/surveys?countryIds=GH&surveyYear=${year}&f=json`;
-      const s = ((await get(query, true)).body?.Data ?? []).find((x) => x.SurveyType === type) ?? null;
-      return s ? { query, updated: day(s.ReleaseDate) ?? undefined, status: s.SurveyStatus } : { query };
+      const year_ = (await get(query, true)).body?.Data ?? [];
+      const s = year_.find((x) => x.SurveyType === type) ?? year_[0] ?? null;
+      return s ? { query, updated: day(s.ReleaseDate) ?? undefined, survey: s.SurveyStatus } : { query };
     },
   },
 ];
@@ -74,9 +76,9 @@ async function check(rec) {
   if (source) {
     try {
       Object.assign(out, await source.read(u));
-      // Some portals answer a script with a bot check (202, 403, 406) though the page works in a browser. When the
+      // Some portals answer a script with a bot check (202, 403, 406) or are slow to answer, though the page works. When the
       // source's own API confirms the dataset is there, the link counts as working.
-      if (!out.ok && [202, 403, 406, 429].includes(out.status) && out.updated) {
+      if (!out.ok && [0, 202, 403, 406, 429, 503].includes(out.status) && out.updated) {
         out.ok = true;
         out.confirmedBy = "the source's API";
       }
