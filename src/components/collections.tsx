@@ -1010,7 +1010,7 @@ const TOPIC_INTRO: Record<TopicKey, string> = {
 };
 const TOPIC_PLURAL: Record<string, string> = { Genre: "Genres", Musician: "Musicians", Band: "Bands", Record: "Records", Venue: "Venues", Film: "Films", Filmmaker: "Filmmakers", Studio: "Studios", Station: "Stations", Programme: "Programmes", Theatre: "Theatres", Kingdom: "Kingdoms", Office: "Offices", Event: "Events", Craft: "Crafts", Town: "Towns", Maker: "Makers", Animal: "Animals", Plant: "Plants", Park: "Parks", Water: "Rivers, lakes and coast", Grove: "Groves", Census: "Censuses", Survey: "Surveys", Dataset: "Datasets", "Map data": "Map data", Portal: "Portals", University: "Universities", "Technical university": "Technical universities", "College of education": "Colleges of education", "Health college": "Health colleges", "Other college": "Other colleges", "Senior high school": "Senior high schools", "Special school": "Special schools" };
 /** Records whose photographs open a collection, when the first ones in order would show a building or a lawn instead of the subject. */
-const TOPIC_LEAD: Partial<Record<TopicKey, string[]>> = { lives: ["lif-kwame-nkrumah", "lif-osei-tutu-ii", "lif-kofi-annan"], schools: ["sch-university-of-ghana", "sch-mfantsipim-school", "sch-achimota-school"] };
+const TOPIC_LEAD: Partial<Record<TopicKey, string[]>> = { lives: ["lif-kwame-nkrumah", "lif-osei-tutu-ii", "lif-kofi-annan"], schools: ["sch-mfantsipim-school", "sch-university-of-ghana", "sch-achimota-school"] };
 const yearOf = (era?: string) => Number(era?.match(/\b(1[0-9]{3}|20[0-9]{2})\b/)?.[1] ?? NaN);
 function topicGroup(k: TopicKey, t: Topic): string {
   if (k === "lives") {
