@@ -190,6 +190,8 @@ The text and data are under CC BY-SA 4.0. Photographs and recordings each carry 
 - [Every record as JSON](${SITE.url}/api/v1/all.json): all the fields of every record, in one file.
 - [Index of the JSON files](${SITE.url}/api/v1/index.json): each collection with its count and address.
 - [Sitemap](${SITE.url}/sitemap.xml): every page.
+- [OpenAPI description](${SITE.url}/openapi.json): every endpoint, for tools that call APIs such as a custom GPT's actions or an agent's tool list.
+- [API catalog](${SITE.url}/.well-known/api-catalog): the same files listed at the standard address (RFC 9727).
 
 ## Collections
 
@@ -211,3 +213,120 @@ Each record has an \`id\` whose prefix names its collection: ${PREFIX.map(([p, k
 `;
 fs.writeFileSync(path.join(PUBLIC, "llms.txt"), llms);
 console.log("llms.txt written.");
+
+// The files programs look for at fixed addresses. They are written at build time and kept out of git.
+const WELL_KNOWN = path.join(PUBLIC, ".well-known");
+fs.mkdirSync(WELL_KNOWN, { recursive: true });
+
+// /.well-known/llms.txt: the same guide, at the address some crawlers try first.
+fs.writeFileSync(path.join(WELL_KNOWN, "llms.txt"), llms);
+
+// /openapi.json: every endpoint described for tools that call APIs, such as a custom GPT's actions or an agent's tool list.
+const collectionKeys = collections.map((c) => c.api);
+const pageKeys = [...new Set(PREFIX.filter(([, , page]) => page).map(([, key]) => key as string))];
+const openapi = {
+  openapi: "3.1.0",
+  info: {
+    title: "Ghana Commons",
+    version: "1.0.0",
+    description: `An open library of Ghanaian culture, heritage and history: ${nodes.size.toLocaleString("en-US")} cross-linked records in ${pageCollections.length} collections, each with its sources. Every file is static, needs no key and has no rate limit. Start with a collection file or with all.json, follow relatedIds, peopleIds and regionIds between records (graph.json holds every link), and read any record page as Markdown for its facts, sources and links both ways.`,
+    license: { name: "CC BY-SA 4.0", url: LICENCE },
+    contact: { name: "Ghana Commons", email: SITE.email, url: SITE.url },
+  },
+  servers: [{ url: SITE.url }],
+  externalDocs: { description: "For developers", url: `${SITE.url}/developers/` },
+  paths: {
+    "/api/v1/{collection}.json": {
+      get: {
+        operationId: "getCollection",
+        summary: "Every record in one collection",
+        description: "Returns one collection. The records are in data, and each carries its id, name or title, summary, sources, links to other records and the url of its page.",
+        parameters: [{ name: "collection", in: "path", required: true, description: "The collection's file name.", schema: { type: "string", enum: collectionKeys } }],
+        responses: { "200": { description: "The collection", content: { "application/json": { schema: { $ref: "#/components/schemas/Collection" } } } } },
+      },
+    },
+    "/api/v1/all.json": {
+      get: { operationId: "getEverything", summary: "Every record in every collection", responses: { "200": { description: "All collections, keyed by name under collections", content: { "application/json": { schema: { type: "object" } } } } } },
+    },
+    "/api/v1/index.json": {
+      get: { operationId: "listCollections", summary: "The collections with their counts and addresses", responses: { "200": { description: "The index", content: { "application/json": { schema: { type: "object" } } } } } },
+    },
+    "/api/v1/graph.json": {
+      get: {
+        operationId: "getGraph",
+        summary: "Every record and every link between records",
+        description: "nodes lists every record with its id, name, collection, page url and Markdown url. edges lists every link as [from, to, kind], where kind is related, people or region. Read an edge backwards to find what links to a record.",
+        responses: { "200": { description: "The graph", content: { "application/json": { schema: { $ref: "#/components/schemas/Graph" } } } } },
+      },
+    },
+    "/{collection}/{slug}.md": {
+      get: {
+        operationId: "getRecordMarkdown",
+        summary: "One record as Markdown",
+        description: "The record's text, facts, sources, every record it links to and every record that links to it. The slug is the record's id without its prefix, so lif-yaa-asantewaa is /lives/yaa-asantewaa.md. graph.json gives the address of every record's Markdown.",
+        parameters: [
+          { name: "collection", in: "path", required: true, schema: { type: "string", enum: pageKeys } },
+          { name: "slug", in: "path", required: true, schema: { type: "string" }, example: "yaa-asantewaa" },
+        ],
+        responses: { "200": { description: "The record", content: { "text/markdown": { schema: { type: "string" } } } }, "404": { description: "No record has that address" } },
+      },
+    },
+    "/llms-full.txt": {
+      get: { operationId: "getEveryRecordAsText", summary: "Every record's name, address and summary in one text file", responses: { "200": { description: "The text", content: { "text/plain": { schema: { type: "string" } } } } } },
+    },
+  },
+  components: {
+    schemas: {
+      Collection: {
+        type: "object",
+        properties: {
+          collection: { type: "string" },
+          count: { type: "integer" },
+          license: { type: "string" },
+          data: { type: "array", items: { $ref: "#/components/schemas/Record" } },
+        },
+      },
+      Record: {
+        type: "object",
+        description: "Fields vary by collection. These are shared by most.",
+        properties: {
+          id: { type: "string", description: "Unique id whose prefix names the collection, such as lif- for Lives." },
+          name: { type: "string" },
+          title: { type: "string" },
+          summary: { type: "string" },
+          url: { type: "string", format: "uri", description: "The record's page." },
+          regionIds: { type: "array", items: { type: "string" } },
+          peopleIds: { type: "array", items: { type: "string" } },
+          relatedIds: { type: "array", items: { type: "string" }, description: "Records in any collection that this one links to." },
+          sources: { type: "array", items: { type: "object", properties: { title: { type: "string" }, institution: { type: "string" }, url: { type: "string" }, license: { type: "string" }, year: { type: ["string", "number"] } } } },
+        },
+      },
+      Graph: {
+        type: "object",
+        properties: {
+          nodes: { type: "array", items: { type: "object", properties: { id: { type: "string" }, name: { type: "string" }, collection: { type: "string" }, url: { type: "string" }, markdown: { type: "string" } } } },
+          edges: { type: "array", items: { type: "array", prefixItems: [{ type: "string" }, { type: "string" }, { type: "string", enum: ["related", "people", "region"] }] } },
+        },
+      },
+    },
+  },
+};
+fs.writeFileSync(path.join(PUBLIC, "openapi.json"), JSON.stringify(openapi, null, 2));
+
+// /.well-known/api-catalog (RFC 9727): where the API, its description and its documentation are.
+const catalog = {
+  linkset: [
+    {
+      anchor: `${SITE.url}/api/v1/`,
+      "service-desc": [{ href: `${SITE.url}/openapi.json`, type: "application/vnd.oai.openapi+json" }],
+      "service-doc": [{ href: `${SITE.url}/developers/`, type: "text/html" }, { href: `${SITE.url}/llms.txt`, type: "text/plain" }],
+      item: [`${SITE.url}/api/v1/index.json`, `${SITE.url}/api/v1/all.json`, `${SITE.url}/api/v1/graph.json`, ...collections.map((c) => `${SITE.url}/api/v1/${c.api}.json`)].map((href) => ({ href, type: "application/json" })),
+    },
+  ],
+};
+fs.writeFileSync(path.join(WELL_KNOWN, "api-catalog"), JSON.stringify(catalog, null, 2));
+
+// /.well-known/security.txt (RFC 9116): who to write to. It must name a date within a year, so it is written fresh at each build.
+const expires = new Date(Date.now() + 330 * 24 * 3600 * 1000).toISOString().replace(/\.\d{3}Z$/, ".000Z");
+fs.writeFileSync(path.join(WELL_KNOWN, "security.txt"), `Contact: mailto:${SITE.email}\nExpires: ${expires}\nPreferred-Languages: en\nCanonical: ${SITE.url}/.well-known/security.txt\n`);
+console.log("openapi.json and .well-known files written.");

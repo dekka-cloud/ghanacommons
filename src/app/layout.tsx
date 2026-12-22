@@ -43,6 +43,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             publisher: { "@type": "Organization", name: "Dekka", url: "https://dekka.cloud" },
           }}
         />
+        {/* Where programs find the data: the API catalog, its OpenAPI description and the guide for language models. */}
+        <link rel="api-catalog" href="/.well-known/api-catalog" />
+        <link rel="service-desc" type="application/vnd.oai.openapi+json" href="/openapi.json" />
+        <link rel="alternate" type="text/plain" title="Ghana Commons for language models" href="/llms.txt" />
         <link rel="preload" href="/fonts/onest-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         <link rel="preconnect" href="https://media.ghanacommons.org" />
       </head>
