@@ -16,6 +16,7 @@ import { GEO } from "../src/lib/geo";
 import { petals } from "../src/lib/wheel";
 import { collections, symbols } from "../src/lib/site";
 import { TOPIC_PREFIX } from "../src/lib/schema";
+import { photo as mediaUrl } from "../src/lib/photo";
 import { glossOf, tourPins } from "../src/lib/view";
 import { PLACE_KINDS } from "../src/components/instruments";
 
@@ -311,9 +312,16 @@ const MARKS: Record<string, (accent: string, hue: number, pictures: Pictures) =>
   faith: (_a, _hue, pictures) => photo(pictures.mosque, 470, 330, "cover"),
 };
 
-/** Reads a picture from public/img as a PNG the renderer can draw. */
+/** Reads a picture as a PNG the renderer can draw: from public/img when it is there, otherwise from the library's bucket. */
 async function picture(file: string, w: number, hgt: number, fit: "cover" | "contain"): Promise<string> {
-  const png = await sharp(path.join(process.cwd(), "public", "img", file))
+  const local = path.join(process.cwd(), "public", "img", file);
+  let input: string | Buffer = local;
+  if (!fs.existsSync(local)) {
+    const res = await fetch(mediaUrl(`/img/${file}`));
+    if (!res.ok) throw new Error(`${file}: ${res.status} from the media server`);
+    input = Buffer.from(await res.arrayBuffer());
+  }
+  const png = await sharp(input)
     .resize(w * 2, hgt * 2, { fit, background: { r: 255, g: 255, b: 255, alpha: 0 } })
     .png()
     .toBuffer();

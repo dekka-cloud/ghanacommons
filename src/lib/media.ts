@@ -3,6 +3,8 @@ import museumRaw from "../../data/museum-objects.json";
 import galleryRaw from "../../data/place-photos.json";
 import placePhotosRaw from "../../data/wikimedia-places.json";
 
+import { photo } from "./photo";
+
 export interface Picture {
   src: string;
   width: number;
@@ -66,7 +68,7 @@ const clevelandPictures: Picture[] = (specimensRaw.specimens as Array<Specimen &
     const size = OBJECT_SIZES[accession];
     if (!size) return null;
     return {
-      src: `/img/objects/${accession}.webp`,
+      src: photo(`/img/objects/${accession}.webp`),
       width: size[0],
       height: size[1],
       alt: `${tidy(s.title)}, ${s.medium.toLowerCase()}, photographed against a plain ground`,
@@ -131,7 +133,7 @@ const museumPictures: Picture[] = (museumRaw.objects as MuseumObject[]).map((o) 
   const title = o.titleEnglish ?? (print ? tidy(o.title) : plainTitle(o.title));
   const medium = o.medium.charAt(0).toLowerCase() + o.medium.slice(1);
   return {
-    src: `/img/objects/${o.slug}.webp`,
+    src: photo(`/img/objects/${o.slug}.webp`),
     width: o.width,
     height: o.height,
     alt: o.alt,
@@ -171,7 +173,7 @@ export const placePictures: Record<string, Picture> = Object.fromEntries(
   Object.values(placePhotosRaw as unknown as Record<string, CommonsPhoto>).map((p) => [
     p.id,
     {
-      src: `/img/places/${p.id}.webp`,
+      src: photo(`/img/places/${p.id}.webp`),
       width: p.width ?? 960,
       height: p.height ?? 640,
       alt: p.alt ?? "",
@@ -202,7 +204,7 @@ export const placeGalleries: Record<string, Picture[]> = {};
 for (const g of galleryRaw as unknown as GalleryPhoto[]) {
   const title = g.title.replace(/\.$/, "");
   const year = g.year === null ? undefined : String(g.year);
-  (placeGalleries[g.placeId] ??= []).push({ src: g.src, width: g.width, height: g.height, alt: title, title, detail: [year, g.credit].filter(Boolean).join(", "), credit: g.credit, license: g.licence, source: g.sourceUrl, year, era: g.era });
+  (placeGalleries[g.placeId] ??= []).push({ src: photo(g.src), width: g.width, height: g.height, alt: title, title, detail: [year, g.credit].filter(Boolean).join(", "), credit: g.credit, license: g.licence, source: g.sourceUrl, year, era: g.era });
 }
 for (const list of Object.values(placeGalleries)) list.sort((x, y) => (x.era === y.era ? 0 : x.era === "historic" ? -1 : 1));
 

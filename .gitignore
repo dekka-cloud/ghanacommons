@@ -24,3 +24,7 @@ skills-lock.json
 
 # Build caches
 tsconfig.tsbuildinfo
+
+# Photographs live in the Dekka bucket and are served from media.ghanacommons.org. Only the symbol drawings, made at build time, stay here.
+/public/img/*
+!/public/img/symbols/

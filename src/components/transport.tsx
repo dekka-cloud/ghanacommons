@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { photo } from "@/lib/photo";
 import { useEffect, useId, useLayoutEffect, useRef, useState } from "react";
 
 export interface Stop {
@@ -77,7 +78,7 @@ function lines(s: string, max = 13): string[] {
  * The photograph is of a Ford Transit trotro in Ho, taken square from behind, with the letters that were on its rear
  * windows taken off. Every measure below is in the photograph's own pixels.
  */
-const PHOTO = { src: "/img/transport/trotro-ho.webp", w: 1600, h: 1300 };
+const PHOTO = { src: photo("/img/transport/trotro-ho.webp"), w: 1600, h: 1300 };
 /** The right-hand rear window, where the saying is lettered. */
 const GLASS = "M807 125h483q22 0 22 22v409q0 22-22 22H807q-22 0-22-22V147q0-22 22-22z";
 const PIVOT = { x: 1048, y: 586 };
