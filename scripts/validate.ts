@@ -19,6 +19,10 @@ import {
   SportSchema,
   TransportSchema,
   MarketDaySchema,
+  TopicSchema,
+  TOPIC_KINDS,
+  TOPIC_PREFIX,
+  type TopicKey,
 } from "../src/lib/schema";
 
 const DATA_DIR = path.join(process.cwd(), "data");
@@ -45,7 +49,8 @@ const collections = [
   { name: "customs", file: "customs.json", schema: z.array(CustomSchema) },
   { name: "sport", file: "sport.json", schema: z.array(SportSchema) },
   { name: "transport", file: "transport.json", schema: z.array(TransportSchema) },
-] as const;
+  ...(Object.keys(TOPIC_KINDS) as TopicKey[]).map((k) => ({ name: k, file: `${k}.json`, schema: z.array(TopicSchema) })),
+];
 
 let hasErrors = false;
 const parsed: Record<string, Array<Record<string, unknown>>> = {};
@@ -65,6 +70,14 @@ for (const col of collections) {
 
 if (hasErrors) {
   process.exit(1);
+}
+
+// Each subject collection keeps to its own prefix and kinds.
+for (const k of Object.keys(TOPIC_KINDS) as TopicKey[]) {
+  for (const t of parsed[k] ?? []) {
+    if (!String(t.id).startsWith(TOPIC_PREFIX[k])) { console.error(`❌ ${k}/${t.id} should start with ${TOPIC_PREFIX[k]}`); hasErrors = true; }
+    if (!(TOPIC_KINDS[k] as readonly string[]).includes(String(t.kind))) { console.error(`❌ ${k}/${t.id} has an unknown kind: ${t.kind}`); hasErrors = true; }
+  }
 }
 
 // Referential integrity check across the knowledge graph
@@ -139,6 +152,19 @@ for (const [colName, items] of Object.entries(parsed)) {
     for (const id of ids) if (!allIds.has(id)) { console.error(`❌ views/${view} names an unknown record: ${id}`); hasErrors = true; }
     if (new Set(ids).size !== ids.length) { console.error(`❌ views/${view} names a record twice`); hasErrors = true; }
     console.log(`✓ data/views.json ${view} (${ids.length} records)`);
+  }
+}
+
+// The Faith page's history: each moment has its year and source, and names a record only if it exists.
+{
+  const FaithYear = z.object({ year: z.string().min(3), text: z.string().min(20), relatedId: z.string().nullable(), source: z.object({ title: z.string(), institution: z.string(), url: z.string().url() }) });
+  const result = z.array(FaithYear).safeParse(loadJson("faith-years.json"));
+  if (!result.success) {
+    console.error("❌ Schema error in data/faith-years.json:", result.error.format());
+    hasErrors = true;
+  } else {
+    for (const y of result.data) if (y.relatedId && !allIds.has(y.relatedId)) { console.error(`❌ faith-years/${y.year} names an unknown record: ${y.relatedId}`); hasErrors = true; }
+    console.log(`✓ data/faith-years.json (${result.data.length} moments)`);
   }
 }
 

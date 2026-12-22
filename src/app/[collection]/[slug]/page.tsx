@@ -9,7 +9,10 @@ import { Player } from "@/components/Player";
 import { allEntries, getConnectedEntries, getEntriesForRegion, marketDays, stageWord, type UnifiedEntry } from "@/lib/data";
 import { project } from "@/lib/geo";
 import { photosOf, pictureFor, picturesOf } from "@/lib/media";
-import type { Artifact, Custom, Festival, Food, People, Place, Proverb, Recording, Region, Rhythm, Sport, Story, Transport } from "@/lib/schema";
+import type { Artifact, Custom, Festival, Food, People, Place, Proverb, Recording, Region, Rhythm, Sport, Story, Topic, Transport } from "@/lib/schema";
+import { TOPIC_KINDS } from "@/lib/schema";
+
+const isTopic = (k: string) => k in TOPIC_KINDS;
 import { collectionFor, entryFor, shareCard, getCollection, hrefFor, langCode, MONTHS, parseCoordinates, peopleName, plainCase, regionName, SITE, slugOf } from "@/lib/site";
 import { dateWords, formulas, minutes, paragraphs } from "@/lib/tales";
 import { glossOf, mapRegions, placeKind, sentenceList } from "@/lib/view";
@@ -70,6 +73,25 @@ function MiniMap({ lit = [], pin, label }: { lit?: string[]; pin?: { x: number; 
 }
 
 function Aside({ e }: { e: UnifiedEntry }) {
+  if (isTopic(e.kind)) {
+    const x = e.raw as Topic;
+    const at = x.coordinates ? parseCoordinates(x.coordinates) : null;
+    return (
+      <>
+        {at ? <MiniMap pin={{ ...project(at.lat, at.lon), kind: "site" }} label={`${x.name} on the map of Ghana`} /> : x.regionIds.length ? <MiniMap lit={x.regionIds} label={`Regions for ${x.name}`} /> : null}
+        <Facts
+          rows={[
+            ["Kind", x.kind],
+            ["Also called", x.otherNames.length ? x.otherNames.join(", ") : null],
+            [e.kind === "lives" ? "Lived" : "When", x.era],
+            ["Where", x.place],
+            ["Peoples", x.peopleIds.length ? <PeopleLinks key="p" ids={x.peopleIds} /> : null],
+            ["Regions", x.regionIds.length ? <RegionLinks key="r" ids={x.regionIds} /> : null],
+          ]}
+        />
+      </>
+    );
+  }
   switch (e.kind) {
     case "region": {
       const r = e.raw as Region;
@@ -333,6 +355,48 @@ function Words({ words }: { words: Array<{ term: string; meaning: string; langua
 }
 
 function Body({ e }: { e: UnifiedEntry }) {
+  if (isTopic(e.kind)) {
+    const x = e.raw as Topic;
+    const STEPS: Record<string, string> = { games: "How it is played", dance: "How it is danced", crafts: "How it is made" };
+    const PEOPLE: Record<string, string> = { kingdoms: "Rulers and holders", music: "Who made it", film: "Who made it" };
+    return (
+      <>
+        {x.body.length ? (
+          <section className="part stack">
+            {x.body.map((para) => (
+              <p key={para.slice(0, 40)} className="t-body">
+                {para}
+              </p>
+            ))}
+          </section>
+        ) : null}
+        {x.steps.length ? (
+          <section className="part">
+            <h2 className="t-h3">{STEPS[e.kind] ?? "Step by step"}</h2>
+            <ol className="plain steps">
+              {x.steps.map((st) => (
+                <li key={st.slice(0, 40)}>{st}</li>
+              ))}
+            </ol>
+          </section>
+        ) : null}
+        {x.people.length ? (
+          <section className="part">
+            <h2 className="t-h3">{PEOPLE[e.kind] ?? "People"}</h2>
+            <dl className="words people-list">
+              {x.people.map((p) => (
+                <div key={p.name + p.role}>
+                  <dt>{p.name}</dt>
+                  <dd className="t-mute">{p.role}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+        ) : null}
+        <Words words={x.words} />
+      </>
+    );
+  }
   switch (e.kind) {
     case "people": {
       const p = e.raw as People;
@@ -518,7 +582,7 @@ export default async function RecordPage({ params }: { params: Params }) {
   if (!e || !c) notFound();
 
   const connected = e.kind === "region" ? getEntriesForRegion(e.id) : getConnectedEntries(e).filter((x) => x.kind !== "region");
-  const photos = e.kind === "place" || e.kind === "sport" ? photosOf(e.id) : [];
+  const photos = e.kind === "place" || e.kind === "sport" || e.kind === "festival" || isTopic(e.kind) ? photosOf(e.id) : [];
   const picture = photos[0] ?? pictureFor(e.id);
   const proverb = e.kind === "proverb" ? (e.raw as Proverb) : null;
   const rhythm = e.kind === "rhythm" ? rhythmViews.find((r) => r.id === e.id) : null;

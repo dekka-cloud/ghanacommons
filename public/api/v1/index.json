@@ -4,7 +4,7 @@
   "description": "Static Open Data API for Ghanaian cultural heritage, atlas, naming systems, rhythms, proverbs, textiles, food, and curated archives.",
   "license": "CC BY-SA 4.0 / CC0",
   "version": "v1",
-  "generatedAt": "2026-12-21T12:00:00.994Z",
+  "generatedAt": "2026-12-22T07:40:46.248Z",
   "endpoints": [
     {
       "collection": "regions",
@@ -48,17 +48,17 @@
     },
     {
       "collection": "places",
-      "count": 256,
+      "count": 272,
       "endpoint": "/api/v1/places.json"
     },
     {
       "collection": "directory",
-      "count": 293,
+      "count": 299,
       "endpoint": "/api/v1/directory.json"
     },
     {
       "collection": "writings",
-      "count": 509,
+      "count": 541,
       "endpoint": "/api/v1/writings.json"
     },
     {
@@ -68,12 +68,12 @@
     },
     {
       "collection": "recordings",
-      "count": 842,
+      "count": 1109,
       "endpoint": "/api/v1/recordings.json"
     },
     {
       "collection": "customs",
-      "count": 177,
+      "count": 192,
       "endpoint": "/api/v1/customs.json"
     },
     {
@@ -90,6 +90,46 @@
       "collection": "transport",
       "count": 93,
       "endpoint": "/api/v1/transport.json"
+    },
+    {
+      "collection": "music",
+      "count": 74,
+      "endpoint": "/api/v1/music.json"
+    },
+    {
+      "collection": "film",
+      "count": 66,
+      "endpoint": "/api/v1/film.json"
+    },
+    {
+      "collection": "dance",
+      "count": 40,
+      "endpoint": "/api/v1/dance.json"
+    },
+    {
+      "collection": "games",
+      "count": 42,
+      "endpoint": "/api/v1/games.json"
+    },
+    {
+      "collection": "lives",
+      "count": 78,
+      "endpoint": "/api/v1/lives.json"
+    },
+    {
+      "collection": "kingdoms",
+      "count": 51,
+      "endpoint": "/api/v1/kingdoms.json"
+    },
+    {
+      "collection": "crafts",
+      "count": 56,
+      "endpoint": "/api/v1/crafts.json"
+    },
+    {
+      "collection": "nature",
+      "count": 56,
+      "endpoint": "/api/v1/nature.json"
     },
     {
       "collection": "symbols",
@@ -110,6 +150,11 @@
       "collection": "fashion",
       "count": 84,
       "endpoint": "/api/v1/fashion.json"
+    },
+    {
+      "collection": "faith",
+      "count": 220,
+      "endpoint": "/api/v1/faith.json"
     }
   ],
   "fullBundle": "/api/v1/all.json"

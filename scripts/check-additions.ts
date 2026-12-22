@@ -11,7 +11,7 @@ import { z } from "zod";
 import {
   ArtifactSchema, DirectoryResourceSchema, FestivalSchema, FoodSchema, NamingEntrySchema, PeopleSchema,
   PlaceSchema, ProverbSchema, RecordingSchema, RegionSchema, RhythmSchema, StorySchema, WritingSchema,
-  CustomSchema, SportSchema, TransportSchema,
+  CustomSchema, SportSchema, TransportSchema, TopicSchema, TOPIC_KINDS,
 } from "../src/lib/schema";
 
 const DATA = path.join(process.cwd(), "data");
@@ -24,6 +24,7 @@ const FILES: Record<string, z.ZodTypeAny> = {
   customs: CustomSchema, sport: SportSchema, transport: TransportSchema,
   // Film and broadcasts are staged apart from sound and join data/recordings.json when they are merged.
   footage: RecordingSchema,
+  ...Object.fromEntries(Object.keys(TOPIC_KINDS).map((k) => [k, TopicSchema])),
 };
 /** Words quoted from a source keep its punctuation, so they are left out of the check on dashes. */
 const QUOTED = ["text", "opening", "titleOriginal", "quote"];

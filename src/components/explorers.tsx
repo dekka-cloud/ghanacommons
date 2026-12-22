@@ -379,7 +379,7 @@ export function PeoplesExplorer({ peoples, regions, groups }: { peoples: PeopleV
 
 /* ------------------------------------------------------------ festivals */
 
-export function FestivalYear({ months, buildMonth }: { months: Array<Array<{ name: string; href: string; where: string; when: string }>>; buildMonth: number }) {
+export function FestivalYear({ months, buildMonth }: { months: Array<Array<{ name: string; href: string; where: string; when: string; photo?: { src: string; width: number; height: number; alt: string; credit?: string } }>>; buildMonth: number }) {
   const [now, setNow] = useState(buildMonth);
   const [on, setOn] = useState(buildMonth);
   useEffect(() => {
@@ -403,6 +403,21 @@ export function FestivalYear({ months, buildMonth }: { months: Array<Array<{ nam
           </p>
           <Stepper index={on} count={12} onStep={setOn} noun="month" />
         </div>
+        {months[on].some((f) => f.photo) && (
+          <div className="month-photos" key={`p${on}`}>
+            {months[on]
+              .filter((f) => f.photo)
+              .slice(0, 3)
+              .map((f) => (
+                <Link key={f.href} href={f.href} className="month-photo">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={f.photo!.src} width={f.photo!.width} height={f.photo!.height} alt={f.photo!.alt} loading="lazy" decoding="async" />
+                  <span className="t-small">{f.name}</span>
+                  {f.photo!.credit && <span className="t-small t-mute">Photo by {f.photo!.credit}</span>}
+                </Link>
+              ))}
+          </div>
+        )}
         {months[on].length ? (
           <Cap cap={5} noun="festivals" className="rows months-list" key={on}>
             {months[on].map((f, i) => (

@@ -4,8 +4,8 @@
   "license": "CC BY-SA 4.0 / CC0 (see individual record sources)",
   "version": "v1",
   "collection": "places",
-  "count": 256,
-  "generatedAt": "2026-12-21T12:00:00.947Z",
+  "count": 272,
+  "generatedAt": "2026-12-22T07:40:46.186Z",
   "data": [
     {
       "id": "plc-larabanga",
@@ -9374,6 +9374,605 @@
           "title": "Akosombo Textiles Limited (map data)",
           "institution": "OpenStreetMap",
           "url": "https://www.openstreetmap.org/search?query=Akosombo%20Textiles",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-action-chapel-prayer-cathedral",
+      "catalogCode": "GH-PLC-258",
+      "name": "Action Chapel Prayer Cathedral",
+      "town": "Spintex Road, Accra",
+      "coordinates": "5.6255° N, 0.1647° W",
+      "era": "Church founded 1979, on this site by 1996",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "Nicholas Duncan-Williams started a prayer fellowship in his father's house in August 1979, after studying at Benson Idahosa's Bible school in Benin City, Nigeria. It grew into Christian Action Faith Ministries, known as Action Chapel International, which is credited as the first Charismatic church in Ghana founded by a Ghanaian. Some writers give that place to Redemption Hour, which Idahosa planted in Accra after a crusade in 1978. By 1996 the church had moved its headquarters to this permanent site, which it calls the Prayer Cathedral.",
+      "architecturalNotes": "The cathedral stands on Spintex Road near Kotoka International Airport and is the headquarters of the United Denominations of Action Chapel International.",
+      "relatedIds": [
+        "rec-aodl-mensa-otabil"
+      ],
+      "sources": [
+        {
+          "title": "Action Chapel International",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Action_Chapel_International",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-lighthouse-qodesh",
+      "catalogCode": "GH-PLC-259",
+      "name": "The Qodesh, headquarters of the Lighthouse churches",
+      "town": "South Tesano, North Industrial Area, Accra",
+      "coordinates": "5.5879° N, 0.2302° W",
+      "era": "Church founded 1987 or 1988",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "Dag Heward-Mills founded Lighthouse Chapel International in Accra. Wikipedia's article on the denomination gives the year as 1987 and its article on Heward-Mills gives 1988. By 1991 the church had bought a cinema hall at Korle Gonno and made it its first cathedral. The Qodesh at South Tesano is the headquarters of the group of denominations that grew from it, now called the United Denominations Originating from the Lighthouse Group of Churches, which counts more than 7,500 churches. The church has been the subject of press investigations into its treatment of pastors in Ghana and of members in Belgium, and it has taken journalists to court.",
+      "architecturalNotes": "OpenStreetMap maps the building as Lighthouse Chapel International, Quodesh, on Otublohum Street.",
+      "relatedIds": [
+        "rec-aodl-mensa-otabil"
+      ],
+      "sources": [
+        {
+          "title": "United Denomination: Lighthouse Group of Churches",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lighthouse_Chapel_International",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Dag Heward-Mills",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dag_Heward-Mills",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Lighthouse Chapel International - Quodesh (way 514527353)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/514527353",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-icgc-christ-temple",
+      "catalogCode": "GH-PLC-260",
+      "name": "ICGC Christ Temple",
+      "town": "ICGC Drive, Abossey Okai, Accra",
+      "coordinates": "5.5566° N, 0.2297° W",
+      "era": "Church inaugurated 1984",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "Mensa Otabil's International Central Gospel Church was inaugurated in Accra on 26 February 1984, the second Charismatic church in Ghana after Action Chapel. Its first meeting of about twenty people was held in a small classroom, and from May 1986 it rented the Baden Powell Memorial Hall for ten years. That first congregation is now called Christ Temple. In March 2019 Otabil told the congregation it would move to a new site of 25 acres.",
+      "architecturalNotes": "The complex beside ICGC Drive includes the church and the Body Temple gym and sports hall.",
+      "relatedIds": [
+        "rec-aodl-mensa-otabil"
+      ],
+      "sources": [
+        {
+          "title": "History - International Central Gospel Church",
+          "institution": "International Central Gospel Church, Christ Temple",
+          "url": "https://ct.centralgospel.com/?p=20"
+        },
+        {
+          "title": "International Central Gospel Church",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/International_Central_Gospel_Church",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "ICGC Christ Temple to relocate in 2020",
+          "institution": "MyJoyOnline",
+          "url": "https://www.myjoyonline.com/icgc-christ-temple-to-relocate-in-2020/",
+          "year": "2019"
+        },
+        {
+          "title": "ICGC, Christ Temple West - Body Temple (way 879762031)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/879762031",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-pentecost-convention-centre",
+      "catalogCode": "GH-PLC-261",
+      "name": "Pentecost Convention Centre",
+      "town": "Gomoa Fetteh",
+      "coordinates": "5.4636° N, 0.4560° W",
+      "era": "Opened May 2013",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-gomoa"
+      ],
+      "summary": "The Church of Pentecost built this conference centre on about 250 acres at Gomoa Fetteh, and President John Mahama opened it in May 2013 during the church's 40th General Council meeting. The church grew from the mission that James McKeown of the Apostolic Church, Bradford, began at Asamankese in 1937, and it took the name The Church of Pentecost in 1962. The centre holds the church's camp meetings and councils, and it also houses the Pentecost Theological Seminary and the Kohinta Prayer Centre.",
+      "architecturalNotes": "There are four auditoriums. The Joseph Egyir-Paintsil Auditorium seats 5,000 and the Fred Diabene Walker Auditorium 3,000, with two smaller halls, conference rooms, guest rooms and a clinic.",
+      "relatedIds": [
+        "wri-onyinah-akan-witchcraft"
+      ],
+      "sources": [
+        {
+          "title": "Pentecost Convention Centre",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pentecost_Convention_Centre",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "The Church of Pentecost",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Church_of_Pentecost",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Pentecost Convention Center (way 839771963)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/839771963",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-st-peters-basilica-kumasi",
+      "catalogCode": "GH-PLC-262",
+      "name": "St Peter's Cathedral Basilica",
+      "town": "Roman Hill, Kumasi",
+      "coordinates": "6.6953° N, 1.6180° W",
+      "era": "Dedicated 2 June 2004",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "summary": "St Peter's is the cathedral of the Catholic Archdiocese of Kumasi and a minor basilica, and the present church was dedicated on 2 June 2004. Kumasi became an apostolic vicariate in 1932 under Hubert Paulissen of the Society of African Missions, a diocese in 1950 and an archdiocese in 2002. Peter Kwasi Sarpong, who had been bishop since 1969, became its first archbishop.",
+      "architecturalNotes": "The basilica stands in the Roman Hill quarter of Kumasi.",
+      "relatedIds": [
+        "rec-aodl-archbishop-sarpong",
+        "plc-st-joseph-basilica-elmina"
+      ],
+      "sources": [
+        {
+          "title": "St Peter's Cathedral Basilica, Kumasi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/St_Peter%27s_Cathedral_Basilica,_Kumasi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Archdiocese of Kumasi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Roman_Catholic_Archdiocese_of_Kumasi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "St Peter's Cathedral Basilica, Kumasi (Q7595206)",
+          "institution": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7595206",
+          "license": "CC0"
+        }
+      ]
+    },
+    {
+      "id": "plc-mozano",
+      "catalogCode": "GH-PLC-263",
+      "name": "Mozano, holy city of the Musama Disco Christo Church",
+      "town": "Mozano, near Gomoa Eshiem",
+      "coordinates": "5.5036° N, 0.8509° W",
+      "era": "Church founded 1922 or 1923, holy city moved here after 1948",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-fante",
+        "ppl-gomoa"
+      ],
+      "summary": "Mozano, which means God's own town, is the holy city and headquarters of the Musama Disco Christo Church. Joseph Appiah, a Fante teacher and Methodist catechist, formed the church after the Methodists dismissed him for pentecostal practices, and he later took the name Jehu-Appiah. The Concise Oxford Dictionary of World Religions dates the founding to 1923, and other accounts give 1922. After Appiah died in 1948 the holy city moved to New Mozano near Gomoa Eshiem, where members come to its holy sites and monuments.",
+      "architecturalNotes": "The church's government borrows from the Akan state, while its infant baptism, communion before dawn and hymns in Fante follow Methodist practice.",
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "Musama Disco Christo",
+          "institution": "The Concise Oxford Dictionary of World Religions, via Encyclopedia.com",
+          "url": "https://www.encyclopedia.com/religion/dictionaries-thesauruses-pictures-and-press-releases/musama-disco-christo"
+        },
+        {
+          "title": "UCC students visit Mozano",
+          "institution": "Daily Graphic",
+          "url": "https://www.graphic.com.gh/news/general-news/ucc-students-visit-mozano.html",
+          "year": "2015"
+        },
+        {
+          "title": "Mozano (node 8710898885)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/node/8710898885",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-accra-ghana-temple",
+      "catalogCode": "GH-PLC-264",
+      "name": "Accra Ghana Temple",
+      "town": "Independence Avenue, North Ridge, Accra",
+      "coordinates": "5.5675° N, 0.1937° W",
+      "era": "Dedicated 11 January 2004",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "The first temple of the Church of Jesus Christ of Latter-day Saints in West Africa was announced in February 1998 and dedicated by the church's president, Gordon B. Hinckley, on 11 January 2004. It came after a period of fast growth in Ghana and a freeze on the church's activities in 1989 and 1990, when members met in secret in their homes. About 17,000 people, among them President John Kufuor, toured it before the dedication.",
+      "architecturalNotes": "A single-storey building of about 17,500 square feet on a six-acre site at Independence Avenue and Liberation Road, finished in makore wood and granite, with a missionary training centre beside it.",
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "Accra Ghana Temple",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Accra_Ghana_Temple",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Accra Ghana Temple (way 295287636)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/295287636",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-tamale-central-mosque",
+      "catalogCode": "GH-PLC-265",
+      "name": "Tamale Central Mosque",
+      "town": "Gukpegu Road, Tamale",
+      "coordinates": "9.4018° N, 0.8411° W",
+      "era": "More than 150 years old by a 2013 account, rebuilt three times",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-northern"
+      ],
+      "peopleIds": [
+        "ppl-dagomba",
+        "ppl-hausa-zongo"
+      ],
+      "summary": "The central mosque of Tamale draws worshippers from the city's other mosques for afternoon and evening prayers, and most of all on Fridays. When NYU's Africa Dispatch visited in 2013, the mosque said it had been open for more than 150 years and had been rebuilt three times. Clocks on its walls show the times of prayer.",
+      "architecturalNotes": "The present building is three storeys high, with patterned prayer mats laid over cream tiles.",
+      "relatedIds": [
+        "plc-tamale-central-market"
+      ],
+      "sources": [
+        {
+          "title": "Tamale's Central Mosque",
+          "institution": "Africa Dispatch, NYU Journalism",
+          "url": "https://nyujournalismprojects.org/africadispatch/?p=553",
+          "year": "2013"
+        },
+        {
+          "title": "Central Mosque (way 155694585)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/155694585",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-anbariya-mosque-tamale",
+      "catalogCode": "GH-PLC-266",
+      "name": "Afa Ajura (Anbariya) Mosque",
+      "town": "North High Street, Tamale",
+      "coordinates": "9.4144° N, 0.8417° W",
+      "era": "Anbariyya institute founded in the 1940s",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-northern"
+      ],
+      "peopleIds": [
+        "ppl-dagomba"
+      ],
+      "summary": "Yusuf Soalih Ajura, called Afa Ajura (about 1909 to 2004), founded the Anbariyya Islamic Institute in Tamale in the 1940s and led a Sunni reform movement that rejected practices he held to come from before Islam. His followers became the Anbariya Sunni Community, which Saeed Abubakr Zakaria has led since 2007, and the mosque named after Afa Ajura is its centre in Tamale.",
+      "architecturalNotes": "OpenStreetMap maps it as Afa Ajura Mosque and Wikidata as Ambariya Mosque.",
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "Yusuf Soalih Ajura",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Afa_Ajura",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Afa Ajura Mosque (way 154225765)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/154225765",
+          "license": "ODbL 1.0"
+        },
+        {
+          "title": "Ambariya Mosque (Q121698287)",
+          "institution": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q121698287",
+          "license": "CC0"
+        }
+      ]
+    },
+    {
+      "id": "plc-madina-central-mosque",
+      "catalogCode": "GH-PLC-267",
+      "name": "Madina Central Mosque",
+      "town": "Madina, Accra",
+      "coordinates": "5.6792° N, 0.1639° W",
+      "era": "Established after 1959",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-hausa-zongo"
+      ],
+      "summary": "Madina, north of Accra beside the University of Ghana, was founded by people of many origins led by Alhaji Seidu Kardo, and its central mosque was established after 1959. It is the main mosque of the La Nkwantanang Madina municipality for Friday prayers, and it runs a basic school and a madrasa for the study of the Qur'an. Almsgiving is common around the mosque, and researchers have used it as a case study of begging in Ghana.",
+      "architecturalNotes": "The Islamic University College, Ghana, is also in Madina.",
+      "relatedIds": [
+        "plc-abossey-okai-mosque",
+        "plc-ghana-national-mosque",
+        "plc-madina-market"
+      ],
+      "sources": [
+        {
+          "title": "Madina Mosque (Accra)",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Madina_Mosque_(Accra)",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Madina, Ghana",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Madina,_Ghana",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-antoa-nyamaa",
+      "catalogCode": "GH-PLC-268",
+      "name": "Antoa Nyamaa shrine",
+      "town": "Antoa, Kwabre East",
+      "coordinates": "6.7575° N, 1.5250° W",
+      "era": "Pre-colonial to present",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "summary": "Antoa Nyamaa, which its elders call Antoa Anyaman, is a river god whose shrine stands on a stream reached by a farm path from Antoa, north-east of Kumasi. It is known across Ghana as a god of oaths and curses: anyone who curses another in its name opens a case that both must answer, the elders hear it at the stool house, and the guilty party confesses at the stream, where a fowl is sacrificed. The priests come from one family, separate from the chief's. Antoa elders told historians in 2008 that their chief Sarkodie Date was guided by the stream when he went to Akwamu to bring Osei Tutu home to be king.",
+      "architecturalNotes": "The stream's water may not be carried away, so every rite is held at the stream itself.",
+      "relatedIds": [
+        "cus-asante-abosom",
+        "rec-aodl-asokore-mamponghene",
+        "plc-okomfo-anokye-sword"
+      ],
+      "sources": [
+        {
+          "title": "Visit with Nana Kwame Owusu-Agyeman I, Antoahene",
+          "institution": "African Online Digital Library, Michigan State University (TrustAfrica Religious Tolerance in Ghana Project)",
+          "url": "https://aodl.org/islamictolerance/asantehistory/object/171-630-8/",
+          "year": "2008"
+        },
+        {
+          "title": "Antoa Nyamaa",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Antoa_Nyamaa",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Antoa (node 7467864515)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/node/7467864515",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-malshegu-grove",
+      "catalogCode": "GH-PLC-269",
+      "name": "Malshegu sacred grove",
+      "town": "Malshegu, on the Tamale to Kumbungu road",
+      "coordinates": "9.4813° N, 0.8840° W",
+      "era": "Early 18th century to present",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-northern"
+      ],
+      "peopleIds": [
+        "ppl-dagomba"
+      ],
+      "summary": "Families settled together at Malshegu, north of Tamale, in the early 18th century to defend themselves against slave and livestock raiders from the north, and they believed their god Kpalevorgu, present in a boulder under a large baobab, helped them drive the raiders off. Their priest set aside about 0.8 hectares of forest around the boulder as the god's home, and the community has kept it uncut for nearly three centuries. Only the priest, called the Kpalna, and his aides go in regularly, to pray for the village and gather medicinal plants, and others enter only for the twice-yearly rites for Kpalevorgu. A 1991 World Resources Institute study called it the largest sacred grove in northern Ghana.",
+      "architecturalNotes": "The Tamale to Kumbungu road, built in the 1930s, passes within fifteen feet of the grove. When power lines reached the Tamale waterworks in the early 1950s they were routed around it, and the priest later added 0.2 hectares of buffer land where farming and grazing are banned.",
+      "relatedIds": [
+        "plc-tano-boase",
+        "plc-buoyem"
+      ],
+      "sources": [
+        {
+          "title": "Religious beliefs and environmental protection: the Malshegu sacred grove in northern Ghana (Dorm-Adzobu, Ampadu-Agyei and Veit)",
+          "institution": "World Resources Institute and African Centre for Technology Studies",
+          "url": "https://s3.amazonaws.com/berkley-center/910701ReligiousBeliefsandEnvironmentalProtectionMalsheguGroveGhana.pdf",
+          "year": "1991"
+        },
+        {
+          "title": "Malishegu",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malishegu",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Malshegu (node 11123991585)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/node/11123991585",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-nogokpo",
+      "catalogCode": "GH-PLC-270",
+      "name": "Torgbui Zakadza temple, Nogokpo",
+      "town": "Nogokpo, Ketu South",
+      "coordinates": "6.0921° N, 1.0720° E",
+      "era": "Pre-colonial to present",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "summary": "Nogokpo, on the coastal highway in Ketu South, is home to the Torgbui Zakadza temple, also called a Yewe temple, where people come to seek justice, recover lost money and ask for success in business. Its custodians say Kwame Nkrumah came in 1956 before the election and later paid to enlarge it. Accounts of the founding differ: Wikipedia says a war captain, Torgbui Saba Tritriku Agbo, brought the thunder god Zakadza from Dahomey, while the town's spokesman told the Daily Graphic in 2023 that the people came from Notsie by way of Agbozume. In 2023 the town's leaders gave Bishop Charles Agyinasare an ultimatum after he called Nogokpo the demonic headquarters of the Volta Region.",
+      "architecturalNotes": "The spokesman told the Daily Graphic that it is a temple, not a shrine, and that only animals are offered there.",
+      "relatedIds": [
+        "wri-wright-ewe-religion-klikor",
+        "plc-agbozume"
+      ],
+      "sources": [
+        {
+          "title": "Nogokpo: Land of beauty and harmony",
+          "institution": "Daily Graphic",
+          "url": "https://www.graphic.com.gh/lifestyle/life/nogokpo-land-of-beauty-and-harmony.html",
+          "year": "2023"
+        },
+        {
+          "title": "Nogokpo",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nogokpo",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Nogokpo (node 3253821174)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/node/3253821174",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-lake-bosomtwe",
+      "catalogCode": "GH-PLC-271",
+      "name": "Lake Bosomtwe",
+      "town": "Abono and about thirty lakeside villages",
+      "coordinates": "6.5056° N, 1.4092° W",
+      "era": "Crater about 1.07 million years old, sacred lake to the Asante",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "summary": "Lake Bosomtwe, Ghana's only natural lake, fills a meteorite crater about 10.5 kilometres across, some 30 kilometres south-east of Kumasi. The Asante hold it sacred: by tradition the souls of the dead come here to bid farewell to the earth goddess Asase Yaa, and for that reason fishing is allowed only from wooden planks. About 70,000 people live in the thirty or so villages around the shore.",
+      "architecturalNotes": "Lake sediments show that the water fell so low until about 300 years ago that forest grew in the basin, which matches local tradition.",
+      "relatedIds": [
+        "cus-asante-abosom"
+      ],
+      "sources": [
+        {
+          "title": "Lake Bosumtwi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lake_Bosumtwi",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-tafi-atome",
+      "catalogCode": "GH-PLC-272",
+      "name": "Tafi Atome sacred grove and monkey sanctuary",
+      "town": "Tafi Atome, Afadzato South",
+      "coordinates": "6.9050° N, 0.3870° E",
+      "era": "Sacred for about two centuries, sanctuary from 1993",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-tafi"
+      ],
+      "summary": "The forest around Tafi Atome, 43 kilometres south of Hohoe, is home to mona monkeys that the village has held sacred for about two centuries as messengers of the gods. In 1993, with a Peace Corps volunteer, the community made the grove a sanctuary that visitors can tour, and from 1996 it worked with public bodies and charities to protect the forest. The monkey numbers have grown since.",
+      "architecturalNotes": "A new reception area, pavilions and a bamboo and wire fence were added in November 2020.",
+      "relatedIds": [
+        "ppl-tafi",
+        "plc-boabeng-fiema"
+      ],
+      "sources": [
+        {
+          "title": "Tafi Atome Monkey Sanctuary",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tafi_Atome_Monkey_Sanctuary",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Tafi Atome Wildlife Monkey Sanctuary (node 1794371182)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/node/1794371182",
+          "license": "ODbL 1.0"
+        }
+      ]
+    },
+    {
+      "id": "plc-bahai-centre-accra",
+      "catalogCode": "GH-PLC-273",
+      "name": "Bahá'í National Centre",
+      "town": "Anyemi Kpakpa Road, Asylum Down, Accra",
+      "coordinates": "5.5720° N, 0.2041° W",
+      "era": "Faith arrived 1951, national headquarters bought 1969",
+      "category": "Sacred & Vernacular Architecture",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "The Bahá'í Faith reached the Gold Coast in 1951, when Ethel Robertson Stephens came to live there for a year, and Albert Buapiah of Topremang became the first Ghanaian Bahá'í in October 1953. In 1969 the community bought a national headquarters in Accra, which was dedicated at its first national convention in April 1970, when the National Spiritual Assembly of Ghana was formed. The national centre today is in Asylum Down.",
+      "architecturalNotes": "OpenStreetMap maps the centre as a place of worship at number 36 Anyemi Kpakpa Road.",
+      "relatedIds": [
+        "plc-hindu-monastery-africa",
+        "plc-house-of-israel-synagogue"
+      ],
+      "sources": [
+        {
+          "title": "Ghana",
+          "institution": "Bahaipedia",
+          "url": "https://bahaipedia.org/Ghana"
+        },
+        {
+          "title": "The Bahá'í Faith in Ghana",
+          "institution": "Bahá'í International Community",
+          "url": "https://www.bahai.org/national-communities/ghana"
+        },
+        {
+          "title": "Bahai Faith National Centre (way 713818928)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/713818928",
           "license": "ODbL 1.0"
         }
       ]

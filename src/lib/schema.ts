@@ -347,6 +347,41 @@ export const TransportSchema = z.object({
   sources: z.array(SourceSchema).min(1),
 });
 
+/** The kinds of record each of the subject collections holds. Every one of them shares TopicSchema. */
+export const TOPIC_KINDS = {
+  music: ["Genre", "Musician", "Band", "Record", "Venue"],
+  film: ["Film", "Filmmaker", "Studio", "Station", "Programme", "Theatre"],
+  dance: ["Dance"],
+  games: ["Game"],
+  lives: ["Person"],
+  kingdoms: ["Kingdom", "Office", "Event"],
+  crafts: ["Craft", "Town", "Maker"],
+  nature: ["Animal", "Plant", "Park", "Water", "Grove"],
+} as const;
+export type TopicKey = keyof typeof TOPIC_KINDS;
+export const TOPIC_PREFIX: Record<TopicKey, string> = { music: "mus-", film: "flm-", dance: "dnc-", games: "gam-", lives: "lif-", kingdoms: "kng-", crafts: "crf-", nature: "nat-" };
+
+/** A genre, film, dance, game, life, kingdom, craft or living thing: one shape for the subject collections. */
+export const TopicSchema = z.object({
+  id: z.string(),
+  catalogCode: z.string(),
+  name: z.string(),
+  otherNames: z.array(z.string()).default([]),
+  kind: z.string(),
+  era: z.string().optional(),
+  place: z.string().optional(),
+  coordinates: z.string().optional(),
+  regionIds: z.array(z.string()).default([]),
+  peopleIds: z.array(z.string()).default([]),
+  summary: z.string(),
+  body: z.array(z.string()).default([]),
+  steps: z.array(z.string()).default([]),
+  words: z.array(z.object({ term: z.string(), meaning: z.string(), language: z.string().optional() })).default([]),
+  people: z.array(z.object({ name: z.string(), role: z.string() })).default([]),
+  relatedIds: z.array(z.string()).default([]),
+  sources: z.array(SourceSchema).min(1),
+});
+
 export type Source = z.infer<typeof SourceSchema>;
 export type Region = z.infer<typeof RegionSchema>;
 export type People = z.infer<typeof PeopleSchema>;
@@ -363,5 +398,6 @@ export type Custom = z.infer<typeof CustomSchema>;
 export type MarketDay = z.infer<typeof MarketDaySchema>;
 export type Sport = z.infer<typeof SportSchema>;
 export type Transport = z.infer<typeof TransportSchema>;
+export type Topic = z.infer<typeof TopicSchema>;
 export type Story = z.infer<typeof StorySchema>;
 export type Recording = z.infer<typeof RecordingSchema>;

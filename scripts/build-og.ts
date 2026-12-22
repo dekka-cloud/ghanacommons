@@ -15,6 +15,8 @@ import { still, surface, swell, type Voice } from "../src/lib/wave";
 import { GEO } from "../src/lib/geo";
 import { petals } from "../src/lib/wheel";
 import { collections, symbols } from "../src/lib/site";
+import { TOPIC_PREFIX } from "../src/lib/schema";
+import { photo as mediaUrl } from "../src/lib/photo";
 import { glossOf, tourPins } from "../src/lib/view";
 import { PLACE_KINDS } from "../src/components/instruments";
 
@@ -284,7 +286,7 @@ const rhythm = (id: string) => rhythms.find((r) => r.id === id) ?? rhythms[0];
 const agbadza = rhythm("rhy-agbadza");
 const soft = (hue: number) => hueHex(hue, 0.94, 0.04);
 
-type Pictures = { object: string; market: string; match: string; routes: string; head: string; cloth: string };
+type Pictures = { object: string; market: string; match: string; routes: string; head: string; cloth: string; mosque: string };
 
 const MARKS: Record<string, (accent: string, hue: number, pictures: Pictures) => Node | null> = {
   regions: (a) => map(a, { on: "reg-ashanti" }),
@@ -307,11 +309,22 @@ const MARKS: Record<string, (accent: string, hue: number, pictures: Pictures) =>
   transport: (_a, _hue, pictures) => photo(pictures.routes, 470, 336, "contain"),
   art: (_a, _hue, pictures) => photo(pictures.head, 360, 400, "contain"),
   fashion: (_a, _hue, pictures) => photo(pictures.cloth, 300, 440, "contain"),
+  faith: (_a, _hue, pictures) => photo(pictures.mosque, 470, 330, "cover"),
 };
 
-/** Reads a picture from public/img as a PNG the renderer can draw. */
+/** Raised when a photograph can't be fetched, as in a build network that can't reach the media server. */
+class Offline extends Error {}
+
+/** Reads a picture as a PNG the renderer can draw: from public/img when it is there, otherwise from the library's bucket. */
 async function picture(file: string, w: number, hgt: number, fit: "cover" | "contain"): Promise<string> {
-  const png = await sharp(path.join(process.cwd(), "public", "img", file))
+  const local = path.join(process.cwd(), "public", "img", file);
+  let input: string | Buffer = local;
+  if (!fs.existsSync(local)) {
+    const res = await fetch(mediaUrl(`/img/${file}`), { signal: AbortSignal.timeout(20000) }).catch(() => null);
+    if (!res?.ok) throw new Offline(`${file}: ${res ? res.status : "no answer"} from the media server`);
+    input = Buffer.from(await res.arrayBuffer());
+  }
+  const png = await sharp(input)
     .resize(w * 2, hgt * 2, { fit, background: { r: 255, g: 255, b: 255, alpha: 0 } })
     .png()
     .toBuffer();
@@ -357,7 +370,17 @@ async function main() {
     routes: routeMap(hueHex(165)),
     head: await picture("objects/1990.22.webp", 360, 400, "contain"),
     cloth: await picture("objects/mia-99-91.webp", 300, 440, "contain"),
+    mosque: await picture("places/plc-larabanga.webp", 470, 330, "cover"),
   };
+  // The subject collections show the first landscape photograph of one of their records, when they have one.
+  const gallery = JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "place-photos.json"), "utf8")) as Array<{ placeId: string; src: string; width: number; height: number }>;
+  for (const [key, prefix] of Object.entries(TOPIC_PREFIX)) {
+    const pic = gallery.find((g) => g.placeId.startsWith(prefix) && g.width > g.height);
+    if (pic && !MARKS[key]) {
+      const src = await picture(pic.src.replace(/^\/img\//, ""), 470, 330, "cover");
+      MARKS[key] = () => photo(src, 470, 330, "cover");
+    }
+  }
   for (const c of collections) {
     const accent = c.key === "symbols" ? INK : hueHex(c.hue);
     await write(c.key, card(c.title, MARKS[c.key]?.(accent, c.hue, pictures) ?? null, 132));
@@ -366,6 +389,11 @@ async function main() {
 }
 
 main().catch((error) => {
+  // The cards are committed with the photographs they show, so a build that can't fetch them keeps the committed ones.
+  if (error instanceof Offline) {
+    console.warn(`Share cards kept as committed: ${error.message}`);
+    process.exit(0);
+  }
   console.error(error);
   process.exit(1);
 });

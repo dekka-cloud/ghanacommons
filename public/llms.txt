@@ -15,17 +15,26 @@ Every record names its sources. The text and data are under CC BY-SA 4.0, and ea
 - [Objects](https://ghanacommons.org/objects/): Cloth, gold, stools and regalia in open museum collections. 38 records, as JSON at https://ghanacommons.org/api/v1/artifacts.json
 - [Symbols](https://ghanacommons.org/symbols/): Adinkra and the symbols of the Ewe, Ga and Dagomba, each with its meaning. 222 records, as JSON at https://ghanacommons.org/api/v1/symbols.json
 - [Food](https://ghanacommons.org/food/): Dishes and ingredients by region. 303 records, as JSON at https://ghanacommons.org/api/v1/food.json
-- [Places](https://ghanacommons.org/places/): Forts, mosques, shrines, palaces and other historic places, with coordinates. 256 records, as JSON at https://ghanacommons.org/api/v1/places.json
-- [Archives](https://ghanacommons.org/archives/): Outside archives, museums and collections that hold Ghanaian material. 293 records, as JSON at https://ghanacommons.org/api/v1/directory.json
-- [Reading](https://ghanacommons.org/reading/): Books and papers on Ghanaian history and culture, some readable on the site. 509 records, as JSON at https://ghanacommons.org/api/v1/writings.json
+- [Places](https://ghanacommons.org/places/): Forts, mosques, shrines, palaces and other historic places, with coordinates. 272 records, as JSON at https://ghanacommons.org/api/v1/places.json
+- [Archives](https://ghanacommons.org/archives/): Outside archives, museums and collections that hold Ghanaian material. 299 records, as JSON at https://ghanacommons.org/api/v1/directory.json
+- [Reading](https://ghanacommons.org/reading/): Books and papers on Ghanaian history and culture, some readable on the site. 541 records, as JSON at https://ghanacommons.org/api/v1/writings.json
 - [Stories](https://ghanacommons.org/stories/): Ananse tales, origin stories and legends, with the full text where the printed source is out of copyright. 258 records, as JSON at https://ghanacommons.org/api/v1/stories.json
-- [Recordings](https://ghanacommons.org/recordings/): Sound and film from the Gold Coast and Ghana, each with its holder, its licence and where to play it. 842 records, as JSON at https://ghanacommons.org/api/v1/recordings.json
-- [Customs](https://ghanacommons.org/customs/): Birth, naming, puberty, marriage, chieftaincy, funeral and belief customs, people by people, with the words each people uses. 177 records, as JSON at https://ghanacommons.org/api/v1/customs.json
+- [Recordings](https://ghanacommons.org/recordings/): Sound and film from the Gold Coast and Ghana, each with its holder, its licence and where to play it. 1109 records, as JSON at https://ghanacommons.org/api/v1/recordings.json
+- [Customs](https://ghanacommons.org/customs/): Birth, naming, puberty, marriage, chieftaincy, funeral and belief customs, people by people, with the words each people uses. 192 records, as JSON at https://ghanacommons.org/api/v1/customs.json
 - [Markets](https://ghanacommons.org/markets/): Markets with their history and coordinates. The days each market meets are at /api/v1/market-days.json. 31 records, as JSON at https://ghanacommons.org/api/v1/markets.json
 - [Transport](https://ghanacommons.org/transport/): Trotros, lorry stations, unions and the slogans painted on vehicles. 93 records, as JSON at https://ghanacommons.org/api/v1/transport.json
 - [Art](https://ghanacommons.org/art/): Carving, painting, coffins and contemporary art, with galleries, artists' talks, writing and the collections that hold more. Each record also sits in its own collection. 57 records, as JSON at https://ghanacommons.org/api/v1/art.json
 - [Fashion](https://ghanacommons.org/fashion/): Kente, smocks, beads, wax prints and hairstyles, with weaving towns, bead markets, fashion weeks, films and writing. Each record also sits in its own collection. 84 records, as JSON at https://ghanacommons.org/api/v1/fashion.json
+- [Faith](https://ghanacommons.org/faith/): Mosques, churches, shrines and sacred groves, the rites and holy days of each faith, recordings, books and the archives that hold more. Each record also sits in its own collection. 220 records, as JSON at https://ghanacommons.org/api/v1/faith.json
 - [Sport](https://ghanacommons.org/sport/): Matches, titles, teams and athletes in football, boxing and athletics. 43 records, as JSON at https://ghanacommons.org/api/v1/sport.json
+- [Music](https://ghanacommons.org/music/): Highlife, palm-wine, gospel, hiplife and the music since, with musicians, bands, records and venues. 74 records, as JSON at https://ghanacommons.org/api/v1/music.json
+- [Film and radio](https://ghanacommons.org/film/): Films from the Gold Coast Film Unit to the video era, filmmakers, studios, stations and programmes. 66 records, as JSON at https://ghanacommons.org/api/v1/film.json
+- [Dance](https://ghanacommons.org/dance/): Dances by people and occasion, with how each is danced and the rhythm it goes with. 40 records, as JSON at https://ghanacommons.org/api/v1/dance.json
+- [Games](https://ghanacommons.org/games/): Oware, ampe and the other games played in Ghana, with their rules. 42 records, as JSON at https://ghanacommons.org/api/v1/games.json
+- [Lives](https://ghanacommons.org/lives/): Rulers, priests, writers, scientists, artists and athletes Ghana remembers. 78 records, as JSON at https://ghanacommons.org/api/v1/lives.json
+- [Kingdoms](https://ghanacommons.org/kingdoms/): The states and chiefdoms before the colony, the offices of chieftaincy and the events that shaped them. 51 records, as JSON at https://ghanacommons.org/api/v1/kingdoms.json
+- [Crafts](https://ghanacommons.org/crafts/): Weaving, beads, carving, pottery and smithing, with the towns that make them and how the work is done. 56 records, as JSON at https://ghanacommons.org/api/v1/crafts.json
+- [Nature](https://ghanacommons.org/nature/): Sacred groves, animals, plants, rivers and parks, and what people believe about them. 56 records, as JSON at https://ghanacommons.org/api/v1/nature.json
 
 ## Data
 
@@ -40,7 +49,7 @@ Every record names its sources. The text and data are under CC BY-SA 4.0, and ea
 
 ## How records link
 
-Each record has an `id` whose prefix names its collection (`reg-`, `ppl-`, `nam-`, `rhy-`, `fest-`, `prv-`, `art-`, `food-`, `plc-`, `dir-`, `wri-`, `sto-`, `rec-`, `cus-`, `spt-`, `trn-`). `regionIds` and `peopleIds` place a record, and `relatedIds` points at records in any collection.
+Each record has an `id` whose prefix names its collection (`reg-`, `ppl-`, `nam-`, `rhy-`, `fest-`, `prv-`, `art-`, `food-`, `plc-`, `dir-`, `wri-`, `sto-`, `rec-`, `cus-`, `spt-`, `trn-`, `mus-`, `flm-`, `dnc-`, `gam-`, `lif-`, `kng-`, `crf-`, `nat-`). `regionIds` and `peopleIds` place a record, and `relatedIds` points at records in any collection.
 
 ## Source
 
