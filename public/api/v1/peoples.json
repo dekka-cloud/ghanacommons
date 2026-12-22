@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "peoples",
   "count": 206,
-  "generatedAt": "2026-12-22T16:14:28.896Z",
+  "generatedAt": "2026-12-22T16:23:07.488Z",
   "data": [
     {
       "id": "ppl-akan",
@@ -56,7 +56,11 @@
         "rhy-adowa",
         "rhy-kete",
         "rhy-apatampa",
-        "food-fufu"
+        "food-fufu",
+        "kng-asante",
+        "kng-akuapem",
+        "lng-akyem",
+        "kng-kwahu"
       ],
       "sources": [
         {
@@ -69,7 +73,8 @@
           "institution": "Revue Colligo",
           "url": "https://revue-colligo.fr/images/sampledata/Colligo2_2/Article_2-2_Crappier_et_al.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/akan/"
     },
     {
       "id": "ppl-ga-adangbe",
@@ -113,7 +118,14 @@
         "rhy-kpanlogo",
         "food-kpokpoi",
         "art-krobo-beads",
-        "art-ga-samai"
+        "art-ga-samai",
+        "pln-accra",
+        "lng-agotime",
+        "kng-teshie",
+        "kng-nungua",
+        "lng-dangme",
+        "lng-klogbi",
+        "dnc-kpanlogo"
       ],
       "sources": [
         {
@@ -126,7 +138,8 @@
           "institution": "Ghanaian Symbols",
           "url": "https://ghanaiansymbols.org/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/ga-adangbe/"
     },
     {
       "id": "ppl-ewe",
@@ -169,7 +182,10 @@
         "rhy-borborbor",
         "art-ewe-adanudo",
         "food-akple",
-        "plc-fort-prinzenstein"
+        "plc-fort-prinzenstein",
+        "nat-keta-lagoon",
+        "kng-agotime",
+        "crf-ewe-kente-weaving"
       ],
       "sources": [
         {
@@ -182,7 +198,8 @@
           "institution": "Brown University Library",
           "url": "https://library.brown.edu/cds/koetting"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/ewe/"
     },
     {
       "id": "ppl-mole-dagbani",
@@ -229,7 +246,10 @@
         "rhy-takai",
         "food-tuo-zaafi",
         "food-tubani",
-        "plc-nalerigu-wall"
+        "plc-nalerigu-wall",
+        "kng-mamprugu",
+        "kng-dagbon",
+        "kng-nanun"
       ],
       "sources": [
         {
@@ -242,7 +262,8 @@
           "institution": "Ghana Museums and Monuments Board",
           "url": "https://gmmb.gov.gh/nalerigu-defence-wall/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/mole-dagbani/"
     },
     {
       "id": "ppl-frafra",
@@ -280,7 +301,14 @@
         "plc-tongo-hills",
         "plc-sirigu",
         "plc-navrongo-cathedral",
-        "food-dawadawa"
+        "food-dawadawa",
+        "crf-bolga-basket-weaving",
+        "kng-bolgatanga",
+        "kng-navrongo",
+        "pln-sirigu",
+        "pln-tongo",
+        "pln-sandema",
+        "lng-buli"
       ],
       "sources": [
         {
@@ -288,7 +316,8 @@
           "institution": "UNESCO World Heritage Tentative List",
           "url": "https://whc.unesco.org/en/tentativelists/1392/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/frafra/"
     },
     {
       "id": "ppl-gonja-guan",
@@ -328,7 +357,12 @@
         "fest-aboakyir",
         "fest-damba",
         "plc-larabanga",
-        "plc-salaga"
+        "plc-salaga",
+        "lng-cherepon",
+        "kng-gonja",
+        "pln-larteh",
+        "kng-krachi",
+        "kng-effutu"
       ],
       "sources": [
         {
@@ -336,7 +370,8 @@
           "institution": "World Monuments Fund",
           "url": "https://www.wmf.org/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/gonja-guan/"
     },
     {
       "id": "ppl-nzema-ahanta",
@@ -367,7 +402,10 @@
       ],
       "relatedIds": [
         "fest-kundum",
-        "plc-nzulezo"
+        "plc-nzulezo",
+        "lng-nzema",
+        "kng-ahanta",
+        "pln-nzulezo"
       ],
       "sources": [
         {
@@ -380,7 +418,8 @@
           "institution": "UNESCO World Heritage Tentative List",
           "url": "https://whc.unesco.org/en/tentativelists/1394/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/nzema-ahanta/"
     },
     {
       "id": "ppl-dagaaba-sissala",
@@ -417,7 +456,10 @@
         "plc-wa-naa-palace",
         "plc-gwollu-wall",
         "plc-nandom-basilica",
-        "food-tuo-zaafi"
+        "food-tuo-zaafi",
+        "kng-lawra",
+        "kng-nandom",
+        "kng-jirapa"
       ],
       "sources": [
         {
@@ -430,7 +472,8 @@
           "institution": "Upper West RCC",
           "url": "https://uwrcc.gov.gh/region/tourism"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/dagaaba-sissala/"
     },
     {
       "id": "ppl-bono-sefwi",
@@ -467,7 +510,13 @@
         "fest-apoo",
         "fest-alluolue",
         "plc-tano-boase",
-        "food-fufu"
+        "food-fufu",
+        "kng-bono-manso",
+        "kng-techiman",
+        "kng-sefwi-wiawso",
+        "kng-wenchi",
+        "kng-sunyani",
+        "lng-sehwi"
       ],
       "sources": [
         {
@@ -475,7 +524,8 @@
           "institution": "National Commission on Culture",
           "url": "https://ghanaculture.gov.gh/bono-east-region/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/bono-sefwi/"
     },
     {
       "id": "ppl-asante",
@@ -523,7 +573,15 @@
         "rhy-adowa",
         "rhy-kete",
         "rhy-fontomfrom",
-        "food-fufu"
+        "food-fufu",
+        "lif-okomfo-anokye",
+        "kng-golden-stool",
+        "wri-mcleod-the-asante",
+        "lif-osei-tutu",
+        "kng-asante",
+        "pln-kumasi",
+        "pln-manhyia",
+        "fest-awukudae"
       ],
       "sources": [
         {
@@ -560,7 +618,8 @@
           "institution": "Omniglot",
           "url": "https://www.omniglot.com/language/phrases/twi.htm"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/asante/"
     },
     {
       "id": "ppl-fante",
@@ -599,7 +658,14 @@
         "food-kenkey",
         "food-fante-fante",
         "plc-cape-coast",
-        "plc-elmina"
+        "plc-elmina",
+        "kng-oguaa",
+        "kng-mankessim",
+        "kng-edina",
+        "kng-anomabo",
+        "sch-asanteman-senior-high-school",
+        "kng-eguafo",
+        "kng-asebu"
       ],
       "sources": [
         {
@@ -626,7 +692,8 @@
           "url": "https://www.livelingua.com/peace-corps/Fante/Peace%20Corps%20Spoken%20Fante%20for%20Non-Fante%20Beginners.pdf",
           "year": "1974"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/fante/"
     },
     {
       "id": "ppl-akuapem",
@@ -653,7 +720,12 @@
         "ppl-akan",
         "ppl-gonja-guan",
         "ppl-larteh-okere",
-        "fest-odwira"
+        "fest-odwira",
+        "lng-akuapem-twi",
+        "pln-larteh",
+        "pln-abiriw",
+        "pln-adukrom",
+        "lng-akyem"
       ],
       "sources": [
         {
@@ -686,7 +758,8 @@
           "url": "https://journals.uew.edu.gh/index.php/jaac/article/download/556/337",
           "year": "2020"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/akuapem/"
     },
     {
       "id": "ppl-akyem",
@@ -709,7 +782,13 @@
       ],
       "greetings": [],
       "relatedIds": [
-        "ppl-akan"
+        "ppl-akan",
+        "kng-akyem-abuakwa",
+        "nat-birim-river",
+        "kng-akyem-kotoku",
+        "kng-akyem-bosome",
+        "kng-adanse",
+        "pln-kibi"
       ],
       "sources": [
         {
@@ -735,7 +814,8 @@
           "url": "https://channelonenewsonline.com/2026/07/04/govt-delegation-joins-okyenhene-for-2026-ohum-festival-in-kyebi/",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/akyem/"
     },
     {
       "id": "ppl-kwahu",
@@ -758,7 +838,9 @@
       "greetings": [],
       "relatedIds": [
         "ppl-akan",
-        "fest-akwasidae"
+        "fest-akwasidae",
+        "nat-lake-volta",
+        "pln-abetifi"
       ],
       "sources": [
         {
@@ -779,7 +861,8 @@
           "url": "https://gna.org.gh/2026/03/kwahu-easter-when-a-mountain-ridge-becomes-ghanas-seasonal-city/",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/kwahu/"
     },
     {
       "id": "ppl-wassa",
@@ -800,7 +883,9 @@
       ],
       "greetings": [],
       "relatedIds": [
-        "ppl-akan"
+        "ppl-akan",
+        "pln-wassa-akropong",
+        "lng-wasa"
       ],
       "sources": [
         {
@@ -827,7 +912,8 @@
           "url": "https://www.modernghana.com/news/546812/new-paramount-chief-for-wassa-amenfi.html",
           "year": "2014"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/wassa/"
     },
     {
       "id": "ppl-ahanta",
@@ -850,7 +936,15 @@
       "greetings": [],
       "relatedIds": [
         "ppl-nzema-ahanta",
-        "fest-kundum"
+        "fest-kundum",
+        "pln-princes-town",
+        "lif-badu-bonsu-ii",
+        "lng-nzema",
+        "kng-sekondi",
+        "kng-agona",
+        "pln-busua",
+        "pln-dixcove",
+        "pln-aboadze"
       ],
       "sources": [
         {
@@ -870,7 +964,8 @@
           "institution": "National Commission on Culture, Ghana",
           "url": "https://ghanaculture.gov.gh/western-region/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/ahanta/"
     },
     {
       "id": "ppl-nzema",
@@ -894,7 +989,10 @@
       "relatedIds": [
         "ppl-nzema-ahanta",
         "fest-kundum",
-        "plc-nzulezo"
+        "plc-nzulezo",
+        "pln-half-assini",
+        "pln-nkroful",
+        "pln-beyin"
       ],
       "sources": [
         {
@@ -920,7 +1018,8 @@
           "institution": "Ghana Districts",
           "url": "https://ghanadistricts.com/Home/LinkDataDistrict/3181"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/nzema/"
     },
     {
       "id": "ppl-sefwi",
@@ -943,7 +1042,11 @@
       "relatedIds": [
         "ppl-bono-sefwi",
         "ppl-akan",
-        "fest-alluolue"
+        "fest-alluolue",
+        "kng-sefwi-anhwiaso",
+        "pln-sefwi-wiawso",
+        "lng-sehwi",
+        "lng-anyin"
       ],
       "sources": [
         {
@@ -970,7 +1073,8 @@
           "url": "https://en.wikipedia.org/wiki/Alluolue_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/sefwi/"
     },
     {
       "id": "ppl-bono",
@@ -998,7 +1102,11 @@
         "ppl-akan",
         "fest-apoo",
         "plc-tano-boase",
-        "food-fufu"
+        "food-fufu",
+        "kng-techiman",
+        "kng-bono-manso",
+        "lng-bono",
+        "plc-begho"
       ],
       "sources": [
         {
@@ -1023,7 +1131,8 @@
           "institution": "Nkwantananso Cultural Center of Techiman, University of Michigan",
           "url": "https://sites.lsa.umich.edu/techiman/this-is-techiman/government/traditional-council-of-chiefs/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/bono/"
     },
     {
       "id": "ppl-ga",
@@ -1064,7 +1173,13 @@
         "food-kpokpoi",
         "food-kenkey",
         "art-ga-samai",
-        "plc-osu-castle"
+        "plc-osu-castle",
+        "pln-accra",
+        "kng-akuapem",
+        "kng-awutu",
+        "lng-dangme",
+        "kng-teshie",
+        "kng-nungua"
       ],
       "sources": [
         {
@@ -1097,7 +1212,8 @@
           "url": "https://en.wikivoyage.org/wiki/Ga_phrasebook",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/ga/"
     },
     {
       "id": "ppl-krobo",
@@ -1133,7 +1249,11 @@
       "relatedIds": [
         "ppl-ga-adangbe",
         "fest-ngmayem",
-        "art-krobo-beads"
+        "art-krobo-beads",
+        "plc-krobo-mountain",
+        "lng-dangme",
+        "kng-konor",
+        "pln-somanya"
       ],
       "sources": [
         {
@@ -1178,7 +1298,8 @@
           "url": "https://en.wikiversity.org/wiki/Dangme",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/krobo/"
     },
     {
       "id": "ppl-ada",
@@ -1212,7 +1333,11 @@
       ],
       "relatedIds": [
         "ppl-ga-adangbe",
-        "fest-asafotufiam"
+        "fest-asafotufiam",
+        "pln-ada-foah",
+        "lng-dangme",
+        "pln-accra",
+        "pln-big-ada"
       ],
       "sources": [
         {
@@ -1249,7 +1374,8 @@
           "url": "https://lughayangu.com/post/common-dangmeadangme-phrases",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/ada/"
     },
     {
       "id": "ppl-anlo",
@@ -1286,7 +1412,8 @@
         "ppl-ewe",
         "fest-hogbetsotso",
         "rhy-agbadza",
-        "plc-fort-prinzenstein"
+        "plc-fort-prinzenstein",
+        "pln-anloga"
       ],
       "sources": [
         {
@@ -1312,7 +1439,8 @@
           "url": "https://en.wikivoyage.org/wiki/Ewe_phrasebook",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/anlo/"
     },
     {
       "id": "ppl-efutu",
@@ -1338,7 +1466,9 @@
       "greetings": [],
       "relatedIds": [
         "ppl-gonja-guan",
-        "fest-aboakyir"
+        "fest-aboakyir",
+        "kng-awutu",
+        "kng-effutu"
       ],
       "sources": [
         {
@@ -1364,7 +1494,8 @@
           "url": "https://gna.org.gh/2026/01/effutu-oma-celebrate-30-years-of-neenyi-ghartey-vii-on-the-throne/",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/efutu/"
     },
     {
       "id": "ppl-larteh-okere",
@@ -1391,7 +1522,14 @@
       "relatedIds": [
         "ppl-gonja-guan",
         "ppl-akuapem",
-        "fest-odwira"
+        "fest-odwira",
+        "lng-akuapem-twi",
+        "lng-cherepon",
+        "kng-akuapem",
+        "pln-larteh",
+        "pln-abiriw",
+        "pln-adukrom",
+        "pln-apirede"
       ],
       "sources": [
         {
@@ -1440,7 +1578,8 @@
           "url": "https://miasa.ug.edu.gh/event/public-lecture-pontzen-2/",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/larteh-okere/"
     },
     {
       "id": "ppl-avatime",
@@ -1465,7 +1604,9 @@
       "greetings": [],
       "relatedIds": [
         "ppl-ewe",
-        "fest-amu"
+        "fest-amu",
+        "pln-amedzofe",
+        "kng-ahanta"
       ],
       "sources": [
         {
@@ -1503,7 +1644,8 @@
           "url": "https://en.wikipedia.org/wiki/Avatime_language",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/avatime/"
     },
     {
       "id": "ppl-buem",
@@ -1525,7 +1667,11 @@
       ],
       "greetings": [],
       "relatedIds": [
-        "ppl-likpe"
+        "ppl-likpe",
+        "his-german-togoland",
+        "pln-jasikan",
+        "kng-buem",
+        "lng-lelemi"
       ],
       "sources": [
         {
@@ -1550,7 +1696,8 @@
           "url": "https://en.wikipedia.org/wiki/Lelemi_language",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/buem/"
     },
     {
       "id": "ppl-nkonya",
@@ -1572,7 +1719,10 @@
       ],
       "greetings": [],
       "relatedIds": [
-        "ppl-gonja-guan"
+        "ppl-gonja-guan",
+        "nat-lake-volta",
+        "pln-worawora",
+        "kng-akpini"
       ],
       "sources": [
         {
@@ -1605,7 +1755,8 @@
           "url": "https://en.wikipedia.org/wiki/Nkonya_language",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/nkonya/"
     },
     {
       "id": "ppl-krachi",
@@ -1629,7 +1780,12 @@
       ],
       "greetings": [],
       "relatedIds": [
-        "ppl-gonja-guan"
+        "ppl-gonja-guan",
+        "pln-kete-krachi",
+        "nat-lake-volta",
+        "kng-krachi",
+        "lng-krache",
+        "pln-larteh"
       ],
       "sources": [
         {
@@ -1656,7 +1812,8 @@
           "url": "https://en.wikipedia.org/wiki/Kete_Krachi",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/krachi/"
     },
     {
       "id": "ppl-nchumburu",
@@ -1680,7 +1837,10 @@
       "greetings": [],
       "relatedIds": [
         "ppl-gonja-guan",
-        "ppl-krachi"
+        "ppl-krachi",
+        "nat-lake-volta",
+        "lng-chumburung",
+        "kng-krachi"
       ],
       "sources": [
         {
@@ -1712,7 +1872,8 @@
           "url": "https://sil.org/resources/archives/9295",
           "year": "2010"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/nchumburu/"
     },
     {
       "id": "ppl-gonja",
@@ -1755,7 +1916,11 @@
       "relatedIds": [
         "ppl-gonja-guan",
         "fest-damba",
-        "plc-salaga"
+        "plc-salaga",
+        "lif-ndewura-jakpa",
+        "lng-gonja",
+        "pln-sawla",
+        "pln-damongo"
       ],
       "sources": [
         {
@@ -1788,7 +1953,8 @@
           "url": "https://ir.uew.edu.gh/bitstream/handle/123456789/4729/Speech%20act%20of%20greetings%20in%20Gonja.pdf?sequence=",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/gonja/"
     },
     {
       "id": "ppl-dagomba",
@@ -1836,7 +2002,12 @@
         "fest-bugum",
         "rhy-bamaya",
         "rhy-takai",
-        "art-fugu-smock"
+        "art-fugu-smock",
+        "plc-gbewaa-palace",
+        "lif-naa-gbewaa",
+        "kng-dagbon",
+        "lng-dagbani",
+        "pln-yendi"
       ],
       "sources": [
         {
@@ -1861,7 +2032,8 @@
           "institution": "Dagbon Kingdom",
           "url": "https://dagbonkingdom.com/how-to-greet-in-dagbani/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/dagomba/"
     },
     {
       "id": "ppl-mamprusi",
@@ -1893,7 +2065,15 @@
       "relatedIds": [
         "ppl-mole-dagbani",
         "plc-nalerigu-wall",
-        "fest-damba"
+        "fest-damba",
+        "pln-nalerigu",
+        "pln-walewale",
+        "lng-mampruli",
+        "kng-mamprugu",
+        "lif-naa-gbewaa",
+        "pln-gambaga",
+        "lng-dagbani",
+        "kng-bawku"
       ],
       "sources": [
         {
@@ -1931,7 +2111,8 @@
           "institution": "Webonary (SIL International)",
           "url": "https://www.webonary.org/mampruli/g44ec1f11-a542-41dc-af23-90883a589d9b/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/mamprusi/"
     },
     {
       "id": "ppl-nanumba",
@@ -1957,7 +2138,15 @@
         "ppl-mole-dagbani",
         "ppl-dagomba",
         "ppl-mamprusi",
-        "fest-damba"
+        "fest-damba",
+        "pln-bimbilla",
+        "nat-oti-river",
+        "lif-naa-gbewaa",
+        "lng-mampruli",
+        "kng-nanun",
+        "kng-dagbon",
+        "lng-nanuni",
+        "lng-dagbani"
       ],
       "sources": [
         {
@@ -1990,7 +2179,8 @@
           "url": "https://www.citinewsroom.com/2023/10/nanung-traditional-council-calls-for-peace-and-unity-to-foster-development/",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/nanumba/"
     },
     {
       "id": "ppl-kusasi",
@@ -2013,7 +2203,12 @@
       ],
       "greetings": [],
       "relatedIds": [
-        "ppl-mole-dagbani"
+        "ppl-mole-dagbani",
+        "fest-samanpiid",
+        "pln-gambaga",
+        "kng-bawku",
+        "lng-kusaal",
+        "pln-zebilla"
       ],
       "sources": [
         {
@@ -2046,7 +2241,8 @@
           "url": "https://www.gbcghanaonline.com/entertainment/chiefs-and-people-of-bawku-climax-samanpiid-festival/2020/",
           "year": "2020"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/kusasi/"
     },
     {
       "id": "ppl-builsa",
@@ -2087,7 +2283,12 @@
       ],
       "relatedIds": [
         "ppl-frafra",
-        "fest-feok"
+        "fest-feok",
+        "lng-mampruli",
+        "lng-buli",
+        "pln-sandema",
+        "pln-wiaga",
+        "lng-kasem"
       ],
       "sources": [
         {
@@ -2113,7 +2314,8 @@
           "institution": "Buluk: Journal of Bulsa Culture and Society",
           "url": "https://www.buluk.de/Buluk6/Sandemchiefs.htm"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/builsa/"
     },
     {
       "id": "ppl-kasena",
@@ -2161,7 +2363,10 @@
       "relatedIds": [
         "ppl-frafra",
         "plc-navrongo-cathedral",
-        "plc-pikworo"
+        "plc-pikworo",
+        "kng-navrongo",
+        "kng-chiana",
+        "lng-kasem"
       ],
       "sources": [
         {
@@ -2193,7 +2398,8 @@
           "url": "https://en.wikivoyage.org/wiki/Kasem_phrasebook",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/kasena/"
     },
     {
       "id": "ppl-talensi",
@@ -2217,7 +2423,11 @@
       "greetings": [],
       "relatedIds": [
         "ppl-frafra",
-        "plc-tongo-hills"
+        "plc-tongo-hills",
+        "kng-bolgatanga",
+        "pln-tongo",
+        "fest-gologo",
+        "fest-boaram"
       ],
       "sources": [
         {
@@ -2243,7 +2453,8 @@
           "url": "https://www.graphic.com.gh/features/features/tongo-hills-tengzug-shrine-whistling-rocks-they-put-upper-east-region-on-world-tourism-map.html",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/talensi/"
     },
     {
       "id": "ppl-konkomba",
@@ -2284,7 +2495,9 @@
       ],
       "relatedIds": [
         "ppl-bassari",
-        "ppl-bimoba"
+        "ppl-bimoba",
+        "lng-konkomba",
+        "pln-saboba"
       ],
       "sources": [
         {
@@ -2311,7 +2524,8 @@
           "url": "https://www.livelingua.com/peace-corps/Konkomba/konkomba2010.pdf",
           "year": "2010"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/konkomba/"
     },
     {
       "id": "ppl-bimoba",
@@ -2336,7 +2550,10 @@
       "greetings": [],
       "relatedIds": [
         "ppl-konkomba",
-        "ppl-bassari"
+        "ppl-bassari",
+        "pln-nakpanduri",
+        "kng-bunkpurugu",
+        "lng-konkomba"
       ],
       "sources": [
         {
@@ -2363,7 +2580,8 @@
           "url": "https://udsijd.org/index.php/udsijd/article/download/439/196/804",
           "year": "2020"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/bimoba/"
     },
     {
       "id": "ppl-anufo",
@@ -2405,7 +2623,11 @@
       ],
       "relatedIds": [
         "ppl-mamprusi",
-        "ppl-gonja"
+        "ppl-gonja",
+        "kng-chereponi",
+        "lng-mampruli",
+        "lng-anufo",
+        "kng-gonja"
       ],
       "sources": [
         {
@@ -2437,7 +2659,8 @@
           "institution": "Peace Corps, hosted by Live Lingua",
           "url": "https://www.livelingua.com/peace-corps/Anufo/anufo%20grammar.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/anufo/"
     },
     {
       "id": "ppl-dagaaba",
@@ -2482,7 +2705,14 @@
         "fest-kobine",
         "fest-kakube",
         "plc-nandom-basilica",
-        "food-tuo-zaafi"
+        "food-tuo-zaafi",
+        "lng-dagaare",
+        "kng-nandom",
+        "kng-lawra",
+        "kng-jirapa",
+        "kng-nadowli",
+        "kng-kaleo",
+        "flm-hamile"
       ],
       "sources": [
         {
@@ -2509,7 +2739,8 @@
           "url": "https://en.wikivoyage.org/wiki/Dagaare_phrasebook",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/dagaaba/"
     },
     {
       "id": "ppl-sissala",
@@ -2533,7 +2764,10 @@
       "greetings": [],
       "relatedIds": [
         "ppl-dagaaba-sissala",
-        "plc-gwollu-wall"
+        "plc-gwollu-wall",
+        "kng-tumu",
+        "kng-gwollu",
+        "lng-tumulung-sisaala"
       ],
       "sources": [
         {
@@ -2566,7 +2800,8 @@
           "url": "http://northernghana.net/sissala-people-the-friendly-and-xylophone-playing-people-of-northern-ghana/",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/sissala/"
     },
     {
       "id": "ppl-wala",
@@ -2607,7 +2842,10 @@
       "relatedIds": [
         "ppl-dagaaba-sissala",
         "plc-wa-naa-palace",
-        "fest-damba"
+        "fest-damba",
+        "lng-mampruli",
+        "lng-dagbani",
+        "lng-dagaare"
       ],
       "sources": [
         {
@@ -2639,7 +2877,8 @@
           "institution": "Thomas Anderson (former Peace Corps volunteer in Wa)",
           "url": "https://www.angelfire.com/ultra/twa/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/wala/"
     },
     {
       "id": "ppl-birifor-lobi",
@@ -2665,7 +2904,12 @@
       "relatedIds": [
         "ppl-dagaaba",
         "ppl-dagaaba-sissala",
-        "food-tuo-zaafi"
+        "food-tuo-zaafi",
+        "lng-southern-birifor",
+        "nat-black-volta",
+        "kng-lawra",
+        "lng-dagaare",
+        "lng-lobi"
       ],
       "sources": [
         {
@@ -2690,7 +2934,8 @@
           "institution": "GCIA Collective (Michael B. Vercelli)",
           "url": "https://www.michaelvercelli.com/wp-content/uploads/2012/11/Birifor-Bori-Liner-Notes.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/birifor-lobi/"
     },
     {
       "id": "ppl-vagla",
@@ -2713,7 +2958,10 @@
       "greetings": [],
       "relatedIds": [
         "ppl-gonja",
-        "ppl-birifor-lobi"
+        "ppl-birifor-lobi",
+        "pln-sawla",
+        "lng-southern-birifor",
+        "kng-gonja"
       ],
       "sources": [
         {
@@ -2738,7 +2986,8 @@
           "url": "https://www.modernghana.com/news/1285332/kaafo-festival-of-dagbigu-the-vagla-people-of.html",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/vagla/"
     },
     {
       "id": "ppl-tampulma",
@@ -2761,7 +3010,14 @@
       "greetings": [],
       "relatedIds": [
         "ppl-gonja",
-        "ppl-mamprusi"
+        "ppl-mamprusi",
+        "lng-tampulma",
+        "pln-langbinsi",
+        "pln-walewale",
+        "pln-gambaga",
+        "lng-western-sisaala",
+        "lng-chakali",
+        "lng-vagla"
       ],
       "sources": [
         {
@@ -2780,7 +3036,8 @@
           "url": "https://en.wikipedia.org/wiki/Tamprusi_language",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/tampulma/"
     },
     {
       "id": "ppl-mo-deg",
@@ -2806,7 +3063,12 @@
       "greetings": [],
       "relatedIds": [
         "ppl-vagla",
-        "ppl-nafana"
+        "ppl-nafana",
+        "nat-black-volta",
+        "kng-mo-longoro",
+        "pln-kintampo",
+        "lng-vagla",
+        "fest-pedia"
       ],
       "sources": [
         {
@@ -2838,7 +3100,8 @@
           "url": "https://en.wikipedia.org/wiki/Deg_language",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/mo-deg/"
     },
     {
       "id": "ppl-nafana",
@@ -2861,7 +3124,11 @@
       "greetings": [],
       "relatedIds": [
         "ppl-bono-sefwi",
-        "ppl-bono"
+        "ppl-bono",
+        "kng-banda",
+        "lng-nafaanra",
+        "kng-sampa",
+        "lng-ligbi"
       ],
       "sources": [
         {
@@ -2893,7 +3160,8 @@
           "url": "https://en.wikipedia.org/wiki/Sungweh_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/nafana/"
     },
     {
       "id": "ppl-bassari",
@@ -2926,7 +3194,9 @@
         }
       ],
       "relatedIds": [
-        "ppl-konkomba"
+        "ppl-konkomba",
+        "lng-ntcham",
+        "food-tatale"
       ],
       "sources": [
         {
@@ -2964,7 +3234,8 @@
           "url": "https://www.livelingua.com/peace-corps/Bassar/bassar2010.pdf",
           "year": "2010"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/bassari/"
     },
     {
       "id": "ppl-kotokoli",
@@ -2989,7 +3260,10 @@
       ],
       "greetings": [],
       "relatedIds": [
-        "ppl-hausa-zongo"
+        "ppl-hausa-zongo",
+        "pln-madina",
+        "pln-accra",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -3016,7 +3290,8 @@
           "url": "https://theheraldghana.com/mahama-and-bawumia-to-grace-maari-bowu-festival-on-may-20/",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/kotokoli/"
     },
     {
       "id": "ppl-hausa-zongo",
@@ -3060,7 +3335,11 @@
       ],
       "relatedIds": [
         "plc-salaga",
-        "ppl-kotokoli"
+        "ppl-kotokoli",
+        "lng-hausa",
+        "pln-salaga",
+        "lng-fulfulde",
+        "lng-moore"
       ],
       "sources": [
         {
@@ -3092,7 +3371,8 @@
           "institution": "Omniglot",
           "url": "https://www.omniglot.com/language/phrases/hausa.php"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/hausa-zongo/"
     },
     {
       "id": "ppl-tabom",
@@ -3117,7 +3397,10 @@
       "greetings": [],
       "relatedIds": [
         "ppl-ga-adangbe",
-        "ppl-ga"
+        "ppl-ga",
+        "pln-jamestown",
+        "plc-brazil-house",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -3139,7 +3422,8 @@
           "url": "https://schaumloeffel.net/ma/2004/06/03/tabom-the-afro-brazilian-community-in-accra/",
           "year": "2004"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/tabom/"
     },
     {
       "id": "ppl-logba",
@@ -3163,7 +3447,10 @@
       ],
       "greetings": [],
       "relatedIds": [
-        "ppl-avatime"
+        "ppl-avatime",
+        "pln-accra",
+        "kng-gbi",
+        "lng-logba"
       ],
       "sources": [
         {
@@ -3182,7 +3469,8 @@
           "institution": "Endangered Languages Archive",
           "url": "https://www.elararchive.org/dk0207/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/logba/"
     },
     {
       "id": "ppl-likpe",
@@ -3205,7 +3493,9 @@
       ],
       "greetings": [],
       "relatedIds": [
-        "ppl-buem"
+        "ppl-buem",
+        "kng-gbi",
+        "pln-atebubu"
       ],
       "sources": [
         {
@@ -3232,7 +3522,8 @@
           "url": "https://en.wikipedia.org/wiki/Likpe_language",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/likpe/"
     },
     {
       "id": "ppl-adele",
@@ -3252,7 +3543,9 @@
         "Yam, cassava, plantain, bean and rice farming"
       ],
       "greetings": [],
-      "relatedIds": [],
+      "relatedIds": [
+        "lng-adele"
+      ],
       "sources": [
         {
           "title": "Adele people",
@@ -3278,7 +3571,8 @@
           "url": "https://gna.org.gh/2025/06/adele-challa-and-akyode-support-regsecs-decision-to-suspend-gyogyi-yam-festival-2/",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/adele/"
     },
     {
       "id": "ppl-nawuri",
@@ -3302,7 +3596,10 @@
       "greetings": [],
       "relatedIds": [
         "ppl-gonja-guan",
-        "ppl-nchumburu"
+        "ppl-nchumburu",
+        "nat-oti-river",
+        "kng-krachi",
+        "lng-gikyode"
       ],
       "sources": [
         {
@@ -3322,7 +3619,8 @@
           "url": "https://ugspace.ug.edu.gh/items/9a3deea0-3a2d-48f5-a902-68fc087ea29e",
           "year": "2016"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/nawuri/"
     },
     {
       "id": "ppl-nabdam",
@@ -3346,7 +3644,10 @@
       "greetings": [],
       "relatedIds": [
         "ppl-frafra",
-        "ppl-talensi"
+        "ppl-talensi",
+        "kng-nangodi",
+        "lng-nabit",
+        "lng-farefare"
       ],
       "sources": [
         {
@@ -3366,7 +3667,8 @@
           "license": "CC BY-SA 4.0",
           "url": "https://en.wikipedia.org/wiki/Nabit_language"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/nabdam/"
     },
     {
       "id": "ppl-bissa",
@@ -3389,7 +3691,11 @@
       ],
       "greetings": [],
       "relatedIds": [
-        "ppl-kusasi"
+        "ppl-kusasi",
+        "lng-moore",
+        "lng-bissa",
+        "kng-bawku",
+        "fest-zekula"
       ],
       "sources": [
         {
@@ -3410,7 +3716,8 @@
           "url": "https://m.ghheadlines.com/agency/ghana-news-agency/20170421/39045568/bissa-people-in-uer-celebrate-zekula-festival",
           "year": "2017"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/bissa/"
     },
     {
       "id": "ppl-chakali",
@@ -3458,7 +3765,8 @@
           "institution": "Webonary (SIL International)",
           "url": "https://www.webonary.org/vagla/overview/introduction/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/chakali/"
     },
     {
       "id": "ppl-safaliba",
@@ -3480,7 +3788,10 @@
       "greetings": [],
       "relatedIds": [
         "ppl-dagaaba",
-        "ppl-gonja"
+        "ppl-gonja",
+        "lng-dagaare",
+        "kng-gonja",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -3500,7 +3811,8 @@
           "url": "https://en.wikipedia.org/wiki/Safaliba_language",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/safaliba/"
     },
     {
       "id": "ppl-hanga",
@@ -3524,7 +3836,11 @@
       "relatedIds": [
         "ppl-gonja",
         "ppl-tampulma",
-        "ppl-dagomba"
+        "ppl-dagomba",
+        "dir-hanga-dictionary",
+        "pln-damongo",
+        "kng-gonja",
+        "lng-dagbani"
       ],
       "sources": [
         {
@@ -3550,7 +3866,8 @@
           "url": "https://www.webonary.org/hanga/language/",
           "year": "2017"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/hanga/"
     },
     {
       "id": "ppl-ligbi",
@@ -3572,7 +3889,10 @@
       ],
       "greetings": [],
       "relatedIds": [
-        "ppl-nafana"
+        "ppl-nafana",
+        "lng-dyula",
+        "plc-begho",
+        "kng-banda"
       ],
       "sources": [
         {
@@ -3593,7 +3913,8 @@
           "url": "https://ugspace.ug.edu.gh/items/4700c996-4331-4ff8-9616-bd2e17a03a3e",
           "year": "2020"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/ligbi/"
     },
     {
       "id": "ppl-denkyira",
@@ -3620,7 +3941,16 @@
         "ppl-wassa",
         "ppl-sefwi",
         "ppl-assin",
-        "ppl-aowin"
+        "ppl-aowin",
+        "pln-dunkwa-on-offin",
+        "plc-abankeseso",
+        "nat-ofin-river",
+        "kng-adanse",
+        "kng-wassa",
+        "kng-assin",
+        "kng-asante",
+        "pln-feyiase",
+        "pln-jukwa"
       ],
       "sources": [
         {
@@ -3647,7 +3977,8 @@
           "url": "https://www.ghanastar.com/opinion/fare-thee-well-odeefuo-boa-amponsem-iii/",
           "year": "2016"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/denkyira/"
     },
     {
       "id": "ppl-akwamu",
@@ -3671,7 +4002,11 @@
       "relatedIds": [
         "ppl-akan",
         "fest-akwasidae",
-        "plc-osu-castle"
+        "plc-osu-castle",
+        "kng-osu",
+        "pln-akwamufie",
+        "nat-volta-river",
+        "kng-effutu"
       ],
       "sources": [
         {
@@ -3704,7 +4039,8 @@
           "url": "https://bullettvonline.com/the-omanhene-of-the-akwamu-traditional-area-odeneho-kwafo-akoto-iii/",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/akwamu/"
     },
     {
       "id": "ppl-assin",
@@ -3727,7 +4063,12 @@
       "relatedIds": [
         "ppl-akan",
         "ppl-fante",
-        "ppl-denkyira"
+        "ppl-denkyira",
+        "kng-assin",
+        "pln-assin-fosu",
+        "kng-oguaa",
+        "pln-assin-manso",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -3742,7 +4083,8 @@
           "url": "https://ghanadistricts.com/Home/LinkDataDistrict/2196",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/assin/"
     },
     {
       "id": "ppl-aowin",
@@ -3766,7 +4108,11 @@
       "relatedIds": [
         "ppl-akan",
         "ppl-sefwi",
-        "ppl-bono-sefwi"
+        "ppl-bono-sefwi",
+        "kng-aowin",
+        "pln-dadieso",
+        "lng-anyin",
+        "lng-sehwi"
       ],
       "sources": [
         {
@@ -3785,7 +4131,8 @@
           "url": "https://en.wikipedia.org/wiki/Sehwi_language",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/aowin/"
     },
     {
       "id": "ppl-adanse",
@@ -3810,7 +4157,14 @@
         "ppl-akan",
         "ppl-asante",
         "ppl-akyem",
-        "ppl-denkyira"
+        "ppl-denkyira",
+        "pln-edubiase",
+        "pln-dompoase-adansi",
+        "kng-adanse",
+        "pln-kumasi",
+        "kng-asante",
+        "lng-akyem",
+        "pln-fomena"
       ],
       "sources": [
         {
@@ -3840,7 +4194,8 @@
           "institution": "Manhyia Archives",
           "url": "https://www.manhyiaarchives.org/royal-history/history-of-asante-union/37-asante-union"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/adanse/"
     },
     {
       "id": "ppl-twifo",
@@ -3865,7 +4220,10 @@
         "ppl-akan",
         "ppl-denkyira",
         "ppl-assin",
-        "ppl-akwamu"
+        "ppl-akwamu",
+        "kng-oguaa",
+        "pln-twifo-praso",
+        "kng-mampong"
       ],
       "sources": [
         {
@@ -3894,7 +4252,8 @@
           "url": "https://www.ghanadistricts.com/Home/LinkDataDistrict/3680",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/twifo/"
     },
     {
       "id": "ppl-ahafo",
@@ -3919,7 +4278,13 @@
         "ppl-akan",
         "ppl-asante",
         "ppl-aowin",
-        "ppl-bono"
+        "ppl-bono",
+        "pln-goaso",
+        "kng-aowin",
+        "kng-asante",
+        "kng-ahafo",
+        "pln-bechem",
+        "pln-kenyasi"
       ],
       "sources": [
         {
@@ -3948,7 +4313,8 @@
           "url": "https://mcra.gov.gh/regional-houses-of-chiefs",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/ahafo/"
     },
     {
       "id": "ppl-evalue",
@@ -3972,7 +4338,9 @@
       "relatedIds": [
         "ppl-nzema",
         "ppl-ahanta",
-        "ppl-nzema-ahanta"
+        "ppl-nzema-ahanta",
+        "lng-nzema",
+        "fest-kundum"
       ],
       "sources": [
         {
@@ -4002,7 +4370,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/evalue/"
     },
     {
       "id": "ppl-jwira-pepesa",
@@ -4026,7 +4395,13 @@
       "relatedIds": [
         "ppl-nzema",
         "ppl-wassa",
-        "ppl-ahanta"
+        "ppl-ahanta",
+        "nat-ankobra-river",
+        "lng-jwira-pepesa",
+        "kng-wassa",
+        "kng-agona",
+        "pln-tarkwa",
+        "lng-nzema"
       ],
       "sources": [
         {
@@ -4055,7 +4430,8 @@
           "url": "https://glottolog.org/resource/languoid/id/jwir1241",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/jwira-pepesa/"
     },
     {
       "id": "ppl-agona",
@@ -4079,7 +4455,13 @@
       "relatedIds": [
         "ppl-akan",
         "ppl-fante",
-        "ppl-asante"
+        "ppl-asante",
+        "pln-agona-swedru",
+        "pln-nyakrom",
+        "pln-asafo-kumasi",
+        "kng-nsuta",
+        "kng-asante",
+        "fest-akwambo"
       ],
       "sources": [
         {
@@ -4108,7 +4490,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2018"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/agona/"
     },
     {
       "id": "ppl-gomoa",
@@ -4133,7 +4516,11 @@
         "ppl-fante",
         "ppl-akan",
         "ppl-agona",
-        "ppl-efutu"
+        "ppl-efutu",
+        "kng-gomoa",
+        "fest-gomoa-two-weeks",
+        "kng-techiman",
+        "fest-akwambo"
       ],
       "sources": [
         {
@@ -4163,7 +4550,8 @@
           "license": "CC BY 4.0",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/gomoa/"
     },
     {
       "id": "ppl-dormaa",
@@ -4188,7 +4576,10 @@
         "ppl-bono",
         "ppl-akwamu",
         "ppl-akan",
-        "ppl-bono-sefwi"
+        "ppl-bono-sefwi",
+        "kng-dormaa",
+        "kng-akwamu",
+        "fest-kwafie"
       ],
       "sources": [
         {
@@ -4219,7 +4610,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "1979"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/dormaa/"
     },
     {
       "id": "ppl-gyaman",
@@ -4244,7 +4636,17 @@
         "ppl-bono",
         "ppl-dormaa",
         "ppl-nafana",
-        "ppl-ligbi"
+        "ppl-ligbi",
+        "kng-gyaman",
+        "nat-black-volta",
+        "kng-dormaa",
+        "lng-kulango",
+        "kng-banda",
+        "lng-ligbi",
+        "kng-asante",
+        "lng-french",
+        "kng-sampa",
+        "pln-drobo"
       ],
       "sources": [
         {
@@ -4273,7 +4675,8 @@
           "url": "https://glottolog.org/resource/languoid/id/abro1238",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/gyaman/"
     },
     {
       "id": "ppl-anum-boso",
@@ -4300,7 +4703,11 @@
         "ppl-larteh-okere",
         "ppl-gonja-guan",
         "ppl-akwamu",
-        "ppl-akuapem"
+        "ppl-akuapem",
+        "pln-asamankese",
+        "pln-larteh",
+        "lng-cherepon",
+        "pln-atebubu"
       ],
       "sources": [
         {
@@ -4335,7 +4742,8 @@
           "url": "https://glottolog.org/resource/languoid/id/guaa1238",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/anum-boso/"
     },
     {
       "id": "ppl-awutu",
@@ -4361,7 +4769,14 @@
         "ppl-efutu",
         "ppl-gonja-guan",
         "ppl-ga",
-        "ppl-larteh-okere"
+        "ppl-larteh-okere",
+        "kng-oguaa",
+        "pln-accra",
+        "lng-awutu",
+        "kng-gonja",
+        "pln-larteh",
+        "lng-cherepon",
+        "fest-awubia"
       ],
       "sources": [
         {
@@ -4402,7 +4817,8 @@
           "url": "https://glottolog.org/resource/languoid/id/awut1241",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/awutu/"
     },
     {
       "id": "ppl-senya",
@@ -4427,7 +4843,10 @@
       "relatedIds": [
         "ppl-awutu",
         "ppl-efutu",
-        "ppl-gonja-guan"
+        "ppl-gonja-guan",
+        "plc-fort-good-hope",
+        "kng-awutu",
+        "fest-apiba"
       ],
       "sources": [
         {
@@ -4461,7 +4880,8 @@
           "url": "https://www.senyaberakudiasporas.com/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/senya/"
     },
     {
       "id": "ppl-akyode",
@@ -4486,7 +4906,10 @@
       "relatedIds": [
         "ppl-adele",
         "ppl-nawuri",
-        "ppl-gonja-guan"
+        "ppl-gonja-guan",
+        "kng-akyode",
+        "lng-chala",
+        "fest-gyogyi"
       ],
       "sources": [
         {
@@ -4519,7 +4942,8 @@
           "url": "https://glottolog.org/resource/languoid/id/giky1238",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/akyode/"
     },
     {
       "id": "ppl-dompo",
@@ -4544,7 +4968,10 @@
       "relatedIds": [
         "ppl-nafana",
         "ppl-gonja",
-        "ppl-ligbi"
+        "ppl-ligbi",
+        "lng-nafaanra",
+        "kng-banda",
+        "kng-gonja"
       ],
       "sources": [
         {
@@ -4579,7 +5006,8 @@
           "url": "https://glottolog.org/resource/languoid/id/domp1238",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/dompo/"
     },
     {
       "id": "ppl-nkami",
@@ -4604,7 +5032,8 @@
       "relatedIds": [
         "ppl-anum-boso",
         "ppl-gonja-guan",
-        "ppl-kwahu"
+        "ppl-kwahu",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -4632,7 +5061,8 @@
           "url": "https://glottolog.org/resource/languoid/id/nkam1239",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/nkami/"
     },
     {
       "id": "ppl-dwang",
@@ -4657,7 +5087,12 @@
       "relatedIds": [
         "ppl-nchumburu",
         "ppl-krachi",
-        "ppl-gonja-guan"
+        "ppl-gonja-guan",
+        "nat-lake-volta",
+        "pln-kwame-danso",
+        "nat-sene-river",
+        "lng-chumburung",
+        "lng-dwang"
       ],
       "sources": [
         {
@@ -4692,7 +5127,8 @@
           "url": "https://glottolog.org/resource/languoid/id/dwan1238",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/dwang/"
     },
     {
       "id": "ppl-prang",
@@ -4716,7 +5152,12 @@
         "ppl-yeji",
         "ppl-nchumburu",
         "ppl-dwang",
-        "ppl-gonja-guan"
+        "ppl-gonja-guan",
+        "nat-lake-volta",
+        "lng-chumburung",
+        "pln-atebubu",
+        "pln-prang",
+        "mus-konkoma"
       ],
       "sources": [
         {
@@ -4743,7 +5184,8 @@
           "url": "https://glottolog.org/resource/languoid/id/kpla1238",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/prang/"
     },
     {
       "id": "ppl-yeji",
@@ -4769,7 +5211,13 @@
         "ppl-nchumburu",
         "ppl-prang",
         "ppl-larteh-okere",
-        "ppl-gonja-guan"
+        "ppl-gonja-guan",
+        "nat-lake-volta",
+        "lng-chumburung",
+        "pln-ejura",
+        "pln-larteh",
+        "kng-agogo",
+        "fest-kajuji"
       ],
       "sources": [
         {
@@ -4798,7 +5246,8 @@
           "url": "https://www.ghanadistricts.com/Home/LinkDataDistrict/2757",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/yeji/"
     },
     {
       "id": "ppl-akpafu",
@@ -4825,7 +5274,8 @@
         "ppl-lolobi",
         "ppl-likpe",
         "ppl-santrokofi",
-        "ppl-buem"
+        "ppl-buem",
+        "kng-gbi"
       ],
       "sources": [
         {
@@ -4868,7 +5318,8 @@
           "url": "https://glottolog.org/resource/languoid/id/siwu1238",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/akpafu/"
     },
     {
       "id": "ppl-lolobi",
@@ -4893,7 +5344,10 @@
       "relatedIds": [
         "ppl-akpafu",
         "ppl-likpe",
-        "ppl-santrokofi"
+        "ppl-santrokofi",
+        "lng-selee",
+        "kng-gbi",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -4923,7 +5377,8 @@
           "url": "https://sites.google.com/site/ghanaplacenames/peoples-states/gtml",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/lolobi/"
     },
     {
       "id": "ppl-santrokofi",
@@ -4948,7 +5403,11 @@
       "relatedIds": [
         "ppl-akpafu",
         "ppl-lolobi",
-        "ppl-likpe"
+        "ppl-likpe",
+        "lng-selee",
+        "kng-gbi",
+        "kng-likpe",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -4984,7 +5443,8 @@
           "url": "https://glottolog.org/resource/languoid/id/sele1249",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/santrokofi/"
     },
     {
       "id": "ppl-nyagbo",
@@ -5010,7 +5470,11 @@
       "relatedIds": [
         "ppl-tafi",
         "ppl-avatime",
-        "ppl-logba"
+        "ppl-logba",
+        "lng-nyangbo-tafi",
+        "lng-logba",
+        "kng-avatime",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -5044,7 +5508,8 @@
           "url": "https://glottolog.org/resource/languoid/id/nyan1302",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/nyagbo/"
     },
     {
       "id": "ppl-tafi",
@@ -5070,7 +5535,11 @@
       "relatedIds": [
         "ppl-nyagbo",
         "ppl-avatime",
-        "ppl-logba"
+        "ppl-logba",
+        "lng-nyangbo-tafi",
+        "pln-accra",
+        "kng-gbi",
+        "kng-assin"
       ],
       "sources": [
         {
@@ -5105,7 +5574,8 @@
           "url": "https://glottolog.org/resource/languoid/id/tafi1243",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/tafi/"
     },
     {
       "id": "ppl-bowiri",
@@ -5130,7 +5600,8 @@
       "relatedIds": [
         "ppl-buem",
         "ppl-nkonya",
-        "ppl-akpafu"
+        "ppl-akpafu",
+        "lng-tuwuli"
       ],
       "sources": [
         {
@@ -5165,7 +5636,8 @@
           "url": "https://glottolog.org/resource/languoid/id/tuwu1238",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/bowiri/"
     },
     {
       "id": "ppl-ntrubo",
@@ -5190,7 +5662,11 @@
       "relatedIds": [
         "ppl-adele",
         "ppl-akyode",
-        "ppl-chala"
+        "ppl-chala",
+        "lng-delo",
+        "kng-adele",
+        "kng-akyode",
+        "lng-chala"
       ],
       "sources": [
         {
@@ -5219,7 +5695,8 @@
           "url": "https://glottolog.org/resource/languoid/id/delo1240",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/ntrubo/"
     },
     {
       "id": "ppl-animere",
@@ -5245,7 +5722,9 @@
       "greetings": [],
       "relatedIds": [
         "ppl-adele",
-        "ppl-akyode"
+        "ppl-akyode",
+        "lng-animere",
+        "kng-adele"
       ],
       "sources": [
         {
@@ -5273,7 +5752,8 @@
           "url": "https://glottolog.org/resource/languoid/id/anim1239",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/animere/"
     },
     {
       "id": "ppl-chala",
@@ -5301,7 +5781,9 @@
         "ppl-akyode",
         "ppl-ntrubo",
         "ppl-adele",
-        "ppl-nawuri"
+        "ppl-nawuri",
+        "nat-oti-river",
+        "lng-chala"
       ],
       "sources": [
         {
@@ -5335,7 +5817,8 @@
           "url": "https://glottolog.org/resource/languoid/id/chal1269",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/chala/"
     },
     {
       "id": "ppl-agotime",
@@ -5361,7 +5844,11 @@
         "ppl-ada",
         "ppl-ga-adangbe",
         "ppl-ewe",
-        "ppl-krobo"
+        "ppl-krobo",
+        "fest-agbamevoza",
+        "lng-dangme",
+        "kng-agotime",
+        "lng-french"
       ],
       "sources": [
         {
@@ -5397,7 +5884,8 @@
           "url": "https://glottolog.org/resource/languoid/id/adan1248",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/agotime/"
     },
     {
       "id": "ppl-akposo",
@@ -5421,7 +5909,11 @@
       "relatedIds": [
         "ppl-buem",
         "ppl-bowiri",
-        "ppl-ewe"
+        "ppl-ewe",
+        "dir-national-commission-on-culture",
+        "pln-apesokubi",
+        "pln-jasikan",
+        "lng-ikposo"
       ],
       "sources": [
         {
@@ -5463,7 +5955,8 @@
           "url": "https://glottolog.org/resource/languoid/id/ikpo1238",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/akposo/"
     },
     {
       "id": "ppl-koma",
@@ -5487,7 +5980,11 @@
       "relatedIds": [
         "ppl-builsa",
         "ppl-mamprusi",
-        "ppl-sissala"
+        "ppl-sissala",
+        "kng-mamprugu",
+        "lng-mampruli",
+        "lng-konni",
+        "lng-hanga"
       ],
       "sources": [
         {
@@ -5523,7 +6020,8 @@
           "url": "https://glottolog.org/resource/languoid/id/konn1242",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/koma/"
     },
     {
       "id": "ppl-kantosi",
@@ -5552,7 +6050,14 @@
         "ppl-builsa",
         "ppl-wala",
         "ppl-pasaale",
-        "ppl-wangara"
+        "ppl-wangara",
+        "kng-navrongo",
+        "kng-bolgatanga",
+        "pln-nalerigu",
+        "lng-kantosi",
+        "pln-sandema",
+        "lng-buli",
+        "lng-paasaal"
       ],
       "sources": [
         {
@@ -5585,7 +6090,8 @@
           "url": "https://glottolog.org/resource/languoid/id/kant1249",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/kantosi/"
     },
     {
       "id": "ppl-kamara",
@@ -5611,7 +6117,12 @@
         "ppl-hanga",
         "ppl-safaliba",
         "ppl-gonja",
-        "ppl-dagomba"
+        "ppl-dagomba",
+        "pln-larabanga",
+        "lng-safaliba",
+        "pln-damongo",
+        "lng-dagbani",
+        "lng-hanga"
       ],
       "sources": [
         {
@@ -5645,7 +6156,8 @@
           "url": "https://glottolog.org/resource/languoid/id/kama1357",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/kamara/"
     },
     {
       "id": "ppl-pasaale",
@@ -5671,7 +6183,10 @@
         "ppl-sissala",
         "ppl-dagaaba-sissala",
         "ppl-chakali",
-        "ppl-wala"
+        "ppl-wala",
+        "lng-paasaal",
+        "lng-western-sisaala",
+        "lng-tumulung-sisaala"
       ],
       "sources": [
         {
@@ -5699,7 +6214,8 @@
           "url": "https://glottolog.org/resource/languoid/id/paas1238",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/pasaale/"
     },
     {
       "id": "ppl-mossi",
@@ -5725,7 +6241,10 @@
         "ppl-hausa-zongo",
         "ppl-mole-dagbani",
         "ppl-bissa",
-        "ppl-kotokoli"
+        "ppl-kotokoli",
+        "lng-moore",
+        "pln-kumasi",
+        "lng-hausa"
       ],
       "sources": [
         {
@@ -5755,7 +6274,8 @@
           "url": "https://glottolog.org/resource/languoid/id/moss1236",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/mossi/"
     },
     {
       "id": "ppl-nankani",
@@ -5780,7 +6300,12 @@
         "ppl-kasena",
         "ppl-frafra",
         "ppl-gurensi",
-        "ppl-builsa"
+        "ppl-builsa",
+        "kng-bolgatanga",
+        "kng-navrongo",
+        "lng-farefare",
+        "lng-kasem",
+        "pln-sirigu"
       ],
       "sources": [
         {
@@ -5816,7 +6341,8 @@
           "url": "https://glottolog.org/resource/languoid/id/fare1241",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/nankani/"
     },
     {
       "id": "ppl-gurensi",
@@ -5842,7 +6368,12 @@
         "ppl-frafra",
         "ppl-nankani",
         "ppl-talensi",
-        "ppl-nabdam"
+        "ppl-nabdam",
+        "kng-bolgatanga",
+        "kng-zuarungu",
+        "lng-farefare",
+        "kng-nangodi",
+        "fest-adaakoya"
       ],
       "sources": [
         {
@@ -5876,7 +6407,8 @@
           "url": "https://glottolog.org/resource/languoid/id/fare1241",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/gurensi/"
     },
     {
       "id": "ppl-kulango",
@@ -5900,7 +6432,10 @@
         "ppl-nafana",
         "ppl-ligbi",
         "ppl-gyaman",
-        "ppl-bono"
+        "ppl-bono",
+        "kng-techiman",
+        "kng-wenchi",
+        "kng-sampa"
       ],
       "sources": [
         {
@@ -5928,7 +6463,8 @@
           "url": "https://glottolog.org/resource/languoid/id/bond1246",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/kulango/"
     },
     {
       "id": "ppl-wangara",
@@ -5953,7 +6489,9 @@
         "ppl-ligbi",
         "ppl-hausa-zongo",
         "ppl-gonja",
-        "ppl-kantosi"
+        "ppl-kantosi",
+        "pln-kintampo",
+        "lng-dyula"
       ],
       "sources": [
         {
@@ -5983,7 +6521,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2000"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/wangara/"
     },
     {
       "id": "ppl-fulani",
@@ -6011,7 +6550,12 @@
         "ppl-hausa-zongo",
         "ppl-mossi",
         "ppl-mamprusi",
-        "ppl-dagomba"
+        "ppl-dagomba",
+        "kng-gushegu",
+        "pln-donkorkrom",
+        "pln-kintampo",
+        "lng-fulfulde",
+        "food-dawadawa"
       ],
       "sources": [
         {
@@ -6048,7 +6592,8 @@
           "url": "https://glottolog.org/resource/languoid/id/maas1239",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/fulani/"
     },
     {
       "id": "ppl-zabarma",
@@ -6074,7 +6619,11 @@
         "ppl-sissala",
         "ppl-builsa",
         "ppl-kasena",
-        "ppl-hausa-zongo"
+        "ppl-hausa-zongo",
+        "lng-dagbani",
+        "lng-buli",
+        "lng-kasem",
+        "lng-nankani"
       ],
       "sources": [
         {
@@ -6096,7 +6645,8 @@
           "url": "https://www.academia.edu/69364570/Slavery_memory_and_orality_analysis_of_song_texts_from_northern_Ghana",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/zabarma/"
     },
     {
       "id": "ppl-yoruba",
@@ -6123,7 +6673,10 @@
       "relatedIds": [
         "ppl-hausa-zongo",
         "ppl-tabom",
-        "ppl-mossi"
+        "ppl-mossi",
+        "his-aliens-compliance-order-1969",
+        "pln-accra",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -6154,7 +6707,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2004"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/yoruba/"
     },
     {
       "id": "ppl-kabre",
@@ -6179,7 +6733,11 @@
         "ppl-kotokoli",
         "ppl-bassari",
         "ppl-konkomba",
-        "ppl-adele"
+        "ppl-adele",
+        "dir-national-commission-on-culture",
+        "lng-konkomba",
+        "lng-tem",
+        "lng-kabiye"
       ],
       "sources": [
         {
@@ -6207,7 +6765,8 @@
           "url": "https://glottolog.org/resource/languoid/id/kabi1261",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/kabre/"
     },
     {
       "id": "ppl-tongu",
@@ -6233,7 +6792,11 @@
       "relatedIds": [
         "ppl-ewe",
         "ppl-anlo",
-        "ppl-ada"
+        "ppl-ada",
+        "fest-ayimagonu",
+        "kng-tongu",
+        "pln-battor",
+        "kng-dorfor"
       ],
       "sources": [
         {
@@ -6256,7 +6819,8 @@
           "url": "https://verbafricana.org/ewe/c-ewe-language.htm",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/tongu/"
     },
     {
       "id": "ppl-ewedome",
@@ -6281,7 +6845,12 @@
         "ppl-ewe",
         "ppl-asogli",
         "ppl-peki",
-        "ppl-anlo"
+        "ppl-anlo",
+        "lng-ho-ewe",
+        "kng-tongu",
+        "kng-gbi",
+        "kng-akpini",
+        "kng-asogli"
       ],
       "sources": [
         {
@@ -6303,7 +6872,8 @@
           "url": "https://en.wikipedia.org/wiki/Ewe_language",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/ewedome/"
     },
     {
       "id": "ppl-asogli",
@@ -6327,7 +6897,9 @@
         "ppl-ewe",
         "ppl-ewedome",
         "ppl-peki",
-        "ppl-agotime"
+        "ppl-agotime",
+        "lif-togbe-afede-xiv",
+        "fest-asogli-te-za"
       ],
       "sources": [
         {
@@ -6355,7 +6927,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2007"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/asogli/"
     },
     {
       "id": "ppl-peki",
@@ -6380,7 +6953,12 @@
         "ppl-ewe",
         "ppl-ewedome",
         "ppl-gbi",
-        "ppl-akwamu"
+        "ppl-akwamu",
+        "fest-gbidukorza",
+        "kng-peki",
+        "kng-akwamu",
+        "kng-asante",
+        "kng-gbi"
       ],
       "sources": [
         {
@@ -6409,7 +6987,8 @@
           "url": "https://gbidukor.org/subcat_select.cfm?History=&corpnews_catid=2&corpnews_scatid=3",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/peki/"
     },
     {
       "id": "ppl-gbi",
@@ -6435,7 +7014,9 @@
         "ppl-peki",
         "ppl-ewedome",
         "ppl-ewe",
-        "ppl-likpe"
+        "ppl-likpe",
+        "fest-gbidukorza",
+        "kng-gbi"
       ],
       "sources": [
         {
@@ -6456,7 +7037,8 @@
           "url": "https://www.gbiviwo.com/gbi-history",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/gbi/"
     },
     {
       "id": "ppl-akpini",
@@ -6481,7 +7063,9 @@
         "ppl-ewedome",
         "ppl-ewe",
         "ppl-anfoega",
-        "ppl-gbi"
+        "ppl-gbi",
+        "nat-lake-volta",
+        "kng-akpini"
       ],
       "sources": [
         {
@@ -6505,7 +7089,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2010"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/akpini/"
     },
     {
       "id": "ppl-anfoega",
@@ -6529,7 +7114,8 @@
       "relatedIds": [
         "ppl-ewedome",
         "ppl-ewe",
-        "ppl-akpini"
+        "ppl-akpini",
+        "his-british-togoland"
       ],
       "sources": [
         {
@@ -6546,7 +7132,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2007"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/anfoega/"
     },
     {
       "id": "ppl-avenor",
@@ -6571,7 +7158,12 @@
         "ppl-ewe",
         "ppl-anlo",
         "ppl-some",
-        "ppl-tongu"
+        "ppl-tongu",
+        "pln-akatsi",
+        "kng-tongu",
+        "pln-kpong",
+        "lng-klogbi",
+        "fest-agbeliza"
       ],
       "sources": [
         {
@@ -6593,7 +7185,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2014"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/avenor/"
     },
     {
       "id": "ppl-agave",
@@ -6619,7 +7212,9 @@
         "ppl-tongu",
         "ppl-ewe",
         "ppl-ada",
-        "ppl-anlo"
+        "ppl-anlo",
+        "kng-tongu",
+        "fest-dzawuwu"
       ],
       "sources": [
         {
@@ -6641,7 +7236,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/agave/"
     },
     {
       "id": "ppl-some",
@@ -6667,7 +7263,10 @@
         "ppl-anlo",
         "ppl-ewe",
         "ppl-avenor",
-        "ppl-aflao"
+        "ppl-aflao",
+        "kng-some",
+        "fest-hogbetsotso",
+        "pln-anloga"
       ],
       "sources": [
         {
@@ -6689,7 +7288,8 @@
           "url": "https://agbozumekenteweavers.org/about-us/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/some/"
     },
     {
       "id": "ppl-aflao",
@@ -6713,7 +7313,8 @@
       "relatedIds": [
         "ppl-ewe",
         "ppl-anlo",
-        "ppl-some"
+        "ppl-some",
+        "fest-godigbeza"
       ],
       "sources": [
         {
@@ -6736,7 +7337,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/aflao/"
     },
     {
       "id": "ppl-adaklu",
@@ -6761,7 +7363,8 @@
         "ppl-ewedome",
         "ppl-ewe",
         "ppl-asogli",
-        "ppl-agotime"
+        "ppl-agotime",
+        "kng-fiaga"
       ],
       "sources": [
         {
@@ -6784,7 +7387,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2017"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/adaklu/"
     },
     {
       "id": "ppl-shai",
@@ -6810,7 +7414,11 @@
         "ppl-ga-adangbe",
         "ppl-krobo",
         "ppl-ada",
-        "ppl-osudoku"
+        "ppl-osudoku",
+        "lng-dangme",
+        "pln-accra",
+        "pln-dodowa",
+        "fest-ngmayem"
       ],
       "sources": [
         {
@@ -6839,7 +7447,8 @@
           "url": "https://ghanadistricts.com/Home/LinkDataDistrict/5149",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/shai/"
     },
     {
       "id": "ppl-ningo",
@@ -6864,7 +7473,13 @@
         "ppl-ga-adangbe",
         "ppl-prampram",
         "ppl-ada",
-        "ppl-shai"
+        "ppl-shai",
+        "plc-fort-fredensborg",
+        "kng-ningo",
+        "pln-ningo",
+        "kng-prampram",
+        "lng-dangme",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -6885,7 +7500,8 @@
           "url": "https://en.wikipedia.org/wiki/Old_Ningo",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/ningo/"
     },
     {
       "id": "ppl-prampram",
@@ -6911,7 +7527,11 @@
         "ppl-ga-adangbe",
         "ppl-ningo",
         "ppl-kpone",
-        "ppl-ada"
+        "ppl-ada",
+        "kng-prampram",
+        "lng-dangme",
+        "pln-accra",
+        "kng-kpone"
       ],
       "sources": [
         {
@@ -6934,7 +7554,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2020"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/prampram/"
     },
     {
       "id": "ppl-osudoku",
@@ -6959,7 +7580,11 @@
         "ppl-ga-adangbe",
         "ppl-shai",
         "ppl-osu",
-        "ppl-kpone"
+        "ppl-kpone",
+        "lng-dangme",
+        "pln-accra",
+        "kng-kpone",
+        "fest-aadegbor"
       ],
       "sources": [
         {
@@ -6989,7 +7614,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "1991"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/osudoku/"
     },
     {
       "id": "ppl-kpone",
@@ -7015,7 +7641,10 @@
         "ppl-ga",
         "ppl-ga-adangbe",
         "ppl-prampram",
-        "ppl-tema"
+        "ppl-tema",
+        "pln-accra",
+        "kng-nungua",
+        "fest-homowo"
       ],
       "sources": [
         {
@@ -7038,7 +7667,8 @@
           "url": "https://www.ghanadistricts.com/Home/LinkDataDistrict/3340",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/kpone/"
     },
     {
       "id": "ppl-ga-mashie",
@@ -7063,7 +7693,12 @@
         "ppl-ga",
         "ppl-ga-adangbe",
         "ppl-tabom",
-        "ppl-osu"
+        "ppl-osu",
+        "kng-denkyira",
+        "pln-ussher-town",
+        "pln-jamestown",
+        "pln-accra",
+        "kng-akwamu"
       ],
       "sources": [
         {
@@ -7085,7 +7720,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "1991"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/ga-mashie/"
     },
     {
       "id": "ppl-la",
@@ -7109,7 +7745,12 @@
         "ppl-ga",
         "ppl-ga-adangbe",
         "ppl-teshie",
-        "ppl-osu"
+        "ppl-osu",
+        "sch-university-of-ghana",
+        "kng-la",
+        "pln-accra",
+        "fest-homowo",
+        "kng-teshie"
       ],
       "sources": [
         {
@@ -7132,7 +7773,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "1991"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/la/"
     },
     {
       "id": "ppl-osu",
@@ -7156,7 +7798,12 @@
         "ppl-ga",
         "ppl-ga-adangbe",
         "ppl-osudoku",
-        "ppl-la"
+        "ppl-la",
+        "kng-osu",
+        "pln-katamanso",
+        "pln-accra",
+        "lng-dangme",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -7180,7 +7827,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "1991"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/osu/"
     },
     {
       "id": "ppl-teshie",
@@ -7205,7 +7853,13 @@
         "ppl-ga",
         "ppl-ga-adangbe",
         "ppl-la",
-        "ppl-nungua"
+        "ppl-nungua",
+        "plc-fort-augustaborg",
+        "lif-seth-kane-kwei",
+        "kng-nungua",
+        "pln-accra",
+        "lng-klogbi",
+        "fest-homowo"
       ],
       "sources": [
         {
@@ -7227,7 +7881,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/teshie/"
     },
     {
       "id": "ppl-nungua",
@@ -7252,7 +7907,9 @@
         "ppl-ga",
         "ppl-ga-adangbe",
         "ppl-teshie",
-        "ppl-tema"
+        "ppl-tema",
+        "kng-teshie",
+        "fest-homowo"
       ],
       "sources": [
         {
@@ -7275,7 +7932,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/nungua/"
     },
     {
       "id": "ppl-tema",
@@ -7300,7 +7958,11 @@
         "ppl-ga",
         "ppl-ga-adangbe",
         "ppl-nungua",
-        "ppl-kpone"
+        "ppl-kpone",
+        "pln-tema-manhean",
+        "his-tema-harbour-1961",
+        "pln-tema",
+        "fest-homowo"
       ],
       "sources": [
         {
@@ -7323,7 +7985,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/tema/"
     },
     {
       "id": "ppl-oguaa",
@@ -7347,7 +8010,9 @@
         "ppl-fante",
         "ppl-akan",
         "ppl-edina",
-        "ppl-asebu"
+        "ppl-asebu",
+        "kng-oguaa",
+        "fest-fetu"
       ],
       "sources": [
         {
@@ -7370,7 +8035,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "1994"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/oguaa/"
     },
     {
       "id": "ppl-edina",
@@ -7395,7 +8061,11 @@
         "ppl-fante",
         "ppl-eguafo",
         "ppl-oguaa",
-        "ppl-komenda"
+        "ppl-komenda",
+        "kng-edina",
+        "kng-techiman",
+        "kng-eguafo",
+        "fest-bakatue"
       ],
       "sources": [
         {
@@ -7418,7 +8088,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2020"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/edina/"
     },
     {
       "id": "ppl-asebu",
@@ -7443,7 +8114,10 @@
         "ppl-fante",
         "ppl-abura",
         "ppl-oguaa",
-        "ppl-etsi"
+        "ppl-etsi",
+        "kng-oguaa",
+        "kng-asebu",
+        "lng-fante"
       ],
       "sources": [
         {
@@ -7466,7 +8140,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/asebu/"
     },
     {
       "id": "ppl-eguafo",
@@ -7490,7 +8165,10 @@
         "ppl-fante",
         "ppl-edina",
         "ppl-komenda",
-        "ppl-shama"
+        "ppl-shama",
+        "kng-fante-confederacy",
+        "kng-edina",
+        "pln-komenda"
       ],
       "sources": [
         {
@@ -7513,7 +8191,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2010"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/eguafo/"
     },
     {
       "id": "ppl-komenda",
@@ -7538,7 +8217,9 @@
         "ppl-fante",
         "ppl-eguafo",
         "ppl-edina",
-        "ppl-shama"
+        "ppl-shama",
+        "kng-techiman",
+        "kng-eguafo"
       ],
       "sources": [
         {
@@ -7554,7 +8235,8 @@
           "url": "https://en.wikipedia.org/wiki/Komenda,_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/komenda/"
     },
     {
       "id": "ppl-anomabo",
@@ -7579,7 +8261,11 @@
         "ppl-fante",
         "ppl-abura",
         "ppl-nkusukum",
-        "ppl-mankessim"
+        "ppl-mankessim",
+        "plc-fort-william-lighthouse",
+        "kng-anomabo",
+        "pln-anomabu",
+        "fest-okyir"
       ],
       "sources": [
         {
@@ -7601,7 +8287,8 @@
           "url": "https://vetter.sites.grinnell.edu/ghana/uncategorized/okyir-new-year-festival-video-selections/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/anomabo/"
     },
     {
       "id": "ppl-mankessim",
@@ -7625,7 +8312,9 @@
         "ppl-fante",
         "ppl-etsi",
         "ppl-nkusukum",
-        "ppl-ekumfi"
+        "ppl-ekumfi",
+        "kng-techiman",
+        "sch-asanteman-senior-high-school"
       ],
       "sources": [
         {
@@ -7641,7 +8330,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/mankessim/"
     },
     {
       "id": "ppl-ekumfi",
@@ -7665,7 +8355,10 @@
         "ppl-fante",
         "ppl-mankessim",
         "ppl-gomoa",
-        "ppl-nkusukum"
+        "ppl-nkusukum",
+        "kng-mankessim",
+        "fest-ayerye",
+        "fest-akwambo"
       ],
       "sources": [
         {
@@ -7687,7 +8380,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/ekumfi/"
     },
     {
       "id": "ppl-abura",
@@ -7712,7 +8406,11 @@
         "ppl-fante",
         "ppl-asebu",
         "ppl-anomabo",
-        "ppl-nkusukum"
+        "ppl-nkusukum",
+        "pln-abakrampa",
+        "pln-dunkwa-on-offin",
+        "pln-abandze",
+        "fest-odunkwaa"
       ],
       "sources": [
         {
@@ -7736,7 +8434,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/abura/"
     },
     {
       "id": "ppl-nkusukum",
@@ -7760,7 +8459,11 @@
         "ppl-fante",
         "ppl-mankessim",
         "ppl-anomabo",
-        "ppl-abura"
+        "ppl-abura",
+        "kng-fante-confederacy",
+        "kng-nkusukum",
+        "kng-techiman",
+        "fest-odambea"
       ],
       "sources": [
         {
@@ -7784,7 +8487,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/nkusukum/"
     },
     {
       "id": "ppl-etsi",
@@ -7809,7 +8513,8 @@
         "ppl-fante",
         "ppl-mankessim",
         "ppl-asebu",
-        "ppl-bono"
+        "ppl-bono",
+        "kng-mankessim"
       ],
       "sources": [
         {
@@ -7833,7 +8538,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2018"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/etsi/"
     },
     {
       "id": "ppl-shama",
@@ -7858,7 +8564,10 @@
         "ppl-fante",
         "ppl-ahanta",
         "ppl-eguafo",
-        "ppl-komenda"
+        "ppl-komenda",
+        "plc-fort-san-sebastian",
+        "pln-dunkwa-on-offin",
+        "kng-ahanta"
       ],
       "sources": [
         {
@@ -7881,7 +8590,8 @@
           "url": "https://visitghana.app/places/shama",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/shama/"
     },
     {
       "id": "ppl-breman",
@@ -7905,7 +8615,11 @@
         "ppl-fante",
         "ppl-asante",
         "ppl-agona",
-        "ppl-assin"
+        "ppl-assin",
+        "kng-breman",
+        "kng-asante",
+        "pln-tarkwa",
+        "fest-odwira"
       ],
       "sources": [
         {
@@ -7929,7 +8643,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2018"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/breman/"
     },
     {
       "id": "ppl-techiman",
@@ -7954,7 +8669,9 @@
         "ppl-bono",
         "ppl-wenchi",
         "ppl-nkoranza",
-        "ppl-asante"
+        "ppl-asante",
+        "kng-techiman",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -7977,7 +8694,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "1979"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/techiman/"
     },
     {
       "id": "ppl-wenchi",
@@ -8003,7 +8721,8 @@
         "ppl-bono",
         "ppl-techiman",
         "ppl-nkoranza",
-        "ppl-akan"
+        "ppl-akan",
+        "kng-wenchi"
       ],
       "sources": [
         {
@@ -8020,7 +8739,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/wenchi/"
     },
     {
       "id": "ppl-nkoranza",
@@ -8044,7 +8764,10 @@
         "ppl-bono",
         "ppl-techiman",
         "ppl-asante",
-        "ppl-wenchi"
+        "ppl-wenchi",
+        "pln-kumasi",
+        "kng-asante",
+        "fest-munufie"
       ],
       "sources": [
         {
@@ -8065,7 +8788,8 @@
           "url": "https://ucalgary.scholaris.ca/bitstreams/8c072b2b-5ff2-4a29-9424-e91fb37e68b7/download",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/nkoranza/"
     },
     {
       "id": "ppl-berekum",
@@ -8089,7 +8813,13 @@
         "ppl-bono",
         "ppl-dormaa",
         "ppl-asante",
-        "ppl-gyaman"
+        "ppl-gyaman",
+        "kng-berekum",
+        "kng-denkyira",
+        "kng-asante",
+        "kng-dormaa",
+        "kng-gyaman",
+        "fest-kwafie"
       ],
       "sources": [
         {
@@ -8110,7 +8840,8 @@
           "url": "https://en.wikipedia.org/wiki/Kwafie_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/berekum/"
     },
     {
       "id": "ppl-atebubu",
@@ -8134,7 +8865,12 @@
         "ppl-bono",
         "ppl-gonja",
         "ppl-dwang",
-        "ppl-yeji"
+        "ppl-yeji",
+        "pln-kumasi",
+        "kng-gonja",
+        "kng-agona",
+        "pln-kenyasi",
+        "fest-foyawoo"
       ],
       "sources": [
         {
@@ -8157,7 +8893,8 @@
           "url": "https://en.wikipedia.org/wiki/Foyawoo_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/atebubu/"
     },
     {
       "id": "ppl-akyem-abuakwa",
@@ -8182,7 +8919,10 @@
         "ppl-akyem",
         "ppl-akyem-kotoku",
         "ppl-akyem-bosome",
-        "ppl-adanse"
+        "ppl-adanse",
+        "lng-akyem",
+        "pln-kibi",
+        "kng-adanse"
       ],
       "sources": [
         {
@@ -8212,7 +8952,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "1976"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/akyem-abuakwa/"
     },
     {
       "id": "ppl-akyem-kotoku",
@@ -8238,7 +8979,15 @@
         "ppl-akyem",
         "ppl-akyem-abuakwa",
         "ppl-akyem-bosome",
-        "ppl-adanse"
+        "ppl-adanse",
+        "plc-lake-bosomtwe",
+        "kng-akyem-kotoku",
+        "lng-akyem",
+        "kng-agona",
+        "kng-adanse",
+        "pln-konongo",
+        "kng-agogo",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -8261,7 +9010,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2019"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/akyem-kotoku/"
     },
     {
       "id": "ppl-akyem-bosome",
@@ -8285,7 +9035,15 @@
         "ppl-akyem",
         "ppl-akyem-kotoku",
         "ppl-akyem-abuakwa",
-        "ppl-denkyira"
+        "ppl-denkyira",
+        "plc-lake-bosomtwe",
+        "kng-akyem-bosome",
+        "kng-denkyira",
+        "lng-akyem",
+        "kng-agona",
+        "kng-adanse",
+        "kng-akyem-kotoku",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -8307,7 +9065,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "1976"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/akyem-bosome/"
     },
     {
       "id": "ppl-manya-krobo",
@@ -8333,7 +9092,12 @@
         "ppl-krobo",
         "ppl-yilo-krobo",
         "ppl-ga-adangbe",
-        "ppl-shai"
+        "ppl-shai",
+        "kng-krobo",
+        "lng-klogbi",
+        "kng-konor",
+        "fest-ngmayem",
+        "lng-dangme"
       ],
       "sources": [
         {
@@ -8370,7 +9134,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/manya-krobo/"
     },
     {
       "id": "ppl-yilo-krobo",
@@ -8395,7 +9160,12 @@
         "ppl-krobo",
         "ppl-manya-krobo",
         "ppl-ga-adangbe",
-        "ppl-denkyira"
+        "ppl-denkyira",
+        "kng-krobo",
+        "kng-denkyira",
+        "lng-klogbi",
+        "pln-somanya",
+        "lng-dangme"
       ],
       "sources": [
         {
@@ -8424,7 +9194,8 @@
           "url": "https://en.wikipedia.org/wiki/Krobo_people",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/yilo-krobo/"
     },
     {
       "id": "ppl-juaben",
@@ -8448,7 +9219,15 @@
         "ppl-asante",
         "ppl-new-juaben",
         "ppl-akan",
-        "ppl-kokofu"
+        "ppl-kokofu",
+        "kng-denkyira",
+        "nat-asantemanso",
+        "kng-asumegya",
+        "kng-new-juaben",
+        "kng-juaben",
+        "kng-asante",
+        "pln-kumasi",
+        "pln-asafo-kumasi"
       ],
       "sources": [
         {
@@ -8471,7 +9250,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "1976"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/juaben/"
     },
     {
       "id": "ppl-new-juaben",
@@ -8495,7 +9275,13 @@
         "ppl-juaben",
         "ppl-asante",
         "ppl-akyem-abuakwa",
-        "ppl-akyem"
+        "ppl-akyem",
+        "kng-akyem-abuakwa",
+        "kng-new-juaben",
+        "fest-akwantukese",
+        "kng-juaben",
+        "kng-asante",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -8517,7 +9303,8 @@
           "url": "https://en.wikipedia.org/wiki/Koforidua",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/new-juaben/"
     },
     {
       "id": "ppl-mampong",
@@ -8541,7 +9328,10 @@
         "ppl-asante",
         "ppl-kumawu",
         "ppl-juaben",
-        "ppl-denkyira"
+        "ppl-denkyira",
+        "kng-mampong",
+        "kng-denkyira",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -8563,7 +9353,8 @@
           "url": "https://awua-domase.com/odomase1?action=4&go=14",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/mampong/"
     },
     {
       "id": "ppl-kumawu",
@@ -8587,7 +9378,11 @@
         "ppl-asante",
         "ppl-mampong",
         "ppl-juaben",
-        "ppl-denkyira"
+        "ppl-denkyira",
+        "kng-kumawu",
+        "kng-denkyira",
+        "fest-papa-nantwi",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -8609,7 +9404,8 @@
           "url": "https://awua-domase.com/odomase1?action=4&go=14",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/kumawu/"
     },
     {
       "id": "ppl-offinso",
@@ -8634,7 +9430,13 @@
         "ppl-asante",
         "ppl-mampong",
         "ppl-kumawu",
-        "ppl-dormaa"
+        "ppl-dormaa",
+        "lif-osei-tutu",
+        "fest-mmoaninko",
+        "kng-asante",
+        "pln-kumasi",
+        "lng-ghanaian-english",
+        "kng-dormaa"
       ],
       "sources": [
         {
@@ -8656,7 +9458,8 @@
           "url": "https://en.wikipedia.org/wiki/Offinso",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/offinso/"
     },
     {
       "id": "ppl-essumeja",
@@ -8680,7 +9483,14 @@
         "ppl-asante",
         "ppl-kokofu",
         "ppl-juaben",
-        "ppl-adanse"
+        "ppl-adanse",
+        "kng-asumegya",
+        "nat-asantemanso",
+        "kng-asante",
+        "fest-nkyidwo",
+        "kng-kokofu",
+        "kng-juaben",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -8708,7 +9518,8 @@
           "url": "https://awua-domase.com/odomase1?action=4&go=14",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/essumeja/"
     },
     {
       "id": "ppl-kokofu",
@@ -8732,7 +9543,11 @@
         "ppl-asante",
         "ppl-essumeja",
         "ppl-juaben",
-        "ppl-akan"
+        "ppl-akan",
+        "sch-kwame-nkrumah-university-of-science-and-technology",
+        "nat-asantemanso",
+        "pln-kumasi",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -8754,7 +9569,8 @@
           "url": "https://awua-domase.com/odomase1?action=4&go=14",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/kokofu/"
     },
     {
       "id": "ppl-ejisu",
@@ -8777,7 +9593,11 @@
         "ppl-asante",
         "ppl-juaben",
         "ppl-kumawu",
-        "ppl-akan"
+        "ppl-akan",
+        "lif-yaa-asantewaa",
+        "kng-ejisu",
+        "kng-asante",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -8793,7 +9613,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2000"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/ejisu/"
     },
     {
       "id": "ppl-mafi",
@@ -8819,7 +9640,10 @@
         "ppl-tongu",
         "ppl-ewe",
         "ppl-mepe",
-        "ppl-agave"
+        "ppl-agave",
+        "fest-hogbetsotso",
+        "kng-tongu",
+        "pln-adidome"
       ],
       "sources": [
         {
@@ -8836,7 +9660,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/mafi/"
     },
     {
       "id": "ppl-mepe",
@@ -8860,7 +9685,13 @@
         "ppl-tongu",
         "ppl-ewe",
         "ppl-mafi",
-        "ppl-battor"
+        "ppl-battor",
+        "kng-akyem-abuakwa",
+        "kng-tongu",
+        "pln-sogakope",
+        "kng-dzodze",
+        "kng-asante",
+        "fest-afenorto"
       ],
       "sources": [
         {
@@ -8882,7 +9713,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2016"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/mepe/"
     },
     {
       "id": "ppl-battor",
@@ -8907,7 +9739,11 @@
         "ppl-tongu",
         "ppl-ewe",
         "ppl-mepe",
-        "ppl-mafi"
+        "ppl-mafi",
+        "dir-national-commission-on-culture",
+        "kng-tongu",
+        "fest-agbeliza",
+        "dnc-kple"
       ],
       "sources": [
         {
@@ -8916,7 +9752,8 @@
           "url": "https://ghanaculture.gov.gh/volta-region/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/battor/"
     },
     {
       "id": "ppl-sokpoe",
@@ -8940,7 +9777,12 @@
         "ppl-tongu",
         "ppl-ewe",
         "ppl-agave",
-        "ppl-dzodze"
+        "ppl-dzodze",
+        "dir-national-commission-on-culture",
+        "kng-tongu",
+        "pln-sogakope",
+        "fest-tortsogbeza",
+        "kng-dzodze"
       ],
       "sources": [
         {
@@ -8949,7 +9791,8 @@
           "url": "https://ghanaculture.gov.gh/volta-region/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/sokpoe/"
     },
     {
       "id": "ppl-dofor",
@@ -8973,7 +9816,12 @@
         "ppl-tongu",
         "ppl-ewe",
         "ppl-mafi",
-        "ppl-mepe"
+        "ppl-mepe",
+        "fest-ayimagonu",
+        "kng-dorfor",
+        "kng-tongu",
+        "pln-juapong",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -8996,7 +9844,8 @@
           "url": "https://en.wikipedia.org/wiki/Ayimagonu_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/dofor/"
     },
     {
       "id": "ppl-ve",
@@ -9022,7 +9871,8 @@
         "ppl-ewedome",
         "ppl-ewe",
         "ppl-gbi",
-        "ppl-logba"
+        "ppl-logba",
+        "kng-fiaga"
       ],
       "sources": [
         {
@@ -9044,7 +9894,8 @@
           "url": "https://sites.google.com/site/ghanaplacenames/peoples-states/ewe",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/ve/"
     },
     {
       "id": "ppl-awudome",
@@ -9070,7 +9921,9 @@
         "ppl-ewedome",
         "ppl-ewe",
         "ppl-peki",
-        "ppl-abutia"
+        "ppl-abutia",
+        "sch-university-of-cape-coast",
+        "pln-tsito"
       ],
       "sources": [
         {
@@ -9093,7 +9946,8 @@
           "url": "https://ir.uew.edu.gh/bitstream/handle/123456789/5369/Non-formal%20music%20education%20practices%20in%20Asafo%20music%20of%20Awudome%20Kwanta.pdf?isAllowed=y&sequence=1",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/awudome/"
     },
     {
       "id": "ppl-abutia",
@@ -9139,7 +9993,8 @@
           "url": "https://sites.google.com/site/ghanaplacenames/peoples-states/ewe",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/abutia/"
     },
     {
       "id": "ppl-alavanyo",
@@ -9163,7 +10018,9 @@
         "ppl-ewedome",
         "ppl-ewe",
         "ppl-gbi",
-        "ppl-nkonya"
+        "ppl-nkonya",
+        "kng-gbi",
+        "fest-sasadu"
       ],
       "sources": [
         {
@@ -9184,7 +10041,8 @@
           "url": "https://sites.google.com/site/ghanaplacenames/peoples-states/ewe",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/alavanyo/"
     },
     {
       "id": "ppl-kpalime",
@@ -9230,7 +10088,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2016"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/kpalime/"
     },
     {
       "id": "ppl-wli",
@@ -9254,7 +10113,8 @@
         "ppl-ewedome",
         "ppl-ewe",
         "ppl-gbi",
-        "ppl-likpe"
+        "ppl-likpe",
+        "kng-gbi"
       ],
       "sources": [
         {
@@ -9276,7 +10136,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/wli/"
     },
     {
       "id": "ppl-tsrukpe",
@@ -9301,7 +10162,8 @@
         "ppl-ewedome",
         "ppl-ewe",
         "ppl-anfoega",
-        "ppl-adaklu"
+        "ppl-adaklu",
+        "dir-national-commission-on-culture"
       ],
       "sources": [
         {
@@ -9310,7 +10172,8 @@
           "url": "https://ghanaculture.gov.gh/volta-region/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/tsrukpe/"
     },
     {
       "id": "ppl-klefe",
@@ -9335,7 +10198,9 @@
         "ppl-ewedome",
         "ppl-ewe",
         "ppl-asogli",
-        "ppl-klikor"
+        "ppl-klikor",
+        "kng-klikor",
+        "pln-kpeve"
       ],
       "sources": [
         {
@@ -9344,7 +10209,8 @@
           "url": "https://ghanaculture.gov.gh/volta-region/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/klefe/"
     },
     {
       "id": "ppl-klikor",
@@ -9390,7 +10256,8 @@
           "url": "https://ghanaculture.gov.gh/volta-region/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/klikor/"
     },
     {
       "id": "ppl-dzodze",
@@ -9414,7 +10281,9 @@
         "ppl-ewe",
         "ppl-anlo",
         "ppl-avenor",
-        "ppl-some"
+        "ppl-some",
+        "fest-nyigbla",
+        "dnc-agbadza"
       ],
       "sources": [
         {
@@ -9449,7 +10318,8 @@
           "url": "https://dzodze.org/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/dzodze/"
     },
     {
       "id": "ppl-worawora",
@@ -9473,7 +10343,13 @@
         "ppl-akan",
         "ppl-asante",
         "ppl-tapa",
-        "ppl-nkonya"
+        "ppl-nkonya",
+        "sch-university-of-ghana",
+        "fest-akwantutenten",
+        "pln-kuntanase",
+        "pln-akwamufie",
+        "kng-asante",
+        "kng-nkonya"
       ],
       "sources": [
         {
@@ -9496,7 +10372,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2013"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/worawora/"
     },
     {
       "id": "ppl-tapa",
@@ -9520,7 +10397,11 @@
         "ppl-akan",
         "ppl-worawora",
         "ppl-buem",
-        "ppl-bowiri"
+        "ppl-bowiri",
+        "fest-frikooso",
+        "pln-worawora",
+        "kng-asante",
+        "lng-tuwuli"
       ],
       "sources": [
         {
@@ -9535,7 +10416,8 @@
           "url": "https://www.ghananice.com/festivals/frikooso/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/tapa/"
     },
     {
       "id": "ppl-kadjebi-akan",
@@ -9560,7 +10442,9 @@
         "ppl-akan",
         "ppl-asante",
         "ppl-worawora",
-        "ppl-buem"
+        "ppl-buem",
+        "kng-mampong",
+        "fest-akwasidae"
       ],
       "sources": [
         {
@@ -9575,7 +10459,8 @@
           "url": "https://en.wikipedia.org/wiki/Kadjebi",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/kadjebi-akan/"
     },
     {
       "id": "ppl-lebanese",
@@ -9599,7 +10484,8 @@
       "relatedIds": [
         "ppl-indians",
         "ppl-hausa-zongo",
-        "ppl-tabom"
+        "ppl-tabom",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -9628,7 +10514,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2013"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/lebanese/"
     },
     {
       "id": "ppl-indians",
@@ -9652,7 +10539,9 @@
       "relatedIds": [
         "ppl-lebanese",
         "ppl-tabom",
-        "ppl-hausa-zongo"
+        "ppl-hausa-zongo",
+        "kng-oguaa",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -9676,7 +10565,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/indians/"
     },
     {
       "id": "ppl-kru",
@@ -9699,7 +10589,10 @@
       "relatedIds": [
         "ppl-tabom",
         "ppl-ahanta",
-        "ppl-fante"
+        "ppl-fante",
+        "sch-university-of-ghana",
+        "pln-takoradi",
+        "kng-sekondi"
       ],
       "sources": [
         {
@@ -9716,7 +10609,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2017"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/kru/"
     },
     {
       "id": "ppl-agogo",
@@ -9742,7 +10636,13 @@
         "ppl-kumawu",
         "ppl-akwamu",
         "ppl-asante-akyem",
-        "plc-agogo-hospital"
+        "plc-agogo-hospital",
+        "kng-agogo",
+        "kng-asante",
+        "pln-kumasi",
+        "kng-akwamu",
+        "pln-accra",
+        "kng-kumawu"
       ],
       "sources": [
         {
@@ -9765,7 +10665,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/agogo/"
     },
     {
       "id": "ppl-asante-akyem",
@@ -9791,7 +10692,16 @@
         "ppl-akyem-kotoku",
         "ppl-akyem-abuakwa",
         "ppl-juaben",
-        "ppl-agogo"
+        "ppl-agogo",
+        "kng-akyem-abuakwa",
+        "kng-akyem-kotoku",
+        "lif-otuo-siriboe-ii",
+        "kng-asante",
+        "lng-akyem",
+        "pln-juaso",
+        "pln-konongo",
+        "kng-juaben",
+        "fest-odwira"
       ],
       "sources": [
         {
@@ -9808,7 +10718,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "1976"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/asante-akyem/"
     },
     {
       "id": "ppl-bekwai",
@@ -9833,7 +10744,17 @@
         "ppl-juaben",
         "ppl-kokofu",
         "ppl-essumeja",
-        "ppl-nsuta"
+        "ppl-nsuta",
+        "kng-asumegya",
+        "kng-denkyira",
+        "kng-asante",
+        "kng-juaben",
+        "pln-feyiase",
+        "nat-ofin-river",
+        "pln-manhyia",
+        "kng-kokofu",
+        "kng-nsuta",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -9856,7 +10777,8 @@
           "url": "https://www.manhyiaarchives.org/royal-history/history-of-asante-union/37-asante-union",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/bekwai/"
     },
     {
       "id": "ppl-nsuta",
@@ -9881,7 +10803,15 @@
         "ppl-kokofu",
         "ppl-offinso",
         "ppl-mampong",
-        "ppl-bekwai"
+        "ppl-bekwai",
+        "cus-asante-ntam-oath",
+        "nat-asantemanso",
+        "kng-nsuta",
+        "kng-asante",
+        "pln-kumasi",
+        "kng-kokofu",
+        "kng-juaben",
+        "kng-offinso"
       ],
       "sources": [
         {
@@ -9904,7 +10834,8 @@
           "url": "https://www.ghanadistricts.com/Home/LinkDataDistrict/6317",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/nsuta/"
     },
     {
       "id": "ppl-nsoatre",
@@ -9928,7 +10859,12 @@
         "ppl-bono",
         "ppl-dormaa",
         "ppl-berekum",
-        "fest-kwafie"
+        "fest-kwafie",
+        "kng-sunyani",
+        "kng-berekum",
+        "kng-dormaa",
+        "plc-begho",
+        "kng-gyaman"
       ],
       "sources": [
         {
@@ -9951,7 +10887,8 @@
           "url": "https://en.wikipedia.org/wiki/Kwafie_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/nsoatre/"
     },
     {
       "id": "ppl-suma",
@@ -9977,7 +10914,9 @@
         "ppl-bono",
         "ppl-akwamu",
         "fest-akwantu-kese-suma",
-        "fest-munufie"
+        "fest-munufie",
+        "kng-gyaman",
+        "kng-akwamu"
       ],
       "sources": [
         {
@@ -10000,7 +10939,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2016"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/suma/"
     },
     {
       "id": "ppl-ajumako",
@@ -10025,7 +10965,13 @@
         "ppl-enyan",
         "ppl-breman",
         "ppl-mankessim",
-        "fest-akwambo"
+        "fest-akwambo",
+        "kng-breman",
+        "kng-mankessim",
+        "kng-denkyira",
+        "kng-gomoa",
+        "kng-ekumfi",
+        "sch-kwame-nkrumah-university-of-science-and-technology"
       ],
       "sources": [
         {
@@ -10054,7 +11000,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/ajumako/"
     },
     {
       "id": "ppl-enyan",
@@ -10079,7 +11026,9 @@
         "ppl-fante",
         "ppl-ajumako",
         "ppl-breman",
-        "fest-akwambo"
+        "fest-akwambo",
+        "sch-university-of-education-winneba",
+        "kng-denkyira"
       ],
       "sources": [
         {
@@ -10109,7 +11058,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/enyan/"
     },
     {
       "id": "ppl-afife",
@@ -10136,7 +11086,9 @@
         "ppl-weta",
         "ppl-dzodze",
         "ppl-penyi",
-        "fest-nyigbla"
+        "fest-nyigbla",
+        "nat-keta-lagoon",
+        "kng-dzodze"
       ],
       "sources": [
         {
@@ -10172,7 +11124,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2019"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/afife/"
     },
     {
       "id": "ppl-weta",
@@ -10199,7 +11152,10 @@
         "ppl-klikor",
         "ppl-avenor",
         "ppl-anlo",
-        "ppl-penyi"
+        "ppl-penyi",
+        "nat-keta-lagoon",
+        "kng-dzodze",
+        "kng-klikor"
       ],
       "sources": [
         {
@@ -10222,7 +11178,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/weta/"
     },
     {
       "id": "ppl-penyi",
@@ -10247,7 +11204,9 @@
         "ppl-dzodze",
         "ppl-anlo",
         "ppl-weta",
-        "ppl-afife"
+        "ppl-afife",
+        "fest-penyi-nugoryiza",
+        "kng-dzodze"
       ],
       "sources": [
         {
@@ -10270,7 +11229,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/penyi/"
     },
     {
       "id": "ppl-ziavi",
@@ -10296,7 +11256,8 @@
         "ppl-asogli",
         "ppl-ewedome",
         "ppl-kpedze",
-        "ppl-mepe"
+        "ppl-mepe",
+        "fest-avazorli"
       ],
       "sources": [
         {
@@ -10320,7 +11281,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/ziavi/"
     },
     {
       "id": "ppl-kpedze",
@@ -10346,7 +11308,8 @@
         "ppl-ziavi",
         "ppl-ewedome",
         "ppl-asogli",
-        "fest-kpedze-yam"
+        "fest-kpedze-yam",
+        "fest-avazorli"
       ],
       "sources": [
         {
@@ -10377,7 +11340,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/kpedze/"
     },
     {
       "id": "ppl-have",
@@ -10419,7 +11383,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2014"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/have/"
     },
     {
       "id": "ppl-taviefe",
@@ -10444,7 +11409,10 @@
         "ppl-asogli",
         "ppl-peki",
         "ppl-anlo",
-        "ppl-ewedome"
+        "ppl-ewedome",
+        "pln-anloga",
+        "lng-klogbi",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -10480,7 +11448,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/taviefe/"
     },
     {
       "id": "ppl-fievie",
@@ -10505,7 +11474,9 @@
         "ppl-sokpoe",
         "ppl-tefle",
         "ppl-agave",
-        "ppl-volo"
+        "ppl-volo",
+        "kng-tongu",
+        "pln-sogakope"
       ],
       "sources": [
         {
@@ -10529,7 +11500,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2017"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/fievie/"
     },
     {
       "id": "ppl-tefle",
@@ -10553,7 +11525,9 @@
         "ppl-tongu",
         "ppl-fievie",
         "ppl-sokpoe",
-        "ppl-vume"
+        "ppl-vume",
+        "kng-tongu",
+        "fest-afenorto"
       ],
       "sources": [
         {
@@ -10584,7 +11558,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2010"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/tefle/"
     },
     {
       "id": "ppl-vume",
@@ -10608,7 +11583,8 @@
         "ppl-tongu",
         "ppl-sokpoe",
         "ppl-tefle",
-        "plc-vume"
+        "plc-vume",
+        "kng-tongu"
       ],
       "sources": [
         {
@@ -10639,7 +11615,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/vume/"
     },
     {
       "id": "ppl-volo",
@@ -10663,7 +11640,9 @@
         "ppl-tongu",
         "ppl-fievie",
         "ppl-battor",
-        "fest-tugbedzo"
+        "fest-tugbedzo",
+        "kng-tongu",
+        "pln-battor"
       ],
       "sources": [
         {
@@ -10680,7 +11659,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/volo/"
     },
     {
       "id": "ppl-fodzoku",
@@ -10703,7 +11683,11 @@
       "relatedIds": [
         "ppl-tongu",
         "ppl-volo",
-        "ppl-akwamu"
+        "ppl-akwamu",
+        "kng-tongu",
+        "nat-volta-river",
+        "nat-kpong-reservoir",
+        "kng-akwamu"
       ],
       "sources": [
         {
@@ -10720,7 +11704,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/fodzoku/"
     },
     {
       "id": "ppl-ntrapo",
@@ -10745,7 +11730,10 @@
       "relatedIds": [
         "ppl-gonja",
         "ppl-nawuri",
-        "ppl-gonja-guan"
+        "ppl-gonja-guan",
+        "kng-gonja",
+        "pln-salaga",
+        "lng-ntrapo"
       ],
       "sources": [
         {
@@ -10774,7 +11762,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/ntrapo/"
     },
     {
       "id": "ppl-nawdba",
@@ -10799,7 +11788,10 @@
       "relatedIds": [
         "ppl-kabre",
         "ppl-kotokoli",
-        "ppl-bassari"
+        "ppl-bassari",
+        "lng-nawdm",
+        "pln-accra",
+        "lng-moore"
       ],
       "sources": [
         {
@@ -10826,7 +11818,8 @@
           "url": "https://glottolog.org/resource/languoid/id/nawd1238",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/peoples/nawdba/"
     }
   ]
 }

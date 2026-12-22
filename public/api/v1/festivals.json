@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "festivals",
   "count": 308,
-  "generatedAt": "2026-12-22T16:14:28.909Z",
+  "generatedAt": "2026-12-22T16:23:07.504Z",
   "data": [
     {
       "id": "fest-homowo",
@@ -43,7 +43,8 @@
           "institution": "Accra Archive",
           "url": "https://www.accraarchive.com/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/homowo/"
     },
     {
       "id": "fest-damba",
@@ -78,7 +79,11 @@
         "art-fugu-smock",
         "rhy-bamaya",
         "rhy-takai",
-        "food-tuo-zaafi"
+        "food-tuo-zaafi",
+        "kng-mamprugu",
+        "kng-dagbon",
+        "kng-gonja",
+        "kng-nanun"
       ],
       "sources": [
         {
@@ -86,7 +91,8 @@
           "institution": "Ministry of Tourism, Culture and Creative Arts",
           "url": "https://www.motac.gov.gh/festivals/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/damba/"
     },
     {
       "id": "fest-hogbetsotso",
@@ -115,7 +121,8 @@
         "ppl-ewe",
         "art-ewe-adanudo",
         "rhy-agbadza",
-        "food-akple"
+        "food-akple",
+        "lng-ho-ewe"
       ],
       "sources": [
         {
@@ -123,7 +130,8 @@
           "institution": "National Commission on Culture",
           "url": "https://ghanaculture.gov.gh/festivals-list/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/hogbetsotso/"
     },
     {
       "id": "fest-aboakyir",
@@ -150,7 +158,9 @@
       ],
       "relatedIds": [
         "ppl-gonja-guan",
-        "art-asafo-flag"
+        "art-asafo-flag",
+        "kng-asafo",
+        "kng-effutu"
       ],
       "sources": [
         {
@@ -158,7 +168,8 @@
           "institution": "Ministry of Tourism, Culture and Creative Arts",
           "url": "https://www.motac.gov.gh/festivals/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/aboakyir/"
     },
     {
       "id": "fest-akwasidae",
@@ -200,7 +211,9 @@
         "rhy-adowa",
         "rhy-fontomfrom",
         "rhy-kete",
-        "plc-manhyia"
+        "plc-manhyia",
+        "dnc-fontomfrom",
+        "dnc-adowa"
       ],
       "sources": [
         {
@@ -208,7 +221,8 @@
           "institution": "UNESCO",
           "url": "https://whc.unesco.org/en/list/35/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/akwasidae/"
     },
     {
       "id": "fest-kundum",
@@ -237,7 +251,9 @@
       ],
       "relatedIds": [
         "ppl-nzema-ahanta",
-        "plc-nzulezo"
+        "plc-nzulezo",
+        "kng-ahanta",
+        "lng-nzema"
       ],
       "sources": [
         {
@@ -245,7 +261,8 @@
           "institution": "National Commission on Culture",
           "url": "https://ghanaculture.gov.gh/festivals-list/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kundum/"
     },
     {
       "id": "fest-odwira",
@@ -274,7 +291,8 @@
       ],
       "relatedIds": [
         "ppl-akan",
-        "food-eto"
+        "food-eto",
+        "kng-akuapem"
       ],
       "sources": [
         {
@@ -282,7 +300,8 @@
           "institution": "National Commission on Culture",
           "url": "https://ghanaculture.gov.gh/festivals-list/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/odwira/"
     },
     {
       "id": "fest-bakatue",
@@ -309,7 +328,8 @@
       ],
       "relatedIds": [
         "plc-elmina",
-        "art-asafo-flag"
+        "art-asafo-flag",
+        "plc-benya-lagoon"
       ],
       "sources": [
         {
@@ -317,7 +337,8 @@
           "institution": "National Commission on Culture",
           "url": "https://ghanaculture.gov.gh/festivals-list/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/bakatue/"
     },
     {
       "id": "fest-fetu",
@@ -345,7 +366,9 @@
       "relatedIds": [
         "plc-cape-coast",
         "art-asafo-flag",
-        "rhy-apatampa"
+        "rhy-apatampa",
+        "kng-asafo",
+        "kng-oguaa"
       ],
       "sources": [
         {
@@ -353,7 +376,8 @@
           "institution": "National Commission on Culture",
           "url": "https://ghanaculture.gov.gh/festivals-list/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/fetu/"
     },
     {
       "id": "fest-bugum",
@@ -383,7 +407,8 @@
       ],
       "relatedIds": [
         "ppl-mole-dagbani",
-        "fest-damba"
+        "fest-damba",
+        "kng-dagbon"
       ],
       "sources": [
         {
@@ -391,7 +416,8 @@
           "institution": "National Commission on Culture",
           "url": "https://ghanaculture.gov.gh/festivals-list/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/bugum/"
     },
     {
       "id": "fest-feok",
@@ -419,7 +445,9 @@
       ],
       "relatedIds": [
         "ppl-frafra",
-        "plc-pikworo"
+        "plc-pikworo",
+        "lng-buli",
+        "pln-sandema"
       ],
       "sources": [
         {
@@ -427,7 +455,8 @@
           "institution": "National Commission on Culture",
           "url": "https://ghanaculture.gov.gh/festivals-list/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/feok/"
     },
     {
       "id": "fest-ngmayem",
@@ -454,7 +483,9 @@
       ],
       "relatedIds": [
         "ppl-ga-adangbe",
-        "art-krobo-beads"
+        "art-krobo-beads",
+        "plc-krobo-mountain",
+        "lng-klogbi"
       ],
       "sources": [
         {
@@ -462,7 +493,8 @@
           "institution": "National Commission on Culture",
           "url": "https://ghanaculture.gov.gh/festivals-list/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/ngmayem/"
     },
     {
       "id": "fest-apoo",
@@ -491,7 +523,9 @@
       ],
       "relatedIds": [
         "ppl-bono-sefwi",
-        "plc-tano-boase"
+        "plc-tano-boase",
+        "kng-techiman",
+        "kng-wenchi"
       ],
       "sources": [
         {
@@ -499,7 +533,8 @@
           "institution": "National Commission on Culture",
           "url": "https://ghanaculture.gov.gh/bono-east-region/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/apoo/"
     },
     {
       "id": "fest-alluolue",
@@ -525,7 +560,8 @@
         "Grand durbar of the Sefwi Wiawso Traditional Area"
       ],
       "relatedIds": [
-        "ppl-bono-sefwi"
+        "ppl-bono-sefwi",
+        "lng-sehwi"
       ],
       "sources": [
         {
@@ -533,7 +569,8 @@
           "institution": "National Commission on Culture",
           "url": "https://ghanaculture.gov.gh/festivals-list/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/alluolue/"
     },
     {
       "id": "fest-kobine",
@@ -561,7 +598,8 @@
       ],
       "relatedIds": [
         "ppl-dagaaba-sissala",
-        "food-tuo-zaafi"
+        "food-tuo-zaafi",
+        "kng-lawra"
       ],
       "sources": [
         {
@@ -569,7 +607,8 @@
           "institution": "National Commission on Culture",
           "url": "https://ghanaculture.gov.gh/kobine-festival-september/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kobine/"
     },
     {
       "id": "fest-kakube",
@@ -596,7 +635,8 @@
       ],
       "relatedIds": [
         "ppl-dagaaba-sissala",
-        "plc-nandom-basilica"
+        "plc-nandom-basilica",
+        "kng-nandom"
       ],
       "sources": [
         {
@@ -604,7 +644,8 @@
           "institution": "Nandom Municipal Assembly",
           "url": "https://www.nandomdistrict.gov.gh/tourism"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kakube/"
     },
     {
       "id": "fest-asafotufiam",
@@ -630,7 +671,8 @@
         "Durbar of the Ada Traditional Council beside the Volta estuary"
       ],
       "relatedIds": [
-        "ppl-ga-adangbe"
+        "ppl-ga-adangbe",
+        "lng-dangme"
       ],
       "sources": [
         {
@@ -638,7 +680,8 @@
           "institution": "Ministry of Tourism, Culture and Creative Arts",
           "url": "https://www.motac.gov.gh/festivals/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/asafotufiam/"
     },
     {
       "id": "fest-amu",
@@ -665,7 +708,8 @@
         "Music, storytelling, and agricultural exhibitions"
       ],
       "relatedIds": [
-        "ppl-ewe"
+        "ppl-ewe",
+        "kng-avatime"
       ],
       "sources": [
         {
@@ -673,7 +717,8 @@
           "institution": "Oti Regional Coordinating Council",
           "url": "https://orcc.gov.gh/tourism-and-culture"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/amu/"
     },
     {
       "id": "fest-akwambo",
@@ -704,7 +749,8 @@
       ],
       "relatedIds": [
         "ppl-fante",
-        "ppl-akan"
+        "ppl-akan",
+        "pln-agona-swedru"
       ],
       "sources": [
         {
@@ -735,7 +781,8 @@
           "url": "https://www.modernghana.com/news/879879/akwambo-festival-ekumfi-ekrawfo-links-the-living-with-ances.html",
           "year": "2018"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/akwambo/"
     },
     {
       "id": "fest-ahobaa",
@@ -765,7 +812,9 @@
       ],
       "relatedIds": [
         "ppl-fante",
-        "ppl-akan"
+        "ppl-akan",
+        "kng-gomoa",
+        "kng-ekumfi"
       ],
       "sources": [
         {
@@ -790,7 +839,8 @@
           "institution": "National House of Chiefs",
           "url": "https://nhoc.gov.gh/festivals"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/ahobaa/"
     },
     {
       "id": "fest-odambea",
@@ -817,7 +867,9 @@
       ],
       "relatedIds": [
         "ppl-fante",
-        "ppl-akan"
+        "ppl-akan",
+        "kng-nkusukum",
+        "kng-techiman"
       ],
       "sources": [
         {
@@ -844,7 +896,8 @@
           "url": "https://en.wikipedia.org/wiki/Odambea_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/odambea/"
     },
     {
       "id": "fest-okyir",
@@ -872,7 +925,8 @@
       ],
       "relatedIds": [
         "ppl-fante",
-        "ppl-akan"
+        "ppl-akan",
+        "kng-anomabo"
       ],
       "sources": [
         {
@@ -887,7 +941,8 @@
           "url": "https://www.modernghana.com/news/1533584/anomabo-traditional-area-gears-up-for-okyir-festiv.html",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/okyir/"
     },
     {
       "id": "fest-edina-buronya",
@@ -916,7 +971,8 @@
       ],
       "relatedIds": [
         "ppl-fante",
-        "fest-bakatue"
+        "fest-bakatue",
+        "kng-edina"
       ],
       "sources": [
         {
@@ -942,7 +998,8 @@
           "url": "https://en.wikipedia.org/wiki/Edina_Bronya_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/edina-buronya/"
     },
     {
       "id": "fest-winneba-fancy-dress",
@@ -969,7 +1026,8 @@
       ],
       "relatedIds": [
         "ppl-efutu",
-        "fest-aboakyir"
+        "fest-aboakyir",
+        "kng-effutu"
       ],
       "sources": [
         {
@@ -989,7 +1047,8 @@
           "url": "https://en.wikipedia.org/wiki/Fancy_Dress_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/winneba-fancy-dress/"
     },
     {
       "id": "fest-akomase",
@@ -1015,7 +1074,8 @@
       ],
       "relatedIds": [
         "ppl-efutu",
-        "fest-aboakyir"
+        "fest-aboakyir",
+        "kng-effutu"
       ],
       "sources": [
         {
@@ -1023,7 +1083,8 @@
           "institution": "Effutu State",
           "url": "https://effutustate.com/akomase-festival/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/akomase/"
     },
     {
       "id": "fest-apiba",
@@ -1048,7 +1109,8 @@
         "Gathering of family elders, with drumming and dancing"
       ],
       "relatedIds": [
-        "ppl-gonja-guan"
+        "ppl-gonja-guan",
+        "kng-awutu"
       ],
       "sources": [
         {
@@ -1063,7 +1125,8 @@
           "url": "https://touringghana.com/festivals/",
           "year": "2016"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/apiba/"
     },
     {
       "id": "fest-awubia",
@@ -1089,7 +1152,8 @@
         "Durbar of the Awutu chiefs with drumming and dancing"
       ],
       "relatedIds": [
-        "ppl-gonja-guan"
+        "ppl-gonja-guan",
+        "kng-awutu"
       ],
       "sources": [
         {
@@ -1109,7 +1173,8 @@
           "url": "https://en.wikipedia.org/wiki/Awubia_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/awubia/"
     },
     {
       "id": "fest-ayerye",
@@ -1136,7 +1201,9 @@
       ],
       "relatedIds": [
         "ppl-fante",
-        "ppl-akan"
+        "ppl-akan",
+        "kng-techiman",
+        "kng-ekumfi"
       ],
       "sources": [
         {
@@ -1151,7 +1218,8 @@
           "url": "https://www.myjoyonline.com/asafo-dancers-thrill-patrons-at-ekumfi-mbroboto-ayereye-festival/",
           "year": "2018"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/ayerye/"
     },
     {
       "id": "fest-abangye",
@@ -1187,7 +1255,8 @@
           "url": "https://gna.org.gh/2023/08/moree-abangye-festival-marked-in-grand-style/",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/abangye/"
     },
     {
       "id": "fest-odunkwaa",
@@ -1235,7 +1304,8 @@
           "url": "https://ghananewsglobal.com/inside-the-odunkwaa-festival-of-abakrampa-and-abura-dunkwa/",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/odunkwaa/"
     },
     {
       "id": "fest-nyeyi",
@@ -1262,7 +1332,8 @@
       ],
       "relatedIds": [
         "ppl-fante",
-        "ppl-akan"
+        "ppl-akan",
+        "pln-komenda"
       ],
       "sources": [
         {
@@ -1277,7 +1348,8 @@
           "url": "https://ghanaculture.gov.gh/central-region-n/",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/nyeyi/"
     },
     {
       "id": "fest-panafest",
@@ -1304,7 +1376,9 @@
         "Emancipation Day commemoration at Assin Manso on 1 August"
       ],
       "relatedIds": [
-        "ppl-fante"
+        "ppl-fante",
+        "lif-efua-sutherland",
+        "pln-assin-manso"
       ],
       "sources": [
         {
@@ -1334,7 +1408,8 @@
           "institution": "Assin South District Assembly",
           "url": "https://theassda.gov.gh/tourist-sites/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/panafest/"
     },
     {
       "id": "fest-akwantukese",
@@ -1361,7 +1436,11 @@
       ],
       "relatedIds": [
         "ppl-asante",
-        "ppl-akan"
+        "ppl-akan",
+        "kng-new-juaben",
+        "kng-juaben",
+        "kng-asante",
+        "pln-asafo-kumasi"
       ],
       "sources": [
         {
@@ -1386,7 +1465,8 @@
           "url": "https://en.wikipedia.org/wiki/Akwantukese_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/akwantukese/"
     },
     {
       "id": "fest-ohum",
@@ -1418,7 +1498,9 @@
       ],
       "relatedIds": [
         "ppl-akyem",
-        "ppl-akan"
+        "ppl-akan",
+        "lng-akyem",
+        "kng-akuapem"
       ],
       "sources": [
         {
@@ -1443,7 +1525,8 @@
           "institution": "National Commission on Culture",
           "url": "https://ghanaculture.gov.gh/eastern-region/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/ohum/"
     },
     {
       "id": "fest-dipo",
@@ -1472,7 +1555,8 @@
       ],
       "relatedIds": [
         "ppl-krobo",
-        "fest-ngmayem"
+        "fest-ngmayem",
+        "lng-klogbi"
       ],
       "sources": [
         {
@@ -1498,7 +1582,8 @@
           "url": "https://doi.org/10.48165/sajssh.2023.4308",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/dipo/"
     },
     {
       "id": "fest-kloyosikplem",
@@ -1526,7 +1611,8 @@
       "relatedIds": [
         "ppl-krobo",
         "fest-ngmayem",
-        "fest-dipo"
+        "fest-dipo",
+        "lng-klogbi"
       ],
       "sources": [
         {
@@ -1551,7 +1637,8 @@
           "url": "https://en.wikipedia.org/wiki/Kloyosikplem_festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kloyosikplem/"
     },
     {
       "id": "fest-apafram",
@@ -1576,7 +1663,8 @@
         "Drumming and dancing"
       ],
       "relatedIds": [
-        "ppl-akan"
+        "ppl-akan",
+        "kng-akwamu"
       ],
       "sources": [
         {
@@ -1591,7 +1679,8 @@
           "url": "https://en.wikipedia.org/wiki/Apafram_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/apafram/"
     },
     {
       "id": "fest-gyenpren",
@@ -1617,7 +1706,8 @@
       ],
       "relatedIds": [
         "ppl-kwahu",
-        "ppl-akan"
+        "ppl-akan",
+        "pln-kwahu-tafo"
       ],
       "sources": [
         {
@@ -1638,7 +1728,8 @@
           "url": "https://ghananewsglobal.com/gyenpren-inside-kwahu-tafos-celebration-of-harvest-peace-and-tradition/",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/gyenpren/"
     },
     {
       "id": "fest-kwahu-easter",
@@ -1667,7 +1758,8 @@
       ],
       "relatedIds": [
         "ppl-kwahu",
-        "ppl-akan"
+        "ppl-akan",
+        "kng-kwahu"
       ],
       "sources": [
         {
@@ -1687,7 +1779,8 @@
           "institution": "Ghana Tourism Authority",
           "url": "https://visitghana.com/paragliding/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kwahu-easter/"
     },
     {
       "id": "fest-tema-kplejoo",
@@ -1716,7 +1809,8 @@
       ],
       "relatedIds": [
         "ppl-ga",
-        "fest-homowo"
+        "fest-homowo",
+        "nat-sakumo-lagoon"
       ],
       "sources": [
         {
@@ -1742,7 +1836,8 @@
           "url": "https://en.wikipedia.org/wiki/Kpledjoo_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/tema-kplejoo/"
     },
     {
       "id": "fest-nungua-kplejoo",
@@ -1770,7 +1865,8 @@
       "relatedIds": [
         "ppl-ga",
         "fest-homowo",
-        "fest-tema-kplejoo"
+        "fest-tema-kplejoo",
+        "kng-nungua"
       ],
       "sources": [
         {
@@ -1779,7 +1875,8 @@
           "url": "https://www.gbcghanaonline.com/entertainment/kplejoo-festival/2024/",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/nungua-kplejoo/"
     },
     {
       "id": "fest-lalue-kpledomi",
@@ -1806,7 +1903,10 @@
         "Two further Kpledo celebrations, ending with Lalue's last dance"
       ],
       "relatedIds": [
-        "ppl-ga-adangbe"
+        "ppl-ga-adangbe",
+        "pln-tema-manhean",
+        "kng-prampram",
+        "kng-kpone"
       ],
       "sources": [
         {
@@ -1821,7 +1921,8 @@
           "url": "https://www.myjoyonline.com/lalues-last-dance-a-majestic-display-of-culture-brings-curtain-down-on-prampram-kpledomi/",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/lalue-kpledomi/"
     },
     {
       "id": "fest-ngmayem-shai",
@@ -1848,7 +1949,9 @@
       ],
       "relatedIds": [
         "ppl-ga-adangbe",
-        "fest-ngmayem"
+        "fest-ngmayem",
+        "pln-dodowa",
+        "lng-klogbi"
       ],
       "sources": [
         {
@@ -1868,7 +1971,8 @@
           "institution": "Touring Ghana",
           "url": "https://touringghana.com/greater-accra-region/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/ngmayem-shai/"
     },
     {
       "id": "fest-aadegbor",
@@ -1907,7 +2011,8 @@
           "url": "https://www.soda.gov.gh/osudoku-aadegbor-festival-2019",
           "year": "2019"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/aadegbor/"
     },
     {
       "id": "fest-chale-wote",
@@ -1934,7 +2039,9 @@
       ],
       "relatedIds": [
         "ppl-ga",
-        "fest-homowo"
+        "fest-homowo",
+        "pln-jamestown",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1949,7 +2056,8 @@
           "url": "https://www.ghanaweb.com/GhanaHomePage/entertainment/All-you-need-to-know-about-the-Chale-Wote-Street-Art-Festival-1996656",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/chale-wote/"
     },
     {
       "id": "fest-akwele-suma",
@@ -1984,7 +2092,8 @@
           "url": "https://gna.org.gh/2026/08/twins-festival-celebrates-ga-cultural4heritage-ahead-of-homowo/",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/akwele-suma/"
     },
     {
       "id": "fest-asogli-te-za",
@@ -2010,7 +2119,9 @@
         "Grand durbar of the Asogli chiefs in Ho"
       ],
       "relatedIds": [
-        "ppl-ewe"
+        "ppl-ewe",
+        "lif-togbe-afede-xiv",
+        "kng-asogli"
       ],
       "sources": [
         {
@@ -2035,7 +2146,8 @@
           "institution": "National House of Chiefs",
           "url": "https://nhoc.gov.gh/festivals"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/asogli-te-za/"
     },
     {
       "id": "fest-gbidukorza",
@@ -2061,7 +2173,8 @@
         "Family reunions"
       ],
       "relatedIds": [
-        "ppl-ewe"
+        "ppl-ewe",
+        "kng-gbi"
       ],
       "sources": [
         {
@@ -2086,7 +2199,8 @@
           "url": "https://en.wikipedia.org/wiki/Gbidukor_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/gbidukorza/"
     },
     {
       "id": "fest-agbamevoza",
@@ -2114,7 +2228,9 @@
       ],
       "relatedIds": [
         "ppl-ga-adangbe",
-        "ppl-ewe"
+        "ppl-ewe",
+        "kng-agotime",
+        "lng-dangme"
       ],
       "sources": [
         {
@@ -2134,7 +2250,8 @@
           "institution": "GhanaNice",
           "url": "https://www.ghananice.com/festivals/agbamevoza/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/agbamevoza/"
     },
     {
       "id": "fest-dzawuwu",
@@ -2181,7 +2298,8 @@
           "url": "https://en.wikipedia.org/wiki/Dzawuwu_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/dzawuwu/"
     },
     {
       "id": "fest-sasadu",
@@ -2205,7 +2323,8 @@
         "Grand durbar of the chiefs of the four traditional areas"
       ],
       "relatedIds": [
-        "ppl-ewe"
+        "ppl-ewe",
+        "kng-alavanyo"
       ],
       "sources": [
         {
@@ -2225,7 +2344,8 @@
           "url": "http://timdzamboe.blogspot.com/2008/11/4-traditional-areas-celebrate-sasadu.html",
           "year": "2008"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/sasadu/"
     },
     {
       "id": "fest-sometutuza",
@@ -2252,7 +2372,9 @@
       ],
       "relatedIds": [
         "ppl-ewe",
-        "fest-hogbetsotso"
+        "fest-hogbetsotso",
+        "kng-some",
+        "pln-anloga"
       ],
       "sources": [
         {
@@ -2272,7 +2394,8 @@
           "url": "https://en.wikipedia.org/wiki/Sometutuza",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/sometutuza/"
     },
     {
       "id": "fest-agbeliza",
@@ -2297,7 +2420,8 @@
         "Durbar of chiefs and people"
       ],
       "relatedIds": [
-        "ppl-ewe"
+        "ppl-ewe",
+        "food-cassava"
       ],
       "sources": [
         {
@@ -2316,7 +2440,8 @@
           "url": "https://gna.org.gh/2026/08/avenorpedo-marks-39th-agbeliza-durbar-rallies-support-to-strengthen-health-system/",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/agbeliza/"
     },
     {
       "id": "fest-glimetotoza",
@@ -2355,7 +2480,8 @@
           "url": "https://en.wikipedia.org/wiki/Glimetoto_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/glimetotoza/"
     },
     {
       "id": "fest-ayimagonu",
@@ -2380,7 +2506,9 @@
         "Durbar at which the people pay homage to the chiefs"
       ],
       "relatedIds": [
-        "ppl-ewe"
+        "ppl-ewe",
+        "kng-dorfor",
+        "kng-tongu"
       ],
       "sources": [
         {
@@ -2395,7 +2523,8 @@
           "url": "https://en.wikipedia.org/wiki/Ayimagonu_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/ayimagonu/"
     },
     {
       "id": "fest-afenorto",
@@ -2444,7 +2573,8 @@
           "url": "https://en.wikipedia.org/wiki/Apenorto_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/afenorto/"
     },
     {
       "id": "fest-kpalikpakpa-za",
@@ -2489,7 +2619,8 @@
           "url": "https://www.ghanaiantimes.com.gh/%EF%BB%BFkpalikpakpa-festival-ends-in-kpalime-duga/",
           "year": "2019"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kpalikpakpa-za/"
     },
     {
       "id": "fest-dodoleglime",
@@ -2536,7 +2667,8 @@
           "url": "https://en.wikipedia.org/wiki/Dodoleglime_festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/dodoleglime/"
     },
     {
       "id": "fest-godigbeza",
@@ -2562,7 +2694,9 @@
       ],
       "relatedIds": [
         "ppl-ewe",
-        "fest-hogbetsotso"
+        "fest-hogbetsotso",
+        "pln-aflao",
+        "kng-fiaga"
       ],
       "sources": [
         {
@@ -2582,7 +2716,8 @@
           "url": "https://en.wikipedia.org/wiki/Godigbe_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/godigbeza/"
     },
     {
       "id": "fest-nyigbla",
@@ -2625,7 +2760,8 @@
           "url": "https://gna.org.gh/2026/02/ketu-north-nhis-offers-registration-services-at-afife-nyigbla-festival/",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/nyigbla/"
     },
     {
       "id": "fest-tugbedzo",
@@ -2650,7 +2786,8 @@
         "Durbar before the paramount chief of Volo and his elders"
       ],
       "relatedIds": [
-        "ppl-ewe"
+        "ppl-ewe",
+        "kng-tongu"
       ],
       "sources": [
         {
@@ -2665,7 +2802,8 @@
           "url": "https://www.adomonline.com/volo-chief-appeals-for-social-amenities-at-2025-tugbedzo-festival/",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/tugbedzo/"
     },
     {
       "id": "fest-battor-hogbeza",
@@ -2690,7 +2828,8 @@
       ],
       "relatedIds": [
         "ppl-ewe",
-        "fest-hogbetsotso"
+        "fest-hogbetsotso",
+        "pln-battor"
       ],
       "sources": [
         {
@@ -2703,7 +2842,8 @@
           "institution": "North Tongu District Assembly",
           "url": "https://ntda.gov.gh/event/battor-festival/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/battor-hogbeza/"
     },
     {
       "id": "fest-tortsogbeza",
@@ -2736,7 +2876,8 @@
           "institution": "National Commission on Culture",
           "url": "https://ghanaculture.gov.gh/volta-region/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/tortsogbeza/"
     },
     {
       "id": "fest-dzodze-deza",
@@ -2761,7 +2902,8 @@
         "Grand durbar of the chiefs and people of Dzodze"
       ],
       "relatedIds": [
-        "ppl-ewe"
+        "ppl-ewe",
+        "kng-dzodze"
       ],
       "sources": [
         {
@@ -2776,7 +2918,8 @@
           "url": "https://gna.org.gh/2025/10/dzodze-marks-2025-oil-palm-festival-leaders-emphasise-unity-economic-transformation/",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/dzodze-deza/"
     },
     {
       "id": "fest-akwantutenten",
@@ -2803,7 +2946,12 @@
         "Grand durbar at which the chiefs sit in state and receive homage"
       ],
       "relatedIds": [
-        "ppl-akan"
+        "ppl-akan",
+        "pln-worawora",
+        "pln-kuntanase",
+        "pln-akwamufie",
+        "kng-asante",
+        "kng-nkonya"
       ],
       "sources": [
         {
@@ -2824,7 +2972,8 @@
           "url": "https://en.wikipedia.org/wiki/Akwantutenten_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/akwantutenten/"
     },
     {
       "id": "fest-buem-lilu",
@@ -2858,7 +3007,8 @@
           "institution": "National Commission on Culture",
           "url": "https://ghanaculture.gov.gh/oti-region/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/buem-lilu/"
     },
     {
       "id": "fest-sankyiba",
@@ -2885,7 +3035,9 @@
       ],
       "relatedIds": [
         "ppl-nkonya",
-        "ppl-gonja-guan"
+        "ppl-gonja-guan",
+        "kng-nkonya",
+        "pln-larteh"
       ],
       "sources": [
         {
@@ -2894,7 +3046,8 @@
           "url": "https://dailyguidenetwork.com/2019-sankyiba-festival-in-november/",
           "year": "2019"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/sankyiba/"
     },
     {
       "id": "fest-gyogyi",
@@ -2923,7 +3076,8 @@
         "Drumming and dancing in all the Akyode villages"
       ],
       "relatedIds": [
-        "ppl-gonja-guan"
+        "ppl-gonja-guan",
+        "kng-akyode"
       ],
       "sources": [
         {
@@ -2937,7 +3091,8 @@
           "url": "https://gna.org.gh/2023/09/let-us-protect-the-cultural-heritage-and-values-of-akyode-regent-of-keri/",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/gyogyi/"
     },
     {
       "id": "fest-hyirebo",
@@ -2965,7 +3120,8 @@
         "Friday: bathing in the river at dawn, smearing of white clay and the durbar before the Omanhene"
       ],
       "relatedIds": [
-        "ppl-gonja-guan"
+        "ppl-gonja-guan",
+        "lng-tuwuli"
       ],
       "sources": [
         {
@@ -2973,7 +3129,8 @@
           "institution": "National Commission on Culture",
           "url": "https://ghanaculture.gov.gh/oti-region/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/hyirebo/"
     },
     {
       "id": "fest-lekoryi",
@@ -2999,7 +3156,8 @@
         "Grand durbar and fundraising at Likpe Mate"
       ],
       "relatedIds": [
-        "ppl-gonja-guan"
+        "ppl-gonja-guan",
+        "kng-likpe"
       ],
       "sources": [
         {
@@ -3020,7 +3178,8 @@
           "url": "https://gna.org.gh/2026/04/likpe-paramount-chief-seeks-support-for-development/",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/lekoryi/"
     },
     {
       "id": "fest-ipor-rice",
@@ -3060,7 +3219,8 @@
           "institution": "Ministry of Tourism, Arts and Culture",
           "url": "https://www.motac.gov.gh/festivals/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/ipor-rice/"
     },
     {
       "id": "fest-akpafu-rice",
@@ -3101,7 +3261,8 @@
           "url": "https://www.ghanaweb.com/blogs/harrygraphic/Akpafu-Odomi-Rice-Festival-Raises-Funds-for-12-Unit-Teachers-Bungalow-17286",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/akpafu-rice/"
     },
     {
       "id": "fest-chonke-yam",
@@ -3127,7 +3288,8 @@
       ],
       "relatedIds": [
         "ppl-nchumburu",
-        "ppl-gonja-guan"
+        "ppl-gonja-guan",
+        "kng-krachi"
       ],
       "sources": [
         {
@@ -3142,7 +3304,8 @@
           "url": "https://www.citinewsroom.com/2018/11/v-region-chonke-chief-appeals-for-motorable-roads/",
           "year": "2018"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/chonke-yam/"
     },
     {
       "id": "fest-papa-nantwi",
@@ -3171,7 +3334,11 @@
       ],
       "relatedIds": [
         "ppl-asante",
-        "ppl-akan"
+        "ppl-akan",
+        "kng-denkyira",
+        "lif-osei-tutu",
+        "kng-kumawu",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -3197,7 +3364,8 @@
           "institution": "National House of Chiefs",
           "url": "https://nhoc.gov.gh/festivals"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/papa-nantwi/"
     },
     {
       "id": "fest-nkyidwo",
@@ -3226,7 +3394,10 @@
       ],
       "relatedIds": [
         "ppl-asante",
-        "ppl-akan"
+        "ppl-akan",
+        "nat-asantemanso",
+        "kng-asumegya",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -3247,7 +3418,8 @@
           "url": "https://touringghana.com/festivals/",
           "year": "2016"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/nkyidwo/"
     },
     {
       "id": "fest-mmoaninko",
@@ -3274,7 +3446,11 @@
       ],
       "relatedIds": [
         "ppl-asante",
-        "ppl-akan"
+        "ppl-akan",
+        "lif-osei-tutu",
+        "kng-offinso",
+        "kng-asante",
+        "kng-dormaa"
       ],
       "sources": [
         {
@@ -3299,7 +3475,8 @@
           "institution": "National House of Chiefs",
           "url": "https://nhoc.gov.gh/festivals"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/mmoaninko/"
     },
     {
       "id": "fest-opemso",
@@ -3326,7 +3503,11 @@
       ],
       "relatedIds": [
         "ppl-asante",
-        "ppl-akan"
+        "ppl-akan",
+        "lif-osei-tutu",
+        "kng-kokofu",
+        "kng-asante",
+        "pln-anyinam"
       ],
       "sources": [
         {
@@ -3352,7 +3533,8 @@
           "institution": "National House of Chiefs",
           "url": "https://nhoc.gov.gh/festivals"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/opemso/"
     },
     {
       "id": "fest-yaa-asantewaa",
@@ -3380,7 +3562,11 @@
       ],
       "relatedIds": [
         "ppl-asante",
-        "ppl-akan"
+        "ppl-akan",
+        "lif-yaa-asantewaa",
+        "kng-ejisu",
+        "kng-asante",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -3395,7 +3581,8 @@
           "url": "https://en.wikipedia.org/wiki/Yaa_Asantewaa_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/yaa-asantewaa/"
     },
     {
       "id": "fest-bonwire-kente",
@@ -3422,7 +3609,8 @@
       ],
       "relatedIds": [
         "ppl-asante",
-        "ppl-akan"
+        "ppl-akan",
+        "pln-bonwire"
       ],
       "sources": [
         {
@@ -3443,7 +3631,8 @@
           "url": "https://en.wikipedia.org/wiki/Kente_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/bonwire-kente/"
     },
     {
       "id": "fest-akyempem",
@@ -3470,7 +3659,9 @@
       ],
       "relatedIds": [
         "ppl-asante",
-        "ppl-akan"
+        "ppl-akan",
+        "kng-agona",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -3485,7 +3676,8 @@
           "url": "https://touringghana.com/festivals/",
           "year": "2016"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/akyempem/"
     },
     {
       "id": "fest-kwafie",
@@ -3517,7 +3709,9 @@
       ],
       "relatedIds": [
         "ppl-bono",
-        "ppl-akan"
+        "ppl-akan",
+        "kng-dormaa",
+        "kng-berekum"
       ],
       "sources": [
         {
@@ -3542,7 +3736,8 @@
           "url": "https://en.wikipedia.org/wiki/Kwafie_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kwafie/"
     },
     {
       "id": "fest-munufie",
@@ -3571,7 +3766,8 @@
       ],
       "relatedIds": [
         "ppl-bono",
-        "ppl-akan"
+        "ppl-akan",
+        "pln-drobo"
       ],
       "sources": [
         {
@@ -3597,7 +3793,8 @@
           "url": "https://en.wikipedia.org/wiki/Munufie_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/munufie/"
     },
     {
       "id": "fest-fordjour",
@@ -3645,7 +3842,8 @@
           "url": "https://en.wikipedia.org/wiki/Fordjour_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/fordjour/"
     },
     {
       "id": "fest-fofie-yam",
@@ -3671,7 +3869,8 @@
       ],
       "relatedIds": [
         "ppl-bono",
-        "ppl-akan"
+        "ppl-akan",
+        "kng-ohemmaa"
       ],
       "sources": [
         {
@@ -3691,7 +3890,8 @@
           "url": "https://en.wikipedia.org/wiki/Fofie_Yam_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/fofie-yam/"
     },
     {
       "id": "fest-sasabobirim",
@@ -3719,7 +3919,8 @@
       ],
       "relatedIds": [
         "ppl-bono",
-        "ppl-akan"
+        "ppl-akan",
+        "lif-yaa-asantewaa"
       ],
       "sources": [
         {
@@ -3739,7 +3940,8 @@
           "url": "https://ghananewsglobal.com/a-legacy-of-resistance-discovering-the-sasabobirim-festival-in-awuah-domase/",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/sasabobirim/"
     },
     {
       "id": "fest-kurubi",
@@ -3766,7 +3968,9 @@
         "Display of Wangara dress and food"
       ],
       "relatedIds": [
-        "ppl-hausa-zongo"
+        "ppl-hausa-zongo",
+        "pln-kintampo",
+        "lng-dyula"
       ],
       "sources": [
         {
@@ -3787,7 +3991,8 @@
           "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Sankofa-Series-Facts-about-the-predominantly-Ghanaian-Muslim-festival-that-celebrates-virgins-1920037",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kurubi/"
     },
     {
       "id": "fest-nkyifie",
@@ -3811,7 +4016,8 @@
         "Durbar before the paramount chief of Prang"
       ],
       "relatedIds": [
-        "ppl-bono-sefwi"
+        "ppl-bono-sefwi",
+        "pln-prang"
       ],
       "sources": [
         {
@@ -3831,7 +4037,8 @@
           "institution": "National House of Chiefs",
           "url": "https://nhoc.gov.gh/festivals"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/nkyifie/"
     },
     {
       "id": "fest-foyawoo",
@@ -3858,7 +4065,9 @@
       ],
       "relatedIds": [
         "ppl-bono",
-        "ppl-akan"
+        "ppl-akan",
+        "pln-atebubu",
+        "fest-kwafie"
       ],
       "sources": [
         {
@@ -3878,7 +4087,8 @@
           "url": "https://www.modernghana.com/news/1266104/ohenpong-yeboah-asiamah-outlines-7-year-developmen.html",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/foyawoo/"
     },
     {
       "id": "fest-kwabena-yam",
@@ -3925,7 +4135,8 @@
           "url": "https://en.wikipedia.org/wiki/Awukudae_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kwabena-yam/"
     },
     {
       "id": "fest-prang-maulid",
@@ -3951,7 +4162,8 @@
         "Addresses by the Khalifa and by visiting leaders"
       ],
       "relatedIds": [
-        "ppl-hausa-zongo"
+        "ppl-hausa-zongo",
+        "pln-prang"
       ],
       "sources": [
         {
@@ -3966,7 +4178,8 @@
           "url": "https://www.modernghana.com/news/1513906/mahama-reaffirms-support-for-faith-based-developme.html",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/prang-maulid/"
     },
     {
       "id": "fest-apomasu",
@@ -4018,7 +4231,8 @@
           "url": "https://www.citinewsroom.com/2024/03/newmont-joins-people-of-ntotroso-to-celebrate-apomasu-festival/",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/apomasu/"
     },
     {
       "id": "fest-adekyem",
@@ -4044,7 +4258,9 @@
         "Grand durbar of chiefs and people on a Saturday"
       ],
       "relatedIds": [
-        "ppl-akan"
+        "ppl-akan",
+        "pln-bechem",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -4068,7 +4284,8 @@
           "institution": "National House of Chiefs",
           "url": "https://nhoc.gov.gh/festivals"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/adekyem/"
     },
     {
       "id": "fest-adae-tuntum",
@@ -4093,7 +4310,10 @@
         "Drumming and dancing"
       ],
       "relatedIds": [
-        "ppl-akan"
+        "ppl-akan",
+        "fest-akwasidae",
+        "kng-ahafo",
+        "lng-sehwi"
       ],
       "sources": [
         {
@@ -4107,7 +4327,8 @@
           "url": "https://en.wikipedia.org/wiki/Addae_Tuntum_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/adae-tuntum/"
     },
     {
       "id": "fest-ankos",
@@ -4136,7 +4357,8 @@
       ],
       "relatedIds": [
         "ppl-ahanta",
-        "ppl-nzema-ahanta"
+        "ppl-nzema-ahanta",
+        "pln-takoradi"
       ],
       "sources": [
         {
@@ -4151,7 +4373,8 @@
           "url": "https://en.wikipedia.org/wiki/Ankos_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/ankos/"
     },
     {
       "id": "fest-edie",
@@ -4182,7 +4405,8 @@
       ],
       "relatedIds": [
         "ppl-wassa",
-        "ppl-akan"
+        "ppl-akan",
+        "kng-wassa"
       ],
       "sources": [
         {
@@ -4197,7 +4421,8 @@
           "url": "https://www.ghanaweb.com/GhanaHomePage/entertainment/Wassa-Fiase-to-celebrate-Odidi-Festival-90168",
           "year": "2005"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/edie/"
     },
     {
       "id": "fest-asafua",
@@ -4223,7 +4448,8 @@
       ],
       "relatedIds": [
         "ppl-ahanta",
-        "fest-kundum"
+        "fest-kundum",
+        "kng-sekondi"
       ],
       "sources": [
         {
@@ -4237,7 +4463,8 @@
           "institution": "National Commission on Culture",
           "url": "https://ghanaculture.gov.gh/western-region/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/asafua/"
     },
     {
       "id": "fest-elluo-anhwiaso",
@@ -4265,7 +4492,9 @@
       ],
       "relatedIds": [
         "ppl-sefwi",
-        "fest-alluolue"
+        "fest-alluolue",
+        "kng-sefwi-anhwiaso",
+        "pln-bibiani"
       ],
       "sources": [
         {
@@ -4285,7 +4514,8 @@
           "institution": "National House of Chiefs",
           "url": "https://nhoc.gov.gh/festivals"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/elluo-anhwiaso/"
     },
     {
       "id": "fest-eluolie-suaman",
@@ -4313,7 +4543,8 @@
       ],
       "relatedIds": [
         "ppl-aowin",
-        "fest-alluolue"
+        "fest-alluolue",
+        "kng-aowin"
       ],
       "sources": [
         {
@@ -4326,7 +4557,8 @@
           "institution": "Ghana Districts",
           "url": "https://www.ghanadistricts.com/Home/LinkDataDistrict/8451"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/eluolie-suaman/"
     },
     {
       "id": "fest-paragbiele",
@@ -4355,7 +4587,9 @@
       ],
       "relatedIds": [
         "ppl-sissala",
-        "ppl-dagaaba-sissala"
+        "ppl-dagaaba-sissala",
+        "kng-tumu",
+        "lng-western-sisaala"
       ],
       "sources": [
         {
@@ -4376,7 +4610,8 @@
           "url": "https://www.graphic.com.gh/entertainment/features/ghana-news-tis-the-season-to-be-thankful-drums-xylophones-dances-herald-festivals-in-upper-west.html",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/paragbiele/"
     },
     {
       "id": "fest-dumba",
@@ -4433,7 +4668,8 @@
           "url": "https://www.graphic.com.gh/entertainment/features/ghana-news-tis-the-season-to-be-thankful-drums-xylophones-dances-herald-festivals-in-upper-west.html",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/dumba/"
     },
     {
       "id": "fest-kalibi",
@@ -4488,7 +4724,8 @@
           "url": "https://en.wikipedia.org/wiki/Kalibi_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kalibi/"
     },
     {
       "id": "fest-zumbenti",
@@ -4516,7 +4753,8 @@
       ],
       "relatedIds": [
         "ppl-dagaaba",
-        "ppl-dagaaba-sissala"
+        "ppl-dagaaba-sissala",
+        "kng-kaleo"
       ],
       "sources": [
         {
@@ -4543,7 +4781,8 @@
           "url": "https://upperwestmedia.net/2026/07/05/nadowli-kaleo-district-zumbenti-festival-observed-in-kaleo-vra-donates-ghc50000-and-100-solar-streetlights/",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/zumbenti/"
     },
     {
       "id": "fest-wilaa",
@@ -4590,7 +4829,8 @@
           "institution": "Easy Track Ghana",
           "url": "https://www.easytrackghana.com/cultural-overview-ghana-festivals.php"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/wilaa/"
     },
     {
       "id": "fest-bong-ngo",
@@ -4619,7 +4859,9 @@
       ],
       "relatedIds": [
         "ppl-dagaaba",
-        "ppl-dagaaba-sissala"
+        "ppl-dagaaba-sissala",
+        "food-dawadawa",
+        "kng-jirapa"
       ],
       "sources": [
         {
@@ -4634,7 +4876,8 @@
           "url": "https://en.wikipedia.org/wiki/Bob-Ngo_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/bong-ngo/"
     },
     {
       "id": "fest-mifele-gbero",
@@ -4661,7 +4904,8 @@
       ],
       "relatedIds": [
         "ppl-sissala",
-        "ppl-dagaaba-sissala"
+        "ppl-dagaaba-sissala",
+        "kng-lambussie"
       ],
       "sources": [
         {
@@ -4676,7 +4920,8 @@
           "url": "https://visitghana.com/mifele-gbero-festival-2/",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/mifele-gbero/"
     },
     {
       "id": "fest-kukur-baghr",
@@ -4723,7 +4968,8 @@
           "url": "https://www.graphic.com.gh/entertainment/features/ghana-news-tis-the-season-to-be-thankful-drums-xylophones-dances-herald-festivals-in-upper-west.html",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kukur-baghr/"
     },
     {
       "id": "fest-gologo",
@@ -4753,7 +4999,8 @@
       ],
       "relatedIds": [
         "ppl-talensi",
-        "ppl-frafra"
+        "ppl-frafra",
+        "pln-tongo"
       ],
       "sources": [
         {
@@ -4772,7 +5019,8 @@
           "institution": "Ministry of Tourism, Arts and Culture",
           "url": "https://www.motac.gov.gh/festivals/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/gologo/"
     },
     {
       "id": "fest-samanpiid",
@@ -4800,7 +5048,8 @@
       ],
       "relatedIds": [
         "ppl-kusasi",
-        "ppl-mole-dagbani"
+        "ppl-mole-dagbani",
+        "kng-bawku"
       ],
       "sources": [
         {
@@ -4814,7 +5063,8 @@
           "url": "https://en.wikipedia.org/wiki/Samanpiid_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/samanpiid/"
     },
     {
       "id": "fest-adaakoya",
@@ -4841,7 +5091,11 @@
         "Durbar of chiefs and people"
       ],
       "relatedIds": [
-        "ppl-frafra"
+        "ppl-frafra",
+        "kng-bolgatanga",
+        "kng-zuarungu",
+        "kng-nangodi",
+        "lng-farefare"
       ],
       "sources": [
         {
@@ -4860,7 +5114,8 @@
           "institution": "Easy Track Ghana",
           "url": "https://www.easytrackghana.com/cultural-overview-ghana-festivals.php"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/adaakoya/"
     },
     {
       "id": "fest-kuure",
@@ -4885,7 +5140,8 @@
         "Drumming and dancing"
       ],
       "relatedIds": [
-        "ppl-frafra"
+        "ppl-frafra",
+        "lng-farefare"
       ],
       "sources": [
         {
@@ -4899,7 +5155,8 @@
           "url": "https://en.wikipedia.org/wiki/Kuure_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kuure/"
     },
     {
       "id": "fest-tengana",
@@ -4925,7 +5182,8 @@
       ],
       "relatedIds": [
         "ppl-talensi",
-        "ppl-frafra"
+        "ppl-frafra",
+        "pln-tongo"
       ],
       "sources": [
         {
@@ -4944,7 +5202,8 @@
           "institution": "Easy Track Ghana",
           "url": "https://www.easytrackghana.com/cultural-overview-ghana-festivals.php"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/tengana/"
     },
     {
       "id": "fest-boaram",
@@ -4968,7 +5227,8 @@
         "Sacrifices to the gods in thanks for the season"
       ],
       "relatedIds": [
-        "ppl-frafra"
+        "ppl-frafra",
+        "kng-bongo"
       ],
       "sources": [
         {
@@ -4982,7 +5242,8 @@
           "url": "https://en.wikipedia.org/wiki/Boaram_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/boaram/"
     },
     {
       "id": "fest-fao",
@@ -5026,7 +5287,8 @@
           "institution": "Easy Track Ghana",
           "url": "https://www.easytrackghana.com/cultural-overview-ghana-festivals.php"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/fao/"
     },
     {
       "id": "fest-daa",
@@ -5055,7 +5317,8 @@
       ],
       "relatedIds": [
         "ppl-talensi",
-        "ppl-frafra"
+        "ppl-frafra",
+        "pln-tongo"
       ],
       "sources": [
         {
@@ -5070,7 +5333,8 @@
           "url": "https://en.wikipedia.org/wiki/Daa_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/daa/"
     },
     {
       "id": "fest-azambene",
@@ -5111,7 +5375,8 @@
           "url": "https://www.gbcghanaonline.com/entertainment/annual-azambene-festival-observed-in-bongo/2018/",
           "year": "2018"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/azambene/"
     },
     {
       "id": "fest-danjuar",
@@ -5138,7 +5403,8 @@
         "Appeals for peace and development in Bimoba land"
       ],
       "relatedIds": [
-        "ppl-bimoba"
+        "ppl-bimoba",
+        "lng-bimoba"
       ],
       "sources": [
         {
@@ -5159,7 +5425,8 @@
           "url": "https://www.citinewsroom.com/2025/02/stakeholders-urge-lasting-peace-in-bawku-walewale-conflict-at-danjuar-festival/",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/danjuar/"
     },
     {
       "id": "fest-ndipoandan",
@@ -5188,7 +5455,8 @@
         "Appeals for support for community projects"
       ],
       "relatedIds": [
-        "ppl-konkomba"
+        "ppl-konkomba",
+        "lng-konkomba"
       ],
       "sources": [
         {
@@ -5203,7 +5471,8 @@
           "url": "https://dailyguidenetwork.com/bimbagu-traditional-area-celebrates-ndipoadaam-festival/",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/ndipoandan/"
     },
     {
       "id": "fest-linujil",
@@ -5228,7 +5497,12 @@
         "Address by the chief of Bunbong"
       ],
       "relatedIds": [
-        "ppl-konkomba"
+        "ppl-konkomba",
+        "lng-konkomba",
+        "pln-yendi",
+        "lng-dagbani",
+        "lng-anufo",
+        "lng-fulfulde"
       ],
       "sources": [
         {
@@ -5237,7 +5511,8 @@
           "url": "https://gna.org.gh/2023/11/konkombas-in-yendi-municipality-celebrate-linujil-festival/",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/linujil/"
     },
     {
       "id": "fest-kewukiba",
@@ -5263,7 +5538,8 @@
         "Displays of Nawuri tradition and culture"
       ],
       "relatedIds": [
-        "ppl-gonja-guan"
+        "ppl-gonja-guan",
+        "lng-nawuri"
       ],
       "sources": [
         {
@@ -5278,7 +5554,8 @@
           "url": "https://www.huniahtetteh.org/2023/12/nawuri-kewu-kibagewu-giba-annual.html",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kewukiba/"
     },
     {
       "id": "fest-gbandawu",
@@ -5306,7 +5583,10 @@
       ],
       "relatedIds": [
         "ppl-gonja",
-        "ppl-gonja-guan"
+        "ppl-gonja-guan",
+        "kng-gonja",
+        "lif-ndewura-jakpa",
+        "pln-damongo"
       ],
       "sources": [
         {
@@ -5327,7 +5607,8 @@
           "url": "https://en.wikipedia.org/wiki/Gobandawu_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/gbandawu/"
     },
     {
       "id": "fest-jintigi",
@@ -5358,7 +5639,9 @@
       "relatedIds": [
         "ppl-gonja",
         "ppl-vagla",
-        "fest-bugum"
+        "fest-bugum",
+        "kng-gonja",
+        "lng-vagla"
       ],
       "sources": [
         {
@@ -5379,7 +5662,8 @@
           "url": "https://www.modernghana.com/news/1510867/vagla-celebrates-jintigi-festival-across-the-savan.html",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/jintigi/"
     },
     {
       "id": "fest-pedia",
@@ -5407,7 +5691,9 @@
         "Joint festival of the three Dega traditional councils"
       ],
       "relatedIds": [
-        "ppl-mo-deg"
+        "ppl-mo-deg",
+        "kng-gonja",
+        "kng-banda"
       ],
       "sources": [
         {
@@ -5427,7 +5713,8 @@
           "url": "https://en.wikipedia.org/wiki/Bayidie_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/pedia/"
     },
     {
       "id": "fest-wli-falls",
@@ -5451,7 +5738,8 @@
         "Processions and pageantry"
       ],
       "relatedIds": [
-        "ppl-ewe"
+        "ppl-ewe",
+        "kng-gbi"
       ],
       "sources": [
         {
@@ -5460,7 +5748,8 @@
           "url": "https://en.wikipedia.org/wiki/Wli_Falls_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/wli-falls/"
     },
     {
       "id": "fest-eguadoto",
@@ -5486,7 +5775,8 @@
       ],
       "relatedIds": [
         "ppl-fante",
-        "ppl-akan"
+        "ppl-akan",
+        "kng-gomoa"
       ],
       "sources": [
         {
@@ -5495,7 +5785,8 @@
           "url": "https://en.wikipedia.org/wiki/Eguadoto_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/eguadoto/"
     },
     {
       "id": "fest-tenglebigre",
@@ -5520,7 +5811,8 @@
         "Fundraising for development projects"
       ],
       "relatedIds": [
-        "ppl-nabdam"
+        "ppl-nabdam",
+        "kng-nangodi"
       ],
       "sources": [
         {
@@ -5544,7 +5836,8 @@
           "year": "2003",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/tenglebigre/"
     },
     {
       "id": "fest-nangod-naab-goug",
@@ -5568,7 +5861,9 @@
         "Durbar of the chiefs and people of Nangodi"
       ],
       "relatedIds": [
-        "ppl-nabdam"
+        "ppl-nabdam",
+        "prs-ghana-news-agency",
+        "kng-nangodi"
       ],
       "sources": [
         {
@@ -5578,7 +5873,8 @@
           "year": "2015",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/nangod-naab-goug/"
     },
     {
       "id": "fest-zekula",
@@ -5604,7 +5900,10 @@
         "Music and dance of the Bissa"
       ],
       "relatedIds": [
-        "ppl-bissa"
+        "ppl-bissa",
+        "lng-bissa",
+        "pln-ejura",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -5634,7 +5933,8 @@
           "url": "https://ghanaremembers.com/stories/culture/zekula-festival-a-celebration-of-the-bissa-peoples-culture-and-heritage-in-the-upper-east-region.html",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/zekula/"
     },
     {
       "id": "fest-azuko",
@@ -5659,7 +5959,9 @@
         "Homecoming of Sirigu people"
       ],
       "relatedIds": [
-        "ppl-frafra"
+        "ppl-frafra",
+        "pln-sirigu",
+        "pln-gambaga"
       ],
       "sources": [
         {
@@ -5676,7 +5978,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/azuko/"
     },
     {
       "id": "fest-dunseema",
@@ -5701,7 +6004,8 @@
         "Appeal for community development"
       ],
       "relatedIds": [
-        "ppl-frafra"
+        "ppl-frafra",
+        "pln-sirigu"
       ],
       "sources": [
         {
@@ -5711,7 +6015,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/dunseema/"
     },
     {
       "id": "fest-yagle-kuure-tindongsobligo",
@@ -5762,7 +6067,8 @@
           "url": "https://en.wikipedia.org/wiki/Yagle-Kuure_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/yagle-kuure-tindongsobligo/"
     },
     {
       "id": "fest-yagle-kuure-pelungu",
@@ -5789,7 +6095,8 @@
       ],
       "relatedIds": [
         "ppl-nabdam",
-        "fest-kuure"
+        "fest-kuure",
+        "kng-nangodi"
       ],
       "sources": [
         {
@@ -5799,7 +6106,8 @@
           "year": "2021",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/yagle-kuure-pelungu/"
     },
     {
       "id": "fest-yesiga",
@@ -5823,7 +6131,8 @@
         "Prayers for peace and unity"
       ],
       "relatedIds": [
-        "ppl-frafra"
+        "ppl-frafra",
+        "mus-kologo"
       ],
       "sources": [
         {
@@ -5840,7 +6149,8 @@
           "year": "2021",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/yesiga/"
     },
     {
       "id": "fest-naba-yesika",
@@ -5876,7 +6186,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/naba-yesika/"
     },
     {
       "id": "fest-kara-cherime",
@@ -5902,7 +6213,8 @@
       ],
       "relatedIds": [
         "ppl-sissala",
-        "ppl-dagaaba-sissala"
+        "ppl-dagaaba-sissala",
+        "kng-gwollu"
       ],
       "sources": [
         {
@@ -5912,7 +6224,8 @@
           "year": "2022",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kara-cherime/"
     },
     {
       "id": "fest-buwaala-kelwie",
@@ -5940,7 +6253,8 @@
       "relatedIds": [
         "ppl-sissala",
         "ppl-dagaaba-sissala",
-        "fest-paragbiele"
+        "fest-paragbiele",
+        "prs-ghana-news-agency"
       ],
       "sources": [
         {
@@ -5964,7 +6278,8 @@
           "year": "2015",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/buwaala-kelwie/"
     },
     {
       "id": "fest-kaka",
@@ -5990,7 +6305,9 @@
         "Durbar of the chiefs and people of the Wechiau Traditional Area"
       ],
       "relatedIds": [
-        "ppl-dagaaba-sissala"
+        "ppl-dagaaba-sissala",
+        "nat-black-volta",
+        "kng-wechiau"
       ],
       "sources": [
         {
@@ -6014,7 +6331,8 @@
           "year": "2017",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kaka/"
     },
     {
       "id": "fest-seontaa-boor",
@@ -6064,7 +6382,8 @@
           "year": "2024",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/seontaa-boor/"
     },
     {
       "id": "fest-heukwaara",
@@ -6092,7 +6411,9 @@
         "Homecoming of natives"
       ],
       "relatedIds": [
-        "ppl-vagla"
+        "ppl-vagla",
+        "lng-vagla",
+        "pln-sawla"
       ],
       "sources": [
         {
@@ -6109,7 +6430,8 @@
           "year": "2023",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/heukwaara/"
     },
     {
       "id": "fest-deng",
@@ -6137,7 +6459,9 @@
       "relatedIds": [
         "ppl-vagla",
         "ppl-safaliba",
-        "fest-kaafo"
+        "fest-kaafo",
+        "lng-vagla",
+        "kng-gonja"
       ],
       "sources": [
         {
@@ -6161,7 +6485,8 @@
           "year": "2023",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/deng/"
     },
     {
       "id": "fest-kaafo",
@@ -6190,7 +6515,9 @@
       ],
       "relatedIds": [
         "ppl-vagla",
-        "ppl-safaliba"
+        "ppl-safaliba",
+        "nat-black-volta",
+        "lng-vagla"
       ],
       "sources": [
         {
@@ -6207,7 +6534,8 @@
           "year": "2023",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kaafo/"
     },
     {
       "id": "fest-beel-heu",
@@ -6233,7 +6561,8 @@
       ],
       "relatedIds": [
         "ppl-vagla",
-        "fest-deng"
+        "fest-deng",
+        "lng-vagla"
       ],
       "sources": [
         {
@@ -6243,7 +6572,8 @@
           "year": "2024",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/beel-heu/"
     },
     {
       "id": "fest-kachana",
@@ -6266,7 +6596,8 @@
         "Rites performed by the Kachahin and the three gates of the Kacha council"
       ],
       "relatedIds": [
-        "ppl-vagla"
+        "ppl-vagla",
+        "lng-vagla"
       ],
       "sources": [
         {
@@ -6276,7 +6607,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kachana/"
     },
     {
       "id": "fest-ti-taan-di",
@@ -6302,7 +6634,8 @@
       ],
       "relatedIds": [
         "ppl-bimoba",
-        "fest-danjuar"
+        "fest-danjuar",
+        "lng-bimoba"
       ],
       "sources": [
         {
@@ -6319,7 +6652,8 @@
           "year": "2014",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/ti-taan-di/"
     },
     {
       "id": "fest-kpini-chugu",
@@ -6353,7 +6687,12 @@
         "ppl-nanumba",
         "ppl-mole-dagbani",
         "fest-damba",
-        "fest-bugum"
+        "fest-bugum",
+        "kng-mamprugu",
+        "nat-guinea-fowl",
+        "kng-dagbon",
+        "kng-nanun",
+        "lng-dagbani"
       ],
       "sources": [
         {
@@ -6375,7 +6714,8 @@
           "year": "2025",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kpini-chugu/"
     },
     {
       "id": "fest-konyuri-chugu",
@@ -6413,7 +6753,8 @@
           "url": "https://www.adrummerstestament.com/2/2-18_The_Guinea_Fowl_Ramadan_and_Chimsi_Festivals_web_chapter.html",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/konyuri-chugu/"
     },
     {
       "id": "fest-buyi-oka",
@@ -6440,7 +6781,8 @@
       ],
       "relatedIds": [
         "ppl-buem",
-        "fest-buem-lilu"
+        "fest-buem-lilu",
+        "kng-buem"
       ],
       "sources": [
         {
@@ -6456,7 +6798,8 @@
           "url": "https://ghanaculture.gov.gh/oti-region/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/buyi-oka/"
     },
     {
       "id": "fest-fussikur",
@@ -6485,7 +6828,8 @@
       ],
       "relatedIds": [
         "ppl-gonja-guan",
-        "fest-hyirebo"
+        "fest-hyirebo",
+        "lng-tuwuli"
       ],
       "sources": [
         {
@@ -6494,7 +6838,8 @@
           "url": "https://ghanaculture.gov.gh/oti-region/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/fussikur/"
     },
     {
       "id": "fest-frikooso",
@@ -6520,7 +6865,10 @@
       ],
       "relatedIds": [
         "ppl-akan",
-        "fest-akwantutenten"
+        "fest-akwantutenten",
+        "pln-worawora",
+        "kng-asante",
+        "lng-tuwuli"
       ],
       "sources": [
         {
@@ -6536,7 +6884,8 @@
           "year": "2000",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/frikooso/"
     },
     {
       "id": "fest-ovazu",
@@ -6575,7 +6924,8 @@
           "url": "https://www.wikidata.org/wiki/Q108805980",
           "license": "CC0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/ovazu/"
     },
     {
       "id": "fest-kosa",
@@ -6598,7 +6948,8 @@
         "Gathering of the communities of the Apesokubi paramountcy"
       ],
       "relatedIds": [
-        "fest-ovazu"
+        "fest-ovazu",
+        "pln-apesokubi"
       ],
       "sources": [
         {
@@ -6608,7 +6959,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kosa/"
     },
     {
       "id": "fest-akwasidae-kesie-kadjebi",
@@ -6650,7 +7002,8 @@
           "url": "https://www.ghanadistricts.com/Home/LinkDataDistrict/3594",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/akwasidae-kesie-kadjebi/"
     },
     {
       "id": "fest-adeakwasi-dea",
@@ -6678,7 +7031,9 @@
         "ppl-nkonya",
         "ppl-gonja-guan",
         "fest-sankyiba",
-        "fest-akwasidae"
+        "fest-akwasidae",
+        "dir-national-commission-on-culture",
+        "kng-nkonya"
       ],
       "sources": [
         {
@@ -6687,7 +7042,8 @@
           "url": "https://ghanaculture.gov.gh/oti-region/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/adeakwasi-dea/"
     },
     {
       "id": "fest-krachi-yam",
@@ -6716,7 +7072,11 @@
       "relatedIds": [
         "ppl-krachi",
         "ppl-gonja-guan",
-        "fest-chonke-yam"
+        "fest-chonke-yam",
+        "kng-krachi",
+        "pln-kete-krachi",
+        "kng-awutu",
+        "pln-larteh"
       ],
       "sources": [
         {
@@ -6739,7 +7099,8 @@
           "year": "2023",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/krachi-yam/"
     },
     {
       "id": "fest-gidifon",
@@ -6766,7 +7127,8 @@
       "relatedIds": [
         "ppl-adele",
         "ppl-gonja-guan",
-        "fest-gyogyi"
+        "fest-gyogyi",
+        "kng-adele"
       ],
       "sources": [
         {
@@ -6781,7 +7143,8 @@
           "url": "https://www.ghananice.com/festivals/gidifon/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/gidifon/"
     },
     {
       "id": "fest-malader",
@@ -6808,7 +7171,8 @@
       ],
       "relatedIds": [
         "ppl-gonja-guan",
-        "fest-gyogyi"
+        "fest-gyogyi",
+        "dir-national-commission-on-culture"
       ],
       "sources": [
         {
@@ -6817,7 +7181,8 @@
           "url": "https://ghanaculture.gov.gh/oti-region/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/malader/"
     },
     {
       "id": "fest-fia-kedi",
@@ -6843,7 +7208,8 @@
         "First eating of the new yam"
       ],
       "relatedIds": [
-        "fest-gidifon"
+        "fest-gidifon",
+        "lng-delo"
       ],
       "sources": [
         {
@@ -6853,7 +7219,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/fia-kedi/"
     },
     {
       "id": "fest-linujil-kpassa",
@@ -6878,7 +7245,8 @@
       ],
       "relatedIds": [
         "ppl-konkomba",
-        "fest-linujil"
+        "fest-linujil",
+        "lng-konkomba"
       ],
       "sources": [
         {
@@ -6901,7 +7269,8 @@
           "url": "https://ghanaculture.gov.gh/oti-region/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/linujil-kpassa/"
     },
     {
       "id": "fest-kparekpare-yam",
@@ -6926,7 +7295,9 @@
         "Konkomba music and dance"
       ],
       "relatedIds": [
-        "ppl-konkomba"
+        "ppl-konkomba",
+        "lng-konkomba",
+        "mus-patapaa"
       ],
       "sources": [
         {
@@ -6936,7 +7307,8 @@
           "year": "2025",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kparekpare-yam/"
     },
     {
       "id": "fest-bassare-yam",
@@ -6977,7 +7349,8 @@
           "year": "2023",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/bassare-yam/"
     },
     {
       "id": "fest-awasa",
@@ -7000,7 +7373,9 @@
         "Rites to welcome the new year"
       ],
       "relatedIds": [
-        "ppl-anufo"
+        "ppl-anufo",
+        "lng-anufo",
+        "kng-chereponi"
       ],
       "sources": [
         {
@@ -7009,7 +7384,8 @@
           "url": "https://ghanaculture.gov.gh/oti-region/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/awasa/"
     },
     {
       "id": "fest-odakpa",
@@ -7035,7 +7411,8 @@
       "relatedIds": [
         "ppl-nawuri",
         "ppl-gonja-guan",
-        "fest-kewukiba"
+        "fest-kewukiba",
+        "lng-nawuri"
       ],
       "sources": [
         {
@@ -7044,7 +7421,8 @@
           "url": "https://ghanaculture.gov.gh/oti-region/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/odakpa/"
     },
     {
       "id": "fest-kajuji",
@@ -7091,7 +7469,8 @@
           "url": "https://www.ghanadistricts.com/Home/LinkDataDistrict/2757",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kajuji/"
     },
     {
       "id": "fest-munufie-kese-nkoranza",
@@ -7119,7 +7498,9 @@
       "relatedIds": [
         "ppl-bono",
         "ppl-akan",
-        "fest-munufie"
+        "fest-munufie",
+        "kng-national-house-of-chiefs",
+        "kng-nkoranza"
       ],
       "sources": [
         {
@@ -7148,7 +7529,8 @@
           "url": "https://www.ghanadistricts.com/Home/LinkDataDistrict/2704",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/munufie-kese-nkoranza/"
     },
     {
       "id": "fest-offuman-yam",
@@ -7177,7 +7559,8 @@
         "ppl-bono",
         "ppl-akan",
         "fest-nkyifie",
-        "fest-fofie-yam"
+        "fest-fofie-yam",
+        "kng-national-house-of-chiefs"
       ],
       "sources": [
         {
@@ -7200,7 +7583,8 @@
           "url": "https://nhoc.gov.gh/festivals",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/offuman-yam/"
     },
     {
       "id": "fest-nkompo",
@@ -7225,7 +7609,8 @@
         "Sharing of food and drink with visitors"
       ],
       "relatedIds": [
-        "ppl-akan"
+        "ppl-akan",
+        "kng-ahafo"
       ],
       "sources": [
         {
@@ -7240,7 +7625,8 @@
           "url": "https://en.wikipedia.org/wiki/Nkompo_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/nkompo/"
     },
     {
       "id": "fest-adikanfo",
@@ -7268,7 +7654,8 @@
       ],
       "relatedIds": [
         "ppl-akan",
-        "fest-akwasidae"
+        "fest-akwasidae",
+        "kng-ahafo"
       ],
       "sources": [
         {
@@ -7283,7 +7670,8 @@
           "url": "https://en.wikipedia.org/wiki/Adikanfo_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/adikanfo/"
     },
     {
       "id": "fest-akwasidae-tuntum-kenyasi",
@@ -7309,7 +7697,9 @@
       "relatedIds": [
         "ppl-akan",
         "fest-adae-tuntum",
-        "fest-akwasidae"
+        "fest-akwasidae",
+        "spt-osei-kofi",
+        "pln-kenyasi"
       ],
       "sources": [
         {
@@ -7325,7 +7715,8 @@
           "url": "https://nhoc.gov.gh/festivals",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/akwasidae-tuntum-kenyasi/"
     },
     {
       "id": "fest-songwee",
@@ -7350,7 +7741,8 @@
         "Sharing of food and drink with visitors"
       ],
       "relatedIds": [
-        "ppl-nafana"
+        "ppl-nafana",
+        "kng-sampa"
       ],
       "sources": [
         {
@@ -7365,7 +7757,8 @@
           "url": "https://en.wikipedia.org/wiki/Sungweh_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/songwee/"
     },
     {
       "id": "fest-apour",
@@ -7395,7 +7788,9 @@
       "relatedIds": [
         "ppl-bono",
         "ppl-akan",
-        "fest-apoo"
+        "fest-apoo",
+        "kng-techiman",
+        "kng-wenchi"
       ],
       "sources": [
         {
@@ -7411,7 +7806,8 @@
           "year": "2013",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/apour/"
     },
     {
       "id": "fest-finyjie-lie",
@@ -7435,7 +7831,9 @@
         "First eating of the new yam"
       ],
       "relatedIds": [
-        "ppl-nafana"
+        "ppl-nafana",
+        "lng-nafaanra",
+        "kng-banda"
       ],
       "sources": [
         {
@@ -7445,7 +7843,8 @@
           "year": "1982",
           "license": "CC BY-NC"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/finyjie-lie/"
     },
     {
       "id": "fest-agadevi",
@@ -7488,7 +7887,8 @@
           "year": "2015",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/agadevi/"
     },
     {
       "id": "fest-zendo-glimetsoza",
@@ -7518,7 +7918,9 @@
       "relatedIds": [
         "ppl-ewe",
         "fest-glimetotoza",
-        "fest-hogbetsotso"
+        "fest-hogbetsotso",
+        "kng-klikor",
+        "pln-kpeve"
       ],
       "sources": [
         {
@@ -7541,7 +7943,8 @@
           "url": "https://www.easytrackghana.com/cultural-overview-ghana-festivals.php",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/zendo-glimetsoza/"
     },
     {
       "id": "fest-tsikeke-za",
@@ -7568,7 +7971,8 @@
       ],
       "relatedIds": [
         "ppl-ewe",
-        "fest-wli-falls"
+        "fest-wli-falls",
+        "nat-tagbo-falls"
       ],
       "sources": [
         {
@@ -7596,7 +8000,8 @@
           "url": "https://www.easytrackghana.com/cultural-overview-ghana-festivals.php",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/tsikeke-za/"
     },
     {
       "id": "fest-tafi-atome-monkey",
@@ -7634,7 +8039,8 @@
           "url": "https://www.easytrackghana.com/cultural-overview-ghana-festivals.php",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/tafi-atome-monkey/"
     },
     {
       "id": "fest-tanyigbe-yam",
@@ -7676,7 +8082,8 @@
           "year": "2022",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/tanyigbe-yam/"
     },
     {
       "id": "fest-mafi-hogbetsotso",
@@ -7702,7 +8109,8 @@
       "relatedIds": [
         "ppl-ewe",
         "fest-hogbetsotso",
-        "fest-battor-hogbeza"
+        "fest-battor-hogbeza",
+        "pln-adidome"
       ],
       "sources": [
         {
@@ -7719,7 +8127,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/mafi-hogbetsotso/"
     },
     {
       "id": "fest-borbor-mfantse-amansi",
@@ -7748,7 +8157,8 @@
       "relatedIds": [
         "ppl-fante",
         "ppl-akan",
-        "fest-akwambo"
+        "fest-akwambo",
+        "kng-mankessim"
       ],
       "sources": [
         {
@@ -7765,7 +8175,8 @@
           "year": "2025",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/borbor-mfantse-amansi/"
     },
     {
       "id": "fest-apatwa",
@@ -7793,7 +8204,9 @@
       "relatedIds": [
         "ppl-ahanta",
         "ppl-nzema-ahanta",
-        "fest-kundum"
+        "fest-kundum",
+        "pln-dixcove",
+        "pln-busua"
       ],
       "sources": [
         {
@@ -7808,7 +8221,8 @@
           "url": "https://en.wikipedia.org/wiki/Apatwa_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/apatwa/"
     },
     {
       "id": "fest-bombei",
@@ -7843,7 +8257,8 @@
           "url": "https://en.wikipedia.org/wiki/Bombei_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/bombei/"
     },
     {
       "id": "fest-nkronu",
@@ -7883,7 +8298,8 @@
           "url": "https://en.wikipedia.org/wiki/Inkronu_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/nkronu/"
     },
     {
       "id": "fest-akonnedi",
@@ -7909,7 +8325,8 @@
       "relatedIds": [
         "ppl-larteh-okere",
         "ppl-gonja-guan",
-        "fest-odwira"
+        "fest-odwira",
+        "pln-larteh"
       ],
       "sources": [
         {
@@ -7925,7 +8342,8 @@
           "url": "https://alorigatoursghana.com/events/akonnedi-festival/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/akonnedi/"
     },
     {
       "id": "fest-odwira-akyem-kotoku",
@@ -7953,7 +8371,10 @@
         "ppl-akyem",
         "ppl-akan",
         "fest-odwira",
-        "fest-ohum"
+        "fest-ohum",
+        "kng-akyem-kotoku",
+        "lng-akyem",
+        "kng-akyem-bosome"
       ],
       "sources": [
         {
@@ -7968,7 +8389,8 @@
           "url": "https://alorigatoursghana.com/events/odwira-festival-5/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/odwira-akyem-kotoku/"
     },
     {
       "id": "fest-awukudae",
@@ -8030,7 +8452,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/awukudae/"
     },
     {
       "id": "fest-sekyerene",
@@ -8057,7 +8480,9 @@
       ],
       "relatedIds": [
         "ppl-asante",
-        "ppl-akan"
+        "ppl-akan",
+        "pln-ejura",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -8074,7 +8499,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/sekyerene/"
     },
     {
       "id": "fest-odwira-asukawkaw",
@@ -8097,7 +8523,8 @@
       ],
       "relatedIds": [
         "fest-odwira",
-        "fest-krachi-yam"
+        "fest-krachi-yam",
+        "kng-krachi"
       ],
       "sources": [
         {
@@ -8106,7 +8533,8 @@
           "url": "https://ghanaculture.gov.gh/oti-region/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/odwira-asukawkaw/"
     },
     {
       "id": "fest-kabrabi-yam",
@@ -8127,7 +8555,9 @@
         "Rites to welcome the new yam"
       ],
       "relatedIds": [
-        "fest-chonke-yam"
+        "fest-chonke-yam",
+        "dir-national-commission-on-culture",
+        "kng-krachi"
       ],
       "sources": [
         {
@@ -8136,7 +8566,8 @@
           "url": "https://ghanaculture.gov.gh/oti-region/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kabrabi-yam/"
     },
     {
       "id": "fest-sonkor",
@@ -8158,7 +8589,9 @@
       ],
       "relatedIds": [
         "fest-chonke-yam",
-        "fest-kabrabi-yam"
+        "fest-kabrabi-yam",
+        "dir-national-commission-on-culture",
+        "kng-krachi"
       ],
       "sources": [
         {
@@ -8167,7 +8600,8 @@
           "url": "https://ghanaculture.gov.gh/oti-region/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/sonkor/"
     },
     {
       "id": "fest-kakraka-guinea-corn",
@@ -8188,7 +8622,8 @@
         "Purification of the gods"
       ],
       "relatedIds": [
-        "fest-odakpa"
+        "fest-odakpa",
+        "kng-krachi"
       ],
       "sources": [
         {
@@ -8197,7 +8632,8 @@
           "url": "https://ghanaculture.gov.gh/oti-region/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kakraka-guinea-corn/"
     },
     {
       "id": "fest-kaena",
@@ -8218,7 +8654,10 @@
         "Rites to welcome the new yam"
       ],
       "relatedIds": [
-        "fest-linujil-kpassa"
+        "fest-linujil-kpassa",
+        "lng-konkomba",
+        "lng-tem",
+        "lng-kabiye"
       ],
       "sources": [
         {
@@ -8227,7 +8666,8 @@
           "url": "https://ghanaculture.gov.gh/oti-region/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kaena/"
     },
     {
       "id": "fest-naponte-gingar",
@@ -8260,7 +8700,8 @@
           "url": "https://ghanaculture.gov.gh/oti-region/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/naponte-gingar/"
     },
     {
       "id": "fest-kidibom",
@@ -8281,7 +8722,8 @@
         "Gathering of the Ntrubo communities"
       ],
       "relatedIds": [
-        "fest-fia-kedi"
+        "fest-fia-kedi",
+        "lng-delo"
       ],
       "sources": [
         {
@@ -8290,7 +8732,8 @@
           "url": "https://ghanaculture.gov.gh/oti-region/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kidibom/"
     },
     {
       "id": "fest-lissi",
@@ -8316,7 +8759,9 @@
       "relatedIds": [
         "ppl-gonja-guan",
         "fest-fussikur",
-        "fest-hyirebo"
+        "fest-hyirebo",
+        "dir-national-commission-on-culture",
+        "lng-tuwuli"
       ],
       "sources": [
         {
@@ -8325,7 +8770,8 @@
           "url": "https://ghanaculture.gov.gh/oti-region/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/lissi/"
     },
     {
       "id": "fest-buud-yele",
@@ -8351,7 +8797,8 @@
       ],
       "relatedIds": [
         "fest-samanpiid",
-        "fest-zekula"
+        "fest-zekula",
+        "kng-bawku"
       ],
       "sources": [
         {
@@ -8375,7 +8822,8 @@
           "year": "2019",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/buud-yele/"
     },
     {
       "id": "fest-deaya",
@@ -8400,7 +8848,9 @@
       ],
       "relatedIds": [
         "ppl-frafra",
-        "fest-adaakoya"
+        "fest-adaakoya",
+        "kng-bolgatanga",
+        "lng-farefare"
       ],
       "sources": [
         {
@@ -8410,7 +8860,8 @@
           "year": "2021",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/deaya/"
     },
     {
       "id": "fest-kurubi-bambati",
@@ -8435,7 +8886,9 @@
       ],
       "relatedIds": [
         "ppl-anufo",
-        "fest-kurubi"
+        "fest-kurubi",
+        "kng-chereponi",
+        "lng-anufo"
       ],
       "sources": [
         {
@@ -8445,7 +8898,8 @@
           "year": "2025",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kurubi-bambati/"
     },
     {
       "id": "fest-denyaza",
@@ -8474,7 +8928,8 @@
       ],
       "relatedIds": [
         "ppl-ewe",
-        "fest-agbeliza"
+        "fest-agbeliza",
+        "pln-akatsi"
       ],
       "sources": [
         {
@@ -8483,7 +8938,8 @@
           "url": "https://www.ghanadistricts.com/Home/LinkDataDistrict/3213",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/denyaza/"
     },
     {
       "id": "fest-tanhaviali",
@@ -8521,7 +8977,8 @@
           "year": "2012",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/tanhaviali/"
     },
     {
       "id": "fest-tuanko",
@@ -8546,7 +9003,9 @@
         "Performances and exhibitions"
       ],
       "relatedIds": [
-        "ppl-akan"
+        "ppl-akan",
+        "kng-denkyira",
+        "kng-twifo"
       ],
       "sources": [
         {
@@ -8556,7 +9015,8 @@
           "year": "2025",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/tuanko/"
     },
     {
       "id": "fest-odwira-breman",
@@ -8582,7 +9042,8 @@
       ],
       "relatedIds": [
         "ppl-akan",
-        "fest-odwira"
+        "fest-odwira",
+        "kng-breman"
       ],
       "sources": [
         {
@@ -8592,7 +9053,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/odwira-breman/"
     },
     {
       "id": "fest-naa-jigli",
@@ -8617,7 +9079,8 @@
       "relatedIds": [
         "ppl-nanumba",
         "ppl-mole-dagbani",
-        "fest-konyuri-chugu"
+        "fest-konyuri-chugu",
+        "pln-bimbilla"
       ],
       "sources": [
         {
@@ -8627,7 +9090,8 @@
           "year": "2015",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/naa-jigli/"
     },
     {
       "id": "fest-dwira-adansi",
@@ -8657,7 +9121,9 @@
       "relatedIds": [
         "ppl-adanse",
         "ppl-akan",
-        "fest-odwira"
+        "fest-odwira",
+        "pln-akrokerri",
+        "kng-adanse"
       ],
       "sources": [
         {
@@ -8667,7 +9133,8 @@
           "year": "2025",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/dwira-adansi/"
     },
     {
       "id": "fest-asafotu-abutia-kloe",
@@ -8692,7 +9159,8 @@
         "Fundraising for town projects"
       ],
       "relatedIds": [
-        "ppl-ewe"
+        "ppl-ewe",
+        "kng-abutia"
       ],
       "sources": [
         {
@@ -8702,7 +9170,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/asafotu-abutia-kloe/"
     },
     {
       "id": "fest-kpedze-yam",
@@ -8739,7 +9208,8 @@
           "year": "2012",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kpedze-yam/"
     },
     {
       "id": "fest-odwira-akyi-adae-kese",
@@ -8767,7 +9237,10 @@
         "ppl-akwamu",
         "ppl-akan",
         "fest-odwira",
-        "fest-kwafie"
+        "fest-kwafie",
+        "pln-akwamufie",
+        "kng-dormaa",
+        "kng-akwamu"
       ],
       "sources": [
         {
@@ -8777,7 +9250,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/odwira-akyi-adae-kese/"
     },
     {
       "id": "fest-dente-akwambo",
@@ -8802,7 +9276,10 @@
       "relatedIds": [
         "ppl-krachi",
         "ppl-gonja-guan",
-        "fest-krachi-yam"
+        "fest-krachi-yam",
+        "kng-krachi",
+        "pln-larteh",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -8817,7 +9294,8 @@
           "url": "https://ddhsgroup.org/portfolio-items/krachi-west/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/dente-akwambo/"
     },
     {
       "id": "fest-edim-kese-sekondi",
@@ -8840,7 +9318,8 @@
       ],
       "relatedIds": [
         "fest-kundum",
-        "fest-asafua"
+        "fest-asafua",
+        "kng-sekondi"
       ],
       "sources": [
         {
@@ -8849,7 +9328,8 @@
           "url": "https://www.easytrackghana.com/cultural-overview-ghana-festivals.php",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/edim-kese-sekondi/"
     },
     {
       "id": "fest-ahumkan",
@@ -8875,7 +9355,8 @@
       "relatedIds": [
         "ppl-akyem",
         "ppl-akan",
-        "fest-ohum"
+        "fest-ohum",
+        "lng-akyem"
       ],
       "sources": [
         {
@@ -8890,7 +9371,8 @@
           "url": "https://en.wikipedia.org/wiki/Ahumkan_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/ahumkan/"
     },
     {
       "id": "fest-kantamanto",
@@ -8916,7 +9398,8 @@
       ],
       "relatedIds": [
         "ppl-assin",
-        "ppl-akan"
+        "ppl-akan",
+        "kng-assin"
       ],
       "sources": [
         {
@@ -8926,7 +9409,8 @@
           "year": "2022",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kantamanto/"
     },
     {
       "id": "fest-apayamkese",
@@ -8953,7 +9437,8 @@
       ],
       "relatedIds": [
         "ppl-fante",
-        "ppl-akan"
+        "ppl-akan",
+        "kng-asebu"
       ],
       "sources": [
         {
@@ -8969,7 +9454,8 @@
           "url": "https://en.wikipedia.org/wiki/Asebu",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/apayamkese/"
     },
     {
       "id": "fest-akwantu-kese-suma",
@@ -8999,7 +9485,8 @@
         "ppl-bono",
         "ppl-akan",
         "fest-munufie",
-        "fest-akwantukese"
+        "fest-akwantukese",
+        "kng-akwamu"
       ],
       "sources": [
         {
@@ -9015,7 +9502,8 @@
           "url": "https://nhoc.gov.gh/festivals",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/akwantu-kese-suma/"
     },
     {
       "id": "fest-egila-elue-avuyia",
@@ -9042,7 +9530,9 @@
       ],
       "relatedIds": [
         "ppl-jwira-pepesa",
-        "fest-kundum"
+        "fest-kundum",
+        "lng-nzema",
+        "lng-jwira-pepesa"
       ],
       "sources": [
         {
@@ -9066,7 +9556,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/egila-elue-avuyia/"
     },
     {
       "id": "fest-akpa",
@@ -9093,7 +9584,11 @@
       ],
       "relatedIds": [
         "ppl-jwira-pepesa",
-        "ppl-akan"
+        "ppl-akan",
+        "kng-agona",
+        "pln-tarkwa",
+        "kng-wassa",
+        "fest-odwira"
       ],
       "sources": [
         {
@@ -9116,7 +9611,8 @@
           "year": "2006",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/akpa/"
     },
     {
       "id": "fest-eluelie-aowin",
@@ -9146,7 +9642,9 @@
         "ppl-aowin",
         "ppl-akan",
         "fest-eluolie-suaman",
-        "fest-alluolue"
+        "fest-alluolue",
+        "kng-aowin",
+        "pln-dadieso"
       ],
       "sources": [
         {
@@ -9168,7 +9666,8 @@
           "year": "2006",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/eluelie-aowin/"
     },
     {
       "id": "fest-odwira-mpohor",
@@ -9196,7 +9695,10 @@
       ],
       "relatedIds": [
         "ppl-akan",
-        "fest-odwira"
+        "fest-odwira",
+        "dir-national-commission-on-culture",
+        "kng-sefwi-anhwiaso",
+        "kng-wassa"
       ],
       "sources": [
         {
@@ -9219,7 +9721,8 @@
           "year": "2006",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/odwira-mpohor/"
     },
     {
       "id": "fest-amankuma",
@@ -9245,7 +9748,8 @@
       ],
       "relatedIds": [
         "ppl-wassa",
-        "ppl-akan"
+        "ppl-akan",
+        "kng-wassa"
       ],
       "sources": [
         {
@@ -9255,7 +9759,8 @@
           "year": "2018",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/amankuma/"
     },
     {
       "id": "fest-beyeeman-masquerade",
@@ -9280,7 +9785,9 @@
       ],
       "relatedIds": [
         "ppl-akan",
-        "fest-winneba-fancy-dress"
+        "fest-winneba-fancy-dress",
+        "pln-prestea",
+        "pln-bogoso"
       ],
       "sources": [
         {
@@ -9297,7 +9804,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/beyeeman-masquerade/"
     },
     {
       "id": "fest-odwira-denkyira",
@@ -9327,7 +9835,10 @@
       "relatedIds": [
         "ppl-denkyira",
         "ppl-akan",
-        "fest-odwira"
+        "fest-odwira",
+        "pln-dunkwa-on-offin",
+        "kng-denkyira",
+        "pln-jukwa"
       ],
       "sources": [
         {
@@ -9358,7 +9869,8 @@
           "year": "2006",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/odwira-denkyira/"
     },
     {
       "id": "fest-tutukese",
@@ -9387,7 +9899,10 @@
       "relatedIds": [
         "ppl-assin",
         "ppl-akan",
-        "fest-kantamanto"
+        "fest-kantamanto",
+        "pln-assin-fosu",
+        "kng-assin",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -9418,7 +9933,8 @@
           "year": "2006",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/tutukese/"
     },
     {
       "id": "fest-gomoa-two-weeks",
@@ -9449,7 +9965,8 @@
         "ppl-fante",
         "ppl-akan",
         "fest-akwambo",
-        "fest-ahobaa"
+        "fest-ahobaa",
+        "kng-gomoa"
       ],
       "sources": [
         {
@@ -9473,7 +9990,8 @@
           "year": "2006",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/gomoa-two-weeks/"
     },
     {
       "id": "fest-kpone-kplejoo",
@@ -9505,7 +10023,10 @@
         "ppl-ga-adangbe",
         "fest-tema-kplejoo",
         "fest-nungua-kplejoo",
-        "fest-homowo"
+        "fest-homowo",
+        "kng-prampram",
+        "kng-kpone",
+        "kng-nungua"
       ],
       "sources": [
         {
@@ -9529,7 +10050,8 @@
           "year": "2016",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kpone-kplejoo/"
     },
     {
       "id": "fest-pam-yam-agomeda",
@@ -9575,7 +10097,8 @@
           "year": "2006",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/pam-yam-agomeda/"
     },
     {
       "id": "fest-ekaade",
@@ -9626,7 +10149,8 @@
           "year": "2011",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/ekaade/"
     },
     {
       "id": "fest-oboudwan",
@@ -9650,7 +10174,8 @@
         "Grand durbar"
       ],
       "relatedIds": [
-        "ppl-akan"
+        "ppl-akan",
+        "pln-asamankese"
       ],
       "sources": [
         {
@@ -9667,7 +10192,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/oboudwan/"
     },
     {
       "id": "fest-odweogyi",
@@ -9703,7 +10229,8 @@
           "year": "2025",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/odweogyi/"
     },
     {
       "id": "fest-odwira-akyem-manso",
@@ -9733,7 +10260,9 @@
         "ppl-akyem-kotoku",
         "ppl-akyem",
         "ppl-akan",
-        "fest-odwira-akyem-kotoku"
+        "fest-odwira-akyem-kotoku",
+        "kng-akyem-kotoku",
+        "fest-odwira"
       ],
       "sources": [
         {
@@ -9750,7 +10279,8 @@
           "year": "2024",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/odwira-akyem-manso/"
     },
     {
       "id": "fest-odwira-asante-effiduase",
@@ -9778,7 +10308,8 @@
       "relatedIds": [
         "ppl-asante",
         "ppl-akan",
-        "fest-odwira"
+        "fest-odwira",
+        "pln-effiduase-ashanti"
       ],
       "sources": [
         {
@@ -9802,7 +10333,8 @@
           "year": "2021",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/odwira-asante-effiduase/"
     },
     {
       "id": "fest-forkuo",
@@ -9847,7 +10379,8 @@
           "year": "2008",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/forkuo/"
     },
     {
       "id": "fest-krufie-bredi",
@@ -9893,7 +10426,8 @@
           "year": "2018",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/krufie-bredi/"
     },
     {
       "id": "fest-brebi-yam",
@@ -9922,7 +10456,10 @@
       "relatedIds": [
         "ppl-dwang",
         "ppl-gonja-guan",
-        "fest-kwabena-yam"
+        "fest-kwabena-yam",
+        "prs-ghana-news-agency",
+        "fest-fofie-yam",
+        "pln-kwame-danso"
       ],
       "sources": [
         {
@@ -9944,7 +10481,8 @@
           "url": "https://nhoc.gov.gh/festivals",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/brebi-yam/"
     },
     {
       "id": "fest-nana-abe",
@@ -9983,7 +10521,8 @@
           "url": "https://en.wikipedia.org/wiki/Nana_Abe_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/nana-abe/"
     },
     {
       "id": "fest-tano-fodwo-seikwa",
@@ -10010,7 +10549,8 @@
       ],
       "relatedIds": [
         "ppl-bono",
-        "ppl-akan"
+        "ppl-akan",
+        "kng-national-house-of-chiefs"
       ],
       "sources": [
         {
@@ -10032,7 +10572,8 @@
           "year": "2012",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/tano-fodwo-seikwa/"
     },
     {
       "id": "fest-akwansramu-mim",
@@ -10059,7 +10600,10 @@
       "relatedIds": [
         "ppl-ahafo",
         "ppl-akan",
-        "fest-adae-tuntum"
+        "fest-adae-tuntum",
+        "kng-national-house-of-chiefs",
+        "plc-mim-bour",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -10075,7 +10619,8 @@
           "url": "https://nhoc.gov.gh/festivals",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/akwansramu-mim/"
     },
     {
       "id": "fest-abetiase-goaso",
@@ -10102,7 +10647,10 @@
         "ppl-ahafo",
         "ppl-akan",
         "fest-adekyem",
-        "fest-apomasu"
+        "fest-apomasu",
+        "pln-goaso",
+        "kng-ahafo",
+        "pln-bechem"
       ],
       "sources": [
         {
@@ -10125,7 +10673,8 @@
           "url": "https://nhoc.gov.gh/festivals",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/abetiase-goaso/"
     },
     {
       "id": "fest-kanton-jina-gbiele",
@@ -10175,7 +10724,8 @@
           "year": "2024",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kanton-jina-gbiele/"
     },
     {
       "id": "fest-bagre",
@@ -10213,7 +10763,11 @@
         "ppl-dagaaba",
         "ppl-dagaaba-sissala",
         "fest-kobine",
-        "fest-kakube"
+        "fest-kakube",
+        "dir-national-commission-on-culture",
+        "kng-jirapa",
+        "kng-lawra",
+        "kng-nandom"
       ],
       "sources": [
         {
@@ -10236,7 +10790,8 @@
           "year": "2002",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/bagre/"
     },
     {
       "id": "fest-banlene",
@@ -10279,7 +10834,8 @@
           "year": "2016",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/banlene/"
     },
     {
       "id": "fest-naabahilime",
@@ -10333,7 +10889,8 @@
           "year": "2019",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/naabahilime/"
     },
     {
       "id": "fest-guinea-corn-saboba",
@@ -10358,7 +10915,9 @@
       ],
       "relatedIds": [
         "ppl-konkomba",
-        "fest-ndipoandan"
+        "fest-ndipoandan",
+        "lng-konkomba",
+        "pln-saboba"
       ],
       "sources": [
         {
@@ -10368,7 +10927,8 @@
           "year": "2025",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/guinea-corn-saboba/"
     },
     {
       "id": "fest-chimsi-chugu",
@@ -10412,7 +10972,8 @@
           "year": "2006",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/chimsi-chugu/"
     },
     {
       "id": "fest-borborbor-akpini",
@@ -10441,7 +11002,9 @@
       "relatedIds": [
         "ppl-akpini",
         "ppl-ewe",
-        "fest-gbidukorza"
+        "fest-gbidukorza",
+        "kng-akpini",
+        "kng-fiaga"
       ],
       "sources": [
         {
@@ -10458,7 +11021,8 @@
           "year": "2006",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/borborbor-akpini/"
     },
     {
       "id": "fest-avazorli",
@@ -10503,7 +11067,8 @@
           "year": "2006",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/avazorli/"
     },
     {
       "id": "fest-golden-plantain-agogo",
@@ -10530,7 +11095,8 @@
       ],
       "relatedIds": [
         "ppl-asante",
-        "ppl-akan"
+        "ppl-akan",
+        "kng-agogo"
       ],
       "sources": [
         {
@@ -10547,7 +11113,8 @@
           "year": "2021",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/golden-plantain-agogo/"
     },
     {
       "id": "fest-bra-fie-sekyedumase",
@@ -10584,7 +11151,8 @@
           "year": "2018",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/bra-fie-sekyedumase/"
     },
     {
       "id": "fest-bepoforo",
@@ -10613,7 +11181,9 @@
       "relatedIds": [
         "ppl-kwahu",
         "ppl-akan",
-        "fest-kwahu-easter"
+        "fest-kwahu-easter",
+        "pln-abetifi",
+        "kng-kwahu"
       ],
       "sources": [
         {
@@ -10623,7 +11193,8 @@
           "year": "2022",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/bepoforo/"
     },
     {
       "id": "fest-ahwie-begoro",
@@ -10654,7 +11225,10 @@
         "ppl-akyem",
         "ppl-akan",
         "fest-odwira",
-        "fest-ohum"
+        "fest-ohum",
+        "pln-begoro",
+        "kng-akyem-abuakwa",
+        "lng-akyem"
       ],
       "sources": [
         {
@@ -10671,7 +11245,8 @@
           "year": "2015",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/ahwie-begoro/"
     },
     {
       "id": "fest-odwira-adoagyiri",
@@ -10696,7 +11271,9 @@
       ],
       "relatedIds": [
         "ppl-akan",
-        "fest-odwira"
+        "fest-odwira",
+        "pln-nsawam",
+        "kng-akyem-kotoku"
       ],
       "sources": [
         {
@@ -10713,7 +11290,8 @@
           "year": "2019",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/odwira-adoagyiri/"
     },
     {
       "id": "fest-odwira-suhum",
@@ -10740,7 +11318,8 @@
       ],
       "relatedIds": [
         "ppl-akan",
-        "fest-odwira"
+        "fest-odwira",
+        "pln-suhum"
       ],
       "sources": [
         {
@@ -10757,7 +11336,8 @@
           "year": "2025",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/odwira-suhum/"
     },
     {
       "id": "fest-ohum-mamfe",
@@ -10786,7 +11366,8 @@
         "ppl-akuapem",
         "ppl-akan",
         "fest-ohum",
-        "fest-odwira"
+        "fest-odwira",
+        "kng-akuapem"
       ],
       "sources": [
         {
@@ -10796,7 +11377,8 @@
           "year": "2024",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/ohum-mamfe/"
     },
     {
       "id": "fest-munufie-abi",
@@ -10826,7 +11408,8 @@
       "relatedIds": [
         "ppl-bono",
         "ppl-akan",
-        "fest-munufie"
+        "fest-munufie",
+        "kng-berekum"
       ],
       "sources": [
         {
@@ -10843,7 +11426,8 @@
           "year": "2024",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/munufie-abi/"
     },
     {
       "id": "fest-seidu-bille-mandari",
@@ -10893,7 +11477,8 @@
           "url": "https://www.ghanadistricts.com/Home/LinkDataDistrict/2174",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/seidu-bille-mandari/"
     },
     {
       "id": "fest-mennya-me-ho",
@@ -10919,7 +11504,8 @@
       ],
       "relatedIds": [
         "ppl-fante",
-        "ppl-akan"
+        "ppl-akan",
+        "dir-national-commission-on-culture"
       ],
       "sources": [
         {
@@ -10929,7 +11515,8 @@
           "year": "2006",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/mennya-me-ho/"
     },
     {
       "id": "fest-dunyee-daffiama",
@@ -10968,7 +11555,8 @@
           "url": "https://www.ghanadistricts.com/Home/LinkDataDistrict/7029",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/dunyee-daffiama/"
     },
     {
       "id": "fest-akwantu-kese-wassa-amenfi",
@@ -10997,7 +11585,9 @@
       "relatedIds": [
         "ppl-wassa",
         "ppl-akan",
-        "fest-edie"
+        "fest-edie",
+        "kng-wassa",
+        "lng-wasa"
       ],
       "sources": [
         {
@@ -11013,7 +11603,8 @@
           "url": "https://www.ghanadistricts.com/Home/LinkDataDistrict/2457",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/akwantu-kese-wassa-amenfi/"
     },
     {
       "id": "fest-alie-sefwi",
@@ -11044,7 +11635,9 @@
         "ppl-akan",
         "fest-alluolue",
         "fest-elluo-anhwiaso",
-        "fest-apoo"
+        "fest-apoo",
+        "lng-sehwi",
+        "kng-wenchi"
       ],
       "sources": [
         {
@@ -11067,7 +11660,8 @@
           "url": "https://www.akinginghana.org/history/14/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/alie-sefwi/"
     },
     {
       "id": "fest-okyonsa-santrokofi",
@@ -11092,7 +11686,8 @@
         "Durbar"
       ],
       "relatedIds": [
-        "ppl-santrokofi"
+        "ppl-santrokofi",
+        "lng-selee"
       ],
       "sources": [
         {
@@ -11115,7 +11710,8 @@
           "url": "https://ghanadistricts.com/Home/LinkDataDistrict/3436",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/okyonsa-santrokofi/"
     },
     {
       "id": "fest-ahontan-achiase",
@@ -11158,7 +11754,8 @@
           "year": "2025",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/ahontan-achiase/"
     },
     {
       "id": "fest-mek-bono",
@@ -11187,7 +11784,8 @@
       "relatedIds": [
         "ppl-bono",
         "ppl-akan",
-        "fest-apoo"
+        "fest-apoo",
+        "pln-atebubu"
       ],
       "sources": [
         {
@@ -11204,7 +11802,8 @@
           "year": "2024",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/mek-bono/"
     },
     {
       "id": "fest-ebliza-ave",
@@ -11225,7 +11824,8 @@
         "Thanksgiving for maize"
       ],
       "relatedIds": [
-        "ppl-ewe"
+        "ppl-ewe",
+        "pln-akatsi"
       ],
       "sources": [
         {
@@ -11241,7 +11841,8 @@
           "year": "2015",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/ebliza-ave/"
     },
     {
       "id": "fest-bometuo",
@@ -11260,7 +11861,8 @@
         "Display of girls who have come of age"
       ],
       "relatedIds": [
-        "fest-fordjour"
+        "fest-fordjour",
+        "kng-wenchi"
       ],
       "sources": [
         {
@@ -11269,7 +11871,8 @@
           "url": "https://www.ghanadistricts.com/Home/LinkDataDistrict/3562",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/bometuo/"
     },
     {
       "id": "fest-faagu-chuchuliga",
@@ -11295,7 +11898,10 @@
       ],
       "relatedIds": [
         "ppl-builsa",
-        "fest-feok"
+        "fest-feok",
+        "pln-chuchuliga",
+        "lng-buli",
+        "pln-sandema"
       ],
       "sources": [
         {
@@ -11311,7 +11917,8 @@
           "url": "https://buluk.de/new/?page_id=9921",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/faagu-chuchuliga/"
     },
     {
       "id": "fest-yong-binaba",
@@ -11336,7 +11943,8 @@
       ],
       "relatedIds": [
         "ppl-kusasi",
-        "fest-samanpiid"
+        "fest-samanpiid",
+        "kng-bawku"
       ],
       "sources": [
         {
@@ -11353,7 +11961,8 @@
           "year": "2016",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/yong-binaba/"
     },
     {
       "id": "fest-senkaa-eremon",
@@ -11378,7 +11987,8 @@
       ],
       "relatedIds": [
         "ppl-dagaaba",
-        "fest-kobine"
+        "fest-kobine",
+        "kng-lawra"
       ],
       "sources": [
         {
@@ -11395,7 +12005,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/senkaa-eremon/"
     },
     {
       "id": "fest-denkyembuo-akwatia",
@@ -11423,7 +12034,8 @@
       ],
       "relatedIds": [
         "ppl-akyem",
-        "ppl-akan"
+        "ppl-akan",
+        "pln-akwatia"
       ],
       "sources": [
         {
@@ -11440,7 +12052,8 @@
           "year": "2015",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/denkyembuo-akwatia/"
     },
     {
       "id": "fest-eto-pitie-obo",
@@ -11469,7 +12082,8 @@
         "ppl-kwahu",
         "ppl-akan",
         "fest-akwasidae",
-        "fest-kwahu-easter"
+        "fest-kwahu-easter",
+        "kng-kwahu"
       ],
       "sources": [
         {
@@ -11479,7 +12093,8 @@
           "year": "2003",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/eto-pitie-obo/"
     },
     {
       "id": "fest-kusele-kapaala",
@@ -11504,7 +12119,8 @@
       ],
       "relatedIds": [
         "ppl-dagaaba",
-        "fest-kakube"
+        "fest-kakube",
+        "lng-dagaare"
       ],
       "sources": [
         {
@@ -11514,7 +12130,8 @@
           "year": "2025",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kusele-kapaala/"
     },
     {
       "id": "fest-parahpero-gbero",
@@ -11549,7 +12166,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/parahpero-gbero/"
     },
     {
       "id": "fest-tinmaale-hain",
@@ -11575,7 +12193,8 @@
       ],
       "relatedIds": [
         "ppl-dagaaba",
-        "fest-bong-ngo"
+        "fest-bong-ngo",
+        "kng-jirapa"
       ],
       "sources": [
         {
@@ -11592,7 +12211,8 @@
           "year": "2014",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/tinmaale-hain/"
     },
     {
       "id": "fest-kukoro-nimoro",
@@ -11616,7 +12236,8 @@
         "Display of Sisaala music and crafts"
       ],
       "relatedIds": [
-        "ppl-sissala"
+        "ppl-sissala",
+        "lng-western-sisaala"
       ],
       "sources": [
         {
@@ -11626,7 +12247,8 @@
           "year": "2024",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kukoro-nimoro/"
     },
     {
       "id": "fest-avenor-tutudoza",
@@ -11654,7 +12276,9 @@
       "relatedIds": [
         "ppl-avenor",
         "ppl-ewe",
-        "fest-hogbetsotso"
+        "fest-hogbetsotso",
+        "kng-fiaga",
+        "pln-akatsi"
       ],
       "sources": [
         {
@@ -11671,7 +12295,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/avenor-tutudoza/"
     },
     {
       "id": "fest-penyi-nugoryiza",
@@ -11715,7 +12340,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/penyi-nugoryiza/"
     },
     {
       "id": "fest-sigma-jang",
@@ -11743,7 +12369,8 @@
         "ppl-vagla",
         "fest-deng",
         "fest-kachana",
-        "fest-heukwaara"
+        "fest-heukwaara",
+        "lng-vagla"
       ],
       "sources": [
         {
@@ -11753,7 +12380,8 @@
           "year": "2024",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/sigma-jang/"
     },
     {
       "id": "fest-tigsitaaba-yorogo",
@@ -11798,7 +12426,8 @@
           "year": "2024",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/tigsitaaba-yorogo/"
     },
     {
       "id": "fest-chakali-maalibu",
@@ -11820,7 +12449,8 @@
         "Presentation of certificates and awards"
       ],
       "relatedIds": [
-        "ppl-chakali"
+        "ppl-chakali",
+        "lng-chakali"
       ],
       "sources": [
         {
@@ -11837,7 +12467,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/chakali-maalibu/"
     },
     {
       "id": "fest-yeleyeli-nungua",
@@ -11864,7 +12495,9 @@
       "relatedIds": [
         "ppl-nungua",
         "ppl-ga",
-        "fest-homowo"
+        "fest-homowo",
+        "kng-mankralo",
+        "kng-nungua"
       ],
       "sources": [
         {
@@ -11874,7 +12507,8 @@
           "year": "2019",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/yeleyeli-nungua/"
     },
     {
       "id": "fest-afrimi-la-abese",
@@ -11912,7 +12546,8 @@
           "year": "2017",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/afrimi-la-abese/"
     },
     {
       "id": "fest-pitanko-brakwa",
@@ -11947,7 +12582,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/pitanko-brakwa/"
     },
     {
       "id": "fest-agbonuto-leklebi",
@@ -11981,7 +12617,8 @@
           "year": "2025",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/agbonuto-leklebi/"
     },
     {
       "id": "fest-kojogyie-kojoboni",
@@ -12019,7 +12656,8 @@
           "year": "2025",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kojogyie-kojoboni/"
     },
     {
       "id": "fest-bomtro-kessekrom",
@@ -12047,7 +12685,9 @@
       "relatedIds": [
         "ppl-sefwi",
         "ppl-akan",
-        "fest-alluolue"
+        "fest-alluolue",
+        "kng-sefwi-wiawso",
+        "lng-sehwi"
       ],
       "sources": [
         {
@@ -12063,7 +12703,8 @@
           "url": "https://www.swma.gov.gh/copy-of-articles",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/bomtro-kessekrom/"
     },
     {
       "id": "fest-sanpauk-puri",
@@ -12091,7 +12732,9 @@
       "relatedIds": [
         "ppl-bimoba",
         "fest-ti-taan-di",
-        "fest-danjuar"
+        "fest-danjuar",
+        "kng-bunkpurugu",
+        "lng-bimoba"
       ],
       "sources": [
         {
@@ -12101,7 +12744,8 @@
           "year": "2017",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/sanpauk-puri/"
     },
     {
       "id": "fest-alikoto-gbawe",
@@ -12138,7 +12782,8 @@
           "year": "2023",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/alikoto-gbawe/"
     },
     {
       "id": "fest-plau-kane",
@@ -12167,7 +12812,9 @@
       "relatedIds": [
         "ppl-yilo-krobo",
         "ppl-ga-adangbe",
-        "fest-kloyosikplem"
+        "fest-kloyosikplem",
+        "pln-somanya",
+        "lng-klogbi"
       ],
       "sources": [
         {
@@ -12191,7 +12838,8 @@
           "year": "2025",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/plau-kane/"
     },
     {
       "id": "fest-okofo-amantuo-dompoase",
@@ -12215,7 +12863,10 @@
         "Gifts to widows, orphans and teachers"
       ],
       "relatedIds": [
-        "ppl-akan"
+        "ppl-akan",
+        "pln-dompoase-adansi",
+        "kng-adanse",
+        "clo-bonsu"
       ],
       "sources": [
         {
@@ -12232,7 +12883,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/okofo-amantuo-dompoase/"
     },
     {
       "id": "fest-nnaagyei-bohwii-guaman",
@@ -12266,7 +12918,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/nnaagyei-bohwii-guaman/"
     },
     {
       "id": "fest-jama-yam",
@@ -12306,7 +12959,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/jama-yam/"
     },
     {
       "id": "fest-december-in-gh",
@@ -12341,7 +12995,9 @@
         "fest-bhim-concert",
         "fest-rapperholic",
         "fest-zaama-disco",
-        "fest-ankos"
+        "fest-ankos",
+        "dia-ghanaian-diaspora",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -12364,7 +13020,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/december-in-gh/"
     },
     {
       "id": "fest-afrofuture",
@@ -12388,7 +13045,8 @@
       ],
       "relatedIds": [
         "fest-december-in-gh",
-        "fest-detty-rave"
+        "fest-detty-rave",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -12404,7 +13062,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/afrofuture/"
     },
     {
       "id": "fest-tidal-rave",
@@ -12427,7 +13086,8 @@
         "Food market"
       ],
       "relatedIds": [
-        "fest-december-in-gh"
+        "fest-december-in-gh",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -12449,7 +13109,8 @@
           "year": "2016",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/tidal-rave/"
     },
     {
       "id": "fest-rapperholic",
@@ -12473,7 +13134,9 @@
       ],
       "relatedIds": [
         "fest-december-in-gh",
-        "fest-bhim-concert"
+        "fest-bhim-concert",
+        "arc-aicc",
+        "mus-sarkodie"
       ],
       "sources": [
         {
@@ -12489,7 +13152,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/rapperholic/"
     },
     {
       "id": "fest-bhim-concert",
@@ -12512,7 +13176,9 @@
       ],
       "relatedIds": [
         "fest-december-in-gh",
-        "fest-rapperholic"
+        "fest-rapperholic",
+        "arc-aicc",
+        "mus-stonebwoy"
       ],
       "sources": [
         {
@@ -12529,7 +13195,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/bhim-concert/"
     },
     {
       "id": "fest-detty-rave",
@@ -12552,7 +13219,9 @@
       ],
       "relatedIds": [
         "fest-december-in-gh",
-        "fest-afrofuture"
+        "fest-afrofuture",
+        "plc-labadi-beach",
+        "mus-afrobeats"
       ],
       "sources": [
         {
@@ -12576,7 +13245,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/detty-rave/"
     },
     {
       "id": "fest-zaama-disco",
@@ -12599,7 +13269,10 @@
       ],
       "relatedIds": [
         "fest-december-in-gh",
-        "fest-ghana-music-awards"
+        "fest-ghana-music-awards",
+        "mus-black-sherif",
+        "pln-legon",
+        "mus-sarkodie"
       ],
       "sources": [
         {
@@ -12616,7 +13289,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/zaama-disco/"
     },
     {
       "id": "fest-ghana-music-awards",
@@ -12642,7 +13316,14 @@
       ],
       "relatedIds": [
         "fest-ghana-dj-awards",
-        "fest-3music-awards"
+        "fest-3music-awards",
+        "arc-aicc",
+        "mus-daddy-lumba",
+        "mus-kojo-antwi",
+        "mus-shatta-wale",
+        "mus-stonebwoy",
+        "mus-black-sherif",
+        "mus-sarkodie"
       ],
       "sources": [
         {
@@ -12651,7 +13332,8 @@
           "url": "https://en.wikipedia.org/wiki/Ghana_Music_Awards",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/ghana-music-awards/"
     },
     {
       "id": "fest-ghana-dj-awards",
@@ -12674,7 +13356,9 @@
         "DJ clinics in Accra and Takoradi"
       ],
       "relatedIds": [
-        "fest-ghana-music-awards"
+        "fest-ghana-music-awards",
+        "pln-takoradi",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -12690,7 +13374,8 @@
           "year": "2025",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/ghana-dj-awards/"
     },
     {
       "id": "fest-3music-awards",
@@ -12723,7 +13408,8 @@
           "url": "https://en.wikipedia.org/wiki/3Music_Awards",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/3music-awards/"
     },
     {
       "id": "fest-asa-baako",
@@ -12748,7 +13434,9 @@
         "Surfing, treks, boat trips and beach football"
       ],
       "relatedIds": [
-        "fest-kwahu-easter"
+        "fest-kwahu-easter",
+        "mus-afrobeats",
+        "pln-busua"
       ],
       "sources": [
         {
@@ -12764,7 +13452,8 @@
           "year": "2017",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/asa-baako/"
     },
     {
       "id": "fest-guinea-fowl-bazaar",
@@ -12790,7 +13479,10 @@
       ],
       "relatedIds": [
         "fest-damba",
-        "fest-december-in-gh"
+        "fest-december-in-gh",
+        "plc-efua-sutherland-childrens-park",
+        "nat-guinea-fowl",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -12814,7 +13506,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/guinea-fowl-bazaar/"
     },
     {
       "id": "fest-tsadidi-street-art",
@@ -12880,7 +13573,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/tsadidi-street-art/"
     },
     {
       "id": "fest-black-art-street-festival",
@@ -12904,7 +13598,11 @@
       ],
       "relatedIds": [
         "fest-chale-wote",
-        "fest-december-in-gh"
+        "fest-december-in-gh",
+        "mus-kwaw-kese",
+        "mus-kwesi-arthur",
+        "mus-sarkodie",
+        "mus-r2bees"
       ],
       "sources": [
         {
@@ -12921,7 +13619,8 @@
           "year": "2021",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/black-art-street-festival/"
     },
     {
       "id": "fest-abankese",
@@ -12949,7 +13648,11 @@
       ],
       "relatedIds": [
         "fest-panafest",
-        "fest-december-in-gh"
+        "fest-december-in-gh",
+        "mus-wanlov",
+        "kng-oguaa",
+        "kng-edina",
+        "kng-anomabo"
       ],
       "sources": [
         {
@@ -12966,7 +13669,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/abankese/"
     },
     {
       "id": "fest-eid-ul-fitr-ghana",
@@ -12993,7 +13697,8 @@
       ],
       "relatedIds": [
         "fest-konyuri-chugu",
-        "plc-ghana-national-mosque"
+        "plc-ghana-national-mosque",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -13030,7 +13735,8 @@
           "url": "https://www.parliament.gh/floor?dis=235",
           "license": "No licence stated"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/eid-ul-fitr-ghana/"
     },
     {
       "id": "fest-eid-ul-adha-ghana",
@@ -13057,7 +13763,8 @@
       ],
       "relatedIds": [
         "fest-chimsi-chugu",
-        "plc-ghana-national-mosque"
+        "plc-ghana-national-mosque",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -13087,7 +13794,8 @@
           "license": "No licence stated",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/eid-ul-adha-ghana/"
     },
     {
       "id": "fest-black-star-film-festival",
@@ -13112,7 +13820,13 @@
         "A music concert and an awards night"
       ],
       "relatedIds": [
-        "fest-chale-wote"
+        "fest-chale-wote",
+        "pln-jamestown",
+        "kng-asante",
+        "pln-kumasi",
+        "flm-kumawood",
+        "pln-accra",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -13121,7 +13835,8 @@
           "url": "https://en.wikipedia.org/wiki/Black_Star_International_Film_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/black-star-film-festival/"
     },
     {
       "id": "fest-knust-end-of-year-exhibition",
@@ -13149,7 +13864,14 @@
       ],
       "relatedIds": [
         "plc-museum-science-technology",
-        "dir-nubuke"
+        "dir-nubuke",
+        "plc-nubuke-foundation",
+        "lif-kwame-nkrumah",
+        "lif-ama-ata-aidoo",
+        "lif-ibrahim-mahama",
+        "pln-kumasi",
+        "pln-accra",
+        "sch-kwame-nkrumah-university-of-science-and-technology"
       ],
       "sources": [
         {
@@ -13187,7 +13909,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2016"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/knust-end-of-year-exhibition/"
     },
     {
       "id": "fest-batakari-festival",
@@ -13216,7 +13939,13 @@
       "relatedIds": [
         "rec-king-ayisoba-batakari-2020",
         "rec-xylophone-batakari-2020",
-        "art-fugu-smock"
+        "art-fugu-smock",
+        "mus-wanlov",
+        "mus-king-ayisoba",
+        "mus-kwaw-kese",
+        "pln-accra",
+        "mus-wiyaala",
+        "crf-smock-weaving"
       ],
       "sources": [
         {
@@ -13239,7 +13968,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2017"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/batakari-festival/"
     },
     {
       "id": "fest-kente-keporte",
@@ -13284,7 +14014,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kente-keporte/"
     },
     {
       "id": "fest-accra-fashion-week",
@@ -13330,7 +14061,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/accra-fashion-week/"
     },
     {
       "id": "fest-glitz-africa-fashion-week",
@@ -13376,7 +14108,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/glitz-africa-fashion-week/"
     }
   ]
 }

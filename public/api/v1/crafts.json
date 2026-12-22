@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "crafts",
   "count": 56,
-  "generatedAt": "2026-12-22T16:14:29.001Z",
+  "generatedAt": "2026-12-22T16:23:07.656Z",
   "data": [
     {
       "id": "crf-asante-kente-weaving",
@@ -96,7 +96,16 @@
         "dir-kente-registry",
         "dir-princeton-kente",
         "dir-commons-kente",
-        "dir-openlearn-textiles-ghana"
+        "dir-openlearn-textiles-ghana",
+        "crf-agotime-kpetoe",
+        "pln-adanwomase",
+        "kng-bono-manso",
+        "lif-opoku-ware",
+        "kng-asante",
+        "pln-bonwire",
+        "pln-kumasi",
+        "kng-gyaman",
+        "plc-begho"
       ],
       "sources": [
         {
@@ -129,7 +138,8 @@
           "institution": "The Open University, OpenLearn: Textiles in Ghana",
           "url": "https://www.open.edu/openlearn/history-the-arts/visual-art/textiles-ghana/content-section-3.3"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/asante-kente-weaving/"
     },
     {
       "id": "crf-ewe-kente-weaving",
@@ -197,7 +207,10 @@
         "fest-kente-keporte",
         "rec-art-of-ewe-kente-tafi-abuife",
         "rec-1949-pathe-weaving-in-togoland",
-        "rec-ahiagble-master-weaver"
+        "rec-ahiagble-master-weaver",
+        "kng-some",
+        "kng-asante",
+        "kng-agotime"
       ],
       "sources": [
         {
@@ -215,7 +228,8 @@
           "institution": "Graphic Online",
           "url": "https://www.graphic.com.gh/features/features/agotime-land-of-rich-kente.html"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/ewe-kente-weaving/"
     },
     {
       "id": "crf-kente-loom-and-heddles",
@@ -248,7 +262,9 @@
         "crf-ewe-kente-weaving",
         "crf-adanwomase",
         "rec-1950s-huntley-weaving-gold-coast-village",
-        "rec-1949-pathe-weaving-in-togoland"
+        "rec-1949-pathe-weaving-in-togoland",
+        "his-british-togoland",
+        "pln-adanwomase"
       ],
       "sources": [
         {
@@ -266,7 +282,8 @@
           "institution": "The Open University, OpenLearn: Textiles in Ghana",
           "url": "https://www.open.edu/openlearn/history-the-arts/visual-art/textiles-ghana/content-section-2.3"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/kente-loom-and-heddles/"
     },
     {
       "id": "crf-adinkra-printing",
@@ -347,7 +364,14 @@
         "wri-mato-clothed-in-symbols",
         "dir-adinkra-org",
         "dir-commons-adinkra",
-        "dir-openlearn-textiles-ghana"
+        "dir-openlearn-textiles-ghana",
+        "nat-baobab",
+        "pln-ntonso",
+        "pln-kumasi",
+        "kng-edina",
+        "kng-gyaman",
+        "kng-asante",
+        "pln-asokwa"
       ],
       "sources": [
         {
@@ -370,7 +394,8 @@
           "institution": "Visit Ghana",
           "url": "https://visitghana.com/ntonso-adinkra-cloth-village/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/adinkra-printing/"
     },
     {
       "id": "crf-kuntunkuni-dyeing",
@@ -404,7 +429,8 @@
       "relatedIds": [
         "crf-adinkra-printing",
         "crf-ntonso",
-        "crf-boakye-adinkra-family"
+        "crf-boakye-adinkra-family",
+        "pln-ntonso"
       ],
       "sources": [
         {
@@ -417,7 +443,8 @@
           "institution": "The Open University, OpenLearn: Textiles in Ghana",
           "url": "https://www.open.edu/openlearn/history-the-arts/visual-art/textiles-ghana/content-section-2.5"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/kuntunkuni-dyeing/"
     },
     {
       "id": "crf-calabash-stamp-carving",
@@ -450,7 +477,8 @@
         "crf-adinkra-printing",
         "crf-ntonso",
         "crf-boakye-adinkra-family",
-        "crf-shea-butter-making"
+        "crf-shea-butter-making",
+        "pln-ntonso"
       ],
       "sources": [
         {
@@ -463,7 +491,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Adinkra_symbols"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/calabash-stamp-carving/"
     },
     {
       "id": "crf-krobo-powder-glass-beads",
@@ -527,7 +556,9 @@
         "wri-francis-where-beads-are-loved",
         "wri-lawer-beadmaking-pedagogical-site",
         "dir-commons-krobo-beads",
-        "dir-africa-online-museum-krobo"
+        "dir-africa-online-museum-krobo",
+        "pln-krobo-odumase",
+        "lng-klogbi"
       ],
       "sources": [
         {
@@ -550,7 +581,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Krobo_people"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/krobo-powder-glass-beads/"
     },
     {
       "id": "crf-asante-goldsmithing",
@@ -611,7 +643,9 @@
         "art-okyeame-poma",
         "plc-manhyia",
         "dir-emkp-kumasi-goldsmiths",
-        "rec-1964-ap-gold-mining-ghana"
+        "rec-1964-ap-gold-mining-ghana",
+        "pln-kumasi",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -624,7 +658,8 @@
           "institution": "Endangered Material Knowledge Programme, British Museum",
           "url": "https://www.emkp.org/gold-silver-forging-kumasi-ghana/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/asante-goldsmithing/"
     },
     {
       "id": "crf-lost-wax-brass-casting",
@@ -670,7 +705,8 @@
         "crf-asante-goldsmithing",
         "plc-krofofrom",
         "rec-1985-uw-bono-brass-casting",
-        "rec-tutu-ayowa-brass-bowl"
+        "rec-tutu-ayowa-brass-bowl",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -693,7 +729,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Akan_goldweights"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/lost-wax-brass-casting/"
     },
     {
       "id": "crf-akan-goldweights",
@@ -752,7 +789,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Akan_art"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/akan-goldweights/"
     },
     {
       "id": "crf-stool-carving",
@@ -784,7 +822,11 @@
         "cus-asante-enstoolment",
         "rec-1922-pathe-silver-stool-princess-mary",
         "rec-1950-movietone-ashanti-stool-returned",
-        "rec-1995-ina-the-golden-stool"
+        "rec-1995-ina-the-golden-stool",
+        "kng-golden-stool",
+        "pln-ahwiaa",
+        "pln-kumasi",
+        "kng-mampong"
       ],
       "sources": [
         {
@@ -802,7 +844,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Adinkra_symbols"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/stool-carving/"
     },
     {
       "id": "crf-akuaba-carving",
@@ -839,7 +882,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Akuaba"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/akuaba-carving/"
     },
     {
       "id": "crf-figurative-coffins",
@@ -921,7 +965,10 @@
         "dir-british-museum-ga-coffins",
         "dir-kassel-paa-joe-coffins",
         "dir-powerhouse-kane-kwei-coffins",
-        "dir-commons-fantasy-coffins"
+        "dir-commons-fantasy-coffins",
+        "lif-seth-kane-kwei",
+        "pln-accra",
+        "kng-teshie"
       ],
       "sources": [
         {
@@ -944,7 +991,8 @@
           "institution": "Carol Ventura",
           "url": "https://carolventura.com/Coffins.htm"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/figurative-coffins/"
     },
     {
       "id": "crf-sirigu-wall-painting",
@@ -992,7 +1040,8 @@
         "art-sirigu-doore",
         "art-sirigu-egba",
         "art-sirigu-saaba",
-        "dir-swopa-sirigu"
+        "dir-swopa-sirigu",
+        "pln-sirigu"
       ],
       "sources": [
         {
@@ -1005,7 +1054,8 @@
           "institution": "Carol Ventura",
           "url": "https://carolventura.com/Sirigu.htm"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/sirigu-wall-painting/"
     },
     {
       "id": "crf-sirigu-pottery",
@@ -1027,7 +1077,8 @@
         "crf-swopa",
         "crf-sirigu-wall-painting",
         "crf-vume-pottery",
-        "plc-sirigu"
+        "plc-sirigu",
+        "pln-sirigu"
       ],
       "sources": [
         {
@@ -1040,7 +1091,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Sirigu_Women's_Organisation_for_Pottery_and_Art"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/sirigu-pottery/"
     },
     {
       "id": "crf-vume-pottery",
@@ -1072,7 +1124,11 @@
         "plc-vume",
         "plc-kpando-pottery",
         "crf-sirigu-pottery",
-        "rec-ahelegbe-vume-pottery"
+        "rec-ahelegbe-vume-pottery",
+        "kng-new-juaben",
+        "kng-tongu",
+        "pln-accra",
+        "pln-aburi"
       ],
       "sources": [
         {
@@ -1085,7 +1141,8 @@
           "institution": "OpenStreetMap",
           "url": "https://www.openstreetmap.org/node/990130283"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/vume-pottery/"
     },
     {
       "id": "crf-bolga-basket-weaving",
@@ -1120,7 +1177,9 @@
         "crf-bolgatanga",
         "crf-sirigu",
         "crf-swopa",
-        "plc-bolgatanga-market"
+        "plc-bolgatanga-market",
+        "kng-bolgatanga",
+        "pln-sirigu"
       ],
       "sources": [
         {
@@ -1133,7 +1192,8 @@
           "institution": "Carol Ventura",
           "url": "https://carolventura.com/Sirigu.htm"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/bolga-basket-weaving/"
     },
     {
       "id": "crf-smock-weaving",
@@ -1205,7 +1265,17 @@
         "wri-abaah-fugu-weaving",
         "wri-acquaah-smock-aesthetics",
         "wri-essel-amissah-smock-fashion",
-        "dir-commons-ghanaian-smocks"
+        "dir-commons-ghanaian-smocks",
+        "kng-bolgatanga",
+        "kng-navrongo",
+        "lng-konkomba",
+        "lng-mampruli",
+        "lng-asante-twi",
+        "lng-dagbani",
+        "kng-gushegu",
+        "pln-yendi",
+        "kng-bawku",
+        "lng-moore"
       ],
       "sources": [
         {
@@ -1228,7 +1298,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Bolgatanga"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/smock-weaving/"
     },
     {
       "id": "crf-northern-leatherwork",
@@ -1251,7 +1322,9 @@
         "crf-bolgatanga",
         "crf-smock-weaving",
         "crf-bolga-basket-weaving",
-        "plc-bolgatanga-market"
+        "plc-bolgatanga-market",
+        "kng-bolgatanga",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -1264,7 +1337,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Batakari"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/northern-leatherwork/"
     },
     {
       "id": "crf-blacksmithing",
@@ -1292,7 +1366,14 @@
       "relatedIds": [
         "rec-ddd-dikala",
         "sto-kasena-the-blacksmith-and-the-mole-cricket",
-        "sto-builsa-akana-the-blacksmith-and-the-name-of-kanjaga"
+        "sto-builsa-akana-the-blacksmith-and-the-name-of-kanjaga",
+        "dir-gmmb",
+        "plc-krobo-mountain",
+        "kng-dagbon",
+        "lng-dagbani",
+        "kng-gonja",
+        "lng-kasem",
+        "lng-buli"
       ],
       "sources": [
         {
@@ -1310,7 +1391,8 @@
           "institution": "Ghana Museums and Monuments Board",
           "url": "https://gmmb.gov.gh/archaeological-sites-and-other-sites-of-historical-cultural-relevance-to-ghana/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/blacksmithing/"
     },
     {
       "id": "crf-drum-carving",
@@ -1341,7 +1423,11 @@
         "plc-aburi-craft-village",
         "rec-alberts-talking-drums-anansi",
         "rec-alberts-barrel-drums-gong-gong",
-        "sto-dagomba-bizung-and-the-first-drum"
+        "sto-dagomba-bizung-and-the-first-drum",
+        "pln-aburi",
+        "kng-akuapem",
+        "kng-bono-manso",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -1364,7 +1450,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Aburi"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/drum-carving/"
     },
     {
       "id": "crf-shea-butter-making",
@@ -1419,7 +1506,8 @@
         "food-shea-fruit",
         "food-shea-caterpillar",
         "crf-alata-samina-soap",
-        "crf-calabash-stamp-carving"
+        "crf-calabash-stamp-carving",
+        "lng-dagbani"
       ],
       "sources": [
         {
@@ -1432,7 +1520,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Vitellaria"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/shea-butter-making/"
     },
     {
       "id": "crf-ada-salt-winning",
@@ -1477,7 +1566,9 @@
       ],
       "relatedIds": [
         "food-songor-salt",
-        "sto-ningo-bokete-lawe-and-the-war-over-salt"
+        "sto-ningo-bokete-lawe-and-the-war-over-salt",
+        "nat-songor-lagoon",
+        "prs-daily-graphic"
       ],
       "sources": [
         {
@@ -1495,7 +1586,8 @@
           "institution": "OpenStreetMap",
           "url": "https://www.openstreetmap.org/way/170277393"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/ada-salt-winning/"
     },
     {
       "id": "crf-canoe-building",
@@ -1517,7 +1609,10 @@
         "rec-1957-huntley-canoe-race",
         "rec-1943-pathe-gold-coast-fisherfolk",
         "food-kako",
-        "food-koobi"
+        "food-koobi",
+        "pln-takoradi",
+        "pln-komenda",
+        "kng-ahanta"
       ],
       "sources": [
         {
@@ -1525,7 +1620,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Dugout_canoe"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/canoe-building/"
     },
     {
       "id": "crf-wax-print-making",
@@ -1562,7 +1658,12 @@
         "wri-grosfilley-global-trade-wax-fabric",
         "wri-gerlich-waxprints-ghana",
         "wri-axelsson-making-borders",
-        "dir-trc-leiden-vlisco"
+        "dir-trc-leiden-vlisco",
+        "pln-akosombo",
+        "kng-edina",
+        "lng-hausa",
+        "pln-accra",
+        "clo-printex"
       ],
       "sources": [
         {
@@ -1575,7 +1676,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Vlisco"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/wax-print-making/"
     },
     {
       "id": "crf-alata-samina-soap",
@@ -1629,7 +1731,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/African_black_soap"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/alata-samina-soap/"
     },
     {
       "id": "crf-sign-painting",
@@ -1652,7 +1755,8 @@
       "relatedIds": [
         "crf-kwame-akoto",
         "crf-hand-painted-film-posters",
-        "crf-figurative-coffins"
+        "crf-figurative-coffins",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -1670,7 +1774,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Fantasy_coffin"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/sign-painting/"
     },
     {
       "id": "crf-hand-painted-film-posters",
@@ -1712,7 +1817,12 @@
         "dir-usc-ghana-movie-posters",
         "dir-qagoma-ghana-movie-posters",
         "dir-bowers-ghana-movie-posters",
-        "dir-escalette-ghana-movie-posters"
+        "dir-escalette-ghana-movie-posters",
+        "mus-joe-mensah",
+        "flm-stoger",
+        "flm-heavy-j",
+        "pln-accra",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -1720,7 +1830,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Ghanaian_film_poster"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/hand-painted-film-posters/"
     },
     {
       "id": "crf-asafo-flag-making",
@@ -1773,7 +1884,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Asafo"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/asafo-flag-making/"
     },
     {
       "id": "crf-bonwire",
@@ -1810,7 +1922,9 @@
         "rec-bonwire-chief-palanquin-2024",
         "rec-bonwire-homage-2024",
         "rec-2005-carvin-kente-weavers-bonwire",
-        "rec-2024-designing-kente-bonwire"
+        "rec-2024-designing-kente-bonwire",
+        "crf-agotime-kpetoe",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -1833,7 +1947,8 @@
           "institution": "OpenStreetMap",
           "url": "https://www.openstreetmap.org/node/443430634"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/bonwire/"
     },
     {
       "id": "crf-adanwomase",
@@ -1872,7 +1987,9 @@
         "crf-asante-kente-weaving",
         "crf-kente-loom-and-heddles",
         "plc-adanwomase",
-        "rec-2010-kente-tailor-adanwomase"
+        "rec-2010-kente-tailor-adanwomase",
+        "pln-kumasi",
+        "pln-bonwire"
       ],
       "sources": [
         {
@@ -1890,7 +2007,8 @@
           "institution": "OpenStreetMap",
           "url": "https://www.openstreetmap.org/node/5692591835"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/adanwomase/"
     },
     {
       "id": "crf-agotime-kpetoe",
@@ -1915,7 +2033,8 @@
       ],
       "relatedIds": [
         "crf-ewe-kente-weaving",
-        "plc-kpetoe"
+        "plc-kpetoe",
+        "kng-agotime"
       ],
       "sources": [
         {
@@ -1938,7 +2057,8 @@
           "institution": "OpenStreetMap",
           "url": "https://www.openstreetmap.org/node/738980951"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/agotime-kpetoe/"
     },
     {
       "id": "crf-agbozume",
@@ -1981,7 +2101,8 @@
           "institution": "OpenStreetMap",
           "url": "https://www.openstreetmap.org/node/2150427646"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/agbozume/"
     },
     {
       "id": "crf-ntonso",
@@ -2035,7 +2156,8 @@
           "institution": "OpenStreetMap",
           "url": "https://www.openstreetmap.org/node/5692588204"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/ntonso/"
     },
     {
       "id": "crf-ahwiaa",
@@ -2055,7 +2177,10 @@
         "crf-stool-carving",
         "crf-akuaba-carving",
         "crf-drum-carving",
-        "plc-ahwiaa"
+        "plc-ahwiaa",
+        "pln-kumasi",
+        "kng-mampong",
+        "pln-bonwire"
       ],
       "sources": [
         {
@@ -2068,7 +2193,8 @@
           "institution": "OpenStreetMap",
           "url": "https://www.openstreetmap.org/node/11607715917"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/ahwiaa/"
     },
     {
       "id": "crf-krofofrom",
@@ -2104,7 +2230,8 @@
       "relatedIds": [
         "crf-lost-wax-brass-casting",
         "crf-akan-goldweights",
-        "plc-krofofrom"
+        "plc-krofofrom",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -2122,7 +2249,8 @@
           "institution": "OpenStreetMap",
           "url": "https://www.openstreetmap.org/node/2173962364"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/krofofrom/"
     },
     {
       "id": "crf-odumase-krobo",
@@ -2147,7 +2275,8 @@
         "crf-cedi-beads",
         "plc-odumase-krobo-beads",
         "plc-agomanya-market",
-        "rec-krobo-dipo-odumase-2014"
+        "rec-krobo-dipo-odumase-2014",
+        "lng-klogbi"
       ],
       "sources": [
         {
@@ -2165,7 +2294,8 @@
           "institution": "OpenStreetMap",
           "url": "https://www.openstreetmap.org/node/11446481902"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/odumase-krobo/"
     },
     {
       "id": "crf-sirigu",
@@ -2187,7 +2317,9 @@
         "crf-sirigu-pottery",
         "crf-swopa",
         "crf-bolga-basket-weaving",
-        "plc-sirigu"
+        "plc-sirigu",
+        "lif-kofi-annan",
+        "fest-azuko"
       ],
       "sources": [
         {
@@ -2205,7 +2337,8 @@
           "institution": "OpenStreetMap",
           "url": "https://www.openstreetmap.org/node/2028051878"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/sirigu/"
     },
     {
       "id": "crf-bolgatanga",
@@ -2229,7 +2362,8 @@
         "plc-bolgatanga-market",
         "plc-upper-east-museum",
         "trn-bolgatanga-station",
-        "rec-1977-ap-prince-charles-bolgatanga"
+        "rec-1977-ap-prince-charles-bolgatanga",
+        "kng-bolgatanga"
       ],
       "sources": [
         {
@@ -2242,7 +2376,8 @@
           "institution": "OpenStreetMap",
           "url": "https://www.openstreetmap.org/node/434420117"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/bolgatanga/"
     },
     {
       "id": "crf-daboya",
@@ -2262,7 +2397,9 @@
       "relatedIds": [
         "crf-smock-weaving",
         "plc-daboya",
-        "wri-abaah-fugu-weaving"
+        "wri-abaah-fugu-weaving",
+        "nat-white-volta",
+        "kng-gonja"
       ],
       "sources": [
         {
@@ -2280,7 +2417,8 @@
           "institution": "OpenStreetMap",
           "url": "https://www.openstreetmap.org/node/2115724530"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/daboya/"
     },
     {
       "id": "crf-teshie",
@@ -2302,7 +2440,10 @@
         "crf-kane-kwei-carpentry-workshop",
         "crf-daniel-mensah-hello",
         "crf-eric-adjetey-anang",
-        "plc-kane-kwei-workshop"
+        "plc-kane-kwei-workshop",
+        "lif-seth-kane-kwei",
+        "lif-agyeman-badu-ii",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2325,7 +2466,8 @@
           "institution": "OpenStreetMap",
           "url": "https://www.openstreetmap.org/node/4563121334"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/teshie/"
     },
     {
       "id": "crf-aburi",
@@ -2346,7 +2488,9 @@
         "crf-akuaba-carving",
         "plc-aburi-craft-village",
         "plc-aburi-botanical-gardens",
-        "food-chocho"
+        "food-chocho",
+        "kng-akuapem",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2359,7 +2503,8 @@
           "institution": "OpenStreetMap",
           "url": "https://www.openstreetmap.org/node/1814759385"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/aburi/"
     },
     {
       "id": "crf-denu",
@@ -2379,7 +2524,9 @@
       "relatedIds": [
         "crf-ewe-kente-weaving",
         "crf-bobbo-ahiagble",
-        "crf-agbozume"
+        "crf-agbozume",
+        "kng-some",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2392,7 +2539,8 @@
           "institution": "OpenStreetMap",
           "url": "https://www.openstreetmap.org/node/2918086965"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/denu/"
     },
     {
       "id": "crf-kane-kwei-carpentry-workshop",
@@ -2438,7 +2586,9 @@
         "crf-paa-joe",
         "plc-kane-kwei-workshop",
         "dir-powerhouse-kane-kwei-coffins",
-        "dir-british-museum-ga-coffins"
+        "dir-british-museum-ga-coffins",
+        "lif-seth-kane-kwei",
+        "kng-teshie"
       ],
       "sources": [
         {
@@ -2456,7 +2606,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Paa_Joe"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/kane-kwei-carpentry-workshop/"
     },
     {
       "id": "crf-paa-joe",
@@ -2492,7 +2643,13 @@
         "crf-eric-kpakpo",
         "crf-kudjoe-affutu",
         "dir-kassel-paa-joe-coffins",
-        "dir-british-museum-ga-coffins"
+        "dir-british-museum-ga-coffins",
+        "lif-agyeman-badu-ii",
+        "plc-cape-coast",
+        "plc-fort-orange",
+        "kng-akuapem",
+        "kng-teshie",
+        "kng-nungua"
       ],
       "sources": [
         {
@@ -2505,7 +2662,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Fantasy_coffin"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/paa-joe/"
     },
     {
       "id": "crf-eric-adjetey-anang",
@@ -2525,7 +2683,9 @@
       "relatedIds": [
         "crf-kane-kwei-carpentry-workshop",
         "crf-figurative-coffins",
-        "crf-teshie"
+        "crf-teshie",
+        "plc-kane-kwei-workshop",
+        "kng-teshie"
       ],
       "sources": [
         {
@@ -2538,7 +2698,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Kane_Kwei_Carpentry_Workshop"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/eric-adjetey-anang/"
     },
     {
       "id": "crf-ataa-oko",
@@ -2561,7 +2722,8 @@
       "relatedIds": [
         "crf-figurative-coffins",
         "crf-kudjoe-affutu",
-        "wri-tschumi-concealed-art"
+        "wri-tschumi-concealed-art",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2574,7 +2736,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Fantasy_coffin"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/ataa-oko/"
     },
     {
       "id": "crf-kudjoe-affutu",
@@ -2594,7 +2757,9 @@
       "relatedIds": [
         "crf-figurative-coffins",
         "crf-paa-joe",
-        "crf-ataa-oko"
+        "crf-ataa-oko",
+        "kng-awutu",
+        "kng-nungua"
       ],
       "sources": [
         {
@@ -2607,7 +2772,8 @@
           "institution": "OpenStreetMap",
           "url": "https://www.openstreetmap.org/node/1818963918"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/kudjoe-affutu/"
     },
     {
       "id": "crf-daniel-mensah-hello",
@@ -2630,7 +2796,10 @@
       "relatedIds": [
         "crf-figurative-coffins",
         "crf-paa-joe",
-        "crf-teshie"
+        "crf-teshie",
+        "lif-agyeman-badu-ii",
+        "kng-teshie",
+        "kng-nungua"
       ],
       "sources": [
         {
@@ -2638,7 +2807,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Fantasy_coffin"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/daniel-mensah-hello/"
     },
     {
       "id": "crf-eric-kpakpo",
@@ -2657,7 +2827,8 @@
       "summary": "Eric Kpakpo was born at Nungua in 1979 and learned carpentry in Paa Joe's workshop there from 1994 to 2000, staying on as a master carpenter until he opened his own coffin workshop in La in 2006. He is known abroad for his miniature coffins, and in 2019 his work was shown in Nana Oforiatta Ayim's mobile museum in Ghana.",
       "relatedIds": [
         "crf-figurative-coffins",
-        "crf-paa-joe"
+        "crf-paa-joe",
+        "kng-nungua"
       ],
       "sources": [
         {
@@ -2665,7 +2836,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Fantasy_coffin"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/eric-kpakpo/"
     },
     {
       "id": "crf-cedi-beads",
@@ -2707,7 +2879,8 @@
         "crf-odumase-krobo",
         "plc-odumase-krobo-beads",
         "rec-2025-traditional-bead-making-ghana",
-        "rec-2025-piercing-powder-glass-beads"
+        "rec-2025-piercing-powder-glass-beads",
+        "pln-krobo-odumase"
       ],
       "sources": [
         {
@@ -2720,7 +2893,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Odumase_Krobo"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/cedi-beads/"
     },
     {
       "id": "crf-asumado-bead-studio",
@@ -2746,7 +2920,8 @@
         }
       ],
       "relatedIds": [
-        "crf-krobo-powder-glass-beads"
+        "crf-krobo-powder-glass-beads",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -2754,7 +2929,8 @@
           "institution": "Carol Ventura",
           "url": "https://carolventura.com/glassbeadmaking.htm"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/asumado-bead-studio/"
     },
     {
       "id": "crf-swopa",
@@ -2794,7 +2970,9 @@
         "crf-sirigu-pottery",
         "crf-bolga-basket-weaving",
         "plc-sirigu",
-        "dir-swopa-sirigu"
+        "dir-swopa-sirigu",
+        "lif-kofi-annan",
+        "pln-sirigu"
       ],
       "sources": [
         {
@@ -2817,7 +2995,8 @@
           "institution": "Carol Ventura",
           "url": "https://carolventura.com/Sirigu.htm"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/swopa/"
     },
     {
       "id": "crf-kwame-akoto",
@@ -2838,7 +3017,8 @@
       "summary": "Kwame Akoto was born in Kumasi in 1950 and studied with two art masters, Addai and Kobia Amafi. In 1972 he opened Anthony Art Works, named after Anthony of Padua, and after his conversion he took the name Almighty God and renamed it Almighty God Art Works. His workshop has painted film posters and signs for barbers and hair salons, and the Fowler Museum at UCLA held a retrospective of his work in 2022.",
       "relatedIds": [
         "crf-sign-painting",
-        "crf-hand-painted-film-posters"
+        "crf-hand-painted-film-posters",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -2846,7 +3026,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Kwame_Akoto"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/kwame-akoto/"
     },
     {
       "id": "crf-bobbo-ahiagble",
@@ -2888,7 +3069,8 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/master-weaver"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/bobbo-ahiagble/"
     },
     {
       "id": "crf-boakye-adinkra-family",
@@ -2933,7 +3115,9 @@
         "crf-calabash-stamp-carving",
         "crf-kuntunkuni-dyeing",
         "crf-ntonso",
-        "plc-ntonso"
+        "plc-ntonso",
+        "fest-akwasidae",
+        "pln-ntonso"
       ],
       "sources": [
         {
@@ -2941,7 +3125,8 @@
           "institution": "Carol Ventura",
           "url": "https://carolventura.com/Adinkra.htm"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/crafts/boakye-adinkra-family/"
     }
   ]
 }

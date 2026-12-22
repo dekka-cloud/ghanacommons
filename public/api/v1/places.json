@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "places",
   "count": 272,
-  "generatedAt": "2026-12-22T16:14:28.929Z",
+  "generatedAt": "2026-12-22T16:23:07.532Z",
   "data": [
     {
       "id": "plc-larabanga",
@@ -39,7 +39,8 @@
           "institution": "UNESCO World Heritage Tentative List",
           "url": "https://whc.unesco.org/en/tentativelists/1395/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/larabanga/"
     },
     {
       "id": "plc-asante-buildings",
@@ -61,7 +62,8 @@
       "relatedIds": [
         "ppl-akan",
         "plc-manhyia",
-        "art-ga-samai"
+        "art-ga-samai",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -69,7 +71,8 @@
           "institution": "UNESCO World Heritage Centre",
           "url": "https://whc.unesco.org/en/list/35/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/asante-buildings/"
     },
     {
       "id": "plc-elmina",
@@ -90,7 +93,8 @@
       "architecturalNotes": "Lime-washed stone bastions, inner courtyard, and subterranean dungeons overlooking the Edina fishing harbor.",
       "relatedIds": [
         "fest-bakatue",
-        "plc-cape-coast"
+        "plc-cape-coast",
+        "plc-benya-lagoon"
       ],
       "sources": [
         {
@@ -103,7 +107,8 @@
           "institution": "Ghana Museums and Monuments Board",
           "url": "https://gmmb.gov.gh/forts-and-castles"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/elmina/"
     },
     {
       "id": "plc-cape-coast",
@@ -133,7 +138,8 @@
           "institution": "UNESCO World Heritage Centre",
           "url": "https://whc.unesco.org/en/list/34/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/cape-coast/"
     },
     {
       "id": "plc-tongo-hills",
@@ -154,7 +160,8 @@
       "architecturalNotes": "Terraced stone footpaths lead between balancing granite boulders and earthen courtyards.",
       "relatedIds": [
         "ppl-frafra",
-        "plc-sirigu"
+        "plc-sirigu",
+        "lng-talni"
       ],
       "sources": [
         {
@@ -162,7 +169,8 @@
           "institution": "UNESCO World Heritage Tentative List",
           "url": "https://whc.unesco.org/en/tentativelists/1392/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/tongo-hills/"
     },
     {
       "id": "plc-sirigu",
@@ -183,7 +191,8 @@
       "relatedIds": [
         "art-sirigu-mural",
         "ppl-frafra",
-        "plc-tongo-hills"
+        "plc-tongo-hills",
+        "crf-swopa"
       ],
       "sources": [
         {
@@ -191,7 +200,8 @@
           "institution": "National Commission on Culture",
           "url": "https://ghanaculture.gov.gh/upper-east-region/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/sirigu/"
     },
     {
       "id": "plc-wa-naa-palace",
@@ -219,7 +229,8 @@
           "institution": "Ghana Museums and Monuments Board",
           "url": "https://gmmb.gov.gh/other-monuments/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/wa-naa-palace/"
     },
     {
       "id": "plc-nzulezo",
@@ -240,7 +251,8 @@
       "architecturalNotes": "Elevated raffia and timber houses linked by raised plank walkways adapted to seasonal water levels.",
       "relatedIds": [
         "ppl-nzema-ahanta",
-        "fest-kundum"
+        "fest-kundum",
+        "lng-nzema"
       ],
       "sources": [
         {
@@ -248,7 +260,8 @@
           "institution": "UNESCO World Heritage Tentative List",
           "url": "https://whc.unesco.org/en/tentativelists/1394/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/nzulezo/"
     },
     {
       "id": "plc-manhyia",
@@ -270,7 +283,9 @@
         "fest-akwasidae",
         "rhy-fontomfrom",
         "rhy-kete",
-        "plc-bonwire"
+        "plc-bonwire",
+        "lif-prempeh-i",
+        "pln-manhyia"
       ],
       "sources": [
         {
@@ -278,7 +293,8 @@
           "institution": "Institute of African Studies, University of Ghana",
           "url": "https://ias.ug.edu.gh/content/manhyia-archives"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/manhyia/"
     },
     {
       "id": "plc-bonwire",
@@ -298,7 +314,9 @@
       "architecturalNotes": "Open-sided weaving sheds aligned so warp threads stretch across the yard to weighted dragstones.",
       "relatedIds": [
         "art-kente-adwenasa",
-        "plc-manhyia"
+        "plc-manhyia",
+        "kng-asante",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -306,7 +324,8 @@
           "institution": "The Kente Registry",
           "url": "https://www.kenteregistry.org/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/bonwire/"
     },
     {
       "id": "plc-pikworo",
@@ -326,7 +345,8 @@
       "architecturalNotes": "Open-air granite outcrop preserved as a memorial site.",
       "relatedIds": [
         "plc-salaga",
-        "fest-feok"
+        "fest-feok",
+        "pln-salaga"
       ],
       "sources": [
         {
@@ -334,7 +354,8 @@
           "institution": "Ghana Museums and Monuments Board",
           "url": "https://gmmb.gov.gh/other-monuments/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/pikworo/"
     },
     {
       "id": "plc-salaga",
@@ -354,7 +375,9 @@
       "architecturalNotes": "Preserves hand-dug slave-bath wells, an old baobab market square, and oral-history sites.",
       "relatedIds": [
         "plc-pikworo",
-        "ppl-gonja-guan"
+        "ppl-gonja-guan",
+        "kng-gonja",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -362,7 +385,8 @@
           "institution": "Ghana Museums and Monuments Board",
           "url": "https://gmmb.gov.gh/other-monuments/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/salaga/"
     },
     {
       "id": "plc-nalerigu-wall",
@@ -385,7 +409,9 @@
         "plc-gwollu-wall",
         "plc-gambaga",
         "plc-birimi",
-        "plc-gingana-rock-art"
+        "plc-gingana-rock-art",
+        "kng-mamprugu",
+        "pln-nalerigu"
       ],
       "sources": [
         {
@@ -393,7 +419,8 @@
           "institution": "Ghana Museums and Monuments Board",
           "url": "https://gmmb.gov.gh/nalerigu-defence-wall/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/nalerigu-wall/"
     },
     {
       "id": "plc-navrongo-cathedral",
@@ -422,7 +449,8 @@
           "institution": "UNESCO World Heritage Tentative List",
           "url": "https://whc.unesco.org/en/tentativelists/1393/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/navrongo-cathedral/"
     },
     {
       "id": "plc-gwollu-wall",
@@ -450,7 +478,8 @@
           "institution": "Ghana Museums and Monuments Board",
           "url": "https://gmmb.gov.gh/other-monuments/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/gwollu-wall/"
     },
     {
       "id": "plc-tano-boase",
@@ -471,7 +500,8 @@
       "architecturalNotes": "Natural rock caves, sacred stone formations, and conserved forest canopy stewarded by traditional elders.",
       "relatedIds": [
         "ppl-bono-sefwi",
-        "fest-apoo"
+        "fest-apoo",
+        "kng-techiman"
       ],
       "sources": [
         {
@@ -479,7 +509,8 @@
           "institution": "National Commission on Culture",
           "url": "https://ghanaculture.gov.gh/bono-east-region/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/tano-boase/"
     },
     {
       "id": "plc-fort-prinzenstein",
@@ -508,7 +539,8 @@
           "institution": "UNESCO World Heritage Centre",
           "url": "https://whc.unesco.org/en/list/34/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fort-prinzenstein/"
     },
     {
       "id": "plc-osu-castle",
@@ -529,7 +561,8 @@
       "architecturalNotes": "Whitewashed Atlantic bastions, courtyards, and colonial and post-independence state halls.",
       "relatedIds": [
         "ppl-ga-adangbe",
-        "fest-homowo"
+        "fest-homowo",
+        "kng-akwamu"
       ],
       "sources": [
         {
@@ -537,7 +570,8 @@
           "institution": "Ghana Museums and Monuments Board",
           "url": "https://gmmb.gov.gh/forts-and-castles"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/osu-castle/"
     },
     {
       "id": "plc-nandom-basilica",
@@ -557,7 +591,8 @@
       "architecturalNotes": "Heavy dressed granite masonry, arched nave windows, and twin bell towers standing at the center of Nandom.",
       "relatedIds": [
         "ppl-dagaaba-sissala",
-        "fest-kakube"
+        "fest-kakube",
+        "kng-nandom"
       ],
       "sources": [
         {
@@ -565,7 +600,8 @@
           "institution": "Nandom Municipal Assembly",
           "url": "https://www.nandomdistrict.gov.gh/tourism"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/nandom-basilica/"
     },
     {
       "id": "plc-fort-good-hope",
@@ -586,7 +622,12 @@
       "architecturalNotes": "First built as a small triangular fort with three bastions and a curtain wall, with an apartment block behind the south curtain. The 1715 extension added large prisons for men and for women. The fort is in use as a rest house.",
       "relatedIds": [
         "plc-fort-patience",
-        "plc-fort-amsterdam"
+        "plc-fort-amsterdam",
+        "kng-awutu",
+        "kng-agona",
+        "lng-akyem",
+        "kng-asante",
+        "kng-akwamu"
       ],
       "sources": [
         {
@@ -606,7 +647,8 @@
           "url": "https://en.wikipedia.org/wiki/Fort_Goede_Hoop,_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fort-good-hope/"
     },
     {
       "id": "plc-fort-patience",
@@ -628,7 +670,8 @@
       "architecturalNotes": "A two-storey stone lodge on the tip of a promontory above Apam bay, strengthened between 1701 and 1721 with demi-bastions on the north-west and south-east. It has been a police station and a post office and is now a rest house.",
       "relatedIds": [
         "plc-fort-good-hope",
-        "plc-fort-amsterdam"
+        "plc-fort-amsterdam",
+        "kng-agona"
       ],
       "sources": [
         {
@@ -648,7 +691,8 @@
           "url": "https://en.wikipedia.org/wiki/Fort_Patience",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fort-patience/"
     },
     {
       "id": "plc-fort-amsterdam",
@@ -670,7 +714,10 @@
       "architecturalNotes": "Four bastions joined by thick curtain walls enclose a three-storey apartment block. The hollow south-east bastion is believed to have held the first slave prison on the Gold Coast. The fort lay in ruins from 1811 until the Ghana Museums and Monuments Board restored it in 1951, and it is open to visitors.",
       "relatedIds": [
         "plc-fort-william-anomabu",
-        "plc-cape-coast"
+        "plc-cape-coast",
+        "pln-kormantse",
+        "lng-ghanaian-english",
+        "kng-anomabo"
       ],
       "sources": [
         {
@@ -690,7 +737,8 @@
           "url": "https://en.wikipedia.org/wiki/Fort_Amsterdam,_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fort-amsterdam/"
     },
     {
       "id": "plc-fort-william-anomabu",
@@ -713,7 +761,11 @@
       "relatedIds": [
         "plc-fort-amsterdam",
         "plc-cape-coast",
-        "art-asafo-flag"
+        "art-asafo-flag",
+        "lng-french",
+        "kng-anomabo",
+        "lng-ghanaian-english",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -733,7 +785,8 @@
           "url": "https://en.wikipedia.org/wiki/Fort_William,_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fort-william-anomabu/"
     },
     {
       "id": "plc-fort-victoria",
@@ -755,7 +808,8 @@
       "architecturalNotes": "A small hilltop fort overlooking the town and the Atlantic, within sight of Fort William on Dawson's Hill. It is kept as a national monument and is in good condition.",
       "relatedIds": [
         "plc-cape-coast",
-        "plc-fort-william-lighthouse"
+        "plc-fort-william-lighthouse",
+        "kng-oguaa"
       ],
       "sources": [
         {
@@ -775,7 +829,8 @@
           "url": "https://en.wikipedia.org/wiki/Fort_Victoria,_Cape_Coast",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fort-victoria/"
     },
     {
       "id": "plc-fort-william-lighthouse",
@@ -817,7 +872,8 @@
           "url": "https://en.wikipedia.org/wiki/Fort_William_Lighthouse",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fort-william-lighthouse/"
     },
     {
       "id": "plc-fort-st-jago",
@@ -859,7 +915,8 @@
           "url": "https://en.wikipedia.org/wiki/Fort_Coenraadsburg",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fort-st-jago/"
     },
     {
       "id": "plc-fort-san-sebastian",
@@ -880,7 +937,9 @@
       "architecturalNotes": "Described as a small copy of Elmina Castle, with the Dutch enlargement of the 1640s laid over the Portuguese plan. It was rehabilitated in 1957 and holds a post office, a magistrate's court and offices of the Electoral Commission.",
       "relatedIds": [
         "plc-elmina",
-        "plc-fort-orange"
+        "plc-fort-orange",
+        "lif-anton-wilhelm-amo",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -900,7 +959,8 @@
           "url": "https://en.wikipedia.org/wiki/Fort_São_Sebastião_de_Xama",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fort-san-sebastian/"
     },
     {
       "id": "plc-fort-orange",
@@ -922,7 +982,10 @@
       "architecturalNotes": "A small fort a few metres from Sekondi harbour, with the lighthouse added under British rule still on it. The Ghana Ports and Harbours Authority uses it as a naval base.",
       "relatedIds": [
         "plc-fort-san-sebastian",
-        "plc-fort-batenstein"
+        "plc-fort-batenstein",
+        "kng-sekondi",
+        "kng-ahanta",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -942,7 +1005,8 @@
           "url": "https://en.wikipedia.org/wiki/Fort_Orange,_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fort-orange/"
     },
     {
       "id": "plc-fort-batenstein",
@@ -964,7 +1028,8 @@
       "architecturalNotes": "The steep hill was its main defence. The building was so weak that it shook when its own guns fired a salute, and William Bosman called it a tiny, ill designed fort. It is kept as a ruin, and Butre's town tourism committee guides visitors up to it.",
       "relatedIds": [
         "plc-fort-metal-cross",
-        "plc-fort-orange"
+        "plc-fort-orange",
+        "kng-ahanta"
       ],
       "sources": [
         {
@@ -984,7 +1049,8 @@
           "url": "https://en.wikipedia.org/wiki/Fort_Batenstein",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fort-batenstein/"
     },
     {
       "id": "plc-fort-metal-cross",
@@ -1006,7 +1072,10 @@
       "architecturalNotes": "The fort stands on a promontory beside the cove at Infuma and by 1750 could mount up to 25 cannon. It has housed the police and the postal service and is now leased to a private organisation.",
       "relatedIds": [
         "plc-fort-batenstein",
-        "plc-fort-gross-friedrichsburg"
+        "plc-fort-gross-friedrichsburg",
+        "pln-princes-town",
+        "lng-ghanaian-english",
+        "pln-dixcove"
       ],
       "sources": [
         {
@@ -1026,7 +1095,8 @@
           "url": "https://en.wikipedia.org/wiki/Fort_Metal_Cross",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fort-metal-cross/"
     },
     {
       "id": "plc-fort-dorothea",
@@ -1048,7 +1118,8 @@
       "architecturalNotes": "A small triangular building on a promontory at the end of a peninsula between a river mouth and the sea, which gave it natural protection. It is preserved as a ruin.",
       "relatedIds": [
         "plc-fort-gross-friedrichsburg",
-        "plc-fort-metal-cross"
+        "plc-fort-metal-cross",
+        "pln-akwidaa"
       ],
       "sources": [
         {
@@ -1068,7 +1139,8 @@
           "url": "https://en.wikipedia.org/wiki/Akwidaa",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fort-dorothea/"
     },
     {
       "id": "plc-fort-gross-friedrichsburg",
@@ -1090,7 +1162,9 @@
       "architecturalNotes": "The fort had 32 cannon when it was completed. Conny carried off enough of its stone to build himself a house and a dividing wall, and the Dutch renamed what was left Fort Hollandia and used it as a service station.",
       "relatedIds": [
         "plc-fort-dorothea",
-        "plc-fort-st-anthony"
+        "plc-fort-st-anthony",
+        "lif-john-konny",
+        "kng-ahanta"
       ],
       "sources": [
         {
@@ -1110,7 +1184,8 @@
           "url": "https://en.wikipedia.org/wiki/Fort_Gross_Fredericksburg",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fort-gross-friedrichsburg/"
     },
     {
       "id": "plc-fort-st-anthony",
@@ -1133,7 +1208,11 @@
       "relatedIds": [
         "plc-fort-gross-friedrichsburg",
         "plc-fort-elize-carthago",
-        "fest-kundum"
+        "fest-kundum",
+        "nat-ankobra-river",
+        "kng-denkyira",
+        "kng-edina",
+        "kng-adanse"
       ],
       "sources": [
         {
@@ -1153,7 +1232,8 @@
           "url": "https://en.wikipedia.org/wiki/Fort_Saint_Anthony",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fort-st-anthony/"
     },
     {
       "id": "plc-fort-elize-carthago",
@@ -1174,7 +1254,8 @@
       "architecturalNotes": "Only ruins remain on the hilltop above the river mouth. Archaeologists excavated the site in 1999 and again in 2011.",
       "relatedIds": [
         "plc-fort-st-anthony",
-        "plc-fort-gross-friedrichsburg"
+        "plc-fort-gross-friedrichsburg",
+        "lif-john-konny"
       ],
       "sources": [
         {
@@ -1188,7 +1269,8 @@
           "institution": "Ghana Museums and Monuments Board",
           "url": "https://gmmb.gov.gh/archaeological-sites-and-other-sites-of-historical-cultural-relevance-to-ghana/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fort-elize-carthago/"
     },
     {
       "id": "plc-fort-apollonia",
@@ -1211,7 +1293,12 @@
       "relatedIds": [
         "plc-nzulezo",
         "plc-fort-st-anthony",
-        "fest-kundum"
+        "fest-kundum",
+        "kng-nzema",
+        "lng-ghanaian-english",
+        "lng-nzema",
+        "pln-beyin",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -1231,7 +1318,8 @@
           "url": "https://en.wikipedia.org/wiki/Fort_Apollonia",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fort-apollonia/"
     },
     {
       "id": "plc-fort-komenda",
@@ -1253,7 +1341,9 @@
       "architecturalNotes": "A four-bastioned fort built around an earlier four-bastioned trading post, an unusual plan on this coast. It is preserved as a ruin.",
       "relatedIds": [
         "plc-fort-vredenburgh",
-        "plc-elmina"
+        "plc-elmina",
+        "lng-ghanaian-english",
+        "pln-komenda"
       ],
       "sources": [
         {
@@ -1273,7 +1363,8 @@
           "url": "https://en.wikipedia.org/wiki/Fort_Komenda",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fort-komenda/"
     },
     {
       "id": "plc-fort-vredenburgh",
@@ -1295,7 +1386,10 @@
       "architecturalNotes": "The fort is preserved as a ruin at Dutch Komenda.",
       "relatedIds": [
         "plc-fort-komenda",
-        "plc-elmina"
+        "plc-elmina",
+        "pln-komenda",
+        "lng-ghanaian-english",
+        "lng-french"
       ],
       "sources": [
         {
@@ -1315,7 +1409,8 @@
           "url": "https://whc.unesco.org/en/list/34/",
           "license": "CC BY-SA IGO 3.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fort-vredenburgh/"
     },
     {
       "id": "plc-fort-nassau",
@@ -1337,7 +1432,9 @@
       "architecturalNotes": "The Dutch had no experience of building in the tropics and the fort was known for its unhealthy conditions. It is a ruin, with traces of its walls still visible at Moree.",
       "relatedIds": [
         "plc-elmina",
-        "plc-cape-coast"
+        "plc-cape-coast",
+        "kng-asebu",
+        "kng-edina"
       ],
       "sources": [
         {
@@ -1357,7 +1454,8 @@
           "url": "https://whc.unesco.org/en/list/34/",
           "license": "CC BY-SA IGO 3.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fort-nassau/"
     },
     {
       "id": "plc-fort-tantumquery",
@@ -1378,7 +1476,8 @@
       "architecturalNotes": "Only a few fragments of the ruin remain.",
       "relatedIds": [
         "plc-fort-patience",
-        "plc-fort-amsterdam"
+        "plc-fort-amsterdam",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -1392,7 +1491,8 @@
           "url": "https://en.wikipedia.org/wiki/Fort_Tantumquery",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fort-tantumquery/"
     },
     {
       "id": "plc-ussher-fort",
@@ -1415,7 +1515,8 @@
       "relatedIds": [
         "plc-james-fort",
         "plc-osu-castle",
-        "fest-homowo"
+        "fest-homowo",
+        "lif-kwame-nkrumah"
       ],
       "sources": [
         {
@@ -1435,7 +1536,8 @@
           "url": "https://en.wikipedia.org/wiki/Ussher_Fort",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/ussher-fort/"
     },
     {
       "id": "plc-james-fort",
@@ -1458,7 +1560,10 @@
       "relatedIds": [
         "plc-ussher-fort",
         "plc-jamestown-lighthouse",
-        "plc-osu-castle"
+        "plc-osu-castle",
+        "lif-kwame-nkrumah",
+        "pln-jamestown",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1478,7 +1583,8 @@
           "url": "https://whc.unesco.org/en/list/34/",
           "license": "CC BY-SA IGO 3.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/james-fort/"
     },
     {
       "id": "plc-fort-augustaborg",
@@ -1500,7 +1606,8 @@
       "architecturalNotes": "Almost nothing of the fort can be traced. A single cannon marks the site.",
       "relatedIds": [
         "plc-osu-castle",
-        "plc-fort-fredensborg"
+        "plc-fort-fredensborg",
+        "kng-teshie"
       ],
       "sources": [
         {
@@ -1520,7 +1627,8 @@
           "url": "https://en.wikipedia.org/wiki/Fort_Augustaborg",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fort-augustaborg/"
     },
     {
       "id": "plc-fort-vernon",
@@ -1541,7 +1649,9 @@
       "architecturalNotes": "The fort was built of the cheapest materials to hand, rough stones and swish, which is why so little of it stands. Some restoration was carried out in the 1970s and the ruin was used for a time as a rest house.",
       "relatedIds": [
         "plc-fort-fredensborg",
-        "plc-fort-augustaborg"
+        "plc-fort-augustaborg",
+        "kng-prampram",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -1561,7 +1671,8 @@
           "url": "https://en.wikipedia.org/wiki/Fort_Vernon",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fort-vernon/"
     },
     {
       "id": "plc-fort-fredensborg",
@@ -1583,7 +1694,8 @@
       "relatedIds": [
         "plc-fort-vernon",
         "plc-fort-kongenstein",
-        "plc-osu-castle"
+        "plc-osu-castle",
+        "kng-ningo"
       ],
       "sources": [
         {
@@ -1603,7 +1715,8 @@
           "url": "https://en.wikipedia.org/wiki/Fort_Fredensborg",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fort-fredensborg/"
     },
     {
       "id": "plc-fort-kongenstein",
@@ -1625,7 +1738,8 @@
       "relatedIds": [
         "plc-fort-fredensborg",
         "plc-fort-prinzenstein",
-        "fest-asafotufiam"
+        "fest-asafotufiam",
+        "nat-volta-river"
       ],
       "sources": [
         {
@@ -1639,7 +1753,8 @@
           "url": "https://en.wikipedia.org/wiki/Fort_Kongenstein",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fort-kongenstein/"
     },
     {
       "id": "plc-kumasi-fort",
@@ -1660,7 +1775,8 @@
       "architecturalNotes": "The fort is built of granite and brown soil that porters carried up from Cape Coast. Its galleries hold weapons, colours, medals, armoured cars and anti-aircraft guns that trace the Gold Coast Regiment and the Ghana Armed Forces. A British military cemetery with graves from the 1900 war lies about 200 metres to the north-west.",
       "relatedIds": [
         "plc-manhyia",
-        "plc-yaa-asantewaa-museum"
+        "plc-yaa-asantewaa-museum",
+        "dir-gmmb"
       ],
       "sources": [
         {
@@ -1674,7 +1790,8 @@
           "url": "https://en.wikipedia.org/wiki/Armed_Forces_Museum_(Ghana)",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/kumasi-fort/"
     },
     {
       "id": "plc-besease-shrine",
@@ -1697,7 +1814,10 @@
       "relatedIds": [
         "plc-asante-buildings",
         "plc-yaa-asantewaa-museum",
-        "plc-edwenase-shrine"
+        "plc-edwenase-shrine",
+        "pln-kumasi",
+        "pln-accra",
+        "kng-ejisu"
       ],
       "sources": [
         {
@@ -1723,7 +1843,8 @@
           "url": "https://whc.unesco.org/en/list/35/",
           "license": "CC BY-SA IGO 3.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/besease-shrine/"
     },
     {
       "id": "plc-abirim-shrine",
@@ -1745,7 +1866,8 @@
       "architecturalNotes": "The courtyard is enclosed by the shrine room, the kitchen, the drummers' room and a fourth room that now holds the deities. The shrine room is partly screened and heavily decorated. Two sky altars stand in the courtyard where the sacred tree used to grow. The reliefs were restored in 2000 and 2001, and the custodians repaint the base of the walls with red clay.",
       "relatedIds": [
         "plc-asante-buildings",
-        "plc-saaman-shrine"
+        "plc-saaman-shrine",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -1766,7 +1888,8 @@
           "url": "https://whc.unesco.org/en/list/35/",
           "license": "CC BY-SA IGO 3.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/abirim-shrine/"
     },
     {
       "id": "plc-adarko-jachie-shrine",
@@ -1788,7 +1911,10 @@
       "architecturalNotes": "The site has two parts. In front is a traditional Asante house with a large courtyard, twice the size of the shrine, and the shrine is entered from that courtyard. Inside, the singers' room faces the entrance, with the kitchen on the right, the shrine room on the left and the drummers' room beside the door. The shrine's roof was replaced in 1997 and it is in very good condition, while the front house has lost sections of its walls.",
       "relatedIds": [
         "plc-asante-buildings",
-        "plc-kentinkrono-shrine"
+        "plc-kentinkrono-shrine",
+        "pln-jachie",
+        "pln-kumasi",
+        "kng-ejisu"
       ],
       "sources": [
         {
@@ -1809,7 +1935,8 @@
           "url": "https://whc.unesco.org/en/list/35/",
           "license": "CC BY-SA IGO 3.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/adarko-jachie-shrine/"
     },
     {
       "id": "plc-asawase-shrine",
@@ -1832,7 +1959,9 @@
       "relatedIds": [
         "plc-asante-buildings",
         "plc-edwenase-shrine",
-        "fest-akwasidae"
+        "fest-akwasidae",
+        "pln-asawase",
+        "kng-ejisu"
       ],
       "sources": [
         {
@@ -1853,7 +1982,8 @@
           "url": "https://whc.unesco.org/en/list/35/",
           "license": "CC BY-SA IGO 3.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/asawase-shrine/"
     },
     {
       "id": "plc-asenemaso-shrine",
@@ -1874,7 +2004,10 @@
       "summary": "The smallest of the ten listed shrines stands beside the Kumasi to Sunyani road at Asenemaso, about 15 kilometres from Kejetia. It is a single shrine room without the three other buildings that normally enclose a courtyard, so all of it can be seen from the road. Residents say it was due to be demolished when the road was widened and that the community objected. Local chiefs use it on ceremonial occasions.",
       "architecturalNotes": "A fully enclosed room with a door in the centre and a small window on each side. The front wall is covered with relief decoration and the other walls are plain white. Between 1993 and 1995 the Ghana Museums and Monuments Board added a concrete plinth and two drains, lowered the pitch of the roof and replaced the ceiling joists and the decorated woodwork under the porch.",
       "relatedIds": [
-        "plc-asante-buildings"
+        "plc-asante-buildings",
+        "pln-kumasi",
+        "kng-sunyani",
+        "pln-kejetia"
       ],
       "sources": [
         {
@@ -1895,7 +2028,8 @@
           "url": "https://whc.unesco.org/en/list/35/",
           "license": "CC BY-SA IGO 3.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/asenemaso-shrine/"
     },
     {
       "id": "plc-bodwease-shrine",
@@ -1918,7 +2052,8 @@
       "relatedIds": [
         "plc-asante-buildings",
         "plc-bonwire",
-        "plc-saaman-shrine"
+        "plc-saaman-shrine",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -1939,7 +2074,8 @@
           "url": "https://whc.unesco.org/en/list/35/",
           "license": "CC BY-SA IGO 3.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/bodwease-shrine/"
     },
     {
       "id": "plc-edwenase-shrine",
@@ -1962,7 +2098,9 @@
       "relatedIds": [
         "plc-asante-buildings",
         "plc-besease-shrine",
-        "plc-asawase-shrine"
+        "plc-asawase-shrine",
+        "kng-ejisu",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -1983,7 +2121,8 @@
           "url": "https://whc.unesco.org/en/list/35/",
           "license": "CC BY-SA IGO 3.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/edwenase-shrine/"
     },
     {
       "id": "plc-kentinkrono-shrine",
@@ -2005,7 +2144,9 @@
       "architecturalNotes": "Two of the three original buildings survive, with a modern two-room house added beside them. The structure is sound and the reliefs are in very good condition. Residents use the courtyard for growing crops and the drummers' and singers' rooms for storage.",
       "relatedIds": [
         "plc-asante-buildings",
-        "plc-adarko-jachie-shrine"
+        "plc-adarko-jachie-shrine",
+        "pln-kumasi",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2026,7 +2167,8 @@
           "url": "https://whc.unesco.org/en/list/35/",
           "license": "CC BY-SA IGO 3.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/kentinkrono-shrine/"
     },
     {
       "id": "plc-patakro-shrine",
@@ -2047,7 +2189,10 @@
       "summary": "Patakro lies beside the Kumasi to Obuasi road in the Adansi area, about 45 kilometres south of Kumasi and far from the other nine shrines. It is the fullest complex of the group, with a priest's residence, sick wards and a medicinal garden for traditional healing, and a mausoleum of former priests. No ɔkɔmfo has lived here since 1978. A rainstorm in May 2022 damaged roofs, walls and reliefs, and UNESCO approved 29,580 US dollars of emergency assistance that September.",
       "architecturalNotes": "Cast concrete figures dated 1958 mark the entrance, and a kola tree is the sacred tree of the courtyard. The kitchen of the deity is washed with white clay. Short eaves let rain splash the walls, so the reliefs and the cement plaster outside are badly worn. During the emergency repairs 29 people were trained in mud wall, relief and roof work.",
       "relatedIds": [
-        "plc-asante-buildings"
+        "plc-asante-buildings",
+        "pln-kumasi",
+        "pln-obuasi",
+        "kng-adanse"
       ],
       "sources": [
         {
@@ -2080,7 +2225,8 @@
           "url": "https://whc.unesco.org/en/list/35/",
           "license": "CC BY-SA IGO 3.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/patakro-shrine/"
     },
     {
       "id": "plc-saaman-shrine",
@@ -2103,7 +2249,8 @@
       "relatedIds": [
         "plc-asante-buildings",
         "plc-abirim-shrine",
-        "plc-bonwire"
+        "plc-bonwire",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -2124,7 +2271,8 @@
           "url": "https://whc.unesco.org/en/list/35/",
           "license": "CC BY-SA IGO 3.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/saaman-shrine/"
     },
     {
       "id": "plc-nakore-mosque",
@@ -2146,7 +2294,8 @@
       "relatedIds": [
         "plc-larabanga",
         "plc-dondoli-mosque",
-        "plc-wa-naa-palace"
+        "plc-wa-naa-palace",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -2167,7 +2316,8 @@
           "license": "CC BY-SA IGO 3.0",
           "year": "2000"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/nakore-mosque/"
     },
     {
       "id": "plc-dondoli-mosque",
@@ -2203,7 +2353,8 @@
           "institution": "Ghana Museums and Monuments Board",
           "url": "https://gmmb.gov.gh/ancient-mosques-of-the-northern-region/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/dondoli-mosque/"
     },
     {
       "id": "plc-wechiau-mosque",
@@ -2223,7 +2374,9 @@
       "architecturalNotes": "Small, widely spaced columns inside hold up the flat mud roof. The buttresses it used to have are gone and a single tower survives.",
       "relatedIds": [
         "plc-larabanga",
-        "plc-nakore-mosque"
+        "plc-nakore-mosque",
+        "pln-larabanga",
+        "kng-wechiau"
       ],
       "sources": [
         {
@@ -2237,7 +2390,8 @@
           "institution": "Ghana Museums and Monuments Board",
           "url": "https://gmmb.gov.gh/ancient-mosques-of-the-northern-region/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/wechiau-mosque/"
     },
     {
       "id": "plc-wuriyanga-mosque",
@@ -2256,7 +2410,10 @@
       "architecturalNotes": "A rectangular adobe building with no buttresses. Very thick load-bearing walls and many columns inside carry a flat mud roof ringed by a parapet. Its one tower stands over the mihrab and holds a small room for meditation that is reached from the roof.",
       "relatedIds": [
         "plc-larabanga",
-        "plc-nakore-mosque"
+        "plc-nakore-mosque",
+        "dir-gmmb",
+        "kng-bawku",
+        "lng-moore"
       ],
       "sources": [
         {
@@ -2277,7 +2434,8 @@
           "license": "CC BY-SA IGO 3.0",
           "year": "2000"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/wuriyanga-mosque/"
     },
     {
       "id": "plc-bole-mosque",
@@ -2318,7 +2476,8 @@
           "institution": "Laboratory of Archaeology of Africa and Anthropology, University of Geneva",
           "url": "https://arcan.unige.ch/en/research/completed-projects/gonja-project-archeologie-et-islamisation-au-nord-du-ghana"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/bole-mosque/"
     },
     {
       "id": "plc-maluwe-mosque",
@@ -2340,7 +2499,8 @@
       "relatedIds": [
         "plc-bole-mosque",
         "plc-banda-nkwanta-mosque",
-        "plc-larabanga"
+        "plc-larabanga",
+        "nat-bui-national-park"
       ],
       "sources": [
         {
@@ -2354,7 +2514,8 @@
           "institution": "Ghana Museums and Monuments Board",
           "url": "https://gmmb.gov.gh/ancient-mosques-of-the-northern-region/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/maluwe-mosque/"
     },
     {
       "id": "plc-banda-nkwanta-mosque",
@@ -2390,7 +2551,8 @@
           "institution": "Ghana Museums and Monuments Board",
           "url": "https://gmmb.gov.gh/ancient-mosques-of-the-northern-region/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/banda-nkwanta-mosque/"
     },
     {
       "id": "plc-dakrupe-mosque",
@@ -2411,7 +2573,8 @@
       "architecturalNotes": "Nothing of the earthen building stands. A modern mosque occupies the site.",
       "relatedIds": [
         "plc-larabanga",
-        "plc-bole-mosque"
+        "plc-bole-mosque",
+        "pln-larabanga"
       ],
       "sources": [
         {
@@ -2425,7 +2588,8 @@
           "institution": "Ghana Museums and Monuments Board",
           "url": "https://gmmb.gov.gh/ancient-mosques-of-the-northern-region/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/dakrupe-mosque/"
     },
     {
       "id": "plc-larabanga-mystic-stone",
@@ -2446,7 +2610,8 @@
       "architecturalNotes": "The boulder sits beside the road in a small walled plot below the hill at the town's western exit. The town keeps it as a visitor site.",
       "relatedIds": [
         "plc-larabanga",
-        "plc-mole-slave-route"
+        "plc-mole-slave-route",
+        "pln-larabanga"
       ],
       "sources": [
         {
@@ -2461,7 +2626,8 @@
           "url": "https://3news.com/news/odd-but-true/larabanga-mystic-stone-road-rerouted",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/larabanga-mystic-stone/"
     },
     {
       "id": "plc-mole-slave-route",
@@ -2484,7 +2650,8 @@
       "relatedIds": [
         "plc-larabanga",
         "plc-salaga",
-        "plc-larabanga-mystic-stone"
+        "plc-larabanga-mystic-stone",
+        "pln-salaga"
       ],
       "sources": [
         {
@@ -2494,7 +2661,8 @@
           "license": "CC BY-SA IGO 3.0",
           "year": "2000"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/mole-slave-route/"
     },
     {
       "id": "plc-old-buipe",
@@ -2516,7 +2684,11 @@
       "relatedIds": [
         "plc-salaga",
         "plc-bole-mosque",
-        "plc-jakpa-palace"
+        "plc-jakpa-palace",
+        "sch-university-of-ghana",
+        "lif-ndewura-jakpa",
+        "pln-buipe",
+        "kng-gonja"
       ],
       "sources": [
         {
@@ -2531,7 +2703,8 @@
           "url": "https://en.wikipedia.org/wiki/Old_Buipe",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/old-buipe/"
     },
     {
       "id": "plc-jakpa-palace",
@@ -2553,7 +2726,10 @@
       "relatedIds": [
         "plc-old-buipe",
         "plc-larabanga",
-        "fest-damba"
+        "fest-damba",
+        "lif-ndewura-jakpa",
+        "pln-damongo",
+        "kng-gonja"
       ],
       "sources": [
         {
@@ -2562,7 +2738,8 @@
           "url": "https://en.wikipedia.org/wiki/Jakpa_Palace",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/jakpa-palace/"
     },
     {
       "id": "plc-daboya",
@@ -2584,7 +2761,9 @@
       "relatedIds": [
         "art-fugu-smock",
         "plc-old-buipe",
-        "plc-salaga"
+        "plc-salaga",
+        "nat-white-volta",
+        "kng-gonja"
       ],
       "sources": [
         {
@@ -2598,7 +2777,8 @@
           "url": "https://humanitiesacrossborders.org/stories-toolkit/indigo-textile-dyeing-daboya-ghana",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/daboya/"
     },
     {
       "id": "plc-paga-crocodile-pond",
@@ -2629,7 +2809,8 @@
           "url": "https://en.wikipedia.org/wiki/Paga_Crocodile_Pond",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/paga-crocodile-pond/"
     },
     {
       "id": "plc-naa-gbewaa-shrine",
@@ -2654,7 +2835,11 @@
         "plc-nalerigu-wall",
         "plc-gbewaa-palace",
         "plc-nayiri-palace",
-        "fest-damba"
+        "fest-damba",
+        "lif-naa-gbewaa",
+        "lng-mampruli",
+        "lng-dagbani",
+        "kng-nanun"
       ],
       "sources": [
         {
@@ -2669,7 +2854,8 @@
           "url": "https://www.gbcghanaonline.com/features/the-naa-gbewaa-shrine/2021/",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/naa-gbewaa-shrine/"
     },
     {
       "id": "plc-kulungugu",
@@ -2686,7 +2872,9 @@
       "summary": "Kulungugu is the last Ghanaian town before the Burkina Faso border in the Pusiga District. On 1 August 1962 President Kwame Nkrumah, driving back from a meeting with President Maurice Yameogo in Tenkodogo, stopped here to greet schoolchildren who had lined the road. A bomb hidden in a bouquet went off as a schoolgirl came forward to present it, killing her and wounding others, and Nkrumah survived. The town's name comes from the Bissa words for a crooked shea tree.",
       "architecturalNotes": "A monument with a statue marks the place where the bomb went off.",
       "relatedIds": [
-        "plc-naa-gbewaa-shrine"
+        "plc-naa-gbewaa-shrine",
+        "lif-kwame-nkrumah",
+        "lng-bissa"
       ],
       "sources": [
         {
@@ -2701,7 +2889,8 @@
           "url": "https://en.wikipedia.org/wiki/Kulungugu_bomb_attack",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/kulungugu/"
     },
     {
       "id": "plc-zayaa",
@@ -2719,7 +2908,10 @@
       "architecturalNotes": "The building is symmetrical and stands directly over the well, planned so that water can be drawn from every floor. The site is treated as holy ground and visitors take off their shoes before going in. Many carry away water from the well.",
       "relatedIds": [
         "plc-nalerigu-wall",
-        "plc-nayiri-palace"
+        "plc-nayiri-palace",
+        "pln-walewale",
+        "lng-moore",
+        "kng-bawku"
       ],
       "sources": [
         {
@@ -2734,7 +2926,8 @@
           "url": "https://northeastghana.com/zayaa-mosque-shrine/",
           "year": "2019"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/zayaa/"
     },
     {
       "id": "plc-nayiri-palace",
@@ -2760,7 +2953,10 @@
         "fest-bugum",
         "plc-gambaga",
         "plc-birimi",
-        "plc-gingana-rock-art"
+        "plc-gingana-rock-art",
+        "pln-nalerigu",
+        "kng-mamprugu",
+        "lng-mampruli"
       ],
       "sources": [
         {
@@ -2769,7 +2965,8 @@
           "url": "https://northeastghana.com/nayiri-palace/",
           "year": "2019"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/nayiri-palace/"
     },
     {
       "id": "plc-gbewaa-palace",
@@ -2793,7 +2990,10 @@
         "plc-nayiri-palace",
         "fest-damba",
         "fest-bugum",
-        "rhy-takai"
+        "rhy-takai",
+        "lif-naa-gbewaa",
+        "kng-dagbon",
+        "pln-yendi"
       ],
       "sources": [
         {
@@ -2808,7 +3008,8 @@
           "url": "https://en.wikipedia.org/wiki/Gbewaa_Palace",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/gbewaa-palace/"
     },
     {
       "id": "plc-shiare",
@@ -2827,7 +3028,8 @@
       "summary": "Shiare is a mountain village of the Akyode, a Guan-speaking people, about half an hour's drive from Nkwanta. It is the seat of the Shiare Wura, also called the Osulewura, who is paramount chief of the Akyode. Villagers say the settlement is nine centuries old, and it is known as the Hanging Village.",
       "architecturalNotes": "Houses of rock and clay stand on terraces on the mountainside, reached by steep and narrow footpaths. A waterfall is the village's source of water.",
       "relatedIds": [
-        "plc-kete-krachi"
+        "plc-kete-krachi",
+        "kng-akyode"
       ],
       "sources": [
         {
@@ -2842,7 +3044,8 @@
           "url": "https://www.newsghana.com.gh/rare-discovery-mountain-shiare/",
           "year": "2013"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/shiare/"
     },
     {
       "id": "plc-kete-krachi",
@@ -2863,7 +3066,12 @@
       "architecturalNotes": "What is left of old Kete Krachi can be seen at the lakeside. The rebuilt town above the water keeps some buildings from the German period.",
       "relatedIds": [
         "plc-salaga",
-        "plc-shiare"
+        "plc-shiare",
+        "kng-krachi",
+        "pln-kete-krachi",
+        "nat-lake-volta",
+        "pln-salaga",
+        "lng-hausa"
       ],
       "sources": [
         {
@@ -2884,7 +3092,8 @@
           "url": "https://en.wikipedia.org/wiki/Kete_Krachi",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/kete-krachi/"
     },
     {
       "id": "plc-jamestown-lighthouse",
@@ -2905,7 +3114,9 @@
       "architecturalNotes": "A cylindrical stone tower about 28 metres tall, joined to a keeper's house and painted in red and white horizontal bands, with a gallery and lantern at the top. The light stands about 35 metres above the sea and can be seen ten nautical miles out.",
       "relatedIds": [
         "plc-james-fort",
-        "plc-ussher-fort"
+        "plc-ussher-fort",
+        "pln-jamestown",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2914,7 +3125,8 @@
           "url": "https://en.wikipedia.org/wiki/Jamestown_Lighthouse",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/jamestown-lighthouse/"
     },
     {
       "id": "plc-frederiksgave",
@@ -2935,7 +3147,9 @@
       "architecturalNotes": "Until 2005 the ruin lay almost hidden under soil and plants. Archive research and study of the remains allowed the plantation buildings to be rebuilt as they stood in the middle of the 19th century. In December 2026 a Danish delegation walked the site with Ga East Municipal Assembly to look at its remaining structures and plan further restoration.",
       "relatedIds": [
         "plc-osu-castle",
-        "plc-abokobi"
+        "plc-abokobi",
+        "sch-university-of-ghana",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2949,7 +3163,8 @@
           "url": "https://www.dailypost.com.gh/denmark-considers-restoring-ghanas-frederiksgave-plantation-as-tourism-attraction/",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/frederiksgave/"
     },
     {
       "id": "plc-abokobi",
@@ -2970,7 +3185,8 @@
       "architecturalNotes": "The settlement was planned as households grouped into neighbourhoods. Sewordor's study of the years 1854 to 1929 rests on the surviving buildings as well as on archives and oral testimony.",
       "relatedIds": [
         "plc-frederiksgave",
-        "plc-akropong-seminary"
+        "plc-akropong-seminary",
+        "pln-abokobi"
       ],
       "sources": [
         {
@@ -2979,7 +3195,8 @@
           "url": "https://online.ucpress.edu/jsah/article-abstract/81/2/197/185512/The-Urban-Culture-of-the-Model-Christian",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/abokobi/"
     },
     {
       "id": "plc-shai-hills",
@@ -2998,7 +3215,9 @@
       "summary": "The hills inside the Shai Hills Resource Reserve were the home of the Dangme-speaking Shai from the late Stone Age until British colonial forces removed them in 1892. Hills and caves such as Hieowayo, Manya, Adwuku and Sayu were dwellings and also sacred places, where the Shai kept their gods, prepared for war and held rites such as Dipo. The people of Doryumu and Dodowa trace their descent from those who lived on Hieowayo. The reserve dates from 1962 and covers about 51 square kilometres.",
       "architecturalNotes": "Hieowayo is the highest hill at 290 metres and is climbed by a 600-metre trail. Grinding hollows, stone terraces and baobab trees along the trail mark where houses and farms stood. Small cave openings were used for storage and hiding.",
       "relatedIds": [
-        "plc-krobo-mountain"
+        "plc-krobo-mountain",
+        "nat-shai-hills-resource-reserve",
+        "pln-dodowa"
       ],
       "sources": [
         {
@@ -3019,7 +3238,8 @@
           "url": "https://en.wikipedia.org/wiki/Shai_Hills_Resource_Reserve",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/shai-hills/"
     },
     {
       "id": "plc-krobo-mountain",
@@ -3042,7 +3262,9 @@
         "plc-shai-hills",
         "art-krobo-beads",
         "fest-ngmayem",
-        "plc-odumase-krobo-beads"
+        "plc-odumase-krobo-beads",
+        "lng-klogbi",
+        "lng-dangme"
       ],
       "sources": [
         {
@@ -3062,7 +3284,8 @@
           "url": "https://thegadangme.com/eviction-krobo-mountain/",
           "year": "2016"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/krobo-mountain/"
     },
     {
       "id": "plc-odumase-krobo-beads",
@@ -3084,7 +3307,8 @@
       "relatedIds": [
         "art-krobo-beads",
         "plc-krobo-mountain",
-        "fest-ngmayem"
+        "fest-ngmayem",
+        "pln-krobo-odumase"
       ],
       "sources": [
         {
@@ -3099,7 +3323,8 @@
           "url": "https://blastours.com/tours/beads-crafts-tour/",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/odumase-krobo-beads/"
     },
     {
       "id": "plc-abetifi-bosumpra",
@@ -3119,7 +3344,10 @@
       "summary": "Bosumpra is a rock shelter on the Kwahu plateau north-east of Abetifi, about 613 metres above sea level. Thurstan Shaw dug it in 1943, the first excavation of its kind in Ghana, and later work between 2008 and 2011 showed that people first used it in the 11th millennium BC. No other site in Ghana has so long a sequence. The shelter was the abode of the god of the Pra River, from which it takes its name, and it is now used as a Christian church. Since 2023 it has stood inside the Abetifi Stone Age Park.",
       "architecturalNotes": "The shelter covers roughly 240 square metres, with a floor that is lowest in the middle and rises to north and south. Excavation produced tiny stone tools, partly polished axes and some of the earliest pottery known in West Africa south of the Sahara. The park around it occupies 52 acres of land that was once a rubbish dump.",
       "relatedIds": [
-        "plc-kintampo"
+        "plc-kintampo",
+        "nat-pra-river",
+        "kng-kwahu",
+        "pln-abetifi"
       ],
       "sources": [
         {
@@ -3139,7 +3367,8 @@
           "institution": "Ghana Museums and Monuments Board",
           "url": "https://gmmb.gov.gh/archaeological-sites-and-other-sites-of-historical-cultural-relevance-to-ghana/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/abetifi-bosumpra/"
     },
     {
       "id": "plc-akropong-seminary",
@@ -3160,7 +3389,8 @@
       "architecturalNotes": "Fritz Ramseyer, a Basel missionary and builder who reached the Gold Coast in 1864, completed the seminary buildings. The college still works from Akropong.",
       "relatedIds": [
         "plc-abokobi",
-        "fest-odwira"
+        "fest-odwira",
+        "lif-johann-gottlieb-christaller"
       ],
       "sources": [
         {
@@ -3175,7 +3405,8 @@
           "url": "https://en.wikipedia.org/wiki/Akropong",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/akropong-seminary/"
     },
     {
       "id": "plc-abonse",
@@ -3197,7 +3428,9 @@
       "relatedIds": [
         "plc-anokye-shrine-awukugua",
         "plc-assin-manso",
-        "plc-salaga"
+        "plc-salaga",
+        "sch-university-of-ghana",
+        "kng-akuapem"
       ],
       "sources": [
         {
@@ -3217,7 +3450,8 @@
           "url": "https://gna.org.gh/2021/10/okere-district-sets-to-become-a-tourism-hub/",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/abonse/"
     },
     {
       "id": "plc-anokye-shrine-awukugua",
@@ -3239,7 +3473,10 @@
       "relatedIds": [
         "plc-okomfo-anokye-sword",
         "plc-abonse",
-        "plc-manhyia"
+        "plc-manhyia",
+        "lif-okomfo-anokye",
+        "kng-akuapem",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -3253,7 +3490,8 @@
           "url": "https://gna.org.gh/2021/10/okere-district-sets-to-become-a-tourism-hub/",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/anokye-shrine-awukugua/"
     },
     {
       "id": "plc-tetteh-quarshie-farm",
@@ -3273,7 +3511,10 @@
       "summary": "Tetteh Quarshie, a blacksmith from Osu, planted this farm at Mampong in 1879 with cocoa seeds he had carried home from Bioko. Ghana's commercial cocoa growing is traced to it. The Cocoa Research Institute of Ghana looks after the farm, which is also called the Ecomuseum of Cocoa.",
       "architecturalNotes": "About one acre of the farm is left, and three of the trees Quarshie planted are still standing.",
       "relatedIds": [
-        "plc-akropong-seminary"
+        "plc-akropong-seminary",
+        "plc-crig-tafo",
+        "lif-tetteh-quarshie",
+        "kng-mampong"
       ],
       "sources": [
         {
@@ -3287,7 +3528,8 @@
           "institution": "Ghana Cocoa Board",
           "url": "https://cocobod.gh/pages/cocoa"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/tetteh-quarshie-farm/"
     },
     {
       "id": "plc-akwamufie-palace",
@@ -3306,7 +3548,10 @@
       "summary": "Bogyawe Palace at Akwamufie, on the bank of the Volta, is the seat of the Akwamuhene. In 1693 the Akwamu trader Asameni, who had taken work at Christiansborg Castle as a cook and interpreter, captured the castle by a ruse. The Akwamu later sold it back to the Danes and kept the keys. The 26 silver keys are still at the palace, in a small wooden box called apem adaka that once held gold dust.",
       "architecturalNotes": "The palace has a museum. With the castle keys it keeps the Akwamuhene's lion-skin war dress.",
       "relatedIds": [
-        "plc-osu-castle"
+        "plc-osu-castle",
+        "kng-osu",
+        "pln-akwamufie",
+        "kng-akwamu"
       ],
       "sources": [
         {
@@ -3321,7 +3566,8 @@
           "url": "https://en.wikipedia.org/wiki/Akwamufie_Palace",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/akwamufie-palace/"
     },
     {
       "id": "plc-akonnedi-shrine",
@@ -3341,7 +3587,13 @@
       "summary": "Larteh, an Akuapem hill town about fifty kilometres north-east of Accra, is the home of the goddess Nana Abena Akonnedi. She was a local Guan deity until Nana Akua Oparebea became one of her chief priestesses in 1957. Oparebea carried the cult abroad, and Akonnedi is now honoured in shrines across the Black Atlantic.",
       "architecturalNotes": "Akonnedi has more than one shrine in Larteh, and their rites have a place in the town's ritual calendar.",
       "relatedIds": [
-        "plc-anokye-shrine-awukugua"
+        "plc-anokye-shrine-awukugua",
+        "cus-larteh-akonnedi",
+        "lif-nana-oparebea",
+        "pln-larteh",
+        "kng-akuapem",
+        "pln-accra",
+        "fest-akonnedi"
       ],
       "sources": [
         {
@@ -3356,7 +3608,8 @@
           "url": "https://miasa.ug.edu.gh/event/public-lecture-pontzen-2/",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/akonnedi-shrine/"
     },
     {
       "id": "plc-assin-manso",
@@ -3379,7 +3632,11 @@
         "plc-elmina",
         "plc-assin-praso",
         "plc-salaga",
-        "plc-pikworo"
+        "plc-pikworo",
+        "pln-assin-manso",
+        "kng-oguaa",
+        "pln-kumasi",
+        "kng-edina"
       ],
       "sources": [
         {
@@ -3400,7 +3657,8 @@
           "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Remains-of-two-slave-ancestors-re-buried-3612",
           "year": "1998"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/assin-manso/"
     },
     {
       "id": "plc-assin-praso",
@@ -3420,7 +3678,10 @@
       "architecturalNotes": "The remains of the British fort where soldiers and their arms were kept, the old mango trees to which captives are said to have been tied, and a cemetery. Among the graves is that of Major Victor Ferguson of the 2nd Life Guards, who died in 1896 as camp commandant.",
       "relatedIds": [
         "plc-assin-manso",
-        "plc-kumasi-fort"
+        "plc-kumasi-fort",
+        "pln-assin-praso",
+        "pln-assin-manso",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -3429,7 +3690,8 @@
           "url": "https://visitghana.com/assin-praso-heritage-village/",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/assin-praso/"
     },
     {
       "id": "plc-elmina-posuban",
@@ -3452,7 +3714,12 @@
         "plc-elmina",
         "art-asafo-flag",
         "fest-bakatue",
-        "plc-mankessim-posuban"
+        "plc-mankessim-posuban",
+        "kng-mankessim",
+        "arc-posuban",
+        "lng-ghanaian-english",
+        "kng-edina",
+        "kng-anomabo"
       ],
       "sources": [
         {
@@ -3467,7 +3734,8 @@
           "url": "https://gs.uwpress.org/content/22/1/59",
           "year": "2019"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/elmina-posuban/"
     },
     {
       "id": "plc-mankessim-posuban",
@@ -3488,7 +3756,10 @@
       "architecturalNotes": "The Kyirem No. 2 shrine is a concrete building of several storeys covered in painted sculpture. It shows a winged god with seven heads beside a three-headed dragon, the three founders of the Fante as an elephant, a whale and an eagle, and clocks set at 11:55 above the motto COME AND TRY WHOEVER WILL.",
       "relatedIds": [
         "plc-elmina-posuban",
-        "art-asafo-flag"
+        "art-asafo-flag",
+        "kng-mankessim",
+        "kng-oguaa",
+        "lif-philip-quaque"
       ],
       "sources": [
         {
@@ -3502,7 +3773,8 @@
           "institution": "VisitGhana.app",
           "url": "https://visitghana.app/attractions/mankessim-posuban-shrines"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/mankessim-posuban/"
     },
     {
       "id": "plc-dutch-cemetery-elmina",
@@ -3523,7 +3795,9 @@
       "architecturalNotes": "A large tomb in the middle of the cemetery holds the most senior officials. The gate was restored in 2006 with money from the Dutch embassy, and its Dutch inscription was put back. In English it reads: Oh benevolent mother, receive your children once again.",
       "relatedIds": [
         "plc-elmina",
-        "plc-fort-st-jago"
+        "plc-fort-st-jago",
+        "kng-edina",
+        "lif-philip-quaque"
       ],
       "sources": [
         {
@@ -3532,7 +3806,8 @@
           "url": "https://en.wikipedia.org/wiki/Dutch_Cemetery,_Elmina",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/dutch-cemetery-elmina/"
     },
     {
       "id": "plc-yaa-asantewaa-museum",
@@ -3554,7 +3829,10 @@
       "relatedIds": [
         "plc-besease-shrine",
         "plc-kumasi-fort",
-        "plc-asante-buildings"
+        "plc-asante-buildings",
+        "lif-yaa-asantewaa",
+        "kng-ejisu",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -3569,7 +3847,8 @@
           "url": "https://3news.com/showbiz/art-design/yaa-asantewaa-museum-ejisu-queen-mother",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/yaa-asantewaa-museum/"
     },
     {
       "id": "plc-okomfo-anokye-sword",
@@ -3591,7 +3870,11 @@
       "relatedIds": [
         "plc-manhyia",
         "plc-anokye-shrine-awukugua",
-        "plc-kumasi-fort"
+        "plc-kumasi-fort",
+        "arc-komfo-anokye-hospital",
+        "lif-okomfo-anokye",
+        "pln-kumasi",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -3605,7 +3888,8 @@
           "institution": "Atlas Obscura",
           "url": "https://www.atlasobscura.com/places/sword-of-okomfo-anokye"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/okomfo-anokye-sword/"
     },
     {
       "id": "plc-ntonso",
@@ -3627,7 +3911,10 @@
       "relatedIds": [
         "plc-bonwire",
         "plc-adanwomase",
-        "plc-ahwiaa"
+        "plc-ahwiaa",
+        "pln-ntonso",
+        "pln-kumasi",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -3642,7 +3929,8 @@
           "url": "https://en.wikipedia.org/wiki/Ntonso",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/ntonso/"
     },
     {
       "id": "plc-adanwomase",
@@ -3665,7 +3953,9 @@
         "plc-bonwire",
         "art-kente-adwenasa",
         "plc-ntonso",
-        "plc-manhyia"
+        "plc-manhyia",
+        "pln-adanwomase",
+        "pln-bonwire"
       ],
       "sources": [
         {
@@ -3686,7 +3976,8 @@
           "url": "https://adanwomase.com/the-sasea-and-royal-kente-weavers-of-adanwomase/",
           "year": "2019"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/adanwomase/"
     },
     {
       "id": "plc-ahwiaa",
@@ -3708,7 +3999,12 @@
       "relatedIds": [
         "plc-ntonso",
         "plc-manhyia",
-        "plc-bonwire"
+        "plc-bonwire",
+        "sch-university-of-ghana",
+        "pln-ahwiaa",
+        "pln-kumasi",
+        "kng-mampong",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -3723,7 +4019,8 @@
           "url": "https://en.wikipedia.org/wiki/Ahwiaa",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/ahwiaa/"
     },
     {
       "id": "plc-atorkor",
@@ -3744,7 +4041,8 @@
       "architecturalNotes": "A high circular wall with one small wooden door encloses a life-size sculpture of a European trader raising a whip over two kneeling Africans chained at the neck. A frieze around the inside of the wall tells the story in scenes.",
       "relatedIds": [
         "plc-fort-prinzenstein",
-        "fest-hogbetsotso"
+        "fest-hogbetsotso",
+        "pln-atorkor"
       ],
       "sources": [
         {
@@ -3757,7 +4055,8 @@
           "institution": "Atorkor Development Foundation",
           "url": "https://www.adfatorkor.org/about-atorkor/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/atorkor/"
     },
     {
       "id": "plc-cape-st-paul-lighthouse",
@@ -3793,7 +4092,8 @@
           "url": "https://en.wikipedia.org/wiki/Cape_St._Paul_Lighthouse",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/cape-st-paul-lighthouse/"
     },
     {
       "id": "plc-kpetoe",
@@ -3811,7 +4111,8 @@
       "architecturalNotes": "In 2019 Agotime-Ziope District began building a kente village as one place to see and buy the cloth.",
       "relatedIds": [
         "art-ewe-adanudo",
-        "plc-agbozume"
+        "plc-agbozume",
+        "kng-agotime"
       ],
       "sources": [
         {
@@ -3826,7 +4127,8 @@
           "url": "https://en.wikipedia.org/wiki/Kpetoe",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/kpetoe/"
     },
     {
       "id": "plc-agbozume",
@@ -3846,7 +4148,9 @@
       "architecturalNotes": "Looms stand in the family houses, and the cloth is sold in the town market.",
       "relatedIds": [
         "art-ewe-adanudo",
-        "plc-kpetoe"
+        "plc-kpetoe",
+        "kng-some",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -3860,7 +4164,8 @@
           "institution": "Agbozume Kente Weavers",
           "url": "https://agbozumekenteweavers.org/about-us/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/agbozume/"
     },
     {
       "id": "plc-kpando-pottery",
@@ -3879,7 +4184,8 @@
       "summary": "The women of Fesi at Kpando build their pots entirely by hand. In 1998 thirty-five of them formed a group to pass the craft on to younger women. An Oxfam adviser who came in 2000 helped them pick the local clay that does not crack, and Oxfam paid for a shed so that they could work through the rains.",
       "architecturalNotes": "The potters mix clay with quarry dust and water, knead it, shape each piece without a wheel, burnish and decorate it, and dry it in the sun before firing. The finished ware has a glossy black surface.",
       "relatedIds": [
-        "plc-vume"
+        "plc-vume",
+        "kng-akpini"
       ],
       "sources": [
         {
@@ -3893,7 +4199,8 @@
           "url": "https://oseiduro.com/blogs/stories/kpando-potters-cooperative",
           "year": "2016"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/kpando-pottery/"
     },
     {
       "id": "plc-vume",
@@ -3913,7 +4220,12 @@
       "summary": "Vume is a town beside the Volta in South Tongu where most of the women make pots, a craft handed down from their parents. Local tradition holds that pottery came here more than 300 years ago with people who had moved from the Denkyira area. The town sits on large deposits of clay, and its big plant pots sell in Accra, Tema, Koforidua and Aburi.",
       "architecturalNotes": "Workshops line the roadside. Clay is pressed in a mill and kneaded, then rolled, cut and beaten into shape. Some potters now glaze their ware.",
       "relatedIds": [
-        "plc-kpando-pottery"
+        "plc-kpando-pottery",
+        "kng-denkyira",
+        "kng-new-juaben",
+        "kng-tongu",
+        "pln-accra",
+        "pln-aburi"
       ],
       "sources": [
         {
@@ -3927,7 +4239,8 @@
           "institution": "The Calabash Hub",
           "url": "https://www.thecalabashhub.com/vume-pottery/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/vume/"
     },
     {
       "id": "plc-amedzofe",
@@ -3946,7 +4259,9 @@
       "summary": "Amedzofe is an Avatime town more than 600 metres up at the foot of Mount Gemi. Two German missionaries passed through in 1886 and came back in 1889, when they and their first converts built a chapel. It is the oldest church in the Avatime area. After about fifty years the congregation built a new chapel, and the old one is now used for the children's service. German missionaries also set up the cross on the summit of Gemi in the 1930s.",
       "architecturalNotes": "The old church and its separate bell tower stand on one of the highest points in the town, at the top of a long flight of steps. The cross on Mount Gemi is four metres tall.",
       "relatedIds": [
-        "plc-likpe-caves"
+        "plc-likpe-caves",
+        "pln-amedzofe",
+        "kng-avatime"
       ],
       "sources": [
         {
@@ -3961,7 +4276,8 @@
           "url": "https://visitghana.com/amedzofe-village/",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/amedzofe/"
     },
     {
       "id": "plc-begho",
@@ -3984,7 +4300,8 @@
       "relatedIds": [
         "plc-bono-manso",
         "plc-old-buipe",
-        "plc-kintampo"
+        "plc-kintampo",
+        "lng-bono"
       ],
       "sources": [
         {
@@ -4004,7 +4321,8 @@
           "institution": "Ghana Museums and Monuments Board",
           "url": "https://gmmb.gov.gh/archaeological-sites-and-other-sites-of-historical-cultural-relevance-to-ghana/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/begho/"
     },
     {
       "id": "plc-busia-mausoleum",
@@ -4025,7 +4343,10 @@
       "summary": "Kofi Abrefa Busia, Prime Minister of Ghana's Second Republic, is buried at his family home in Wenchi. He was born on 11 July 1913 and died on 28 August 1978. In 2019 the Daily Graphic found the houses beside the tomb falling into ruin with leaking roofs, and in 2024 residents of Wenchi asked the government to restore the place.",
       "architecturalNotes": "The tomb and a bust of Busia stand in a large walled compound between two two-storey houses he once used, on a hill about 400 metres off the Wenchi to Akrobi road. The tombstone carries a verse from Philippians 2:16.",
       "relatedIds": [
-        "plc-kwaku-firi-shrine"
+        "plc-kwaku-firi-shrine",
+        "lif-ka-busia",
+        "prs-daily-graphic",
+        "kng-wenchi"
       ],
       "sources": [
         {
@@ -4040,7 +4361,8 @@
           "url": "https://gna.org.gh/2024/03/ghana-month-wenchi-residents-call-on-government-to-rehabilitate-profs-busia-mausoleum/",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/busia-mausoleum/"
     },
     {
       "id": "plc-kwaku-firi-shrine",
@@ -4063,7 +4385,9 @@
       "relatedIds": [
         "fest-apoo",
         "plc-busia-mausoleum",
-        "plc-tano-boase"
+        "plc-tano-boase",
+        "kng-wenchi",
+        "pln-drobo"
       ],
       "sources": [
         {
@@ -4072,7 +4396,8 @@
           "url": "https://www.graphic.com.gh/news/general-news/ghana-news-serene-nwoase-home-of-kwaku-firi-shrine-ostriches.html",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/kwaku-firi-shrine/"
     },
     {
       "id": "plc-bono-manso",
@@ -4096,7 +4421,12 @@
         "plc-tano-boase",
         "plc-begho",
         "fest-apoo",
-        "plc-forikrom-boten"
+        "plc-forikrom-boten",
+        "kng-techiman",
+        "pln-kintampo",
+        "lif-opoku-ware",
+        "kng-bono-manso",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -4110,7 +4440,8 @@
           "url": "https://en.wikipedia.org/wiki/Bono_Manso",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/bono-manso/"
     },
     {
       "id": "plc-kintampo",
@@ -4131,7 +4462,10 @@
         "plc-daboya",
         "plc-begho",
         "plc-birimi",
-        "plc-kintampo-waterfalls"
+        "plc-kintampo-waterfalls",
+        "dir-gmmb",
+        "his-kintampo-complex",
+        "pln-kintampo"
       ],
       "sources": [
         {
@@ -4151,7 +4485,8 @@
           "url": "https://brill.com/view/journals/jaa/3/1/article-p3_1.xml",
           "year": "2005"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/kintampo/"
     },
     {
       "id": "plc-boabeng-fiema",
@@ -4188,7 +4523,8 @@
           "url": "https://en.wikipedia.org/wiki/Boabeng-Fiema_Monkey_Sanctuary",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/boabeng-fiema/"
     },
     {
       "id": "plc-buoyem",
@@ -4219,7 +4555,8 @@
           "institution": "Nature Conservation Research Centre",
           "url": "https://www.ncrc-ghana.org/buoyemhome/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/buoyem/"
     },
     {
       "id": "plc-forikrom-boten",
@@ -4242,7 +4579,10 @@
       "relatedIds": [
         "plc-bono-manso",
         "plc-buoyem",
-        "plc-tano-boase"
+        "plc-tano-boase",
+        "kng-techiman",
+        "kng-nkoranza",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -4257,7 +4597,8 @@
           "url": "https://adamsonlinegh.blogspot.com/2022/02/forikrom-boten-caves-and-shrine-tourism.html",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/forikrom-boten/"
     },
     {
       "id": "plc-mim-bour",
@@ -4283,7 +4624,8 @@
           "url": "https://en.wikipedia.org/wiki/Mim_Bour",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/mim-bour/"
     },
     {
       "id": "plc-house-of-israel-synagogue",
@@ -4304,7 +4646,9 @@
       "architecturalNotes": "A plain rectangular building of concrete blocks finished in painted plaster, blue at the base and white above. It has no proper windows. Seven panels of pierced blocks let in slits of light, and there are royal blue wooden doors on the long sides. It stands down a dirt road at the foot of Sefwi Wiawso's hill.",
       "relatedIds": [
         "plc-nyamedua-nyamebekyere",
-        "fest-alluolue"
+        "fest-alluolue",
+        "kng-sefwi-wiawso",
+        "lng-sehwi"
       ],
       "sources": [
         {
@@ -4318,7 +4662,8 @@
           "url": "https://en.wikipedia.org/wiki/House_of_Israel_(Ghana)",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/house-of-israel-synagogue/"
     },
     {
       "id": "plc-nyamedua-nyamebekyere",
@@ -4339,7 +4684,10 @@
       "architecturalNotes": "The trunk has grown completely around the machete.",
       "relatedIds": [
         "plc-house-of-israel-synagogue",
-        "fest-alluolue"
+        "fest-alluolue",
+        "lif-okomfo-anokye",
+        "kng-sefwi-wiawso",
+        "pln-sefwi-wiawso"
       ],
       "sources": [
         {
@@ -4347,7 +4695,8 @@
           "institution": "Sefwi Wiawso Municipal Assembly",
           "url": "https://www.swma.gov.gh/copy-of-articles"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/nyamedua-nyamebekyere/"
     },
     {
       "id": "plc-likpe-caves",
@@ -4367,7 +4716,10 @@
       "architecturalNotes": "The climb from the village takes 45 minutes to an hour. The first cave is the Conference Chamber, where the chief and elders met, and next to it is a hideout for guards. Below are a sleeping chamber and the Palace Cave, which is underground and has stones set out as seats for the chief and elders.",
       "relatedIds": [
         "plc-akpafu-todzi",
-        "plc-amedzofe"
+        "plc-amedzofe",
+        "kng-likpe",
+        "pln-atebubu",
+        "kng-gbi"
       ],
       "sources": [
         {
@@ -4376,7 +4728,8 @@
           "url": "https://www.graphic.com.gh/features/features/likpe-ancestral-caves-hidden-gem-in-oti-region.html",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/likpe-caves/"
     },
     {
       "id": "plc-akpafu-todzi",
@@ -4414,7 +4767,8 @@
           "url": "https://doi.org/10.2307/2843399",
           "year": "1916"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/akpafu-todzi/"
     },
     {
       "id": "plc-sankana-caves",
@@ -4436,7 +4790,8 @@
       "relatedIds": [
         "plc-gwollu-wall",
         "plc-wa-naa-palace",
-        "plc-pikworo"
+        "plc-pikworo",
+        "fest-kalibi"
       ],
       "sources": [
         {
@@ -4457,7 +4812,8 @@
           "url": "https://rsisinternational.org/virtual-library/papers/community-based-ecotourism-potential-a-case-study-of-sankana-slave-caves-in-nadowli-kaleo-district-of-upper-west-region-ghana",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/sankana-caves/"
     },
     {
       "id": "plc-yendi-german-cemetery",
@@ -4478,7 +4834,9 @@
       "architecturalNotes": "The tombs are old and crumbling, and the Daily Graphic described the cemetery in 2022 as neglected.",
       "relatedIds": [
         "plc-gbewaa-palace",
-        "fest-damba"
+        "fest-damba",
+        "pln-yendi",
+        "kng-dagbon"
       ],
       "sources": [
         {
@@ -4487,7 +4845,8 @@
           "url": "https://www.graphic.com.gh/features/features/yendi-s-german-cemetery-resting-place-for-fallen-soldiers-in-dagbon-battle.html",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/yendi-german-cemetery/"
     },
     {
       "id": "plc-upper-east-museum",
@@ -4508,7 +4867,8 @@
       "relatedIds": [
         "plc-tongo-hills",
         "plc-paga-crocodile-pond",
-        "plc-sirigu"
+        "plc-sirigu",
+        "kng-bolgatanga"
       ],
       "sources": [
         {
@@ -4522,7 +4882,8 @@
           "url": "https://en.wikipedia.org/wiki/Upper_East_Regional_Museum",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/upper-east-museum/"
     },
     {
       "id": "plc-volta-regional-museum",
@@ -4557,7 +4918,8 @@
           "url": "https://en.wikipedia.org/wiki/Volta_Regional_Museum",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/volta-regional-museum/"
     },
     {
       "id": "plc-national-museum",
@@ -4579,7 +4941,9 @@
       "relatedIds": [
         "plc-ussher-fort",
         "plc-volta-regional-museum",
-        "plc-upper-east-museum"
+        "plc-upper-east-museum",
+        "dir-gmmb",
+        "sch-achimota-school"
       ],
       "sources": [
         {
@@ -4600,7 +4964,8 @@
           "url": "https://gmmb.gov.gh/museums/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/national-museum/"
     },
     {
       "id": "plc-museum-science-technology",
@@ -4619,7 +4984,11 @@
       "summary": "Two lecturers at the University of Ghana, Legon, proposed a museum of science to President Kwame Nkrumah, and the Museum of Science and Technology opened on Liberia Road in 1965. The Ghana Museums and Monuments Board dates its founding to 1963. Its exhibits include a human heart and a piece of stone from the moon, and it has a library and runs activities for children.",
       "architecturalNotes": "The museum stands on Liberia Road, a short walk from the National Museum, and is open on weekdays.",
       "relatedIds": [
-        "plc-national-museum"
+        "plc-national-museum",
+        "dir-gmmb",
+        "sch-university-of-ghana",
+        "lif-kwame-nkrumah",
+        "pln-legon"
       ],
       "sources": [
         {
@@ -4634,7 +5003,8 @@
           "url": "https://en.wikipedia.org/wiki/Museum_of_Science_and_Technology_(Accra)",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/museum-science-technology/"
     },
     {
       "id": "plc-nkrumah-memorial-park",
@@ -4655,7 +5025,9 @@
       "architecturalNotes": "The mausoleum is shaped like an upturned sword, which in Akan culture is a sign of peace. It is clad in Italian marble with a black star at the top, a skylight lights the grave, and the building is surrounded by water.",
       "relatedIds": [
         "plc-black-star-square",
-        "plc-national-museum"
+        "plc-national-museum",
+        "lif-kwame-nkrumah",
+        "arc-don-arthur"
       ],
       "sources": [
         {
@@ -4670,7 +5042,8 @@
           "url": "https://gmmb.gov.gh/museums/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/nkrumah-memorial-park/"
     },
     {
       "id": "plc-black-star-square",
@@ -4690,7 +5063,9 @@
       "architecturalNotes": "The arch and the gate are of concrete and stone. The Black Star Gate is about 12 metres high and appeared on the back of the 10,000 cedi note of 2002.",
       "relatedIds": [
         "plc-nkrumah-memorial-park",
-        "plc-osu-castle"
+        "plc-osu-castle",
+        "plc-accra-sports-stadium",
+        "lif-kwame-nkrumah"
       ],
       "sources": [
         {
@@ -4711,7 +5086,8 @@
           "url": "https://en.wikipedia.org/wiki/Black_Star_Gate",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/black-star-square/"
     },
     {
       "id": "plc-holy-trinity-cathedral-accra",
@@ -4732,7 +5108,9 @@
       "relatedIds": [
         "plc-wesley-cathedral-accra",
         "plc-james-fort",
-        "plc-ussher-fort"
+        "plc-ussher-fort",
+        "dir-gmmb",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -4747,7 +5125,8 @@
           "url": "https://en.wikipedia.org/wiki/Ghana's_material_cultural_heritage",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/holy-trinity-cathedral-accra/"
     },
     {
       "id": "plc-wesley-cathedral-accra",
@@ -4767,7 +5146,9 @@
       "architecturalNotes": "The church stands in Adedainkpo, the part of Jamestown that was once home to Accra's wealthiest African families.",
       "relatedIds": [
         "plc-holy-trinity-cathedral-accra",
-        "plc-jamestown-usshertown"
+        "plc-jamestown-usshertown",
+        "lif-gordon-guggisberg",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -4776,7 +5157,8 @@
           "url": "https://en.wikipedia.org/wiki/Wesley_Methodist_Cathedral_(Accra)",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/wesley-cathedral-accra/"
     },
     {
       "id": "plc-holy-spirit-cathedral-accra",
@@ -4796,7 +5178,8 @@
       "architecturalNotes": "Joseph Jud designed the cathedral.",
       "relatedIds": [
         "plc-holy-trinity-cathedral-accra",
-        "plc-national-museum"
+        "plc-national-museum",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -4805,7 +5188,8 @@
           "url": "https://en.wikipedia.org/wiki/Holy_Spirit_Cathedral_(Accra)",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/holy-spirit-cathedral-accra/"
     },
     {
       "id": "plc-osu-ebenezer-church",
@@ -4826,7 +5210,9 @@
       "relatedIds": [
         "plc-osu-castle",
         "plc-abokobi",
-        "plc-akropong-seminary"
+        "plc-akropong-seminary",
+        "kng-osu",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -4835,7 +5221,8 @@
           "url": "https://en.wikipedia.org/wiki/Ebenezer_Presbyterian_Church,_Osu",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/osu-ebenezer-church/"
     },
     {
       "id": "plc-padmore-library",
@@ -4855,7 +5242,9 @@
       "architecturalNotes": "The library stands on Ring Way in the Ridge area of Accra.",
       "relatedIds": [
         "plc-nkrumah-memorial-park",
-        "plc-black-star-square"
+        "plc-black-star-square",
+        "lif-kwame-nkrumah",
+        "dia-george-padmore"
       ],
       "sources": [
         {
@@ -4864,7 +5253,8 @@
           "url": "https://en.wikipedia.org/wiki/George_Padmore_Research_Library",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/padmore-library/"
     },
     {
       "id": "plc-makola-market",
@@ -4884,7 +5274,9 @@
       "architecturalNotes": "The market spreads beyond its buildings into the surrounding streets of central Accra.",
       "relatedIds": [
         "plc-jamestown-usshertown",
-        "plc-accra-central-station"
+        "plc-accra-central-station",
+        "pln-makola",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -4893,7 +5285,8 @@
           "url": "https://en.wikipedia.org/wiki/Makola_Market",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/makola-market/"
     },
     {
       "id": "plc-jamestown-usshertown",
@@ -4916,7 +5309,9 @@
         "plc-james-fort",
         "plc-ussher-fort",
         "plc-jamestown-lighthouse",
-        "plc-korle-lagoon"
+        "plc-korle-lagoon",
+        "kng-oguaa",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -4925,7 +5320,8 @@
           "url": "https://en.wikipedia.org/wiki/Jamestown,_Accra",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/jamestown-usshertown/"
     },
     {
       "id": "plc-accra-central-station",
@@ -4945,7 +5341,9 @@
       "architecturalNotes": "A single track leads north from the station, which was never rebuilt to take more traffic. The railway offices were built beside it.",
       "relatedIds": [
         "plc-makola-market",
-        "plc-jamestown-usshertown"
+        "plc-jamestown-usshertown",
+        "pln-accra",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -4954,7 +5352,8 @@
           "url": "https://en.wikipedia.org/wiki/Accra_Central_Station",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/accra-central-station/"
     },
     {
       "id": "plc-national-theatre",
@@ -4974,7 +5373,10 @@
       "architecturalNotes": "The Chinese architects Cheng Taining and Ye Xianghan designed the building, which covers 11,896 square metres near the junction of Independence Avenue and Liberia Road. From a distance it looks like a ship or a seagull with its wings spread.",
       "relatedIds": [
         "plc-national-museum",
-        "plc-black-star-square"
+        "plc-black-star-square",
+        "dir-ghana-dance-ensemble",
+        "lif-kwabena-nketia",
+        "pln-legon"
       ],
       "sources": [
         {
@@ -4983,7 +5385,8 @@
           "url": "https://en.wikipedia.org/wiki/National_Theatre_of_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/national-theatre/"
     },
     {
       "id": "plc-kane-kwei-workshop",
@@ -5002,7 +5405,12 @@
       "summary": "Seth Kane Kwei (1922 to 1992), a Ga carpenter in Teshie, made the figurative coffins that the Ga call abebuu adekai, boxes with proverbs, and that became widely used in Ga funerals from about 1960. The anthropologist Regula Tschumi has shown that they developed from the figurative palanquins once carried only by chiefs. His sons Sowah and Cedi ran the workshop after him, and his grandson Eric Adjetey Anang has led it since 2005. Paa Joe, who trained here, opened his own workshop, and about ten workshops in and around Accra now make such coffins.",
       "architecturalNotes": "The coffins are carved in wood in the workshop and painted by hand. The same techniques are now used there to make furniture.",
       "relatedIds": [
-        "plc-fort-augustaborg"
+        "plc-fort-augustaborg",
+        "lif-seth-kane-kwei",
+        "crf-eric-adjetey-anang",
+        "kng-teshie",
+        "crf-paa-joe",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -5011,7 +5419,8 @@
           "url": "https://en.wikipedia.org/wiki/Kane_Kwei_Carpentry_Workshop",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/kane-kwei-workshop/"
     },
     {
       "id": "plc-hindu-monastery-africa",
@@ -5029,7 +5438,9 @@
       ],
       "summary": "Swami Ghanananda Saraswati, a Ghanaian, founded the monastery and temple at Odorkor in 1975. It is regarded as the first Hindu monastery set up and led by Africans, and most of its worshippers are Ghanaians. Swami Satyananda Saraswati has led it since 2016. It keeps the festivals of Maha Shivaratri, Navaratri and Guru Purnima.",
       "architecturalNotes": "The monastery and its temple stand in the suburb of Odorkor in western Accra.",
-      "relatedIds": [],
+      "relatedIds": [
+        "lif-swami-ghanananda"
+      ],
       "sources": [
         {
           "title": "Hindu Monastery of Africa",
@@ -5037,7 +5448,8 @@
           "url": "https://en.wikipedia.org/wiki/Hindu_Monastery_of_Africa",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/hindu-monastery-africa/"
     },
     {
       "id": "plc-korle-lagoon",
@@ -5057,7 +5469,9 @@
       "architecturalNotes": "The lagoon is fed by the Odaw River, which drains about 60 per cent of Accra, and opens to the Gulf of Guinea. A restoration project to dredge it and improve its flow began in the 1990s.",
       "relatedIds": [
         "plc-jamestown-usshertown",
-        "plc-james-fort"
+        "plc-james-fort",
+        "pln-jamestown",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -5066,7 +5480,8 @@
           "url": "https://en.wikipedia.org/wiki/Korle_Lagoon",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/korle-lagoon/"
     },
     {
       "id": "plc-dodowa-forest",
@@ -5086,7 +5501,11 @@
       "summary": "The forest at Dodowa, about 30 kilometres north-east of Accra, was the field of the Katamanso war, which ended in 1826. A giant baobab at the edge of the town marks the place where the ceremony to end the fighting was held. The forest covers about five square kilometres and contains the Tsenku waterfall, also called Wuruduwurudu. GhanaWeb reported in 2018 that encroachment threatened it.",
       "architecturalNotes": "The battlefield has no buildings. Visitors are shown the baobab and walk through the forest to the waterfall.",
       "relatedIds": [
-        "plc-shai-hills"
+        "plc-shai-hills",
+        "pln-katamanso",
+        "nat-tsenku-falls",
+        "pln-dodowa",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -5095,7 +5514,8 @@
           "url": "https://en.wikipedia.org/wiki/Dodowa_Forest",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/dodowa-forest/"
     },
     {
       "id": "plc-abossey-okai-mosque",
@@ -5116,7 +5536,12 @@
       "architecturalNotes": "The mosque has one dome and two minarets.",
       "relatedIds": [
         "plc-makola-market",
-        "plc-ghana-national-mosque"
+        "plc-ghana-national-mosque",
+        "lif-osman-sharubutu",
+        "cus-ghana-jumuah",
+        "pln-sabon-zongo",
+        "pln-makola",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -5125,7 +5550,8 @@
           "url": "https://en.wikipedia.org/wiki/Abossey_Okai_Central_Mosque",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/abossey-okai-mosque/"
     },
     {
       "id": "plc-ghana-national-mosque",
@@ -5153,7 +5579,8 @@
           "url": "https://en.wikipedia.org/wiki/Ghana_National_Mosque",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/ghana-national-mosque/"
     },
     {
       "id": "plc-elmina-java-museum",
@@ -5174,7 +5601,8 @@
       "relatedIds": [
         "plc-elmina",
         "plc-fort-st-jago",
-        "plc-dutch-cemetery-elmina"
+        "plc-dutch-cemetery-elmina",
+        "kng-edina"
       ],
       "sources": [
         {
@@ -5183,7 +5611,8 @@
           "url": "https://en.wikipedia.org/wiki/Elmina_Java_Museum",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/elmina-java-museum/"
     },
     {
       "id": "plc-fosu-lagoon",
@@ -5203,7 +5632,8 @@
       "architecturalNotes": "The lagoon lies between the town and the sea, crossed by the coast road at its mouth.",
       "relatedIds": [
         "plc-cape-coast",
-        "fest-fetu"
+        "fest-fetu",
+        "kng-oguaa"
       ],
       "sources": [
         {
@@ -5212,7 +5642,8 @@
           "url": "https://en.wikipedia.org/wiki/Fosu_Lagoon",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fosu-lagoon/"
     },
     {
       "id": "plc-muni-lagoon",
@@ -5231,7 +5662,9 @@
       "summary": "Muni Lagoon lies just west of Winneba, about 55 kilometres from Accra. The Muni-Pomadze wetland around it was made a Ramsar site in 1992 and takes in the Yenku A and B forest reserves and the streams Pratu, Boaku and Muni that drain into the lagoon. The traditional hunting grounds of the Efutu people make up about 15 per cent of the site. When the rains fill the lagoon to overflowing, about once in ten years, the villagers dig a channel through the sand bar to let the water out to sea.",
       "architecturalNotes": "The lagoon covers about 300 hectares behind a sand beach planted with coconut palms. The Yenku Hills rise to 290 metres on its north side and the Egyasimanku Hills to 205 metres on the south-west.",
       "relatedIds": [
-        "fest-aboakyir"
+        "fest-aboakyir",
+        "kng-effutu",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -5240,7 +5673,8 @@
           "url": "https://en.wikipedia.org/wiki/Muni-Pomadze_Ramsar_Site",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/muni-lagoon/"
     },
     {
       "id": "plc-nananom-mpow",
@@ -5268,7 +5702,8 @@
           "url": "https://en.wikipedia.org/wiki/Nananom_Mpow",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/nananom-mpow/"
     },
     {
       "id": "plc-kotokuraba-market",
@@ -5288,7 +5723,10 @@
       "architecturalNotes": "The main shops of the town stand around the market.",
       "relatedIds": [
         "plc-cape-coast",
-        "plc-fort-victoria"
+        "plc-fort-victoria",
+        "flm-gbc",
+        "sch-mfantsipim-school",
+        "kng-oguaa"
       ],
       "sources": [
         {
@@ -5297,7 +5735,8 @@
           "url": "https://en.wikipedia.org/wiki/Kotokuraba_Market",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/kotokuraba-market/"
     },
     {
       "id": "plc-fort-sekondi",
@@ -5317,7 +5756,9 @@
       "summary": "Captain Henry Nurse, agent of the Royal African Company, built the English fort at Sekondi in 1682, a gunshot away from the Dutch Fort Orange. It was burned on 1 June 1698 during the Dutch-Komenda war, and the English gave up an attempt to rebuild it in 1700 because the townspeople were hostile. A second fort stood there by 1726, when the company surveyor William Smith drew it. The Dutch captured and destroyed it in 1782, and it was never rebuilt. The site passed to the Dutch by treaty in 1868 and back to Britain in 1872.",
       "architecturalNotes": "The first fort was a small square house in a yard with guns on its roof terrace, much like Fort Orange at the time. Nothing of the fort was rebuilt after 1782.",
       "relatedIds": [
-        "plc-fort-orange"
+        "plc-fort-orange",
+        "lng-ghanaian-english",
+        "kng-sekondi"
       ],
       "sources": [
         {
@@ -5326,7 +5767,8 @@
           "url": "https://en.wikipedia.org/wiki/Fort_Sekondi",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fort-sekondi/"
     },
     {
       "id": "plc-bisa-aberwa-museum",
@@ -5346,7 +5788,8 @@
       "summary": "The film-maker Kwaw Ansah built the museum from a collection he began in the 1980s. It holds about 2,200 pieces, among them sculptures in wood, clay and cement, paintings and photographs of African heroes, of the American civil rights movement and of Black figures of the Caribbean. The First Lady, Rebecca Akufo-Addo, opened it on 28 July 2019.",
       "architecturalNotes": "The museum is in Nkontompo, between Sekondi and Takoradi.",
       "relatedIds": [
-        "plc-fort-orange"
+        "plc-fort-orange",
+        "lif-kwaw-ansah"
       ],
       "sources": [
         {
@@ -5355,7 +5798,8 @@
           "url": "https://en.wikipedia.org/wiki/Bisa_Aberwa_Museum",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/bisa-aberwa-museum/"
     },
     {
       "id": "plc-takoradi-market-circle",
@@ -5375,7 +5819,8 @@
       "summary": "City engineers planned the market as the trading centre of the new town of Takoradi, which grew quickly once the harbour drew workers to it. The stalls and shops were built in a ring, which gave the market its name, and the main roads of the town meet there. A rebuilding of the market began in September 2020.",
       "architecturalNotes": "The market fills a large circle at the centre of the street plan, with roads leading out from it in every direction.",
       "relatedIds": [
-        "plc-takoradi-harbour"
+        "plc-takoradi-harbour",
+        "pln-takoradi"
       ],
       "sources": [
         {
@@ -5384,7 +5829,8 @@
           "url": "https://en.wikipedia.org/wiki/Takoradi_Market_Circle",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/takoradi-market-circle/"
     },
     {
       "id": "plc-takoradi-harbour",
@@ -5404,7 +5850,10 @@
       "architecturalNotes": "The Ghana Ports and Harbours Authority runs the harbour, which lies 230 kilometres from Accra.",
       "relatedIds": [
         "plc-takoradi-market-circle",
-        "plc-fort-orange"
+        "plc-fort-orange",
+        "lif-gordon-guggisberg",
+        "pln-takoradi",
+        "pln-tarkwa"
       ],
       "sources": [
         {
@@ -5413,7 +5862,8 @@
           "url": "https://en.wikipedia.org/wiki/Takoradi_Harbour",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/takoradi-harbour/"
     },
     {
       "id": "plc-takoradi-european-cemetery",
@@ -5432,7 +5882,8 @@
       "summary": "The cemetery lies on the Takoradi to Axim road about three kilometres from the town centre, north of the airport and next to the public cemetery. It holds two Commonwealth graves of the First World War and 64 of the Second, among them men of 26 Squadron of the South African Air Force. There are also five war graves of other nations and 25 graves that are not war graves.",
       "architecturalNotes": "The Commonwealth War Graves Commission maintains the war graves.",
       "relatedIds": [
-        "plc-takoradi-harbour"
+        "plc-takoradi-harbour",
+        "pln-takoradi"
       ],
       "sources": [
         {
@@ -5441,7 +5892,8 @@
           "url": "https://en.wikipedia.org/wiki/Takoradi_European_Public_Cemetery",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/takoradi-european-cemetery/"
     },
     {
       "id": "plc-cape-three-points-lighthouse",
@@ -5461,7 +5913,9 @@
       "architecturalNotes": "The ruin of the 1875 lighthouse stands close to the working tower of 1925 on the headland.",
       "relatedIds": [
         "plc-fort-dorothea",
-        "plc-fort-gross-friedrichsburg"
+        "plc-fort-gross-friedrichsburg",
+        "pln-princes-town",
+        "pln-akwidaa"
       ],
       "sources": [
         {
@@ -5470,7 +5924,8 @@
           "url": "https://en.wikipedia.org/wiki/Cape_Three_Points",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/cape-three-points-lighthouse/"
     },
     {
       "id": "plc-dubois-centre",
@@ -5490,7 +5945,9 @@
       "architecturalNotes": "The centre is Du Bois's bungalow in its garden in Cantonments, with the tomb, theatre and guest house in the grounds.",
       "relatedIds": [
         "plc-padmore-library",
-        "plc-nkrumah-memorial-park"
+        "plc-nkrumah-memorial-park",
+        "dia-encyclopedia-africana-accra",
+        "dia-web-du-bois"
       ],
       "sources": [
         {
@@ -5512,7 +5969,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/dubois-centre/"
     },
     {
       "id": "plc-brazil-house",
@@ -5534,7 +5992,8 @@
       "relatedIds": [
         "plc-jamestown-usshertown",
         "plc-james-fort",
-        "plc-jamestown-lighthouse"
+        "plc-jamestown-lighthouse",
+        "pln-jamestown"
       ],
       "sources": [
         {
@@ -5557,7 +6016,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2013"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/brazil-house/"
     },
     {
       "id": "plc-28-february-cenotaph",
@@ -5578,7 +6038,8 @@
       "relatedIds": [
         "plc-osu-castle",
         "plc-black-star-square",
-        "plc-nkrumah-memorial-park"
+        "plc-nkrumah-memorial-park",
+        "kng-osu"
       ],
       "sources": [
         {
@@ -5594,7 +6055,8 @@
           "url": "https://artsandculture.google.com/story/the-birthplace-of-ghana-39-s-independence-hacsa-foundation/cgWRCIxgvAyN5w?hl=en",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/28-february-cenotaph/"
     },
     {
       "id": "plc-legon-archaeology-museum",
@@ -5615,7 +6077,11 @@
         "plc-kintampo",
         "plc-krobo-mountain",
         "plc-begho",
-        "plc-koma-land-yikpabongo"
+        "plc-koma-land-yikpabongo",
+        "sch-achimota-school",
+        "his-kintampo-complex",
+        "plc-fort-amsterdam",
+        "plc-ussher-fort"
       ],
       "sources": [
         {
@@ -5636,7 +6102,8 @@
           "url": "https://gmmb.gov.gh/archaeological-sites-and-other-sites-of-historical-cultural-relevance-to-ghana/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/legon-archaeology-museum/"
     },
     {
       "id": "plc-ayawaso",
@@ -5657,7 +6124,11 @@
       "architecturalNotes": "The site is a hill and its surroundings on the Accra Plains, now on the edge of the built-up city. Nothing stands above ground.",
       "relatedIds": [
         "plc-jamestown-usshertown",
-        "plc-legon-archaeology-museum"
+        "plc-legon-archaeology-museum",
+        "sch-university-of-ghana",
+        "lif-okai-koi",
+        "pln-ayawaso",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -5673,7 +6144,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "1990"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/ayawaso/"
     },
     {
       "id": "plc-osu-salem",
@@ -5694,7 +6166,8 @@
       "relatedIds": [
         "plc-osu-ebenezer-church",
         "plc-osu-castle",
-        "plc-akropong-seminary"
+        "plc-akropong-seminary",
+        "kng-osu"
       ],
       "sources": [
         {
@@ -5709,7 +6182,8 @@
           "url": "https://en.wikipedia.org/wiki/Salem_School,_Osu",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/osu-salem/"
     },
     {
       "id": "plc-accra-general-post-office",
@@ -5730,7 +6204,10 @@
       "relatedIds": [
         "plc-holy-trinity-cathedral-accra",
         "plc-makola-market",
-        "plc-jamestown-usshertown"
+        "plc-jamestown-usshertown",
+        "prs-ghana-news-agency",
+        "kng-oguaa",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -5747,7 +6224,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/accra-general-post-office/"
     },
     {
       "id": "plc-achimota-school",
@@ -5765,7 +6243,11 @@
       "architecturalNotes": "The school stands in a campus of 1,300 acres about seven miles from the centre of Accra.",
       "relatedIds": [
         "plc-national-museum",
-        "plc-legon-archaeology-museum"
+        "plc-legon-archaeology-museum",
+        "lif-kwegyir-aggrey",
+        "lif-gordon-guggisberg",
+        "pln-achimota",
+        "pln-legon"
       ],
       "sources": [
         {
@@ -5786,7 +6268,8 @@
           "url": "https://ugarchmuseum.com/about/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/achimota-school/"
     },
     {
       "id": "plc-tema-meridian-church",
@@ -5818,7 +6301,8 @@
           "url": "https://gtdc.gov.gh/gtdc-visits-areas-of-the-prime-meridianlongitude-0o-n-in-tema/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/tema-meridian-church/"
     },
     {
       "id": "plc-castle-brew",
@@ -5838,7 +6322,10 @@
       "summary": "Castle Brew is the house that Richard Brew, an Irish slave trader, built beside the English fort at Anomabu. Brew was born about 1725 at Ennis in County Clare, came to the Gold Coast in 1745 for the Royal African Company and was twice governor of the fort at Anomabu before he left the company in 1764 to trade for himself. He married into the leading family of the town. The Fante called his house aban kakraba, the little fort, and the art historian Courtnay Micots identifies it as the Little Fort that the Ghana Museums and Monuments Board lists as a national monument and describes only as preserved as a ruin.",
       "architecturalNotes": "It is a two-storey stone house in the Palladian manner with a central entrance, arched windows and a symmetrical front, to which wings were added later. It stands about fifty yards from the north-western corner of Fort William.",
       "relatedIds": [
-        "plc-fort-william-anomabu"
+        "plc-fort-william-anomabu",
+        "dir-gmmb",
+        "lng-ghanaian-english",
+        "kng-anomabo"
       ],
       "sources": [
         {
@@ -5861,7 +6348,8 @@
           "url": "https://gmmb.gov.gh/the-little-fort-anomabu/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/castle-brew/"
     },
     {
       "id": "plc-anomabu-posuban",
@@ -5883,7 +6371,8 @@
         "plc-fort-william-anomabu",
         "plc-mankessim-posuban",
         "plc-elmina-posuban",
-        "plc-castle-brew"
+        "plc-castle-brew",
+        "kng-anomabo"
       ],
       "sources": [
         {
@@ -5892,7 +6381,8 @@
           "url": "https://vetter.sites.grinnell.edu/ghana/uncategorized/martial-sphere/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/anomabu-posuban/"
     },
     {
       "id": "plc-gothic-house-cape-coast",
@@ -5913,7 +6403,9 @@
       "relatedIds": [
         "plc-cape-coast",
         "plc-fosu-lagoon",
-        "fest-fetu"
+        "fest-fetu",
+        "lif-jacob-wilson-sey",
+        "kng-oguaa"
       ],
       "sources": [
         {
@@ -5922,7 +6414,8 @@
           "url": "https://www.culturalencyclopaedia.org/the-gothic-house-of-cape-coast",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/gothic-house-cape-coast/"
     },
     {
       "id": "plc-christ-church-cathedral-cape-coast",
@@ -5942,7 +6435,8 @@
       "architecturalNotes": "The cathedral stands in the old town close to Cape Coast Castle.",
       "relatedIds": [
         "plc-cape-coast",
-        "plc-wesley-cathedral-cape-coast"
+        "plc-wesley-cathedral-cape-coast",
+        "kng-oguaa"
       ],
       "sources": [
         {
@@ -5958,7 +6452,8 @@
           "url": "https://www.adisadelonline.com/roa_chapter9.htm",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/christ-church-cathedral-cape-coast/"
     },
     {
       "id": "plc-wesley-cathedral-cape-coast",
@@ -5978,7 +6473,11 @@
       "architecturalNotes": "The cathedral stands a short way inland from Cape Coast Castle, with a square tower added in the 20th century.",
       "relatedIds": [
         "plc-cape-coast",
-        "plc-christ-church-cathedral-cape-coast"
+        "plc-christ-church-cathedral-cape-coast",
+        "lif-thomas-birch-freeman",
+        "kng-oguaa",
+        "lng-ghanaian-english",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -5993,7 +6492,8 @@
           "url": "https://www.colonialarchitectureproject.org/index?%2Fcategory%2F459-cape_coast_ghana_wesley_methodist_cathedral=",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/wesley-cathedral-cape-coast/"
     },
     {
       "id": "plc-st-joseph-basilica-elmina",
@@ -6014,7 +6514,10 @@
       "relatedIds": [
         "plc-elmina",
         "plc-fort-st-jago",
-        "plc-dutch-cemetery-elmina"
+        "plc-dutch-cemetery-elmina",
+        "wri-clifford-gold-coast-blackwoods",
+        "kng-oguaa",
+        "kng-edina"
       ],
       "sources": [
         {
@@ -6030,7 +6533,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2012"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/st-joseph-basilica-elmina/"
     },
     {
       "id": "plc-penkye-otu-shrine",
@@ -6050,7 +6554,8 @@
       "architecturalNotes": "The shrine is in the old town near the sea. It is a place of worship, not a monument laid out for visitors.",
       "relatedIds": [
         "plc-muni-lagoon",
-        "fest-aboakyir"
+        "fest-aboakyir",
+        "kng-effutu"
       ],
       "sources": [
         {
@@ -6059,7 +6564,8 @@
           "url": "https://www.ghanadistricts.com/Home/LinkDataDistrict/3175",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/penkye-otu-shrine/"
     },
     {
       "id": "plc-canaan-lodge",
@@ -6079,7 +6585,9 @@
       "architecturalNotes": "A private town house in Saltpond, with the meeting room shown to visitors. The coordinates given are those of the town centre.",
       "relatedIds": [
         "plc-nkrumah-memorial-park",
-        "plc-28-february-cenotaph"
+        "plc-28-february-cenotaph",
+        "lif-jb-danquah",
+        "lif-kwame-nkrumah"
       ],
       "sources": [
         {
@@ -6095,7 +6603,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2016"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/canaan-lodge/"
     },
     {
       "id": "plc-benya-lagoon",
@@ -6116,7 +6625,8 @@
       "relatedIds": [
         "plc-elmina",
         "plc-fort-st-jago",
-        "fest-bakatue"
+        "fest-bakatue",
+        "kng-edina"
       ],
       "sources": [
         {
@@ -6132,7 +6642,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/benya-lagoon/"
     },
     {
       "id": "plc-fort-de-veer",
@@ -6154,7 +6665,8 @@
       "relatedIds": [
         "plc-elmina",
         "plc-fort-st-jago",
-        "plc-fort-java"
+        "plc-fort-java",
+        "kng-edina"
       ],
       "sources": [
         {
@@ -6169,7 +6681,8 @@
           "url": "https://whc.unesco.org/en/list/34/",
           "license": "CC BY-SA IGO 3.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fort-de-veer/"
     },
     {
       "id": "plc-fort-java",
@@ -6191,7 +6704,8 @@
       "relatedIds": [
         "plc-fort-st-jago",
         "plc-elmina-java-museum",
-        "plc-fort-de-veer"
+        "plc-fort-de-veer",
+        "kng-edina"
       ],
       "sources": [
         {
@@ -6212,7 +6726,8 @@
           "url": "https://whc.unesco.org/en/list/34/",
           "license": "CC BY-SA IGO 3.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/fort-java/"
     },
     {
       "id": "plc-sekondi-railway-station",
@@ -6235,7 +6750,10 @@
         "plc-fort-orange",
         "plc-fort-sekondi",
         "plc-takoradi-harbour",
-        "plc-accra-central-station"
+        "plc-accra-central-station",
+        "kng-sekondi",
+        "pln-tarkwa",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -6250,7 +6768,8 @@
           "url": "https://www.colonialarchitectureproject.org/index?%2Fcategory%2F1376-sekondi_ghana_old_railway_station=",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/sekondi-railway-station/"
     },
     {
       "id": "plc-nkroful-nkrumah-birthplace",
@@ -6271,7 +6790,11 @@
       "relatedIds": [
         "plc-nkrumah-memorial-park",
         "plc-nzulezo",
-        "plc-fort-apollonia"
+        "plc-fort-apollonia",
+        "lif-kwame-nkrumah",
+        "pln-takoradi",
+        "pln-nkroful",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -6287,7 +6810,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/nkroful-nkrumah-birthplace/"
     },
     {
       "id": "plc-abankeseso",
@@ -6308,7 +6832,13 @@
       "architecturalNotes": "Nothing of the town stands. The site lies in forest and farmland in the south-west of the Ashanti Region.",
       "relatedIds": [
         "plc-feyiase",
-        "plc-manhyia"
+        "plc-manhyia",
+        "kng-denkyira",
+        "lng-ghanaian-english",
+        "kng-asante",
+        "pln-feyiase",
+        "pln-dunkwa-on-offin",
+        "pln-jukwa"
       ],
       "sources": [
         {
@@ -6324,7 +6854,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2007"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/abankeseso/"
     },
     {
       "id": "plc-feyiase",
@@ -6346,7 +6877,12 @@
       "relatedIds": [
         "plc-abankeseso",
         "plc-manhyia",
-        "plc-okomfo-anokye-sword"
+        "plc-okomfo-anokye-sword",
+        "lif-ntim-gyakari",
+        "kng-denkyira",
+        "pln-feyiase",
+        "pln-kumasi",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -6361,7 +6897,8 @@
           "url": "https://www.universalis.fr/encyclopedie/bataille-de-feyiase/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/feyiase/"
     },
     {
       "id": "plc-kokofu-anyinam",
@@ -6382,7 +6919,10 @@
       "relatedIds": [
         "plc-manhyia",
         "plc-feyiase",
-        "fest-opemso"
+        "fest-opemso",
+        "lif-osei-tutu",
+        "kng-asante",
+        "kng-kokofu"
       ],
       "sources": [
         {
@@ -6398,7 +6938,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2020"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/kokofu-anyinam/"
     },
     {
       "id": "plc-breman-royal-mausoleum",
@@ -6418,7 +6959,10 @@
       "architecturalNotes": "Both mausoleums are closed royal precincts and are not open to visitors.",
       "relatedIds": [
         "plc-manhyia",
-        "plc-okomfo-anokye-sword"
+        "plc-okomfo-anokye-sword",
+        "lif-afia-kobi-serwaa-ampem",
+        "kng-asante",
+        "pln-bantama"
       ],
       "sources": [
         {
@@ -6434,7 +6978,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2017"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/breman-royal-mausoleum/"
     },
     {
       "id": "plc-okomfo-anokye-akoma-amafie",
@@ -6455,7 +7000,11 @@
       "relatedIds": [
         "plc-nyamedua-nyamebekyere",
         "plc-anokye-shrine-awukugua",
-        "plc-okomfo-anokye-sword"
+        "plc-okomfo-anokye-sword",
+        "lif-okomfo-anokye",
+        "kng-sefwi-wiawso",
+        "lng-sehwi",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -6464,7 +7013,8 @@
           "url": "https://www.swma.gov.gh/copy-of-articles",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/okomfo-anokye-akoma-amafie/"
     },
     {
       "id": "plc-sefwi-boako-tortoise-forest",
@@ -6484,7 +7034,9 @@
       "architecturalNotes": "A forest grove kept under the protection of the belief, with no buildings.",
       "relatedIds": [
         "plc-nyamedua-nyamebekyere",
-        "plc-okomfo-anokye-akoma-amafie"
+        "plc-okomfo-anokye-akoma-amafie",
+        "kng-sefwi-wiawso",
+        "lng-sehwi"
       ],
       "sources": [
         {
@@ -6493,7 +7045,8 @@
           "url": "https://www.swma.gov.gh/copy-of-articles",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/sefwi-boako-tortoise-forest/"
     },
     {
       "id": "plc-kumasi-railway-station",
@@ -6514,7 +7067,12 @@
       "relatedIds": [
         "plc-sekondi-railway-station",
         "plc-accra-central-station",
-        "plc-kumasi-fort"
+        "plc-kumasi-fort",
+        "pln-kumasi",
+        "kng-sekondi",
+        "pln-tarkwa",
+        "pln-obuasi",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -6536,7 +7094,8 @@
           "url": "https://en.wikipedia.org/wiki/Accra_Central_Station",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/kumasi-railway-station/"
     },
     {
       "id": "plc-obuasi-gold-mine",
@@ -6557,7 +7116,9 @@
       "architecturalNotes": "The mine's shafts, processing plant, workshops and company housing estates make up much of the town of Obuasi.",
       "relatedIds": [
         "plc-patakro-shrine",
-        "plc-kumasi-railway-station"
+        "plc-kumasi-railway-station",
+        "kng-asante",
+        "pln-obuasi"
       ],
       "sources": [
         {
@@ -6572,7 +7133,8 @@
           "url": "https://www.obuasimine.com/about",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/obuasi-gold-mine/"
     },
     {
       "id": "plc-krofofrom",
@@ -6593,7 +7155,8 @@
       "relatedIds": [
         "plc-ahwiaa",
         "plc-ntonso",
-        "plc-bonwire"
+        "plc-bonwire",
+        "crf-krofofrom"
       ],
       "sources": [
         {
@@ -6609,7 +7172,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/krofofrom/"
     },
     {
       "id": "plc-agogo-hospital",
@@ -6628,7 +7192,8 @@
       "summary": "The Basel Mission opened the hospital at Agogo on 21 March 1931, and it is the oldest mission hospital in Ghana. Until the 1950s it worked largely apart from the colonial health service and concentrated on treatment in the wards. By the end of the 1970s it had been brought into the national system and turned towards care in the surrounding communities. People come from across Ghana and from Togo, Côte d'Ivoire and Burkina Faso, above all for its eye clinic.",
       "architecturalNotes": "The hospital has about 250 beds and stands in the town of Agogo in Asante Akyem.",
       "relatedIds": [
-        "plc-abetifi-mission"
+        "plc-abetifi-mission",
+        "kng-agogo"
       ],
       "sources": [
         {
@@ -6644,7 +7209,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2014"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/agogo-hospital/"
     },
     {
       "id": "plc-abetifi-mission",
@@ -6665,7 +7231,12 @@
       "relatedIds": [
         "plc-abetifi-bosumpra",
         "plc-akropong-seminary",
-        "plc-anum-mission"
+        "plc-anum-mission",
+        "dir-basel-mission-archives",
+        "pln-abetifi",
+        "kng-kwahu",
+        "kng-asante",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -6680,7 +7251,8 @@
           "url": "https://www.bmarchives.org/items/show/7985",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/abetifi-mission/"
     },
     {
       "id": "plc-anum-mission",
@@ -6701,7 +7273,10 @@
       "relatedIds": [
         "plc-abetifi-mission",
         "plc-akwamufie-palace",
-        "plc-manhyia"
+        "plc-manhyia",
+        "nat-volta-river",
+        "kng-asante",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -6717,7 +7292,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2014"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/anum-mission/"
     },
     {
       "id": "plc-kyebi-presbyterian-church",
@@ -6737,7 +7313,10 @@
       "architecturalNotes": "The ground in front of the church was paved with local black stone to make a square in the European manner, where the town gathers for weddings and other occasions.",
       "relatedIds": [
         "plc-ofori-panin-fie",
-        "plc-akropong-seminary"
+        "plc-akropong-seminary",
+        "kng-akyem-abuakwa",
+        "pln-kukurantumi",
+        "pln-kibi"
       ],
       "sources": [
         {
@@ -6754,7 +7333,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/kyebi-presbyterian-church/"
     },
     {
       "id": "plc-ofori-panin-fie",
@@ -6774,7 +7354,8 @@
       "architecturalNotes": "The palace stands in the centre of Kyebi. The coordinates given are those of the town.",
       "relatedIds": [
         "plc-kyebi-presbyterian-church",
-        "fest-ohum"
+        "fest-ohum",
+        "kng-akyem-abuakwa"
       ],
       "sources": [
         {
@@ -6783,7 +7364,8 @@
           "url": "https://en.wikipedia.org/wiki/Ofori_Panin_Fie",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/ofori-panin-fie/"
     },
     {
       "id": "plc-akropong-christ-church",
@@ -6804,7 +7386,8 @@
       "relatedIds": [
         "plc-akropong-seminary",
         "plc-osu-ebenezer-church",
-        "fest-odwira"
+        "fest-odwira",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -6813,7 +7396,8 @@
           "url": "https://en.wikipedia.org/wiki/Christ_Presbyterian_Church,_Akropong",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/akropong-christ-church/"
     },
     {
       "id": "plc-aburi-botanical-gardens",
@@ -6843,7 +7427,8 @@
           "url": "https://en.wikipedia.org/wiki/Aburi_Botanical_Gardens",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/aburi-botanical-gardens/"
     },
     {
       "id": "plc-aburi-craft-village",
@@ -6863,7 +7448,8 @@
       "architecturalNotes": "Rows of open-fronted workshops and stalls line the road at the entrance to Aburi.",
       "relatedIds": [
         "plc-aburi-botanical-gardens",
-        "plc-ahwiaa"
+        "plc-ahwiaa",
+        "pln-aburi"
       ],
       "sources": [
         {
@@ -6880,7 +7466,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/aburi-craft-village/"
     },
     {
       "id": "plc-peduase-lodge",
@@ -6900,7 +7487,10 @@
       "architecturalNotes": "A four-storey modernist building with a library, a swimming pool, a theatre and guest suites, set in grounds that look down towards Accra.",
       "relatedIds": [
         "plc-aburi-botanical-gardens",
-        "plc-nkrumah-memorial-park"
+        "plc-nkrumah-memorial-park",
+        "lif-edward-akufo-addo",
+        "lif-hilla-limann",
+        "kng-akuapem"
       ],
       "sources": [
         {
@@ -6909,7 +7499,8 @@
           "url": "https://en.wikipedia.org/wiki/Peduase_Presidential_Lodge",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/peduase-lodge/"
     },
     {
       "id": "plc-adomi-bridge",
@@ -6931,7 +7522,10 @@
       "architecturalNotes": "A steel arch with the road deck hung beneath it, 334 metres long with a main span of 245 metres.",
       "relatedIds": [
         "plc-akwamufie-palace",
-        "plc-akosombo-dam"
+        "plc-akosombo-dam",
+        "lif-kwame-nkrumah",
+        "nat-volta-river",
+        "pln-akosombo"
       ],
       "sources": [
         {
@@ -6940,7 +7534,8 @@
           "url": "https://en.wikipedia.org/wiki/Adomi_Bridge",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/adomi-bridge/"
     },
     {
       "id": "plc-akosombo-dam",
@@ -6960,7 +7555,9 @@
       "architecturalNotes": "The dam is a rock-fill embankment 660 metres long and 114 metres high. The small church, named for the patron saint of the builders, was designed to look like praying hands.",
       "relatedIds": [
         "plc-adomi-bridge",
-        "plc-akwamufie-palace"
+        "plc-akwamufie-palace",
+        "pln-akosombo",
+        "nat-lake-volta"
       ],
       "sources": [
         {
@@ -6975,7 +7572,8 @@
           "url": "https://en.wikipedia.org/wiki/St._Barbara_Catholic_Church",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/akosombo-dam/"
     },
     {
       "id": "plc-koforidua-bead-market",
@@ -6997,7 +7595,9 @@
       "relatedIds": [
         "plc-odumase-krobo-beads",
         "plc-agomanya-market",
-        "plc-jackson-park-koforidua"
+        "plc-jackson-park-koforidua",
+        "kng-new-juaben",
+        "lng-klogbi"
       ],
       "sources": [
         {
@@ -7012,7 +7612,8 @@
           "url": "https://visitghana.app/attractions/koforidua-beads-market",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/koforidua-bead-market/"
     },
     {
       "id": "plc-jackson-park-koforidua",
@@ -7032,7 +7633,9 @@
       "summary": "The Queenmother of New Juaben, Nana Yaa Daani II, traces the park to colonial times. It was first called Oforidua, after a man who planted neem trees there to shade the Ga and Akyem traders who dealt in fish, salt and plantain. It was renamed after Jackson, a European in the cocoa trade who loved the games played on it. Funerals, weddings, church services, concerts and state functions are held there, and the municipal assembly began to rebuild it in July 2021 with World Bank money.",
       "architecturalNotes": "An open public ground in the centre of the regional capital.",
       "relatedIds": [
-        "plc-koforidua-bead-market"
+        "plc-koforidua-bead-market",
+        "kng-new-juaben",
+        "lng-akyem"
       ],
       "sources": [
         {
@@ -7041,7 +7644,8 @@
           "url": "https://en.wikipedia.org/wiki/Koforidua_Jackson_Park",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/jackson-park-koforidua/"
     },
     {
       "id": "plc-agomanya-market",
@@ -7063,7 +7667,11 @@
         "plc-odumase-krobo-beads",
         "plc-koforidua-bead-market",
         "plc-krobo-mountain",
-        "fest-dipo"
+        "fest-dipo",
+        "art-krobo-beads",
+        "lng-klogbi",
+        "pln-somanya",
+        "pln-kpong"
       ],
       "sources": [
         {
@@ -7080,7 +7688,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2017"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/agomanya-market/"
     },
     {
       "id": "plc-bruku-rock",
@@ -7101,7 +7710,9 @@
       "relatedIds": [
         "plc-abetifi-bosumpra",
         "plc-abetifi-mission",
-        "fest-kwahu-easter"
+        "fest-kwahu-easter",
+        "pln-kwahu-tafo",
+        "kng-kwahu"
       ],
       "sources": [
         {
@@ -7116,7 +7727,8 @@
           "url": "https://kentetv.com/buruku-rock/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/bruku-rock/"
     },
     {
       "id": "plc-big-tree-oda",
@@ -7135,7 +7747,11 @@
       "summary": "The Big Tree in the Esen Apam Forest Reserve is 66.5 metres tall and 396 centimetres across, and is thought to be the largest tree found in West Africa. It is a Tieghemella heckelii between 350 and 400 years old. Yaw Andoh, a hunter from Akim Asanteman, is said to have found it. People pray and leave gifts at the tree, and many believe it can heal the sick. It stands about 300 metres off the Oda to Agona Swedru road, 22 kilometres from Akim Oda, and the visitor site at Aprokumasi was rebuilt and reopened in June 2021.",
       "architecturalNotes": "A single forest tree in a reserve, reached by a short path from the road. The coordinates given are those of Aprokumasi.",
       "relatedIds": [
-        "plc-ofori-panin-fie"
+        "plc-ofori-panin-fie",
+        "nat-makore",
+        "kng-asante",
+        "pln-agona-swedru",
+        "pln-akim-oda"
       ],
       "sources": [
         {
@@ -7151,7 +7767,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/big-tree-oda/"
     },
     {
       "id": "plc-crig-tafo",
@@ -7171,7 +7788,8 @@
       "architecturalNotes": "A research campus with laboratories and experimental cocoa plots at New Tafo.",
       "relatedIds": [
         "plc-tetteh-quarshie-farm",
-        "plc-aburi-botanical-gardens"
+        "plc-aburi-botanical-gardens",
+        "his-cocoa-marketing-board-1947"
       ],
       "sources": [
         {
@@ -7187,7 +7805,8 @@
           "url": "https://web.archive.org/web/20121012133603/http:/cocobod.gh/cocoa_research.php",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/crig-tafo/"
     },
     {
       "id": "plc-boti-falls-umbrella-rock",
@@ -7207,7 +7826,9 @@
       "architecturalNotes": "The falls drop 30 metres into a pool reached by 250 concrete steps.",
       "relatedIds": [
         "plc-krobo-mountain",
-        "plc-koforidua-bead-market"
+        "plc-koforidua-bead-market",
+        "kng-new-juaben",
+        "pln-huhunya"
       ],
       "sources": [
         {
@@ -7222,7 +7843,8 @@
           "url": "https://en.wikipedia.org/wiki/Umbrella_Rock",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/boti-falls-umbrella-rock/"
     },
     {
       "id": "plc-koma-land-yikpabongo",
@@ -7255,7 +7877,8 @@
           "institution": "Ghana Museums and Monuments Board",
           "url": "https://gmmb.gov.gh/archaeological-sites-and-other-sites-of-historical-cultural-relevance-to-ghana/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/koma-land-yikpabongo/"
     },
     {
       "id": "plc-birimi",
@@ -7274,7 +7897,10 @@
       "relatedIds": [
         "plc-kintampo",
         "plc-nayiri-palace",
-        "plc-gingana-rock-art"
+        "plc-gingana-rock-art",
+        "his-kintampo-complex",
+        "pln-nalerigu",
+        "pln-gambaga"
       ],
       "sources": [
         {
@@ -7288,7 +7914,8 @@
           "institution": "Ghana's North East Region",
           "url": "https://northeastghana.com/ghanas-prehistoric-birimi-site/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/birimi/"
     },
     {
       "id": "plc-gingana-rock-art",
@@ -7309,7 +7936,9 @@
       "relatedIds": [
         "plc-kpatiritinga-rock-art",
         "plc-jilik-rock-paintings",
-        "plc-birimi"
+        "plc-birimi",
+        "nat-white-volta",
+        "pln-gambaga"
       ],
       "sources": [
         {
@@ -7317,7 +7946,8 @@
           "institution": "Ghana's North East Region",
           "url": "https://northeastghana.com/gingana-mountain/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/gingana-rock-art/"
     },
     {
       "id": "plc-kpatiritinga-rock-art",
@@ -7337,7 +7967,10 @@
       "architecturalNotes": "The structures look like granaries and face north-west, which has kept off the rain. People in the village say their forefathers found them already there, and one idea is that grain was hidden here from slave raiders. Soot from fires covers part of the paintings.",
       "relatedIds": [
         "plc-gingana-rock-art",
-        "plc-jilik-rock-paintings"
+        "plc-jilik-rock-paintings",
+        "dir-gmmb",
+        "lng-mampruli",
+        "pln-gambaga"
       ],
       "sources": [
         {
@@ -7345,7 +7978,8 @@
           "institution": "Ghana's North East Region",
           "url": "https://northeastghana.com/kpatiritinga-rock-art-granaries/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/kpatiritinga-rock-art/"
     },
     {
       "id": "plc-jilik-rock-paintings",
@@ -7371,7 +8005,8 @@
           "institution": "Ghana's North East Region",
           "url": "https://northeastghana.com/tanfiok-naamaa-rock-paintings-jilik-ghana/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/jilik-rock-paintings/"
     },
     {
       "id": "plc-gambaga",
@@ -7394,7 +8029,10 @@
         "plc-nayiri-palace",
         "plc-nalerigu-wall",
         "plc-birimi",
-        "plc-gingana-rock-art"
+        "plc-gingana-rock-art",
+        "nat-white-volta",
+        "lng-mampruli",
+        "lng-moore"
       ],
       "sources": [
         {
@@ -7414,7 +8052,8 @@
           "institution": "Ghana's North East Region",
           "url": "https://northeastghana.com/gambaga-escarpment/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/gambaga/"
     },
     {
       "id": "plc-kintampo-waterfalls",
@@ -7433,7 +8072,10 @@
       "relatedIds": [
         "plc-kintampo",
         "plc-boabeng-fiema",
-        "plc-buoyem"
+        "plc-buoyem",
+        "nat-black-volta",
+        "pln-kintampo",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -7442,7 +8084,8 @@
           "url": "https://en.wikipedia.org/wiki/Kintampo_waterfalls",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/kintampo-waterfalls/"
     },
     {
       "id": "plc-kejetia-market",
@@ -7464,7 +8107,9 @@
         "plc-kumasi-railway-station",
         "plc-kumasi-fort",
         "wri-clark-onions-are-my-husband",
-        "rec-kumasi-life-1"
+        "rec-kumasi-life-1",
+        "kng-asante",
+        "pln-kejetia"
       ],
       "sources": [
         {
@@ -7487,7 +8132,8 @@
           "year": "2010",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/kejetia-market/"
     },
     {
       "id": "plc-techiman-market",
@@ -7523,7 +8169,8 @@
           "url": "https://www.openstreetmap.org/way/240463644",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/techiman-market/"
     },
     {
       "id": "plc-agbogbloshie-market",
@@ -7545,7 +8192,14 @@
       "architecturalNotes": "Most stalls are built of wood. The government has said that a later phase of the clearance of the area would move the Konkomba yam market as well.",
       "relatedIds": [
         "plc-korle-lagoon",
-        "plc-makola-market"
+        "plc-makola-market",
+        "lng-konkomba",
+        "pln-accra",
+        "lng-nzema",
+        "lng-dagbani",
+        "kng-akyem-kotoku",
+        "pln-nsawam",
+        "kng-gomoa"
       ],
       "sources": [
         {
@@ -7575,7 +8229,8 @@
           "url": "https://www.wikidata.org/wiki/Q4691661",
           "license": "CC0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/agbogbloshie-market/"
     },
     {
       "id": "plc-kaneshie-market",
@@ -7595,7 +8250,10 @@
       "architecturalNotes": "A market complex surrounded by stalls, street vendors, fuel stations, pharmacies and vehicle dealers.",
       "relatedIds": [
         "plc-makola-market",
-        "plc-agbogbloshie-market"
+        "plc-agbogbloshie-market",
+        "pln-kaneshie",
+        "pln-accra",
+        "pln-makola"
       ],
       "sources": [
         {
@@ -7610,7 +8268,8 @@
           "url": "https://www.openstreetmap.org/way/276981508",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/kaneshie-market/"
     },
     {
       "id": "plc-kantamanto-market",
@@ -7630,7 +8289,9 @@
       "architecturalNotes": "Densely packed stalls without fire hydrants, which has made each fire harder to put out.",
       "relatedIds": [
         "plc-makola-market",
-        "plc-accra-central-station"
+        "plc-accra-central-station",
+        "fest-kantamanto",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -7645,7 +8306,8 @@
           "url": "https://www.openstreetmap.org/way/666914878",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/kantamanto-market/"
     },
     {
       "id": "plc-tamale-central-market",
@@ -7665,7 +8327,15 @@
       "architecturalNotes": "Two parts: the Aboabo market, where most wholesale and retail trade in food is done, and the old market side called Dakurili, with crafts and clothing. At night, traders spread clothes, sandals, phone accessories and food under the streetlights around the Aboabo lorry station.",
       "relatedIds": [
         "plc-yendi-market",
-        "plc-savelugu-market"
+        "plc-savelugu-market",
+        "kng-bolgatanga",
+        "kng-dagbon",
+        "kng-gushegu",
+        "kng-karaga",
+        "pln-yendi",
+        "pln-salaga",
+        "kng-bawku",
+        "pln-damongo"
       ],
       "sources": [
         {
@@ -7687,7 +8357,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/tamale-central-market/"
     },
     {
       "id": "plc-yendi-market",
@@ -7708,7 +8379,14 @@
       "architecturalNotes": "OpenStreetMap marks it as the General Market on Bunfong Avenue.",
       "relatedIds": [
         "plc-tamale-central-market",
-        "plc-yendi-german-cemetery"
+        "plc-yendi-german-cemetery",
+        "kng-savelugu",
+        "lng-konkomba",
+        "pln-bimbilla",
+        "lng-dagbani",
+        "kng-dagbon",
+        "kng-gushegu",
+        "pln-yendi"
       ],
       "sources": [
         {
@@ -7723,7 +8401,8 @@
           "url": "https://www.openstreetmap.org/way/218967472",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/yendi-market/"
     },
     {
       "id": "plc-savelugu-market",
@@ -7743,7 +8422,10 @@
       "architecturalNotes": "An open market in the town centre on the Tamale to Bolgatanga road.",
       "relatedIds": [
         "plc-tamale-central-market",
-        "plc-yendi-market"
+        "plc-yendi-market",
+        "kng-tolon",
+        "kng-dagbon",
+        "kng-bawku"
       ],
       "sources": [
         {
@@ -7758,7 +8440,8 @@
           "url": "https://www.openstreetmap.org/way/244834756",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/savelugu-market/"
     },
     {
       "id": "plc-bolgatanga-market",
@@ -7779,7 +8462,12 @@
       "architecturalNotes": "The municipal assembly calls the main market the new market; the old market and a small market at Sumbrungu also serve the town.",
       "relatedIds": [
         "plc-bawku-market",
-        "plc-tamale-central-market"
+        "plc-tamale-central-market",
+        "kng-bolgatanga",
+        "kng-navrongo",
+        "pln-sandema",
+        "kng-bawku",
+        "kng-dagbon"
       ],
       "sources": [
         {
@@ -7813,7 +8501,8 @@
           "url": "https://www.openstreetmap.org/way/441133715",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/bolgatanga-market/"
     },
     {
       "id": "plc-bawku-market",
@@ -7832,7 +8521,9 @@
       "summary": "Bawku sits close to the borders of Burkina Faso and Togo and within reach of Mali and Niger, and trade has long been its main business. The municipal assembly calls it the commercial nerve of the Upper East, comparing it with Techiman. Its markets run on a three-day cycle and trade in foodstuffs, livestock and manufactured goods. Besides the central market there are five satellite markets in the municipality.",
       "architecturalNotes": "One built market with stalls; the assembly reports that most of the satellite markets are not developed.",
       "relatedIds": [
-        "plc-bolgatanga-market"
+        "plc-bolgatanga-market",
+        "kng-techiman",
+        "kng-bawku"
       ],
       "sources": [
         {
@@ -7855,7 +8546,8 @@
           "url": "https://www.openstreetmap.org/way/224215817",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/bawku-market/"
     },
     {
       "id": "plc-fumbisi-market",
@@ -7874,7 +8566,9 @@
       "summary": "Fumbisi in Builsa South holds its market every six days, while nearby Sandema keeps a three-day cycle. Staple foods are cheap at Fumbisi, and buyers come to it from all over the country. The Ministry of Food and Agriculture collects its price information for the Builsa area from these two markets, and the World Food Programme has also tracked food prices at Fumbisi.",
       "architecturalNotes": "Most stalls in the Builsa markets are of mud with thatched roofs, which strong winds and fire often bring down.",
       "relatedIds": [
-        "plc-bolgatanga-market"
+        "plc-bolgatanga-market",
+        "lng-buli",
+        "pln-sandema"
       ],
       "sources": [
         {
@@ -7889,7 +8583,8 @@
           "url": "https://data.humdata.org/dataset/wfp-food-prices-for-ghana",
           "license": "CC BY-IGO"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/fumbisi-market/"
     },
     {
       "id": "plc-nandom-market",
@@ -7930,7 +8625,8 @@
           "url": "https://www.openstreetmap.org/node/6504341900",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/nandom-market/"
     },
     {
       "id": "plc-ho-central-market",
@@ -7951,7 +8647,13 @@
       "architecturalNotes": "The market has been redeveloped and enlarged with support from national and donor urban programmes.",
       "relatedIds": [
         "plc-kpando-market",
-        "plc-dzodze-market"
+        "plc-dzodze-market",
+        "pln-kete-krachi",
+        "kng-abutia",
+        "pln-adidome",
+        "pln-dambai",
+        "kng-gbi",
+        "pln-aflao"
       ],
       "sources": [
         {
@@ -7974,7 +8676,8 @@
           "url": "https://www.openstreetmap.org/way/1164702714",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/ho-central-market/"
     },
     {
       "id": "plc-kpando-market",
@@ -7995,7 +8698,12 @@
       "relatedIds": [
         "plc-kpando-pottery",
         "plc-dzemeni-market",
-        "plc-ho-central-market"
+        "plc-ho-central-market",
+        "nat-lake-volta",
+        "kng-akpini",
+        "pln-jasikan",
+        "kng-gbi",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -8017,7 +8725,8 @@
           "url": "https://www.openstreetmap.org/way/213212234",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/kpando-market/"
     },
     {
       "id": "plc-dzemeni-market",
@@ -8036,7 +8745,8 @@
       "summary": "Dzemeni on the shore of Volta Lake in South Dayi is one of the great fish markets of the Volta Region, selling lake fish fresh, smoked, dried and fried. Boats bring charcoal and cattle across the lake from the Afram Plains, and traders come from all over the country. The sources disagree on its market day: the district assembly calls it a weekly market, while the Ministry of Food and Agriculture says it comes every five days and also names Thursday.",
       "architecturalNotes": "The district assembly reports that its stalls and sanitation fall well short of the trade it carries.",
       "relatedIds": [
-        "plc-kpando-market"
+        "plc-kpando-market",
+        "nat-lake-volta"
       ],
       "sources": [
         {
@@ -8058,7 +8768,8 @@
           "year": "2022",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/dzemeni-market/"
     },
     {
       "id": "plc-dzodze-market",
@@ -8078,7 +8789,8 @@
       "summary": "Dzodze is the main market town of Ketu North, and its market meets on a rotating cycle every four days. It deals in farm produce and in smoked fish, above all herrings, and it is one of the places buyers go for palm oil; the market at nearby Dzodze Penyi is known for gari. Smaller satellite markets meet at Weta, Afife, Penyi and Tadzewu.",
       "architecturalNotes": "The town lies on the Akatsi to Akanu road, close to the Togo border crossing at Akanu.",
       "relatedIds": [
-        "plc-ho-central-market"
+        "plc-ho-central-market",
+        "kng-dzodze"
       ],
       "sources": [
         {
@@ -8100,7 +8812,8 @@
           "url": "https://www.openstreetmap.org/way/546230900",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/dzodze-market/"
     },
     {
       "id": "plc-mafi-kumase-market",
@@ -8120,7 +8833,9 @@
       "summary": "Mafi Kumase in Central Tongu is one of the markets buyers in the Volta Region go to for gari. Farmers in neighbouring Adaklu process their cassava into gari for it and bring pepper from Aziedukope and Ahlihave to sell on its market days.",
       "architecturalNotes": "An open market in the town.",
       "relatedIds": [
-        "plc-ho-central-market"
+        "plc-ho-central-market",
+        "pln-kumasi",
+        "kng-tongu"
       ],
       "sources": [
         {
@@ -8142,7 +8857,8 @@
           "url": "https://www.openstreetmap.org/node/8969013656",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/mafi-kumase-market/"
     },
     {
       "id": "plc-yeji-market",
@@ -8160,7 +8876,11 @@
       ],
       "summary": "Yeji stands where the road from Ejura to Tamale crosses Volta Lake by ferry, and its weekly market runs from Sunday to Tuesday with Monday as the main day. Smoked and salted fish from the lake pass through it in large quantities, and the Ministry of Food and Agriculture has recorded the fish passing through it and checked fish prices there every Monday. A study of the 43 market centres along the lake in 2013 ranked Yeji first and Dambai second.",
       "architecturalNotes": "A lakeside market town linked by ferry to Makango on the northern shore, from where roads lead to Salaga.",
-      "relatedIds": [],
+      "relatedIds": [
+        "nat-lake-volta",
+        "pln-ejura",
+        "pln-dambai"
+      ],
       "sources": [
         {
           "title": "Pru district profile",
@@ -8181,7 +8901,8 @@
           "url": "https://daybreakgh.org/history-of-yeji",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/yeji-market/"
     },
     {
       "id": "plc-kintampo-market",
@@ -8200,7 +8921,9 @@
       "relatedIds": [
         "plc-kintampo",
         "plc-kintampo-waterfalls",
-        "plc-techiman-market"
+        "plc-techiman-market",
+        "kng-mo-longoro",
+        "food-dawadawa"
       ],
       "sources": [
         {
@@ -8227,7 +8950,8 @@
           "url": "https://www.openstreetmap.org/node/11418168155",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/kintampo-market/"
     },
     {
       "id": "plc-ejura-market",
@@ -8246,7 +8970,12 @@
       "summary": "Ejura grew as a market for maize, yams, cowpea, groundnuts and vegetables, and its Monday market is the main trading day of the district, which grows more maize and yam than any other in Ashanti. Sekyedumase holds the second market on Thursday and Anyinasu the third on Tuesday. Buyers come from Ashanti, the Bono regions and the north, and footwear, used clothing, cloth and farm tools come in from Accra, Kumasi and Mampong.",
       "architecturalNotes": "Besides the three weekly markets, most communities in the district have a small daily market.",
       "relatedIds": [
-        "plc-techiman-market"
+        "plc-techiman-market",
+        "pln-ejura",
+        "kng-asante",
+        "pln-accra",
+        "pln-kumasi",
+        "kng-mampong"
       ],
       "sources": [
         {
@@ -8261,7 +8990,8 @@
           "url": "https://www.openstreetmap.org/node/3880608226",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/ejura-market/"
     },
     {
       "id": "plc-asesewa-market",
@@ -8281,7 +9011,12 @@
       "summary": "Asesewa, capital of Upper Manya Krobo, holds the busiest market of the district on Mondays and Fridays. Women bring cassava, maize, yam, cocoyam, garden eggs, corn and cassava dough and livestock from Akateng, Sekesua and the farming villages, and market women from Accra, Tema, Kasoa, Ashaiman and Koforidua buy in bulk to sell in the cities. Akateng holds its market on Wednesdays and Thursdays and Sekesua on Wednesdays.",
       "architecturalNotes": "The market ground is unpaved and most of its old concrete stalls have fallen into disrepair, so most traders sell on the ground or under umbrellas.",
       "relatedIds": [
-        "plc-agomanya-market"
+        "plc-agomanya-market",
+        "pln-ashaiman",
+        "kng-new-juaben",
+        "lng-klogbi",
+        "pln-accra",
+        "pln-kasoa"
       ],
       "sources": [
         {
@@ -8297,7 +9032,8 @@
           "url": "https://mofa.gov.gh/site/index.php/directorates/58-district-directorates/district-eastern/238-upper-manya-krobo",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/asesewa-market/"
     },
     {
       "id": "plc-mankessim-market",
@@ -8318,7 +9054,10 @@
       "architecturalNotes": "Stalls, a car park, toilets and a slaughterhouse, with a clinic, banks and cold stores nearby. The coordinates are those of the town centre.",
       "relatedIds": [
         "plc-mankessim-posuban",
-        "plc-nananom-mpow"
+        "plc-nananom-mpow",
+        "kng-oguaa",
+        "kng-fante-confederacy",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -8334,7 +9073,8 @@
           "url": "https://mofa.gov.gh/site/index.php/directorates/57-district-directorates/district-central/214-mfantsiman-municipal",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/mankessim-market/"
     },
     {
       "id": "plc-osu-night-market",
@@ -8355,7 +9095,9 @@
       "architecturalNotes": "Rows of simple sheds and mobile carts on Basel Street, off Oxford Street. The coordinates are those of Basel Street in OpenStreetMap.",
       "relatedIds": [
         "plc-osu-ebenezer-church",
-        "plc-osu-castle"
+        "plc-osu-castle",
+        "sch-kwame-nkrumah-university-of-science-and-technology",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -8378,7 +9120,8 @@
           "url": "https://www.mira.tours/places/en-US/ghana/greater-accra/accra/christiansborg/osu-night-market",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/osu-night-market/"
     },
     {
       "id": "plc-madina-market",
@@ -8397,7 +9140,16 @@
       ],
       "summary": "Madina Market grew over more than forty years from a small trading post into one of the busiest markets of Accra, serving Adenta, Legon and Oyarifa with food brought daily from farming areas such as Sefwi and Asante Akyem. A plantain seller who has traded there since 1986 dates its great expansion to 1999. Wednesday and Saturday are its busiest days, when stalls spill onto the roads, overhead structures and the edge of the highway. Two queen mothers, Mercy Yeboah and Eunice Quao, settle disputes, speak for the traders before the La Nkwantanang Madina assembly and support welfare schemes for traders.",
       "architecturalNotes": "Narrow paths between stalls, sheds and umbrellas, with trading spreading onto the roads around the market.",
-      "relatedIds": [],
+      "relatedIds": [
+        "pln-accra",
+        "pln-adentan",
+        "pln-legon",
+        "pln-oyarifa",
+        "lng-sehwi",
+        "kng-asante",
+        "lng-akyem",
+        "pln-madina"
+      ],
       "sources": [
         {
           "title": "Madina Market grapples with congestion, after decades of growth",
@@ -8412,7 +9164,8 @@
           "url": "https://www.openstreetmap.org/way/419698151",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/madina-market/"
     },
     {
       "id": "plc-nima-market",
@@ -8431,7 +9184,9 @@
       "summary": "Nima market, known locally as Kasoa Mamudu, is the main market of the Nima zongo in Accra. It is open every day, but Wednesday is the main market day, when fresh produce arrives from farms and villages across the country.",
       "architecturalNotes": "An open market in a crowded residential quarter.",
       "relatedIds": [
-        "plc-madina-market"
+        "plc-madina-market",
+        "pln-kasoa",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -8446,7 +9201,8 @@
           "url": "https://www.openstreetmap.org/node/5291947251",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/nima-market/"
     },
     {
       "id": "plc-accra-sports-stadium",
@@ -8467,7 +9223,10 @@
       "relatedIds": [
         "plc-baba-yara-stadium",
         "rec-1962-pathe-accra-sees-big-fight",
-        "rec-2015-bbc-witness-black-stars-1965"
+        "rec-2015-bbc-witness-black-stars-1965",
+        "spt-asante-kotoko",
+        "pln-accra",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -8488,7 +9247,8 @@
           "url": "https://en.wikipedia.org/wiki/Ghana_national_football_team",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/accra-sports-stadium/"
     },
     {
       "id": "plc-baba-yara-stadium",
@@ -8507,7 +9267,11 @@
       "summary": "The Kumasi Sports Stadium was built by the United African Company in 1957 and opened as a football ground in 1959. It is the home of Asante Kotoko and the largest stadium in Ghana, with 40,528 seats. In 2004 it was named after Baba Yara, the Kumasi-born footballer who played for Kotoko from 1955 to 1961 and died in 1969. It held six group matches and a semi-final of the 1978 Africa Cup of Nations, seven matches in 2000 and more in 2008, and the first leg of the Ghana and Nigeria World Cup play-off on 25 March 2022.",
       "architecturalNotes": "The first stands went up in 1971 and the ground was rebuilt in 1977. In the works finished in 2008 the west stand was pulled down and replaced by a two-tier stand with press and VIP boxes, seats were added elsewhere, and clear panels were put up between the stands and the pitch to stop pitch invasions.",
       "relatedIds": [
-        "plc-accra-sports-stadium"
+        "plc-accra-sports-stadium",
+        "spt-asante-kotoko",
+        "spt-baba-yara",
+        "pln-kumasi",
+        "nat-porcupine"
       ],
       "sources": [
         {
@@ -8516,7 +9280,8 @@
           "url": "https://en.wikipedia.org/wiki/Baba_Yara_Stadium",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/baba-yara-stadium/"
     },
     {
       "id": "plc-bukom-boxing-arena",
@@ -8538,7 +9303,13 @@
         "plc-jamestown-usshertown",
         "plc-korle-lagoon",
         "rec-1999-toprank-de-la-hoya-quartey",
-        "rec-2022-familysearch-azumah-nelson"
+        "rec-2022-familysearch-azumah-nelson",
+        "spt-azumah-nelson",
+        "spt-joshua-clottey",
+        "pln-korle-gonno",
+        "lif-john-mahama",
+        "spt-ike-quartey",
+        "spt-dk-poison"
       ],
       "sources": [
         {
@@ -8567,7 +9338,8 @@
           "url": "https://www.citylifeaccra.com/features-accra/a-modern-coliseum",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/bukom-boxing-arena/"
     },
     {
       "id": "plc-labadi-beach",
@@ -8589,7 +9361,8 @@
         "fest-tidal-rave",
         "fest-detty-rave",
         "fest-zaama-disco",
-        "fest-homowo"
+        "fest-homowo",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -8617,7 +9390,8 @@
           "url": "https://commons.wikimedia.org/wiki/Category:Beaches_of_Labadi",
           "license": "CC BY-SA 4.0 and other free licences, per file"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/labadi-beach/"
     },
     {
       "id": "plc-busua-beach",
@@ -8636,7 +9410,8 @@
       "summary": "A fishing village of Ahanta speakers about 30 kilometres west of Sekondi-Takoradi, known for blue marlin and tuna. Until the 1960s it was a seaside resort for the well-off of Sekondi-Takoradi, It had neither electricity nor running water until the late 1990s, and has since grown into a beach and surfing town with lodges, restaurants and bars. Each March it hosts the Asa Baako festival, whose sound systems play in the beach bars and whose Jungle Party moves into the forest.",
       "architecturalNotes": "A long sandy beach without strong currents, with Fort Metal Cross at Dixcove and Fort Batenstein within walking distance.",
       "relatedIds": [
-        "fest-asa-baako"
+        "fest-asa-baako",
+        "kng-ahanta"
       ],
       "sources": [
         {
@@ -8657,7 +9432,8 @@
           "url": "https://www.openstreetmap.org/way/345101575",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/busua-beach/"
     },
     {
       "id": "plc-freedom-skatepark",
@@ -8687,7 +9463,8 @@
           "url": "https://www.openstreetmap.org/node/9588507266",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/freedom-skatepark/"
     },
     {
       "id": "plc-efua-sutherland-childrens-park",
@@ -8706,7 +9483,9 @@
       "relatedIds": [
         "plc-national-theatre",
         "fest-guinea-fowl-bazaar",
-        "fest-december-in-gh"
+        "fest-december-in-gh",
+        "lif-efua-sutherland",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -8728,7 +9507,8 @@
           "url": "https://www.openstreetmap.org/way/320093191",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/efua-sutherland-childrens-park/"
     },
     {
       "id": "plc-centre-national-culture-kumasi",
@@ -8746,7 +9526,9 @@
       ],
       "summary": "Kumasi's cultural centre, which John Collins lists with the Accra Arts Council as the two state venues opened under Nkrumah that were still staging highlife, gospel, reggae, hiplife and folkloric shows in the 2000s.",
       "architecturalNotes": "Mapped on OpenStreetMap as the National Cultural Centre on Okomfo Anokye Road. A fuller description is needed before publication.",
-      "relatedIds": [],
+      "relatedIds": [
+        "mus-accra-arts-centre"
+      ],
       "sources": [
         {
           "title": "A century of changing locations of Ghanaian commercial popular entertainment venues",
@@ -8761,7 +9543,8 @@
           "url": "https://www.openstreetmap.org/way/75403323",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/centre-national-culture-kumasi/"
     },
     {
       "id": "plc-kumasi-central-mosque",
@@ -8780,7 +9563,10 @@
       "summary": "The central mosque of Kumasi was founded in the early 1950s for the growing Muslim population of the Ashanti Region. After the lease arrears of 56 years were settled in 2020, it was rebuilt and recommissioned on 3 March 2023 in the presence of the Asantehene, Otumfuo Osei Tutu II, and the National Chief Imam.",
       "architecturalNotes": "The mosque has been enlarged several times to hold more worshippers; the 2023 work renewed the building and its facilities.",
       "relatedIds": [
-        "plc-abossey-okai-mosque"
+        "plc-abossey-okai-mosque",
+        "lif-osei-tutu-ii",
+        "pln-kumasi",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -8789,7 +9575,8 @@
           "url": "https://en.wikipedia.org/wiki/Kumasi_Central_Mosque",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/kumasi-central-mosque/"
     },
     {
       "id": "plc-gallery-1957",
@@ -8805,7 +9592,10 @@
       "peopleIds": [],
       "summary": "A contemporary art gallery that Marwan Zakhem opened on Independence Day, 6 March 2016, and named after the year Ghana became independent. It opened in two spaces in the Kempinski Hotel Gold Coast City, also shows in the Galleria Mall next door, and opened a London gallery in October 2020 with an exhibition by Kwesi Botchway co-curated by Ekow Eshun. By 2018 it had shown Serge Attukwei Clottey, Gideon Appah, Modupeola Fadugba, Godfried Donkor, Yaw Owusu and Zohra Opoku. It holds a Cultural Week every October, and in 2021 it launched the Yaa Asantewaa Art Prize for African women artists. The writer and filmmaker Nana Oforiatta Ayim is its creative director.",
       "architecturalNotes": "The galleries are rooms inside the Kempinski Hotel Gold Coast City and its Galleria Mall on Gamel Abdul Nasser Avenue, without a building of their own.",
-      "relatedIds": [],
+      "relatedIds": [
+        "lif-yaa-asantewaa",
+        "dia-ekow-eshun"
+      ],
       "sources": [
         {
           "title": "Gallery 1957: about",
@@ -8832,7 +9622,8 @@
           "url": "https://www.openstreetmap.org/way/389939160",
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/gallery-1957/"
     },
     {
       "id": "plc-nubuke-foundation",
@@ -8850,7 +9641,11 @@
       "summary": "A Ghanaian contemporary art and cultural foundation at 7 Lome Close, East Legon, set up in April 2006 by the artist Kofi Setordji, with a second centre in Wa in the Upper West Region. It holds exhibitions, readings, film screenings, talks and workshops, and a drama evening on the last Sunday of each month. In 2014 it showed 17 final-year students of the KNUST art school, and in 2021 it showed hand-painted film posters and barbershop signs from Joseph Oduro-Frimpong's collection. The Ghana Tourism Authority named it the Greater Accra tourist attraction of the year for 2016.",
       "architecturalNotes": "The East Legon building, designed by nav_s with Bärbel Mueller and TAELON7, was planned for day and evening programmes in the grounds as well as indoors.",
       "relatedIds": [
-        "dir-nubuke"
+        "dir-nubuke",
+        "lif-kofi-setordji",
+        "pln-east-legon",
+        "sch-kwame-nkrumah-university-of-science-and-technology",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -8892,7 +9687,8 @@
           "url": "https://www.openstreetmap.org/node/2940229221",
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/nubuke-foundation/"
     },
     {
       "id": "plc-artists-alliance-gallery",
@@ -8910,7 +9706,11 @@
       ],
       "summary": "The painter Ablade Glover's gallery in La, the Accra town where he was born. It grew out of a gallery he first ran in the 1960s, was founded as the Artists Alliance Gallery in 1993, and was reopened in its present form by Kofi Annan in 2008. Besides Glover's own palette-knife paintings of lorry parks, crowded markets and the women of Ghana, it shows work by Ghanaian artists such as Owusu-Ankomah and George O. Hughes. In 2012 it published a catalogue for an exhibition of pioneers of contemporary Ghanaian art.",
       "architecturalNotes": "OpenStreetMap places the gallery building on La Road in the Kaajaanor part of La.",
-      "relatedIds": [],
+      "relatedIds": [
+        "lif-owusu-ankomah",
+        "lif-kofi-annan",
+        "pln-accra"
+      ],
       "sources": [
         {
           "title": "Ablade Glover",
@@ -8936,7 +9736,8 @@
           "url": "https://www.openstreetmap.org/way/477638315",
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/artists-alliance-gallery/"
     },
     {
       "id": "plc-dikan-center",
@@ -8952,7 +9753,9 @@
       "peopleIds": [],
       "summary": "A library of photography books, with a gallery, studio and classrooms for photography workshops, on Third Kaajaano Street in South La Estate. The photographer Paul Ninson decided to set it up in 2019 while studying at the International Center of Photography in New York, and a crowdfunding campaign by Brandon Stanton of Humans of New York paid to ship thousands of books to Accra. Dikan is Twi for take the lead. It now calls itself an African knowledge and learning institution, with a library and archives open from Tuesday to Sunday.",
       "architecturalNotes": "Amoako Boafo's artist residency dot.ateliers, designed by Adjaye Associates and opened in December 2022, stands down the same road.",
-      "relatedIds": [],
+      "relatedIds": [
+        "pln-accra"
+      ],
       "sources": [
         {
           "title": "Inside the new photography center energizing Accra's art scene",
@@ -8973,7 +9776,8 @@
           "url": "https://www.openstreetmap.org/node/14067887501",
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/dikan-center/"
     },
     {
       "id": "plc-scca-tamale",
@@ -8990,7 +9794,9 @@
       "summary": "An artist-run project space, exhibition hall, research centre, library and residency that the Tamale-born artist Ibrahim Mahama opened in March 2019. It is given to art and cultural practices of the twentieth century and works with the blaxTARLINES KUMASI network that grew from the art school at KNUST. Its shows have included In pursuit of something beautiful, perhaps..., a retrospective curated by Bernard Akoi-Jackson It is open every day except Friday.",
       "architecturalNotes": "A building on Montana Street in the Kpambegu area of Tamale, near the Second Ring Road, holding an exhibition hall and a library.",
       "relatedIds": [
-        "dir-scca-tamale"
+        "dir-scca-tamale",
+        "lif-ibrahim-mahama",
+        "sch-kwame-nkrumah-university-of-science-and-technology"
       ],
       "sources": [
         {
@@ -9025,7 +9831,8 @@
           "url": "https://www.openstreetmap.org/node/9623901127",
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/scca-tamale/"
     },
     {
       "id": "plc-red-clay-studio",
@@ -9042,7 +9849,8 @@
       "summary": "Ibrahim Mahama's studio and arts complex at Janna Kpeŋŋ, north-east of Tamale, built with the Savannah Centre for Contemporary Art and opened in September 2020. It is planned to hold archives, studios, classrooms, screening halls, a library, sound and photography studios and a gathering hall called the parliament. In 2021 Mahama spent about a million US dollars from the sale of his work on six decommissioned aeroplanes that now serve as classrooms. Some 2,000 school children visit each week for free workshops in robotics, solar energy, drone piloting and coding, and in 2022 it showed Tracy Naa Koshie Thompson's Purple Flows, a hanging of 1,000 kg of gari and other flours, in the exhibition Existing Otherwise.",
       "architecturalNotes": "Archnet gives the site as about 5,000 square metres, completed in 2020. Aircraft bodies stand among the buildings as classrooms.",
       "relatedIds": [
-        "dir-scca-tamale"
+        "dir-scca-tamale",
+        "plc-scca-tamale"
       ],
       "sources": [
         {
@@ -9084,7 +9892,8 @@
           "url": "https://www.openstreetmap.org/way/1046515880",
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/red-clay-studio/"
     },
     {
       "id": "plc-nkrumah-volini",
@@ -9101,7 +9910,8 @@
       "summary": "A grain silo from the years after independence that had stood unused since the 1960s until Ibrahim Mahama bought it in 2020. He repaired it and opened it in April 2021 as the third of his institutions in Tamale, after the Savannah Centre for Contemporary Art and Red Clay, with exhibitions and programmes for local people and the young. Ernest Sackitey is its artistic director. When the restoration found a large colony of bats in the rafters, Mahama left them in place.",
       "architecturalNotes": "A grain silo built after independence, converted by Mahama into exhibition and programme space.",
       "relatedIds": [
-        "dir-scca-tamale"
+        "dir-scca-tamale",
+        "lif-ibrahim-mahama"
       ],
       "sources": [
         {
@@ -9130,7 +9940,8 @@
           "url": "https://www.openstreetmap.org/way/1046522283",
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/nkrumah-volini/"
     },
     {
       "id": "plc-knust-faculty-of-art",
@@ -9147,7 +9958,12 @@
       "summary": "The art school of the Kwame Nkrumah University of Science and Technology, where El Anatsui took his degree in 1968, Ablade Glover was dean until 1994, Atta Kwami studied and taught, and Ibrahim Mahama was a third-year student in 2008. Its Diploma in Fine Art of 1955 followed the British National Diploma in Design. From 2003 kąrî'kạchä seid'ou's Emancipatory Art Teaching project changed the Department of Painting and Sculpture, and its tutors and graduates set up blaxTARLINES KUMASI, a project space formally established in 2015 that curates the department's end-of-year exhibitions.",
       "architecturalNotes": "The faculty stands on the KNUST campus off Osei Tutu II Boulevard in Ayigya, on the eastern side of Kumasi.",
       "relatedIds": [
-        "dir-knustspace"
+        "dir-knustspace",
+        "sch-kwame-nkrumah-university-of-science-and-technology",
+        "lif-ablade-glover",
+        "lif-ibrahim-mahama",
+        "lif-el-anatsui",
+        "lif-atta-kwami"
       ],
       "sources": [
         {
@@ -9189,7 +10005,8 @@
           "url": "https://www.openstreetmap.org/node/10719274426",
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/knust-faculty-of-art/"
     },
     {
       "id": "plc-tafi-abuife",
@@ -9212,7 +10029,8 @@
         "rec-art-of-ewe-kente-tafi-abuife",
         "plc-agbozume",
         "plc-kpetoe",
-        "fest-tafi-atome-monkey"
+        "fest-tafi-atome-monkey",
+        "kng-some"
       ],
       "sources": [
         {
@@ -9241,7 +10059,8 @@
           "url": "https://www.openstreetmap.org/search?query=Tafi%20Abuife",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/tafi-abuife/"
     },
     {
       "id": "plc-sakora-wonoo",
@@ -9264,7 +10083,13 @@
         "plc-bonwire",
         "plc-adanwomase",
         "plc-ntonso",
-        "plc-kpetoe"
+        "plc-kpetoe",
+        "crf-asante-kente-weaving",
+        "crf-agotime-kpetoe",
+        "pln-adanwomase",
+        "pln-kumasi",
+        "pln-bonwire",
+        "pln-ntonso"
       ],
       "sources": [
         {
@@ -9285,7 +10110,8 @@
           "url": "https://ir.uew.edu.gh/bitstream/handle/123456789/2939/The%20impact%20of%20kente%20weaving%20on%20the%20development%20of%20contemporary%20fashion%20in%20Ghana%20%28casestudy%20of%20bonwire%2c%20adanwomase%2c%20sakora%20wonoo%20in%20Ashanti%20Region%29.pdf?isAllowed=y&sequence=1",
           "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/sakora-wonoo/"
     },
     {
       "id": "plc-gtp-tema",
@@ -9330,7 +10156,8 @@
           "url": "https://www.openstreetmap.org/search?query=GTP%20Tema",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/gtp-tema/"
     },
     {
       "id": "plc-akosombo-textiles",
@@ -9347,7 +10174,10 @@
       "summary": "Akosombo Textiles Limited, now Akosombo Industrial Company Limited, was founded in 1967 and prints wax and fancy cloth at its factory near Akosombo. For fifty years it printed two families of design, ABC Wax designs drawn and printed in England and Java designs made in Ghana, and since 2018 it has printed both in Ghana. By 2022 its designs numbered 19,837. In 2011 it bought cotton from Ejura, Nsuta, Kwamang and Afrancho in the savannah.",
       "architecturalNotes": "A textile mill on the Volta near the Akosombo dam, in the Asuogyaman district.",
       "relatedIds": [
-        "plc-akosombo-dam"
+        "plc-akosombo-dam",
+        "pln-akosombo",
+        "pln-ejura",
+        "kng-nsuta"
       ],
       "sources": [
         {
@@ -9376,7 +10206,8 @@
           "url": "https://www.openstreetmap.org/search?query=Akosombo%20Textiles",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/akosombo-textiles/"
     },
     {
       "id": "plc-action-chapel-prayer-cathedral",
@@ -9395,7 +10226,8 @@
       "summary": "Nicholas Duncan-Williams started a prayer fellowship in his father's house in August 1979, after studying at Benson Idahosa's Bible school in Benin City, Nigeria. It grew into Christian Action Faith Ministries, known as Action Chapel International, which is credited as the first Charismatic church in Ghana founded by a Ghanaian. Some writers give that place to Redemption Hour, which Idahosa planted in Accra after a crusade in 1978. By 1996 the church had moved its headquarters to this permanent site, which it calls the Prayer Cathedral.",
       "architecturalNotes": "The cathedral stands on Spintex Road near Kotoka International Airport and is the headquarters of the United Denominations of Action Chapel International.",
       "relatedIds": [
-        "rec-aodl-mensa-otabil"
+        "rec-aodl-mensa-otabil",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -9404,7 +10236,8 @@
           "url": "https://en.wikipedia.org/wiki/Action_Chapel_International",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/action-chapel-prayer-cathedral/"
     },
     {
       "id": "plc-lighthouse-qodesh",
@@ -9423,7 +10256,10 @@
       "summary": "Dag Heward-Mills founded Lighthouse Chapel International in Accra. Wikipedia's article on the denomination gives the year as 1987 and its article on Heward-Mills gives 1988. By 1991 the church had bought a cinema hall at Korle Gonno and made it its first cathedral. The Qodesh at South Tesano is the headquarters of the group of denominations that grew from it, now called the United Denominations Originating from the Lighthouse Group of Churches, which counts more than 7,500 churches. The church has been the subject of press investigations into its treatment of pastors in Ghana and of members in Belgium, and it has taken journalists to court.",
       "architecturalNotes": "OpenStreetMap maps the building as Lighthouse Chapel International, Quodesh, on Otublohum Street.",
       "relatedIds": [
-        "rec-aodl-mensa-otabil"
+        "rec-aodl-mensa-otabil",
+        "pln-korle-gonno",
+        "pln-accra",
+        "pln-tesano"
       ],
       "sources": [
         {
@@ -9444,7 +10280,8 @@
           "url": "https://www.openstreetmap.org/way/514527353",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/lighthouse-qodesh/"
     },
     {
       "id": "plc-icgc-christ-temple",
@@ -9463,7 +10300,8 @@
       "summary": "Mensa Otabil's International Central Gospel Church was inaugurated in Accra on 26 February 1984, the second Charismatic church in Ghana after Action Chapel. Its first meeting of about twenty people was held in a small classroom, and from May 1986 it rented the Baden Powell Memorial Hall for ten years. That first congregation is now called Christ Temple. In March 2019 Otabil told the congregation it would move to a new site of 25 acres.",
       "architecturalNotes": "The complex beside ICGC Drive includes the church and the Body Temple gym and sports hall.",
       "relatedIds": [
-        "rec-aodl-mensa-otabil"
+        "rec-aodl-mensa-otabil",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -9489,7 +10327,8 @@
           "url": "https://www.openstreetmap.org/way/879762031",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/icgc-christ-temple/"
     },
     {
       "id": "plc-pentecost-convention-centre",
@@ -9508,7 +10347,11 @@
       "summary": "The Church of Pentecost built this conference centre on about 250 acres at Gomoa Fetteh, and President John Mahama opened it in May 2013 during the church's 40th General Council meeting. The church grew from the mission that James McKeown of the Apostolic Church, Bradford, began at Asamankese in 1937, and it took the name The Church of Pentecost in 1962. The centre holds the church's camp meetings and councils, and it also houses the Pentecost Theological Seminary and the Kohinta Prayer Centre.",
       "architecturalNotes": "There are four auditoriums. The Joseph Egyir-Paintsil Auditorium seats 5,000 and the Fred Diabene Walker Auditorium 3,000, with two smaller halls, conference rooms, guest rooms and a clinic.",
       "relatedIds": [
-        "wri-onyinah-akan-witchcraft"
+        "wri-onyinah-akan-witchcraft",
+        "lif-james-mckeown",
+        "pln-gomoa-fetteh",
+        "lif-john-mahama",
+        "pln-asamankese"
       ],
       "sources": [
         {
@@ -9529,7 +10372,8 @@
           "url": "https://www.openstreetmap.org/way/839771963",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/pentecost-convention-centre/"
     },
     {
       "id": "plc-st-peters-basilica-kumasi",
@@ -9549,7 +10393,9 @@
       "architecturalNotes": "The basilica stands in the Roman Hill quarter of Kumasi.",
       "relatedIds": [
         "rec-aodl-archbishop-sarpong",
-        "plc-st-joseph-basilica-elmina"
+        "plc-st-joseph-basilica-elmina",
+        "lif-peter-sarpong",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -9570,7 +10416,8 @@
           "url": "https://www.wikidata.org/wiki/Q7595206",
           "license": "CC0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/st-peters-basilica-kumasi/"
     },
     {
       "id": "plc-mozano",
@@ -9589,7 +10436,9 @@
       ],
       "summary": "Mozano, which means God's own town, is the holy city and headquarters of the Musama Disco Christo Church. Joseph Appiah, a Fante teacher and Methodist catechist, formed the church after the Methodists dismissed him for pentecostal practices, and he later took the name Jehu-Appiah. The Concise Oxford Dictionary of World Religions dates the founding to 1923, and other accounts give 1922. After Appiah died in 1948 the holy city moved to New Mozano near Gomoa Eshiem, where members come to its holy sites and monuments.",
       "architecturalNotes": "The church's government borrows from the Akan state, while its infant baptism, communion before dawn and hymns in Fante follow Methodist practice.",
-      "relatedIds": [],
+      "relatedIds": [
+        "kng-gomoa"
+      ],
       "sources": [
         {
           "title": "Musama Disco Christo",
@@ -9608,7 +10457,8 @@
           "url": "https://www.openstreetmap.org/node/8710898885",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/mozano/"
     },
     {
       "id": "plc-accra-ghana-temple",
@@ -9640,7 +10490,8 @@
           "url": "https://www.openstreetmap.org/way/295287636",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/accra-ghana-temple/"
     },
     {
       "id": "plc-tamale-central-mosque",
@@ -9675,7 +10526,8 @@
           "url": "https://www.openstreetmap.org/way/155694585",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/tamale-central-mosque/"
     },
     {
       "id": "plc-anbariya-mosque-tamale",
@@ -9693,7 +10545,9 @@
       ],
       "summary": "Yusuf Soalih Ajura, called Afa Ajura (about 1909 to 2004), founded the Anbariyya Islamic Institute in Tamale in the 1940s and led a Sunni reform movement that rejected practices he held to come from before Islam. His followers became the Anbariya Sunni Community, which Saeed Abubakr Zakaria has led since 2007, and the mosque named after Afa Ajura is its centre in Tamale.",
       "architecturalNotes": "OpenStreetMap maps it as Afa Ajura Mosque and Wikidata as Ambariya Mosque.",
-      "relatedIds": [],
+      "relatedIds": [
+        "lif-afa-ajura"
+      ],
       "sources": [
         {
           "title": "Yusuf Soalih Ajura",
@@ -9713,7 +10567,8 @@
           "url": "https://www.wikidata.org/wiki/Q121698287",
           "license": "CC0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/anbariya-mosque-tamale/"
     },
     {
       "id": "plc-madina-central-mosque",
@@ -9734,7 +10589,11 @@
       "relatedIds": [
         "plc-abossey-okai-mosque",
         "plc-ghana-national-mosque",
-        "plc-madina-market"
+        "plc-madina-market",
+        "sch-university-of-ghana",
+        "cus-ghana-jumuah",
+        "pln-madina",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -9749,7 +10608,8 @@
           "url": "https://en.wikipedia.org/wiki/Madina,_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/madina-central-mosque/"
     },
     {
       "id": "plc-antoa-nyamaa",
@@ -9770,7 +10630,10 @@
       "relatedIds": [
         "cus-asante-abosom",
         "rec-aodl-asokore-mamponghene",
-        "plc-okomfo-anokye-sword"
+        "plc-okomfo-anokye-sword",
+        "pln-kumasi",
+        "mus-sarkodie",
+        "kng-akwamu"
       ],
       "sources": [
         {
@@ -9791,7 +10654,8 @@
           "url": "https://www.openstreetmap.org/node/7467864515",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/antoa-nyamaa/"
     },
     {
       "id": "plc-malshegu-grove",
@@ -9832,7 +10696,8 @@
           "url": "https://www.openstreetmap.org/node/11123991585",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/malshegu-grove/"
     },
     {
       "id": "plc-nogokpo",
@@ -9852,7 +10717,10 @@
       "architecturalNotes": "The spokesman told the Daily Graphic that it is a temple, not a shrine, and that only animals are offered there.",
       "relatedIds": [
         "wri-wright-ewe-religion-klikor",
-        "plc-agbozume"
+        "plc-agbozume",
+        "lif-kwame-nkrumah",
+        "prs-daily-graphic",
+        "kng-some"
       ],
       "sources": [
         {
@@ -9873,7 +10741,8 @@
           "url": "https://www.openstreetmap.org/node/3253821174",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/nogokpo/"
     },
     {
       "id": "plc-lake-bosomtwe",
@@ -9892,7 +10761,10 @@
       "summary": "Lake Bosomtwe, Ghana's only natural lake, fills a meteorite crater about 10.5 kilometres across, some 30 kilometres south-east of Kumasi. The Asante hold it sacred: by tradition the souls of the dead come here to bid farewell to the earth goddess Asase Yaa, and for that reason fishing is allowed only from wooden planks. About 70,000 people live in the thirty or so villages around the shore.",
       "architecturalNotes": "Lake sediments show that the water fell so low until about 300 years ago that forest grew in the basin, which matches local tradition.",
       "relatedIds": [
-        "cus-asante-abosom"
+        "cus-asante-abosom",
+        "wri-mcleod-the-asante",
+        "cus-asante-asase-yaa-thursday",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -9901,7 +10773,8 @@
           "url": "https://en.wikipedia.org/wiki/Lake_Bosumtwi",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/lake-bosomtwe/"
     },
     {
       "id": "plc-tafi-atome",
@@ -9921,7 +10794,8 @@
       "architecturalNotes": "A new reception area, pavilions and a bamboo and wire fence were added in November 2020.",
       "relatedIds": [
         "ppl-tafi",
-        "plc-boabeng-fiema"
+        "plc-boabeng-fiema",
+        "kng-gbi"
       ],
       "sources": [
         {
@@ -9936,7 +10810,8 @@
           "url": "https://www.openstreetmap.org/node/1794371182",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/tafi-atome/"
     },
     {
       "id": "plc-bahai-centre-accra",
@@ -9956,7 +10831,8 @@
       "architecturalNotes": "OpenStreetMap maps the centre as a place of worship at number 36 Anyemi Kpakpa Road.",
       "relatedIds": [
         "plc-hindu-monastery-africa",
-        "plc-house-of-israel-synagogue"
+        "plc-house-of-israel-synagogue",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -9975,7 +10851,8 @@
           "url": "https://www.openstreetmap.org/way/713818928",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/bahai-centre-accra/"
     }
   ]
 }

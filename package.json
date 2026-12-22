@@ -12,7 +12,7 @@
     "start": "next start",
     "lint": "next lint",
     "validate": "tsx scripts/validate.ts",
-    "build:api": "tsx scripts/build-api.ts",
+    "build:api": "tsx scripts/build-api.ts && tsx scripts/build-agents.ts",
     "build:og": "tsx scripts/build-og.ts",
     "build:thumbs": "tsx scripts/build-thumbs.ts",
     "crawl": "tsx scripts/crawl-firecrawl.ts",

@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "dance",
   "count": 89,
-  "generatedAt": "2026-12-22T16:14:28.991Z",
+  "generatedAt": "2026-12-22T16:23:07.634Z",
   "data": [
     {
       "id": "dnc-adowa",
@@ -83,7 +83,10 @@
         "dir-ghana-dance-ensemble",
         "wri-nketia-drumming",
         "rec-adowa-funeral-group-2020",
-        "rec-adowa-boy-kumasi-2020"
+        "rec-adowa-boy-kumasi-2020",
+        "lif-kwabena-nketia",
+        "lng-asante-twi",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -106,7 +109,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Adowa_dance"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/adowa/"
     },
     {
       "id": "dnc-kete",
@@ -148,7 +152,10 @@
         "cus-asante-enstoolment",
         "dnc-adowa",
         "dnc-fontomfrom",
-        "dir-ghana-dance-ensemble"
+        "dir-ghana-dance-ensemble",
+        "lif-mawere-opoku",
+        "kng-asante",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -166,7 +173,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Albert_Opoku"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/kete/"
     },
     {
       "id": "dnc-fontomfrom",
@@ -227,7 +235,11 @@
         "plc-bono-manso",
         "dnc-kete",
         "dir-ghana-dance-ensemble",
-        "rec-grinnell-fontomfrom-amoanda-audio"
+        "rec-grinnell-fontomfrom-amoanda-audio",
+        "lif-mawere-opoku",
+        "kng-mankessim",
+        "kng-anomabo",
+        "kng-bono-manso"
       ],
       "sources": [
         {
@@ -245,7 +257,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Fontomfrom"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/fontomfrom/"
     },
     {
       "id": "dnc-sikyi",
@@ -271,7 +284,9 @@
         "rec-koetting-146512",
         "rec-koetting-146271",
         "dnc-highlife-dancing",
-        "dir-ghana-dance-ensemble"
+        "dir-ghana-dance-ensemble",
+        "kng-new-juaben",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -279,7 +294,8 @@
           "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
           "url": "https://ias.ug.edu.gh/content/dances"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/sikyi/"
     },
     {
       "id": "dnc-sanga",
@@ -297,7 +313,8 @@
       "summary": "Sanga was a popular Asante dance of the mid-1900s, whose drums and rhythms point to an origin in northern Ghana. The women dancers wear bustles to catch the eye of the young men, who answer with exaggerated advances. The Ghana Dance Ensemble keeps it in its repertoire as a comic, cheeky dance and compares it to the can-can.",
       "relatedIds": [
         "dnc-sikyi",
-        "dir-ghana-dance-ensemble"
+        "dir-ghana-dance-ensemble",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -305,7 +322,8 @@
           "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
           "url": "https://ias.ug.edu.gh/content/dances"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/sanga/"
     },
     {
       "id": "dnc-akom",
@@ -369,7 +387,8 @@
         "fest-akwasidae",
         "dir-ghana-dance-ensemble",
         "rec-grinnell-akom-possession",
-        "rec-grinnell-akom-audio"
+        "rec-grinnell-akom-audio",
+        "kng-anomabo"
       ],
       "sources": [
         {
@@ -387,7 +406,8 @@
           "institution": "Anomabu, Ghana: Musicking in a Fante Community (Roger Vetter), Grinnell College",
           "url": "https://vetter.sites.grinnell.edu/ghana/uncategorized/akom-audio-and-video-selections/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/akom/"
     },
     {
       "id": "dnc-asafo",
@@ -435,7 +455,8 @@
         "dnc-adzewa",
         "rec-grinnell-asafo-funeral",
         "rec-korye-asafo-flag-dance",
-        "rec-grinnell-asafo-audio"
+        "rec-grinnell-asafo-audio",
+        "kng-anomabo"
       ],
       "sources": [
         {
@@ -458,7 +479,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Asafo"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/asafo/"
     },
     {
       "id": "dnc-adzewa",
@@ -500,7 +522,10 @@
         "dnc-adowa",
         "rec-obidan-adzewa-2022",
         "rec-grinnell-adzewa-funeral",
-        "rec-grinnell-adzewa-anomabu"
+        "rec-grinnell-adzewa-anomabu",
+        "kng-mankessim",
+        "kng-anomabo",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -518,7 +543,8 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/img-1590_202201"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/adzewa/"
     },
     {
       "id": "dnc-apatampa",
@@ -572,7 +598,8 @@
         "rec-koetting-146491",
         "rec-koetting-146338",
         "rec-grinnell-apatampa-anomabu",
-        "rec-grinnell-apatampa-audio"
+        "rec-grinnell-apatampa-audio",
+        "kng-anomabo"
       ],
       "sources": [
         {
@@ -595,7 +622,8 @@
           "institution": "Graphic Online",
           "url": "https://www.graphic.com.gh/features/features/ghanaian-traditional-dances-histories-buried-in-body-movements.html"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/apatampa/"
     },
     {
       "id": "dnc-adenkum",
@@ -633,7 +661,9 @@
         "rec-koetting-146339",
         "rec-adenkum-in-play-2026",
         "rec-grinnell-adenkum-anomabu",
-        "rec-grinnell-adenkum-audio"
+        "rec-grinnell-adenkum-audio",
+        "sch-university-of-ghana",
+        "kng-anomabo"
       ],
       "sources": [
         {
@@ -646,7 +676,8 @@
           "institution": "Anomabu, Ghana: Musicking in a Fante Community (Roger Vetter), Grinnell College",
           "url": "https://vetter.sites.grinnell.edu/ghana/uncategorized/adenkum-audio-and-video-selections/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/adenkum/"
     },
     {
       "id": "dnc-kolomashie",
@@ -671,7 +702,8 @@
         "dnc-highlife-dancing",
         "rec-grinnell-kolomashie-anomabu",
         "dir-ghana-dance-ensemble",
-        "rec-grinnell-kolomashie-audio"
+        "rec-grinnell-kolomashie-audio",
+        "kng-anomabo"
       ],
       "sources": [
         {
@@ -689,7 +721,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Kpanlogo"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/kolomashie/"
     },
     {
       "id": "dnc-kpanlogo",
@@ -744,7 +777,11 @@
         "dnc-kolomashie",
         "dnc-azonto",
         "fest-homowo",
-        "dir-ghana-dance-ensemble"
+        "dir-ghana-dance-ensemble",
+        "lif-mawere-opoku",
+        "pln-jamestown",
+        "pln-accra",
+        "mus-azonto"
       ],
       "sources": [
         {
@@ -767,7 +804,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Albert_Opoku"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/kpanlogo/"
     },
     {
       "id": "dnc-kple",
@@ -811,7 +849,8 @@
           "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
           "url": "https://ias.ug.edu.gh/content/dances"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/kple/"
     },
     {
       "id": "dnc-kpatsa",
@@ -830,7 +869,9 @@
       "relatedIds": [
         "rhy-kpatsa",
         "fest-asafotufiam",
-        "dir-ghana-dance-ensemble"
+        "dir-ghana-dance-ensemble",
+        "lng-dangme",
+        "pln-big-ada"
       ],
       "sources": [
         {
@@ -838,7 +879,8 @@
           "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
           "url": "https://ias.ug.edu.gh/content/dances"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/kpatsa/"
     },
     {
       "id": "dnc-ayika",
@@ -854,7 +896,8 @@
       ],
       "summary": "Ayika is a recreational dance of the people of the Greater Accra Region. It is said to have been created by a woman who paid off her sister's debts after many demands, which she could only do once the fishermen brought in a big catch and she made her profit from it. The stances of the dance show the creditors' repeated demands.",
       "relatedIds": [
-        "dir-ghana-dance-ensemble"
+        "dir-ghana-dance-ensemble",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -862,7 +905,8 @@
           "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
           "url": "https://ias.ug.edu.gh/content/dances"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/ayika/"
     },
     {
       "id": "dnc-klama",
@@ -905,7 +949,9 @@
         "fest-dipo",
         "sto-krobo-nana-klowekis-dipo",
         "rec-koetting-146310",
-        "fest-ngmayem"
+        "fest-ngmayem",
+        "lng-klogbi",
+        "pln-dodowa"
       ],
       "sources": [
         {
@@ -913,7 +959,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Dipo"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/klama/"
     },
     {
       "id": "dnc-agbadza",
@@ -998,7 +1045,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Ewe_drumming"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/agbadza/"
     },
     {
       "id": "dnc-atsiagbekor",
@@ -1051,7 +1099,8 @@
         "rec-koetting-146236",
         "fest-hogbetsotso",
         "dnc-agbadza",
-        "dir-ghana-dance-ensemble"
+        "dir-ghana-dance-ensemble",
+        "pln-akatsi"
       ],
       "sources": [
         {
@@ -1069,7 +1118,8 @@
           "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
           "url": "https://ias.ug.edu.gh/content/dances"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/atsiagbekor/"
     },
     {
       "id": "dnc-gahu",
@@ -1125,7 +1175,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Ewe_drumming"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/gahu/"
     },
     {
       "id": "dnc-borborbor",
@@ -1165,7 +1216,8 @@
         "rhy-borborbor",
         "fest-borborbor-akpini",
         "rec-koetting-146272",
-        "dir-ghana-dance-ensemble"
+        "dir-ghana-dance-ensemble",
+        "lif-mawere-opoku"
       ],
       "sources": [
         {
@@ -1188,7 +1240,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Albert_Opoku"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/borborbor/"
     },
     {
       "id": "dnc-gota",
@@ -1213,7 +1266,8 @@
           "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
           "url": "https://ias.ug.edu.gh/content/dances"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/gota/"
     },
     {
       "id": "dnc-adzogbo",
@@ -1245,7 +1299,8 @@
       ],
       "relatedIds": [
         "dir-ghana-dance-ensemble",
-        "dir-ias-dances"
+        "dir-ias-dances",
+        "lng-french"
       ],
       "sources": [
         {
@@ -1253,7 +1308,8 @@
           "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
           "url": "https://ias.ug.edu.gh/content/dances"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/adzogbo/"
     },
     {
       "id": "dnc-bamaya",
@@ -1320,7 +1376,9 @@
         "dnc-takai",
         "dnc-tora",
         "dir-dagomba-dance-drumming",
-        "dir-ghana-dance-ensemble"
+        "dir-ghana-dance-ensemble",
+        "lng-dagbani",
+        "kng-dagbon"
       ],
       "sources": [
         {
@@ -1338,7 +1396,8 @@
           "institution": "Dagomba Dance Drumming (David Locke), Tufts University",
           "url": "https://sites.tufts.edu/dagomba/the-repertory/baamaaya-baamaaya-2/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/bamaya/"
     },
     {
       "id": "dnc-takai",
@@ -1398,7 +1457,11 @@
         "fest-damba",
         "dnc-damba",
         "dnc-tora",
-        "dir-dagomba-dance-drumming"
+        "dir-dagomba-dance-drumming",
+        "dir-ghana-dance-ensemble",
+        "lng-dagbani",
+        "lng-moore",
+        "kng-dagbon"
       ],
       "sources": [
         {
@@ -1411,7 +1474,8 @@
           "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
           "url": "https://ias.ug.edu.gh/content/dances"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/takai/"
     },
     {
       "id": "dnc-damba",
@@ -1465,7 +1529,9 @@
         "dnc-takai",
         "dir-dagomba-dance-drumming",
         "rec-damba-tamale-2016-3",
-        "rec-damba-tamale-2016-4"
+        "rec-damba-tamale-2016-4",
+        "lng-dagbani",
+        "kng-dagbon"
       ],
       "sources": [
         {
@@ -1483,7 +1549,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Damba_festival"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/damba/"
     },
     {
       "id": "dnc-tora",
@@ -1533,7 +1600,9 @@
         "dnc-takai",
         "dnc-bamaya",
         "dir-dagomba-dance-drumming",
-        "dir-ghana-dance-ensemble"
+        "dir-ghana-dance-ensemble",
+        "lng-dagbani",
+        "kng-dagbon"
       ],
       "sources": [
         {
@@ -1546,7 +1615,8 @@
           "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
           "url": "https://ias.ug.edu.gh/content/dances"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/tora/"
     },
     {
       "id": "dnc-jera",
@@ -1574,7 +1644,10 @@
       ],
       "relatedIds": [
         "rec-jera-dagbon-2020",
-        "rec-jera-tune-audio-2020"
+        "rec-jera-tune-audio-2020",
+        "lng-mampruli",
+        "kng-dagbon",
+        "lng-bimoba"
       ],
       "sources": [
         {
@@ -1592,7 +1665,8 @@
           "institution": "Royal Museum for Central Africa (RMCA), Tervuren",
           "url": "https://music.africamuseum.be/instruments/english/ghana/bimoba/samba.html"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/jera/"
     },
     {
       "id": "dnc-nagbiegu",
@@ -1629,7 +1703,9 @@
         "rec-nagbiegu-zugu-palace-2022",
         "dir-dagomba-dance-drumming",
         "rec-nagbiegu-boy-2020",
-        "rec-nagbiegu-tamale-woman-2022"
+        "rec-nagbiegu-tamale-woman-2022",
+        "kng-dagbon",
+        "kng-savelugu"
       ],
       "sources": [
         {
@@ -1647,7 +1723,8 @@
           "institution": "Wikimedia Commons",
           "url": "https://commons.wikimedia.org/wiki/File:Na%C9%A3%27_bi%C9%9B%C9%A3u_Dance.webm"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/nagbiegu/"
     },
     {
       "id": "dnc-nakohi-waa",
@@ -1677,7 +1754,8 @@
       "relatedIds": [
         "rhy-nakohi-waa",
         "rec-ddd-nakohi-waa",
-        "dir-dagomba-dance-drumming"
+        "dir-dagomba-dance-drumming",
+        "lng-dagbani"
       ],
       "sources": [
         {
@@ -1685,7 +1763,8 @@
           "institution": "Dagomba Dance Drumming (David Locke), Tufts University",
           "url": "https://sites.tufts.edu/dagomba/nakohi-waa/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/nakohi-waa/"
     },
     {
       "id": "dnc-bawa",
@@ -1714,7 +1793,9 @@
         "rec-koetting-146269",
         "rec-koetting-146483",
         "dnc-kobine",
-        "dir-ghana-dance-ensemble"
+        "dir-ghana-dance-ensemble",
+        "kng-new-juaben",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1722,7 +1803,8 @@
           "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
           "url": "https://ias.ug.edu.gh/content/dances"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/bawa/"
     },
     {
       "id": "dnc-kobine",
@@ -1760,7 +1842,9 @@
       "relatedIds": [
         "fest-kobine",
         "rec-koetting-146492",
-        "dnc-bawa"
+        "dnc-bawa",
+        "kng-new-juaben",
+        "kng-lawra"
       ],
       "sources": [
         {
@@ -1768,7 +1852,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Kobine"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/kobine/"
     },
     {
       "id": "dnc-sebire",
@@ -1802,7 +1887,8 @@
           "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
           "url": "https://ias.ug.edu.gh/content/dances"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/sebire/"
     },
     {
       "id": "dnc-nagila",
@@ -1834,7 +1920,9 @@
         "rec-nagila-dance-2019",
         "rec-koetting-146558",
         "dnc-jongo",
-        "dir-ghana-dance-ensemble"
+        "dir-ghana-dance-ensemble",
+        "lng-kasem",
+        "lng-farefare"
       ],
       "sources": [
         {
@@ -1857,7 +1945,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Nagila"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/nagila/"
     },
     {
       "id": "dnc-jongo",
@@ -1902,7 +1991,11 @@
         "rec-koetting-146646",
         "rec-koetting-146546",
         "rec-koetting-146699",
-        "dnc-nagila"
+        "dnc-nagila",
+        "kng-navrongo",
+        "lng-kasem",
+        "pln-accra",
+        "pln-legon"
       ],
       "sources": [
         {
@@ -1910,7 +2003,8 @@
           "institution": "Royal Museum for Central Africa (RMCA), Tervuren",
           "url": "https://music.africamuseum.be/instruments/english/ghana/kassena/kassena.html"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/jongo/"
     },
     {
       "id": "dnc-kundum",
@@ -1933,7 +2027,9 @@
       ],
       "relatedIds": [
         "fest-kundum",
-        "dir-ghana-dance-ensemble"
+        "dir-ghana-dance-ensemble",
+        "lng-nzema",
+        "kng-ahanta"
       ],
       "sources": [
         {
@@ -1946,7 +2042,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Kundum_Festival"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/kundum/"
     },
     {
       "id": "dnc-azonto",
@@ -1996,7 +2093,11 @@
         "dnc-alkayida",
         "dnc-kakalika",
         "plc-national-theatre",
-        "wri-ofosu-afropop-dance"
+        "wri-ofosu-afropop-dance",
+        "dia-ghanaian-diaspora",
+        "pln-accra",
+        "mus-sarkodie",
+        "pln-lapaz"
       ],
       "sources": [
         {
@@ -2004,7 +2105,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Azonto"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/azonto/"
     },
     {
       "id": "dnc-alkayida",
@@ -2050,7 +2152,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Alkayida"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/alkayida/"
     },
     {
       "id": "dnc-kakalika",
@@ -2084,7 +2187,11 @@
       ],
       "relatedIds": [
         "dnc-azonto",
-        "dnc-alkayida"
+        "dnc-alkayida",
+        "mus-dopenation",
+        "spt-black-stars",
+        "spt-asamoah-gyan",
+        "mus-afrobeats"
       ],
       "sources": [
         {
@@ -2092,7 +2199,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Kakalika"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/kakalika/"
     },
     {
       "id": "dnc-dancing-pallbearers",
@@ -2121,7 +2229,8 @@
       "relatedIds": [
         "rec-2017-bbc-dancing-pallbearers",
         "rec-2017-ap-pallbearers",
-        "cus-akan-ayie"
+        "cus-akan-ayie",
+        "kng-prampram"
       ],
       "sources": [
         {
@@ -2129,7 +2238,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Dancing_Pallbearers"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/dancing-pallbearers/"
     },
     {
       "id": "dnc-highlife-dancing",
@@ -2175,7 +2285,14 @@
         "wri-coester-highlife-unbound",
         "wri-collins-entertainment-venues",
         "dir-langlois-highlife-repertoire",
-        "rec-highlife-dancers-2016"
+        "rec-highlife-dancers-2016",
+        "mus-cape-coast-sugar-babies",
+        "mus-tempos",
+        "mus-jazz-kings",
+        "lif-et-mensah",
+        "mus-highlife",
+        "pln-accra",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -2188,7 +2305,8 @@
           "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
           "url": "https://ias.ug.edu.gh/content/dances"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/highlife-dancing/"
     },
     {
       "id": "dnc-atsia",
@@ -2226,7 +2344,9 @@
       "relatedIds": [
         "dnc-atsiagbekor",
         "dnc-adzogbo",
-        "dnc-takada"
+        "dnc-takada",
+        "dir-ghana-dance-ensemble",
+        "nat-keta-lagoon"
       ],
       "sources": [
         {
@@ -2253,7 +2373,8 @@
           "url": "https://businessdayghana.com/dance-beautiful-culture-worth-touring",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/atsia/"
     },
     {
       "id": "dnc-kinka",
@@ -2303,7 +2424,8 @@
           "url": "http://www.alokli.com/site/dances/dances.html",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/kinka/"
     },
     {
       "id": "dnc-takada",
@@ -2357,7 +2479,8 @@
           "url": "http://www.alokli.com/site/dances/dances.html",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/takada/"
     },
     {
       "id": "dnc-gadzo",
@@ -2384,7 +2507,8 @@
         "dnc-agbadza",
         "dnc-atsiagbekor",
         "rec-koetting-146340",
-        "dnc-kinka"
+        "dnc-kinka",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2412,7 +2536,8 @@
           "url": "http://www.alokli.com/site/dances/dances.html",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/gadzo/"
     },
     {
       "id": "dnc-brekete",
@@ -2460,7 +2585,8 @@
           "url": "http://www.alokli.com/site/dances/dances.html",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/brekete/"
     },
     {
       "id": "dnc-husago",
@@ -2528,7 +2654,8 @@
           "url": "https://files01.core.ac.uk/download/12206596.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/husago/"
     },
     {
       "id": "dnc-kpegisu",
@@ -2552,7 +2679,8 @@
       "relatedIds": [
         "dnc-atsiagbekor",
         "dnc-gadzo",
-        "dnc-agbadza"
+        "dnc-agbadza",
+        "kng-klikor"
       ],
       "sources": [
         {
@@ -2574,7 +2702,8 @@
           "url": "https://files01.core.ac.uk/download/12206596.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/kpegisu/"
     },
     {
       "id": "dnc-gabada",
@@ -2600,7 +2729,8 @@
       ],
       "relatedIds": [
         "dnc-borborbor",
-        "dnc-totoeme"
+        "dnc-totoeme",
+        "lng-logba"
       ],
       "sources": [
         {
@@ -2617,7 +2747,8 @@
           "year": "2014",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/gabada/"
     },
     {
       "id": "dnc-nyayito",
@@ -2651,7 +2782,8 @@
           "url": "https://pure.roehampton.ac.uk/ws/portalfiles/portal/431865/Sylvanus_Kwashie_Kuwor_Phd_thesis_Transmission_of_Anlo_Ewe_dances_with_copyright_changes.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/nyayito/"
     },
     {
       "id": "dnc-afa",
@@ -2674,7 +2806,8 @@
       ],
       "relatedIds": [
         "rhy-afa",
-        "dnc-husago"
+        "dnc-husago",
+        "cus-anlo-afa"
       ],
       "sources": [
         {
@@ -2689,7 +2822,8 @@
           "url": "https://www.teacherpaul.org/wp-content/uploads/2014/09/Afa-Divination-Storytelling-and-Music.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/afa/"
     },
     {
       "id": "dnc-totoeme",
@@ -2709,7 +2843,8 @@
         "When the Avatime revived their Amuna festival at Vane in 2010, totoeme was the main music performed, by students taught by local tradition-bearers. Ebeli found that the performance honours women for their part in sustaining the community, and that its symbols reflect how Avatime society is organised."
       ],
       "relatedIds": [
-        "dnc-gabada"
+        "dnc-gabada",
+        "kng-avatime"
       ],
       "sources": [
         {
@@ -2725,7 +2860,8 @@
           "url": "https://eajournals.org/ijasct/vol-3issue-5november",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/totoeme/"
     },
     {
       "id": "dnc-gome",
@@ -2751,7 +2887,8 @@
       "relatedIds": [
         "dnc-kpanlogo",
         "dnc-kolomashie",
-        "dnc-oge"
+        "dnc-oge",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2766,7 +2903,8 @@
           "url": "https://ghanagoods.co.uk/ga-dances",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/gome/"
     },
     {
       "id": "dnc-obonu",
@@ -2800,7 +2938,9 @@
       "relatedIds": [
         "dnc-fontomfrom",
         "fest-homowo",
-        "mus-yacub-addy"
+        "mus-yacub-addy",
+        "pln-jamestown",
+        "lif-okai-koi"
       ],
       "sources": [
         {
@@ -2821,7 +2961,8 @@
           "url": "https://www.arts.gov/honors/heritage/yacub-addy",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/obonu/"
     },
     {
       "id": "dnc-fume-fume",
@@ -2843,7 +2984,8 @@
       "summary": "Fume fume is a newer Ga dance and rhythm made by the Addy family of drummers. Godson Atsu Sokpor, quoted on German Wikipedia, credits Tettey Kojo Addy with Mustapha Tettey Addy and his brothers in Accra in the late 1960s, and says it became popular in the early 1970s; other accounts name Mustapha Tettey Addy alone. Dancers in grass skirts like those of old warriors charge into the ring on the call funtre ma ye ye yee.",
       "relatedIds": [
         "dnc-kpanlogo",
-        "mus-mustapha-tettey-addy"
+        "mus-mustapha-tettey-addy",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2858,7 +3000,8 @@
           "url": "http://www.afridance.com/repertoire.html",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/fume-fume/"
     },
     {
       "id": "dnc-tokoe",
@@ -2880,7 +3023,8 @@
         "rhy-tokoe",
         "dnc-klama",
         "fest-dipo",
-        "dnc-otofo"
+        "dnc-otofo",
+        "lng-dangme"
       ],
       "sources": [
         {
@@ -2901,7 +3045,8 @@
           "url": "http://www.alokli.com/site/dances/dances.html",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/tokoe/"
     },
     {
       "id": "dnc-otofo",
@@ -2928,7 +3073,8 @@
       "relatedIds": [
         "dnc-tokoe",
         "dnc-klama",
-        "fest-dipo"
+        "fest-dipo",
+        "lng-klogbi"
       ],
       "sources": [
         {
@@ -2937,7 +3083,8 @@
           "url": "https://tuljournals.temple.edu/index.php/imhotep/article/download/807/578",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/otofo/"
     },
     {
       "id": "dnc-kpashimo",
@@ -2963,7 +3110,9 @@
       ],
       "relatedIds": [
         "fest-homowo",
-        "dnc-kpanlogo"
+        "dnc-kpanlogo",
+        "kng-teshie",
+        "kng-nungua"
       ],
       "sources": [
         {
@@ -2985,7 +3134,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/kpashimo/"
     },
     {
       "id": "dnc-oge",
@@ -3008,7 +3158,10 @@
       "relatedIds": [
         "dnc-kpanlogo",
         "dnc-kolomashie",
-        "dnc-gome"
+        "dnc-gome",
+        "mus-mustapha-tettey-addy",
+        "lif-kwabena-nketia",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -3029,7 +3182,8 @@
           "url": "https://ghanagoods.co.uk/ga-dances",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/oge/"
     },
     {
       "id": "dnc-kinachu",
@@ -3060,7 +3214,10 @@
         }
       ],
       "relatedIds": [
-        "fest-ndipoandan"
+        "fest-ndipoandan",
+        "lng-konkomba",
+        "pln-kasoa",
+        "pln-saboba"
       ],
       "sources": [
         {
@@ -3082,7 +3239,8 @@
           "url": "https://sdcfghana.org/saboba-district",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/kinachu/"
     },
     {
       "id": "dnc-gokta",
@@ -3111,7 +3269,9 @@
         "rec-koetting-146663",
         "rec-koetting-146657",
         "rec-koetting-146666",
-        "kng-sandema"
+        "kng-sandema",
+        "lng-buli",
+        "pln-sandema"
       ],
       "sources": [
         {
@@ -3133,7 +3293,8 @@
           "url": "https://repository.library.brown.edu/api/items/bdr:146657/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/gokta/"
     },
     {
       "id": "dnc-kambon-waa",
@@ -3165,7 +3326,9 @@
       "relatedIds": [
         "dnc-nakohi-waa",
         "dnc-damba",
-        "dnc-takai"
+        "dnc-takai",
+        "kng-asante",
+        "kng-dagbon"
       ],
       "sources": [
         {
@@ -3186,7 +3349,8 @@
           "url": "https://theghanareport.com/ghana-month-historical-meanings-of-traditional-dances",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/kambon-waa/"
     },
     {
       "id": "dnc-toko",
@@ -3219,7 +3383,9 @@
       "relatedIds": [
         "fest-samanpiid",
         "dnc-yawn",
-        "mus-kologo"
+        "mus-kologo",
+        "sch-university-of-education-winneba",
+        "nat-cattle"
       ],
       "sources": [
         {
@@ -3229,7 +3395,8 @@
           "year": "2014",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/toko/"
     },
     {
       "id": "dnc-yawn",
@@ -3273,7 +3440,8 @@
           "year": "2014",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/yawn/"
     },
     {
       "id": "dnc-siti",
@@ -3299,7 +3467,11 @@
         }
       ],
       "relatedIds": [
-        "ppl-sefwi"
+        "ppl-sefwi",
+        "sch-university-of-education-winneba",
+        "kng-sefwi-wiawso",
+        "lng-sehwi",
+        "pln-asafo-kumasi"
       ],
       "sources": [
         {
@@ -3308,7 +3480,8 @@
           "url": "https://ir.uew.edu.gh/bitstream/handle/123456789/4779/Embedding%20siti%20dance%20of%20Sefwi%20people%20in%20the%20creative%20arts%20curriculum.pdf?sequence=1&isAllowed=y",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/siti/"
     },
     {
       "id": "dnc-asaadua",
@@ -3330,7 +3503,8 @@
       "relatedIds": [
         "dnc-sikyi",
         "dnc-sanga",
-        "dnc-adowa"
+        "dnc-adowa",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -3346,7 +3520,8 @@
           "url": "https://journal.ru.ac.za/index.php/africanmusic/article/download/225/164",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/asaadua/"
     },
     {
       "id": "dnc-ompe",
@@ -3384,7 +3559,10 @@
       "relatedIds": [
         "rec-koetting-146353",
         "dnc-asafo",
-        "fest-ahobaa"
+        "fest-ahobaa",
+        "pln-gomoa-fetteh",
+        "kng-effutu",
+        "pln-legon"
       ],
       "sources": [
         {
@@ -3405,7 +3583,8 @@
           "url": "https://repository.library.brown.edu/api/items/bdr:146353/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/ompe/"
     },
     {
       "id": "dnc-osoode",
@@ -3432,7 +3611,10 @@
         "rec-ck-mann-osode-medley",
         "dnc-apatampa",
         "dnc-asafo",
-        "fest-ahobaa"
+        "fest-ahobaa",
+        "sch-university-of-ghana",
+        "kng-oguaa",
+        "pln-gomoa-fetteh"
       ],
       "sources": [
         {
@@ -3453,7 +3635,8 @@
           "url": "https://abjournals.org/ajchrt/3/1/geographies-of-gomoa-fetteh-ahobaa-festival-origin-musical-performance-and-socio-cultural-impact",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/osoode/"
     },
     {
       "id": "dnc-nnwonkoro",
@@ -3482,7 +3665,10 @@
         "rec-koetting-146535",
         "rec-koetting-146789",
         "rec-nnwonkoro-ghana-ensemble-2023",
-        "dnc-adowa"
+        "dnc-adowa",
+        "kng-new-juaben",
+        "kng-nkoranza",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -3510,7 +3696,8 @@
           "url": "https://repository.library.brown.edu/api/items/bdr:146789/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/nnwonkoro/"
     },
     {
       "id": "dnc-akwaaba",
@@ -3527,7 +3714,9 @@
         "mus-pappy-kojo",
         "mus-afrobeats",
         "dnc-azonto",
-        "dnc-alkayida"
+        "dnc-alkayida",
+        "mus-patapaa",
+        "food-banku"
       ],
       "sources": [
         {
@@ -3542,7 +3731,8 @@
           "url": "https://www.okayafrica.com/interview-guiltybeatz-proves-hes-truly-different/295085",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/akwaaba/"
     },
     {
       "id": "dnc-ogyego",
@@ -3561,7 +3751,10 @@
       "summary": "Ogyego is an old social dance of the Cherepo people that, according to the programme of the first National Youth Festival of the Arts in 1974, grew out of children gathering to make music on empty cans. James Koetting recorded a group from Yeji playing it at Koforidua, with about twenty teenage girls singing over bongos, congas, apentemma, dondo, tin-can rattles and a small iron gong.",
       "relatedIds": [
         "rec-koetting-146496",
-        "fest-gyogyi"
+        "fest-gyogyi",
+        "kng-new-juaben",
+        "kng-akyode",
+        "kng-adele"
       ],
       "sources": [
         {
@@ -3582,7 +3775,8 @@
       ],
       "body": [
         "The National Commission on Culture's account of the Oti Region names a dance spelled ogyege as the dance of the Akyode, performed at outdoorings, funerals and festivals, and lists ogyege with atrikpe and didutebye among the dances that follow the evening meal at the Adele yam festival."
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/ogyego/"
     },
     {
       "id": "dnc-gingaga",
@@ -3602,7 +3796,8 @@
           "url": "https://repository.library.brown.edu/api/items/bdr:146499/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/gingaga/"
     },
     {
       "id": "dnc-pe-zara",
@@ -3626,7 +3821,9 @@
         "dnc-nagila",
         "rec-koetting-146588",
         "rec-koetting-146903",
-        "dnc-lilara"
+        "dnc-lilara",
+        "lng-kasem",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -3647,7 +3844,8 @@
           "url": "https://repository.library.brown.edu/api/items/bdr:146903/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/pe-zara/"
     },
     {
       "id": "dnc-lilara",
@@ -3665,7 +3863,9 @@
       "relatedIds": [
         "rec-koetting-146240",
         "dnc-pe-zara",
-        "dnc-jongo"
+        "dnc-jongo",
+        "kng-navrongo",
+        "lng-kasem"
       ],
       "sources": [
         {
@@ -3680,7 +3880,8 @@
           "url": "https://library.brown.edu/cds/koetting/glossary.html",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/lilara/"
     },
     {
       "id": "dnc-juntulla",
@@ -3699,7 +3900,8 @@
       "summary": "Juntulla, also called calabash jongo, is a lighter Kasena dance music in which singers accompany themselves on calabashes and metal pails, often performed after a session of jongo.",
       "relatedIds": [
         "dnc-jongo",
-        "dnc-pe-zara"
+        "dnc-pe-zara",
+        "lng-kasem"
       ],
       "sources": [
         {
@@ -3708,7 +3910,8 @@
           "url": "https://library.brown.edu/cds/koetting/glossary.html",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/juntulla/"
     },
     {
       "id": "dnc-adewu",
@@ -3728,7 +3931,9 @@
       "relatedIds": [
         "rec-koetting-146493",
         "dnc-atsiagbekor",
-        "dnc-akpi"
+        "dnc-akpi",
+        "kng-new-juaben",
+        "lng-logba"
       ],
       "sources": [
         {
@@ -3750,7 +3955,8 @@
       ],
       "body": [
         "At Logba the name is given as adevu, from ade, hunt, and vu, drum. The community once played it to welcome hunters home from killing a large animal, to thank the gods for their safety, while the hunter acted out the dangers of the chase. Today men and women dance it at chiefs' durbars to show courage, wearing a dyed smock called adewu and holding a whisk or knife, to a bell called oga and supporting drums."
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/adewu/"
     },
     {
       "id": "dnc-dia",
@@ -3786,7 +3992,9 @@
       ],
       "relatedIds": [
         "mus-kologo",
-        "dnc-gokta"
+        "dnc-gokta",
+        "sch-bolgatanga-technical-university",
+        "lng-farefare"
       ],
       "sources": [
         {
@@ -3808,7 +4016,8 @@
           "year": "2016",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/dia/"
     },
     {
       "id": "dnc-zhem",
@@ -3831,7 +4040,9 @@
       "relatedIds": [
         "fest-bugum",
         "dnc-kambon-waa",
-        "dnc-damba"
+        "dnc-damba",
+        "kng-mamprugu",
+        "kng-dagbon"
       ],
       "sources": [
         {
@@ -3846,7 +4057,8 @@
           "url": "https://en.wikipedia.org/wiki/Bugum_Chugu",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/zhem/"
     },
     {
       "id": "dnc-dugu",
@@ -3879,7 +4091,9 @@
       "relatedIds": [
         "fest-dumba",
         "fest-damba",
-        "dnc-damba"
+        "dnc-damba",
+        "pln-nalerigu",
+        "kng-wala"
       ],
       "sources": [
         {
@@ -3889,7 +4103,8 @@
           "year": "2022",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/dugu/"
     },
     {
       "id": "dnc-golob",
@@ -3927,7 +4142,8 @@
           "url": "https://en.wikipedia.org/wiki/Gologo_festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/golob/"
     },
     {
       "id": "dnc-kpana",
@@ -3956,7 +4172,8 @@
           "url": "https://theghanareport.com/ghana-month-historical-meanings-of-traditional-dances",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/kpana/"
     },
     {
       "id": "dnc-kupe",
@@ -3996,7 +4213,8 @@
           "url": "https://culturecustodian.com/5-evergreen-street-dance-styles-from-across-the-continent",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/kupe/"
     },
     {
       "id": "dnc-pilolo",
@@ -4033,7 +4251,8 @@
           "url": "https://en.wikipedia.org/wiki/Incredible_Zigi",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/pilolo/"
     },
     {
       "id": "dnc-ayabomo",
@@ -4057,7 +4276,9 @@
       ],
       "relatedIds": [
         "fest-kundum",
-        "dnc-nnwonkoro"
+        "dnc-nnwonkoro",
+        "pln-half-assini",
+        "lng-nzema"
       ],
       "sources": [
         {
@@ -4074,7 +4295,8 @@
           "year": "2026",
           "license": "CC BY-NC-ND 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/ayabomo/"
     },
     {
       "id": "dnc-akosuadontoba",
@@ -4095,7 +4317,9 @@
       "relatedIds": [
         "dnc-asafo",
         "fest-aboakyir",
-        "dnc-osoode"
+        "dnc-osoode",
+        "pln-asafo-kumasi",
+        "kng-effutu"
       ],
       "sources": [
         {
@@ -4105,7 +4329,8 @@
           "year": "2020",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/akosuadontoba/"
     },
     {
       "id": "dnc-obrim",
@@ -4125,7 +4350,8 @@
       ],
       "relatedIds": [
         "dnc-gabada",
-        "dnc-agbadza"
+        "dnc-agbadza",
+        "lng-logba"
       ],
       "sources": [
         {
@@ -4135,7 +4361,8 @@
           "year": "2015",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/obrim/"
     },
     {
       "id": "dnc-akpi",
@@ -4155,7 +4382,9 @@
       ],
       "relatedIds": [
         "dnc-adewu",
-        "dnc-atsiagbekor"
+        "dnc-atsiagbekor",
+        "lng-logba",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -4165,7 +4394,8 @@
           "year": "2015",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/akpi/"
     },
     {
       "id": "dnc-zibo",
@@ -4185,7 +4415,8 @@
       ],
       "relatedIds": [
         "dnc-obrim",
-        "dnc-gabada"
+        "dnc-gabada",
+        "lng-logba"
       ],
       "sources": [
         {
@@ -4195,7 +4426,8 @@
           "year": "2015",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/zibo/"
     },
     {
       "id": "dnc-vuga",
@@ -4215,7 +4447,8 @@
       "summary": "Vuga, also called ukunango, is a royal drum ensemble and dance that the Logba learned from the Akan, played only for chiefs' durbars, the funerals of chiefs and important people, and emergencies, when it summons people to the palace. It resembles fontomfrom but uses two atumpan and a single tall drum with no bell, and has no singing: the drums speak appellations and proverbs while the dancer, cloth tied at the waist, gestures and jumps on both feet.",
       "relatedIds": [
         "dnc-fontomfrom",
-        "dnc-akpi"
+        "dnc-akpi",
+        "lng-logba"
       ],
       "sources": [
         {
@@ -4225,7 +4458,8 @@
           "year": "2015",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/vuga/"
     },
     {
       "id": "dnc-linle",
@@ -4243,7 +4477,8 @@
       "relatedIds": [
         "rec-koetting-146649",
         "dnc-jongo",
-        "dnc-juntulla"
+        "dnc-juntulla",
+        "lng-kasem"
       ],
       "sources": [
         {
@@ -4258,7 +4493,8 @@
           "url": "https://repository.library.brown.edu/api/search/?q=abstract:Koetting&rows=1000&fl=pid,primary_title,genre,abstract",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/dance/linle/"
     }
   ]
 }

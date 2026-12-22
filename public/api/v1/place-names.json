@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "place-names",
   "count": 297,
-  "generatedAt": "2026-12-22T16:14:29.026Z",
+  "generatedAt": "2026-12-22T16:23:07.693Z",
   "data": [
     {
       "id": "pln-accra",
@@ -56,7 +56,9 @@
         "fest-homowo",
         "wri-reindorf-history",
         "wri-macdonald-gold-coast",
-        "lif-carl-christian-reindorf"
+        "lif-carl-christian-reindorf",
+        "kng-okyeame",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -71,7 +73,8 @@
           "url": "https://en.wikipedia.org/wiki/Accra",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/accra/"
     },
     {
       "id": "pln-achimota",
@@ -115,7 +118,8 @@
           "year": "2016",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/achimota/"
     },
     {
       "id": "pln-la",
@@ -150,7 +154,12 @@
         "plc-labadi-beach",
         "fest-homowo",
         "fest-afrimi-la-abese",
-        "trn-la-drivers-union-por-por"
+        "trn-la-drivers-union-por-por",
+        "dir-ghana-place-names",
+        "kng-prampram",
+        "lng-ghanaian-english",
+        "kng-la",
+        "lng-dangme"
       ],
       "sources": [
         {
@@ -165,7 +174,8 @@
           "url": "https://sites.google.com/site/ghanaplacenames/languages-locations/ga",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/la/"
     },
     {
       "id": "pln-osu",
@@ -197,7 +207,9 @@
         "plc-osu-salem",
         "plc-osu-ebenezer-church",
         "plc-osu-night-market",
-        "pln-christiansborg"
+        "pln-christiansborg",
+        "kng-osu",
+        "lng-dangme"
       ],
       "sources": [
         {
@@ -212,7 +224,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-greater-accra/korle-klottey/osu",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/osu/"
     },
     {
       "id": "pln-christiansborg",
@@ -241,7 +254,8 @@
       "relatedIds": [
         "plc-osu-castle",
         "pln-osu",
-        "kng-akwamu-seizes-christiansborg"
+        "kng-akwamu-seizes-christiansborg",
+        "lif-okai-koi"
       ],
       "sources": [
         {
@@ -250,7 +264,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-greater-accra/accra-metropolitan/christiansborg",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/christiansborg/"
     },
     {
       "id": "pln-jamestown",
@@ -277,7 +292,9 @@
         "plc-james-fort",
         "plc-jamestown-lighthouse",
         "fest-chale-wote",
-        "fest-homowo"
+        "fest-homowo",
+        "lif-johann-gottlieb-christaller",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -292,7 +309,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-greater-accra/accra-metropolitan/accra",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/jamestown/"
     },
     {
       "id": "pln-tema",
@@ -355,7 +373,8 @@
           "year": "2016",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/tema/"
     },
     {
       "id": "pln-tema-manhean",
@@ -397,7 +416,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-greater-accra/ga-west/manhean",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/tema-manhean/"
     },
     {
       "id": "pln-teshie",
@@ -449,7 +469,8 @@
           "year": "2016",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/teshie/"
     },
     {
       "id": "pln-nungua",
@@ -486,7 +507,9 @@
         "pln-ningo",
         "fest-nungua-kplejoo",
         "fest-yeleyeli-nungua",
-        "wri-reindorf-history"
+        "wri-reindorf-history",
+        "lng-dangme",
+        "kng-ningo"
       ],
       "sources": [
         {
@@ -501,7 +524,8 @@
           "url": "https://sites.google.com/site/ghanaplacenames/languages-locations/ga",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/nungua/"
     },
     {
       "id": "pln-ningo",
@@ -540,7 +564,9 @@
       ],
       "relatedIds": [
         "pln-nungua",
-        "plc-krobo-mountain"
+        "plc-krobo-mountain",
+        "lng-dangme",
+        "lng-klogbi"
       ],
       "sources": [
         {
@@ -549,7 +575,8 @@
           "url": "https://en.wikipedia.org/wiki/Old_Ningo",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/ningo/"
     },
     {
       "id": "pln-kpone",
@@ -581,7 +608,8 @@
         }
       ],
       "relatedIds": [
-        "fest-kpone-kplejoo"
+        "fest-kpone-kplejoo",
+        "lng-dangme"
       ],
       "sources": [
         {
@@ -596,7 +624,8 @@
           "url": "https://sites.google.com/site/ghanaplacenames/languages-locations/ga",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/kpone/"
     },
     {
       "id": "pln-prampram",
@@ -624,7 +653,9 @@
         }
       ],
       "relatedIds": [
-        "pln-ningo"
+        "pln-ningo",
+        "lng-dangme",
+        "kng-prampram"
       ],
       "sources": [
         {
@@ -633,7 +664,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-greater-accra/ningo-prampram/prampram",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/prampram/"
     },
     {
       "id": "pln-ada-foah",
@@ -667,7 +699,11 @@
         "plc-fort-kongenstein",
         "fest-asafotufiam",
         "crf-ada-salt-winning",
-        "wri-reindorf-history"
+        "wri-reindorf-history",
+        "dir-ghana-place-names",
+        "lng-ghanaian-english",
+        "pln-big-ada",
+        "kng-akwamu"
       ],
       "sources": [
         {
@@ -688,7 +724,8 @@
           "url": "https://en.wikipedia.org/wiki/Ada_Foah",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/ada-foah/"
     },
     {
       "id": "pln-katamanso",
@@ -718,7 +755,10 @@
       ],
       "relatedIds": [
         "kng-battle-of-katamanso",
-        "plc-dodowa-forest"
+        "plc-dodowa-forest",
+        "lng-dangme",
+        "kng-asante",
+        "pln-dodowa"
       ],
       "sources": [
         {
@@ -727,7 +767,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-greater-accra/kpone-katamanso/katamanso",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/katamanso/"
     },
     {
       "id": "pln-ashaiman",
@@ -767,7 +808,8 @@
           "url": "https://en.wikipedia.org/wiki/Ashaiman",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/ashaiman/"
     },
     {
       "id": "pln-dansoman",
@@ -806,7 +848,8 @@
           "url": "https://en.wikipedia.org/wiki/Dansoman",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/dansoman/"
     },
     {
       "id": "pln-ashongman",
@@ -830,7 +873,8 @@
         }
       ],
       "relatedIds": [
-        "pln-dansoman"
+        "pln-dansoman",
+        "pln-darkuman"
       ],
       "sources": [
         {
@@ -845,7 +889,8 @@
           "url": "https://sites.google.com/site/ghanaplacenames/languages-locations/ga",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/ashongman/"
     },
     {
       "id": "pln-kaneshie",
@@ -889,7 +934,8 @@
           "url": "https://en.wikipedia.org/wiki/Kaneshie",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/kaneshie/"
     },
     {
       "id": "pln-tesano",
@@ -927,7 +973,8 @@
           "url": "https://sites.google.com/site/ghanaplacenames/languages-locations/ga",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/tesano/"
     },
     {
       "id": "pln-sakumono",
@@ -960,7 +1007,8 @@
           "url": "https://sites.google.com/site/ghanaplacenames/languages-locations/ga",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/sakumono/"
     },
     {
       "id": "pln-korle-gonno",
@@ -1009,7 +1057,8 @@
           "url": "https://www.pulse.com.gh/news/local/5-popular-names-of-suburbs-in-accra-and-their-meanings/l0y8smh",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/korle-gonno/"
     },
     {
       "id": "pln-korle-bu",
@@ -1029,7 +1078,9 @@
       "summary": "Korle Bu means the valley of the Korle lagoon in Ga. The name came into national use with the hospital opened there in 1923 under Governor Gordon Guggisberg, now Korle Bu Teaching Hospital.",
       "relatedIds": [
         "plc-korle-lagoon",
-        "pln-korle-gonno"
+        "pln-korle-gonno",
+        "arc-korle-bu-hospital",
+        "lif-gordon-guggisberg"
       ],
       "sources": [
         {
@@ -1038,7 +1089,8 @@
           "url": "https://en.wikipedia.org/wiki/Korle-Bu_Teaching_Hospital",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/korle-bu/"
     },
     {
       "id": "pln-mamprobi",
@@ -1076,8 +1128,10 @@
         }
       ],
       "relatedIds": [
-        "pln-korle-gonno"
-      ]
+        "pln-korle-gonno",
+        "kng-mampong"
+      ],
+      "url": "https://ghanacommons.org/place-names/mamprobi/"
     },
     {
       "id": "pln-adabraka",
@@ -1107,7 +1161,8 @@
       ],
       "relatedIds": [
         "pln-nima",
-        "pln-sabon-zongo"
+        "pln-sabon-zongo",
+        "lng-hausa"
       ],
       "sources": [
         {
@@ -1123,7 +1178,8 @@
           "year": "2016",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/adabraka/"
     },
     {
       "id": "pln-sabon-zongo",
@@ -1156,7 +1212,10 @@
       "relatedIds": [
         "pln-adabraka",
         "pln-tudu",
-        "pln-nima"
+        "pln-nima",
+        "lng-hausa",
+        "pln-madina",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1171,7 +1230,8 @@
           "url": "https://en.wikipedia.org/wiki/Sabon_Zongo",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/sabon-zongo/"
     },
     {
       "id": "pln-tudu",
@@ -1195,7 +1255,9 @@
       ],
       "relatedIds": [
         "trn-tudu-station",
-        "pln-sabon-zongo"
+        "pln-sabon-zongo",
+        "lng-hausa",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1204,7 +1266,8 @@
           "url": "https://sites.google.com/site/ghanaplacenames/languages-locations/ga",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/tudu/"
     },
     {
       "id": "pln-nima",
@@ -1238,7 +1301,10 @@
       ],
       "relatedIds": [
         "plc-nima-market",
-        "pln-adabraka"
+        "pln-adabraka",
+        "lng-arabic",
+        "lng-fulfulde",
+        "lng-hausa"
       ],
       "sources": [
         {
@@ -1254,7 +1320,8 @@
           "year": "2016",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/nima/"
     },
     {
       "id": "pln-madina",
@@ -1291,7 +1358,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-greater-accra/la-nkwantanang-madina/madina",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/madina/"
     },
     {
       "id": "pln-shiashie",
@@ -1323,7 +1391,8 @@
         }
       ],
       "relatedIds": [
-        "pln-madina"
+        "pln-madina",
+        "dir-ghana-place-names"
       ],
       "sources": [
         {
@@ -1338,7 +1407,8 @@
           "url": "https://sites.google.com/site/ghanaplacenames/languages-locations/ga",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/shiashie/"
     },
     {
       "id": "pln-alajo",
@@ -1385,8 +1455,11 @@
         }
       ],
       "relatedIds": [
-        "pln-kotobabi"
-      ]
+        "pln-kotobabi",
+        "pln-nsawam",
+        "pln-accra"
+      ],
+      "url": "https://ghanacommons.org/place-names/alajo/"
     },
     {
       "id": "pln-mataheko",
@@ -1425,8 +1498,11 @@
         }
       ],
       "relatedIds": [
-        "pln-dansoman"
-      ]
+        "pln-dansoman",
+        "prs-the-mirror",
+        "pln-accra"
+      ],
+      "url": "https://ghanacommons.org/place-names/mataheko/"
     },
     {
       "id": "pln-dzorwulu",
@@ -1470,7 +1546,8 @@
       ],
       "relatedIds": [
         "pln-abelenkpe"
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/dzorwulu/"
     },
     {
       "id": "pln-legon",
@@ -1496,7 +1573,9 @@
       ],
       "relatedIds": [
         "plc-legon-archaeology-museum",
-        "pln-la"
+        "pln-la",
+        "sch-university-of-ghana",
+        "dir-ghana-place-names"
       ],
       "sources": [
         {
@@ -1511,7 +1590,8 @@
           "url": "https://blog.meqasa.com/how-accra-neighbourhoods-got-their-names/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/legon/"
     },
     {
       "id": "pln-ayawaso",
@@ -1536,7 +1616,10 @@
       ],
       "relatedIds": [
         "plc-ayawaso",
-        "kng-ga-state"
+        "kng-ga-state",
+        "dir-ghana-place-names",
+        "pln-accra",
+        "lif-okai-koi"
       ],
       "sources": [
         {
@@ -1545,7 +1628,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-greater-accra/ayawaso-west/ayawaso",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/ayawaso/"
     },
     {
       "id": "pln-adentan",
@@ -1586,7 +1670,8 @@
       ],
       "relatedIds": [
         "pln-madina"
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/adentan/"
     },
     {
       "id": "pln-ablekuma",
@@ -1611,8 +1696,10 @@
         }
       ],
       "relatedIds": [
-        "pln-dansoman"
-      ]
+        "pln-dansoman",
+        "pln-accra"
+      ],
+      "url": "https://ghanacommons.org/place-names/ablekuma/"
     },
     {
       "id": "pln-haatso",
@@ -1648,7 +1735,8 @@
       ],
       "relatedIds": [
         "pln-kwabenya"
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/haatso/"
     },
     {
       "id": "pln-kokomlemle",
@@ -1680,7 +1768,8 @@
           "url": "https://en.wikipedia.org/wiki/Kokomlemle",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/kokomlemle/"
     },
     {
       "id": "pln-lapaz",
@@ -1709,8 +1798,10 @@
         }
       ],
       "relatedIds": [
-        "pln-achimota"
-      ]
+        "pln-achimota",
+        "pln-nsawam"
+      ],
+      "url": "https://ghanacommons.org/place-names/lapaz/"
     },
     {
       "id": "pln-cantonments",
@@ -1732,7 +1823,8 @@
           "url": "https://blog.meqasa.com/how-accra-neighbourhoods-got-their-names/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/cantonments/"
     },
     {
       "id": "pln-kwame-nkrumah-circle",
@@ -1751,7 +1843,8 @@
       "summary": "Circle is named after Kwame Nkrumah, Ghana's first president. The roundabout became a three-level interchange in 2016, and Accra people still call the whole district around it Circle.",
       "relatedIds": [
         "lif-kwame-nkrumah",
-        "trn-circle-odawna-station"
+        "trn-circle-odawna-station",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1760,7 +1853,8 @@
           "url": "https://en.wikipedia.org/wiki/Kwame_Nkrumah_Interchange",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/kwame-nkrumah-circle/"
     },
     {
       "id": "pln-burma-camp",
@@ -1777,7 +1871,8 @@
       ],
       "summary": "Burma Camp, the main army base in Accra, is named after the Burma campaign of the Second World War, in which West African troops fought. It was first called Giffard Camp after General Sir George Giffard, commander in West Africa from 1940, who later led the 11th Army Group in Burma. The name was changed after independence.",
       "relatedIds": [
-        "pln-cantonments"
+        "pln-cantonments",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1786,7 +1881,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-greater-accra/la-dade-kotopon/burma-camp",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/burma-camp/"
     },
     {
       "id": "pln-abokobi",
@@ -1830,7 +1926,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-greater-accra/ga-east/abokobi",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/abokobi/"
     },
     {
       "id": "pln-dodowa",
@@ -1849,7 +1946,9 @@
       "relatedIds": [
         "plc-dodowa-forest",
         "kng-battle-of-katamanso",
-        "pln-katamanso"
+        "pln-katamanso",
+        "dir-ghana-place-names",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -1858,7 +1957,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-greater-accra/shai-osudoku/dodowa",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/dodowa/"
     },
     {
       "id": "pln-weija",
@@ -1891,7 +1991,8 @@
       ],
       "relatedIds": [
         "pln-kasoa"
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/weija/"
     },
     {
       "id": "pln-big-ada",
@@ -1922,7 +2023,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-greater-accra/ada-east/big-ada",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/big-ada/"
     },
     {
       "id": "pln-oyarifa",
@@ -1958,8 +2060,10 @@
         }
       ],
       "relatedIds": [
-        "pln-adentan"
-      ]
+        "pln-adentan",
+        "kng-asante"
+      ],
+      "url": "https://ghanacommons.org/place-names/oyarifa/"
     },
     {
       "id": "pln-adjiringanor",
@@ -1986,7 +2090,8 @@
         }
       ],
       "relatedIds": [
-        "pln-tesano"
+        "pln-tesano",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2001,7 +2106,8 @@
           "url": "https://sites.google.com/site/ghanaplacenames/languages-locations/ga",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/adjiringanor/"
     },
     {
       "id": "pln-kotobabi",
@@ -2030,8 +2136,10 @@
         }
       ],
       "relatedIds": [
-        "pln-alajo"
-      ]
+        "pln-alajo",
+        "pln-accra"
+      ],
+      "url": "https://ghanacommons.org/place-names/kotobabi/"
     },
     {
       "id": "pln-darkuman",
@@ -2056,7 +2164,8 @@
       ],
       "relatedIds": [
         "pln-dansoman",
-        "pln-ashongman"
+        "pln-ashongman",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2071,7 +2180,8 @@
           "url": "https://sites.google.com/site/ghanaplacenames/languages-locations/ga",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/darkuman/"
     },
     {
       "id": "pln-abelenkpe",
@@ -2107,8 +2217,10 @@
         }
       ],
       "relatedIds": [
-        "pln-dzorwulu"
-      ]
+        "pln-dzorwulu",
+        "dir-ghana-place-names"
+      ],
+      "url": "https://ghanacommons.org/place-names/abelenkpe/"
     },
     {
       "id": "pln-ashaley-botwe",
@@ -2126,7 +2238,10 @@
       ],
       "summary": "Ashaley Botwe is named after its founder, Nii Ashale Botwe, a hunter and herbalist from Teshie who is said to have settled there around 1600 in search of fertile land. The story goes that he drove off Zabrama and Mossi people he found there and brought sick people to live with him.",
       "relatedIds": [
-        "pln-teshie"
+        "pln-teshie",
+        "sch-mfantsipim-school",
+        "kng-teshie",
+        "lng-moore"
       ],
       "sources": [
         {
@@ -2135,7 +2250,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-greater-accra/adentan-municipal/ashaley-botwe",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/ashaley-botwe/"
     },
     {
       "id": "pln-kwabenya",
@@ -2163,8 +2279,10 @@
         }
       ],
       "relatedIds": [
-        "pln-haatso"
-      ]
+        "pln-haatso",
+        "pln-accra"
+      ],
+      "url": "https://ghanacommons.org/place-names/kwabenya/"
     },
     {
       "id": "pln-east-legon",
@@ -2178,7 +2296,9 @@
       "summary": "East Legon is named for its position east of the University of Ghana at Legon, as are West and North Legon. It is now one of the most sought-after residential areas of Accra.",
       "relatedIds": [
         "pln-legon",
-        "pln-shiashie"
+        "pln-shiashie",
+        "sch-university-of-ghana",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2187,7 +2307,8 @@
           "url": "https://blog.meqasa.com/how-accra-neighbourhoods-got-their-names/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/east-legon/"
     },
     {
       "id": "pln-kumasi",
@@ -2239,7 +2360,9 @@
         "plc-kejetia-market",
         "fest-akwasidae",
         "wri-rattray-ashanti-proverbs",
-        "wri-rattray-law-constitution"
+        "wri-rattray-law-constitution",
+        "pln-fomena",
+        "kng-kumawu"
       ],
       "sources": [
         {
@@ -2254,7 +2377,8 @@
           "url": "https://en.wikipedia.org/wiki/Kumasi",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/kumasi/"
     },
     {
       "id": "pln-kumawu",
@@ -2286,7 +2410,9 @@
       "relatedIds": [
         "pln-kumasi",
         "lif-okomfo-anokye",
-        "wri-rattray-law-constitution"
+        "wri-rattray-law-constitution",
+        "dir-ghana-place-names",
+        "nat-asantemanso"
       ],
       "sources": [
         {
@@ -2295,7 +2421,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ashanti/sekyere-kumawu/kumawu",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/kumawu/"
     },
     {
       "id": "pln-bantama",
@@ -2330,7 +2457,8 @@
         "pln-kumasi",
         "kng-golden-stool",
         "kng-akan-divisional-chiefs",
-        "plc-breman-royal-mausoleum"
+        "plc-breman-royal-mausoleum",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -2339,7 +2467,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ashanti/kumasi-metropolitan/bantama",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/bantama/"
     },
     {
       "id": "pln-asafo-kumasi",
@@ -2364,7 +2493,8 @@
       ],
       "relatedIds": [
         "pln-kumasi",
-        "kng-asafo"
+        "kng-asafo",
+        "dir-ghana-place-names"
       ],
       "sources": [
         {
@@ -2373,7 +2503,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ashanti/kumasi-metropolitan/asafo",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/asafo-kumasi/"
     },
     {
       "id": "pln-suame",
@@ -2423,7 +2554,8 @@
           "url": "https://en.wikipedia.org/wiki/Suame_Magazine,_Kumasi",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/suame/"
     },
     {
       "id": "pln-asokwa",
@@ -2453,7 +2585,8 @@
       ],
       "relatedIds": [
         "pln-kumasi",
-        "kng-asante"
+        "kng-asante",
+        "dir-ghana-place-names"
       ],
       "sources": [
         {
@@ -2462,7 +2595,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ashanti/asokwa-municipal/asokwa",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/asokwa/"
     },
     {
       "id": "pln-old-tafo",
@@ -2507,7 +2641,8 @@
           "url": "https://en.wikipedia.org/wiki/Tafo",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/old-tafo/"
     },
     {
       "id": "pln-kwadaso",
@@ -2531,7 +2666,8 @@
         }
       ],
       "relatedIds": [
-        "pln-kumasi"
+        "pln-kumasi",
+        "dir-ghana-place-names"
       ],
       "sources": [
         {
@@ -2540,7 +2676,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ashanti/kwadaso-municipal/kwadaso",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/kwadaso/"
     },
     {
       "id": "pln-ayigya",
@@ -2569,7 +2706,8 @@
         }
       ],
       "relatedIds": [
-        "pln-kumasi"
+        "pln-kumasi",
+        "dir-ghana-place-names"
       ],
       "sources": [
         {
@@ -2578,7 +2716,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ashanti/oforikrom-municipal/ayigya",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/ayigya/"
     },
     {
       "id": "pln-mampong-ashanti",
@@ -2613,7 +2752,8 @@
       "relatedIds": [
         "kng-asante",
         "kng-akan-divisional-chiefs",
-        "pln-akuapem-mampong"
+        "pln-akuapem-mampong",
+        "kng-mampong"
       ],
       "sources": [
         {
@@ -2628,7 +2768,8 @@
           "url": "https://en.wikipedia.org/wiki/Mampong",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/mampong-ashanti/"
     },
     {
       "id": "pln-ejisu",
@@ -2676,7 +2817,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ashanti/ejisu-municipal/ejisu",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/ejisu/"
     },
     {
       "id": "pln-obuasi",
@@ -2706,7 +2848,8 @@
         }
       ],
       "relatedIds": [
-        "plc-obuasi-gold-mine"
+        "plc-obuasi-gold-mine",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -2715,7 +2858,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ashanti/obuasi-municipal/obuasi",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/obuasi/"
     },
     {
       "id": "pln-kokofu",
@@ -2751,7 +2895,8 @@
         "kng-asante",
         "plc-kokofu-anyinam",
         "lif-prempeh-i",
-        "wri-ellis-tshi-speaking"
+        "wri-ellis-tshi-speaking",
+        "nat-asantemanso"
       ],
       "sources": [
         {
@@ -2766,7 +2911,8 @@
           "url": "https://en.wikipedia.org/wiki/Kokofu",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/kokofu/"
     },
     {
       "id": "pln-juaben",
@@ -2802,7 +2948,8 @@
       "relatedIds": [
         "kng-asante",
         "pln-ntonso",
-        "wri-rattray-law-constitution"
+        "wri-rattray-law-constitution",
+        "nat-asantemanso"
       ],
       "sources": [
         {
@@ -2811,7 +2958,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ashanti/juaben-municipal/juaben",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/juaben/"
     },
     {
       "id": "pln-bonwire",
@@ -2839,7 +2987,9 @@
         "plc-bonwire",
         "fest-bonwire-kente",
         "crf-asante-kente-weaving",
-        "pln-ejisu"
+        "pln-ejisu",
+        "dir-ghana-place-names",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -2848,7 +2998,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ashanti/ejisu-municipal/bonwire",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/bonwire/"
     },
     {
       "id": "pln-ntonso",
@@ -2892,7 +3043,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ashanti/kwabre-east/ntonso",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/ntonso/"
     },
     {
       "id": "pln-ahwiaa",
@@ -2920,7 +3072,9 @@
         "plc-ahwiaa",
         "crf-stool-carving",
         "crf-akuaba-carving",
-        "lif-okomfo-anokye"
+        "lif-okomfo-anokye",
+        "dir-ghana-place-names",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -2929,7 +3083,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ashanti/kwabre-east/ahwiaa",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/ahwiaa/"
     },
     {
       "id": "pln-adanwomase",
@@ -2975,7 +3130,8 @@
           "url": "https://en.wikipedia.org/wiki/Adanwomase",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/adanwomase/"
     },
     {
       "id": "pln-konongo",
@@ -3018,7 +3174,8 @@
       ],
       "relatedIds": [
         "pln-juaso"
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/konongo/"
     },
     {
       "id": "pln-agogo",
@@ -3038,7 +3195,8 @@
       "relatedIds": [
         "plc-agogo-hospital",
         "fest-golden-plantain-agogo",
-        "kng-akwamu"
+        "kng-akwamu",
+        "dir-ghana-place-names"
       ],
       "sources": [
         {
@@ -3047,7 +3205,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ashanti/asante-akim-north/agogo",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/agogo/"
     },
     {
       "id": "pln-offinso",
@@ -3076,7 +3235,9 @@
       ],
       "relatedIds": [
         "kng-asante",
-        "pln-dunkwa-on-offin"
+        "pln-dunkwa-on-offin",
+        "nat-ofin-river",
+        "kng-adanse"
       ],
       "sources": [
         {
@@ -3091,7 +3252,8 @@
           "url": "https://en.wikipedia.org/wiki/Offinso",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/offinso/"
     },
     {
       "id": "pln-ejura",
@@ -3124,7 +3286,8 @@
       ],
       "relatedIds": [
         "fest-odwira",
-        "wri-rattray-ashanti-proverbs"
+        "wri-rattray-ashanti-proverbs",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -3133,7 +3296,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ashanti/ejura-sekyedumase/ejura",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/ejura/"
     },
     {
       "id": "pln-effiduase-ashanti",
@@ -3170,8 +3334,11 @@
         }
       ],
       "relatedIds": [
-        "pln-juapong"
-      ]
+        "pln-juapong",
+        "dir-ghana-place-names",
+        "kng-asante"
+      ],
+      "url": "https://ghanacommons.org/place-names/effiduase-ashanti/"
     },
     {
       "id": "pln-bekwai",
@@ -3202,7 +3369,9 @@
       ],
       "relatedIds": [
         "kng-asante",
-        "pln-juaben"
+        "pln-juaben",
+        "kng-asumegya",
+        "kng-juaben"
       ],
       "sources": [
         {
@@ -3211,7 +3380,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ashanti/bekwai-municipal/bekwai",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/bekwai/"
     },
     {
       "id": "pln-fomena",
@@ -3251,7 +3421,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ashanti/adansi-north/fomena",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/fomena/"
     },
     {
       "id": "pln-dompoase-adansi",
@@ -3278,7 +3449,9 @@
         "kng-adanse",
         "pln-fomena",
         "pln-edubiase",
-        "wri-biss-relief-of-kumasi"
+        "wri-biss-relief-of-kumasi",
+        "dir-ghana-place-names",
+        "kng-denkyira"
       ],
       "sources": [
         {
@@ -3287,7 +3460,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ashanti/adansi-north/dompoase",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/dompoase-adansi/"
     },
     {
       "id": "pln-edubiase",
@@ -3330,7 +3504,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ashanti/adansi-north/edubiase",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/edubiase/"
     },
     {
       "id": "pln-akrokerri",
@@ -3373,7 +3548,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ashanti/adansi-north/akrokeri",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/akrokerri/"
     },
     {
       "id": "pln-feyiase",
@@ -3409,7 +3585,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ashanti/bosomtwe/feyiase",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/feyiase/"
     },
     {
       "id": "pln-kuntanase",
@@ -3433,7 +3610,8 @@
         }
       ],
       "relatedIds": [
-        "plc-lake-bosomtwe"
+        "plc-lake-bosomtwe",
+        "kng-sampa"
       ],
       "sources": [
         {
@@ -3442,7 +3620,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ashanti/bosomtwe/kuntanase",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/kuntanase/"
     },
     {
       "id": "pln-juaso",
@@ -3474,7 +3653,9 @@
         }
       ],
       "relatedIds": [
-        "pln-konongo"
+        "pln-konongo",
+        "dir-ghana-place-names",
+        "kng-adanse"
       ],
       "sources": [
         {
@@ -3483,7 +3664,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ashanti/asante-akim-south/juaso",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/juaso/"
     },
     {
       "id": "pln-asumegya",
@@ -3513,7 +3695,8 @@
       "relatedIds": [
         "kng-asante",
         "pln-bekwai",
-        "wri-rattray-law-constitution"
+        "wri-rattray-law-constitution",
+        "nat-asantemanso"
       ],
       "sources": [
         {
@@ -3522,7 +3705,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ashanti/bekwai-municipal/essumeja",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/asumegya/"
     },
     {
       "id": "pln-asawase",
@@ -3550,7 +3734,8 @@
       ],
       "relatedIds": [
         "plc-asawase-shrine",
-        "pln-kumasi"
+        "pln-kumasi",
+        "dir-ghana-place-names"
       ],
       "sources": [
         {
@@ -3559,7 +3744,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ashanti/asokore-mampong-municipal/asawase",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/asawase/"
     },
     {
       "id": "pln-pankrono",
@@ -3601,7 +3787,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ashanti/old-tafo-municipal/pankrono",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/pankrono/"
     },
     {
       "id": "pln-barekese",
@@ -3625,7 +3812,9 @@
         }
       ],
       "relatedIds": [
-        "nat-abusua-animals"
+        "nat-abusua-animals",
+        "lif-kwame-arhin",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -3634,7 +3823,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ashanti/atwima-nwabiagya-north/barekese",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/barekese/"
     },
     {
       "id": "pln-jachie",
@@ -3662,8 +3852,10 @@
         }
       ],
       "relatedIds": [
-        "pln-kuntanase"
-      ]
+        "pln-kuntanase",
+        "kng-asante"
+      ],
+      "url": "https://ghanacommons.org/place-names/jachie/"
     },
     {
       "id": "pln-asokore-mampong",
@@ -3693,7 +3885,9 @@
       ],
       "relatedIds": [
         "pln-mampong-ashanti",
-        "wri-reindorf-history"
+        "wri-reindorf-history",
+        "kng-agona",
+        "kng-mampong"
       ],
       "sources": [
         {
@@ -3702,7 +3896,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ashanti/asokore-mampong-municipal/asokore-mampong",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/asokore-mampong/"
     },
     {
       "id": "pln-koforidua",
@@ -3758,7 +3953,8 @@
           "url": "https://en.wikipedia.org/wiki/Koforidua",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/koforidua/"
     },
     {
       "id": "pln-kukurantumi",
@@ -3797,7 +3993,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-eastern/abuakwa-north/kukurantumi",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/kukurantumi/"
     },
     {
       "id": "pln-nkawkaw",
@@ -3840,7 +4037,8 @@
         "kng-kwahu",
         "pln-abetifi",
         "trn-nkawkaw-station",
-        "fest-kwahu-easter"
+        "fest-kwahu-easter",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -3849,7 +4047,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-eastern/kwahu-west/nkawkaw",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/nkawkaw/"
     },
     {
       "id": "pln-abetifi",
@@ -3899,7 +4098,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-eastern/kwahu-east/abetifi",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/abetifi/"
     },
     {
       "id": "pln-mpraeso",
@@ -3938,7 +4138,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-eastern/kwahu-south/mpraeso",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/mpraeso/"
     },
     {
       "id": "pln-kwahu-tafo",
@@ -3976,7 +4177,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-eastern/kwahu-east/kwahu-tafo",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/kwahu-tafo/"
     },
     {
       "id": "pln-obo-kwahu",
@@ -4003,7 +4205,8 @@
         }
       ],
       "relatedIds": [
-        "kng-kwahu"
+        "kng-kwahu",
+        "dir-ghana-place-names"
       ],
       "sources": [
         {
@@ -4012,7 +4215,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-eastern/kwahu-south/obo",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/obo-kwahu/"
     },
     {
       "id": "pln-akropong-akuapem",
@@ -4057,7 +4261,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-eastern/akuapem-north/akropong",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/akropong-akuapem/"
     },
     {
       "id": "pln-akuapem-mampong",
@@ -4092,7 +4297,8 @@
       "relatedIds": [
         "kng-akuapem",
         "plc-tetteh-quarshie-farm",
-        "pln-mampong-ashanti"
+        "pln-mampong-ashanti",
+        "kng-mampong"
       ],
       "sources": [
         {
@@ -4107,7 +4313,8 @@
           "url": "https://en.wikipedia.org/wiki/Akuapim-Mampong",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/akuapem-mampong/"
     },
     {
       "id": "pln-aburi",
@@ -4149,7 +4356,8 @@
         "plc-aburi-craft-village",
         "crf-aburi",
         "kng-akuapem",
-        "pln-atweasin"
+        "pln-atweasin",
+        "kng-agona"
       ],
       "sources": [
         {
@@ -4164,7 +4372,8 @@
           "url": "https://en.wikipedia.org/wiki/Aburi",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/aburi/"
     },
     {
       "id": "pln-atweasin",
@@ -4203,7 +4412,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-eastern/akuapem-south/atweasin",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/atweasin/"
     },
     {
       "id": "pln-peduase",
@@ -4233,7 +4443,9 @@
       ],
       "relatedIds": [
         "plc-peduase-lodge",
-        "food-akpeteshie"
+        "food-akpeteshie",
+        "lif-nii-amaa-ollennu",
+        "kng-akuapem"
       ],
       "sources": [
         {
@@ -4242,7 +4454,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-eastern/akuapem-south/peduase",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/peduase/"
     },
     {
       "id": "pln-larteh",
@@ -4277,7 +4490,8 @@
       ],
       "relatedIds": [
         "kng-akuapem",
-        "pln-la"
+        "pln-la",
+        "kng-akwamu"
       ],
       "sources": [
         {
@@ -4286,7 +4500,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-eastern/akuapem-north/larteh",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/larteh/"
     },
     {
       "id": "pln-apirede",
@@ -4307,7 +4522,10 @@
       "summary": "Apirede is one of the five Okere towns of Akuapem, whose people speak Kyerepon. Ghana Place Names lists four readings, from a hiding place or a safe haven in Kyerepon to the Akan for 'place of the wounded' or 'place of defence', the final -de being a locative. Michelle Gilbert recorded that the people came from Abiriw.",
       "relatedIds": [
         "kng-akuapem",
-        "pln-adukrom"
+        "pln-adukrom",
+        "dir-ghana-place-names",
+        "lng-cherepon",
+        "pln-abiriw"
       ],
       "sources": [
         {
@@ -4316,7 +4534,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-eastern/okere/apirede",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/apirede/"
     },
     {
       "id": "pln-adukrom",
@@ -4342,7 +4561,9 @@
       "relatedIds": [
         "kng-akuapem",
         "pln-apirede",
-        "wri-reindorf-history"
+        "wri-reindorf-history",
+        "lng-akyem",
+        "lng-cherepon"
       ],
       "sources": [
         {
@@ -4351,7 +4572,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-eastern/okere/adukrom",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/adukrom/"
     },
     {
       "id": "pln-kibi",
@@ -4388,7 +4610,8 @@
         "kng-akyem-abuakwa",
         "plc-ofori-panin-fie",
         "plc-kyebi-presbyterian-church",
-        "fest-ohum"
+        "fest-ohum",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -4403,7 +4626,8 @@
           "url": "https://en.wikipedia.org/wiki/Kibi,_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/kibi/"
     },
     {
       "id": "pln-anyinam",
@@ -4435,7 +4659,8 @@
         }
       ],
       "relatedIds": [
-        "kng-akyem-abuakwa"
+        "kng-akyem-abuakwa",
+        "dir-ghana-place-names"
       ],
       "sources": [
         {
@@ -4444,7 +4669,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-eastern/atiwa-east/anyinam",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/anyinam/"
     },
     {
       "id": "pln-bunso",
@@ -4482,7 +4708,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-eastern/abuakwa-south/bunso",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/bunso/"
     },
     {
       "id": "pln-begoro",
@@ -4515,7 +4742,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-eastern/fanteakwa-north/begoro",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/begoro/"
     },
     {
       "id": "pln-akim-oda",
@@ -4538,7 +4766,10 @@
       "relatedIds": [
         "plc-big-tree-oda",
         "fest-odwira-akyem-kotoku",
-        "pln-akim-swedru"
+        "pln-akim-swedru",
+        "kng-akyem-kotoku",
+        "lng-akyem",
+        "kng-adanse"
       ],
       "sources": [
         {
@@ -4553,7 +4784,8 @@
           "url": "https://en.wikipedia.org/wiki/Akim_Oda",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/akim-oda/"
     },
     {
       "id": "pln-asamankese",
@@ -4595,7 +4827,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-eastern/west-akim/asamankese",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/asamankese/"
     },
     {
       "id": "pln-akwatia",
@@ -4644,7 +4877,8 @@
           "url": "https://en.wikipedia.org/wiki/Akwatia",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/akwatia/"
     },
     {
       "id": "pln-nsawam",
@@ -4676,7 +4910,8 @@
         }
       ],
       "relatedIds": [
-        "fest-odwira-adoagyiri"
+        "fest-odwira-adoagyiri",
+        "kng-akyem-kotoku"
       ],
       "sources": [
         {
@@ -4685,7 +4920,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-eastern/nsawam-adoagyiri/nsawam",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/nsawam/"
     },
     {
       "id": "pln-suhum",
@@ -4703,7 +4939,9 @@
       "summary": "Suhum is named after the Suhum stream. Migrant farmers from Amanokrom in Akuapem, led by Panyin Kwame Obeng, bought the land from the Okyenhene Amoako Atta II, who reigned from 1887 to 1911, and lived in scattered hamlets until the heads agreed to build a common town by the stream.",
       "relatedIds": [
         "fest-odwira-suhum",
-        "kng-akyem-abuakwa"
+        "kng-akyem-abuakwa",
+        "pln-amanokrom",
+        "kng-akuapem"
       ],
       "sources": [
         {
@@ -4712,7 +4950,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-eastern/suhum-municipal/suhum",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/suhum/"
     },
     {
       "id": "pln-somanya",
@@ -4753,7 +4992,8 @@
           "url": "https://en.wikipedia.org/wiki/Somanya",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/somanya/"
     },
     {
       "id": "pln-krobo-odumase",
@@ -4790,7 +5030,9 @@
         "plc-odumase-krobo-beads",
         "crf-odumase-krobo",
         "cus-krobo-dipo",
-        "plc-krobo-mountain"
+        "plc-krobo-mountain",
+        "nat-odum",
+        "lng-klogbi"
       ],
       "sources": [
         {
@@ -4805,7 +5047,8 @@
           "url": "https://sites.google.com/site/ghanaplacenames/peoples-states/ga-dangme",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/krobo-odumase/"
     },
     {
       "id": "pln-kpong",
@@ -4830,7 +5073,8 @@
       ],
       "relatedIds": [
         "pln-kpone",
-        "wri-zimmermann-ga-grammar"
+        "wri-zimmermann-ga-grammar",
+        "lng-dangme"
       ],
       "sources": [
         {
@@ -4839,7 +5083,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-eastern/lower-manya-krobo/kpong",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/kpong/"
     },
     {
       "id": "pln-akosombo",
@@ -4870,7 +5115,8 @@
       "relatedIds": [
         "plc-akosombo-dam",
         "plc-adomi-bridge",
-        "nat-volta-river"
+        "nat-volta-river",
+        "kng-akuapem"
       ],
       "sources": [
         {
@@ -4879,7 +5125,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-eastern/asuogyaman/akosombo",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/akosombo/"
     },
     {
       "id": "pln-akwamufie",
@@ -4906,7 +5153,9 @@
         "kng-akwamu",
         "kng-fall-of-akwamu",
         "plc-akwamufie-palace",
-        "pln-asamankese"
+        "pln-asamankese",
+        "kng-adanse",
+        "kng-akuapem"
       ],
       "sources": [
         {
@@ -4915,7 +5164,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-eastern/asuogyaman/akwamufie",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/akwamufie/"
     },
     {
       "id": "pln-donkorkrom",
@@ -4949,8 +5199,10 @@
         }
       ],
       "relatedIds": [
-        "pln-kete-krachi"
-      ]
+        "pln-kete-krachi",
+        "dir-ghana-place-names"
+      ],
+      "url": "https://ghanacommons.org/place-names/donkorkrom/"
     },
     {
       "id": "pln-akim-swedru",
@@ -4985,7 +5237,10 @@
       "relatedIds": [
         "pln-akim-oda",
         "pln-agona-swedru",
-        "plc-lake-bosomtwe"
+        "plc-lake-bosomtwe",
+        "dir-ghana-place-names",
+        "kng-akyem-bosome",
+        "kng-juaben"
       ],
       "sources": [
         {
@@ -4994,7 +5249,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-eastern/birim-south/akim-swedru",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/akim-swedru/"
     },
     {
       "id": "pln-kade",
@@ -5027,7 +5283,8 @@
       ],
       "relatedIds": [
         "pln-akim-oda"
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/kade/"
     },
     {
       "id": "pln-abiriw",
@@ -5055,7 +5312,8 @@
       ],
       "relatedIds": [
         "pln-apirede",
-        "kng-akuapem"
+        "kng-akuapem",
+        "sch-kwame-nkrumah-university-of-science-and-technology"
       ],
       "sources": [
         {
@@ -5064,7 +5322,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-eastern/okere/abiriw",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/abiriw/"
     },
     {
       "id": "pln-konkonuru",
@@ -5097,7 +5356,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-eastern/akuapem-south/konkonuru",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/konkonuru/"
     },
     {
       "id": "pln-amanokrom",
@@ -5123,7 +5383,9 @@
       "relatedIds": [
         "pln-akropong-akuapem",
         "pln-suhum",
-        "kng-akuapem"
+        "kng-akuapem",
+        "kng-akyem-abuakwa",
+        "kng-akwamu"
       ],
       "sources": [
         {
@@ -5132,7 +5394,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-eastern/akuapem-north/amanokrom",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/amanokrom/"
     },
     {
       "id": "pln-huhunya",
@@ -5170,7 +5433,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-eastern/yilo-krobo/huhunya",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/huhunya/"
     },
     {
       "id": "pln-nkurakan",
@@ -5207,8 +5471,10 @@
         }
       ],
       "relatedIds": [
-        "pln-somanya"
-      ]
+        "pln-somanya",
+        "dir-ghana-place-names"
+      ],
+      "url": "https://ghanacommons.org/place-names/nkurakan/"
     },
     {
       "id": "pln-pano",
@@ -5247,7 +5513,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-eastern/abuakwa-south/pano",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/pano/"
     },
     {
       "id": "pln-enyiresi",
@@ -5275,8 +5542,11 @@
         }
       ],
       "relatedIds": [
-        "pln-anyinam"
-      ]
+        "pln-anyinam",
+        "lng-ghanaian-english",
+        "lng-moore"
+      ],
+      "url": "https://ghanacommons.org/place-names/enyiresi/"
     },
     {
       "id": "pln-cape-coast",
@@ -5317,7 +5587,10 @@
         "plc-cape-coast",
         "plc-kotokuraba-market",
         "fest-fetu",
-        "kng-fante-confederacy"
+        "kng-fante-confederacy",
+        "dir-ghana-place-names",
+        "lng-ghanaian-english",
+        "kng-oguaa"
       ],
       "sources": [
         {
@@ -5332,7 +5605,8 @@
           "url": "https://en.wikipedia.org/wiki/Cape_Coast",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/cape-coast/"
     },
     {
       "id": "pln-elmina",
@@ -5378,7 +5652,10 @@
         "fest-bakatue",
         "fest-edina-buronya",
         "pln-eguafo",
-        "pln-shama"
+        "pln-shama",
+        "kng-edina",
+        "kng-techiman",
+        "kng-eguafo"
       ],
       "sources": [
         {
@@ -5393,7 +5670,8 @@
           "url": "https://en.wikipedia.org/wiki/Elmina",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/elmina/"
     },
     {
       "id": "pln-eguafo",
@@ -5418,7 +5696,9 @@
       ],
       "relatedIds": [
         "pln-elmina",
-        "pln-komenda"
+        "pln-komenda",
+        "dir-ghana-place-names",
+        "kng-edina"
       ],
       "sources": [
         {
@@ -5427,7 +5707,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-central/komenda-edina-eguafo-abirem/eguafo",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/eguafo/"
     },
     {
       "id": "pln-komenda",
@@ -5447,7 +5728,10 @@
         "plc-fort-komenda",
         "pln-kormantse",
         "pln-eguafo",
-        "pln-mankessim"
+        "pln-mankessim",
+        "kng-techiman",
+        "kng-mankessim",
+        "kng-eguafo"
       ],
       "sources": [
         {
@@ -5456,7 +5740,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-central/komenda-edina-eguafo-abirem/komenda",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/komenda/"
     },
     {
       "id": "pln-kormantse",
@@ -5488,7 +5773,8 @@
         "plc-fort-amsterdam",
         "pln-abandze",
         "pln-komenda",
-        "wri-ellis-tshi-speaking"
+        "wri-ellis-tshi-speaking",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -5497,7 +5783,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-central/mfantseman/kormantse",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/kormantse/"
     },
     {
       "id": "pln-abandze",
@@ -5536,7 +5823,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-central/mfantseman/abandze",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/abandze/"
     },
     {
       "id": "pln-winneba",
@@ -5567,7 +5855,8 @@
       "relatedIds": [
         "fest-aboakyir",
         "fest-winneba-fancy-dress",
-        "cus-efutu-eighth-day-naming"
+        "cus-efutu-eighth-day-naming",
+        "kng-effutu"
       ],
       "sources": [
         {
@@ -5582,7 +5871,8 @@
           "url": "https://en.wikipedia.org/wiki/Winneba",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/winneba/"
     },
     {
       "id": "pln-saltpond",
@@ -5602,7 +5892,8 @@
       ],
       "summary": "Saltpond is named after a pond in the town that produced salt, left behind when the tide went out. The first Europeans settled near it and gave the place its English name. The local name is Akyemfo.",
       "relatedIds": [
-        "pln-mankessim"
+        "pln-mankessim",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -5611,7 +5902,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-central/mfantseman/saltpond",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/saltpond/"
     },
     {
       "id": "pln-mankessim",
@@ -5649,7 +5941,8 @@
         "plc-nananom-mpow",
         "plc-mankessim-market",
         "pln-techiman",
-        "fest-akwambo"
+        "fest-akwambo",
+        "kng-techiman"
       ],
       "sources": [
         {
@@ -5658,7 +5951,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-central/mfantseman/mankessim",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/mankessim/"
     },
     {
       "id": "pln-anomabu",
@@ -5709,7 +6003,8 @@
           "url": "https://en.wikipedia.org/wiki/Anomabu",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/anomabu/"
     },
     {
       "id": "pln-biriwa",
@@ -5752,8 +6047,10 @@
         }
       ],
       "relatedIds": [
-        "pln-anomabu"
-      ]
+        "pln-anomabu",
+        "lng-hausa"
+      ],
+      "url": "https://ghanacommons.org/place-names/biriwa/"
     },
     {
       "id": "pln-apam",
@@ -5788,7 +6085,9 @@
       "relatedIds": [
         "plc-fort-patience",
         "fest-akwambo",
-        "pln-winneba"
+        "pln-winneba",
+        "kng-asante",
+        "kng-awutu"
       ],
       "sources": [
         {
@@ -5797,7 +6096,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-central/gomoa-west/apam",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/apam/"
     },
     {
       "id": "pln-kasoa",
@@ -5829,8 +6129,11 @@
         }
       ],
       "relatedIds": [
-        "pln-gomoa-fetteh"
-      ]
+        "pln-gomoa-fetteh",
+        "lng-hausa",
+        "pln-accra"
+      ],
+      "url": "https://ghanacommons.org/place-names/kasoa/"
     },
     {
       "id": "pln-agona-swedru",
@@ -5865,7 +6168,9 @@
       ],
       "relatedIds": [
         "pln-akim-swedru",
-        "pln-nyakrom"
+        "pln-nyakrom",
+        "kng-agona",
+        "kng-awutu"
       ],
       "sources": [
         {
@@ -5880,7 +6185,8 @@
           "url": "https://en.wikipedia.org/wiki/Agona_Swedru",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/agona-swedru/"
     },
     {
       "id": "pln-nyakrom",
@@ -5905,7 +6211,9 @@
       ],
       "relatedIds": [
         "pln-agona-swedru",
-        "fest-akwambo"
+        "fest-akwambo",
+        "nat-silk-cotton-tree",
+        "kng-agona"
       ],
       "sources": [
         {
@@ -5920,7 +6228,8 @@
           "url": "https://en.wikipedia.org/wiki/Nyakrom",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/nyakrom/"
     },
     {
       "id": "pln-ajumako",
@@ -5962,7 +6271,8 @@
       ],
       "relatedIds": [
         "pln-mankessim"
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/ajumako/"
     },
     {
       "id": "pln-jukwa",
@@ -5997,7 +6307,10 @@
       "relatedIds": [
         "kng-denkyira",
         "pln-dunkwa-on-offin",
-        "fest-odwira-denkyira"
+        "fest-odwira-denkyira",
+        "kng-oguaa",
+        "kng-adanse",
+        "nat-ofin-river"
       ],
       "sources": [
         {
@@ -6006,7 +6319,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-central/twifo-hemang-lower-denkyira/jukwa",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/jukwa/"
     },
     {
       "id": "pln-dunkwa-on-offin",
@@ -6028,7 +6342,9 @@
       "relatedIds": [
         "kng-denkyira",
         "pln-jukwa",
-        "pln-offinso"
+        "pln-offinso",
+        "dir-ghana-place-names",
+        "nat-ofin-river"
       ],
       "sources": [
         {
@@ -6037,7 +6353,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-central/upper-denkyira-east/dunkwa-on-offin",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/dunkwa-on-offin/"
     },
     {
       "id": "pln-assin-fosu",
@@ -6086,7 +6403,8 @@
           "url": "https://en.wikipedia.org/wiki/Assin_Fosu",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/assin-fosu/"
     },
     {
       "id": "pln-assin-manso",
@@ -6104,7 +6422,8 @@
       "summary": "Manso marks a state capital, and Kwame Ampene derives it from aman nyinaa so, 'over all the towns'. Ellis glossed it 'water town', but Ghana Place Names thinks this doubtful because Ellis read every -so as water.",
       "relatedIds": [
         "plc-assin-manso",
-        "pln-assin-praso"
+        "pln-assin-praso",
+        "dir-ghana-place-names"
       ],
       "sources": [
         {
@@ -6113,7 +6432,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-central/assin-south/assin-manso",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/assin-manso/"
     },
     {
       "id": "pln-assin-praso",
@@ -6143,7 +6463,9 @@
       "relatedIds": [
         "plc-assin-praso",
         "wri-dupuis-journal",
-        "pln-twifo-praso"
+        "pln-twifo-praso",
+        "kng-adanse",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -6152,7 +6474,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-central/assin-north/assin-praso",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/assin-praso/"
     },
     {
       "id": "pln-twifo-praso",
@@ -6177,7 +6500,9 @@
       ],
       "relatedIds": [
         "pln-assin-praso",
-        "pln-asamankese"
+        "pln-asamankese",
+        "kng-twifo",
+        "kng-akwamu"
       ],
       "sources": [
         {
@@ -6186,7 +6511,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-central/twifo-atti-morkwa/twifo-praso",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/twifo-praso/"
     },
     {
       "id": "pln-asebu",
@@ -6204,7 +6530,9 @@
       "summary": "Foot and Jones recorded in 1903 that the Fante found the Asebu and the Etsii already settled when they arrived, that tradition says the Asebu came from the sea, and that their capital Asebu was named after their chief, Asebu Amanfi, a giant. Ghana Place Names gives a second reading, ɔsa bubu, countless warriors.",
       "relatedIds": [
         "pln-mankessim",
-        "pln-abakrampa"
+        "pln-abakrampa",
+        "dir-ghana-place-names",
+        "kng-asebu"
       ],
       "sources": [
         {
@@ -6213,7 +6541,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-central/abura-asebu-kwamankese/asebu",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/asebu/"
     },
     {
       "id": "pln-abakrampa",
@@ -6237,7 +6566,9 @@
         }
       ],
       "relatedIds": [
-        "kng-asafo"
+        "kng-asafo",
+        "dir-ghana-place-names",
+        "mus-theresa"
       ],
       "sources": [
         {
@@ -6246,7 +6577,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-central/abura-asebu-kwamankese/abakrampa",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/abakrampa/"
     },
     {
       "id": "pln-senya-beraku",
@@ -6268,7 +6600,8 @@
       "relatedIds": [
         "pln-winneba",
         "pln-larteh",
-        "pln-legon"
+        "pln-legon",
+        "lng-awutu"
       ],
       "sources": [
         {
@@ -6277,7 +6610,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-central/awutu-senya-west/senya-bereku",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/senya-beraku/"
     },
     {
       "id": "pln-gomoa-fetteh",
@@ -6299,7 +6633,9 @@
       "summary": "Ghana Place Names suggests that Fetteh is a form of Efutu, the name of the Awutu-Efutu people and language, and that Efutu may come from futu, to mix. The suggestion rests on the variant spellings recorded for the town and on the spread of the language along this coast.",
       "relatedIds": [
         "pln-winneba",
-        "pln-senya-beraku"
+        "pln-senya-beraku",
+        "dir-ghana-place-names",
+        "lng-awutu"
       ],
       "sources": [
         {
@@ -6308,7 +6644,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-central/gomoa-east/fetteh",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/gomoa-fetteh/"
     },
     {
       "id": "pln-sekondi",
@@ -6332,7 +6669,9 @@
         "plc-fort-sekondi",
         "plc-sekondi-railway-station",
         "pln-takoradi",
-        "fest-kundum"
+        "fest-kundum",
+        "prs-daily-graphic",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -6347,7 +6686,8 @@
           "url": "https://en.wikipedia.org/wiki/Sekondi-Takoradi",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/sekondi/"
     },
     {
       "id": "pln-takoradi",
@@ -6386,7 +6726,10 @@
         "plc-takoradi-market-circle",
         "plc-takoradi-european-cemetery",
         "pln-sekondi",
-        "trn-takoradi-market-circle-station"
+        "trn-takoradi-market-circle-station",
+        "kng-sekondi",
+        "kng-ahanta",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -6401,7 +6744,8 @@
           "url": "https://en.wikipedia.org/wiki/Sekondi-Takoradi",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/takoradi/"
     },
     {
       "id": "pln-tarkwa",
@@ -6432,7 +6776,8 @@
       "relatedIds": [
         "pln-prestea",
         "pln-bogoso",
-        "kng-wassa"
+        "kng-wassa",
+        "dir-ghana-place-names"
       ],
       "sources": [
         {
@@ -6441,7 +6786,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-western/tarkwa-nsuaem/tarkwa",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/tarkwa/"
     },
     {
       "id": "pln-prestea",
@@ -6480,7 +6826,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-western/prestea-huni-valley/prestea",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/prestea/"
     },
     {
       "id": "pln-bogoso",
@@ -6518,7 +6865,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-western/prestea-huni-valley/bogoso",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/bogoso/"
     },
     {
       "id": "pln-huni-valley",
@@ -6548,7 +6896,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-western/prestea-huni-valley/huni-valley",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/huni-valley/"
     },
     {
       "id": "pln-axim",
@@ -6579,7 +6928,8 @@
       "relatedIds": [
         "plc-fort-st-anthony",
         "pln-nkroful",
-        "kng-nzema"
+        "kng-nzema",
+        "lng-nzema"
       ],
       "sources": [
         {
@@ -6594,7 +6944,8 @@
           "url": "https://en.wikipedia.org/wiki/Axim",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/axim/"
     },
     {
       "id": "pln-shama",
@@ -6613,7 +6964,10 @@
       "relatedIds": [
         "plc-fort-san-sebastian",
         "pln-elmina",
-        "pln-eguafo"
+        "pln-eguafo",
+        "kng-techiman",
+        "kng-edina",
+        "kng-eguafo"
       ],
       "sources": [
         {
@@ -6622,7 +6976,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-western/shama-district/shama",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/shama/"
     },
     {
       "id": "pln-aboadze",
@@ -6655,7 +7010,12 @@
       ],
       "relatedIds": [
         "pln-shama",
-        "pln-sekondi"
+        "pln-sekondi",
+        "dir-ghana-place-names",
+        "nat-volta-river",
+        "kng-mankessim",
+        "kng-edina",
+        "kng-sekondi"
       ],
       "sources": [
         {
@@ -6664,7 +7024,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-western/shama-district/aboadze",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/aboadze/"
     },
     {
       "id": "pln-daboase",
@@ -6693,7 +7054,8 @@
         }
       ],
       "relatedIds": [
-        "kng-wassa"
+        "kng-wassa",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -6702,7 +7064,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-western/wassa-east/daboase",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/daboase/"
     },
     {
       "id": "pln-dixcove",
@@ -6727,7 +7090,11 @@
       "relatedIds": [
         "plc-fort-metal-cross",
         "pln-busua",
-        "pln-elmina"
+        "pln-elmina",
+        "kng-edina",
+        "kng-eguafo",
+        "kng-asante",
+        "kng-wassa"
       ],
       "sources": [
         {
@@ -6736,7 +7103,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-western/ahanta-west/dixcove",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/dixcove/"
     },
     {
       "id": "pln-busua",
@@ -6766,7 +7134,8 @@
       "relatedIds": [
         "plc-busua-beach",
         "pln-dixcove",
-        "pln-akwidaa"
+        "pln-akwidaa",
+        "kng-ahanta"
       ],
       "sources": [
         {
@@ -6775,7 +7144,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-western/ahanta-west/busua",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/busua/"
     },
     {
       "id": "pln-akwidaa",
@@ -6812,7 +7182,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-western/ahanta-west/akwidaa",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/akwidaa/"
     },
     {
       "id": "pln-nkroful",
@@ -6849,7 +7220,9 @@
         "plc-nkroful-nkrumah-birthplace",
         "lif-kwame-nkrumah",
         "pln-axim",
-        "kng-nzema"
+        "kng-nzema",
+        "kng-akwamu",
+        "lng-nzema"
       ],
       "sources": [
         {
@@ -6858,7 +7231,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-western/ellembele/nkroful",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/nkroful/"
     },
     {
       "id": "pln-beyin",
@@ -6893,7 +7267,8 @@
       "relatedIds": [
         "plc-fort-apollonia",
         "pln-nzulezo",
-        "kng-nzema"
+        "kng-nzema",
+        "lng-nzema"
       ],
       "sources": [
         {
@@ -6902,7 +7277,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-western/jomoro-municipal/beyin",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/beyin/"
     },
     {
       "id": "pln-nzulezo",
@@ -6936,7 +7312,8 @@
       ],
       "relatedIds": [
         "plc-nzulezo",
-        "pln-beyin"
+        "pln-beyin",
+        "lng-nzema"
       ],
       "sources": [
         {
@@ -6945,7 +7322,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-western/jomoro-municipal/nzulezo",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/nzulezo/"
     },
     {
       "id": "pln-half-assini",
@@ -6976,7 +7354,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-western/jomoro-municipal/half-assini",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/half-assini/"
     },
     {
       "id": "pln-elubo",
@@ -7005,7 +7384,8 @@
         }
       ],
       "relatedIds": [
-        "pln-krobo-odumase"
+        "pln-krobo-odumase",
+        "lng-nzema"
       ],
       "sources": [
         {
@@ -7014,7 +7394,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-western/jomoro-municipal/elubo",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/elubo/"
     },
     {
       "id": "pln-wassa-akropong",
@@ -7045,7 +7426,9 @@
       "relatedIds": [
         "kng-wassa",
         "pln-nkroful",
-        "pln-akropong-akuapem"
+        "pln-akropong-akuapem",
+        "kng-akwamu",
+        "lng-wasa"
       ],
       "sources": [
         {
@@ -7054,7 +7437,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-western/wassa-amenfi-east/wassa-akropong",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/wassa-akropong/"
     },
     {
       "id": "pln-princes-town",
@@ -7088,7 +7472,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-western/ahanta-west/princess-town",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/princes-town/"
     },
     {
       "id": "pln-sefwi-wiawso",
@@ -7122,7 +7507,10 @@
       "relatedIds": [
         "kng-sefwi-wiawso",
         "pln-anhwiaso",
-        "pln-elluokrom"
+        "pln-elluokrom",
+        "dir-ghana-place-names",
+        "kng-sefwi-anhwiaso",
+        "lng-sehwi"
       ],
       "sources": [
         {
@@ -7131,7 +7519,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-western-north/sefwi-wiawso-district/sefwi-wiawso",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/sefwi-wiawso/"
     },
     {
       "id": "pln-anhwiaso",
@@ -7163,7 +7552,8 @@
         "kng-sefwi-anhwiaso",
         "fest-elluo-anhwiaso",
         "pln-sefwi-wiawso",
-        "pln-bibiani"
+        "pln-bibiani",
+        "lng-sehwi"
       ],
       "sources": [
         {
@@ -7172,7 +7562,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-western-north/bibiani-anhwiaso-bekwai/anhwiaso",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/anhwiaso/"
     },
     {
       "id": "pln-bibiani",
@@ -7205,7 +7596,8 @@
       ],
       "relatedIds": [
         "pln-anhwiaso",
-        "pln-awaso"
+        "pln-awaso",
+        "dir-ghana-place-names"
       ],
       "sources": [
         {
@@ -7214,7 +7606,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-western-north/bibiani-anhwiaso-bekwai/bibiani",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/bibiani/"
     },
     {
       "id": "pln-awaso",
@@ -7252,7 +7645,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-western-north/bibiani-anhwiaso-bekwai/awaso",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/awaso/"
     },
     {
       "id": "pln-enchi",
@@ -7290,7 +7684,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-western-north/aowin/enchi",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/enchi/"
     },
     {
       "id": "pln-dadieso",
@@ -7324,7 +7719,10 @@
       "relatedIds": [
         "fest-eluolie-suaman",
         "kng-aowin",
-        "pln-enchi"
+        "pln-enchi",
+        "lif-opoku-ware",
+        "pln-kumasi",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -7333,7 +7731,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-western-north/suaman/dadieso",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/dadieso/"
     },
     {
       "id": "pln-elluokrom",
@@ -7363,7 +7762,9 @@
       ],
       "relatedIds": [
         "fest-elluo-anhwiaso",
-        "pln-sefwi-wiawso"
+        "pln-sefwi-wiawso",
+        "dir-ghana-place-names",
+        "lng-sehwi"
       ],
       "sources": [
         {
@@ -7372,7 +7773,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-western-north/bia-west/elluokrom",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/elluokrom/"
     },
     {
       "id": "pln-ho",
@@ -7420,7 +7822,8 @@
           "url": "https://en.wikipedia.org/wiki/Ho,_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/ho/"
     },
     {
       "id": "pln-keta",
@@ -7472,7 +7875,8 @@
           "url": "https://en.wikipedia.org/wiki/Keta",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/keta/"
     },
     {
       "id": "pln-anloga",
@@ -7517,7 +7921,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-volta/anloga-district/anloga",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/anloga/"
     },
     {
       "id": "pln-aflao",
@@ -7546,7 +7951,8 @@
       ],
       "relatedIds": [
         "pln-denu",
-        "pln-keta"
+        "pln-keta",
+        "dir-ghana-place-names"
       ],
       "sources": [
         {
@@ -7555,7 +7961,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-volta/ketu-south/aflao",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/aflao/"
     },
     {
       "id": "pln-denu",
@@ -7594,7 +8001,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-volta/ketu-south/denu",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/denu/"
     },
     {
       "id": "pln-agbozume",
@@ -7637,7 +8045,9 @@
         "fest-sometutuza",
         "pln-klikor",
         "pln-keta",
-        "plc-fort-prinzenstein"
+        "plc-fort-prinzenstein",
+        "pln-anloga",
+        "kng-klikor"
       ],
       "sources": [
         {
@@ -7646,7 +8056,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-volta/ketu-south/agbozume",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/agbozume/"
     },
     {
       "id": "pln-klikor",
@@ -7667,7 +8078,9 @@
         "cus-klikor-godedegome",
         "wri-azaglo-fiasidi-klikor",
         "wri-wright-ewe-religion-klikor",
-        "pln-agbozume"
+        "pln-agbozume",
+        "dir-ghana-place-names",
+        "pln-aborlove"
       ],
       "sources": [
         {
@@ -7676,7 +8089,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-volta/ketu-south/klikor",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/klikor/"
     },
     {
       "id": "pln-dzodze",
@@ -7716,7 +8130,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-volta/ketu-north/dzodze",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/dzodze/"
     },
     {
       "id": "pln-akatsi",
@@ -7753,8 +8168,10 @@
         }
       ],
       "relatedIds": [
-        "pln-dzodze"
-      ]
+        "pln-dzodze",
+        "dir-ghana-place-names"
+      ],
+      "url": "https://ghanacommons.org/place-names/akatsi/"
     },
     {
       "id": "pln-sogakope",
@@ -7785,7 +8202,8 @@
       ],
       "relatedIds": [
         "kng-tongu",
-        "pln-aflao"
+        "pln-aflao",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -7794,7 +8212,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-volta/south-tongu/sogakope",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/sogakope/"
     },
     {
       "id": "pln-hohoe",
@@ -7835,7 +8254,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-volta/hohoe-municipal/hohoe",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/hohoe/"
     },
     {
       "id": "pln-kpando",
@@ -7865,7 +8285,8 @@
       ],
       "relatedIds": [
         "plc-kpando-pottery",
-        "plc-kpando-market"
+        "plc-kpando-market",
+        "kng-akpini"
       ],
       "sources": [
         {
@@ -7874,7 +8295,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-volta/kpando-municipal/kpando",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/kpando/"
     },
     {
       "id": "pln-kpeve",
@@ -7904,7 +8326,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-volta/south-dayi/kpeve",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/kpeve/"
     },
     {
       "id": "pln-tsito",
@@ -7930,7 +8353,8 @@
         }
       ],
       "relatedIds": [
-        "pln-ho"
+        "pln-ho",
+        "food-alabo"
       ],
       "sources": [
         {
@@ -7939,7 +8363,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-volta/ho-west/tsito",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/tsito/"
     },
     {
       "id": "pln-peki-avetile",
@@ -7983,7 +8408,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-volta/south-dayi/peki-avetile",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/peki-avetile/"
     },
     {
       "id": "pln-amedzofe",
@@ -8014,7 +8440,8 @@
       "relatedIds": [
         "plc-amedzofe",
         "pln-ho",
-        "pln-tsito"
+        "pln-tsito",
+        "kng-avatime"
       ],
       "sources": [
         {
@@ -8023,7 +8450,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-volta/ho-west/amedzofe",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/amedzofe/"
     },
     {
       "id": "pln-wli-afegame",
@@ -8061,7 +8489,8 @@
       ],
       "relatedIds": [
         "fest-wli-falls",
-        "pln-hohoe"
+        "pln-hohoe",
+        "dir-ghana-place-names"
       ],
       "sources": [
         {
@@ -8070,7 +8499,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-volta/hohoe-municipal/wli-afegame",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/wli-afegame/"
     },
     {
       "id": "pln-adidome",
@@ -8111,7 +8541,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-volta/central-tongu/adidome",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/adidome/"
     },
     {
       "id": "pln-battor",
@@ -8150,7 +8581,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-volta/north-tongu/battor",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/battor/"
     },
     {
       "id": "pln-vume",
@@ -8177,7 +8609,8 @@
         "plc-vume",
         "pln-apirede",
         "pln-sogakope",
-        "kng-denkyira"
+        "kng-denkyira",
+        "kng-akuapem"
       ],
       "sources": [
         {
@@ -8186,7 +8619,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-volta/south-tongu/vume",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/vume/"
     },
     {
       "id": "pln-juapong",
@@ -8213,7 +8647,10 @@
       ],
       "relatedIds": [
         "pln-juaso",
-        "pln-battor"
+        "pln-battor",
+        "dir-ghana-place-names",
+        "lng-asante-twi",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -8222,7 +8659,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-volta/north-tongu/juapong",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/juapong/"
     },
     {
       "id": "pln-kpetoe",
@@ -8248,7 +8686,9 @@
       "relatedIds": [
         "plc-kpetoe",
         "crf-agotime-kpetoe",
-        "fest-agbamevoza"
+        "fest-agbamevoza",
+        "dir-ghana-place-names",
+        "kng-agotime"
       ],
       "sources": [
         {
@@ -8257,7 +8697,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-volta/agotime-ziope/kpetoe",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/kpetoe/"
     },
     {
       "id": "pln-aborlove",
@@ -8295,7 +8736,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-volta/keta-municipal/aborlove",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/aborlove/"
     },
     {
       "id": "pln-atorkor",
@@ -8329,7 +8771,8 @@
       ],
       "relatedIds": [
         "pln-anloga",
-        "kng-anlo"
+        "kng-anlo",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -8338,7 +8781,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-volta/anloga-district/atorkor",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/atorkor/"
     },
     {
       "id": "pln-kete-krachi",
@@ -8376,7 +8820,9 @@
         "kng-krachi",
         "fest-krachi-yam",
         "fest-dente-akwambo",
-        "pln-larteh"
+        "pln-larteh",
+        "kng-awutu",
+        "lng-akyem"
       ],
       "sources": [
         {
@@ -8385,7 +8831,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-oti/krachi-west/kete-krachi",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/kete-krachi/"
     },
     {
       "id": "pln-dambai",
@@ -8403,7 +8850,10 @@
       "summary": "Dambai is said to come from the Nchumuru dam nafiba, 'be strong', a warning to be spiritually strong before coming, because the first settlers had to face lions, elephants and other wild animals. Ghana Place Names says this etymology needs corroboration. The town predates the Volta Lake and was one of the 52 resettlement towns built by the Volta River Authority.",
       "relatedIds": [
         "pln-kete-krachi",
-        "pln-nkwanta-oti"
+        "pln-nkwanta-oti",
+        "dir-ghana-place-names",
+        "nat-lake-volta",
+        "nat-volta-river"
       ],
       "sources": [
         {
@@ -8412,7 +8862,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-oti/krachi-east/dambai",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/dambai/"
     },
     {
       "id": "pln-jasikan",
@@ -8443,7 +8894,9 @@
       "relatedIds": [
         "kng-buem",
         "fest-buem-lilu",
-        "pln-worawora"
+        "pln-worawora",
+        "lng-tuwuli",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -8452,7 +8905,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-oti/jasikan-district/jasikan",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/jasikan/"
     },
     {
       "id": "pln-worawora",
@@ -8486,7 +8940,9 @@
       "relatedIds": [
         "pln-kuntanase",
         "pln-nyakrom",
-        "pln-jasikan"
+        "pln-jasikan",
+        "plc-lake-bosomtwe",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -8495,7 +8951,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-oti/biakoye/worawora",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/worawora/"
     },
     {
       "id": "pln-nkwanta-oti",
@@ -8536,7 +8993,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-oti/nkwanta-south/nkwanta",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/nkwanta-oti/"
     },
     {
       "id": "pln-shiare",
@@ -8554,7 +9012,10 @@
       "summary": "Shiare is read as sei ade, Sei's people. Peter Barker records that the Akyode trace their origins to the defeat of the Guan king Ataara Finam VIII by Akyem, Denkyira and Akwamu on the Afram plains around 1693 to 1700, after which Nana Sei Mireku led them into the Togo mountains and settled north-east of present Shiare.",
       "relatedIds": [
         "kng-akyode",
-        "pln-nkwanta-oti"
+        "pln-nkwanta-oti",
+        "kng-denkyira",
+        "lng-akyem",
+        "kng-akwamu"
       ],
       "sources": [
         {
@@ -8563,7 +9024,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-oti/nkwanta-south/shiare",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/shiare/"
     },
     {
       "id": "pln-kue",
@@ -8590,7 +9052,8 @@
         }
       ],
       "relatedIds": [
-        "pln-nkwanta-oti"
+        "pln-nkwanta-oti",
+        "lng-tem"
       ],
       "sources": [
         {
@@ -8599,7 +9062,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-oti/nkwanta-south/kue",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/kue/"
     },
     {
       "id": "pln-akpafu-mempeasem",
@@ -8630,7 +9094,8 @@
       "relatedIds": [
         "plc-akpafu-todzi",
         "fest-akpafu-rice",
-        "pln-lolobi-hunyeasem"
+        "pln-lolobi-hunyeasem",
+        "lng-selee"
       ],
       "sources": [
         {
@@ -8639,7 +9104,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-oti/guan-district/akpafu-mempeasem",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/akpafu-mempeasem/"
     },
     {
       "id": "pln-lolobi-hunyeasem",
@@ -8668,7 +9134,8 @@
         }
       ],
       "relatedIds": [
-        "pln-akpafu-mempeasem"
+        "pln-akpafu-mempeasem",
+        "dir-ghana-place-names"
       ],
       "sources": [
         {
@@ -8677,7 +9144,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-oti/guan-district/lolobi-hunyeasem",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/lolobi-hunyeasem/"
     },
     {
       "id": "pln-likpe-koforidua",
@@ -8714,7 +9182,8 @@
         "kng-likpe",
         "plc-likpe-caves",
         "pln-hohoe",
-        "pln-koforidua"
+        "pln-koforidua",
+        "kng-new-juaben"
       ],
       "sources": [
         {
@@ -8723,7 +9192,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-oti/guan-district/likpe-koforidua",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/likpe-koforidua/"
     },
     {
       "id": "pln-apesokubi",
@@ -8752,7 +9222,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-oti/biakoye/apesokubi",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/apesokubi/"
     },
     {
       "id": "pln-dzindziso",
@@ -8785,7 +9256,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-oti/kadjebi-district/dzindziso",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/dzindziso/"
     },
     {
       "id": "pln-techiman",
@@ -8819,7 +9291,10 @@
         "plc-techiman-market",
         "fest-apoo",
         "trn-techiman-station",
-        "pln-tuobodom"
+        "pln-tuobodom",
+        "kng-mankessim",
+        "kng-asante",
+        "kng-edina"
       ],
       "sources": [
         {
@@ -8834,7 +9309,8 @@
           "url": "https://en.wikipedia.org/wiki/Techiman",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/techiman/"
     },
     {
       "id": "pln-tuobodom",
@@ -8864,7 +9340,10 @@
       ],
       "relatedIds": [
         "pln-techiman",
-        "kng-techiman"
+        "kng-techiman",
+        "dir-ghana-place-names",
+        "kng-bono-manso",
+        "pln-drobo"
       ],
       "sources": [
         {
@@ -8873,7 +9352,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-bono-east/techiman-north/tuobodom",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/tuobodom/"
     },
     {
       "id": "pln-kintampo",
@@ -8911,7 +9391,11 @@
         "plc-kintampo-market",
         "plc-kintampo-waterfalls",
         "pln-nkoranza",
-        "pln-nkwanta-oti"
+        "pln-nkwanta-oti",
+        "lif-kwame-arhin",
+        "kng-nkoranza",
+        "kng-bono-manso",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -8920,7 +9404,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-bono-east/kintampo-north/kintampo",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/kintampo/"
     },
     {
       "id": "pln-nkoranza",
@@ -8955,7 +9440,10 @@
         "kng-nkoranza",
         "fest-munufie-kese-nkoranza",
         "pln-techiman",
-        "pln-wenchi"
+        "pln-wenchi",
+        "kng-techiman",
+        "pln-kumasi",
+        "kng-wenchi"
       ],
       "sources": [
         {
@@ -8964,7 +9452,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-bono-east/nkoranza-south/nkoranza",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/nkoranza/"
     },
     {
       "id": "pln-atebubu",
@@ -8985,7 +9474,10 @@
       "summary": "Ghana Place Names reads Atebubu as Atta be ebu, Atta's room. Christaller spelt it Atabuobu. Peter Barker was told by the Pranghene that Atebubu was founded by a hunter of their people who brought meat to trade for millet, and Kwame Arhin describes the town as a meeting of Brong of Akan descent and other groups.",
       "relatedIds": [
         "pln-prang",
-        "pln-kwame-danso"
+        "pln-kwame-danso",
+        "dir-ghana-place-names",
+        "lif-kwame-arhin",
+        "lng-bono"
       ],
       "sources": [
         {
@@ -8994,7 +9486,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-bono-east/atebubu-amantin/atebubu",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/atebubu/"
     },
     {
       "id": "pln-prang",
@@ -9026,7 +9519,8 @@
         "fest-prang-maulid",
         "pln-yeji",
         "pln-larteh",
-        "kng-gonja"
+        "kng-gonja",
+        "kng-akuapem"
       ],
       "sources": [
         {
@@ -9035,7 +9529,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-bono-east/pru-west/prang",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/prang/"
     },
     {
       "id": "pln-yeji",
@@ -9055,7 +9550,10 @@
         "kng-yeji",
         "plc-yeji-market",
         "pln-prang",
-        "pln-larteh"
+        "pln-larteh",
+        "dir-ghana-place-names",
+        "pln-kwame-danso",
+        "nat-lake-volta"
       ],
       "sources": [
         {
@@ -9064,7 +9562,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-bono-east/pru-east/yeji",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/yeji/"
     },
     {
       "id": "pln-kwame-danso",
@@ -9082,7 +9581,8 @@
       "summary": "Kwame Danso is named after its founder, Panyin Kwame Danso, a Kwahu man who came to Atebubu with his father in 1919. Kwame Ampene met him in 1951 and recorded that after the lorry road from Atebubu to Kete Krachi was built in 1927 he opened a small store on it, and the Dwan paramount chief later made him Krontihene.",
       "relatedIds": [
         "pln-atebubu",
-        "pln-kete-krachi"
+        "pln-kete-krachi",
+        "kng-kwahu"
       ],
       "sources": [
         {
@@ -9091,7 +9591,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-bono-east/sene-west/kwame-danso",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/kwame-danso/"
     },
     {
       "id": "pln-sunyani",
@@ -9140,7 +9641,8 @@
           "url": "https://en.wikipedia.org/wiki/Sunyani",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/sunyani/"
     },
     {
       "id": "pln-fiapre",
@@ -9167,7 +9669,12 @@
         "pln-sunyani",
         "pln-bantama",
         "kng-battle-of-feyiase",
-        "pln-feyiase"
+        "pln-feyiase",
+        "dir-ghana-place-names",
+        "kng-denkyira",
+        "kng-techiman",
+        "pln-kumasi",
+        "mus-yaa-amponsah"
       ],
       "sources": [
         {
@@ -9182,7 +9689,8 @@
           "url": "https://en.wikipedia.org/wiki/Fiapre",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/fiapre/"
     },
     {
       "id": "pln-berekum",
@@ -9211,7 +9719,9 @@
       "relatedIds": [
         "kng-berekum",
         "pln-dormaa-ahenkro",
-        "pln-sunyani"
+        "pln-sunyani",
+        "kng-dormaa",
+        "kng-gyaman"
       ],
       "sources": [
         {
@@ -9220,7 +9730,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-bono/berekum-east/berekum",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/berekum/"
     },
     {
       "id": "pln-dormaa-ahenkro",
@@ -9258,7 +9769,10 @@
       ],
       "relatedIds": [
         "kng-dormaa",
-        "pln-berekum"
+        "pln-berekum",
+        "kng-denkyira",
+        "pln-mansin",
+        "kng-akwamu"
       ],
       "sources": [
         {
@@ -9267,7 +9781,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-bono/dormaa-central/dormaa-ahenkro",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/dormaa-ahenkro/"
     },
     {
       "id": "pln-wenchi",
@@ -9310,7 +9825,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-bono/wenchi-municipal/wenchi",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/wenchi/"
     },
     {
       "id": "pln-sampa",
@@ -9329,7 +9845,8 @@
       "relatedIds": [
         "kng-sampa",
         "kng-gyaman",
-        "pln-banda-ahenkro"
+        "pln-banda-ahenkro",
+        "lng-nafaanra"
       ],
       "sources": [
         {
@@ -9344,7 +9861,8 @@
           "url": "https://en.wikipedia.org/wiki/Sampa,_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/sampa/"
     },
     {
       "id": "pln-banda-ahenkro",
@@ -9378,7 +9896,8 @@
       "relatedIds": [
         "kng-banda",
         "plc-banda-nkwanta-mosque",
-        "pln-sampa"
+        "pln-sampa",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -9387,7 +9906,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-bono/banda/banda-ahenkro",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/banda-ahenkro/"
     },
     {
       "id": "pln-drobo",
@@ -9417,7 +9937,9 @@
       ],
       "relatedIds": [
         "kng-gyaman",
-        "pln-sampa"
+        "pln-sampa",
+        "dir-ghana-place-names",
+        "kng-akwamu"
       ],
       "sources": [
         {
@@ -9426,7 +9948,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-bono/jaman-south/drobo",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/drobo/"
     },
     {
       "id": "pln-goaso",
@@ -9462,7 +9985,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ahafo/asunafo-north/goaso",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/goaso/"
     },
     {
       "id": "pln-mim",
@@ -9496,7 +10020,8 @@
       "relatedIds": [
         "plc-mim-bour",
         "fest-akwansramu-mim",
-        "pln-goaso"
+        "pln-goaso",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -9505,7 +10030,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ahafo/asunafo-north/mim",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/mim/"
     },
     {
       "id": "pln-kukuom",
@@ -9535,7 +10061,8 @@
       ],
       "relatedIds": [
         "kng-ahafo",
-        "pln-goaso"
+        "pln-goaso",
+        "kng-denkyira"
       ],
       "sources": [
         {
@@ -9544,7 +10071,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ahafo/asunafo-south/kukuom",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/kukuom/"
     },
     {
       "id": "pln-kenyasi",
@@ -9579,7 +10107,10 @@
       "relatedIds": [
         "fest-akwasidae-tuntum-kenyasi",
         "pln-bantama",
-        "kng-ahafo"
+        "kng-ahafo",
+        "kng-denkyira",
+        "lif-opoku-ware",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -9588,7 +10119,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ahafo/asutifi-north/kenyasi",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/kenyasi/"
     },
     {
       "id": "pln-bechem",
@@ -9627,7 +10159,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ahafo/tano-south/bechem",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/bechem/"
     },
     {
       "id": "pln-duayaw-nkwanta",
@@ -9656,7 +10189,8 @@
       "relatedIds": [
         "pln-bechem",
         "pln-yamfo",
-        "kng-bono-manso"
+        "kng-bono-manso",
+        "kng-denkyira"
       ],
       "sources": [
         {
@@ -9665,7 +10199,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ahafo/tano-north/duayaw-nkwanta",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/duayaw-nkwanta/"
     },
     {
       "id": "pln-yamfo",
@@ -9698,7 +10233,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ahafo/tano-north/yamfo",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/yamfo/"
     },
     {
       "id": "pln-mansin",
@@ -9717,7 +10253,9 @@
       "relatedIds": [
         "pln-dormaa-ahenkro",
         "pln-bomaa",
-        "kng-denkyira"
+        "kng-denkyira",
+        "kng-akwamu",
+        "kng-dormaa"
       ],
       "sources": [
         {
@@ -9726,7 +10264,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ahafo/tano-south/mansin",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/mansin/"
     },
     {
       "id": "pln-bomaa",
@@ -9748,7 +10287,10 @@
       "relatedIds": [
         "pln-mansin",
         "pln-dormaa-ahenkro",
-        "kng-dormaa"
+        "kng-dormaa",
+        "kng-akwamu",
+        "kng-asante",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -9757,7 +10299,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-ahafo/tano-north/bomaa",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/bomaa/"
     },
     {
       "id": "pln-tamale",
@@ -9794,7 +10337,8 @@
         "plc-anbariya-mosque-tamale",
         "trn-tamale-main-station",
         "kng-dagbon",
-        "pln-sakasaka"
+        "pln-sakasaka",
+        "lng-dagbani"
       ],
       "sources": [
         {
@@ -9809,7 +10353,8 @@
           "url": "https://en.wikipedia.org/wiki/Tamale,_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/tamale/"
     },
     {
       "id": "pln-sakasaka",
@@ -9834,7 +10379,10 @@
       ],
       "relatedIds": [
         "pln-tamale",
-        "pln-walewale"
+        "pln-walewale",
+        "kng-bolgatanga",
+        "kng-navrongo",
+        "lng-hausa"
       ],
       "sources": [
         {
@@ -9843,7 +10391,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-northern/tamale-metropolitan/sakasaka",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/sakasaka/"
     },
     {
       "id": "pln-yendi",
@@ -9879,7 +10428,8 @@
         "kng-yendi-crisis",
         "plc-yendi-market",
         "plc-yendi-german-cemetery",
-        "fest-damba"
+        "fest-damba",
+        "lng-dagbani"
       ],
       "sources": [
         {
@@ -9894,7 +10444,8 @@
           "url": "https://en.wikipedia.org/wiki/Yendi",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/yendi/"
     },
     {
       "id": "pln-bimbilla",
@@ -9925,7 +10476,9 @@
         "kng-nanun",
         "lif-naa-gbewaa",
         "kng-konkomba-nanumba-war",
-        "pln-yendi"
+        "pln-yendi",
+        "dir-ghana-place-names",
+        "lng-dagbani"
       ],
       "sources": [
         {
@@ -9940,7 +10493,8 @@
           "url": "https://en.wikipedia.org/wiki/Bimbilla",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/bimbilla/"
     },
     {
       "id": "pln-savelugu",
@@ -9962,7 +10516,9 @@
       "relatedIds": [
         "kng-savelugu",
         "plc-savelugu-market",
-        "pln-tamale"
+        "pln-tamale",
+        "dir-ghana-place-names",
+        "lng-konkomba"
       ],
       "sources": [
         {
@@ -9971,7 +10527,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-northern/savelugu-municipal/savelugu",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/savelugu/"
     },
     {
       "id": "pln-saboba",
@@ -9994,7 +10551,8 @@
       "summary": "Saboba is a corruption of Tshabob or Betshabob, the name of a Konkomba clan, according to David Tait. Benjamin Talton records Bichabob accounts of settlement around Chabob beginning with a hunter who roamed the thick forest there for game.",
       "relatedIds": [
         "fest-guinea-corn-saboba",
-        "pln-demon"
+        "pln-demon",
+        "lng-konkomba"
       ],
       "sources": [
         {
@@ -10003,7 +10561,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-northern/saboba-district/saboba",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/saboba/"
     },
     {
       "id": "pln-demon",
@@ -10035,7 +10594,8 @@
         }
       ],
       "relatedIds": [
-        "pln-saboba"
+        "pln-saboba",
+        "lng-konkomba"
       ],
       "sources": [
         {
@@ -10044,7 +10604,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-northern/saboba-district/demon",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/demon/"
     },
     {
       "id": "pln-zabzugu",
@@ -10078,7 +10639,8 @@
       ],
       "relatedIds": [
         "kng-dagbon",
-        "pln-yendi"
+        "pln-yendi",
+        "lng-dagbani"
       ],
       "sources": [
         {
@@ -10087,7 +10649,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-northern/zabzugu-district/zabzugu",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/zabzugu/"
     },
     {
       "id": "pln-afayili",
@@ -10125,7 +10688,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-northern/mion/afayili",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/afayili/"
     },
     {
       "id": "pln-chamba",
@@ -10144,7 +10708,8 @@
       "summary": "Chamba is said to come from cha mba, 'go in', and Ghana Place Names reads it as 'enter the forest'. Nanumba elders told Martijn Wienia that after Nanun was founded, Dawuni, one of twins, left his brother near Bimbilla to hunt elephants and went into a large forest, where he settled.",
       "relatedIds": [
         "pln-bimbilla",
-        "kng-nanun"
+        "kng-nanun",
+        "dir-ghana-place-names"
       ],
       "sources": [
         {
@@ -10153,7 +10718,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-northern/nanumba-north/chamba",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/chamba/"
     },
     {
       "id": "pln-larabanga",
@@ -10181,7 +10747,9 @@
         "plc-larabanga-mystic-stone",
         "lif-ndewura-jakpa",
         "kng-gonja",
-        "pln-damongo"
+        "pln-damongo",
+        "lif-ja-braimah",
+        "arc-labelle-prussin"
       ],
       "sources": [
         {
@@ -10196,7 +10764,8 @@
           "url": "https://en.wikipedia.org/wiki/Larabanga",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/larabanga/"
     },
     {
       "id": "pln-damongo",
@@ -10214,7 +10783,8 @@
       "summary": "Damongo was declared capital of the Savannah Region on 12 February 2019, and the Yagbonwura, paramount chief of the Gonja kingdom, lives there. Wikipedia says the seat of the kingdom was moved there from Nyange in 1944 by Yagbonwura Awusi Ewuntomah Bunyangso, when Damongo had fewer than ten households, though that statement is marked as needing a citation. Ghana Place Names has no information on what the name means, and none was found in the other sources read.",
       "relatedIds": [
         "pln-larabanga",
-        "kng-gonja"
+        "kng-gonja",
+        "dir-ghana-place-names"
       ],
       "sources": [
         {
@@ -10229,7 +10799,8 @@
           "url": "https://en.wikipedia.org/wiki/Damongo",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/damongo/"
     },
     {
       "id": "pln-salaga",
@@ -10260,7 +10831,11 @@
         "plc-salaga",
         "kng-salaga-civil-war",
         "pln-kpembe",
-        "kng-gonja"
+        "kng-gonja",
+        "pln-bimbilla",
+        "kng-kpembe",
+        "kng-nanun",
+        "lng-hausa"
       ],
       "sources": [
         {
@@ -10275,7 +10850,8 @@
           "url": "https://en.wikipedia.org/wiki/Salaga",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/salaga/"
     },
     {
       "id": "pln-kpembe",
@@ -10294,7 +10870,9 @@
       "relatedIds": [
         "kng-kpembe",
         "pln-salaga",
-        "pln-cape-coast"
+        "pln-cape-coast",
+        "kng-oguaa",
+        "kng-nkonya"
       ],
       "sources": [
         {
@@ -10303,7 +10881,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-savannah/east-gonja/kpembe",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/kpembe/"
     },
     {
       "id": "pln-daboya",
@@ -10334,7 +10913,9 @@
         "plc-daboya",
         "crf-daboya",
         "lif-ndewura-jakpa",
-        "pln-yapei"
+        "pln-yapei",
+        "lng-hausa",
+        "kng-wasipe"
       ],
       "sources": [
         {
@@ -10343,7 +10924,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-savannah/north-gonja/daboya",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/daboya/"
     },
     {
       "id": "pln-bole",
@@ -10375,7 +10957,11 @@
         "kng-bole",
         "plc-bole-mosque",
         "lif-ndewura-jakpa",
-        "pln-sawla"
+        "pln-sawla",
+        "lif-ja-braimah",
+        "kng-gonja",
+        "lng-vagla",
+        "lng-western-sisaala"
       ],
       "sources": [
         {
@@ -10384,7 +10970,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-savannah/bole-district/bole",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/bole/"
     },
     {
       "id": "pln-buipe",
@@ -10413,7 +11000,8 @@
       "relatedIds": [
         "kng-buipe",
         "plc-old-buipe",
-        "lif-ndewura-jakpa"
+        "lif-ndewura-jakpa",
+        "nat-black-volta"
       ],
       "sources": [
         {
@@ -10422,7 +11010,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-savannah/central-gonja/buipe",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/buipe/"
     },
     {
       "id": "pln-yapei",
@@ -10443,7 +11032,9 @@
       "summary": "Yapei is read as footprints home. A. K. Awedoba records that it was a hunting ground called Ayape, attracting people from many directions, and had no chief until a colonial officer asked the Kusawguwura to appoint one. It was a stop on the salt trade carried by Ada people to Daboya, and it is one of the Volta Lake resettlement towns.",
       "relatedIds": [
         "pln-daboya",
-        "pln-big-ada"
+        "pln-big-ada",
+        "kng-kusawgu",
+        "nat-lake-volta"
       ],
       "sources": [
         {
@@ -10452,7 +11043,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-savannah/central-gonja/yapei",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/yapei/"
     },
     {
       "id": "pln-sawla",
@@ -10472,7 +11064,9 @@
       ],
       "summary": "Peter Barker records that the Vagla named Sawla, Sɔgla, after an earlier settlement of theirs when they first came from Sisaala country.",
       "relatedIds": [
-        "pln-bole"
+        "pln-bole",
+        "lng-vagla",
+        "lng-western-sisaala"
       ],
       "sources": [
         {
@@ -10481,7 +11075,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-savannah/sawla-tuna-kalba/sawla",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/sawla/"
     },
     {
       "id": "pln-kafaba",
@@ -10499,7 +11094,10 @@
       "summary": "Kafaba was an Nterapo community before the Gonja state was formed. J. A. Okoro cites the Gonja chronicle: when Ndewura Jakpa arrived, the people did not run but brought him food and water, and when he asked what the food was, a resident who knew Hausa named it kafa-kafa, which gave the town its name. It is one of the Volta Lake resettlement towns.",
       "relatedIds": [
         "lif-ndewura-jakpa",
-        "pln-salaga"
+        "pln-salaga",
+        "nat-lake-volta",
+        "kng-gonja",
+        "lng-hausa"
       ],
       "sources": [
         {
@@ -10508,7 +11106,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-savannah/east-gonja/kafaba",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/kafaba/"
     },
     {
       "id": "pln-nalerigu",
@@ -10564,7 +11163,8 @@
           "url": "https://en.wikipedia.org/wiki/Nalerigu",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/nalerigu/"
     },
     {
       "id": "pln-gambaga",
@@ -10590,7 +11190,9 @@
       "relatedIds": [
         "plc-gambaga",
         "kng-mamprugu",
-        "pln-nalerigu"
+        "pln-nalerigu",
+        "lng-mampruli",
+        "lng-hausa"
       ],
       "sources": [
         {
@@ -10605,7 +11207,8 @@
           "url": "https://en.wikipedia.org/wiki/Gambaga",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/gambaga/"
     },
     {
       "id": "pln-walewale",
@@ -10639,7 +11242,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-north-east/west-mamprusi/walewale",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/walewale/"
     },
     {
       "id": "pln-chereponi",
@@ -10657,7 +11261,9 @@
       "summary": "J. P. Kirby records the tradition that Chereponi is a mishearing of the Konkomba n cha n kpendi, 'I am going for water', which is what the women of Sangbana told the surveyor mapping the area in the 1920s. The Anufo rulers entered the area as raiders in the mid-18th century and absorbed the earlier Konkomba people.",
       "relatedIds": [
         "kng-chereponi",
-        "pln-saboba"
+        "pln-saboba",
+        "lng-konkomba",
+        "lng-anufo"
       ],
       "sources": [
         {
@@ -10666,7 +11272,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-north-east/chereponi-district/chereponi",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/chereponi/"
     },
     {
       "id": "pln-yagaba",
@@ -10695,7 +11302,8 @@
         }
       ],
       "relatedIds": [
-        "pln-walewale"
+        "pln-walewale",
+        "dir-mampruli-dictionary"
       ],
       "sources": [
         {
@@ -10704,7 +11312,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-north-east/mamprugu-moagduri/yagaba",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/yagaba/"
     },
     {
       "id": "pln-nakpanduri",
@@ -10724,7 +11333,8 @@
       ],
       "summary": "Nakpanduri is Nakpanduol, the hunter's valley in Likpakpaln, the Konkomba language. A local account says its first settler was a Konkomba hunter, and that when later settlers came the Konkomba moved across the river to a place called Kpamale, closer to the river.",
       "relatedIds": [
-        "pln-gambaga"
+        "pln-gambaga",
+        "lng-konkomba"
       ],
       "sources": [
         {
@@ -10733,7 +11343,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-north-east/bunkpurugu-nakpanduri/nakpanduri",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/nakpanduri/"
     },
     {
       "id": "pln-langbinsi",
@@ -10758,7 +11369,9 @@
       ],
       "relatedIds": [
         "pln-daboya",
-        "pln-gambaga"
+        "pln-gambaga",
+        "lng-mampruli",
+        "lng-tampulma"
       ],
       "sources": [
         {
@@ -10767,7 +11380,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-north-east/east-mamprusi/langbinsi",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/langbinsi/"
     },
     {
       "id": "pln-bolgatanga",
@@ -10805,7 +11419,9 @@
         "crf-bolga-basket-weaving",
         "kng-bolgatanga",
         "trn-bolgatanga-station",
-        "pln-tongo"
+        "pln-tongo",
+        "lng-farefare",
+        "lng-moore"
       ],
       "sources": [
         {
@@ -10820,7 +11436,8 @@
           "url": "https://en.wikipedia.org/wiki/Bolgatanga",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/bolgatanga/"
     },
     {
       "id": "pln-navrongo",
@@ -10873,7 +11490,8 @@
           "url": "https://en.wikipedia.org/wiki/Navrongo",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/navrongo/"
     },
     {
       "id": "pln-paga",
@@ -10907,7 +11525,8 @@
       "relatedIds": [
         "plc-paga-crocodile-pond",
         "kng-paga",
-        "pln-navrongo"
+        "pln-navrongo",
+        "dir-ghana-place-names"
       ],
       "sources": [
         {
@@ -10922,7 +11541,8 @@
           "url": "https://en.wikipedia.org/wiki/Paga",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/paga/"
     },
     {
       "id": "pln-sirigu",
@@ -10949,7 +11569,9 @@
         "plc-sirigu",
         "crf-sirigu",
         "crf-sirigu-pottery",
-        "crf-sirigu-wall-painting"
+        "crf-sirigu-wall-painting",
+        "dir-ghana-place-names",
+        "pln-salaga"
       ],
       "sources": [
         {
@@ -10958,7 +11580,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-upper-east/kassena-nankana-west/sirigu",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/sirigu/"
     },
     {
       "id": "pln-tongo",
@@ -10988,7 +11611,8 @@
       ],
       "relatedIds": [
         "plc-tongo-hills",
-        "pln-bolgatanga"
+        "pln-bolgatanga",
+        "dir-ghana-place-names"
       ],
       "sources": [
         {
@@ -10997,7 +11621,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-upper-east/talensi/tongo",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/tongo/"
     },
     {
       "id": "pln-bawku",
@@ -11028,7 +11653,12 @@
         "kng-bawku",
         "plc-bawku-market",
         "pln-gambaga",
-        "pln-zebilla"
+        "pln-zebilla",
+        "dir-ghana-place-names",
+        "lng-mampruli",
+        "lng-kusaal",
+        "lng-moore",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -11037,7 +11667,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-upper-east/bawku-municipal/bawku",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/bawku/"
     },
     {
       "id": "pln-zebilla",
@@ -11069,7 +11700,10 @@
         }
       ],
       "relatedIds": [
-        "pln-bawku"
+        "pln-bawku",
+        "lng-mampruli",
+        "lng-kusaal",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -11078,7 +11712,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-upper-east/bawku-west/zebilla",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/zebilla/"
     },
     {
       "id": "pln-sandema",
@@ -11105,7 +11740,8 @@
         "kng-sandema",
         "fest-feok",
         "pln-wiaga",
-        "pln-nalerigu"
+        "pln-nalerigu",
+        "lng-buli"
       ],
       "sources": [
         {
@@ -11114,7 +11750,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-upper-east/builsa-north/sandema",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/sandema/"
     },
     {
       "id": "pln-wiaga",
@@ -11132,7 +11769,8 @@
       "summary": "Wiaga is named after Awiagh, one of the sons of the Bulsa ancestor Atuga. In the version the Sandem-naab gave Rüdiger Schott, Awiagh first built beside his father's house and then moved to build at the place now called Wiaga.",
       "relatedIds": [
         "pln-sandema",
-        "pln-chuchuliga"
+        "pln-chuchuliga",
+        "lng-buli"
       ],
       "sources": [
         {
@@ -11141,7 +11779,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-upper-east/builsa-north/wiaga",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/wiaga/"
     },
     {
       "id": "pln-chuchuliga",
@@ -11160,7 +11799,8 @@
       "relatedIds": [
         "pln-sandema",
         "pln-wiaga",
-        "pln-tongo"
+        "pln-tongo",
+        "kng-chiana"
       ],
       "sources": [
         {
@@ -11169,7 +11809,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-upper-east/builsa-north/chuchuliga",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/chuchuliga/"
     },
     {
       "id": "pln-nangodi",
@@ -11208,7 +11849,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-upper-east/nabdam/nangodi",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/nangodi/"
     },
     {
       "id": "pln-garu",
@@ -11237,7 +11879,9 @@
         }
       ],
       "relatedIds": [
-        "pln-bawku"
+        "pln-bawku",
+        "dir-ghana-place-names",
+        "lng-hausa"
       ],
       "sources": [
         {
@@ -11246,7 +11890,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-upper-east/garu-district/garu",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/garu/"
     },
     {
       "id": "pln-wa",
@@ -11288,7 +11933,8 @@
           "url": "https://en.wikipedia.org/wiki/Wa,_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/wa/"
     },
     {
       "id": "pln-lawra",
@@ -11318,7 +11964,8 @@
         "kng-lawra",
         "fest-kobine",
         "pln-nandom",
-        "pln-jirapa"
+        "pln-jirapa",
+        "dir-ghana-place-names"
       ],
       "sources": [
         {
@@ -11327,7 +11974,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-upper-west/lawra-municipal/lawra",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/lawra/"
     },
     {
       "id": "pln-nandom",
@@ -11358,7 +12006,8 @@
         "plc-nandom-basilica",
         "plc-nandom-market",
         "fest-kakube",
-        "pln-lawra"
+        "pln-lawra",
+        "nat-black-volta"
       ],
       "sources": [
         {
@@ -11367,7 +12016,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-upper-west/nandom-district/nandom",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/nandom/"
     },
     {
       "id": "pln-jirapa",
@@ -11397,7 +12047,9 @@
       ],
       "relatedIds": [
         "kng-jirapa",
-        "pln-lawra"
+        "pln-lawra",
+        "dir-ghana-place-names",
+        "lng-dagaare"
       ],
       "sources": [
         {
@@ -11406,7 +12058,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-upper-west/jirapa-municipal/jirapa",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/jirapa/"
     },
     {
       "id": "pln-tumu",
@@ -11440,7 +12093,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-upper-west/sissala-east/tumu",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/tumu/"
     },
     {
       "id": "pln-gwollu",
@@ -11473,7 +12127,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-upper-west/sissala-west/gwollu",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/gwollu/"
     },
     {
       "id": "pln-wechiau",
@@ -11499,7 +12154,8 @@
       "relatedIds": [
         "kng-wechiau",
         "plc-wechiau-mosque",
-        "pln-wa"
+        "pln-wa",
+        "dir-ghana-place-names"
       ],
       "sources": [
         {
@@ -11508,7 +12164,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-upper-west/wa-west/wechiau",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/wechiau/"
     },
     {
       "id": "pln-lambussie",
@@ -11527,7 +12184,9 @@
       "summary": "Lambussie is the Bussie of the Lang, the Sisaala. Carola Lentz was told that its founders included Dagaaba frontiersmen from Sankana and Bussie near Wa, and that the Dagara call the Sisaala Langme, which they translate as 'staying together'.",
       "relatedIds": [
         "pln-nandom",
-        "pln-wa"
+        "pln-wa",
+        "lng-western-sisaala",
+        "lng-dagaare"
       ],
       "sources": [
         {
@@ -11536,7 +12195,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-upper-west/lambussie-karni/lambussie",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/lambussie/"
     },
     {
       "id": "pln-nadowli",
@@ -11554,7 +12214,8 @@
       "summary": "Ghana Place Names suggests two readings of Nadowli: naan doli, to sell millstones, or Nadol's place. Both are marked as suggestions, and no local account of the name has been found.",
       "relatedIds": [
         "kng-nadowli",
-        "pln-wa"
+        "pln-wa",
+        "dir-ghana-place-names"
       ],
       "sources": [
         {
@@ -11563,7 +12224,8 @@
           "url": "https://sites.google.com/view/ghanaplacenames-upper-west/nadowli-kaleo/nadowli",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/nadowli/"
     },
     {
       "id": "pln-manhyia",
@@ -11596,7 +12258,8 @@
         "pln-kumasi",
         "pln-bantama",
         "fest-akwasidae",
-        "kng-golden-stool"
+        "kng-golden-stool",
+        "lif-opoku-ware-ii"
       ],
       "sources": [
         {
@@ -11605,7 +12268,8 @@
           "url": "https://en.wikipedia.org/wiki/Manhyia_Palace",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/manhyia/"
     },
     {
       "id": "pln-kejetia",
@@ -11624,7 +12288,8 @@
       "relatedIds": [
         "plc-kejetia-market",
         "trn-kejetia-station",
-        "pln-kumasi"
+        "pln-kumasi",
+        "dir-ghana-place-names"
       ],
       "sources": [
         {
@@ -11639,7 +12304,8 @@
           "url": "https://en.wikipedia.org/wiki/Kejetia_Market",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/kejetia/"
     },
     {
       "id": "pln-makola",
@@ -11669,7 +12335,8 @@
         "plc-makola-market",
         "pln-accra",
         "pln-jamestown",
-        "pln-ussher-town"
+        "pln-ussher-town",
+        "dir-ghana-place-names"
       ],
       "sources": [
         {
@@ -11684,7 +12351,8 @@
           "url": "https://en.wikipedia.org/wiki/Makola_Market",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/makola/"
     },
     {
       "id": "pln-ussher-town",
@@ -11708,7 +12376,8 @@
         "plc-jamestown-usshertown",
         "pln-jamestown",
         "pln-accra",
-        "pln-makola"
+        "pln-makola",
+        "plc-james-fort"
       ],
       "sources": [
         {
@@ -11723,7 +12392,8 @@
           "url": "https://en.wikipedia.org/wiki/Ussher_Fort",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/place-names/ussher-town/"
     }
   ]
 }

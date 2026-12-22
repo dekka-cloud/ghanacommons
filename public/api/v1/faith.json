@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "faith",
   "count": 220,
-  "generatedAt": "2026-12-22T16:14:29.043Z",
+  "generatedAt": "2026-12-22T16:23:07.735Z",
   "data": [
     {
       "id": "plc-larabanga",
@@ -39,7 +39,8 @@
           "institution": "UNESCO World Heritage Tentative List",
           "url": "https://whc.unesco.org/en/tentativelists/1395/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/larabanga/"
     },
     {
       "id": "plc-tongo-hills",
@@ -60,7 +61,8 @@
       "architecturalNotes": "Terraced stone footpaths lead between balancing granite boulders and earthen courtyards.",
       "relatedIds": [
         "ppl-frafra",
-        "plc-sirigu"
+        "plc-sirigu",
+        "lng-talni"
       ],
       "sources": [
         {
@@ -68,7 +70,8 @@
           "institution": "UNESCO World Heritage Tentative List",
           "url": "https://whc.unesco.org/en/tentativelists/1392/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/tongo-hills/"
     },
     {
       "id": "plc-navrongo-cathedral",
@@ -97,7 +100,8 @@
           "institution": "UNESCO World Heritage Tentative List",
           "url": "https://whc.unesco.org/en/tentativelists/1393/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/navrongo-cathedral/"
     },
     {
       "id": "plc-tano-boase",
@@ -118,7 +122,8 @@
       "architecturalNotes": "Natural rock caves, sacred stone formations, and conserved forest canopy stewarded by traditional elders.",
       "relatedIds": [
         "ppl-bono-sefwi",
-        "fest-apoo"
+        "fest-apoo",
+        "kng-techiman"
       ],
       "sources": [
         {
@@ -126,7 +131,8 @@
           "institution": "National Commission on Culture",
           "url": "https://ghanaculture.gov.gh/bono-east-region/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/tano-boase/"
     },
     {
       "id": "plc-nandom-basilica",
@@ -146,7 +152,8 @@
       "architecturalNotes": "Heavy dressed granite masonry, arched nave windows, and twin bell towers standing at the center of Nandom.",
       "relatedIds": [
         "ppl-dagaaba-sissala",
-        "fest-kakube"
+        "fest-kakube",
+        "kng-nandom"
       ],
       "sources": [
         {
@@ -154,7 +161,8 @@
           "institution": "Nandom Municipal Assembly",
           "url": "https://www.nandomdistrict.gov.gh/tourism"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/nandom-basilica/"
     },
     {
       "id": "plc-besease-shrine",
@@ -177,7 +185,10 @@
       "relatedIds": [
         "plc-asante-buildings",
         "plc-yaa-asantewaa-museum",
-        "plc-edwenase-shrine"
+        "plc-edwenase-shrine",
+        "pln-kumasi",
+        "pln-accra",
+        "kng-ejisu"
       ],
       "sources": [
         {
@@ -203,7 +214,8 @@
           "url": "https://whc.unesco.org/en/list/35/",
           "license": "CC BY-SA IGO 3.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/besease-shrine/"
     },
     {
       "id": "plc-abirim-shrine",
@@ -225,7 +237,8 @@
       "architecturalNotes": "The courtyard is enclosed by the shrine room, the kitchen, the drummers' room and a fourth room that now holds the deities. The shrine room is partly screened and heavily decorated. Two sky altars stand in the courtyard where the sacred tree used to grow. The reliefs were restored in 2000 and 2001, and the custodians repaint the base of the walls with red clay.",
       "relatedIds": [
         "plc-asante-buildings",
-        "plc-saaman-shrine"
+        "plc-saaman-shrine",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -246,7 +259,8 @@
           "url": "https://whc.unesco.org/en/list/35/",
           "license": "CC BY-SA IGO 3.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/abirim-shrine/"
     },
     {
       "id": "plc-adarko-jachie-shrine",
@@ -268,7 +282,10 @@
       "architecturalNotes": "The site has two parts. In front is a traditional Asante house with a large courtyard, twice the size of the shrine, and the shrine is entered from that courtyard. Inside, the singers' room faces the entrance, with the kitchen on the right, the shrine room on the left and the drummers' room beside the door. The shrine's roof was replaced in 1997 and it is in very good condition, while the front house has lost sections of its walls.",
       "relatedIds": [
         "plc-asante-buildings",
-        "plc-kentinkrono-shrine"
+        "plc-kentinkrono-shrine",
+        "pln-jachie",
+        "pln-kumasi",
+        "kng-ejisu"
       ],
       "sources": [
         {
@@ -289,7 +306,8 @@
           "url": "https://whc.unesco.org/en/list/35/",
           "license": "CC BY-SA IGO 3.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/adarko-jachie-shrine/"
     },
     {
       "id": "plc-asawase-shrine",
@@ -312,7 +330,9 @@
       "relatedIds": [
         "plc-asante-buildings",
         "plc-edwenase-shrine",
-        "fest-akwasidae"
+        "fest-akwasidae",
+        "pln-asawase",
+        "kng-ejisu"
       ],
       "sources": [
         {
@@ -333,7 +353,8 @@
           "url": "https://whc.unesco.org/en/list/35/",
           "license": "CC BY-SA IGO 3.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/asawase-shrine/"
     },
     {
       "id": "plc-asenemaso-shrine",
@@ -354,7 +375,10 @@
       "summary": "The smallest of the ten listed shrines stands beside the Kumasi to Sunyani road at Asenemaso, about 15 kilometres from Kejetia. It is a single shrine room without the three other buildings that normally enclose a courtyard, so all of it can be seen from the road. Residents say it was due to be demolished when the road was widened and that the community objected. Local chiefs use it on ceremonial occasions.",
       "architecturalNotes": "A fully enclosed room with a door in the centre and a small window on each side. The front wall is covered with relief decoration and the other walls are plain white. Between 1993 and 1995 the Ghana Museums and Monuments Board added a concrete plinth and two drains, lowered the pitch of the roof and replaced the ceiling joists and the decorated woodwork under the porch.",
       "relatedIds": [
-        "plc-asante-buildings"
+        "plc-asante-buildings",
+        "pln-kumasi",
+        "kng-sunyani",
+        "pln-kejetia"
       ],
       "sources": [
         {
@@ -375,7 +399,8 @@
           "url": "https://whc.unesco.org/en/list/35/",
           "license": "CC BY-SA IGO 3.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/asenemaso-shrine/"
     },
     {
       "id": "plc-bodwease-shrine",
@@ -398,7 +423,8 @@
       "relatedIds": [
         "plc-asante-buildings",
         "plc-bonwire",
-        "plc-saaman-shrine"
+        "plc-saaman-shrine",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -419,7 +445,8 @@
           "url": "https://whc.unesco.org/en/list/35/",
           "license": "CC BY-SA IGO 3.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/bodwease-shrine/"
     },
     {
       "id": "plc-edwenase-shrine",
@@ -442,7 +469,9 @@
       "relatedIds": [
         "plc-asante-buildings",
         "plc-besease-shrine",
-        "plc-asawase-shrine"
+        "plc-asawase-shrine",
+        "kng-ejisu",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -463,7 +492,8 @@
           "url": "https://whc.unesco.org/en/list/35/",
           "license": "CC BY-SA IGO 3.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/edwenase-shrine/"
     },
     {
       "id": "plc-kentinkrono-shrine",
@@ -485,7 +515,9 @@
       "architecturalNotes": "Two of the three original buildings survive, with a modern two-room house added beside them. The structure is sound and the reliefs are in very good condition. Residents use the courtyard for growing crops and the drummers' and singers' rooms for storage.",
       "relatedIds": [
         "plc-asante-buildings",
-        "plc-adarko-jachie-shrine"
+        "plc-adarko-jachie-shrine",
+        "pln-kumasi",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -506,7 +538,8 @@
           "url": "https://whc.unesco.org/en/list/35/",
           "license": "CC BY-SA IGO 3.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/kentinkrono-shrine/"
     },
     {
       "id": "plc-patakro-shrine",
@@ -527,7 +560,10 @@
       "summary": "Patakro lies beside the Kumasi to Obuasi road in the Adansi area, about 45 kilometres south of Kumasi and far from the other nine shrines. It is the fullest complex of the group, with a priest's residence, sick wards and a medicinal garden for traditional healing, and a mausoleum of former priests. No ɔkɔmfo has lived here since 1978. A rainstorm in May 2022 damaged roofs, walls and reliefs, and UNESCO approved 29,580 US dollars of emergency assistance that September.",
       "architecturalNotes": "Cast concrete figures dated 1958 mark the entrance, and a kola tree is the sacred tree of the courtyard. The kitchen of the deity is washed with white clay. Short eaves let rain splash the walls, so the reliefs and the cement plaster outside are badly worn. During the emergency repairs 29 people were trained in mud wall, relief and roof work.",
       "relatedIds": [
-        "plc-asante-buildings"
+        "plc-asante-buildings",
+        "pln-kumasi",
+        "pln-obuasi",
+        "kng-adanse"
       ],
       "sources": [
         {
@@ -560,7 +596,8 @@
           "url": "https://whc.unesco.org/en/list/35/",
           "license": "CC BY-SA IGO 3.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/patakro-shrine/"
     },
     {
       "id": "plc-saaman-shrine",
@@ -583,7 +620,8 @@
       "relatedIds": [
         "plc-asante-buildings",
         "plc-abirim-shrine",
-        "plc-bonwire"
+        "plc-bonwire",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -604,7 +642,8 @@
           "url": "https://whc.unesco.org/en/list/35/",
           "license": "CC BY-SA IGO 3.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/saaman-shrine/"
     },
     {
       "id": "plc-nakore-mosque",
@@ -626,7 +665,8 @@
       "relatedIds": [
         "plc-larabanga",
         "plc-dondoli-mosque",
-        "plc-wa-naa-palace"
+        "plc-wa-naa-palace",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -647,7 +687,8 @@
           "license": "CC BY-SA IGO 3.0",
           "year": "2000"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/nakore-mosque/"
     },
     {
       "id": "plc-dondoli-mosque",
@@ -683,7 +724,8 @@
           "institution": "Ghana Museums and Monuments Board",
           "url": "https://gmmb.gov.gh/ancient-mosques-of-the-northern-region/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/dondoli-mosque/"
     },
     {
       "id": "plc-wechiau-mosque",
@@ -703,7 +745,9 @@
       "architecturalNotes": "Small, widely spaced columns inside hold up the flat mud roof. The buttresses it used to have are gone and a single tower survives.",
       "relatedIds": [
         "plc-larabanga",
-        "plc-nakore-mosque"
+        "plc-nakore-mosque",
+        "pln-larabanga",
+        "kng-wechiau"
       ],
       "sources": [
         {
@@ -717,7 +761,8 @@
           "institution": "Ghana Museums and Monuments Board",
           "url": "https://gmmb.gov.gh/ancient-mosques-of-the-northern-region/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/wechiau-mosque/"
     },
     {
       "id": "plc-wuriyanga-mosque",
@@ -736,7 +781,10 @@
       "architecturalNotes": "A rectangular adobe building with no buttresses. Very thick load-bearing walls and many columns inside carry a flat mud roof ringed by a parapet. Its one tower stands over the mihrab and holds a small room for meditation that is reached from the roof.",
       "relatedIds": [
         "plc-larabanga",
-        "plc-nakore-mosque"
+        "plc-nakore-mosque",
+        "dir-gmmb",
+        "kng-bawku",
+        "lng-moore"
       ],
       "sources": [
         {
@@ -757,7 +805,8 @@
           "license": "CC BY-SA IGO 3.0",
           "year": "2000"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/wuriyanga-mosque/"
     },
     {
       "id": "plc-bole-mosque",
@@ -798,7 +847,8 @@
           "institution": "Laboratory of Archaeology of Africa and Anthropology, University of Geneva",
           "url": "https://arcan.unige.ch/en/research/completed-projects/gonja-project-archeologie-et-islamisation-au-nord-du-ghana"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/bole-mosque/"
     },
     {
       "id": "plc-maluwe-mosque",
@@ -820,7 +870,8 @@
       "relatedIds": [
         "plc-bole-mosque",
         "plc-banda-nkwanta-mosque",
-        "plc-larabanga"
+        "plc-larabanga",
+        "nat-bui-national-park"
       ],
       "sources": [
         {
@@ -834,7 +885,8 @@
           "institution": "Ghana Museums and Monuments Board",
           "url": "https://gmmb.gov.gh/ancient-mosques-of-the-northern-region/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/maluwe-mosque/"
     },
     {
       "id": "plc-banda-nkwanta-mosque",
@@ -870,7 +922,8 @@
           "institution": "Ghana Museums and Monuments Board",
           "url": "https://gmmb.gov.gh/ancient-mosques-of-the-northern-region/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/banda-nkwanta-mosque/"
     },
     {
       "id": "plc-dakrupe-mosque",
@@ -891,7 +944,8 @@
       "architecturalNotes": "Nothing of the earthen building stands. A modern mosque occupies the site.",
       "relatedIds": [
         "plc-larabanga",
-        "plc-bole-mosque"
+        "plc-bole-mosque",
+        "pln-larabanga"
       ],
       "sources": [
         {
@@ -905,7 +959,8 @@
           "institution": "Ghana Museums and Monuments Board",
           "url": "https://gmmb.gov.gh/ancient-mosques-of-the-northern-region/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/dakrupe-mosque/"
     },
     {
       "id": "plc-naa-gbewaa-shrine",
@@ -930,7 +985,11 @@
         "plc-nalerigu-wall",
         "plc-gbewaa-palace",
         "plc-nayiri-palace",
-        "fest-damba"
+        "fest-damba",
+        "lif-naa-gbewaa",
+        "lng-mampruli",
+        "lng-dagbani",
+        "kng-nanun"
       ],
       "sources": [
         {
@@ -945,7 +1004,8 @@
           "url": "https://www.gbcghanaonline.com/features/the-naa-gbewaa-shrine/2021/",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/naa-gbewaa-shrine/"
     },
     {
       "id": "plc-kete-krachi",
@@ -966,7 +1026,12 @@
       "architecturalNotes": "What is left of old Kete Krachi can be seen at the lakeside. The rebuilt town above the water keeps some buildings from the German period.",
       "relatedIds": [
         "plc-salaga",
-        "plc-shiare"
+        "plc-shiare",
+        "kng-krachi",
+        "pln-kete-krachi",
+        "nat-lake-volta",
+        "pln-salaga",
+        "lng-hausa"
       ],
       "sources": [
         {
@@ -987,7 +1052,8 @@
           "url": "https://en.wikipedia.org/wiki/Kete_Krachi",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/kete-krachi/"
     },
     {
       "id": "plc-abokobi",
@@ -1008,7 +1074,8 @@
       "architecturalNotes": "The settlement was planned as households grouped into neighbourhoods. Sewordor's study of the years 1854 to 1929 rests on the surviving buildings as well as on archives and oral testimony.",
       "relatedIds": [
         "plc-frederiksgave",
-        "plc-akropong-seminary"
+        "plc-akropong-seminary",
+        "pln-abokobi"
       ],
       "sources": [
         {
@@ -1017,7 +1084,8 @@
           "url": "https://online.ucpress.edu/jsah/article-abstract/81/2/197/185512/The-Urban-Culture-of-the-Model-Christian",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/abokobi/"
     },
     {
       "id": "plc-akropong-seminary",
@@ -1038,7 +1106,8 @@
       "architecturalNotes": "Fritz Ramseyer, a Basel missionary and builder who reached the Gold Coast in 1864, completed the seminary buildings. The college still works from Akropong.",
       "relatedIds": [
         "plc-abokobi",
-        "fest-odwira"
+        "fest-odwira",
+        "lif-johann-gottlieb-christaller"
       ],
       "sources": [
         {
@@ -1053,7 +1122,8 @@
           "url": "https://en.wikipedia.org/wiki/Akropong",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/akropong-seminary/"
     },
     {
       "id": "plc-anokye-shrine-awukugua",
@@ -1075,7 +1145,10 @@
       "relatedIds": [
         "plc-okomfo-anokye-sword",
         "plc-abonse",
-        "plc-manhyia"
+        "plc-manhyia",
+        "lif-okomfo-anokye",
+        "kng-akuapem",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -1089,7 +1162,8 @@
           "url": "https://gna.org.gh/2021/10/okere-district-sets-to-become-a-tourism-hub/",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/anokye-shrine-awukugua/"
     },
     {
       "id": "plc-akonnedi-shrine",
@@ -1109,7 +1183,13 @@
       "summary": "Larteh, an Akuapem hill town about fifty kilometres north-east of Accra, is the home of the goddess Nana Abena Akonnedi. She was a local Guan deity until Nana Akua Oparebea became one of her chief priestesses in 1957. Oparebea carried the cult abroad, and Akonnedi is now honoured in shrines across the Black Atlantic.",
       "architecturalNotes": "Akonnedi has more than one shrine in Larteh, and their rites have a place in the town's ritual calendar.",
       "relatedIds": [
-        "plc-anokye-shrine-awukugua"
+        "plc-anokye-shrine-awukugua",
+        "cus-larteh-akonnedi",
+        "lif-nana-oparebea",
+        "pln-larteh",
+        "kng-akuapem",
+        "pln-accra",
+        "fest-akonnedi"
       ],
       "sources": [
         {
@@ -1124,7 +1204,8 @@
           "url": "https://miasa.ug.edu.gh/event/public-lecture-pontzen-2/",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/akonnedi-shrine/"
     },
     {
       "id": "plc-elmina-posuban",
@@ -1147,7 +1228,12 @@
         "plc-elmina",
         "art-asafo-flag",
         "fest-bakatue",
-        "plc-mankessim-posuban"
+        "plc-mankessim-posuban",
+        "kng-mankessim",
+        "arc-posuban",
+        "lng-ghanaian-english",
+        "kng-edina",
+        "kng-anomabo"
       ],
       "sources": [
         {
@@ -1162,7 +1248,8 @@
           "url": "https://gs.uwpress.org/content/22/1/59",
           "year": "2019"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/elmina-posuban/"
     },
     {
       "id": "plc-amedzofe",
@@ -1181,7 +1268,9 @@
       "summary": "Amedzofe is an Avatime town more than 600 metres up at the foot of Mount Gemi. Two German missionaries passed through in 1886 and came back in 1889, when they and their first converts built a chapel. It is the oldest church in the Avatime area. After about fifty years the congregation built a new chapel, and the old one is now used for the children's service. German missionaries also set up the cross on the summit of Gemi in the 1930s.",
       "architecturalNotes": "The old church and its separate bell tower stand on one of the highest points in the town, at the top of a long flight of steps. The cross on Mount Gemi is four metres tall.",
       "relatedIds": [
-        "plc-likpe-caves"
+        "plc-likpe-caves",
+        "pln-amedzofe",
+        "kng-avatime"
       ],
       "sources": [
         {
@@ -1196,7 +1285,8 @@
           "url": "https://visitghana.com/amedzofe-village/",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/amedzofe/"
     },
     {
       "id": "plc-kwaku-firi-shrine",
@@ -1219,7 +1309,9 @@
       "relatedIds": [
         "fest-apoo",
         "plc-busia-mausoleum",
-        "plc-tano-boase"
+        "plc-tano-boase",
+        "kng-wenchi",
+        "pln-drobo"
       ],
       "sources": [
         {
@@ -1228,7 +1320,8 @@
           "url": "https://www.graphic.com.gh/news/general-news/ghana-news-serene-nwoase-home-of-kwaku-firi-shrine-ostriches.html",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/kwaku-firi-shrine/"
     },
     {
       "id": "plc-buoyem",
@@ -1259,7 +1352,8 @@
           "institution": "Nature Conservation Research Centre",
           "url": "https://www.ncrc-ghana.org/buoyemhome/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/buoyem/"
     },
     {
       "id": "plc-forikrom-boten",
@@ -1282,7 +1376,10 @@
       "relatedIds": [
         "plc-bono-manso",
         "plc-buoyem",
-        "plc-tano-boase"
+        "plc-tano-boase",
+        "kng-techiman",
+        "kng-nkoranza",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -1297,7 +1394,8 @@
           "url": "https://adamsonlinegh.blogspot.com/2022/02/forikrom-boten-caves-and-shrine-tourism.html",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/forikrom-boten/"
     },
     {
       "id": "plc-nyamedua-nyamebekyere",
@@ -1318,7 +1416,10 @@
       "architecturalNotes": "The trunk has grown completely around the machete.",
       "relatedIds": [
         "plc-house-of-israel-synagogue",
-        "fest-alluolue"
+        "fest-alluolue",
+        "lif-okomfo-anokye",
+        "kng-sefwi-wiawso",
+        "pln-sefwi-wiawso"
       ],
       "sources": [
         {
@@ -1326,7 +1427,8 @@
           "institution": "Sefwi Wiawso Municipal Assembly",
           "url": "https://www.swma.gov.gh/copy-of-articles"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/nyamedua-nyamebekyere/"
     },
     {
       "id": "plc-holy-trinity-cathedral-accra",
@@ -1347,7 +1449,9 @@
       "relatedIds": [
         "plc-wesley-cathedral-accra",
         "plc-james-fort",
-        "plc-ussher-fort"
+        "plc-ussher-fort",
+        "dir-gmmb",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1362,7 +1466,8 @@
           "url": "https://en.wikipedia.org/wiki/Ghana's_material_cultural_heritage",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/holy-trinity-cathedral-accra/"
     },
     {
       "id": "plc-wesley-cathedral-accra",
@@ -1382,7 +1487,9 @@
       "architecturalNotes": "The church stands in Adedainkpo, the part of Jamestown that was once home to Accra's wealthiest African families.",
       "relatedIds": [
         "plc-holy-trinity-cathedral-accra",
-        "plc-jamestown-usshertown"
+        "plc-jamestown-usshertown",
+        "lif-gordon-guggisberg",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1391,7 +1498,8 @@
           "url": "https://en.wikipedia.org/wiki/Wesley_Methodist_Cathedral_(Accra)",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/wesley-cathedral-accra/"
     },
     {
       "id": "plc-holy-spirit-cathedral-accra",
@@ -1411,7 +1519,8 @@
       "architecturalNotes": "Joseph Jud designed the cathedral.",
       "relatedIds": [
         "plc-holy-trinity-cathedral-accra",
-        "plc-national-museum"
+        "plc-national-museum",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1420,7 +1529,8 @@
           "url": "https://en.wikipedia.org/wiki/Holy_Spirit_Cathedral_(Accra)",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/holy-spirit-cathedral-accra/"
     },
     {
       "id": "plc-osu-ebenezer-church",
@@ -1441,7 +1551,9 @@
       "relatedIds": [
         "plc-osu-castle",
         "plc-abokobi",
-        "plc-akropong-seminary"
+        "plc-akropong-seminary",
+        "kng-osu",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -1450,7 +1562,8 @@
           "url": "https://en.wikipedia.org/wiki/Ebenezer_Presbyterian_Church,_Osu",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/osu-ebenezer-church/"
     },
     {
       "id": "plc-hindu-monastery-africa",
@@ -1468,7 +1581,9 @@
       ],
       "summary": "Swami Ghanananda Saraswati, a Ghanaian, founded the monastery and temple at Odorkor in 1975. It is regarded as the first Hindu monastery set up and led by Africans, and most of its worshippers are Ghanaians. Swami Satyananda Saraswati has led it since 2016. It keeps the festivals of Maha Shivaratri, Navaratri and Guru Purnima.",
       "architecturalNotes": "The monastery and its temple stand in the suburb of Odorkor in western Accra.",
-      "relatedIds": [],
+      "relatedIds": [
+        "lif-swami-ghanananda"
+      ],
       "sources": [
         {
           "title": "Hindu Monastery of Africa",
@@ -1476,7 +1591,8 @@
           "url": "https://en.wikipedia.org/wiki/Hindu_Monastery_of_Africa",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/hindu-monastery-africa/"
     },
     {
       "id": "plc-abossey-okai-mosque",
@@ -1497,7 +1613,12 @@
       "architecturalNotes": "The mosque has one dome and two minarets.",
       "relatedIds": [
         "plc-makola-market",
-        "plc-ghana-national-mosque"
+        "plc-ghana-national-mosque",
+        "lif-osman-sharubutu",
+        "cus-ghana-jumuah",
+        "pln-sabon-zongo",
+        "pln-makola",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1506,7 +1627,8 @@
           "url": "https://en.wikipedia.org/wiki/Abossey_Okai_Central_Mosque",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/abossey-okai-mosque/"
     },
     {
       "id": "plc-ghana-national-mosque",
@@ -1534,7 +1656,8 @@
           "url": "https://en.wikipedia.org/wiki/Ghana_National_Mosque",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/ghana-national-mosque/"
     },
     {
       "id": "plc-tema-meridian-church",
@@ -1566,7 +1689,8 @@
           "url": "https://gtdc.gov.gh/gtdc-visits-areas-of-the-prime-meridianlongitude-0o-n-in-tema/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/tema-meridian-church/"
     },
     {
       "id": "plc-christ-church-cathedral-cape-coast",
@@ -1586,7 +1710,8 @@
       "architecturalNotes": "The cathedral stands in the old town close to Cape Coast Castle.",
       "relatedIds": [
         "plc-cape-coast",
-        "plc-wesley-cathedral-cape-coast"
+        "plc-wesley-cathedral-cape-coast",
+        "kng-oguaa"
       ],
       "sources": [
         {
@@ -1602,7 +1727,8 @@
           "url": "https://www.adisadelonline.com/roa_chapter9.htm",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/christ-church-cathedral-cape-coast/"
     },
     {
       "id": "plc-wesley-cathedral-cape-coast",
@@ -1622,7 +1748,11 @@
       "architecturalNotes": "The cathedral stands a short way inland from Cape Coast Castle, with a square tower added in the 20th century.",
       "relatedIds": [
         "plc-cape-coast",
-        "plc-christ-church-cathedral-cape-coast"
+        "plc-christ-church-cathedral-cape-coast",
+        "lif-thomas-birch-freeman",
+        "kng-oguaa",
+        "lng-ghanaian-english",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -1637,7 +1767,8 @@
           "url": "https://www.colonialarchitectureproject.org/index?%2Fcategory%2F459-cape_coast_ghana_wesley_methodist_cathedral=",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/wesley-cathedral-cape-coast/"
     },
     {
       "id": "plc-st-joseph-basilica-elmina",
@@ -1658,7 +1789,10 @@
       "relatedIds": [
         "plc-elmina",
         "plc-fort-st-jago",
-        "plc-dutch-cemetery-elmina"
+        "plc-dutch-cemetery-elmina",
+        "wri-clifford-gold-coast-blackwoods",
+        "kng-oguaa",
+        "kng-edina"
       ],
       "sources": [
         {
@@ -1674,7 +1808,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2012"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/st-joseph-basilica-elmina/"
     },
     {
       "id": "plc-penkye-otu-shrine",
@@ -1694,7 +1829,8 @@
       "architecturalNotes": "The shrine is in the old town near the sea. It is a place of worship, not a monument laid out for visitors.",
       "relatedIds": [
         "plc-muni-lagoon",
-        "fest-aboakyir"
+        "fest-aboakyir",
+        "kng-effutu"
       ],
       "sources": [
         {
@@ -1703,7 +1839,8 @@
           "url": "https://www.ghanadistricts.com/Home/LinkDataDistrict/3175",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/penkye-otu-shrine/"
     },
     {
       "id": "plc-okomfo-anokye-akoma-amafie",
@@ -1724,7 +1861,11 @@
       "relatedIds": [
         "plc-nyamedua-nyamebekyere",
         "plc-anokye-shrine-awukugua",
-        "plc-okomfo-anokye-sword"
+        "plc-okomfo-anokye-sword",
+        "lif-okomfo-anokye",
+        "kng-sefwi-wiawso",
+        "lng-sehwi",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -1733,7 +1874,8 @@
           "url": "https://www.swma.gov.gh/copy-of-articles",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/okomfo-anokye-akoma-amafie/"
     },
     {
       "id": "plc-abetifi-mission",
@@ -1754,7 +1896,12 @@
       "relatedIds": [
         "plc-abetifi-bosumpra",
         "plc-akropong-seminary",
-        "plc-anum-mission"
+        "plc-anum-mission",
+        "dir-basel-mission-archives",
+        "pln-abetifi",
+        "kng-kwahu",
+        "kng-asante",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -1769,7 +1916,8 @@
           "url": "https://www.bmarchives.org/items/show/7985",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/abetifi-mission/"
     },
     {
       "id": "plc-anum-mission",
@@ -1790,7 +1938,10 @@
       "relatedIds": [
         "plc-abetifi-mission",
         "plc-akwamufie-palace",
-        "plc-manhyia"
+        "plc-manhyia",
+        "nat-volta-river",
+        "kng-asante",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -1806,7 +1957,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2014"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/anum-mission/"
     },
     {
       "id": "plc-kyebi-presbyterian-church",
@@ -1826,7 +1978,10 @@
       "architecturalNotes": "The ground in front of the church was paved with local black stone to make a square in the European manner, where the town gathers for weddings and other occasions.",
       "relatedIds": [
         "plc-ofori-panin-fie",
-        "plc-akropong-seminary"
+        "plc-akropong-seminary",
+        "kng-akyem-abuakwa",
+        "pln-kukurantumi",
+        "pln-kibi"
       ],
       "sources": [
         {
@@ -1843,7 +1998,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/kyebi-presbyterian-church/"
     },
     {
       "id": "plc-akropong-christ-church",
@@ -1864,7 +2020,8 @@
       "relatedIds": [
         "plc-akropong-seminary",
         "plc-osu-ebenezer-church",
-        "fest-odwira"
+        "fest-odwira",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -1873,7 +2030,8 @@
           "url": "https://en.wikipedia.org/wiki/Christ_Presbyterian_Church,_Akropong",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/akropong-christ-church/"
     },
     {
       "id": "plc-bruku-rock",
@@ -1894,7 +2052,9 @@
       "relatedIds": [
         "plc-abetifi-bosumpra",
         "plc-abetifi-mission",
-        "fest-kwahu-easter"
+        "fest-kwahu-easter",
+        "pln-kwahu-tafo",
+        "kng-kwahu"
       ],
       "sources": [
         {
@@ -1909,7 +2069,8 @@
           "url": "https://kentetv.com/buruku-rock/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/bruku-rock/"
     },
     {
       "id": "plc-kumasi-central-mosque",
@@ -1928,7 +2089,10 @@
       "summary": "The central mosque of Kumasi was founded in the early 1950s for the growing Muslim population of the Ashanti Region. After the lease arrears of 56 years were settled in 2020, it was rebuilt and recommissioned on 3 March 2023 in the presence of the Asantehene, Otumfuo Osei Tutu II, and the National Chief Imam.",
       "architecturalNotes": "The mosque has been enlarged several times to hold more worshippers; the 2023 work renewed the building and its facilities.",
       "relatedIds": [
-        "plc-abossey-okai-mosque"
+        "plc-abossey-okai-mosque",
+        "lif-osei-tutu-ii",
+        "pln-kumasi",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -1937,7 +2101,8 @@
           "url": "https://en.wikipedia.org/wiki/Kumasi_Central_Mosque",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/kumasi-central-mosque/"
     },
     {
       "id": "plc-action-chapel-prayer-cathedral",
@@ -1956,7 +2121,8 @@
       "summary": "Nicholas Duncan-Williams started a prayer fellowship in his father's house in August 1979, after studying at Benson Idahosa's Bible school in Benin City, Nigeria. It grew into Christian Action Faith Ministries, known as Action Chapel International, which is credited as the first Charismatic church in Ghana founded by a Ghanaian. Some writers give that place to Redemption Hour, which Idahosa planted in Accra after a crusade in 1978. By 1996 the church had moved its headquarters to this permanent site, which it calls the Prayer Cathedral.",
       "architecturalNotes": "The cathedral stands on Spintex Road near Kotoka International Airport and is the headquarters of the United Denominations of Action Chapel International.",
       "relatedIds": [
-        "rec-aodl-mensa-otabil"
+        "rec-aodl-mensa-otabil",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1965,7 +2131,8 @@
           "url": "https://en.wikipedia.org/wiki/Action_Chapel_International",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/action-chapel-prayer-cathedral/"
     },
     {
       "id": "plc-lighthouse-qodesh",
@@ -1984,7 +2151,10 @@
       "summary": "Dag Heward-Mills founded Lighthouse Chapel International in Accra. Wikipedia's article on the denomination gives the year as 1987 and its article on Heward-Mills gives 1988. By 1991 the church had bought a cinema hall at Korle Gonno and made it its first cathedral. The Qodesh at South Tesano is the headquarters of the group of denominations that grew from it, now called the United Denominations Originating from the Lighthouse Group of Churches, which counts more than 7,500 churches. The church has been the subject of press investigations into its treatment of pastors in Ghana and of members in Belgium, and it has taken journalists to court.",
       "architecturalNotes": "OpenStreetMap maps the building as Lighthouse Chapel International, Quodesh, on Otublohum Street.",
       "relatedIds": [
-        "rec-aodl-mensa-otabil"
+        "rec-aodl-mensa-otabil",
+        "pln-korle-gonno",
+        "pln-accra",
+        "pln-tesano"
       ],
       "sources": [
         {
@@ -2005,7 +2175,8 @@
           "url": "https://www.openstreetmap.org/way/514527353",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/lighthouse-qodesh/"
     },
     {
       "id": "plc-icgc-christ-temple",
@@ -2024,7 +2195,8 @@
       "summary": "Mensa Otabil's International Central Gospel Church was inaugurated in Accra on 26 February 1984, the second Charismatic church in Ghana after Action Chapel. Its first meeting of about twenty people was held in a small classroom, and from May 1986 it rented the Baden Powell Memorial Hall for ten years. That first congregation is now called Christ Temple. In March 2019 Otabil told the congregation it would move to a new site of 25 acres.",
       "architecturalNotes": "The complex beside ICGC Drive includes the church and the Body Temple gym and sports hall.",
       "relatedIds": [
-        "rec-aodl-mensa-otabil"
+        "rec-aodl-mensa-otabil",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2050,7 +2222,8 @@
           "url": "https://www.openstreetmap.org/way/879762031",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/icgc-christ-temple/"
     },
     {
       "id": "plc-pentecost-convention-centre",
@@ -2069,7 +2242,11 @@
       "summary": "The Church of Pentecost built this conference centre on about 250 acres at Gomoa Fetteh, and President John Mahama opened it in May 2013 during the church's 40th General Council meeting. The church grew from the mission that James McKeown of the Apostolic Church, Bradford, began at Asamankese in 1937, and it took the name The Church of Pentecost in 1962. The centre holds the church's camp meetings and councils, and it also houses the Pentecost Theological Seminary and the Kohinta Prayer Centre.",
       "architecturalNotes": "There are four auditoriums. The Joseph Egyir-Paintsil Auditorium seats 5,000 and the Fred Diabene Walker Auditorium 3,000, with two smaller halls, conference rooms, guest rooms and a clinic.",
       "relatedIds": [
-        "wri-onyinah-akan-witchcraft"
+        "wri-onyinah-akan-witchcraft",
+        "lif-james-mckeown",
+        "pln-gomoa-fetteh",
+        "lif-john-mahama",
+        "pln-asamankese"
       ],
       "sources": [
         {
@@ -2090,7 +2267,8 @@
           "url": "https://www.openstreetmap.org/way/839771963",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/pentecost-convention-centre/"
     },
     {
       "id": "plc-st-peters-basilica-kumasi",
@@ -2110,7 +2288,9 @@
       "architecturalNotes": "The basilica stands in the Roman Hill quarter of Kumasi.",
       "relatedIds": [
         "rec-aodl-archbishop-sarpong",
-        "plc-st-joseph-basilica-elmina"
+        "plc-st-joseph-basilica-elmina",
+        "lif-peter-sarpong",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -2131,7 +2311,8 @@
           "url": "https://www.wikidata.org/wiki/Q7595206",
           "license": "CC0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/st-peters-basilica-kumasi/"
     },
     {
       "id": "plc-mozano",
@@ -2150,7 +2331,9 @@
       ],
       "summary": "Mozano, which means God's own town, is the holy city and headquarters of the Musama Disco Christo Church. Joseph Appiah, a Fante teacher and Methodist catechist, formed the church after the Methodists dismissed him for pentecostal practices, and he later took the name Jehu-Appiah. The Concise Oxford Dictionary of World Religions dates the founding to 1923, and other accounts give 1922. After Appiah died in 1948 the holy city moved to New Mozano near Gomoa Eshiem, where members come to its holy sites and monuments.",
       "architecturalNotes": "The church's government borrows from the Akan state, while its infant baptism, communion before dawn and hymns in Fante follow Methodist practice.",
-      "relatedIds": [],
+      "relatedIds": [
+        "kng-gomoa"
+      ],
       "sources": [
         {
           "title": "Musama Disco Christo",
@@ -2169,7 +2352,8 @@
           "url": "https://www.openstreetmap.org/node/8710898885",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/mozano/"
     },
     {
       "id": "plc-accra-ghana-temple",
@@ -2201,7 +2385,8 @@
           "url": "https://www.openstreetmap.org/way/295287636",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/accra-ghana-temple/"
     },
     {
       "id": "plc-tamale-central-mosque",
@@ -2236,7 +2421,8 @@
           "url": "https://www.openstreetmap.org/way/155694585",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/tamale-central-mosque/"
     },
     {
       "id": "plc-anbariya-mosque-tamale",
@@ -2254,7 +2440,9 @@
       ],
       "summary": "Yusuf Soalih Ajura, called Afa Ajura (about 1909 to 2004), founded the Anbariyya Islamic Institute in Tamale in the 1940s and led a Sunni reform movement that rejected practices he held to come from before Islam. His followers became the Anbariya Sunni Community, which Saeed Abubakr Zakaria has led since 2007, and the mosque named after Afa Ajura is its centre in Tamale.",
       "architecturalNotes": "OpenStreetMap maps it as Afa Ajura Mosque and Wikidata as Ambariya Mosque.",
-      "relatedIds": [],
+      "relatedIds": [
+        "lif-afa-ajura"
+      ],
       "sources": [
         {
           "title": "Yusuf Soalih Ajura",
@@ -2274,7 +2462,8 @@
           "url": "https://www.wikidata.org/wiki/Q121698287",
           "license": "CC0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/anbariya-mosque-tamale/"
     },
     {
       "id": "plc-madina-central-mosque",
@@ -2295,7 +2484,11 @@
       "relatedIds": [
         "plc-abossey-okai-mosque",
         "plc-ghana-national-mosque",
-        "plc-madina-market"
+        "plc-madina-market",
+        "sch-university-of-ghana",
+        "cus-ghana-jumuah",
+        "pln-madina",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2310,7 +2503,8 @@
           "url": "https://en.wikipedia.org/wiki/Madina,_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/madina-central-mosque/"
     },
     {
       "id": "plc-antoa-nyamaa",
@@ -2331,7 +2525,10 @@
       "relatedIds": [
         "cus-asante-abosom",
         "rec-aodl-asokore-mamponghene",
-        "plc-okomfo-anokye-sword"
+        "plc-okomfo-anokye-sword",
+        "pln-kumasi",
+        "mus-sarkodie",
+        "kng-akwamu"
       ],
       "sources": [
         {
@@ -2352,7 +2549,8 @@
           "url": "https://www.openstreetmap.org/node/7467864515",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/antoa-nyamaa/"
     },
     {
       "id": "plc-malshegu-grove",
@@ -2393,7 +2591,8 @@
           "url": "https://www.openstreetmap.org/node/11123991585",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/malshegu-grove/"
     },
     {
       "id": "plc-nogokpo",
@@ -2413,7 +2612,10 @@
       "architecturalNotes": "The spokesman told the Daily Graphic that it is a temple, not a shrine, and that only animals are offered there.",
       "relatedIds": [
         "wri-wright-ewe-religion-klikor",
-        "plc-agbozume"
+        "plc-agbozume",
+        "lif-kwame-nkrumah",
+        "prs-daily-graphic",
+        "kng-some"
       ],
       "sources": [
         {
@@ -2434,7 +2636,8 @@
           "url": "https://www.openstreetmap.org/node/3253821174",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/nogokpo/"
     },
     {
       "id": "plc-lake-bosomtwe",
@@ -2453,7 +2656,10 @@
       "summary": "Lake Bosomtwe, Ghana's only natural lake, fills a meteorite crater about 10.5 kilometres across, some 30 kilometres south-east of Kumasi. The Asante hold it sacred: by tradition the souls of the dead come here to bid farewell to the earth goddess Asase Yaa, and for that reason fishing is allowed only from wooden planks. About 70,000 people live in the thirty or so villages around the shore.",
       "architecturalNotes": "Lake sediments show that the water fell so low until about 300 years ago that forest grew in the basin, which matches local tradition.",
       "relatedIds": [
-        "cus-asante-abosom"
+        "cus-asante-abosom",
+        "wri-mcleod-the-asante",
+        "cus-asante-asase-yaa-thursday",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -2462,7 +2668,8 @@
           "url": "https://en.wikipedia.org/wiki/Lake_Bosumtwi",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/lake-bosomtwe/"
     },
     {
       "id": "plc-tafi-atome",
@@ -2482,7 +2689,8 @@
       "architecturalNotes": "A new reception area, pavilions and a bamboo and wire fence were added in November 2020.",
       "relatedIds": [
         "ppl-tafi",
-        "plc-boabeng-fiema"
+        "plc-boabeng-fiema",
+        "kng-gbi"
       ],
       "sources": [
         {
@@ -2497,7 +2705,8 @@
           "url": "https://www.openstreetmap.org/node/1794371182",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/tafi-atome/"
     },
     {
       "id": "plc-bahai-centre-accra",
@@ -2517,7 +2726,8 @@
       "architecturalNotes": "OpenStreetMap maps the centre as a place of worship at number 36 Anyemi Kpakpa Road.",
       "relatedIds": [
         "plc-hindu-monastery-africa",
-        "plc-house-of-israel-synagogue"
+        "plc-house-of-israel-synagogue",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2536,7 +2746,8 @@
           "url": "https://www.openstreetmap.org/way/713818928",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/bahai-centre-accra/"
     },
     {
       "id": "plc-house-of-israel-synagogue",
@@ -2557,7 +2768,9 @@
       "architecturalNotes": "A plain rectangular building of concrete blocks finished in painted plaster, blue at the base and white above. It has no proper windows. Seven panels of pierced blocks let in slits of light, and there are royal blue wooden doors on the long sides. It stands down a dirt road at the foot of Sefwi Wiawso's hill.",
       "relatedIds": [
         "plc-nyamedua-nyamebekyere",
-        "fest-alluolue"
+        "fest-alluolue",
+        "kng-sefwi-wiawso",
+        "lng-sehwi"
       ],
       "sources": [
         {
@@ -2571,7 +2784,8 @@
           "url": "https://en.wikipedia.org/wiki/House_of_Israel_(Ghana)",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/house-of-israel-synagogue/"
     },
     {
       "id": "cus-ghana-libation",
@@ -2632,7 +2846,8 @@
         "cus-asante-abosom",
         "cus-afrikania-sunday-service",
         "cus-asante-asase-yaa-thursday",
-        "wri-kallinen-independence-day-libation"
+        "wri-kallinen-independence-day-libation",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2656,7 +2871,8 @@
           "license": "Personal use only under UvA-DARE terms. Cited as a source; the facts are restated in our own words.",
           "year": "2008"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/ghana-libation/"
     },
     {
       "id": "cus-asante-asase-yaa-thursday",
@@ -2705,7 +2921,9 @@
       "relatedIds": [
         "cus-ghana-libation",
         "cus-asante-onyame",
-        "wri-rattray-ashanti"
+        "wri-rattray-ashanti",
+        "lif-okomfo-anokye",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -2722,7 +2940,8 @@
           "license": "CC BY 4.0",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/asante-asase-yaa-thursday/"
     },
     {
       "id": "cus-asante-okomfo-healing-day",
@@ -2780,7 +2999,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/asante-okomfo-healing-day/"
     },
     {
       "id": "cus-afrikania-sunday-service",
@@ -2832,7 +3052,9 @@
       "today": "From 1986 Afrikania had a weekly programme on GBC radio. De Witte attended more than thirty services and saw signs of spirit possession only twice; the movement copied church forms such as all-night prayer meetings while campaigning for traditional religion in public life.",
       "relatedIds": [
         "cus-ghana-libation",
-        "wri-de-witte-spirit-media"
+        "wri-de-witte-spirit-media",
+        "lif-vincent-damuah",
+        "kng-klikor"
       ],
       "sources": [
         {
@@ -2842,7 +3064,8 @@
           "license": "Personal use only under UvA-DARE terms. Cited as a source; the facts are restated in our own words.",
           "year": "2008"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/afrikania-sunday-service/"
     },
     {
       "id": "cus-charismatic-prayer-meetings",
@@ -2901,7 +3124,8 @@
           "license": "Public domain (Voice of America, a US government broadcaster)",
           "year": "2014"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/charismatic-prayer-meetings/"
     },
     {
       "id": "cus-pentecostal-deliverance",
@@ -2971,7 +3195,8 @@
           "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
           "year": "2002"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/pentecostal-deliverance/"
     },
     {
       "id": "cus-prayer-camps",
@@ -3049,7 +3274,8 @@
           "license": "Public Domain Mark 1.0",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/prayer-camps/"
     },
     {
       "id": "cus-fante-ebibindwom",
@@ -3094,7 +3320,10 @@
       "relatedIds": [
         "wri-essamuah-wesleyan-theology",
         "wri-agordoh-church-music",
-        "cus-watch-night"
+        "cus-watch-night",
+        "lif-thomas-birch-freeman",
+        "kng-asafo",
+        "kng-oguaa"
       ],
       "sources": [
         {
@@ -3111,7 +3340,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "1981"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/fante-ebibindwom/"
     },
     {
       "id": "cus-mdcc-peace-festival",
@@ -3161,7 +3391,9 @@
       "today": "Amo-Nyampong dates the first festival to 24 August 1924, when the second Akaboha was born, and counts 24 August 2024 as its hundredth year; the Ghana News Agency says the year of peace was revealed at the naming of Prophet Mathapoly on 31 August 1924 and first kept in August 1925. In 2025 Prophet Moknajeeba Jehu-Appiah, Akaboha IV, led the festival under the theme Blessed are the pure in heart. The church worships in Fante and uses African medicine.",
       "relatedIds": [
         "wri-amo-nyampong-hannah-barnes",
-        "plc-mozano"
+        "plc-mozano",
+        "prs-ghana-news-agency",
+        "kng-gomoa"
       ],
       "sources": [
         {
@@ -3184,7 +3416,8 @@
           "url": "https://www.encyclopedia.com/religion/dictionaries-thesauruses-pictures-and-press-releases/musama-disco-christo-church",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/mdcc-peace-festival/"
     },
     {
       "id": "cus-ghana-ramadan",
@@ -3240,7 +3473,8 @@
         "cus-hausa-zongo-sallah",
         "fest-eid-ul-fitr-ghana",
         "rec-aodl-ramadan-class-bantama-2009",
-        "rec-aodl-eid-parade-kumasi-2011"
+        "rec-aodl-eid-parade-kumasi-2011",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -3263,7 +3497,8 @@
           "url": "https://aodl.org/islamicmodernity/kumasi/essays/182-693-8/",
           "license": "For educational use only."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/ghana-ramadan/"
     },
     {
       "id": "cus-ghana-jumuah",
@@ -3308,7 +3543,8 @@
       "relatedIds": [
         "rec-aodl-chief-imam-sharubutu",
         "rec-aodl-tailors-imam-kumasi",
-        "cus-ghana-ramadan"
+        "cus-ghana-ramadan",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -3344,7 +3580,8 @@
           "url": "https://en.wikipedia.org/wiki/Friday_prayer",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/ghana-jumuah/"
     },
     {
       "id": "cus-tijaniyya-wazifa-hailala",
@@ -3392,7 +3629,8 @@
       "today": "The order split at the Prang Maulid in 2001 into rival factions. In Kumasi and Accra the Jallo and Cisse factions each have their own mosques, and Firdaws and Zakaria urge joint Maulid celebrations and hailala sessions. Members still argue over whether drumming and dancing belong at Maulid grounds and whether the wazifa should be recited over the dead before burial. In 1969 Maikano debated Afa Yusufu Ajura, whom the authors call the father of Ghanaian Salafism, over Tijani practices including the Salat al-Fatih.",
       "relatedIds": [
         "fest-prang-maulid",
-        "wri-firdaws-zakaria-tijaniyya"
+        "wri-firdaws-zakaria-tijaniyya",
+        "pln-prang"
       ],
       "sources": [
         {
@@ -3408,7 +3646,8 @@
           "url": "https://en.wikipedia.org/wiki/Tijaniyyah",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/tijaniyya-wazifa-hailala/"
     },
     {
       "id": "cus-ahmadiyya-jalsa-salana",
@@ -3451,7 +3690,8 @@
       ],
       "today": "The 87th convention in January 2019 drew more than 38,000 people from 14 countries. More than 40,000 were expected at the 91st in 2024, the community's hundredth year in Ghana. In January 2026 Vice President Naana Jane Opoku-Agyemang opened the 93rd at Gomoa, where the Ameer, Maulvi Mohammed Bin Salih, spoke on corruption. Mirza Tahir Ahmad attended the 61st in 1988, the first time a Khalifa had come to a Jalsa in Africa.",
       "relatedIds": [
-        "rec-aodl-chief-imam-sharubutu"
+        "rec-aodl-chief-imam-sharubutu",
+        "kng-effutu"
       ],
       "sources": [
         {
@@ -3475,7 +3715,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/ahmadiyya-jalsa-salana/"
     },
     {
       "id": "cus-ghana-hajj",
@@ -3545,7 +3786,8 @@
           "license": "For educational use only.",
           "year": "2011"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/ghana-hajj/"
     },
     {
       "id": "cus-iskcon-kirtan-medie",
@@ -3595,7 +3837,8 @@
       ],
       "today": "Wuaku found devotees describing kirtan in the words of Ghana's spiritual churches, saying Krishna's holy spirit had come down on them, though no possession takes place. The Medie temple keeps twelve cows from India, and devotees bow or lie down before them when they pass.",
       "relatedIds": [
-        "wri-wuaku-krishna-rituals"
+        "wri-wuaku-krishna-rituals",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -3605,7 +3848,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/iskcon-kirtan-medie/"
     },
     {
       "id": "cus-mamprusi-gambaga-sanctuary",
@@ -3646,7 +3890,9 @@
       "today": "When Amnesty International visited in April 2024 there were 85 women, three men and 33 children, from Konkomba, Mamprusi, Bimoba and Dagomba homes with a few Frafra and Kusasi. The Presbyterian Go Home Project has worked in the camp since 1994, and a bill to criminalise witchcraft accusations passed Parliament in July 2023 but was not signed into law.",
       "relatedIds": [
         "plc-gambaga",
-        "wri-debrunner-witchcraft"
+        "wri-debrunner-witchcraft",
+        "lng-mampruli",
+        "pln-gambaga"
       ],
       "sources": [
         {
@@ -3670,7 +3916,8 @@
           "license": "CC BY-NC-ND 4.0",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/mamprusi-gambaga-sanctuary/"
     },
     {
       "id": "cus-konkomba-gnani-tindang",
@@ -3706,7 +3953,11 @@
       "today": "Amnesty International describes Gnani as the largest camp and the one where most accused men live. In May 2024 its chief priest counted 141 women and 88 men, mainly Dagomba, Konkomba and Chakosi, in mud huts with thatched roofs.",
       "relatedIds": [
         "wri-tait-konkomba",
-        "wri-cardinall-natives-northern-territories"
+        "wri-cardinall-natives-northern-territories",
+        "lng-konkomba",
+        "pln-yendi",
+        "lng-dagbani",
+        "kng-nanun"
       ],
       "sources": [
         {
@@ -3723,7 +3974,8 @@
           "license": "CC BY-NC-ND 4.0",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/konkomba-gnani-tindang/"
     },
     {
       "id": "cus-nanumba-kukuo-sanctuary",
@@ -3748,7 +4000,9 @@
         "After this first ritual she does not need a second purification if she later decides to go home."
       ],
       "today": "Amnesty International counted 178 women, all 40 or older, in April 2024, against 139 adults in 2021. Felix Riedel found the residents mainly Nanumba with some Konkomba and Kotokoli, while Amnesty was told that all of them came from Dagomba homes, so the sources disagree. The NGO Songtaba works there on returning women to their families.",
-      "relatedIds": [],
+      "relatedIds": [
+        "kng-nanun"
+      ],
       "sources": [
         {
           "title": "The sanctuaries for witch-hunt victims in northern Ghana",
@@ -3764,7 +4018,8 @@
           "license": "CC BY-NC-ND 4.0",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/nanumba-kukuo-sanctuary/"
     },
     {
       "id": "cus-dagomba-kpatinga-sanctuary",
@@ -3787,7 +4042,11 @@
         "The accused drinks a potion and her head is shaved."
       ],
       "today": "It is now the smallest camp. In January 2025 the Gushegu Municipal Assembly counted 14 women, two men and ten children, living in small concrete rooms built by World Vision, and most residents are Dagomba.",
-      "relatedIds": [],
+      "relatedIds": [
+        "lng-konkomba",
+        "kng-gushegu",
+        "lng-dagbani"
+      ],
       "sources": [
         {
           "title": "The sanctuaries for witch-hunt victims in northern Ghana",
@@ -3803,7 +4062,8 @@
           "license": "CC BY-NC-ND 4.0",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/dagomba-kpatinga-sanctuary/"
     },
     {
       "id": "cus-talensi-tonnaab",
@@ -3846,7 +4106,12 @@
         "fest-gologo",
         "wri-fortes-web-of-kinship",
         "wri-fortes-oedipus-job",
-        "sto-talensi-how-the-chiefs-of-tongo-came-from-mamprugu"
+        "sto-talensi-how-the-chiefs-of-tongo-came-from-mamprugu",
+        "kng-bolgatanga",
+        "pln-tongo",
+        "lng-buli",
+        "lng-dagbani",
+        "lng-moore"
       ],
       "sources": [
         {
@@ -3868,7 +4133,8 @@
           "license": "Open access under a Creative Commons licence from University of Calgary Press; the exact terms are on the book's copyright page.",
           "year": "2009"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/talensi-tonnaab/"
     },
     {
       "id": "cus-akan-nana-tongo",
@@ -3904,7 +4170,11 @@
       "today": "In 1931 the colonial government moved to ban Nana Tongo, and J. B. Danquah spoke up for Assifu a few months later. Some Builsa compounds still keep a Tongnaab shrine, where Talensi come each year before the rains to sacrifice and collect gifts for Tongo.",
       "relatedIds": [
         "plc-tongo-hills",
-        "wri-field-search-for-security"
+        "wri-field-search-for-security",
+        "pln-tongo",
+        "kng-asante",
+        "lng-akyem",
+        "pln-suhum"
       ],
       "sources": [
         {
@@ -3926,7 +4196,8 @@
           "license": "CC BY-SA 4.0",
           "year": "2018"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/akan-nana-tongo/"
     },
     {
       "id": "cus-konkomba-utindaan",
@@ -3979,7 +4250,8 @@
       "today": "Konkomba still point to the great baobab on the north side of Yendi as their earth shrine, and with it a claim to the town, which the Dagomba dispute. Some yam-trading families have pressed for Konkomba paramount chiefs, whom they say should look after the people as an earth priest does.",
       "relatedIds": [
         "wri-tait-konkomba",
-        "sto-konkomba-god-gave-everyone-a-talent"
+        "sto-konkomba-god-gave-everyone-a-talent",
+        "lng-konkomba"
       ],
       "sources": [
         {
@@ -3996,7 +4268,8 @@
           "license": "CC BY-SA 4.0",
           "year": "2018"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/konkomba-utindaan/"
     },
     {
       "id": "cus-kasena-paga-crocodiles",
@@ -4023,7 +4296,8 @@
       ],
       "today": "The ponds are now visited by tourists, who must buy a live fowl at the pond for guides to call the crocodiles out, and the clan describes its taboo as a way of protecting the ponds and the animals.",
       "relatedIds": [
-        "wri-cardinall-natives-northern-territories"
+        "wri-cardinall-natives-northern-territories",
+        "lng-kasem"
       ],
       "sources": [
         {
@@ -4047,7 +4321,8 @@
           "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
           "year": "2019"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/kasena-paga-crocodiles/"
     },
     {
       "id": "cus-sissala-nyibivian-crocodiles",
@@ -4067,7 +4342,8 @@
       ],
       "today": "Members told researchers in 2026 that the ponds suffer from water shortages and need help to keep the crocodiles' habitat.",
       "relatedIds": [
-        "sto-sissala-savai-and-the-crocodile-of-bojan"
+        "sto-sissala-savai-and-the-crocodile-of-bojan",
+        "lng-western-sisaala"
       ],
       "sources": [
         {
@@ -4077,7 +4353,8 @@
           "license": "CC BY",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/sissala-nyibivian-crocodiles/"
     },
     {
       "id": "cus-nankani-tingani",
@@ -4118,7 +4395,8 @@
       ],
       "today": "Cardinall noted that many houses kept a small mud pyramid with a stone on top on a roof as the altar to Wuni, though no one sacrificed to Wuni directly.",
       "relatedIds": [
-        "wri-cardinall-natives-northern-territories"
+        "wri-cardinall-natives-northern-territories",
+        "lng-nankani"
       ],
       "sources": [
         {
@@ -4128,7 +4406,8 @@
           "license": "Public domain",
           "year": "1920"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/nankani-tingani/"
     },
     {
       "id": "cus-nankani-bakologo",
@@ -4172,7 +4451,8 @@
       ],
       "today": "Cardinall found the number of diviners growing in 1920, and Talensi diviners then wore the whole skin of a small black cat round the neck.",
       "relatedIds": [
-        "wri-cardinall-natives-northern-territories"
+        "wri-cardinall-natives-northern-territories",
+        "lng-nankani"
       ],
       "sources": [
         {
@@ -4182,7 +4462,8 @@
           "license": "Public domain",
           "year": "1920"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/nankani-bakologo/"
     },
     {
       "id": "cus-kasena-duatu",
@@ -4216,7 +4497,9 @@
         }
       ],
       "relatedIds": [
-        "wri-cardinall-natives-northern-territories"
+        "wri-cardinall-natives-northern-territories",
+        "kng-navrongo",
+        "lng-kasem"
       ],
       "sources": [
         {
@@ -4226,7 +4509,8 @@
           "license": "Public domain",
           "year": "1920"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/kasena-duatu/"
     },
     {
       "id": "cus-builsa-bogluta",
@@ -4279,7 +4563,8 @@
       "relatedIds": [
         "fest-feok",
         "food-bulsa-sacrificial-pito",
-        "sto-builsa-atog-tibanyin-and-the-earth-shrine"
+        "sto-builsa-atog-tibanyin-and-the-earth-shrine",
+        "lng-buli"
       ],
       "sources": [
         {
@@ -4288,7 +4573,8 @@
           "url": "http://www.buluk.de/Buluk4/Trad-Rel.htm",
           "license": "No licence stated. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/builsa-bogluta/"
     },
     {
       "id": "cus-builsa-baano",
@@ -4341,7 +4627,8 @@
           "url": "http://www.buluk.de/Buluk9/Miniaturen.htm",
           "license": "No licence stated. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/builsa-baano/"
     },
     {
       "id": "cus-dagaaba-tengan",
@@ -4377,7 +4664,8 @@
       "today": "Carola Lentz argues that this portable kind of earth shrine helped the Dagara spread across the Black Volta region at the expense of the Sisala and Phuo.",
       "relatedIds": [
         "wri-goody-lowiili",
-        "sto-dagaaba-how-the-tortoise-became-the-clans-avoidance"
+        "sto-dagaaba-how-the-tortoise-became-the-clans-avoidance",
+        "lng-dagaare"
       ],
       "sources": [
         {
@@ -4394,7 +4682,8 @@
           "license": "CC BY-SA 4.0",
           "year": "2018"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/dagaaba-tengan/"
     },
     {
       "id": "cus-sissala-tebuo",
@@ -4426,7 +4715,9 @@
         }
       ],
       "today": "At Bangwon, one of the oldest Sisala villages, the diviner Leke Siino said the founder did not migrate from anywhere but came down from God.",
-      "relatedIds": [],
+      "relatedIds": [
+        "lng-dagaare"
+      ],
       "sources": [
         {
           "title": "Constructing ritual protection on an expanding settlement frontier: earth shrines in the Black Volta region, in Shrines in Africa",
@@ -4442,7 +4733,8 @@
           "license": "CC BY-SA 4.0",
           "year": "2018"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/sissala-tebuo/"
     },
     {
       "id": "cus-anlo-mawu-trowo",
@@ -4508,7 +4800,8 @@
           "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
           "year": "1999"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/anlo-mawu-trowo/"
     },
     {
       "id": "cus-anlo-afa",
@@ -4570,7 +4863,8 @@
           "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
           "year": "1969"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/anlo-afa/"
     },
     {
       "id": "cus-ewe-yewe",
@@ -4620,7 +4914,8 @@
       ],
       "today": "Yewe shrines stand in many coastal towns of the south-east, including Denu, Aflao, Agbozume and Klikor, and their drumming is heard at ceremonies and wakes.",
       "relatedIds": [
-        "fest-nyigbla"
+        "fest-nyigbla",
+        "kng-klikor"
       ],
       "sources": [
         {
@@ -4636,7 +4931,8 @@
           "url": "https://digitalcollections.sit.edu/cgi/viewcontent.cgi?article=1015&context=african_diaspora_isp",
           "license": "No licence stated. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/ewe-yewe/"
     },
     {
       "id": "cus-ewe-mami-water",
@@ -4665,7 +4961,9 @@
         "Perfume and talcum powder, which please it"
       ],
       "today": "At the Togbui Abotsi Akpe II shrine in Klikor, the Mami Water that came to the priest in a vision gave her name as Queen Elizabeth and said she came from England, and she is shown with a linguist and a maidservant.",
-      "relatedIds": [],
+      "relatedIds": [
+        "kng-klikor"
+      ],
       "sources": [
         {
           "title": "Art and symbolism in Ewe religion: ritual objects of the Yewe and Tro Mami worship in Klikor, Ghana",
@@ -4674,7 +4972,8 @@
           "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
           "year": "1999"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/ewe-mami-water/"
     },
     {
       "id": "cus-ewe-brekete",
@@ -4706,7 +5005,11 @@
         "The dondon talking drum, taken up as a lead or supporting drum"
       ],
       "today": "A field study found Brekete houses at Agbogba in Accra, Aflao, Denu, Agbozume and Adina, though drummers there felt the older style was fading.",
-      "relatedIds": [],
+      "relatedIds": [
+        "dnc-brekete",
+        "kng-asante",
+        "pln-kpando"
+      ],
       "sources": [
         {
           "title": "Descending through drums: a field based study of the Yeve and Brekete religions and their music",
@@ -4720,7 +5023,8 @@
           "url": "https://journals.openedition.org/etudesafricaines/14513?lang=en",
           "license": "No licence stated. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/ewe-brekete/"
     },
     {
       "id": "cus-ewe-trokosi",
@@ -4749,7 +5053,10 @@
       ],
       "today": "The Criminal Code (Amendment) Act of 1998, Act 554, made ritual servitude a crime after campaigns by the Commission on Human Rights and Administrative Justice and International Needs Ghana, and 672 of an estimated 4,740 girls were released in 1997. No one had been prosecuted by 2019, and about 24 shrines in the south of the Volta Region, including one at Afife that has refused all releases since 2003, still take girls. Shrine custodians describe the girls as wives of the gods.",
       "relatedIds": [
-        "fest-nyigbla"
+        "fest-nyigbla",
+        "lng-dangme",
+        "kng-tongu",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -4773,7 +5080,8 @@
           "license": "CC BY 4.0",
           "year": "2015"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/ewe-trokosi/"
     },
     {
       "id": "cus-ga-wulomo-jemawoji",
@@ -4825,7 +5133,8 @@
         "wri-ammah-kings-priests-kinsmen",
         "fest-homowo",
         "sto-ga-naa-korle-the-lagoon-goddess",
-        "plc-korle-lagoon"
+        "plc-korle-lagoon",
+        "kng-nungua"
       ],
       "sources": [
         {
@@ -4842,7 +5151,8 @@
           "license": "CC BY-NC-ND 4.0",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/ga-wulomo-jemawoji/"
     },
     {
       "id": "cus-ga-ban-on-drumming",
@@ -4882,7 +5192,8 @@
       "today": "Between 1998 and 2001 members of the Ga community attacked churches that broke the ban, and the Accra Metropolitan Assembly revived a 1995 noise bylaw and set up a task force that now confiscates loudspeakers during the ban, whose owners are fined in drinks and money by the traditional houses.",
       "relatedIds": [
         "fest-homowo",
-        "food-kpokpoi"
+        "food-kpokpoi",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -4892,7 +5203,8 @@
           "license": "CC BY-NC-ND 4.0",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/ga-ban-on-drumming/"
     },
     {
       "id": "cus-asante-onyame",
@@ -4952,7 +5264,8 @@
         "wri-rattray-ashanti",
         "wri-danquah-akan-doctrine-of-god",
         "wri-ellis-tshi-speaking",
-        "sto-asante-how-the-lesser-gods-came-into-the-world"
+        "sto-asante-how-the-lesser-gods-came-into-the-world",
+        "cus-asante-asase-yaa-thursday"
       ],
       "sources": [
         {
@@ -4968,7 +5281,8 @@
           "url": "https://en.wikipedia.org/wiki/Akan_religion",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/asante-onyame/"
     },
     {
       "id": "cus-asante-abosom",
@@ -5023,7 +5337,9 @@
         "rec-aodl-asokore-mamponghene",
         "rec-aodl-nsumankwaahene",
         "plc-besease-shrine",
-        "sto-asante-how-the-lesser-gods-came-into-the-world"
+        "sto-asante-how-the-lesser-gods-came-into-the-world",
+        "pln-huni-valley",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -5039,7 +5355,8 @@
           "url": "https://en.wikipedia.org/wiki/Akan_religion",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/asante-abosom/"
     },
     {
       "id": "cus-bono-tano",
@@ -5080,7 +5397,9 @@
         "plc-tano-boase",
         "rec-aodl-tano-oboase",
         "rec-1986-uw-atano-river-deities",
-        "fest-apoo"
+        "fest-apoo",
+        "kng-techiman",
+        "pln-tuobodom"
       ],
       "sources": [
         {
@@ -5096,7 +5415,8 @@
           "license": "Public domain",
           "year": "1923"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/bono-tano/"
     },
     {
       "id": "cus-asante-ntoro",
@@ -5139,7 +5459,8 @@
         "wri-rattray-ashanti",
         "art-adinkra-sunsum",
         "sto-asante-how-the-aninie-ntoro-came-into-the-tribe",
-        "fest-akwasidae"
+        "fest-akwasidae",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -5149,7 +5470,8 @@
           "license": "Public domain",
           "year": "1923"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/asante-ntoro/"
     },
     {
       "id": "cus-akan-bayie",
@@ -5205,7 +5527,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2002"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/akan-bayie/"
     },
     {
       "id": "cus-fante-tigare",
@@ -5234,7 +5557,8 @@
       "relatedIds": [
         "dir-vetter-anomabu",
         "cus-akan-bayie",
-        "cus-larteh-akonnedi"
+        "cus-larteh-akonnedi",
+        "kng-anomabo"
       ],
       "sources": [
         {
@@ -5250,7 +5574,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2002"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/fante-tigare/"
     },
     {
       "id": "cus-larteh-akonnedi",
@@ -5291,7 +5616,11 @@
         "rec-aodl-okomfo-ataa",
         "plc-kete-krachi",
         "wri-akyeampong-ntewusu-rum-gin-maize",
-        "cus-krachi-dente"
+        "cus-krachi-dente",
+        "pln-larteh",
+        "pln-kete-krachi",
+        "kng-akuapem",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -5308,7 +5637,8 @@
           "license": "CC BY-NC-ND 4.0",
           "year": "2014"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/larteh-akonnedi/"
     },
     {
       "id": "cus-krobo-kodaa-kpami",
@@ -5361,7 +5691,8 @@
         "fest-ngmayem",
         "wri-huber-krobo",
         "sto-krobo-nana-klowekis-dipo",
-        "food-ngma"
+        "food-ngma",
+        "lng-klogbi"
       ],
       "sources": [
         {
@@ -5371,7 +5702,8 @@
           "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
           "year": "2008"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/krobo-kodaa-kpami/"
     },
     {
       "id": "cus-dagomba-diviners",
@@ -5419,7 +5751,9 @@
       "relatedIds": [
         "wri-levtzion-muslims-chiefs",
         "rec-aodl-afa-mumuni-sulemana",
-        "fest-damba"
+        "fest-damba",
+        "lng-dagbani",
+        "pln-yendi"
       ],
       "sources": [
         {
@@ -5429,7 +5763,8 @@
           "license": "CC BY 4.0",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/dagomba-diviners/"
     },
     {
       "id": "cus-birifor-shrines",
@@ -5485,7 +5820,9 @@
       "today": "In a study published in 2014, researchers led by a curator of the Ghana Museums and Monuments Board photographed a room piled with ancestor figures at Birifor-Naa Yiri and iron chameleons on sale in the market.",
       "relatedIds": [
         "wri-goody-lowiili",
-        "cus-dagaaba-tengan"
+        "cus-dagaaba-tengan",
+        "nat-black-volta",
+        "lng-southern-birifor"
       ],
       "sources": [
         {
@@ -5495,7 +5832,8 @@
           "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
           "year": "2014"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/birifor-shrines/"
     },
     {
       "id": "cus-krachi-dente",
@@ -5532,7 +5870,11 @@
       "relatedIds": [
         "plc-kete-krachi",
         "fest-dente-akwambo",
-        "cus-larteh-akonnedi"
+        "cus-larteh-akonnedi",
+        "pln-kete-krachi",
+        "kng-krachi",
+        "pln-larteh",
+        "fest-akonnedi"
       ],
       "sources": [
         {
@@ -5549,7 +5891,8 @@
           "license": "No licence stated for the text; the author's photographs on the page are CC BY-SA. Cited as a source; the facts are restated in our own words.",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/customs/krachi-dente/"
     },
     {
       "id": "fest-eid-ul-fitr-ghana",
@@ -5576,7 +5919,8 @@
       ],
       "relatedIds": [
         "fest-konyuri-chugu",
-        "plc-ghana-national-mosque"
+        "plc-ghana-national-mosque",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -5613,7 +5957,8 @@
           "url": "https://www.parliament.gh/floor?dis=235",
           "license": "No licence stated"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/eid-ul-fitr-ghana/"
     },
     {
       "id": "fest-eid-ul-adha-ghana",
@@ -5640,7 +5985,8 @@
       ],
       "relatedIds": [
         "fest-chimsi-chugu",
-        "plc-ghana-national-mosque"
+        "plc-ghana-national-mosque",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -5670,7 +6016,8 @@
           "license": "No licence stated",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/eid-ul-adha-ghana/"
     },
     {
       "id": "fest-prang-maulid",
@@ -5696,7 +6043,8 @@
         "Addresses by the Khalifa and by visiting leaders"
       ],
       "relatedIds": [
-        "ppl-hausa-zongo"
+        "ppl-hausa-zongo",
+        "pln-prang"
       ],
       "sources": [
         {
@@ -5711,7 +6059,8 @@
           "url": "https://www.modernghana.com/news/1513906/mahama-reaffirms-support-for-faith-based-developme.html",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/prang-maulid/"
     },
     {
       "id": "fest-akonnedi",
@@ -5737,7 +6086,8 @@
       "relatedIds": [
         "ppl-larteh-okere",
         "ppl-gonja-guan",
-        "fest-odwira"
+        "fest-odwira",
+        "pln-larteh"
       ],
       "sources": [
         {
@@ -5753,7 +6103,8 @@
           "url": "https://alorigatoursghana.com/events/akonnedi-festival/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/akonnedi/"
     },
     {
       "id": "fest-akwasidae",
@@ -5795,7 +6146,9 @@
         "rhy-adowa",
         "rhy-fontomfrom",
         "rhy-kete",
-        "plc-manhyia"
+        "plc-manhyia",
+        "dnc-fontomfrom",
+        "dnc-adowa"
       ],
       "sources": [
         {
@@ -5803,7 +6156,8 @@
           "institution": "UNESCO",
           "url": "https://whc.unesco.org/en/list/35/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/akwasidae/"
     },
     {
       "id": "fest-odwira",
@@ -5832,7 +6186,8 @@
       ],
       "relatedIds": [
         "ppl-akan",
-        "food-eto"
+        "food-eto",
+        "kng-akuapem"
       ],
       "sources": [
         {
@@ -5840,7 +6195,8 @@
           "institution": "National Commission on Culture",
           "url": "https://ghanaculture.gov.gh/festivals-list/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/odwira/"
     },
     {
       "id": "rec-1966-ap-independence-church-service",
@@ -5870,7 +6226,10 @@
           "license": "AP Archive. All rights reserved; free to watch on its official YouTube channel."
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "pln-accra"
+      ],
+      "url": "https://ghanacommons.org/recordings/1966-ap-independence-church-service/"
     },
     {
       "id": "rec-1986-uw-atano-river-deities",
@@ -5909,7 +6268,10 @@
           "license": "CC BY-NC-SA 3.0"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "nat-tano-river"
+      ],
+      "url": "https://ghanacommons.org/recordings/1986-uw-atano-river-deities/"
     },
     {
       "id": "rec-koetting-146448",
@@ -5956,7 +6318,8 @@
           "year": "",
           "license": "In Copyright"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/koetting-146448/"
     },
     {
       "id": "rec-koetting-146485",
@@ -6003,7 +6366,8 @@
           "year": "",
           "license": "In Copyright"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/koetting-146485/"
     },
     {
       "id": "rec-koetting-146478",
@@ -6048,7 +6412,12 @@
           "year": "",
           "license": "In Copyright"
         }
-      ]
+      ],
+      "relatedIds": [
+        "kng-new-juaben",
+        "pln-kumasi"
+      ],
+      "url": "https://ghanacommons.org/recordings/koetting-146478/"
     },
     {
       "id": "rec-koetting-146504",
@@ -6095,7 +6464,12 @@
           "year": "",
           "license": "In Copyright"
         }
-      ]
+      ],
+      "relatedIds": [
+        "kng-navrongo",
+        "kng-new-juaben"
+      ],
+      "url": "https://ghanacommons.org/recordings/koetting-146504/"
     },
     {
       "id": "rec-tutu-nana-tepire",
@@ -6137,7 +6511,13 @@
           "year": "2025",
           "license": "CC BY-NC-ND 3.0"
         }
-      ]
+      ],
+      "relatedIds": [
+        "prs-okyeame-magazine",
+        "clo-akuffo",
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/recordings/tutu-nana-tepire/"
     },
     {
       "id": "rec-ars-church-song-ho-2004",
@@ -6175,7 +6555,8 @@
           "year": "2004",
           "license": "Public Domain Mark 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/ars-church-song-ho-2004/"
     },
     {
       "id": "rec-ars-free-prayer-fire-ho-2004",
@@ -6216,7 +6597,8 @@
           "license": "Public Domain Mark 1.0",
           "year": "2004"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/ars-free-prayer-fire-ho-2004/"
     },
     {
       "id": "rec-ars-church-kpando-2004",
@@ -6247,7 +6629,8 @@
       "canEmbed": true,
       "license": "Public Domain Mark 1.0",
       "relatedIds": [
-        "rec-ars-church-song-ho-2004"
+        "rec-ars-church-song-ho-2004",
+        "kng-akpini"
       ],
       "sources": [
         {
@@ -6257,7 +6640,8 @@
           "license": "Public Domain Mark 1.0",
           "year": "2004"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/ars-church-kpando-2004/"
     },
     {
       "id": "rec-aodl-asokore-mamponghene",
@@ -6288,7 +6672,10 @@
       "pageUrl": "https://aodl.org/islamictolerance/asantehistory/object/171-630-39/b/",
       "canEmbed": false,
       "license": "For educational use only.",
-      "relatedIds": [],
+      "relatedIds": [
+        "kng-mampong",
+        "kng-asante"
+      ],
       "sources": [
         {
           "title": "Northern Factors in Asante History: interview record",
@@ -6297,7 +6684,8 @@
           "year": "2006",
           "license": "For educational use only."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/aodl-asokore-mamponghene/"
     },
     {
       "id": "rec-aodl-okomfo-ataa",
@@ -6331,7 +6719,9 @@
       "license": "For educational use only.",
       "relatedIds": [
         "fest-akonnedi",
-        "plc-akonnedi-shrine"
+        "plc-akonnedi-shrine",
+        "pln-larteh",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -6341,7 +6731,8 @@
           "year": "2008",
           "license": "For educational use only."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/aodl-okomfo-ataa/"
     },
     {
       "id": "rec-aodl-akosua-sekina",
@@ -6372,7 +6763,9 @@
       "pageUrl": "https://aodl.org/islamictolerance/asantehistory/object/171-630-42/b/",
       "canEmbed": false,
       "license": "For educational use only.",
-      "relatedIds": [],
+      "relatedIds": [
+        "kng-asante"
+      ],
       "sources": [
         {
           "title": "Northern Factors in Asante History: interview record",
@@ -6381,7 +6774,8 @@
           "year": "2006",
           "license": "For educational use only."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/aodl-akosua-sekina/"
     },
     {
       "id": "rec-aodl-tano-oboase",
@@ -6425,7 +6819,8 @@
       "canEmbed": false,
       "license": "For educational use only.",
       "relatedIds": [
-        "plc-tano-boase"
+        "plc-tano-boase",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -6435,7 +6830,8 @@
           "year": "2008",
           "license": "For educational use only."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/aodl-tano-oboase/"
     },
     {
       "id": "rec-aodl-kaamil-amin",
@@ -6466,7 +6862,10 @@
       "pageUrl": "https://aodl.org/islamictolerance/asantehistory/object/171-630-36/b/",
       "canEmbed": false,
       "license": "For educational use only.",
-      "relatedIds": [],
+      "relatedIds": [
+        "kng-asante",
+        "pln-kumasi"
+      ],
       "sources": [
         {
           "title": "Northern Factors in Asante History: interview record",
@@ -6475,7 +6874,8 @@
           "year": "2006",
           "license": "For educational use only."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/aodl-kaamil-amin/"
     },
     {
       "id": "rec-aodl-mensa-otabil",
@@ -6508,7 +6908,10 @@
       "pageUrl": "https://aodl.org/islamictolerance/asantehistory/object/171-630-2/b/",
       "canEmbed": false,
       "license": "For educational use only.",
-      "relatedIds": [],
+      "relatedIds": [
+        "sch-central-university",
+        "kng-asante"
+      ],
       "sources": [
         {
           "title": "Northern Factors in Asante History: interview record",
@@ -6517,7 +6920,8 @@
           "year": "2006",
           "license": "For educational use only."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/aodl-mensa-otabil/"
     },
     {
       "id": "rec-aodl-imam-ibrahim-umar",
@@ -6557,7 +6961,8 @@
           "year": "2005",
           "license": "For educational use only."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/aodl-imam-ibrahim-umar/"
     },
     {
       "id": "rec-aodl-afa-mumuni-sulemana",
@@ -6595,7 +7000,8 @@
           "year": "2005",
           "license": "For educational use only."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/aodl-afa-mumuni-sulemana/"
     },
     {
       "id": "rec-aodl-maulvi-wahab-adam",
@@ -6633,7 +7039,8 @@
           "year": "2005",
           "license": "For educational use only."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/aodl-maulvi-wahab-adam/"
     },
     {
       "id": "rec-aodl-archbishop-akrofi",
@@ -6671,7 +7078,8 @@
           "year": "2005",
           "license": "For educational use only."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/aodl-archbishop-akrofi/"
     },
     {
       "id": "rec-aodl-chief-imam-sharubutu",
@@ -6702,7 +7110,9 @@
       "pageUrl": "https://aodl.org/islamictolerance/seculareducation/object/173-642-61/b/",
       "canEmbed": false,
       "license": "For educational use only.",
-      "relatedIds": [],
+      "relatedIds": [
+        "lif-osman-sharubutu"
+      ],
       "sources": [
         {
           "title": "Transformations in Islamic Education in Ghana: interview record",
@@ -6711,7 +7121,8 @@
           "year": "2006",
           "license": "For educational use only."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/aodl-chief-imam-sharubutu/"
     },
     {
       "id": "rec-aodl-nathan-samwini",
@@ -6749,7 +7160,8 @@
           "year": "2005",
           "license": "For educational use only."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/aodl-nathan-samwini/"
     },
     {
       "id": "rec-aodl-fawziya-school",
@@ -6780,7 +7192,9 @@
       "pageUrl": "https://aodl.org/islamictolerance/asantehistory/object/171-630-13/b/",
       "canEmbed": false,
       "license": "For educational use only.",
-      "relatedIds": [],
+      "relatedIds": [
+        "kng-asante"
+      ],
       "sources": [
         {
           "title": "Northern Factors in Asante History: interview record",
@@ -6789,7 +7203,8 @@
           "year": "2006",
           "license": "For educational use only."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/aodl-fawziya-school/"
     },
     {
       "id": "rec-aodl-ayishetu-abdul-kadiri",
@@ -6827,7 +7242,8 @@
           "year": "2006",
           "license": "For educational use only."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/aodl-ayishetu-abdul-kadiri/"
     },
     {
       "id": "wri-field-ga-religion",
@@ -6847,10 +7263,11 @@
         "ppl-ga-adangbe"
       ],
       "relatedIds": [
-        "fest-homowo"
+        "fest-homowo",
+        "pln-accra"
       ],
       "access": "Library only",
-      "url": "https://openlibrary.org/works/OL6788119W",
+      "url": "https://ghanacommons.org/reading/field-ga-religion/",
       "urlLabel": "Open Library",
       "sources": [
         {
@@ -6883,9 +7300,11 @@
         "ppl-asante",
         "ppl-akan"
       ],
-      "relatedIds": [],
+      "relatedIds": [
+        "kng-asante"
+      ],
       "access": "Borrow online",
-      "url": "https://archive.org/details/religionartinash0000ratt_p4f9",
+      "url": "https://ghanacommons.org/reading/rattray-religion-art/",
       "urlLabel": "Internet Archive",
       "sources": [
         {
@@ -6919,10 +7338,12 @@
         "ppl-talensi"
       ],
       "relatedIds": [
-        "plc-tongo-hills"
+        "plc-tongo-hills",
+        "lng-talni",
+        "kng-asante"
       ],
       "access": "Borrow online",
-      "url": "https://archive.org/details/oedipusjobinwest0000fort",
+      "url": "https://ghanacommons.org/reading/fortes-oedipus-job/",
       "urlLabel": "Internet Archive",
       "sources": [
         {
@@ -6958,10 +7379,11 @@
       ],
       "relatedIds": [
         "fest-dipo",
-        "art-krobo-beads"
+        "art-krobo-beads",
+        "lng-klogbi"
       ],
       "access": "Borrow online",
-      "url": "https://archive.org/details/krobotraditional0000hube",
+      "url": "https://ghanacommons.org/reading/huber-krobo/",
       "urlLabel": "Internet Archive",
       "sources": [
         {
@@ -6986,7 +7408,7 @@
       "peopleIds": [],
       "relatedIds": [],
       "access": "Borrow online",
-      "url": "https://archive.org/details/muslimschiefsinw0000nehe",
+      "url": "https://ghanacommons.org/reading/levtzion-muslims-chiefs/",
       "urlLabel": "Internet Archive",
       "sources": [
         {
@@ -7021,7 +7443,7 @@
       ],
       "relatedIds": [],
       "access": "Library only",
-      "url": "https://archive.org/details/kpelelalagarelig00kils",
+      "url": "https://ghanacommons.org/reading/kilson-kpele-lala/",
       "urlLabel": "Internet Archive",
       "sources": [
         {
@@ -7049,9 +7471,11 @@
         "ppl-dagomba",
         "ppl-mole-dagbani"
       ],
-      "relatedIds": [],
+      "relatedIds": [
+        "kng-dagbon"
+      ],
       "access": "Library only",
-      "url": "https://muse.jhu.edu/book/22790",
+      "url": "https://ghanacommons.org/reading/macgaffey-chiefs-priests/",
       "urlLabel": "Project MUSE",
       "sources": [
         {
@@ -7083,7 +7507,7 @@
         "plc-akropong-seminary"
       ],
       "access": "Free online",
-      "url": "https://archive.org/details/anyamesemanaseky00chri",
+      "url": "https://ghanacommons.org/reading/christaller-twi-bible-1871/",
       "urlLabel": "Internet Archive",
       "sources": [
         {
@@ -7117,7 +7541,7 @@
         "plc-akropong-seminary"
       ],
       "access": "Free online",
-      "url": "https://archive.org/details/baselmissionongo00scho",
+      "url": "https://ghanacommons.org/reading/schott-basel-mission-gold-coast/",
       "urlLabel": "Internet Archive",
       "sources": [
         {
@@ -7147,7 +7571,7 @@
       ],
       "relatedIds": [],
       "access": "Free online",
-      "url": "https://archive.org/details/funfzigjahremiss00spie",
+      "url": "https://ghanacommons.org/reading/spieth-funfzig-jahre-ho/",
       "urlLabel": "Internet Archive",
       "sources": [
         {
@@ -7180,7 +7604,7 @@
         "plc-fort-prinzenstein"
       ],
       "access": "Free online",
-      "url": "https://archive.org/details/fiftyyearsmissio00ossw",
+      "url": "https://ghanacommons.org/reading/osswald-fifty-years-keta/",
       "urlLabel": "Internet Archive",
       "sources": [
         {
@@ -7211,10 +7635,13 @@
         "ppl-asante"
       ],
       "relatedIds": [
-        "wri-freeman-journal"
+        "wri-freeman-journal",
+        "lif-thomas-birch-freeman",
+        "kng-oguaa",
+        "pln-kumasi"
       ],
       "access": "Free online",
-      "url": "https://archive.org/details/thomasbirchfreem00miluuoft",
+      "url": "https://ghanacommons.org/reading/milum-thomas-birch-freeman/",
       "urlLabel": "Internet Archive",
       "sources": [
         {
@@ -7246,7 +7673,7 @@
         "wri-zimmermann-ga-grammar"
       ],
       "access": "Free online",
-      "url": "https://archive.org/details/holybibletransl00unkngoog",
+      "url": "https://ghanacommons.org/reading/ga-bible-1907/",
       "urlLabel": "Internet Archive",
       "sources": [
         {
@@ -7277,10 +7704,13 @@
         "ppl-fante"
       ],
       "relatedIds": [
-        "wri-freeman-journal"
+        "wri-freeman-journal",
+        "plc-cape-coast",
+        "kng-asante",
+        "pln-kumasi"
       ],
       "access": "Free online",
-      "url": "https://archive.org/details/missionsinwester00free",
+      "url": "https://ghanacommons.org/reading/freeman-missions-western-africa/",
       "urlLabel": "Internet Archive",
       "sources": [
         {
@@ -7312,7 +7742,7 @@
         "wri-bartels-ghana-methodism"
       ],
       "access": "Free online",
-      "url": "https://archive.org/details/abriefhistorywe00foxgoog",
+      "url": "https://ghanacommons.org/reading/fox-wesleyan-missions-west-africa/",
       "urlLabel": "Internet Archive",
       "sources": [
         {
@@ -7340,7 +7770,7 @@
       ],
       "relatedIds": [],
       "access": "In print",
-      "url": "https://www.taylorfrancis.com/books/mono/10.4324/9781315033068/akan-doctrine-god-danquah",
+      "url": "https://ghanacommons.org/reading/danquah-akan-doctrine-of-god/",
       "urlLabel": "Routledge",
       "sources": [
         {
@@ -7370,7 +7800,7 @@
       ],
       "relatedIds": [],
       "access": "In print",
-      "url": "https://www.jstor.org/stable/10.3366/j.ctvxcrhvm",
+      "url": "https://ghanacommons.org/reading/meyer-translating-the-devil/",
       "urlLabel": "JSTOR",
       "sources": [
         {
@@ -7396,7 +7826,7 @@
       "peopleIds": [],
       "relatedIds": [],
       "access": "Library only",
-      "url": "https://search.worldcat.org/title/West-African-traditional-religion/oclc/6643748",
+      "url": "https://ghanacommons.org/reading/opoku-west-african-traditional-religion/",
       "urlLabel": "WorldCat",
       "sources": [
         {
@@ -7424,7 +7854,7 @@
         "rec-ars-church-song-ho-2004"
       ],
       "access": "Free online",
-      "url": "https://pdfproc.lib.msu.edu/?file=/DMC/African+Journals/pdfs/Institue+of+African+Studies+Research+Review/2000v16n1/asrv016001004.pdf",
+      "url": "https://ghanacommons.org/reading/agordoh-church-music/",
       "urlLabel": "African e-Journals Project (PDF)",
       "sources": [
         {
@@ -7451,7 +7881,7 @@
       "peopleIds": [],
       "relatedIds": [],
       "access": "Library only",
-      "url": "https://gs.uwpress.org/content/20/1/70",
+      "url": "https://ghanacommons.org/reading/fiagbedzi-kekeli-nedo/",
       "urlLabel": "University of Wisconsin Press",
       "sources": [
         {
@@ -7480,9 +7910,12 @@
       "peopleIds": [
         "ppl-hausa-zongo"
       ],
-      "relatedIds": [],
+      "relatedIds": [
+        "kng-asante",
+        "lng-dyula"
+      ],
       "access": "In print",
-      "url": "https://www.cambridge.org/core/books/islam-in-a-zongo/F26C9A3689B0DF280C25E4FB8125321B",
+      "url": "https://ghanacommons.org/reading/pontzen-islam-in-a-zongo/",
       "urlLabel": "Cambridge Core",
       "sources": [
         {
@@ -7518,9 +7951,11 @@
       "peopleIds": [
         "ppl-klikor"
       ],
-      "relatedIds": [],
+      "relatedIds": [
+        "kng-klikor"
+      ],
       "access": "Free online",
-      "url": "https://noyam.org/wp-content/uploads/2024/08/EHASS2024588.pdf",
+      "url": "https://ghanacommons.org/reading/azaglo-fiasidi-klikor/",
       "urlLabel": "Noyam Publishers",
       "sources": [
         {
@@ -7549,9 +7984,12 @@
       "peopleIds": [
         "ppl-hausa-zongo"
       ],
-      "relatedIds": [],
+      "relatedIds": [
+        "pln-asawase",
+        "pln-kumasi"
+      ],
       "access": "Free online",
-      "url": "https://ir.knust.edu.gh/server/api/core/bitstreams/3a03a4b0-c28f-40d2-bf7e-1845ae9aca8d/content",
+      "url": "https://ghanacommons.org/reading/saeed-asawase-rites/",
       "urlLabel": "KNUST repository",
       "sources": [
         {
@@ -7579,10 +8017,11 @@
       ],
       "peopleIds": [],
       "relatedIds": [
-        "cus-watch-night"
+        "cus-watch-night",
+        "pln-accra"
       ],
       "access": "Free online",
-      "url": "https://scriptura.journals.ac.za/pub/article/view/2356",
+      "url": "https://ghanacommons.org/reading/agyei-crossing-the-year/",
       "urlLabel": "Scriptura",
       "sources": [
         {
@@ -7619,7 +8058,7 @@
         "wri-marees-guinea-latin-1604"
       ],
       "access": "Free online",
-      "url": "https://journals.openedition.org/afriques/1651",
+      "url": "https://ghanacommons.org/reading/akyeampong-ntewusu-rum-gin-maize/",
       "urlLabel": "OpenEdition Journals",
       "sources": [
         {
@@ -7656,10 +8095,13 @@
         "cus-talensi-tonnaab",
         "cus-konkomba-utindaan",
         "cus-dagaaba-tengan",
-        "plc-tongo-hills"
+        "plc-tongo-hills",
+        "lng-talni",
+        "lng-konkomba",
+        "lng-dagaare"
       ],
       "access": "Free online",
-      "url": "https://ucp.manifoldapp.org/read/shrines-in-africa-history-politics-and-society",
+      "url": "https://ghanacommons.org/reading/dawson-shrines-in-africa/",
       "urlLabel": "University of Calgary Press",
       "sources": [
         {
@@ -7690,10 +8132,11 @@
       ],
       "relatedIds": [
         "cus-ga-ban-on-drumming",
-        "fest-homowo"
+        "fest-homowo",
+        "pln-accra"
       ],
       "access": "Free online",
-      "url": "https://library.oapen.org/bitstream/handle/20.500.12657/103295/9781478094296_Goshadze_txt.pdf",
+      "url": "https://ghanacommons.org/reading/goshadze-noise-silence-makes/",
       "urlLabel": "OAPEN Library",
       "sources": [
         {
@@ -7730,7 +8173,7 @@
         "wri-debrunner-witchcraft"
       ],
       "access": "Free online",
-      "url": "https://etheses.bham.ac.uk/id/eprint/1694/",
+      "url": "https://ghanacommons.org/reading/onyinah-akan-witchcraft/",
       "urlLabel": "University of Birmingham eTheses",
       "sources": [
         {
@@ -7763,10 +8206,11 @@
       "relatedIds": [
         "cus-ewe-yewe",
         "cus-ewe-mami-water",
-        "cus-anlo-mawu-trowo"
+        "cus-anlo-mawu-trowo",
+        "kng-klikor"
       ],
       "access": "Free online",
-      "url": "https://digitalcollections.sit.edu/african_diaspora_isp/13",
+      "url": "https://ghanacommons.org/reading/wright-ewe-religion-klikor/",
       "urlLabel": "SIT Digital Collections",
       "sources": [
         {
@@ -7800,7 +8244,7 @@
         "cus-asante-abosom"
       ],
       "access": "Free online",
-      "url": "https://d-nb.info/1077247400/34",
+      "url": "https://ghanacommons.org/reading/nrenzah-indigenous-priesthood/",
       "urlLabel": "German National Library",
       "sources": [
         {
@@ -7831,7 +8275,7 @@
         "wri-meyer-translating-the-devil"
       ],
       "access": "In print",
-      "url": "https://www.ucpress.edu/books/sensational-movies/epub-pdf",
+      "url": "https://ghanacommons.org/reading/meyer-sensational-movies/",
       "urlLabel": "University of California Press",
       "sources": [
         {
@@ -7854,7 +8298,7 @@
       "catalogCode": "GH-DIR-013",
       "name": "Akrofi-Christaller Institute Archives",
       "organization": "Akrofi-Christaller Institute (Akropong-Akuapem)",
-      "url": "https://ccra.aci.edu.gh/",
+      "url": "https://ghanacommons.org/archives/#dir-aci-ccra",
       "medium": "Research & Publishing",
       "access": "Academic Open Repository",
       "pillars": [
@@ -7875,7 +8319,7 @@
       "catalogCode": "GH-DIR-026",
       "name": "Shrines of Accra: witchcraft trial records at Nai, Korle and Sakumo We (EAP540)",
       "organization": "British Library Endangered Archives Programme",
-      "url": "https://eap.bl.uk/project/EAP540",
+      "url": "https://ghanacommons.org/archives/#dir-eap540-shrines-of-accra",
       "medium": "Digital Archive",
       "access": "Free Online Archive",
       "pillars": [
@@ -7895,7 +8339,7 @@
       "catalogCode": "GH-DIR-033",
       "name": "Basel Mission Archives",
       "organization": "Basel Mission Archives",
-      "url": "https://www.bmarchives.org/",
+      "url": "https://ghanacommons.org/archives/#dir-basel-mission-archives",
       "medium": "Digital Archive",
       "access": "Free Online Archive",
       "pillars": [
@@ -7915,7 +8359,7 @@
       "catalogCode": "GH-DIR-034",
       "name": "International Mission Photography Archive",
       "organization": "University of Southern California Libraries",
-      "url": "https://impa.usc.edu/",
+      "url": "https://ghanacommons.org/archives/#dir-impa-usc",
       "medium": "Digital Archive",
       "access": "Free Online Archive",
       "pillars": [
@@ -7934,7 +8378,7 @@
       "catalogCode": "GH-DIR-135",
       "name": "Archive of the North German Mission Society (Norddeutsche Missionsgesellschaft)",
       "organization": "Staatsarchiv Bremen",
-      "url": "https://www.arcinsys.niedersachsen.de/arcinsys/showFondsDetails?fondsId=16919",
+      "url": "https://ghanacommons.org/archives/#dir-norddeutsche-mission-bremen",
       "medium": "Digital Archive",
       "access": "Free Online Archive",
       "pillars": [
@@ -7954,7 +8398,7 @@
       "catalogCode": "GH-DIR-176",
       "name": "Legba figures and dzokawo: a missionary collection in Bremen",
       "organization": "Übersee-Museum Bremen / boasblogs",
-      "url": "https://boasblogs.org/dcntr/legba-figures-and-dzokawo/",
+      "url": "https://ghanacommons.org/archives/#dir-legba-dzoka-bremen",
       "medium": "Research & Publishing",
       "access": "Free Online Archive",
       "pillars": [
@@ -7974,7 +8418,7 @@
       "catalogCode": "GH-DIR-206",
       "name": "Arabic Collection of the Institute of African Studies (IASAR)",
       "organization": "Institute of African Studies, University of Ghana",
-      "url": "https://aodl.org/islamicpluralism/goldcoast/about/",
+      "url": "https://ghanacommons.org/archives/#dir-iasar-arabic-collection",
       "medium": "Digital Archive",
       "access": "Free Online Archive",
       "pillars": [
@@ -7994,7 +8438,7 @@
       "catalogCode": "GH-DIR-215",
       "name": "White Fathers photograph collection",
       "organization": "National Anthropological Archives, Smithsonian Institution",
-      "url": "https://sova.si.edu/record/naa.1998-83",
+      "url": "https://ghanacommons.org/archives/#dir-white-fathers-photographs",
       "medium": "Digital Archive",
       "access": "Free Online Archive",
       "pillars": [
@@ -8013,7 +8457,7 @@
       "catalogCode": "GH-DIR-231",
       "name": "Methodist missionaries in West Africa: personal papers",
       "organization": "SOAS Library Special Collections",
-      "url": "https://archives.soas.ac.uk/records/MMS/08/01/03",
+      "url": "https://ghanacommons.org/archives/#dir-soas-mms-west-africa-papers",
       "medium": "Digital Archive",
       "access": "Free Online Archive",
       "pillars": [
@@ -8033,7 +8477,7 @@
       "catalogCode": "GH-DIR-261",
       "name": "World religion profile of Ghana",
       "organization": "Association of Religion Data Archives (ARDA)",
-      "url": "https://thearda.com/world-religion/national-profiles?u=91c",
+      "url": "https://ghanacommons.org/archives/#dir-arda-ghana",
       "medium": "Research & Publishing",
       "access": "Free Online Archive",
       "pillars": [
@@ -8052,7 +8496,7 @@
       "catalogCode": "GH-DIR-110",
       "name": "The Bible in Twi",
       "organization": "Bible Society of Ghana / YouVersion",
-      "url": "https://www.bible.com/languages/twi",
+      "url": "https://ghanacommons.org/archives/#dir-twi-bible-youversion",
       "medium": "Language & NLP Dataset",
       "access": "Free Online Archive",
       "pillars": [
@@ -8071,7 +8515,7 @@
       "catalogCode": "GH-DIR-194",
       "name": "The Bible in Ga",
       "organization": "Bible Society of Ghana / YouVersion",
-      "url": "https://www.bible.com/languages/gaa",
+      "url": "https://ghanacommons.org/archives/#dir-bible-ga",
       "medium": "Language & NLP Dataset",
       "access": "Free Online Archive",
       "pillars": [
@@ -8090,7 +8534,7 @@
       "catalogCode": "GH-DIR-109",
       "name": "Ghana Institute of Linguistics, Literacy and Bible Translation",
       "organization": "GILLBT",
-      "url": "https://www.gillbt.org/",
+      "url": "https://ghanacommons.org/archives/#dir-gillbt",
       "medium": "Language & NLP Dataset",
       "access": "Free Online Archive",
       "pillars": [
@@ -8136,7 +8580,11 @@
       "canEmbed": false,
       "license": "For educational use only.",
       "relatedIds": [
-        "cus-ghana-jumuah"
+        "cus-ghana-jumuah",
+        "plc-kejetia-market",
+        "pln-salaga",
+        "lng-hausa",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -8146,7 +8594,8 @@
           "year": "2006",
           "license": "For educational use only."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/aodl-tailors-imam-kumasi/"
     },
     {
       "id": "rec-aodl-ramadan-class-bantama-2009",
@@ -8180,7 +8629,10 @@
       "canEmbed": false,
       "license": "For educational use only.",
       "relatedIds": [
-        "cus-ghana-ramadan"
+        "cus-ghana-ramadan",
+        "cus-ghana-jumuah",
+        "pln-bantama",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -8197,7 +8649,8 @@
           "year": "2009",
           "license": "For educational use only."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/aodl-ramadan-class-bantama-2009/"
     },
     {
       "id": "rec-aodl-hajj-pageant-kumasi-2011",
@@ -8224,7 +8677,8 @@
       "canEmbed": false,
       "license": "For educational use only.",
       "relatedIds": [
-        "cus-ghana-hajj"
+        "cus-ghana-hajj",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -8234,7 +8688,8 @@
           "year": "2011",
           "license": "For educational use only."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/aodl-hajj-pageant-kumasi-2011/"
     },
     {
       "id": "rec-aodl-eid-parade-kumasi-2011",
@@ -8269,7 +8724,10 @@
       "license": "For educational use only.",
       "relatedIds": [
         "fest-eid-ul-fitr-ghana",
-        "cus-ghana-ramadan"
+        "cus-ghana-ramadan",
+        "plc-kumasi-central-mosque",
+        "cus-hausa-zongo-sallah",
+        "kng-sarkin-zongo"
       ],
       "sources": [
         {
@@ -8285,7 +8743,8 @@
           "url": "https://aodl.org/islamicmodernity/kumasi/about/",
           "license": "For educational use only."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/aodl-eid-parade-kumasi-2011/"
     },
     {
       "id": "rec-aodl-alternative-eid-kumasi-2011",
@@ -8314,7 +8773,9 @@
       "license": "For educational use only.",
       "relatedIds": [
         "cus-ghana-jumuah",
-        "fest-eid-ul-fitr-ghana"
+        "fest-eid-ul-fitr-ghana",
+        "cus-hausa-zongo-sallah",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -8324,7 +8785,8 @@
           "year": "2011",
           "license": "For educational use only."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/aodl-alternative-eid-kumasi-2011/"
     },
     {
       "id": "rec-koetting-146283",
@@ -8357,7 +8819,9 @@
       "license": "In Copyright. Open for research; free to play on the holder's site.",
       "relatedIds": [
         "rec-koetting-146275",
-        "rec-koetting-146448"
+        "rec-koetting-146448",
+        "kng-navrongo",
+        "lng-kasem"
       ],
       "sources": [
         {
@@ -8373,7 +8837,8 @@
           "url": "https://library.brown.edu/cds/koetting/recordings.html",
           "license": "In Copyright"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/koetting-146283/"
     },
     {
       "id": "rec-koetting-146275",
@@ -8406,7 +8871,8 @@
       "canEmbed": false,
       "license": "In Copyright. Open for research; free to play on the holder's site.",
       "relatedIds": [
-        "rec-koetting-146283"
+        "rec-koetting-146283",
+        "lng-kasem"
       ],
       "sources": [
         {
@@ -8422,7 +8888,8 @@
           "url": "https://library.brown.edu/cds/koetting/recordings.html",
           "license": "In Copyright"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/koetting-146275/"
     },
     {
       "id": "rec-koetting-146453",
@@ -8454,7 +8921,9 @@
       "canEmbed": false,
       "license": "In Copyright. Open for research; free to play on the holder's site.",
       "relatedIds": [
-        "rec-koetting-146283"
+        "rec-koetting-146283",
+        "kng-navrongo",
+        "pln-paga"
       ],
       "sources": [
         {
@@ -8470,7 +8939,8 @@
           "url": "https://library.brown.edu/cds/koetting/recordings.html",
           "license": "In Copyright"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/koetting-146453/"
     },
     {
       "id": "rec-atwea-prayer-songs-2025",
@@ -8512,7 +8982,8 @@
           "license": "Public Domain Mark 1.0",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/atwea-prayer-songs-2025/"
     },
     {
       "id": "rec-churches-closed-covid-2020",
@@ -8544,7 +9015,8 @@
           "year": "2020",
           "license": "CC BY 3.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/churches-closed-covid-2020/"
     },
     {
       "id": "wri-kallinen-independence-day-libation",
@@ -8570,7 +9042,7 @@
         "wri-kallinen-divine-rulers"
       ],
       "access": "Free online",
-      "url": "https://doi.org/10.30664/ar.112833",
+      "url": "https://ghanacommons.org/reading/kallinen-independence-day-libation/",
       "urlLabel": "Approaching Religion",
       "sources": [
         {
@@ -8603,7 +9075,7 @@
         "wri-hrw-like-a-death-sentence"
       ],
       "access": "Free online",
-      "url": "https://doi.org/10.33356/temenos.109270",
+      "url": "https://ghanacommons.org/reading/benyah-prayer-camps/",
       "urlLabel": "Temenos",
       "sources": [
         {
@@ -8637,7 +9109,7 @@
         "wri-onyinah-akan-witchcraft"
       ],
       "access": "Free online",
-      "url": "https://gospelstudies.org.uk/biblicalstudies/pdf/ajps/ajps-05-1_107.pdf",
+      "url": "https://ghanacommons.org/reading/onyinah-deliverance-ajps/",
       "urlLabel": "Biblical Studies (gospelstudies.org.uk)",
       "sources": [
         {
@@ -8668,10 +9140,11 @@
       "peopleIds": [],
       "relatedIds": [
         "cus-tijaniyya-wazifa-hailala",
-        "fest-prang-maulid"
+        "fest-prang-maulid",
+        "pln-prang"
       ],
       "access": "Free online",
-      "url": "https://dergipark.org.tr/tr/download/article-file/5347728",
+      "url": "https://ghanacommons.org/reading/firdaws-zakaria-tijaniyya/",
       "urlLabel": "DergiPark",
       "sources": [
         {
@@ -8704,7 +9177,7 @@
         "cus-fante-ebibindwom"
       ],
       "access": "Free online",
-      "url": "https://www.methodistheritage.org.uk/documents/6204/missionary-history-essamuah-ghanaian-2003.pdf",
+      "url": "https://ghanacommons.org/reading/essamuah-wesleyan-theology/",
       "urlLabel": "Methodist Heritage",
       "sources": [
         {
@@ -8737,7 +9210,7 @@
         "cus-mdcc-peace-festival"
       ],
       "access": "Free online",
-      "url": "https://dacb.org/resources/journal/10-1/10-1-jan2025-jacb-booklet.pdf",
+      "url": "https://ghanacommons.org/reading/amo-nyampong-hannah-barnes/",
       "urlLabel": "Dictionary of African Christian Biography",
       "sources": [
         {
@@ -8771,7 +9244,7 @@
         "wri-de-witte-long-live-the-dead"
       ],
       "access": "Free online",
-      "url": "https://pure.uva.nl/ws/files/1120515/55457_10_hoofdstuk_5_p215_264.pdf",
+      "url": "https://ghanacommons.org/reading/de-witte-spirit-media/",
       "urlLabel": "UvA-DARE (chapter on Afrikania)",
       "sources": [
         {
@@ -8799,10 +9272,11 @@
       ],
       "peopleIds": [],
       "relatedIds": [
-        "cus-iskcon-kirtan-medie"
+        "cus-iskcon-kirtan-medie",
+        "pln-accra"
       ],
       "access": "Library only",
-      "url": "https://doi.org/10.1163/002242009X12537559494232",
+      "url": "https://ghanacommons.org/reading/wuaku-krishna-rituals/",
       "urlLabel": "Brill",
       "sources": [
         {
@@ -8833,10 +9307,11 @@
       "peopleIds": [],
       "relatedIds": [
         "cus-prayer-camps",
-        "wri-benyah-prayer-camps"
+        "wri-benyah-prayer-camps",
+        "pln-accra"
       ],
       "access": "Free online",
-      "url": "https://www.hrw.org/report/2012/10/02/death-sentence/abuses-against-persons-mental-disabilities-ghana",
+      "url": "https://ghanacommons.org/reading/hrw-like-a-death-sentence/",
       "urlLabel": "Human Rights Watch",
       "sources": [
         {
@@ -8869,7 +9344,7 @@
         "cus-asante-okomfo-healing-day"
       ],
       "access": "Free online",
-      "url": "https://ethnomusicologyreview.ucla.edu/journal/volume/11/piece/516",
+      "url": "https://ghanacommons.org/reading/wilson-ashanti-healing-drumming/",
       "urlLabel": "Ethnomusicology Review",
       "sources": [
         {
@@ -8899,7 +9374,7 @@
         "cus-pentecostal-deliverance"
       ],
       "access": "Library only",
-      "url": "https://doi.org/10.1163/9789047406303",
+      "url": "https://ghanacommons.org/reading/asamoah-gyadu-african-charismatics/",
       "urlLabel": "Brill",
       "sources": [
         {
@@ -8928,9 +9403,11 @@
       "peopleIds": [
         "ppl-kwahu"
       ],
-      "relatedIds": [],
+      "relatedIds": [
+        "kng-kwahu"
+      ],
       "access": "Free online",
-      "url": "https://dacb.org/stories/ghana/afua-kuma/",
+      "url": "https://ghanacommons.org/reading/afua-kuma-jesus-deep-forest/",
       "urlLabel": "Dictionary of African Christian Biography",
       "sources": [
         {
@@ -8946,7 +9423,7 @@
       "catalogCode": "GH-DIR-294",
       "name": "Dictionary of African Christian Biography",
       "organization": "Dictionary of African Christian Biography project",
-      "url": "https://dacb.org/",
+      "url": "https://ghanacommons.org/archives/#dir-dacb",
       "medium": "Research & Publishing",
       "access": "Free Online Archive",
       "pillars": [
@@ -8965,7 +9442,7 @@
       "catalogCode": "GH-DIR-295",
       "name": "Public Face of Islam in Kumasi",
       "organization": "MATRIX, Michigan State University (Gracia Clark)",
-      "url": "https://aodl.org/islamicmodernity/kumasi/",
+      "url": "https://ghanacommons.org/archives/#dir-aodl-public-face-islam-kumasi",
       "medium": "Digital Archive",
       "access": "Free Online Archive",
       "pillars": [
@@ -8985,7 +9462,7 @@
       "catalogCode": "GH-DIR-296",
       "name": "Religion in Ghana on Wikimedia Commons",
       "organization": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/Category:Religion_in_Ghana",
+      "url": "https://ghanacommons.org/archives/#dir-commons-religion-in-ghana",
       "medium": "Digital Archive",
       "access": "Open Access / CC0",
       "pillars": [

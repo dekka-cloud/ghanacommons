@@ -1,10 +1,11 @@
 {
   "project": "Ghana Commons",
   "homepage": "https://ghanacommons.org",
-  "description": "Static Open Data API for Ghanaian cultural heritage, atlas, naming systems, rhythms, proverbs, textiles, food, and curated archives.",
+  "description": "Every Ghana Commons record as static JSON: the culture, heritage and history of Ghana in cross-linked records. graph.json holds every link, and each record page has a Markdown copy at its address with .md in place of the closing slash.",
+  "graph": "/api/v1/graph.json",
   "license": "CC BY-SA 4.0 / CC0",
   "version": "v1",
-  "generatedAt": "2026-12-22T16:14:29.045Z",
+  "generatedAt": "2026-12-22T16:23:07.742Z",
   "endpoints": [
     {
       "collection": "regions",

@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "film",
   "count": 66,
-  "generatedAt": "2026-12-22T16:14:28.989Z",
+  "generatedAt": "2026-12-22T16:23:07.631Z",
   "data": [
     {
       "id": "flm-gold-coast-film-unit",
@@ -66,7 +66,9 @@
         "dir-blaylock-ghana-films",
         "dir-isd-central-film-library",
         "wri-blaylock-audiovisual-artefacts",
-        "wri-ghana-film-unit-catalogue-1958"
+        "wri-ghana-film-unit-catalogue-1958",
+        "pln-accra",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -90,7 +92,8 @@
           "institution": "Jennifer Blaylock, Cinema in Transit",
           "url": "https://cinemaintransit.wordpress.com/cinemacollections-in-ghana/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/gold-coast-film-unit/"
     },
     {
       "id": "flm-ghana-film-industry-corporation",
@@ -146,7 +149,14 @@
         "wri-blaylock-audiovisual-artefacts",
         "wri-owusu-poku-kwakye-highlife-1970s",
         "wri-gfic-films-we-have-produced",
-        "rec-1965-gfic-hamile"
+        "rec-1965-gfic-hamile",
+        "his-akosombo-dam-1966",
+        "lif-kwame-nkrumah",
+        "dia-ghanaian-diaspora",
+        "lif-kwaw-ansah",
+        "lif-et-mensah",
+        "pln-accra",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -195,7 +205,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Sam_Aryeetey"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/ghana-film-industry-corporation/"
     },
     {
       "id": "flm-nafti",
@@ -237,7 +248,11 @@
         "dir-meap-central-film-library",
         "dir-isd-central-film-library",
         "dir-ghana-film-archive",
-        "flm-ghana-film-industry-corporation"
+        "flm-ghana-film-industry-corporation",
+        "sch-university-of-media-arts-and-communication",
+        "sch-ghana-institute-of-journalism",
+        "sch-university-of-ghana",
+        "sch-national-film-and-television-institute"
       ],
       "sources": [
         {
@@ -270,7 +285,8 @@
           "institution": "OpenStreetMap",
           "url": "https://www.openstreetmap.org/node/2921809693"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/nafti/"
     },
     {
       "id": "flm-ghallywood",
@@ -303,7 +319,10 @@
         "flm-rex-cinema",
         "flm-tv3",
         "wri-meyer-sensational-movies",
-        "wri-garritano-african-video-movies"
+        "wri-garritano-african-video-movies",
+        "pln-sogakope",
+        "pln-accra",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -316,7 +335,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Cinema_of_Ghana"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/ghallywood/"
     },
     {
       "id": "flm-kumawood",
@@ -349,7 +369,10 @@
         "plc-kejetia-market",
         "wri-ohene-asah-confronting-nollywood",
         "wri-meyer-sensational-movies",
-        "fest-black-star-film-festival"
+        "fest-black-star-film-festival",
+        "lng-asante-twi",
+        "pln-kumasi",
+        "pln-kejetia"
       ],
       "sources": [
         {
@@ -367,7 +390,8 @@
           "institution": "Africanews",
           "url": "https://www.africanews.com/2017/06/08/kumawood-the-thriving-movie-industry-in-ghana/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/kumawood/"
     },
     {
       "id": "flm-venus-films",
@@ -393,7 +417,8 @@
         "flm-ghallywood",
         "flm-socrate-safo",
         "flm-silverbird-cinemas",
-        "wri-meyer-sensational-movies"
+        "wri-meyer-sensational-movies",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -416,7 +441,8 @@
           "institution": "MyJoyOnline",
           "url": "https://www.myjoyonline.com/video-there-was-no-ghanaian-movie-market-when-i-started-abdul-salam/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/venus-films/"
     },
     {
       "id": "flm-hand-painted-movie-posters",
@@ -492,7 +518,11 @@
         "dir-ashesi-african-popular-culture",
         "rec-2014-afp-ghana-hand-painted-film-posters",
         "rec-2011-chicago-movie-mojo-ghana-posters",
-        "rec-2019-short-wave-daniel-anum-jasper"
+        "rec-2019-short-wave-daniel-anum-jasper",
+        "mus-joe-mensah",
+        "pln-accra",
+        "pln-kumasi",
+        "kng-teshie"
       ],
       "sources": [
         {
@@ -553,7 +583,8 @@
           "year": "2022",
           "license": "Public domain (Voice of America, US federal government)"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/hand-painted-movie-posters/"
     },
     {
       "id": "flm-mark-anthony",
@@ -579,7 +610,9 @@
       ],
       "relatedIds": [
         "flm-concert-party",
-        "flm-hand-painted-movie-posters"
+        "flm-hand-painted-movie-posters",
+        "pln-agona-swedru",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -596,7 +629,8 @@
           "year": "2002",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/mark-anthony/"
     },
     {
       "id": "flm-heavy-j",
@@ -618,7 +652,10 @@
       ],
       "relatedIds": [
         "flm-hand-painted-movie-posters",
-        "flm-stoger"
+        "flm-stoger",
+        "mus-joe-mensah",
+        "kng-teshie",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -654,7 +691,8 @@
           "url": "https://www.harmanprojects.com/artworks/18397-deadly-prey-heavy-j-the-fog-2020-s/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/heavy-j/"
     },
     {
       "id": "flm-stoger",
@@ -700,7 +738,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/stoger/"
     },
     {
       "id": "flm-death-is-wonderful",
@@ -721,7 +760,8 @@
         "In Extreme Canvas 2 he recalled asking his aunt to place him with an art master; she refused and sent him back to grinding maize, so he ran away to learn. The Poster House exhibition notes pointed to his free handling of space and his gestural brushwork, and the Ernie Wolfe Gallery says he never paints a straight line. He is not the same man as D. A. Jasper (Daniel Anum Jasper), who was born in 1966 and trained under Emmanuel Okai. The signature is sometimes given as Death is Wonderful, but every source opened for this record writes Death Is Wonder."
       ],
       "relatedIds": [
-        "flm-hand-painted-movie-posters"
+        "flm-hand-painted-movie-posters",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -756,7 +796,8 @@
           "url": "https://www.erniewolfegallery.com/da-jasper",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/death-is-wonderful/"
     },
     {
       "id": "flm-amenus-child",
@@ -801,7 +842,9 @@
         "flm-gold-coast-film-unit",
         "flm-sean-graham",
         "plc-kpetoe",
-        "wri-ghana-film-unit-catalogue-1958"
+        "wri-ghana-film-unit-catalogue-1958",
+        "lif-adali-mortty",
+        "kng-agotime"
       ],
       "sources": [
         {
@@ -820,7 +863,8 @@
           "institution": "Jennifer Blaylock, Cinema in Transit",
           "url": "https://cinemaintransit.wordpress.com/ghana-films/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/amenus-child/"
     },
     {
       "id": "flm-boy-kumasenu",
@@ -886,7 +930,11 @@
       ],
       "relatedIds": [
         "flm-gold-coast-film-unit",
-        "flm-sean-graham"
+        "flm-sean-graham",
+        "kng-oguaa",
+        "lif-kofi-ghanaba",
+        "lif-oku-ampofo",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -904,7 +952,8 @@
           "institution": "Jennifer Blaylock, Cinema in Transit",
           "url": "https://cinemaintransit.wordpress.com/ghana-films/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/boy-kumasenu/"
     },
     {
       "id": "flm-mr-mensah-builds-a-house",
@@ -951,7 +1000,8 @@
       "relatedIds": [
         "flm-gold-coast-film-unit",
         "flm-sean-graham",
-        "flm-sam-aryeetey"
+        "flm-sam-aryeetey",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -965,7 +1015,8 @@
           "url": "https://archive.org/details/GhanaFilmIndustryCorporationFilmsWeHaveProduced",
           "license": "No licence stated; scanned and uploaded by Jennifer Blaylock"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/mr-mensah-builds-a-house/"
     },
     {
       "id": "flm-hamile",
@@ -1041,7 +1092,12 @@
         "flm-ghana-film-industry-corporation",
         "flm-sam-aryeetey",
         "flm-kofi-yirenkyi",
-        "plc-tongo-hills"
+        "plc-tongo-hills",
+        "sch-university-of-ghana",
+        "lif-joe-de-graft",
+        "pln-tongo",
+        "lng-farefare",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1061,7 +1117,8 @@
           "url": "https://archive.org/details/hamile-pt-1",
           "license": "No licence stated; credited to the Ghana Film Industry Corporation"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/hamile/"
     },
     {
       "id": "flm-no-tears-for-ananse",
@@ -1102,7 +1159,9 @@
       "relatedIds": [
         "cus-akan-anansesem",
         "flm-sam-aryeetey",
-        "flm-ghana-film-industry-corporation"
+        "flm-ghana-film-industry-corporation",
+        "nat-spider",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -1121,7 +1180,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Sam_Aryeetey"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/no-tears-for-ananse/"
     },
     {
       "id": "flm-i-told-you-so",
@@ -1158,7 +1218,9 @@
         "flm-bob-cole",
         "flm-concert-party",
         "flm-kwaw-ansah",
-        "flm-ghana-film-industry-corporation"
+        "flm-ghana-film-industry-corporation",
+        "lif-kwaw-ansah",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -1182,7 +1244,8 @@
           "institution": "Jennifer Blaylock, Cinema in Transit",
           "url": "https://cinemaintransit.wordpress.com/ghana-films/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/i-told-you-so/"
     },
     {
       "id": "flm-love-brewed-in-the-african-pot",
@@ -1247,7 +1310,8 @@
           "institution": "Ministry of Tourism, Culture and Creative Arts, Ghana",
           "url": "https://www.motcca.gov.gh/film/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/love-brewed-in-the-african-pot/"
     },
     {
       "id": "flm-kukurantumi",
@@ -1300,7 +1364,8 @@
       ],
       "relatedIds": [
         "flm-king-ampaw",
-        "flm-juju"
+        "flm-juju",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1338,7 +1403,8 @@
           "institution": "Jennifer Blaylock, Cinema in Transit",
           "url": "https://cinemaintransit.wordpress.com/ghana-films/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/kukurantumi/"
     },
     {
       "id": "flm-heritage-africa",
@@ -1400,7 +1466,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Kwaw_Ansah"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/heritage-africa/"
     },
     {
       "id": "flm-juju",
@@ -1425,7 +1492,9 @@
       ],
       "relatedIds": [
         "flm-king-ampaw",
-        "flm-kukurantumi"
+        "flm-kukurantumi",
+        "pln-kukurantumi",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1443,7 +1512,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/King_Ampaw"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/juju/"
     },
     {
       "id": "flm-ama",
@@ -1487,7 +1557,9 @@
           "role": "Mabel"
         }
       ],
-      "relatedIds": [],
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
       "sources": [
         {
           "title": "African Odysseys: Ama, programme notes (16 September 2023)",
@@ -1499,7 +1571,8 @@
           "institution": "British Film Institute",
           "url": "https://bfi.org.uk/interviews/kwesi-owusu-ama-an-african-voyage-of-discovery"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/ama/"
     },
     {
       "id": "flm-zinabu",
@@ -1533,7 +1606,9 @@
         "flm-ghallywood",
         "flm-ghana-film-industry-corporation",
         "wri-meyer-sensational-movies",
-        "wri-garritano-african-video-movies"
+        "wri-garritano-african-video-movies",
+        "pln-accra",
+        "clo-akuffo"
       ],
       "sources": [
         {
@@ -1556,7 +1631,8 @@
           "institution": "Africa Film WebMeeting, MIT",
           "url": "https://web.mit.edu/21f.853/africa-film/0740.html"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/zinabu/"
     },
     {
       "id": "flm-the-burial-of-kojo",
@@ -1612,7 +1688,8 @@
         "flm-youtube-makers",
         "rec-2018-burial-of-kojo-teaser",
         "rec-2019-burial-of-kojo-array-teaser",
-        "rec-2019-burial-of-kojo-featurette"
+        "rec-2019-burial-of-kojo-featurette",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -1625,7 +1702,8 @@
           "institution": "MyJoyOnline",
           "url": "https://www.myjoyonline.com/peter-sedufias-keteke-sidechic-gang-to-hit-netflix/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/the-burial-of-kojo/"
     },
     {
       "id": "flm-azali",
@@ -1678,7 +1756,10 @@
       "relatedIds": [
         "flm-the-burial-of-kojo",
         "flm-keteke",
-        "rec-2024-azali-cinematography"
+        "rec-2024-azali-cinematography",
+        "lng-dagbani",
+        "pln-accra",
+        "nat-spider"
       ],
       "sources": [
         {
@@ -1686,7 +1767,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Azali_(film)"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/azali/"
     },
     {
       "id": "flm-keteke",
@@ -1735,7 +1817,8 @@
         "flm-shirley-frimpong-manso",
         "flm-the-burial-of-kojo",
         "flm-youtube-makers",
-        "rec-2017-keteke-full-film"
+        "rec-2017-keteke-full-film",
+        "sch-national-film-and-television-institute"
       ],
       "sources": [
         {
@@ -1763,7 +1846,8 @@
           "institution": "OldFilm Entertainment Channel (YouTube)",
           "url": "https://www.youtube.com/watch?v=eW_5DXdt-KA"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/keteke/"
     },
     {
       "id": "flm-sean-graham",
@@ -1788,7 +1872,8 @@
         "flm-boy-kumasenu",
         "flm-mr-mensah-builds-a-house",
         "rec-1957-sean-graham-freedom-for-ghana",
-        "rec-1950s-film-training-school-accra"
+        "rec-1950s-film-training-school-accra",
+        "lng-french"
       ],
       "sources": [
         {
@@ -1806,7 +1891,8 @@
           "institution": "Colonial Film: Moving Images of the British Empire (archived copy)",
           "url": "https://web.archive.org/web/2019/http://www.colonialfilm.org.uk/node/332"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/sean-graham/"
     },
     {
       "id": "flm-sam-aryeetey",
@@ -1833,7 +1919,13 @@
         "flm-no-tears-for-ananse",
         "flm-hamile",
         "flm-mr-mensah-builds-a-house",
-        "rec-1950s-film-training-school-accra"
+        "rec-1950s-film-training-school-accra",
+        "wri-kyerematen-panoply",
+        "pln-achimota",
+        "flm-sean-graham",
+        "pln-accra",
+        "lng-ghanaian-english",
+        "nat-spider"
       ],
       "sources": [
         {
@@ -1856,7 +1948,8 @@
           "institution": "Jennifer Blaylock, Cinema in Transit",
           "url": "https://cinemaintransit.wordpress.com/ghana-films/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/sam-aryeetey/"
     },
     {
       "id": "flm-kwaw-ansah",
@@ -1880,7 +1973,11 @@
         "flm-heritage-africa",
         "flm-i-told-you-so",
         "flm-ghana-film-industry-corporation",
-        "dir-cape-coast-castle-museum"
+        "dir-cape-coast-castle-museum",
+        "dir-gmmb",
+        "plc-cape-coast",
+        "kng-golden-stool",
+        "pln-agona-swedru"
       ],
       "sources": [
         {
@@ -1903,7 +2000,8 @@
           "institution": "Ministry of Tourism, Culture and Creative Arts, Ghana",
           "url": "https://www.motcca.gov.gh/film/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/kwaw-ansah/"
     },
     {
       "id": "flm-king-ampaw",
@@ -1925,7 +2023,10 @@
       "relatedIds": [
         "flm-kukurantumi",
         "flm-juju",
-        "flm-gbc"
+        "flm-gbc",
+        "wri-kyei-no-time-to-die",
+        "pln-kukurantumi",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1948,7 +2049,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/King_Ampaw"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/king-ampaw/"
     },
     {
       "id": "flm-william-akuffo",
@@ -1985,7 +2087,10 @@
         "flm-ghana-film-industry-corporation",
         "flm-rex-cinema",
         "wri-meyer-sensational-movies",
-        "wri-garritano-african-video-movies"
+        "wri-garritano-african-video-movies",
+        "pln-sogakope",
+        "pln-accra",
+        "clo-akuffo"
       ],
       "sources": [
         {
@@ -2008,7 +2113,8 @@
           "institution": "Africa Film WebMeeting, MIT",
           "url": "https://web.mit.edu/21f.853/africa-film/0740.html"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/william-akuffo/"
     },
     {
       "id": "flm-socrate-safo",
@@ -2036,7 +2142,10 @@
         "flm-venus-films",
         "flm-video-theatres",
         "wri-meyer-sensational-movies",
-        "dir-ghana-film-archive"
+        "dir-ghana-film-archive",
+        "dir-national-commission-on-culture",
+        "pln-accra",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -2059,7 +2168,8 @@
           "institution": "MyJoyOnline",
           "url": "https://www.myjoyonline.com/entertainment/producer-abdul-salam-mumuni-escapes-fipag-ban-narrowly/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/socrate-safo/"
     },
     {
       "id": "flm-kofi-yirenkyi",
@@ -2119,7 +2229,8 @@
           "institution": "Akadi Magazine",
           "url": "https://www.akadimagazine.com/amp/sankofa-playwright-follows-in-grand-uncle-s-footsteps"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/kofi-yirenkyi/"
     },
     {
       "id": "flm-agya-koo",
@@ -2145,7 +2256,11 @@
         "flm-key-soap-concert-party",
         "flm-concert-party",
         "flm-ghana-television",
-        "plc-national-theatre"
+        "plc-national-theatre",
+        "kng-asante",
+        "pln-accra",
+        "pln-kumasi",
+        "trn-trotro"
       ],
       "sources": [
         {
@@ -2153,7 +2268,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Agya_Koo"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/agya-koo/"
     },
     {
       "id": "flm-shirley-frimpong-manso",
@@ -2189,7 +2305,10 @@
         "rec-2025-for-love-and-country",
         "rec-2019-perfect-picture-ten-years-later-trailer",
         "rec-2026-the-devils-work-episode-1",
-        "rec-2026-return-of-makunse-trailer"
+        "rec-2026-return-of-makunse-trailer",
+        "sch-national-film-and-television-institute",
+        "plc-labadi-beach",
+        "kng-kwahu"
       ],
       "sources": [
         {
@@ -2207,7 +2326,8 @@
           "institution": "MyJoyOnline",
           "url": "https://www.myjoyonline.com/peter-sedufias-keteke-sidechic-gang-to-hit-netflix/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/shirley-frimpong-manso/"
     },
     {
       "id": "flm-leila-djansi",
@@ -2231,7 +2351,8 @@
         "flm-ghana-film-industry-corporation",
         "flm-azali",
         "rec-2011-sinking-sands-full-film",
-        "rec-2016-like-cotton-twines-teaser"
+        "rec-2016-like-cotton-twines-teaser",
+        "sch-mawuli-school"
       ],
       "sources": [
         {
@@ -2249,7 +2370,8 @@
           "institution": "Turning Point (YouTube)",
           "url": "https://www.youtube.com/watch?v=QlcpZsUihLc"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/leila-djansi/"
     },
     {
       "id": "flm-blitz-bazawule",
@@ -2274,7 +2396,9 @@
         "flm-the-burial-of-kojo",
         "plc-achimota-school",
         "rec-2018-burial-of-kojo-teaser",
-        "rec-2019-burial-of-kojo-featurette"
+        "rec-2019-burial-of-kojo-featurette",
+        "fest-ghana-music-awards",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2282,7 +2406,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Blitz_Bazawule"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/blitz-bazawule/"
     },
     {
       "id": "flm-bob-cole",
@@ -2307,7 +2432,9 @@
         "flm-i-told-you-so",
         "flm-concert-party",
         "flm-axim-trio",
-        "plc-national-theatre"
+        "plc-national-theatre",
+        "arc-aicc",
+        "mus-gyedu-blay-ambolley"
       ],
       "sources": [
         {
@@ -2344,7 +2471,8 @@
           "url": "https://en.wikipedia.org/wiki/Bob_Johnson_(comedian)",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/bob-cole/"
     },
     {
       "id": "flm-grace-omaboe",
@@ -2378,7 +2506,9 @@
         "flm-osofo-dadzie",
         "flm-ghana-television",
         "food-kenkey",
-        "rec-2015-gbc-obra-revival-agreement"
+        "rec-2015-gbc-obra-revival-agreement",
+        "nat-spider",
+        "nat-pra-river"
       ],
       "sources": [
         {
@@ -2401,7 +2531,8 @@
           "institution": "e-Ananse",
           "url": "https://eananse.com/launch-of-by-the-fireside/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/grace-omaboe/"
     },
     {
       "id": "flm-video-theatres",
@@ -2431,7 +2562,8 @@
         "rec-ourmedia-rap-mallam-odorkor",
         "dir-usc-ghana-movie-posters",
         "dir-ghana-film-archive",
-        "wri-meyer-sensational-movies"
+        "wri-meyer-sensational-movies",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2449,7 +2581,8 @@
           "institution": "MyJoyOnline",
           "url": "https://www.myjoyonline.com/over-300-films-were-classified-during-my-tenure-socrate-safo/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/video-theatres/"
     },
     {
       "id": "flm-palladium-cinema",
@@ -2480,7 +2613,15 @@
         "flm-rex-cinema",
         "flm-roxy-cinema",
         "flm-concert-party",
-        "flm-gold-coast-film-unit"
+        "flm-gold-coast-film-unit",
+        "kng-osu",
+        "lif-kwame-nkrumah",
+        "lif-jb-danquah",
+        "prs-daily-graphic",
+        "pln-jamestown",
+        "kng-new-juaben",
+        "pln-accra",
+        "pln-nsawam"
       ],
       "sources": [
         {
@@ -2524,7 +2665,8 @@
           "year": "2014",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/palladium-cinema/"
     },
     {
       "id": "flm-rex-cinema",
@@ -2552,7 +2694,10 @@
         "flm-palladium-cinema",
         "flm-roxy-cinema",
         "flm-silverbird-cinemas",
-        "rec-2013-design233-save-the-rex"
+        "rec-2013-design233-save-the-rex",
+        "lif-john-mahama",
+        "prs-daily-guide",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2596,7 +2741,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/rex-cinema/"
     },
     {
       "id": "flm-roxy-cinema",
@@ -2621,7 +2767,11 @@
       ],
       "relatedIds": [
         "flm-rex-cinema",
-        "flm-palladium-cinema"
+        "flm-palladium-cinema",
+        "lif-kwame-nkrumah",
+        "prs-ghana-news-agency",
+        "pln-adabraka",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2658,7 +2808,8 @@
           "year": "2023",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/roxy-cinema/"
     },
     {
       "id": "flm-silverbird-cinemas",
@@ -2691,7 +2842,8 @@
       ],
       "relatedIds": [
         "flm-rex-cinema",
-        "flm-roxy-cinema"
+        "flm-roxy-cinema",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2733,7 +2885,8 @@
           "year": "2013",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/silverbird-cinemas/"
     },
     {
       "id": "flm-concert-party",
@@ -2797,7 +2950,14 @@
         "wri-bame-come-to-laugh",
         "wri-barber-west-african-popular-theatre",
         "wri-collins-entertainment-venues",
-        "wri-collins-west-african-pop-roots"
+        "wri-collins-west-african-pop-roots",
+        "plc-cape-coast",
+        "mus-ek-nyame",
+        "nat-spider",
+        "pln-tarkwa",
+        "kng-sekondi",
+        "lng-ghanaian-english",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2846,7 +3006,8 @@
           "url": "https://en.wikipedia.org/wiki/Bob_Johnson_(comedian)",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/concert-party/"
     },
     {
       "id": "flm-axim-trio",
@@ -2882,7 +3043,12 @@
       "relatedIds": [
         "flm-concert-party",
         "flm-bob-cole",
-        "flm-jaguar-jokers"
+        "flm-jaguar-jokers",
+        "lif-kwame-nkrumah",
+        "lif-efua-sutherland",
+        "kng-sekondi",
+        "nat-spider",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -2912,7 +3078,8 @@
           "year": "2020",
           "license": "CC BY-ND 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/axim-trio/"
     },
     {
       "id": "flm-jaguar-jokers",
@@ -2946,7 +3113,8 @@
         "flm-concert-party",
         "flm-axim-trio",
         "wri-barber-west-african-popular-theatre",
-        "wri-collins-entertainment-venues"
+        "wri-collins-entertainment-venues",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2975,7 +3143,8 @@
           "url": "https://en.wikipedia.org/wiki/Ghana_Concert_Party_Theater",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/jaguar-jokers/"
     },
     {
       "id": "flm-drama-studio",
@@ -3015,7 +3184,13 @@
         "plc-efua-sutherland-childrens-park",
         "wri-sutherland-anansewa",
         "wri-sutherland-edufa",
-        "rec-2012-abibigromma-marriage-of-anansewa"
+        "rec-2012-abibigromma-marriage-of-anansewa",
+        "sch-university-of-ghana",
+        "lif-efua-sutherland",
+        "lif-kwame-nkrumah",
+        "lif-joe-de-graft",
+        "pln-accra",
+        "pln-legon"
       ],
       "sources": [
         {
@@ -3042,7 +3217,8 @@
           "url": "https://transnationalarchitecture.group/tag/theatre/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/drama-studio/"
     },
     {
       "id": "flm-kodzidan",
@@ -3084,7 +3260,11 @@
       ],
       "relatedIds": [
         "flm-drama-studio",
-        "wri-sutherland-anansewa"
+        "wri-sutherland-anansewa",
+        "lif-efua-sutherland",
+        "kng-ekumfi",
+        "prs-okyeame-magazine",
+        "nat-spider"
       ],
       "sources": [
         {
@@ -3099,7 +3279,8 @@
           "url": "https://www.encyclopedia.com/arts/culture-magazines/sutherland-efua-1924-1996",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/kodzidan/"
     },
     {
       "id": "flm-abibigromma",
@@ -3137,7 +3318,11 @@
         "rec-2012-abibigromma-marriage-of-anansewa",
         "rec-2018-abibigromma-dilemma-of-a-ghost",
         "rec-2021-abibigromma-bird-of-the-wayside",
-        "rec-2020-national-theatre-arrow-of-god"
+        "rec-2020-national-theatre-arrow-of-god",
+        "dir-national-commission-on-culture",
+        "sch-university-of-ghana",
+        "pln-legon",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -3161,7 +3346,8 @@
           "year": "2020",
           "license": "No licence stated; credited to the National Theatre of Ghana"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/abibigromma/"
     },
     {
       "id": "flm-station-zoy",
@@ -3204,7 +3390,10 @@
         "wri-gbc-wired-broadcasting",
         "wri-gadzekpo-tuning-in-to-his-story",
         "wri-karikari-independent-broadcasting-in-ghana",
-        "rec-2017-gbc-82nd-anniversary"
+        "rec-2017-gbc-82nd-anniversary",
+        "lif-pav-ansah",
+        "pln-accra",
+        "lng-hausa"
       ],
       "sources": [
         {
@@ -3227,7 +3416,8 @@
           "institution": "University of Amsterdam",
           "url": "https://pure.uva.nl/ws/files/1120507/55453_06_hoofdstuk_1_p41_82.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/station-zoy/"
     },
     {
       "id": "flm-gbc",
@@ -3277,7 +3467,16 @@
         "rec-1980-gbc-sign-off-national-anthem",
         "rec-1987-gbc-radio-one-christmas-greeting",
         "rec-1990-gbc-morning-sign-on",
-        "rec-2017-gbc-82nd-anniversary"
+        "rec-2017-gbc-82nd-anniversary",
+        "lif-kwame-nkrumah",
+        "lng-dagbani",
+        "lng-nzema",
+        "lng-hausa",
+        "lng-ghanaian-english",
+        "lng-arabic",
+        "lng-french",
+        "pln-accra",
+        "dnc-obonu"
       ],
       "sources": [
         {
@@ -3315,7 +3514,8 @@
           "institution": "Media Ownership Monitor Ghana",
           "url": "https://ghana.mom-gmr.org/en/media/detail/outlet/joy-fm/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/gbc/"
     },
     {
       "id": "flm-ghana-television",
@@ -3358,7 +3558,12 @@
         "flm-grace-omaboe",
         "flm-tv3",
         "wri-nkrumah-television-inauguration",
-        "rec-2015-gbc-gtv-entertainment-throwback"
+        "rec-2015-gbc-gtv-entertainment-throwback",
+        "lif-kwame-nkrumah",
+        "flm-station-zoy",
+        "gam-kye-kye-kule",
+        "dnc-obonu",
+        "lng-dangme"
       ],
       "sources": [
         {
@@ -3391,7 +3596,8 @@
           "institution": "University of Amsterdam",
           "url": "https://pure.uva.nl/ws/files/1120507/55453_06_hoofdstuk_1_p41_82.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/ghana-television/"
     },
     {
       "id": "flm-radio-eye",
@@ -3423,7 +3629,8 @@
         "flm-joy-fm",
         "flm-radio-univers",
         "flm-gbc",
-        "wri-karikari-independent-broadcasting-in-ghana"
+        "wri-karikari-independent-broadcasting-in-ghana",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -3451,7 +3658,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Charles_Wereko-Brobby"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/radio-eye/"
     },
     {
       "id": "flm-radio-univers",
@@ -3493,7 +3701,11 @@
       "relatedIds": [
         "flm-radio-eye",
         "flm-joy-fm",
-        "rec-2026-ug-radio-univers"
+        "rec-2026-ug-radio-univers",
+        "sch-university-of-ghana",
+        "lif-george-benneh",
+        "lif-kwesi-yankah",
+        "pln-legon"
       ],
       "sources": [
         {
@@ -3506,7 +3718,8 @@
           "institution": "University of Ghana (YouTube)",
           "url": "https://www.youtube.com/watch?v=wXsgllbKab8"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/radio-univers/"
     },
     {
       "id": "flm-joy-fm",
@@ -3538,7 +3751,12 @@
         "flm-radio-univers",
         "flm-gbc",
         "flm-things-we-do-for-love",
-        "wri-selormey-radio-call-ins-accra"
+        "wri-selormey-radio-call-ins-accra",
+        "prs-kwaku-sakyi-addo",
+        "lif-kwesi-yankah",
+        "lif-komla-dumor",
+        "pln-accra",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -3571,7 +3789,8 @@
           "institution": "MyJoyOnline",
           "url": "https://myjoyonline.com/ivan-quashigah-opens-up-on-how-the-creation-of-things-we-do-for-love-began-on-joy-fm"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/joy-fm/"
     },
     {
       "id": "flm-radio-gold",
@@ -3605,7 +3824,10 @@
       ],
       "relatedIds": [
         "flm-peace-fm",
-        "flm-joy-fm"
+        "flm-joy-fm",
+        "prs-national-communications-authority",
+        "prs-ben-ephson",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -3633,7 +3855,8 @@
           "institution": "3News",
           "url": "https://3news.com/featured/radio-gold-back-on-air-after-5-years/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/radio-gold/"
     },
     {
       "id": "flm-tv3",
@@ -3658,7 +3881,8 @@
       "relatedIds": [
         "flm-ghana-film-industry-corporation",
         "flm-ghana-television",
-        "rec-2022-tv3-at-25"
+        "rec-2022-tv3-at-25",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -3671,7 +3895,8 @@
           "institution": "University of Amsterdam",
           "url": "https://pure.uva.nl/ws/files/1120507/55453_06_hoofdstuk_1_p41_82.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/tv3/"
     },
     {
       "id": "flm-peace-fm",
@@ -3707,7 +3932,8 @@
       "relatedIds": [
         "flm-radio-gold",
         "flm-joy-fm",
-        "wri-selormey-radio-call-ins-accra"
+        "wri-selormey-radio-call-ins-accra",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -3730,7 +3956,8 @@
           "institution": "Despite Media (YouTube)",
           "url": "https://www.youtube.com/watch?v=PkVvo1GUv4w"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/peace-fm/"
     },
     {
       "id": "flm-an-african-city",
@@ -3780,7 +4007,8 @@
       "relatedIds": [
         "flm-youtube-makers",
         "rec-2014-an-african-city-the-return",
-        "rec-2014-an-african-city-sexual-real-estate"
+        "rec-2014-an-african-city-sexual-real-estate",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -3793,7 +4021,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Nicole_Amarteifio"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/an-african-city/"
     },
     {
       "id": "flm-youtube-makers",
@@ -3848,7 +4077,11 @@
         "rec-2014-an-african-city-the-return",
         "rec-2025-for-love-and-country",
         "rec-2017-keteke-full-film",
-        "rec-2011-sinking-sands-full-film"
+        "rec-2011-sinking-sands-full-film",
+        "sch-national-film-and-television-institute",
+        "lif-philip-quaque",
+        "kng-asante",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -3886,7 +4119,8 @@
           "institution": "Birgit Meyer, University of California Press, 2015",
           "url": "https://content.ucpress.edu/chapters/13027.ch01.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/youtube-makers/"
     },
     {
       "id": "flm-osofo-dadzie",
@@ -3963,7 +4197,14 @@
         "flm-concert-party",
         "dir-osofo-dadzie-salvage",
         "wri-blaylock-audiovisual-artefacts",
-        "rec-1989-gbc-audiovisual-library-fire"
+        "rec-1989-gbc-audiovisual-library-fire",
+        "mus-african-brothers",
+        "sch-university-of-ghana",
+        "mus-teddy-osei",
+        "mus-sol-amarfio",
+        "pln-dansoman",
+        "nat-pra-river",
+        "kng-akuapem"
       ],
       "sources": [
         {
@@ -3991,7 +4232,8 @@
           "institution": "Graphic Online",
           "url": "https://www.graphic.com.gh/entertainment/showbiz-news/in-celebration-of-grace-omaboe-most-talented-ghanaian-entertainer.html"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/osofo-dadzie/"
     },
     {
       "id": "flm-obra",
@@ -4055,7 +4297,10 @@
         "flm-grace-omaboe",
         "flm-ghana-television",
         "rec-2015-gbc-obra-revival-agreement",
-        "rec-2016-gbc-obra-back-on-gtv"
+        "rec-2016-gbc-obra-back-on-gtv",
+        "lif-nana-ampadu",
+        "nat-pra-river",
+        "kng-akuapem"
       ],
       "sources": [
         {
@@ -4083,7 +4328,8 @@
           "institution": "Ghana Broadcasting Corporation (YouTube)",
           "url": "https://www.youtube.com/watch?v=Sk_Z6h3ZyjU"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/obra/"
     },
     {
       "id": "flm-taxi-driver",
@@ -4125,7 +4371,10 @@
       ],
       "relatedIds": [
         "flm-ghana-television",
-        "rec-taxi-driver-episode-1"
+        "rec-taxi-driver-episode-1",
+        "pln-accra",
+        "sch-presbyterian-boys-senior-high-school",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -4153,7 +4402,8 @@
           "institution": "Village Communications TV (YouTube)",
           "url": "https://www.youtube.com/watch?v=TwwUS6oBz30"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/taxi-driver/"
     },
     {
       "id": "flm-key-soap-concert-party",
@@ -4203,7 +4453,8 @@
         "flm-ghana-television",
         "wri-cole-concert-party",
         "rec-gbc-key-soap-concert-party-who-is-who",
-        "rec-gbc-key-soap-concert-party-nkomode"
+        "rec-gbc-key-soap-concert-party-nkomode",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -4221,7 +4472,8 @@
           "institution": "Ghana Broadcasting Corporation (YouTube)",
           "url": "https://www.youtube.com/watch?v=Rzuczpj38YE"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/key-soap-concert-party/"
     },
     {
       "id": "flm-things-we-do-for-love",
@@ -4273,7 +4525,8 @@
         "flm-joy-fm",
         "flm-ghana-television",
         "flm-nafti",
-        "rec-things-we-do-for-love-episode-1"
+        "rec-things-we-do-for-love-episode-1",
+        "sch-national-film-and-television-institute"
       ],
       "sources": [
         {
@@ -4301,7 +4554,8 @@
           "institution": "Farmhouse Productions (YouTube)",
           "url": "https://www.youtube.com/watch?v=ebCes3K_s9A"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/film/things-we-do-for-love/"
     }
   ]
 }

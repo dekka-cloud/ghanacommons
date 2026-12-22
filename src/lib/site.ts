@@ -71,7 +71,7 @@ const MARKET_IDS = new Set(markets.map((m) => m.id));
 /** Art, Fashion and Faith gather records that keep their own pages in other collections. */
 export const views = viewsRaw as { art: string[]; fashion: string[]; faith: string[] };
 
-const every: Collection[] = [
+export const every: Collection[] = [
   { key: "regions", title: "Regions", count: regions.length, hue: 149, api: "regions", blurb: "Sixteen regions, each linked to its capital, languages, peoples, festivals and food." },
   { key: "peoples", title: "Peoples", count: peoples.length, hue: 18, api: "peoples", blurb: "The peoples of Ghana, with their languages, greetings and the regions they live in." },
   { key: "names", title: "Names", count: naming.length, hue: 280, api: "naming", blurb: "How a child is named by day of birth, birth order and circumstance among the Akan, Ga, Ewe, Dagomba, Nzema and others." },
@@ -160,7 +160,7 @@ export const KIND_TO_COLLECTION: Record<EntryKind, CollectionKey> = {
   press: "press",
 };
 
-const PREFIX: Array<[string, CollectionKey, boolean]> = [
+export const PREFIX: Array<[string, CollectionKey, boolean]> = [
   ["reg-", "regions", true],
   ["ppl-", "peoples", true],
   ["art-", "objects", true],

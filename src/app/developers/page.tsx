@@ -6,7 +6,7 @@ import { ApiExplorer, type Endpoint } from "@/components/ApiExplorer";
 import { CopyButton } from "@/components/CopyButton";
 import { JsonLd } from "@/components/parts";
 import { festivals } from "@/lib/data";
-import { collections, SITE, totalRecords } from "@/lib/site";
+import { collections, every, PREFIX, SITE, totalRecords } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "For developers",
@@ -70,21 +70,8 @@ const ENVELOPE: Array<[string, string]> = [
   ["version", "Always v1 at these addresses."],
 ];
 
-const PREFIXES: Array<[string, string]> = [
-  ["reg-", "Regions"],
-  ["ppl-", "Peoples"],
-  ["nam-", "Names"],
-  ["rhy-", "Rhythms"],
-  ["fest-", "Festivals"],
-  ["prv-", "Proverbs"],
-  ["art-", "Objects and symbols"],
-  ["food-", "Food"],
-  ["plc-", "Places"],
-  ["dir-", "Archives"],
-  ["wri-", "Reading"],
-  ["sto-", "Stories"],
-  ["rec-", "Recordings"],
-];
+// Every id prefix with the collection it names, from the table the site itself uses.
+const PREFIXES: Array<[string, string]> = PREFIX.map(([prefix, key]) => [prefix, every.find((c) => c.key === key)?.title ?? key.replace(/^./, (x) => x.toUpperCase())]);
 
 function Code({ code, label }: { code: string; label: string }) {
   return (
@@ -104,14 +91,14 @@ export default function Developers() {
         data={{
           "@type": "Dataset",
           name: "Ghana Commons open data",
-          description: `${totalRecords} cross-linked records on Ghanaian culture and heritage: regions, peoples, names, rhythms, festivals, proverbs, objects, symbols, food, places, archives and writings.`,
+          description: `${totalRecords.toLocaleString("en-US")} cross-linked records on the culture, heritage and history of Ghana in ${collections.length} collections, from its regions, peoples, languages and history to its music, cloth, food and place names. Each record names its sources.`,
           url: `${SITE.url}/developers/`,
           license: "https://creativecommons.org/licenses/by-sa/4.0/",
           isAccessibleForFree: true,
           spatialCoverage: { "@type": "Place", name: "Ghana" },
-          keywords: ["Ghana", "culture", "heritage", "Adinkra", "day names", "festivals", "proverbs", "open data", "API"],
+          keywords: ["Ghana", "culture", "heritage", "history", "languages", "Adinkra", "kente", "day names", "festivals", "proverbs", "highlife", "place names", "open data", "linked data"],
           creator: { "@type": "Organization", name: "Dekka", url: "https://dekka.cloud" },
-          distribution: [{ "@type": "DataDownload", encodingFormat: "application/json", contentUrl: `${BASE}/all.json` }, ...collections.map((c) => ({ "@type": "DataDownload", name: c.title, encodingFormat: "application/json", contentUrl: `${BASE}/${c.api}.json` }))],
+          distribution: [{ "@type": "DataDownload", encodingFormat: "application/json", contentUrl: `${BASE}/all.json` }, { "@type": "DataDownload", name: "Every link between records", encodingFormat: "application/json", contentUrl: `${BASE}/graph.json` }, { "@type": "DataDownload", name: "Every record as text", encodingFormat: "text/plain", contentUrl: `${SITE.url}/llms-full.txt` }, ...collections.map((c) => ({ "@type": "DataDownload", name: c.title, encodingFormat: "application/json", contentUrl: `${BASE}/${c.api}.json` }))],
         }}
       />
       <header className="wrap page-head">
@@ -181,7 +168,7 @@ export default function Developers() {
               How records link
             </h2>
             <p className="t-body">
-              Every record has an <code className="inline">id</code> whose prefix names its collection. <code className="inline">regionIds</code> and <code className="inline">peopleIds</code> place a record, <code className="inline">relatedIds</code> points at records in any collection, and <code className="inline">sources</code> lists where it was written from, each with a title, an institution, an address and a licence where one is stated.
+              Every record has an <code className="inline">id</code> whose prefix names its collection. <code className="inline">regionIds</code> and <code className="inline">peopleIds</code> place a record, <code className="inline">relatedIds</code> points at records in any collection, including every record its text names, and <code className="inline">sources</code> lists where it was written from, each with a title, an institution, an address and a licence where one is stated.
             </p>
             <ul className="dev-prefixes">
               {PREFIXES.map(([prefix, name]) => (
@@ -240,6 +227,30 @@ export default function Developers() {
                     </a>
                   </th>
                   <td>The library described for language models, with every collection and its address.</td>
+                </tr>
+                <tr>
+                  <th scope="row">
+                    <a className="link" href="/llms-full.txt">
+                      <code>/llms-full.txt</code>
+                    </a>
+                  </th>
+                  <td>Every record in one text file, with its name, address and summary, grouped by collection.</td>
+                </tr>
+                <tr>
+                  <th scope="row">
+                    <a className="link" href="/api/v1/graph.json">
+                      <code>/api/v1/graph.json</code>
+                    </a>
+                  </th>
+                  <td>Every record with its address, and every link between records as <code className="inline">[from, to, kind]</code>. Read a link backwards to find what points at a record.</td>
+                </tr>
+                <tr>
+                  <th scope="row">
+                    <a className="link" href="/lives/yaa-asantewaa.md">
+                      <code>/lives/yaa-asantewaa.md</code>
+                    </a>
+                  </th>
+                  <td>Every record page as Markdown, at its address with <code className="inline">.md</code> in place of the closing slash. It lists the record&apos;s facts, its sources and every record it links to or is linked from. A request that sends <code className="inline">Accept: text/markdown</code> gets it from the page&apos;s own address.</td>
                 </tr>
                 <tr>
                   <th scope="row">

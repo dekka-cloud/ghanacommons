@@ -47,7 +47,9 @@
       "dat-census-1960",
       "wri-gold-coast-blue-book-1922",
       "wri-bourret-gold-coast",
-      "wri-gss-2021-census-vol-3c"
+      "wri-gss-2021-census-vol-3c",
+      "dir-ghana-statistical-service",
+      "kng-asante"
     ],
     "sources": [
       {
@@ -106,7 +108,9 @@
       "wri-census-office-1960-census-volume-3",
       "dat-census-gold-coast-1891-1931",
       "dat-census-1970",
-      "dat-gss-nada"
+      "dat-gss-nada",
+      "dir-gss-microdata-catalogue",
+      "pln-accra"
     ],
     "sources": [
       {
@@ -170,7 +174,9 @@
       "dat-census-1960",
       "dat-census-1984",
       "dat-gss-nada",
-      "wri-us-census-bureau-ghana-demographic-profile"
+      "wri-us-census-bureau-ghana-demographic-profile",
+      "dir-ghana-statistical-service",
+      "pln-accra"
     ],
     "sources": [
       {
@@ -227,7 +233,10 @@
       "dat-census-2000",
       "dat-ipums-ghana",
       "dir-ipums-ghana",
-      "dat-world-bank-microdata"
+      "dat-world-bank-microdata",
+      "dir-ghana-statistical-service",
+      "pln-accra",
+      "kng-asante"
     ],
     "sources": [
       {
@@ -305,7 +314,8 @@
       "dat-ipums-ghana",
       "dir-gss-microdata-catalogue",
       "wri-gss-2000-census-analysis-vol-1",
-      "wri-gss-2000-census-analysis-vol-2"
+      "wri-gss-2000-census-analysis-vol-2",
+      "dir-ghana-statistical-service"
     ],
     "sources": [
       {
@@ -370,7 +380,8 @@
       "dat-gss-nada",
       "dat-ipums-ghana",
       "dat-gss-district-shapefiles",
-      "wri-gss-2010-census-summary-report"
+      "wri-gss-2010-census-summary-report",
+      "dir-ghana-statistical-service"
     ],
     "sources": [
       {
@@ -453,7 +464,10 @@
       "wri-gss-2021-census-vol-3b",
       "wri-gss-2021-census-vol-3d",
       "wri-gss-2021-census-vol-3k",
-      "dat-population-projections"
+      "dat-population-projections",
+      "dir-ghana-statistical-service",
+      "pln-accra",
+      "kng-asante"
     ],
     "sources": [
       {
@@ -542,7 +556,8 @@
       "dat-agricultural-production-survey-2013",
       "dat-faostat-ghana",
       "dir-srid-commodity-prices",
-      "wri-gss-census-of-agriculture-2017-18"
+      "wri-gss-census-of-agriculture-2017-18",
+      "dir-ghana-statistical-service"
     ],
     "sources": [
       {
@@ -612,7 +627,8 @@
       "dat-ibes",
       "dat-ibes-2024",
       "dat-gss-nada",
-      "wri-gss-national-industrial-census-2003-report"
+      "wri-gss-national-industrial-census-2003-report",
+      "dir-ghana-statistical-service"
     ],
     "sources": [
       {
@@ -682,7 +698,8 @@
     "relatedIds": [
       "dat-dhs-1988",
       "dat-dhs-program",
-      "wri-cbs-ghana-fertility-survey-1983"
+      "wri-cbs-ghana-fertility-survey-1983",
+      "dir-ghana-statistical-service"
     ],
     "sources": [
       {
@@ -746,7 +763,8 @@
       "dat-dhs-1993",
       "wri-gss-gdhs-1988-report",
       "dat-dhs-program",
-      "dir-dhs-ghana"
+      "dir-dhs-ghana",
+      "dir-ghana-statistical-service"
     ],
     "sources": [
       {
@@ -815,7 +833,8 @@
       "dat-dhs-1988",
       "dat-dhs-1998",
       "dat-dhs-program",
-      "dir-dhs-ghana"
+      "dir-dhs-ghana",
+      "dir-ghana-statistical-service"
     ],
     "sources": [
       {
@@ -875,7 +894,8 @@
       "dat-dhs-1993",
       "dat-dhs-2003",
       "dat-dhs-program",
-      "dir-dhs-ghana"
+      "dir-dhs-ghana",
+      "dir-ghana-statistical-service"
     ],
     "sources": [
       {
@@ -943,7 +963,8 @@
       "dat-dhs-1998",
       "dat-dhs-2008",
       "dat-dhs-program",
-      "dir-dhs-ghana"
+      "dir-dhs-ghana",
+      "dir-ghana-statistical-service"
     ],
     "sources": [
       {
@@ -1013,7 +1034,9 @@
       "dat-dhs-2014",
       "wri-gss-gdhs-2008-report",
       "dat-dhs-program",
-      "dir-dhs-ghana"
+      "dir-dhs-ghana",
+      "dir-ghana-statistical-service",
+      "pln-accra"
     ],
     "sources": [
       {
@@ -1079,7 +1102,8 @@
       "wri-gss-gdhs-2014-report",
       "dat-dhs-program",
       "dir-dhs-ghana",
-      "dat-malaria-indicator-survey"
+      "dat-malaria-indicator-survey",
+      "dir-ghana-statistical-service"
     ],
     "sources": [
       {
@@ -1149,7 +1173,8 @@
       "dat-dhs-program",
       "dir-dhs-ghana",
       "dat-malaria-indicator-survey",
-      "dat-census-2021"
+      "dat-census-2021",
+      "dir-ghana-statistical-service"
     ],
     "sources": [
       {
@@ -1208,7 +1233,10 @@
       "dat-maternal-health-survey-2017",
       "dat-dhs-2008",
       "dat-dhs-program",
-      "wri-gss-gmhs-2007-report"
+      "wri-gss-gmhs-2007-report",
+      "dir-ghana-statistical-service",
+      "pln-accra",
+      "kng-asante"
     ],
     "sources": [
       {
@@ -1272,7 +1300,8 @@
       "dat-maternal-health-survey-2007",
       "dat-dhs-2014",
       "dat-dhs-program",
-      "wri-gss-gmhs-2017-report"
+      "wri-gss-gmhs-2017-report",
+      "dir-ghana-statistical-service"
     ],
     "sources": [
       {
@@ -1337,7 +1366,8 @@
       "dat-dhs-2014",
       "dat-dhs-2022",
       "dat-dhs-program",
-      "wri-gss-gmis-2019-report"
+      "wri-gss-gmis-2019-report",
+      "dir-ghana-statistical-service"
     ],
     "sources": [
       {
@@ -1405,7 +1435,8 @@
     "relatedIds": [
       "dat-mics-2011",
       "dat-gss-nada",
-      "dir-gss-microdata-catalogue"
+      "dir-gss-microdata-catalogue",
+      "dir-ghana-statistical-service"
     ],
     "sources": [
       {
@@ -1472,7 +1503,9 @@
       "dat-mics-2006",
       "dat-mics-2017",
       "dat-mics-accra-2010",
-      "dat-gss-nada"
+      "dat-gss-nada",
+      "dir-ghana-statistical-service",
+      "kng-navrongo"
     ],
     "sources": [
       {
@@ -1533,7 +1566,10 @@
     "relatedIds": [
       "dat-mics-2011",
       "dat-world-bank-microdata",
-      "dir-world-bank-microdata-ghana"
+      "dir-world-bank-microdata-ghana",
+      "sch-university-of-ghana",
+      "pln-jamestown",
+      "pln-accra"
     ],
     "sources": [
       {
@@ -1587,7 +1623,8 @@
       "dat-mics-2011",
       "dat-dhs-2022",
       "dat-gss-nada",
-      "wri-gss-mics-2017-report"
+      "wri-gss-mics-2017-report",
+      "dir-ghana-statistical-service"
     ],
     "sources": [
       {
@@ -1758,7 +1795,8 @@
     },
     "relatedIds": [
       "dat-health-demographic-surveillance",
-      "dat-gss-nada"
+      "dat-gss-nada",
+      "sch-university-of-ghana"
     ],
     "sources": [
       {
@@ -1838,7 +1876,10 @@
     },
     "relatedIds": [
       "dat-sage-ghana",
-      "dat-mics-2011"
+      "dat-mics-2011",
+      "kng-navrongo",
+      "pln-kintampo",
+      "pln-dodowa"
     ],
     "sources": [
       {
@@ -2010,7 +2051,8 @@
       "wri-cooke-ghana-poverty-inequality-report",
       "dat-gss-nada",
       "dir-gss-microdata-catalogue",
-      "dir-ghana-statistical-service"
+      "dir-ghana-statistical-service",
+      "dat-glss-6"
     ],
     "sources": [
       {
@@ -2218,7 +2260,8 @@
       "wri-cooke-ghana-poverty-inequality-report",
       "dat-gss-nada",
       "dir-gss-microdata-catalogue",
-      "dir-ghana-statistical-service"
+      "dir-ghana-statistical-service",
+      "sch-ashesi-university"
     ],
     "sources": [
       {
@@ -2601,7 +2644,8 @@
       "dat-census-2021",
       "dat-gss-nada",
       "dir-gss-microdata-catalogue",
-      "dir-ghana-statistical-service"
+      "dir-ghana-statistical-service",
+      "prs-daily-graphic"
     ],
     "sources": [
       {
@@ -2660,7 +2704,10 @@
     "relatedIds": [
       "dat-ibes",
       "dat-world-bank-microdata",
-      "dir-world-bank-microdata-ghana"
+      "dir-world-bank-microdata-ghana",
+      "pln-takoradi",
+      "pln-accra",
+      "pln-kumasi"
     ],
     "sources": [
       {
@@ -2731,7 +2778,8 @@
     "relatedIds": [
       "dir-ghana-socioeconomic-panel",
       "dat-glss-6",
-      "dat-world-bank-microdata"
+      "dat-world-bank-microdata",
+      "sch-university-of-ghana"
     ],
     "sources": [
       {
@@ -2792,7 +2840,10 @@
     "relatedIds": [
       "dir-afrobarometer-ghana",
       "dat-world-values-survey",
-      "dat-governance-series-2025"
+      "dat-governance-series-2025",
+      "lng-ghanaian-english",
+      "lng-dagbani",
+      "lng-dagaare"
     ],
     "sources": [
       {
@@ -3271,7 +3322,14 @@
       "plc-black-star-square",
       "nat-kakum-national-park",
       "dat-immigration-arrivals",
-      "dat-gss-nada"
+      "dat-gss-nada",
+      "dir-ghana-statistical-service",
+      "lif-kwame-nkrumah",
+      "pln-takoradi",
+      "kng-oguaa",
+      "pln-aflao",
+      "pln-elubo",
+      "kng-edina"
     ],
     "sources": [
       {
@@ -3333,7 +3391,8 @@
     "relatedIds": [
       "dat-afrobarometer",
       "dat-glss-6",
-      "dat-gss-nada"
+      "dat-gss-nada",
+      "dir-ghana-statistical-service"
     ],
     "sources": [
       {
@@ -3391,7 +3450,10 @@
     },
     "relatedIds": [
       "dat-data-gov-gh",
-      "dat-afrobarometer"
+      "dat-afrobarometer",
+      "lif-john-mahama",
+      "dir-ghana-open-data",
+      "lif-mahamudu-bawumia"
     ],
     "sources": [
       {
@@ -3612,7 +3674,8 @@
     "relatedIds": [
       "dat-budget-statements",
       "dat-bog-statistics",
-      "dat-data-gov-gh"
+      "dat-data-gov-gh",
+      "dir-ghana-open-data"
     ],
     "sources": [
       {
@@ -3665,7 +3728,8 @@
     },
     "relatedIds": [
       "dat-budget-statements",
-      "dat-fiscal-data"
+      "dat-fiscal-data",
+      "dir-ghana-open-data"
     ],
     "sources": [
       {
@@ -3716,7 +3780,8 @@
       "dat-crop-production-estimates",
       "plc-crig-tafo",
       "wri-hill-gold-coast-cocoa-farmer",
-      "wri-cocobod-annual-report-2020-2021"
+      "wri-cocobod-annual-report-2020-2021",
+      "his-cocoa-marketing-board-1947"
     ],
     "sources": [
       {
@@ -3771,7 +3836,8 @@
       "dat-faostat-ghana",
       "dat-cocoa-statistics",
       "dir-srid-commodity-prices",
-      "dat-data-gov-gh"
+      "dat-data-gov-gh",
+      "dir-ghana-open-data"
     ],
     "sources": [
       {
@@ -3874,7 +3940,8 @@
       "dat-healthsites",
       "dat-health-facilities-ssa",
       "dat-hotosm-exports",
-      "dat-data-gov-gh"
+      "dat-data-gov-gh",
+      "dir-ghana-open-data"
     ],
     "sources": [
       {
@@ -4026,7 +4093,9 @@
       "dat-annual-schools-census",
       "dat-gtec-institutions",
       "dat-hotosm-exports",
-      "wri-emis-basic-statistics-2008-2009"
+      "wri-emis-basic-statistics-2008-2009",
+      "dir-ghana-open-data",
+      "kng-asante"
     ],
     "sources": [
       {
@@ -4195,7 +4264,8 @@
       "dat-ghcn-stations",
       "dat-data-gov-gh",
       "dat-hdx-ghana",
-      "wri-gmet-state-of-climate-2025"
+      "wri-gmet-state-of-climate-2025",
+      "kng-navrongo"
     ],
     "sources": [
       {
@@ -4261,7 +4331,12 @@
       "registration": "none"
     },
     "relatedIds": [
-      "dat-gmet-climate"
+      "dat-gmet-climate",
+      "kng-navrongo",
+      "pln-takoradi",
+      "kng-krachi",
+      "pln-kumasi",
+      "kng-sunyani"
     ],
     "sources": [
       {
@@ -4312,7 +4387,8 @@
       "dat-gdp-national-accounts",
       "dat-bog-statistics",
       "dat-gss-statsbank",
-      "dat-gss-website"
+      "dat-gss-website",
+      "dir-ghana-statistical-service"
     ],
     "sources": [
       {
@@ -4364,7 +4440,8 @@
       "dat-cpi-inflation",
       "dat-bog-statistics",
       "dat-wdi-ghana",
-      "dat-gss-statsbank"
+      "dat-gss-statsbank",
+      "dir-ghana-statistical-service"
     ],
     "sources": [
       {
@@ -4411,7 +4488,8 @@
     },
     "relatedIds": [
       "dat-data-gov-gh",
-      "dir-accra-trotro-gtfs-2015"
+      "dir-accra-trotro-gtfs-2015",
+      "dir-ghana-open-data"
     ],
     "sources": [
       {
@@ -4459,7 +4537,9 @@
     "relatedIds": [
       "dat-licensed-hotels",
       "dat-data-gov-gh",
-      "dat-tourism-surveys"
+      "dat-tourism-surveys",
+      "dir-ghana-open-data",
+      "dir-ghana-statistical-service"
     ],
     "sources": [
       {
@@ -4507,7 +4587,9 @@
     "relatedIds": [
       "dat-immigration-arrivals",
       "dat-data-gov-gh",
-      "dat-tourism-surveys"
+      "dat-tourism-surveys",
+      "dir-ghana-open-data",
+      "kng-asante"
     ],
     "sources": [
       {
@@ -4552,7 +4634,9 @@
       "dat-wdi-ghana",
       "dat-ghana-eiti",
       "dat-data-gov-gh",
-      "wri-energy-statistics-2026"
+      "wri-energy-statistics-2026",
+      "dat-bog-statistics",
+      "nat-volta-river"
     ],
     "sources": [
       {
@@ -4605,7 +4689,8 @@
     },
     "relatedIds": [
       "dat-budget-statements",
-      "dat-data-gov-gh"
+      "dat-data-gov-gh",
+      "dir-ghana-open-data"
     ],
     "sources": [
       {
@@ -4656,7 +4741,10 @@
     },
     "relatedIds": [
       "dat-ibes",
-      "dat-data-gov-gh"
+      "dat-data-gov-gh",
+      "dir-ghana-open-data",
+      "pln-accra",
+      "kng-asante"
     ],
     "sources": [
       {
@@ -4763,7 +4851,9 @@
     "relatedIds": [
       "dat-bog-statistics",
       "dat-gss-nada",
-      "dat-data-gov-gh"
+      "dat-data-gov-gh",
+      "dir-ghana-statistical-service",
+      "dir-ghana-open-data"
     ],
     "sources": [
       {
@@ -4964,7 +5054,13 @@
       "dat-un-population-prospects",
       "dat-data-gov-gh",
       "dat-worldpop",
-      "dat-gss-district-shapefiles"
+      "dat-gss-district-shapefiles",
+      "dir-ghana-statistical-service",
+      "dir-ghana-open-data",
+      "pln-accra",
+      "kng-asante",
+      "lng-bono",
+      "kng-ahafo"
     ],
     "sources": [
       {
@@ -5148,7 +5244,8 @@
       "wri-runfola-geoboundaries",
       "dat-cod-ab-ghana",
       "dat-gadm",
-      "dat-gss-district-shapefiles"
+      "dat-gss-district-shapefiles",
+      "dir-ghana-statistical-service"
     ],
     "sources": [
       {
@@ -5267,7 +5364,8 @@
       "dat-geoboundaries",
       "dat-gadm",
       "dat-hdx-ghana",
-      "dat-gss-district-shapefiles"
+      "dat-gss-district-shapefiles",
+      "dir-ghana-statistical-service"
     ],
     "sources": [
       {
@@ -5429,7 +5527,10 @@
       "dir-ghana-open-data",
       "dat-census-2000",
       "dat-census-2010",
-      "dat-geoboundaries"
+      "dat-geoboundaries",
+      "dir-ghana-statistical-service",
+      "kng-asante",
+      "pln-accra"
     ],
     "sources": [
       {
@@ -5696,7 +5797,8 @@
     },
     "relatedIds": [
       "dat-global-forest-watch",
-      "dat-hdx-ghana"
+      "dat-hdx-ghana",
+      "nat-lake-volta"
     ],
     "sources": [
       {
@@ -5920,7 +6022,8 @@
       "dat-dhs-2022",
       "dat-quarterly-labour-force-survey",
       "dat-ibes-2024",
-      "dat-world-bank-microdata"
+      "dat-world-bank-microdata",
+      "dir-ghana-statistical-service"
     ],
     "sources": [
       {
@@ -6129,7 +6232,8 @@
       "dat-census-1984",
       "dat-census-2000",
       "dat-census-2010",
-      "dat-dhs-program"
+      "dat-dhs-program",
+      "dir-ghana-statistical-service"
     ],
     "sources": [
       {
@@ -6189,7 +6293,8 @@
       "dat-dhs-2022",
       "dat-malaria-indicator-survey",
       "dat-maternal-health-survey-2017",
-      "dat-ipums-ghana"
+      "dat-ipums-ghana",
+      "dir-ghana-statistical-service"
     ],
     "sources": [
       {
@@ -6291,7 +6396,8 @@
       "dat-gss-website",
       "dat-glss-7",
       "dat-data-gov-gh",
-      "reg-upper-west"
+      "reg-upper-west",
+      "dir-ghana-statistical-service"
     ],
     "sources": [
       {
