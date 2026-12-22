@@ -4,8 +4,8 @@
   "license": "CC BY-SA 4.0 / CC0 (see individual record sources)",
   "version": "v1",
   "collection": "recordings",
-  "count": 1231,
-  "generatedAt": "2026-12-22T13:39:09.758Z",
+  "count": 1298,
+  "generatedAt": "2026-12-22T13:55:48.980Z",
   "data": [
     {
       "id": "rec-1922-pathe-ashanti-frontier-force-review",
@@ -24286,6 +24286,10 @@
           "year": "2024",
           "license": "CC BY 4.0"
         }
+      ],
+      "relatedIds": [
+        "crf-ewe-kente-weaving",
+        "crf-kente-loom-and-heddles"
       ]
     },
     {
@@ -34159,7 +34163,8 @@
       "relatedIds": [
         "art-krobo-beads",
         "plc-odumase-krobo-beads",
-        "plc-agomanya-market"
+        "plc-agomanya-market",
+        "crf-krobo-powder-glass-beads"
       ],
       "sources": [
         {
@@ -34203,7 +34208,8 @@
       "license": "CC BY-SA 4.0",
       "relatedIds": [
         "art-krobo-beads",
-        "plc-odumase-krobo-beads"
+        "plc-odumase-krobo-beads",
+        "crf-krobo-powder-glass-beads"
       ],
       "sources": [
         {
@@ -34246,7 +34252,8 @@
       "canEmbed": false,
       "license": "CC BY-SA 4.0",
       "relatedIds": [
-        "art-krobo-beads"
+        "art-krobo-beads",
+        "crf-krobo-powder-glass-beads"
       ],
       "sources": [
         {
@@ -34287,7 +34294,8 @@
       "canEmbed": false,
       "license": "CC BY-SA 4.0",
       "relatedIds": [
-        "art-krobo-beads"
+        "art-krobo-beads",
+        "crf-krobo-powder-glass-beads"
       ],
       "sources": [
         {
@@ -34428,7 +34436,9 @@
       "license": "CC BY 4.0",
       "relatedIds": [
         "plc-bonwire",
-        "plc-ntonso"
+        "plc-ntonso",
+        "crf-adinkra-printing",
+        "crf-asante-kente-weaving"
       ],
       "sources": [
         {
@@ -34472,7 +34482,8 @@
       "license": "CC BY 2.0",
       "relatedIds": [
         "plc-adanwomase",
-        "plc-bonwire"
+        "plc-bonwire",
+        "crf-adanwomase"
       ],
       "sources": [
         {
@@ -34553,7 +34564,9 @@
       "canEmbed": true,
       "license": "CC BY-NC-SA 3.0 US",
       "relatedIds": [
-        "plc-bonwire"
+        "plc-bonwire",
+        "crf-asante-kente-weaving",
+        "crf-bonwire"
       ],
       "sources": [
         {
@@ -34594,7 +34607,9 @@
       "canEmbed": false,
       "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
       "relatedIds": [
-        "plc-bonwire"
+        "plc-bonwire",
+        "crf-asante-kente-weaving",
+        "crf-bonwire"
       ],
       "sources": [
         {
@@ -34635,7 +34650,9 @@
       "relatedIds": [
         "dir-unesco-ich-ghana",
         "plc-bonwire",
-        "plc-agbozume"
+        "plc-agbozume",
+        "crf-asante-kente-weaving",
+        "crf-ewe-kente-weaving"
       ],
       "sources": [
         {
@@ -37288,7 +37305,8 @@
         }
       ],
       "relatedIds": [
-        "flm-hand-painted-movie-posters"
+        "flm-hand-painted-movie-posters",
+        "crf-hand-painted-film-posters"
       ]
     },
     {
@@ -40153,7 +40171,8 @@
       ],
       "relatedIds": [
         "nat-songor-lagoon",
-        "food-songor-salt"
+        "food-songor-salt",
+        "crf-ada-salt-winning"
       ]
     },
     {
@@ -50556,6 +50575,2730 @@
           "institution": "Hugh Masekela - Topic (YouTube)",
           "url": "https://www.youtube.com/watch?v=DC1A695qh5w",
           "license": "Universal Music Group. All rights reserved; free to listen on Hugh Masekela's official YouTube topic channel."
+        }
+      ]
+    },
+    {
+      "id": "rec-2024-kente-loom-sound-tafi-abuife-1",
+      "title": "Sound of a kente loom at Tafi Abuife, 1 of 3",
+      "kind": "craft",
+      "medium": "audio",
+      "date": "2024-05-04",
+      "place": "Tafi Abuife, Volta Region",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe",
+        "ppl-tafi"
+      ],
+      "people": [
+        {
+          "name": "daSupremo",
+          "role": "recordist"
+        }
+      ],
+      "duration": "0:40",
+      "summary": "A 40-second recording of the loom and tools used to weave kente at Tafi Abuife, made by daSupremo on 4 May 2024.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kente_weaving_machine_01.wav",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Kente_weaving_machine_01.wav",
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [
+        "crf-ewe-kente-weaving",
+        "crf-kente-loom-and-heddles",
+        "plc-tafi-abuife"
+      ],
+      "sources": [
+        {
+          "title": "Kente weaving machine 01.wav",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Kente_weaving_machine_01.wav",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8c/Kente_weaving_machine_01.wav/Kente_weaving_machine_01.wav.mp3",
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8c/Kente_weaving_machine_01.wav/Kente_weaving_machine_01.wav.ogg"
+      ]
+    },
+    {
+      "id": "rec-2024-kente-loom-sound-tafi-abuife-2",
+      "title": "Sound of a kente loom at Tafi Abuife, 2 of 3",
+      "kind": "craft",
+      "medium": "audio",
+      "date": "2024-05-04",
+      "place": "Tafi Abuife, Volta Region",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe",
+        "ppl-tafi"
+      ],
+      "people": [
+        {
+          "name": "daSupremo",
+          "role": "recordist"
+        }
+      ],
+      "duration": "0:39",
+      "summary": "A second recording, 39 seconds long, of the loom and tools used to weave kente at Tafi Abuife, made by daSupremo on 4 May 2024.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kente_weaving_machine_02.wav",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Kente_weaving_machine_02.wav",
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [
+        "crf-ewe-kente-weaving",
+        "crf-kente-loom-and-heddles",
+        "plc-tafi-abuife"
+      ],
+      "sources": [
+        {
+          "title": "Kente weaving machine 02.wav",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Kente_weaving_machine_02.wav",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d1/Kente_weaving_machine_02.wav/Kente_weaving_machine_02.wav.mp3",
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d1/Kente_weaving_machine_02.wav/Kente_weaving_machine_02.wav.ogg"
+      ]
+    },
+    {
+      "id": "rec-2024-kente-loom-sound-tafi-abuife-3",
+      "title": "Sound of a kente loom at Tafi Abuife, 3 of 3",
+      "kind": "craft",
+      "medium": "audio",
+      "date": "2024-05-04",
+      "place": "Tafi Abuife, Volta Region",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe",
+        "ppl-tafi"
+      ],
+      "people": [
+        {
+          "name": "daSupremo",
+          "role": "recordist"
+        }
+      ],
+      "duration": "1:32",
+      "summary": "The longest of the three recordings, at a minute and a half, of the loom and tools used to weave kente at Tafi Abuife, made by daSupremo on 4 May 2024.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kente_weaving_machine_03.wav",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Kente_weaving_machine_03.wav",
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [
+        "crf-ewe-kente-weaving",
+        "crf-kente-loom-and-heddles",
+        "plc-tafi-abuife"
+      ],
+      "sources": [
+        {
+          "title": "Kente weaving machine 03.wav",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Kente_weaving_machine_03.wav",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/84/Kente_weaving_machine_03.wav/Kente_weaving_machine_03.wav.mp3",
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/84/Kente_weaving_machine_03.wav/Kente_weaving_machine_03.wav.ogg"
+      ]
+    },
+    {
+      "id": "rec-2024-weaving-sounds-and-movement",
+      "title": "A kente weaver at the loom, with its sound",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2024-05-04",
+      "place": "Volta Region",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "people": [
+        {
+          "name": "Mwintirew",
+          "role": "videographer"
+        }
+      ],
+      "duration": "0:12",
+      "summary": "Twelve seconds filmed close to an Ewe kente weaver, so that the loom and its tools can be heard as well as seen. Mwintirew shot it in May 2024.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Weaving_sounds_and_movement.webm",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Weaving_sounds_and_movement.webm",
+      "canEmbed": false,
+      "license": "CC BY 4.0",
+      "relatedIds": [
+        "crf-ewe-kente-weaving",
+        "crf-kente-loom-and-heddles"
+      ],
+      "sources": [
+        {
+          "title": "Weaving sounds and movement.webm",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Weaving_sounds_and_movement.webm",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/57/Weaving_sounds_and_movement.webm/Weaving_sounds_and_movement.webm.480p.vp9.webm",
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/57/Weaving_sounds_and_movement.webm/Weaving_sounds_and_movement.webm.360p.mpeg4.mov"
+      ]
+    },
+    {
+      "id": "rec-2024-weaving-sounds-and-movement-2",
+      "title": "A kente weaver at the loom, with its sound, part 2",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2024-05-04",
+      "place": "Volta Region",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "people": [
+        {
+          "name": "Mwintirew",
+          "role": "videographer"
+        }
+      ],
+      "duration": "0:27",
+      "summary": "A longer take of the same Ewe weaver, 27 seconds of the loom at work with its sound, filmed by Mwintirew in May 2024.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Weaving_sounds_and_movement_2.webm",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Weaving_sounds_and_movement_2.webm",
+      "canEmbed": false,
+      "license": "CC BY 4.0",
+      "relatedIds": [
+        "crf-ewe-kente-weaving",
+        "crf-kente-loom-and-heddles"
+      ],
+      "sources": [
+        {
+          "title": "Weaving sounds and movement 2.webm",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Weaving_sounds_and_movement_2.webm",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2f/Weaving_sounds_and_movement_2.webm/Weaving_sounds_and_movement_2.webm.480p.vp9.webm",
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2f/Weaving_sounds_and_movement_2.webm/Weaving_sounds_and_movement_2.webm.360p.mpeg4.mov"
+      ]
+    },
+    {
+      "id": "rec-2024-hand-and-foot-gestures-bonwire",
+      "title": "Hands and feet of a weaver at Bonwire",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2024-03-01",
+      "place": "Bonwire, Ashanti Region",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "people": [
+        {
+          "name": "Mwintirew",
+          "role": "videographer"
+        }
+      ],
+      "duration": "0:49",
+      "summary": "Close shots of a Bonwire weaver's hands and feet at the kente loom, where the feet work the heddles while the hands pass the shuttle. Mwintirew filmed it in March 2024.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Hand_and_foot_gestures_in_weaving.webm",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Hand_and_foot_gestures_in_weaving.webm",
+      "canEmbed": false,
+      "license": "CC BY 4.0",
+      "relatedIds": [
+        "crf-asante-kente-weaving",
+        "crf-bonwire",
+        "crf-kente-loom-and-heddles",
+        "plc-bonwire"
+      ],
+      "sources": [
+        {
+          "title": "Hand and foot gestures in weaving.webm",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Hand_and_foot_gestures_in_weaving.webm",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9b/Hand_and_foot_gestures_in_weaving.webm/Hand_and_foot_gestures_in_weaving.webm.480p.vp9.webm",
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9b/Hand_and_foot_gestures_in_weaving.webm/Hand_and_foot_gestures_in_weaving.webm.360p.mpeg4.mov"
+      ]
+    },
+    {
+      "id": "rec-2024-kente-weaving-at-bonwire",
+      "title": "Kente weaving at Bonwire",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2024-09-19",
+      "place": "Bonwire, Ashanti Region",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "people": [
+        {
+          "name": "Global Open Initiative Foundation",
+          "role": "producer"
+        },
+        {
+          "name": "Sunkanmi12",
+          "role": "uploader"
+        }
+      ],
+      "duration": "1:15:09",
+      "summary": "A documentary of an hour and a quarter, made by the Global Open Initiative Foundation, on the history and origins of kente weaving at Bonwire.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kente_Weaving_at_Bonwire.webm",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Kente_Weaving_at_Bonwire.webm",
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [
+        "crf-asante-kente-weaving",
+        "crf-bonwire",
+        "plc-bonwire",
+        "fest-bonwire-kente"
+      ],
+      "sources": [
+        {
+          "title": "Kente Weaving at Bonwire.webm",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Kente_Weaving_at_Bonwire.webm",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e8/Kente_Weaving_at_Bonwire.webm/Kente_Weaving_at_Bonwire.webm.480p.vp9.webm"
+      ]
+    },
+    {
+      "id": "rec-2024-beneath-the-loom-tafi-abuife",
+      "title": "Beneath a kente loom at Tafi Abuife",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2024-05-22",
+      "place": "Tafi Abuife, Volta Region",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe",
+        "ppl-tafi"
+      ],
+      "people": [
+        {
+          "name": "MohammedT10",
+          "role": "videographer"
+        }
+      ],
+      "duration": "0:13",
+      "summary": "A view from underneath a kente loom at Tafi Abuife, 13 seconds long, filmed by MohammedT10 in May 2024 and given to the public domain.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Beneath_the_loom.webm",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/Beneath_the_loom.webm",
+      "canEmbed": false,
+      "license": "CC0 (public domain dedication)",
+      "relatedIds": [
+        "crf-ewe-kente-weaving",
+        "crf-kente-loom-and-heddles",
+        "plc-tafi-abuife"
+      ],
+      "sources": [
+        {
+          "title": "Beneath the loom.webm",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Beneath_the_loom.webm",
+          "license": "CC0 (public domain dedication)"
+        }
+      ],
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/56/Beneath_the_loom.webm/Beneath_the_loom.webm.480p.vp9.webm",
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/56/Beneath_the_loom.webm/Beneath_the_loom.webm.360p.mpeg4.mov"
+      ]
+    },
+    {
+      "id": "rec-2024-kente-weaving-tafi-abuife-04",
+      "title": "A minute at the kente loom in Tafi Abuife",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2024-05-04",
+      "place": "Tafi Abuife, Volta Region",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe",
+        "ppl-tafi"
+      ],
+      "people": [
+        {
+          "name": "daSupremo",
+          "role": "videographer"
+        }
+      ],
+      "duration": "1:00",
+      "summary": "A minute of kente weaving at Tafi Abuife, filmed by daSupremo on the same day he recorded the sound of the looms there.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kente_weaving_04.webm",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Kente_weaving_04.webm",
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [
+        "crf-ewe-kente-weaving",
+        "crf-kente-loom-and-heddles",
+        "plc-tafi-abuife"
+      ],
+      "sources": [
+        {
+          "title": "Kente weaving 04.webm",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Kente_weaving_04.webm",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fe/Kente_weaving_04.webm/Kente_weaving_04.webm.480p.vp9.webm",
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fe/Kente_weaving_04.webm/Kente_weaving_04.webm.360p.mpeg4.mov"
+      ]
+    },
+    {
+      "id": "rec-2025-krohekro-sound-of-kente-weaving",
+      "title": "Krohekro, the sound of kente weaving at Bonwire",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2025-06-19",
+      "place": "Bonwire, Ashanti Region",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "people": [
+        {
+          "name": "Ama Adomah Osei",
+          "role": "creator"
+        }
+      ],
+      "duration": "2:50",
+      "summary": "A short film from Bonwire on how the kro-kro-kro of the kente looms became Krohekro, a song sung during weaving and storytelling. The song heard in it is credited to @ewuramatunes.",
+      "holder": "Ama Adomah Osei",
+      "pageUrl": "https://www.youtube.com/watch?v=eM6UBUawc0c",
+      "embedUrl": "https://www.youtube.com/embed/eM6UBUawc0c",
+      "canEmbed": true,
+      "license": "No licence stated; credited to Ama Adomah Osei",
+      "relatedIds": [
+        "crf-asante-kente-weaving",
+        "crf-bonwire",
+        "plc-bonwire"
+      ],
+      "sources": [
+        {
+          "title": "Krohekro: The Sound of Kente Weaving | Origin & Meaning of Bonwire's Iconic Folktale Song",
+          "institution": "Ama Adomah Osei (YouTube)",
+          "url": "https://www.youtube.com/watch?v=eM6UBUawc0c",
+          "license": "No licence stated; credited to Ama Adomah Osei"
+        }
+      ]
+    },
+    {
+      "id": "rec-2013-kente-weaving-adanwomase",
+      "title": "Kente weaving in Adanwomase",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2013-04-16",
+      "place": "Adanwomase, Ashanti Region",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "people": [
+        {
+          "name": "Richard Anderson",
+          "role": "videographer"
+        }
+      ],
+      "duration": "3:33",
+      "summary": "A visit to the kente weaving co-operative at Adanwomase, which runs guided tours as part of an ecotourism project, filmed by Richard Anderson on 16 April 2013.",
+      "holder": "Richard Anderson",
+      "pageUrl": "https://www.youtube.com/watch?v=42thBgDXyvA",
+      "embedUrl": "https://www.youtube.com/embed/42thBgDXyvA",
+      "canEmbed": true,
+      "license": "No licence stated; credited to Richard Anderson",
+      "relatedIds": [
+        "crf-asante-kente-weaving",
+        "crf-adanwomase",
+        "plc-adanwomase"
+      ],
+      "sources": [
+        {
+          "title": "Kente weaving in Adanwomase",
+          "institution": "Richard Anderson (YouTube)",
+          "url": "https://www.youtube.com/watch?v=42thBgDXyvA",
+          "license": "No licence stated; credited to Richard Anderson"
+        }
+      ]
+    },
+    {
+      "id": "rec-2019-kente-weaving-centre-agotime-kpetoe",
+      "title": "The kente weaving centre at Agotime Kpetoe",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2019-04-10",
+      "place": "Agotime Kpetoe, Volta Region",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-agotime"
+      ],
+      "people": [
+        {
+          "name": "WizzyKliqs Studio",
+          "role": "creator"
+        }
+      ],
+      "duration": "2:44",
+      "summary": "Weavers at work in the kente weaving centre at Agotime Kpetoe, the town whose people say kente weaving began there, filmed by WizzyKliqs Studio in 2019.",
+      "holder": "WizzyKliqs Studio",
+      "pageUrl": "https://www.youtube.com/watch?v=5t8CYfcNR1Q",
+      "embedUrl": "https://www.youtube.com/embed/5t8CYfcNR1Q",
+      "canEmbed": true,
+      "license": "No licence stated; credited to WizzyKliqs Studio",
+      "relatedIds": [
+        "crf-ewe-kente-weaving",
+        "crf-agotime-kpetoe",
+        "plc-kpetoe"
+      ],
+      "sources": [
+        {
+          "title": "Kente Weaving Centre at Agotime Kpetoe",
+          "institution": "WizzyKliqs Studio (YouTube)",
+          "url": "https://www.youtube.com/watch?v=5t8CYfcNR1Q",
+          "license": "No licence stated; credited to WizzyKliqs Studio"
+        }
+      ]
+    },
+    {
+      "id": "rec-2024-kente-teacher-how-the-loom-is-made",
+      "title": "How the kente loom is made",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2024-01-21",
+      "regionIds": [],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Kente Teacher",
+          "role": "creator"
+        }
+      ],
+      "duration": "8:09",
+      "summary": "The fourth lesson in the Kente Teacher series shows how the wooden loom used to weave kente is built.",
+      "holder": "Kente Teacher",
+      "pageUrl": "https://www.youtube.com/watch?v=x3aFqXSK8vw",
+      "embedUrl": "https://www.youtube.com/embed/x3aFqXSK8vw",
+      "canEmbed": true,
+      "license": "No licence stated; credited to Kente Teacher",
+      "relatedIds": [
+        "crf-kente-loom-and-heddles"
+      ],
+      "sources": [
+        {
+          "title": "Episode 4: How the traditional loom for weaving the Kente cloth is made.",
+          "institution": "Kente Teacher (YouTube)",
+          "url": "https://www.youtube.com/watch?v=x3aFqXSK8vw",
+          "license": "No licence stated; credited to Kente Teacher"
+        }
+      ]
+    },
+    {
+      "id": "rec-2012-kente-demonstration-birmingham",
+      "title": "Kente weaving at Birmingham Museum",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2012-07",
+      "place": "Birmingham Museum, England",
+      "regionIds": [],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Ahiagble Bob Dennis",
+          "role": "weaver"
+        }
+      ],
+      "duration": "0:50",
+      "summary": "Ahiagble Bob Dennis, a master weaver from Ghana, weaves kente on a handmade loom during his demonstrations at Birmingham Museum from 11 to 20 July 2012.",
+      "holder": "Birmingham Museums Trust",
+      "pageUrl": "https://www.youtube.com/watch?v=ycORz_ECb-s",
+      "embedUrl": "https://www.youtube.com/embed/ycORz_ECb-s",
+      "canEmbed": true,
+      "license": "Birmingham Museums Trust. All rights reserved; free to watch on its official YouTube channel.",
+      "relatedIds": [
+        "crf-ewe-kente-weaving",
+        "crf-kente-loom-and-heddles"
+      ],
+      "sources": [
+        {
+          "title": "Kente Cloth Weaving Demonstration",
+          "institution": "Birmingham Museums Trust (YouTube)",
+          "url": "https://www.youtube.com/watch?v=ycORz_ECb-s",
+          "license": "Birmingham Museums Trust. All rights reserved; free to watch on its official YouTube channel."
+        }
+      ]
+    },
+    {
+      "id": "rec-2019-adinkra-printing-ntonso",
+      "title": "Adinkra printing at Ntonso",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2019-04-20",
+      "place": "Ntonso, Ashanti Region",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "people": [
+        {
+          "name": "For 91 Days",
+          "role": "creator"
+        }
+      ],
+      "duration": "2:27",
+      "summary": "At an adinkra workshop in Ntonso, near Kumasi, the dye is made from tree bark, stamps are carved and the symbols are printed onto cloth. The travel writers of For 91 Days filmed it in 2019.",
+      "holder": "For 91 Days",
+      "pageUrl": "https://www.youtube.com/watch?v=VaBbaswx4_I",
+      "embedUrl": "https://www.youtube.com/embed/VaBbaswx4_I",
+      "canEmbed": true,
+      "license": "No licence stated; credited to For 91 Days",
+      "relatedIds": [
+        "crf-adinkra-printing",
+        "crf-ntonso",
+        "plc-ntonso",
+        "crf-calabash-stamp-carving"
+      ],
+      "sources": [
+        {
+          "title": "Traditional Ghana Adinkra Symbols Fabric Printing In Ntonso",
+          "institution": "For 91 Days (YouTube)",
+          "url": "https://www.youtube.com/watch?v=VaBbaswx4_I",
+          "license": "No licence stated; credited to For 91 Days"
+        }
+      ]
+    },
+    {
+      "id": "rec-2021-pounding-bark-adinkra-dye-ntonso",
+      "title": "Pounding bark for adinkra dye at Ntonso",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2021-12",
+      "place": "Ntonso, Ashanti Region",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "people": [
+        {
+          "name": "Africa for the Africans Tours",
+          "role": "creator"
+        }
+      ],
+      "duration": "4:10",
+      "summary": "Tree bark is pounded at Ntonso to make the black dye used for adinkra stamping, filmed on a visit by Africa for the Africans Tours in December 2021.",
+      "holder": "Africa for the Africans Tours",
+      "pageUrl": "https://www.youtube.com/watch?v=QK9BQn2WG7Y",
+      "embedUrl": "https://www.youtube.com/embed/QK9BQn2WG7Y",
+      "canEmbed": true,
+      "license": "No licence stated; credited to Africa for the Africans Tours",
+      "relatedIds": [
+        "crf-adinkra-printing",
+        "crf-ntonso",
+        "plc-ntonso"
+      ],
+      "sources": [
+        {
+          "title": "Pounding Tree Bark to get Black Dye for the Adinkra Stamps at Ntonso Village, Ghana Dec 2021 Tour",
+          "institution": "Africa for the Africans Tours (YouTube)",
+          "url": "https://www.youtube.com/watch?v=QK9BQn2WG7Y",
+          "license": "No licence stated; credited to Africa for the Africans Tours"
+        }
+      ]
+    },
+    {
+      "id": "rec-2021-calabash-adinkra-stamps-ntonso",
+      "title": "Calabash adinkra stamps at Ntonso",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2021-12",
+      "place": "Ntonso, Ashanti Region",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "people": [
+        {
+          "name": "Africa for the Africans Tours",
+          "role": "creator"
+        }
+      ],
+      "duration": "3:22",
+      "summary": "Adinkra stamps cut from calabash at Ntonso, and how they are used to print cloth, filmed on the same visit in December 2021.",
+      "holder": "Africa for the Africans Tours",
+      "pageUrl": "https://www.youtube.com/watch?v=9htDMoeLgcw",
+      "embedUrl": "https://www.youtube.com/embed/9htDMoeLgcw",
+      "canEmbed": true,
+      "license": "No licence stated; credited to Africa for the Africans Tours",
+      "relatedIds": [
+        "crf-calabash-stamp-carving",
+        "crf-adinkra-printing",
+        "crf-ntonso",
+        "plc-ntonso"
+      ],
+      "sources": [
+        {
+          "title": "Calabash Made Adinkra Stamps at Ntonso Village to Decorate your Cloth, Ghana Dec 2021 Journey",
+          "institution": "Africa for the Africans Tours (YouTube)",
+          "url": "https://www.youtube.com/watch?v=9htDMoeLgcw",
+          "license": "No licence stated; credited to Africa for the Africans Tours"
+        }
+      ]
+    },
+    {
+      "id": "rec-2020-krobo-powder-glass-beads",
+      "title": "Krobo powder glass beads",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2020-02-12",
+      "place": "Krobo, Eastern Region",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-krobo"
+      ],
+      "people": [
+        {
+          "name": "Marcy Prager",
+          "role": "videographer"
+        }
+      ],
+      "duration": "5:43",
+      "summary": "Clips by Marcy Prager from Krobo bead workshops, following how powder glass beads are made. The film points out that clear beads and painted beads are newer and not part of the tradition.",
+      "holder": "Cross Cultural Collaborative",
+      "pageUrl": "https://www.youtube.com/watch?v=CE2QNQb_wBs",
+      "embedUrl": "https://www.youtube.com/embed/CE2QNQb_wBs",
+      "canEmbed": true,
+      "license": "No licence stated; credited to Cross Cultural Collaborative",
+      "relatedIds": [
+        "crf-krobo-powder-glass-beads"
+      ],
+      "sources": [
+        {
+          "title": "Krobo  powder glass beads",
+          "institution": "Cross Cultural Collaborative (YouTube)",
+          "url": "https://www.youtube.com/watch?v=CE2QNQb_wBs",
+          "license": "No licence stated; credited to Cross Cultural Collaborative"
+        }
+      ]
+    },
+    {
+      "id": "rec-2022-beads-asuofua-asamang",
+      "title": "Bead making at Asuofua-Asamang",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2022-10-24",
+      "place": "Asuofua-Asamang, Ashanti Region",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "people": [
+        {
+          "name": "Sewaa Gyaama",
+          "role": "speaker"
+        },
+        {
+          "name": "Kwame Armani",
+          "role": "creator"
+        }
+      ],
+      "duration": "4:22",
+      "summary": "Sewaa Gyaama tells the history of bead making at Asuofua-Asamang, a town in the Ashanti Region known for its beads.",
+      "holder": "Kwame Armani",
+      "pageUrl": "https://www.youtube.com/watch?v=6AR-XoYkNNk",
+      "embedUrl": "https://www.youtube.com/embed/6AR-XoYkNNk",
+      "canEmbed": true,
+      "license": "No licence stated; credited to Kwame Armani",
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "Ghanaian Beads Headquarters: Asuofua-Asamang.",
+          "institution": "Kwame Armani (YouTube)",
+          "url": "https://www.youtube.com/watch?v=6AR-XoYkNNk",
+          "license": "No licence stated; credited to Kwame Armani"
+        }
+      ]
+    },
+    {
+      "id": "rec-2020-gold-and-silver-forging-kumasi",
+      "title": "Gold and silver forging in Kumasi",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2020-10-05",
+      "place": "Kumasi, Ashanti Region",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "people": [
+        {
+          "name": "Kodzo Gavua",
+          "role": "researcher"
+        },
+        {
+          "name": "David Tei-Mensah Adjartey",
+          "role": "researcher"
+        },
+        {
+          "name": "Jacob Nii Marley",
+          "role": "researcher"
+        }
+      ],
+      "duration": "7:44",
+      "summary": "The Asante king's chief artisan shows how he forges gold and silver. A University of Ghana team of Kodzo Gavua, David Tei-Mensah Adjartey and Jacob Nii Marley made the film for the Endangered Material Knowledge Programme.",
+      "holder": "Endangered Material Knowledge Programme",
+      "pageUrl": "https://www.youtube.com/watch?v=LH6Q47aXkZU",
+      "embedUrl": "https://www.youtube.com/embed/LH6Q47aXkZU",
+      "canEmbed": true,
+      "license": "Endangered Material Knowledge Programme. All rights reserved; free to watch on its official YouTube channel.",
+      "relatedIds": [
+        "crf-asante-goldsmithing",
+        "dir-emkp-kumasi-goldsmiths"
+      ],
+      "sources": [
+        {
+          "title": "Indigenous gold and silver forging in Kumasi, Ghana",
+          "institution": "Endangered Material Knowledge Programme (YouTube)",
+          "url": "https://www.youtube.com/watch?v=LH6Q47aXkZU",
+          "license": "Endangered Material Knowledge Programme. All rights reserved; free to watch on its official YouTube channel."
+        },
+        {
+          "title": "Research and Digitization of Indigenous Gold Forging in Ghana",
+          "institution": "Endangered Material Knowledge Programme",
+          "url": "https://www.emkp.org/research-and-digitization-of-indigenous-gold-forging-in-ghana/"
+        }
+      ]
+    },
+    {
+      "id": "rec-2004-asante-brass-casting",
+      "title": "Asante brass casting",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2004",
+      "place": "Kumasi, Ashanti Region",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "people": [
+        {
+          "name": "Christopher Roy",
+          "role": "filmmaker"
+        }
+      ],
+      "duration": "5:34",
+      "summary": "A brass casting workshop in west Kumasi in 2004, from Christopher Roy's documentary African Art Techniques: Wood, Cloth, Metal, Clay.",
+      "holder": "Cantor Arts Center",
+      "pageUrl": "https://www.youtube.com/watch?v=REutkpo3ors",
+      "embedUrl": "https://www.youtube.com/embed/REutkpo3ors",
+      "canEmbed": true,
+      "license": "Cantor Arts Center. All rights reserved; free to watch on its official YouTube channel.",
+      "relatedIds": [
+        "crf-lost-wax-brass-casting"
+      ],
+      "sources": [
+        {
+          "title": "Asante Brass Casting",
+          "institution": "Cantor Arts Center (YouTube)",
+          "url": "https://www.youtube.com/watch?v=REutkpo3ors",
+          "license": "Cantor Arts Center. All rights reserved; free to watch on its official YouTube channel."
+        }
+      ]
+    },
+    {
+      "id": "rec-2014-achimota-stool-carver",
+      "title": "A stool carver at Achimota",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2014-04-11",
+      "place": "Achimota, Accra",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Joseph Donkor",
+          "role": "carver"
+        }
+      ],
+      "duration": "2:09",
+      "summary": "Joseph Donkor, a 61-year-old carver at Achimota in Accra, makes his living carving stools with Ghanaian symbols and selling them.",
+      "holder": "UGSCS",
+      "pageUrl": "https://www.youtube.com/watch?v=MjaS4ZizT14",
+      "embedUrl": "https://www.youtube.com/embed/MjaS4ZizT14",
+      "canEmbed": true,
+      "license": "No licence stated; credited to UGSCS",
+      "relatedIds": [
+        "crf-stool-carving"
+      ],
+      "sources": [
+        {
+          "title": "Achimota Stool Carver",
+          "institution": "UGSCS (YouTube)",
+          "url": "https://www.youtube.com/watch?v=MjaS4ZizT14",
+          "license": "No licence stated; credited to UGSCS"
+        }
+      ]
+    },
+    {
+      "id": "rec-2023-ahwiaa-wood-carver",
+      "title": "A wood carver at Ahwiaa",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2023-07-06",
+      "place": "Ahwiaa, Ashanti Region",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "people": [
+        {
+          "name": "Kwaku Okyere Darko",
+          "role": "interviewer"
+        }
+      ],
+      "duration": "10:04",
+      "summary": "A carver at Ahwiaa, who started carving when he was six, talks about the work of the village carvers.",
+      "holder": "Kwaku Okyere Darko",
+      "pageUrl": "https://www.youtube.com/watch?v=JywBzpY6rEU",
+      "embedUrl": "https://www.youtube.com/embed/JywBzpY6rEU",
+      "canEmbed": true,
+      "license": "No licence stated; credited to Kwaku Okyere Darko",
+      "relatedIds": [
+        "crf-ahwiaa",
+        "plc-ahwiaa",
+        "crf-stool-carving"
+      ],
+      "sources": [
+        {
+          "title": "I Started Wood Carving @ Age 6(SIX), AHWIAA WOOD CAVER BRIEFLY TELLS ME THE NATURE OF THIER WORK.",
+          "institution": "Kwaku Okyere Darko (YouTube)",
+          "url": "https://www.youtube.com/watch?v=JywBzpY6rEU",
+          "license": "No licence stated; credited to Kwaku Okyere Darko"
+        }
+      ]
+    },
+    {
+      "id": "rec-2018-paa-joe-fantasy-coffins",
+      "title": "Paa Joe and his fantasy coffins",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2018-07-25",
+      "place": "Greater Accra",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "people": [
+        {
+          "name": "Paa Joe",
+          "role": "coffin maker"
+        }
+      ],
+      "duration": "1:10",
+      "summary": "A one-minute portrait of Paa Joe, then 70, who has made coffins in the shape of things the dead loved for more than fifty years.",
+      "holder": "60 Second Docs",
+      "pageUrl": "https://www.youtube.com/watch?v=CEb1VNv0QPk",
+      "embedUrl": "https://www.youtube.com/embed/CEb1VNv0QPk",
+      "canEmbed": true,
+      "license": "No licence stated; credited to 60 Second Docs",
+      "relatedIds": [
+        "crf-paa-joe",
+        "crf-figurative-coffins"
+      ],
+      "sources": [
+        {
+          "title": "Fantasy Coffins | Paa Joe Ashong // 60 Second Docs",
+          "institution": "60 Second Docs (YouTube)",
+          "url": "https://www.youtube.com/watch?v=CEb1VNv0QPk",
+          "license": "No licence stated; credited to 60 Second Docs"
+        }
+      ]
+    },
+    {
+      "id": "rec-2017-hello-mensah-teshie",
+      "title": "Daniel \"Hello\" Mensah at his coffin workshop",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2017",
+      "place": "Teshie, Accra",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ga",
+        "ppl-teshie"
+      ],
+      "people": [
+        {
+          "name": "Daniel \"Hello\" Mensah",
+          "role": "coffin maker"
+        },
+        {
+          "name": "Anna Miettinen",
+          "role": "interviewer and camera"
+        }
+      ],
+      "duration": "2:56",
+      "summary": "Anna Miettinen interviews Daniel \"Hello\" Mensah in 2017 at Hello Design Coffin Works, his workshop in Teshie.",
+      "holder": "ammietti",
+      "pageUrl": "https://www.youtube.com/watch?v=98Z4wJkzjnk",
+      "embedUrl": "https://www.youtube.com/embed/98Z4wJkzjnk",
+      "canEmbed": true,
+      "license": "No licence stated; credited to ammietti",
+      "relatedIds": [
+        "crf-daniel-mensah-hello",
+        "crf-figurative-coffins",
+        "crf-teshie"
+      ],
+      "sources": [
+        {
+          "title": "Fantasy coffin artist Daniel Hello Mensah, 2017, Teshie, Ghana",
+          "institution": "ammietti (YouTube)",
+          "url": "https://www.youtube.com/watch?v=98Z4wJkzjnk",
+          "license": "No licence stated; credited to ammietti"
+        }
+      ]
+    },
+    {
+      "id": "rec-2017-eric-anang-fantasy-coffins",
+      "title": "Fantasy coffins of Ghana, with Eric Adjetey Anang",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2017-09-12",
+      "place": "Teshie and Kumasi",
+      "regionIds": [
+        "reg-greater-accra",
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "people": [
+        {
+          "name": "Eric Adjetey Anang",
+          "role": "coffin maker"
+        },
+        {
+          "name": "Lynne Larsen",
+          "role": "camera"
+        },
+        {
+          "name": "Cory Gundlach",
+          "role": "camera"
+        },
+        {
+          "name": "Christopher Roy",
+          "role": "editor"
+        }
+      ],
+      "duration": "1:18:23",
+      "summary": "Interviews with Eric Adjetey Anang and visits to coffin workshops in Teshie and Kumasi, ending at a funeral in Kumasi. Lynne Larsen and Cory Gundlach filmed it and Christopher Roy edited it.",
+      "holder": "Christopher Roy",
+      "pageUrl": "https://www.youtube.com/watch?v=UjoT_LzyOfA",
+      "embedUrl": "https://www.youtube.com/embed/UjoT_LzyOfA",
+      "canEmbed": true,
+      "license": "No licence stated; credited to Christopher Roy",
+      "relatedIds": [
+        "crf-eric-adjetey-anang",
+        "crf-kane-kwei-carpentry-workshop",
+        "crf-figurative-coffins",
+        "crf-teshie"
+      ],
+      "sources": [
+        {
+          "title": "Fantasy Coffins of Ghana: Interviews with Eric Anang",
+          "institution": "Christopher Roy (YouTube)",
+          "url": "https://www.youtube.com/watch?v=UjoT_LzyOfA",
+          "license": "No licence stated; credited to Christopher Roy"
+        }
+      ]
+    },
+    {
+      "id": "rec-1999-walls-of-sirigu",
+      "title": "The walls of Sirigu, 1999",
+      "kind": "craft",
+      "medium": "video",
+      "date": "1999",
+      "place": "Sirigu, Upper East Region",
+      "regionIds": [
+        "reg-upper-east"
+      ],
+      "peopleIds": [
+        "ppl-frafra"
+      ],
+      "people": [
+        {
+          "name": "Peter Nellen",
+          "role": "filmmaker"
+        }
+      ],
+      "duration": "15:38",
+      "summary": "Women of SWOPA plaster and paint the walls of a Sirigu compound in 1999, in a film by Peter Nellen that follows the work from start to finish.",
+      "holder": "Peter Nellen",
+      "pageUrl": "https://www.youtube.com/watch?v=Oqb_1QpcnYU",
+      "embedUrl": "https://www.youtube.com/embed/Oqb_1QpcnYU",
+      "canEmbed": true,
+      "license": "No licence stated; credited to Peter Nellen",
+      "relatedIds": [
+        "crf-sirigu-wall-painting",
+        "crf-swopa",
+        "crf-sirigu",
+        "plc-sirigu"
+      ],
+      "sources": [
+        {
+          "title": "The walls of Sirigu  1999",
+          "institution": "Peter Nellen (YouTube)",
+          "url": "https://www.youtube.com/watch?v=Oqb_1QpcnYU",
+          "license": "No licence stated; credited to Peter Nellen"
+        }
+      ]
+    },
+    {
+      "id": "rec-2024-pogmolgo-sirigu-potters",
+      "title": "Frafra potters of Pogmolgo, Sirigu",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2024-04-16",
+      "place": "Pogmolgo, Sirigu, Upper East Region",
+      "regionIds": [
+        "reg-upper-east"
+      ],
+      "peopleIds": [
+        "ppl-frafra"
+      ],
+      "people": [
+        {
+          "name": "My Bolga Online",
+          "role": "creator"
+        }
+      ],
+      "duration": "16:41",
+      "summary": "Frafra women at Pogmolgo in Sirigu talk about their pottery and what it has meant for their lives.",
+      "holder": "My Bolga Online",
+      "pageUrl": "https://www.youtube.com/watch?v=1q8ImBWMomY",
+      "embedUrl": "https://www.youtube.com/embed/1q8ImBWMomY",
+      "canEmbed": true,
+      "license": "No licence stated; credited to My Bolga Online",
+      "relatedIds": [
+        "crf-sirigu-pottery",
+        "crf-sirigu",
+        "plc-sirigu"
+      ],
+      "sources": [
+        {
+          "title": "Interview with Frafra women in Pogmolgo Sirigu engaged in pottery works.",
+          "institution": "My Bolga Online (YouTube)",
+          "url": "https://www.youtube.com/watch?v=1q8ImBWMomY",
+          "license": "No licence stated; credited to My Bolga Online"
+        }
+      ]
+    },
+    {
+      "id": "rec-2013-vume-pottery",
+      "title": "Vume pottery",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2013-10-23",
+      "place": "Vume, Volta Region",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-vume",
+        "ppl-tongu"
+      ],
+      "people": [
+        {
+          "name": "Robin Graham",
+          "role": "videographer"
+        }
+      ],
+      "duration": "0:49",
+      "summary": "A short look at the potters of Vume in the South Tongu district of the Volta Region, a village known for its pots for more than sixty years.",
+      "holder": "Robin Graham",
+      "pageUrl": "https://www.youtube.com/watch?v=KM7OJIurCV0",
+      "embedUrl": "https://www.youtube.com/embed/KM7OJIurCV0",
+      "canEmbed": true,
+      "license": "No licence stated; credited to Robin Graham",
+      "relatedIds": [
+        "crf-vume-pottery",
+        "plc-vume"
+      ],
+      "sources": [
+        {
+          "title": "Vume Pottery",
+          "institution": "Robin Graham (YouTube)",
+          "url": "https://www.youtube.com/watch?v=KM7OJIurCV0",
+          "license": "No licence stated; credited to Robin Graham"
+        }
+      ]
+    },
+    {
+      "id": "rec-2020-basket-weaving-upper-east",
+      "title": "Women weaving baskets in the Upper East",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2020-02-16",
+      "place": "Upper East Region",
+      "regionIds": [
+        "reg-upper-east"
+      ],
+      "peopleIds": [
+        "ppl-frafra"
+      ],
+      "people": [
+        {
+          "name": "Shahadusadik",
+          "role": "videographer"
+        }
+      ],
+      "duration": "2:37",
+      "summary": "A group of women weave baskets together under a big tree in the Upper East Region, filmed by Shahadusadik in February 2020.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Basket-weaving-from-Upper-East-region-of-Ghana.ogv",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Basket-weaving-from-Upper-East-region-of-Ghana.ogv",
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [
+        "crf-bolga-basket-weaving"
+      ],
+      "sources": [
+        {
+          "title": "Basket-weaving-from-Upper-East-region-of-Ghana.ogv",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Basket-weaving-from-Upper-East-region-of-Ghana.ogv",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b3/Basket-weaving-from-Upper-East-region-of-Ghana.ogv/Basket-weaving-from-Upper-East-region-of-Ghana.ogv.360p.mpeg4.mov"
+      ]
+    },
+    {
+      "id": "rec-2014-birth-of-a-bolga-basket",
+      "title": "The birth of a Bolga basket",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2014-11-25",
+      "place": "Upper East Region",
+      "regionIds": [
+        "reg-upper-east"
+      ],
+      "peopleIds": [
+        "ppl-frafra"
+      ],
+      "people": [
+        {
+          "name": "TradeAID Integrated",
+          "role": "producer"
+        }
+      ],
+      "duration": "3:13",
+      "summary": "Each stage of weaving a Bolga basket, which takes three days from start to finish in the villages of the Upper East.",
+      "holder": "TradeAID Integrated Ghana Official",
+      "pageUrl": "https://www.youtube.com/watch?v=-Ck7SXGkXtI",
+      "embedUrl": "https://www.youtube.com/embed/-Ck7SXGkXtI",
+      "canEmbed": true,
+      "license": "TradeAID Integrated. All rights reserved; free to watch on its official YouTube channel.",
+      "relatedIds": [
+        "crf-bolga-basket-weaving",
+        "crf-bolgatanga"
+      ],
+      "sources": [
+        {
+          "title": "The birth of a Bolga basket",
+          "institution": "TradeAID Integrated Ghana Official (YouTube)",
+          "url": "https://www.youtube.com/watch?v=-Ck7SXGkXtI",
+          "license": "TradeAID Integrated. All rights reserved; free to watch on its official YouTube channel."
+        }
+      ]
+    },
+    {
+      "id": "rec-2024-smock-weaving-and-stitching",
+      "title": "Weaving and sewing a smock in Northern Ghana",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2024-07-10",
+      "place": "Northern Ghana",
+      "regionIds": [
+        "reg-northern"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Sir Amugi",
+          "role": "videographer"
+        }
+      ],
+      "duration": "3:21",
+      "summary": "How smock cloth is woven in narrow strips and then sewn into different styles in Northern Ghana, filmed by Sir Amugi in July 2024.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Process_of_smock_weaving_and_stitching_into_different_styles_in_Northern_Ghana.webm",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/Process_of_smock_weaving_and_stitching_into_different_styles_in_Northern_Ghana.webm",
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [
+        "crf-smock-weaving",
+        "art-fugu-smock"
+      ],
+      "sources": [
+        {
+          "title": "Process of smock weaving and stitching into different styles in Northern Ghana.webm",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Process_of_smock_weaving_and_stitching_into_different_styles_in_Northern_Ghana.webm",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/88/Process_of_smock_weaving_and_stitching_into_different_styles_in_Northern_Ghana.webm/Process_of_smock_weaving_and_stitching_into_different_styles_in_Northern_Ghana.webm.480p.vp9.webm",
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/88/Process_of_smock_weaving_and_stitching_into_different_styles_in_Northern_Ghana.webm/Process_of_smock_weaving_and_stitching_into_different_styles_in_Northern_Ghana.webm.360p.mpeg4.mov"
+      ]
+    },
+    {
+      "id": "rec-2023-cotton-thread-for-smocks",
+      "title": "Making cotton thread for smocks",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2023-03-18",
+      "place": "Northern Ghana",
+      "regionIds": [
+        "reg-northern"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Musahfm",
+          "role": "videographer"
+        }
+      ],
+      "duration": "0:47",
+      "summary": "An old woman in northern Ghana makes the cotton thread that is woven into smocks, filmed by Musahfm in March 2023.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:An_old_lady_making_cotton_thread_in_northern_Ghana.webm",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/An_old_lady_making_cotton_thread_in_northern_Ghana.webm",
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [
+        "crf-smock-weaving"
+      ],
+      "sources": [
+        {
+          "title": "An old lady making cotton thread in northern Ghana.webm",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:An_old_lady_making_cotton_thread_in_northern_Ghana.webm",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/da/An_old_lady_making_cotton_thread_in_northern_Ghana.webm/An_old_lady_making_cotton_thread_in_northern_Ghana.webm.360p.mpeg4.mov"
+      ]
+    },
+    {
+      "id": "rec-2021-smock-weaving-tamale",
+      "title": "Smock weaving in Tamale",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2021-06-02",
+      "place": "Tamale, Northern Region",
+      "regionIds": [
+        "reg-northern"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Edem Srem",
+          "role": "videographer"
+        }
+      ],
+      "duration": "1:33",
+      "summary": "A weaver in Tamale at a narrow loom, making the strips of cloth that are sewn into smocks.",
+      "holder": "Edem Srem",
+      "pageUrl": "https://www.youtube.com/watch?v=tz0nYgvGCX8",
+      "embedUrl": "https://www.youtube.com/embed/tz0nYgvGCX8",
+      "canEmbed": true,
+      "license": "No licence stated; credited to Edem Srem",
+      "relatedIds": [
+        "crf-smock-weaving"
+      ],
+      "sources": [
+        {
+          "title": "Smock Weaving",
+          "institution": "Edem Srem (YouTube)",
+          "url": "https://www.youtube.com/watch?v=tz0nYgvGCX8",
+          "license": "No licence stated; credited to Edem Srem"
+        }
+      ]
+    },
+    {
+      "id": "rec-2019-leather-workshop-tamale-zongo",
+      "title": "A leather workshop in the Zongo of Tamale",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2019-05-06",
+      "place": "Zongo, Tamale, Northern Region",
+      "regionIds": [
+        "reg-northern"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "For 91 Days",
+          "role": "creator"
+        }
+      ],
+      "duration": "2:16",
+      "summary": "Hides at the different stages of being made into leather at a workshop in the Zongo quarter of Tamale, filmed by For 91 Days in 2019.",
+      "holder": "For 91 Days",
+      "pageUrl": "https://www.youtube.com/watch?v=WpMP7AB59fM",
+      "embedUrl": "https://www.youtube.com/embed/WpMP7AB59fM",
+      "canEmbed": true,
+      "license": "No licence stated; credited to For 91 Days",
+      "relatedIds": [
+        "crf-northern-leatherwork"
+      ],
+      "sources": [
+        {
+          "title": "Leather Being Processed, Workshop In Tamale / Zongo, Ghana",
+          "institution": "For 91 Days (YouTube)",
+          "url": "https://www.youtube.com/watch?v=WpMP7AB59fM",
+          "license": "No licence stated; credited to For 91 Days"
+        }
+      ]
+    },
+    {
+      "id": "rec-2025-dagomba-blacksmith-door-hinges",
+      "title": "A Dagomba blacksmith forging door hinges",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2025-07-31",
+      "place": "Northern Region",
+      "regionIds": [
+        "reg-northern"
+      ],
+      "peopleIds": [
+        "ppl-dagomba"
+      ],
+      "people": [
+        {
+          "name": "Sir Amugi",
+          "role": "videographer"
+        }
+      ],
+      "duration": "0:29",
+      "summary": "A Dagomba blacksmith shapes door hinges at his forge, filmed by Sir Amugi in July 2025.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:A_Dagbani_blacksmith_mould_door_hinges.webm",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/A_Dagbani_blacksmith_mould_door_hinges.webm",
+      "canEmbed": false,
+      "license": "CC0 (public domain dedication)",
+      "relatedIds": [
+        "crf-blacksmithing"
+      ],
+      "sources": [
+        {
+          "title": "A Dagbani blacksmith mould door hinges.webm",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:A_Dagbani_blacksmith_mould_door_hinges.webm",
+          "license": "CC0 (public domain dedication)"
+        }
+      ],
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/11/A_Dagbani_blacksmith_mould_door_hinges.webm/A_Dagbani_blacksmith_mould_door_hinges.webm.480p.vp9.webm",
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/11/A_Dagbani_blacksmith_mould_door_hinges.webm/A_Dagbani_blacksmith_mould_door_hinges.webm.360p.mpeg4.mov"
+      ]
+    },
+    {
+      "id": "rec-2023-blacksmith-bellows",
+      "title": "A blacksmith's bellows",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2023-03-18",
+      "place": "Ghana",
+      "regionIds": [],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Musahfm",
+          "role": "videographer"
+        }
+      ],
+      "duration": "0:29",
+      "summary": "A village blacksmith keeps his fire going with the bellows, filmed by Musahfm in March 2023.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:A_local_blacksmith_bellowing.webm",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/A_local_blacksmith_bellowing.webm",
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [
+        "crf-blacksmithing"
+      ],
+      "sources": [
+        {
+          "title": "A local blacksmith bellowing.webm",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:A_local_blacksmith_bellowing.webm",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/15/A_local_blacksmith_bellowing.webm/A_local_blacksmith_bellowing.webm.360p.mpeg4.mov"
+      ]
+    },
+    {
+      "id": "rec-2012-shea-butter-processing",
+      "title": "Making shea butter in northern Ghana",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2012-12-07",
+      "place": "Northern Ghana",
+      "regionIds": [],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Peace Corps Ghana",
+          "role": "producer"
+        }
+      ],
+      "duration": "7:20",
+      "summary": "Women in northern Ghana turn shea nuts into shea butter, step by step, in a film made by Peace Corps volunteers and set to music.",
+      "holder": "Peace Corps Ghana",
+      "pageUrl": "https://www.youtube.com/watch?v=V95gT6fHZHU",
+      "embedUrl": "https://www.youtube.com/embed/V95gT6fHZHU",
+      "canEmbed": true,
+      "license": "No licence stated; credited to Peace Corps Ghana",
+      "relatedIds": [
+        "crf-shea-butter-making"
+      ],
+      "sources": [
+        {
+          "title": "Shea Butter Processing, Peace Corps Ghana",
+          "institution": "Peace Corps Ghana (YouTube)",
+          "url": "https://www.youtube.com/watch?v=V95gT6fHZHU",
+          "license": "No licence stated; credited to Peace Corps Ghana"
+        }
+      ]
+    },
+    {
+      "id": "rec-2021-canoe-builder-prampram",
+      "title": "A canoe builder at Prampram",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2021-08-13",
+      "place": "Prampram, Greater Accra",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-prampram"
+      ],
+      "people": [
+        {
+          "name": "Stephen Tetteh",
+          "role": "canoe builder"
+        }
+      ],
+      "duration": "5:49",
+      "summary": "Stephen Tetteh tells the story of his life building canoes at Prampram.",
+      "holder": "Masser Afrique",
+      "pageUrl": "https://www.youtube.com/watch?v=VQTwAIdUY9s",
+      "embedUrl": "https://www.youtube.com/embed/VQTwAIdUY9s",
+      "canEmbed": true,
+      "license": "No licence stated; credited to Masser Afrique",
+      "relatedIds": [
+        "crf-canoe-building"
+      ],
+      "sources": [
+        {
+          "title": "The Story of a Local Canoe Builder in Ghana",
+          "institution": "Masser Afrique (YouTube)",
+          "url": "https://www.youtube.com/watch?v=VQTwAIdUY9s",
+          "license": "No licence stated; credited to Masser Afrique"
+        }
+      ]
+    },
+    {
+      "id": "rec-2021-baba-issaka-asafo-flags",
+      "title": "Baba Issaka, keeper of the Fante Asafo flags",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2021-03-09",
+      "place": "Central Region",
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-fante"
+      ],
+      "people": [
+        {
+          "name": "Baba Issaka",
+          "role": "flag maker"
+        },
+        {
+          "name": "Curtis Essel",
+          "role": "director"
+        },
+        {
+          "name": "Ekow Barnes",
+          "role": "writer"
+        }
+      ],
+      "duration": "5:03",
+      "summary": "A short film about Baba Issaka, who makes and keeps the flags of the Fante Asafo companies, directed by Curtis Essel from a story by Ekow Barnes and released for Ghana's Independence Day in 2021.",
+      "holder": "Document Journal",
+      "pageUrl": "https://www.youtube.com/watch?v=b9YBq_051S8",
+      "embedUrl": "https://www.youtube.com/embed/b9YBq_051S8",
+      "canEmbed": true,
+      "license": "No licence stated; credited to Document Journal",
+      "relatedIds": [
+        "crf-asafo-flag-making",
+        "art-asafo-flag"
+      ],
+      "sources": [
+        {
+          "title": "Meet the master flag-maker preserving the Ghanaian Fante culture's rich past",
+          "institution": "Document Journal (YouTube)",
+          "url": "https://www.youtube.com/watch?v=b9YBq_051S8",
+          "license": "No licence stated; credited to Document Journal"
+        }
+      ]
+    },
+    {
+      "id": "rec-librivox-barker-01-how-we-got-the-name-spider-tales",
+      "title": "How we got the name 'Spider tales', read for LibriVox",
+      "kind": "story",
+      "medium": "audio",
+      "date": "2007",
+      "regionIds": [],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Lizzie Driver",
+          "role": "reader"
+        }
+      ],
+      "duration": "3:39",
+      "summary": "Lizzie Driver reads the tale of how Anansi won the right to have all stories told about him from Nyankupon, the chief of the gods, from West African Folk-Tales, which W. H. Barker and Cecilia Sinclair collected from student teachers in Accra and published in 1917.",
+      "holder": "LibriVox (Internet Archive)",
+      "pageUrl": "https://archive.org/details/west_african_folk_tales_librivox",
+      "mediaUrl": "https://archive.org/download/west_african_folk_tales_librivox/westafricanfolktales_01_barker_64kb.mp3",
+      "canEmbed": false,
+      "license": "Public domain (LibriVox recording)",
+      "relatedIds": [
+        "sto-akan-how-we-got-the-name-spider-tales",
+        "cus-akan-anansesem"
+      ],
+      "sources": [
+        {
+          "title": "West African Folk Tales (LibriVox audiobook)",
+          "institution": "Internet Archive",
+          "url": "https://archive.org/details/west_african_folk_tales_librivox",
+          "license": "Public domain"
+        },
+        {
+          "title": "West African Folk Tales by William H. Barker",
+          "institution": "LibriVox",
+          "url": "https://librivox.org/west-african-folk-tales-by-william-h-barker/",
+          "license": "Public domain"
+        }
+      ]
+    },
+    {
+      "id": "rec-librivox-barker-02-how-wisdom-became-the-property-of-the-hu",
+      "title": "How wisdom became the property of the human race, read for LibriVox",
+      "kind": "story",
+      "medium": "audio",
+      "date": "2007",
+      "regionIds": [],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Lizzie Driver",
+          "role": "reader"
+        }
+      ],
+      "duration": "2:55",
+      "summary": "Lizzie Driver reads the tale of Anansi's pot of wisdom and his son Kweku Tsin, from West African Folk-Tales, which W. H. Barker and Cecilia Sinclair collected from student teachers in Accra and published in 1917.",
+      "holder": "LibriVox (Internet Archive)",
+      "pageUrl": "https://archive.org/details/west_african_folk_tales_librivox",
+      "mediaUrl": "https://archive.org/download/west_african_folk_tales_librivox/westafricanfolktales_02_barker_64kb.mp3",
+      "canEmbed": false,
+      "license": "Public domain (LibriVox recording)",
+      "relatedIds": [
+        "sto-fante-how-wisdom-became-the-property-of-the-human-race",
+        "cus-akan-anansesem"
+      ],
+      "sources": [
+        {
+          "title": "West African Folk Tales (LibriVox audiobook)",
+          "institution": "Internet Archive",
+          "url": "https://archive.org/details/west_african_folk_tales_librivox",
+          "license": "Public domain"
+        },
+        {
+          "title": "West African Folk Tales by William H. Barker",
+          "institution": "LibriVox",
+          "url": "https://librivox.org/west-african-folk-tales-by-william-h-barker/",
+          "license": "Public domain"
+        }
+      ]
+    },
+    {
+      "id": "rec-librivox-barker-03-anansi-and-nothing",
+      "title": "Anansi and Nothing, read for LibriVox",
+      "kind": "story",
+      "medium": "audio",
+      "date": "2007",
+      "regionIds": [],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "roolynninms",
+          "role": "reader"
+        }
+      ],
+      "duration": "4:18",
+      "summary": "roolynninms reads the tale of Anansi and his wealthy neighbour Nothing, who go together to find wives, from West African Folk-Tales, which W. H. Barker and Cecilia Sinclair collected from student teachers in Accra and published in 1917.",
+      "holder": "LibriVox (Internet Archive)",
+      "pageUrl": "https://archive.org/details/west_african_folk_tales_librivox",
+      "mediaUrl": "https://archive.org/download/west_african_folk_tales_librivox/westafricanfolktales_03_barker_64kb.mp3",
+      "canEmbed": false,
+      "license": "Public domain (LibriVox recording)",
+      "relatedIds": [
+        "sto-akan-anansi-and-nothing",
+        "cus-akan-anansesem"
+      ],
+      "sources": [
+        {
+          "title": "West African Folk Tales (LibriVox audiobook)",
+          "institution": "Internet Archive",
+          "url": "https://archive.org/details/west_african_folk_tales_librivox",
+          "license": "Public domain"
+        },
+        {
+          "title": "West African Folk Tales by William H. Barker",
+          "institution": "LibriVox",
+          "url": "https://librivox.org/west-african-folk-tales-by-william-h-barker/",
+          "license": "Public domain"
+        }
+      ]
+    },
+    {
+      "id": "rec-librivox-barker-04-thunder-and-anansi",
+      "title": "Thunder and Anansi, read for LibriVox",
+      "kind": "story",
+      "medium": "audio",
+      "date": "2007",
+      "regionIds": [],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Eva-Marie Quinones",
+          "role": "reader"
+        }
+      ],
+      "duration": "6:53",
+      "summary": "Eva-Marie Quinones reads the tale of the pot Thunder gives Anansi in a famine, which fills with food when asked, from West African Folk-Tales, which W. H. Barker and Cecilia Sinclair collected from student teachers in Accra and published in 1917.",
+      "holder": "LibriVox (Internet Archive)",
+      "pageUrl": "https://archive.org/details/west_african_folk_tales_librivox",
+      "mediaUrl": "https://archive.org/download/west_african_folk_tales_librivox/westafricanfolktales_04_barker_64kb.mp3",
+      "canEmbed": false,
+      "license": "Public domain (LibriVox recording)",
+      "relatedIds": [
+        "sto-akan-thunder-and-anansi",
+        "cus-akan-anansesem"
+      ],
+      "sources": [
+        {
+          "title": "West African Folk Tales (LibriVox audiobook)",
+          "institution": "Internet Archive",
+          "url": "https://archive.org/details/west_african_folk_tales_librivox",
+          "license": "Public domain"
+        },
+        {
+          "title": "West African Folk Tales by William H. Barker",
+          "institution": "LibriVox",
+          "url": "https://librivox.org/west-african-folk-tales-by-william-h-barker/",
+          "license": "Public domain"
+        }
+      ]
+    },
+    {
+      "id": "rec-librivox-barker-06-tit-for-tat",
+      "title": "Tit for tat, read for LibriVox",
+      "kind": "story",
+      "medium": "audio",
+      "date": "2007",
+      "regionIds": [],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Lucy Burgoyne",
+          "role": "reader"
+        }
+      ],
+      "duration": "5:11",
+      "summary": "Lucy Burgoyne reads the tale of Kweku Tsin and the hunting ground he keeps from his father Anansi, from West African Folk-Tales, which W. H. Barker and Cecilia Sinclair collected from student teachers in Accra and published in 1917.",
+      "holder": "LibriVox (Internet Archive)",
+      "pageUrl": "https://archive.org/details/west_african_folk_tales_librivox",
+      "mediaUrl": "https://archive.org/download/west_african_folk_tales_librivox/westafricanfolktales_06_barker_64kb.mp3",
+      "canEmbed": false,
+      "license": "Public domain (LibriVox recording)",
+      "relatedIds": [
+        "sto-akan-tit-for-tat",
+        "cus-akan-anansesem"
+      ],
+      "sources": [
+        {
+          "title": "West African Folk Tales (LibriVox audiobook)",
+          "institution": "Internet Archive",
+          "url": "https://archive.org/details/west_african_folk_tales_librivox",
+          "license": "Public domain"
+        },
+        {
+          "title": "West African Folk Tales by William H. Barker",
+          "institution": "LibriVox",
+          "url": "https://librivox.org/west-african-folk-tales-by-william-h-barker/",
+          "license": "Public domain"
+        }
+      ]
+    },
+    {
+      "id": "rec-librivox-barker-11-anansi-and-the-blind-fisherman",
+      "title": "Anansi and the blind fisherman, read for LibriVox",
+      "kind": "story",
+      "medium": "audio",
+      "date": "2007",
+      "regionIds": [],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Shurtagal",
+          "role": "reader"
+        }
+      ],
+      "duration": "2:30",
+      "summary": "Shurtagal reads the tale of Anansi, blind in old age, and the two men who lead him to his canoe, from West African Folk-Tales, which W. H. Barker and Cecilia Sinclair collected from student teachers in Accra and published in 1917.",
+      "holder": "LibriVox (Internet Archive)",
+      "pageUrl": "https://archive.org/details/west_african_folk_tales_librivox",
+      "mediaUrl": "https://archive.org/download/west_african_folk_tales_librivox/westafricanfolktales_11_barker_64kb.mp3",
+      "canEmbed": false,
+      "license": "Public domain (LibriVox recording)",
+      "relatedIds": [
+        "sto-akan-anansi-the-blind-fisherman",
+        "cus-akan-anansesem"
+      ],
+      "sources": [
+        {
+          "title": "West African Folk Tales (LibriVox audiobook)",
+          "institution": "Internet Archive",
+          "url": "https://archive.org/details/west_african_folk_tales_librivox",
+          "license": "Public domain"
+        },
+        {
+          "title": "West African Folk Tales by William H. Barker",
+          "institution": "LibriVox",
+          "url": "https://librivox.org/west-african-folk-tales-by-william-h-barker/",
+          "license": "Public domain"
+        }
+      ]
+    },
+    {
+      "id": "rec-librivox-barker-17-honourable-minu",
+      "title": "Honourable Minu, read for LibriVox",
+      "kind": "story",
+      "medium": "audio",
+      "date": "2007",
+      "regionIds": [],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Esther",
+          "role": "reader"
+        }
+      ],
+      "duration": "2:44",
+      "summary": "Esther reads the tale of the poor man from Akim who comes to Accra and keeps hearing the name Minu, from West African Folk-Tales, which W. H. Barker and Cecilia Sinclair collected from student teachers in Accra and published in 1917.",
+      "holder": "LibriVox (Internet Archive)",
+      "pageUrl": "https://archive.org/details/west_african_folk_tales_librivox",
+      "mediaUrl": "https://archive.org/download/west_african_folk_tales_librivox/westafricanfolktales_17_barker_64kb.mp3",
+      "canEmbed": false,
+      "license": "Public domain (LibriVox recording)",
+      "relatedIds": [
+        "sto-akyem-honourable-minu",
+        "cus-akan-anansesem"
+      ],
+      "sources": [
+        {
+          "title": "West African Folk Tales (LibriVox audiobook)",
+          "institution": "Internet Archive",
+          "url": "https://archive.org/details/west_african_folk_tales_librivox",
+          "license": "Public domain"
+        },
+        {
+          "title": "West African Folk Tales by William H. Barker",
+          "institution": "LibriVox",
+          "url": "https://librivox.org/west-african-folk-tales-by-william-h-barker/",
+          "license": "Public domain"
+        }
+      ]
+    },
+    {
+      "id": "rec-librivox-barker-20-how-the-tortoise-got-its-shell",
+      "title": "How the tortoise got its shell, read for LibriVox",
+      "kind": "story",
+      "medium": "audio",
+      "date": "2007",
+      "regionIds": [],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Esther",
+          "role": "reader"
+        }
+      ],
+      "duration": "3:45",
+      "summary": "Esther reads the Ewe tale of Klo the tortoise and the palm wine he was sent to buy, from West African Folk-Tales, which W. H. Barker and Cecilia Sinclair collected from student teachers in Accra and published in 1917.",
+      "holder": "LibriVox (Internet Archive)",
+      "pageUrl": "https://archive.org/details/west_african_folk_tales_librivox",
+      "mediaUrl": "https://archive.org/download/west_african_folk_tales_librivox/westafricanfolktales_20_barker_64kb.mp3",
+      "canEmbed": false,
+      "license": "Public domain (LibriVox recording)",
+      "relatedIds": [
+        "sto-ewe-how-the-tortoise-got-its-shell"
+      ],
+      "sources": [
+        {
+          "title": "West African Folk Tales (LibriVox audiobook)",
+          "institution": "Internet Archive",
+          "url": "https://archive.org/details/west_african_folk_tales_librivox",
+          "license": "Public domain"
+        },
+        {
+          "title": "West African Folk Tales by William H. Barker",
+          "institution": "LibriVox",
+          "url": "https://librivox.org/west-african-folk-tales-by-william-h-barker/",
+          "license": "Public domain"
+        }
+      ]
+    },
+    {
+      "id": "rec-librivox-barker-24-maku-mawu-and-maku-fia",
+      "title": "Maku Mawu and Maku Fia, read for LibriVox",
+      "kind": "story",
+      "medium": "audio",
+      "date": "2007",
+      "regionIds": [],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "hefyd",
+          "role": "reader"
+        }
+      ],
+      "duration": "8:08",
+      "summary": "hefyd reads the Ewe tale of two friends who swear to die God's death and the king's death, from West African Folk-Tales, which W. H. Barker and Cecilia Sinclair collected from student teachers in Accra and published in 1917.",
+      "holder": "LibriVox (Internet Archive)",
+      "pageUrl": "https://archive.org/details/west_african_folk_tales_librivox",
+      "mediaUrl": "https://archive.org/download/west_african_folk_tales_librivox/westafricanfolktales_24_barker_64kb.mp3",
+      "canEmbed": false,
+      "license": "Public domain (LibriVox recording)",
+      "relatedIds": [
+        "sto-ewe-maku-mawu-and-maku-fia"
+      ],
+      "sources": [
+        {
+          "title": "West African Folk Tales (LibriVox audiobook)",
+          "institution": "Internet Archive",
+          "url": "https://archive.org/details/west_african_folk_tales_librivox",
+          "license": "Public domain"
+        },
+        {
+          "title": "West African Folk Tales by William H. Barker",
+          "institution": "LibriVox",
+          "url": "https://librivox.org/west-african-folk-tales-by-william-h-barker/",
+          "license": "Public domain"
+        }
+      ]
+    },
+    {
+      "id": "rec-2005-verba-africana-headless-crabs",
+      "title": "Headless crabs, told at Seva",
+      "kind": "story",
+      "medium": "video",
+      "date": "2005-06",
+      "place": "Seva, Keta Lagoon, Volta Region",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-anlo",
+        "ppl-ewe"
+      ],
+      "people": [
+        {
+          "name": "Kofi Dorvlo",
+          "role": "researcher"
+        },
+        {
+          "name": "Daniela Merolla",
+          "role": "researcher"
+        }
+      ],
+      "duration": "8:36",
+      "summary": "A storyteller on Seva, an island in the Keta Lagoon, tells the Ewe tale of the crab who sold his own head to a friend, filmed in June 2005 for the Verba Africana series.",
+      "holder": "World Oral Literature Project",
+      "pageUrl": "https://www.youtube.com/watch?v=NHtqXBGELZY",
+      "embedUrl": "https://www.youtube.com/embed/NHtqXBGELZY",
+      "canEmbed": true,
+      "license": "© Daniela Merolla; published by the World Oral Literature Project, University of Cambridge, on its YouTube channel.",
+      "relatedIds": [
+        "sto-anlo-why-the-crab-has-no-head",
+        "cus-ewedome-glitoto"
+      ],
+      "sources": [
+        {
+          "title": "Verba Africana Series: Headless Crabs",
+          "institution": "World Oral Literature Project (YouTube)",
+          "url": "https://www.youtube.com/watch?v=NHtqXBGELZY",
+          "license": "© Daniela Merolla; published by the World Oral Literature Project, University of Cambridge, on its YouTube channel."
+        },
+        {
+          "title": "Ewe Stories and Storytellers from Ghana (Verba Africana 1)",
+          "institution": "Verba Africana, Leiden University",
+          "url": "https://verbafricana.org/ewe/"
+        }
+      ]
+    },
+    {
+      "id": "rec-2005-verba-africana-jealous-twins",
+      "title": "Jealous twins, told at Seva",
+      "kind": "story",
+      "medium": "video",
+      "date": "2005-06",
+      "place": "Seva, Keta Lagoon, Volta Region",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-anlo",
+        "ppl-ewe"
+      ],
+      "people": [
+        {
+          "name": "Kofi Dorvlo",
+          "role": "researcher"
+        },
+        {
+          "name": "Daniela Merolla",
+          "role": "researcher"
+        }
+      ],
+      "duration": "6:12",
+      "summary": "The Ewe tale of the twins Atsu and Etse, in which a bone sings out the truth of a murder, told on Seva in the Keta Lagoon and filmed in June 2005 for the Verba Africana series.",
+      "holder": "World Oral Literature Project",
+      "pageUrl": "https://www.youtube.com/watch?v=WXT9HSY8wAA",
+      "embedUrl": "https://www.youtube.com/embed/WXT9HSY8wAA",
+      "canEmbed": true,
+      "license": "© Daniela Merolla; published by the World Oral Literature Project, University of Cambridge, on its YouTube channel.",
+      "relatedIds": [
+        "sto-anlo-the-jealous-twins",
+        "cus-ewedome-glitoto"
+      ],
+      "sources": [
+        {
+          "title": "Verba Africana Series: Jealous Twins",
+          "institution": "World Oral Literature Project (YouTube)",
+          "url": "https://www.youtube.com/watch?v=WXT9HSY8wAA",
+          "license": "© Daniela Merolla; published by the World Oral Literature Project, University of Cambridge, on its YouTube channel."
+        },
+        {
+          "title": "Ewe Stories and Storytellers from Ghana (Verba Africana 1)",
+          "institution": "Verba Africana, Leiden University",
+          "url": "https://verbafricana.org/ewe/"
+        }
+      ]
+    },
+    {
+      "id": "rec-verba-africana-hogbetsotso-migration-stories",
+      "title": "Hogbetsotso and the Ewe migration stories",
+      "kind": "story",
+      "medium": "video",
+      "date": "2025-05-29",
+      "place": "Volta Region",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe",
+        "ppl-anlo"
+      ],
+      "people": [
+        {
+          "name": "Dr. Datey-Kumodzie",
+          "role": "speaker"
+        }
+      ],
+      "duration": "20:10",
+      "summary": "Dr. Datey-Kumodzie recalls the migration of the Ewe and sings songs of the Hogbetsotso festival, explaining how the festival, its dance and its songs act out the journey.",
+      "holder": "World Oral Literature Project",
+      "pageUrl": "https://www.youtube.com/watch?v=joozb_J_A4I",
+      "embedUrl": "https://www.youtube.com/embed/joozb_J_A4I",
+      "canEmbed": true,
+      "license": "© Daniela Merolla; published by the World Oral Literature Project, University of Cambridge, on its YouTube channel.",
+      "relatedIds": [
+        "sto-ewe-the-escape-from-notsie",
+        "fest-hogbetsotso"
+      ],
+      "sources": [
+        {
+          "title": "Verba Africana Series: Hogbetsotso festival and migration stories",
+          "institution": "World Oral Literature Project (YouTube)",
+          "url": "https://www.youtube.com/watch?v=joozb_J_A4I",
+          "license": "© Daniela Merolla; published by the World Oral Literature Project, University of Cambridge, on its YouTube channel."
+        },
+        {
+          "title": "Ewe Stories and Storytellers from Ghana (Verba Africana 1)",
+          "institution": "Verba Africana, Leiden University",
+          "url": "https://verbafricana.org/ewe/"
+        }
+      ]
+    },
+    {
+      "id": "rec-2021-ananse-why-the-vulture-is-on-the-middens",
+      "title": "Why the vulture is always on the rubbish heaps",
+      "kind": "story",
+      "medium": "video",
+      "date": "2021-03-14",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-akan",
+        "ppl-asante"
+      ],
+      "people": [
+        {
+          "name": "Kwabena Antwi-Boasiako",
+          "role": "creator"
+        }
+      ],
+      "duration": "4:05",
+      "summary": "An Ananse story told in Twi with English subtitles, about the vulture who chose the beautiful box and found it full of filth. Rattray recorded the same tale in Ashanti in the 1920s.",
+      "holder": "Kwabena Antwi-Boasiako",
+      "pageUrl": "https://www.youtube.com/watch?v=EPd6NQqjd-g",
+      "embedUrl": "https://www.youtube.com/embed/EPd6NQqjd-g",
+      "canEmbed": true,
+      "license": "No licence stated; credited to Kwabena Antwi-Boasiako",
+      "relatedIds": [
+        "sto-asante-why-the-vulture-sits-among-filth",
+        "cus-akan-anansesem"
+      ],
+      "sources": [
+        {
+          "title": "Ananse Story, Why the Vulture is Always on the Middens (Twi with English subtitles)",
+          "institution": "Kwabena Antwi-Boasiako (YouTube)",
+          "url": "https://www.youtube.com/watch?v=EPd6NQqjd-g",
+          "license": "No licence stated; credited to Kwabena Antwi-Boasiako"
+        }
+      ]
+    },
+    {
+      "id": "rec-2021-ananse-when-the-vulture-speaks-with-the-hyena",
+      "title": "When the vulture speaks with the hyena",
+      "kind": "story",
+      "medium": "video",
+      "date": "2021-03-14",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-akan",
+        "ppl-asante"
+      ],
+      "people": [
+        {
+          "name": "Kwabena Antwi-Boasiako",
+          "role": "creator"
+        }
+      ],
+      "duration": "4:00",
+      "summary": "An Ananse story told in Twi with English subtitles, about the hyena's mourning fast and the vulture who speaks to him in riddles. Rattray recorded the same tale in Ashanti in the 1920s.",
+      "holder": "Kwabena Antwi-Boasiako",
+      "pageUrl": "https://www.youtube.com/watch?v=7w1oDJf9uRs",
+      "embedUrl": "https://www.youtube.com/embed/7w1oDJf9uRs",
+      "canEmbed": true,
+      "license": "No licence stated; credited to Kwabena Antwi-Boasiako",
+      "relatedIds": [
+        "sto-asante-when-the-vulture-speaks-in-allegories-to-the-hyena",
+        "cus-akan-anansesem"
+      ],
+      "sources": [
+        {
+          "title": "Ananse Story, When the Vulture Speaks with the Hyena, it Listens (Twi with English Sub titles)",
+          "institution": "Kwabena Antwi-Boasiako (YouTube)",
+          "url": "https://www.youtube.com/watch?v=7w1oDJf9uRs",
+          "license": "No licence stated; credited to Kwabena Antwi-Boasiako"
+        }
+      ]
+    },
+    {
+      "id": "rec-2014-all-stories-belong-to-ananse",
+      "title": "All stories belong to Ananse",
+      "kind": "story",
+      "medium": "video",
+      "date": "2014-09-21",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "people": [
+        {
+          "name": "Paul Ankomah",
+          "role": "creator"
+        }
+      ],
+      "duration": "9:31",
+      "summary": "The first of the Ananse stories, in which Kwaku Ananse tricks and catches animals to pay Nyame, the sky god, for all the stories in the world.",
+      "holder": "Paul Ankomah",
+      "pageUrl": "https://www.youtube.com/watch?v=H3nlBytZy00",
+      "embedUrl": "https://www.youtube.com/embed/H3nlBytZy00",
+      "canEmbed": true,
+      "license": "No licence stated; credited to Paul Ankomah",
+      "relatedIds": [
+        "sto-asante-how-the-sky-gods-stories-became-spider-stories",
+        "sto-akan-how-we-got-the-name-spider-tales",
+        "cus-akan-anansesem"
+      ],
+      "sources": [
+        {
+          "title": "All Stories Belong To Ananse",
+          "institution": "Paul Ankomah (YouTube)",
+          "url": "https://www.youtube.com/watch?v=H3nlBytZy00",
+          "license": "No licence stated; credited to Paul Ankomah"
+        }
+      ]
+    },
+    {
+      "id": "rec-2012-nana-ampadu-hunter-with-two-wives",
+      "title": "The hunter with two wives, told by Nana Ampadu",
+      "kind": "story",
+      "medium": "video",
+      "date": "2012-07-31",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "people": [
+        {
+          "name": "Nana Kwame Ampadu",
+          "role": "storyteller"
+        }
+      ],
+      "duration": "3:54",
+      "summary": "Nana Ampadu, the musician who also judged Ghanaian storytelling competitions, tells the tale of the hunter with two wives for the Anansi Masters project.",
+      "holder": "Anansi Masters",
+      "pageUrl": "https://www.youtube.com/watch?v=QPXuNp-DdbI",
+      "embedUrl": "https://www.youtube.com/embed/QPXuNp-DdbI",
+      "canEmbed": true,
+      "license": "© Stichting Vista Far Reaching Visuals; free to watch on the Anansi Masters YouTube channel.",
+      "relatedIds": [
+        "mus-nana-ampadu",
+        "lif-nana-ampadu",
+        "cus-akan-anansesem"
+      ],
+      "sources": [
+        {
+          "title": "The hunter with two wives (Anansi Masters)",
+          "institution": "Anansi Masters (YouTube)",
+          "url": "https://www.youtube.com/watch?v=QPXuNp-DdbI",
+          "license": "© Stichting Vista Far Reaching Visuals; free to watch on the Anansi Masters YouTube channel."
+        },
+        {
+          "title": "Anansi Masters",
+          "institution": "Vista Far Reaching Visuals",
+          "url": "http://www.anansimasters.net"
+        }
+      ]
+    },
+    {
+      "id": "rec-2015-loc-ewe-storytellers",
+      "title": "Ewe storytellers from Ghana, at the Library of Congress",
+      "kind": "story",
+      "medium": "video",
+      "date": "2015-01-20",
+      "place": "Library of Congress, Washington",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "people": [
+        {
+          "name": "Agbotadua Togbi Kumassah",
+          "role": "storyteller"
+        },
+        {
+          "name": "Anna Cottrell",
+          "role": "speaker"
+        },
+        {
+          "name": "Harriet McGuire",
+          "role": "host"
+        }
+      ],
+      "duration": "1:14:36",
+      "summary": "Agbotadua Togbi Kumassah and Anna Cottrell, winners of the Children's Africana Book Awards, talk about their work with Ewe stories with Harriet McGuire of Africa Access.",
+      "holder": "Library of Congress",
+      "pageUrl": "https://www.youtube.com/watch?v=HuXht4_MWaM",
+      "embedUrl": "https://www.youtube.com/embed/HuXht4_MWaM",
+      "canEmbed": true,
+      "license": "Library of Congress. All rights reserved; free to watch on its official YouTube channel.",
+      "relatedIds": [
+        "cus-ewedome-glitoto"
+      ],
+      "sources": [
+        {
+          "title": "Éwé Storytellers from Ghana",
+          "institution": "Library of Congress (YouTube)",
+          "url": "https://www.youtube.com/watch?v=HuXht4_MWaM",
+          "license": "Library of Congress. All rights reserved; free to watch on its official YouTube channel."
+        },
+        {
+          "title": "Éwé Storytellers from Ghana (webcast)",
+          "institution": "Library of Congress",
+          "url": "http://www.loc.gov/today/cyberlc/feature_wdesc.php?rec=6597"
+        }
+      ]
+    },
+    {
+      "id": "rec-2023-ewe-storytelling-sessions",
+      "title": "Ewe storytelling sessions from the Volta Region",
+      "kind": "story",
+      "medium": "video",
+      "date": "2023-05-26",
+      "place": "Volta Region",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "people": [
+        {
+          "name": "Indigenous Art Forms",
+          "role": "creator"
+        }
+      ],
+      "duration": "14:41",
+      "summary": "Recordings of storytelling sessions in the Volta Region, with tales that belong to the Ewe people.",
+      "holder": "INDIGENOUS ART FORMS",
+      "pageUrl": "https://www.youtube.com/watch?v=VSwOgfMZrrc",
+      "embedUrl": "https://www.youtube.com/embed/VSwOgfMZrrc",
+      "canEmbed": true,
+      "license": "No licence stated; credited to Indigenous Art Forms",
+      "relatedIds": [
+        "cus-ewedome-glitoto"
+      ],
+      "sources": [
+        {
+          "title": "Ewe storytelling sessions from Ghana",
+          "institution": "INDIGENOUS ART FORMS (YouTube)",
+          "url": "https://www.youtube.com/watch?v=VSwOgfMZrrc",
+          "license": "No licence stated; credited to Indigenous Art Forms"
+        }
+      ]
+    },
+    {
+      "id": "rec-2023-mta-tete-adankomasem",
+      "title": "Tete Adankomasem: how Anansesem began",
+      "kind": "story",
+      "medium": "video",
+      "date": "2023-09-09",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "people": [
+        {
+          "name": "MTA Ghana Studios",
+          "role": "producer"
+        }
+      ],
+      "duration": "26:08",
+      "summary": "An episode of Tete Adankomasem, MTA Ghana's Akan programme of folktales, riddles and Ananse stories for young people, on how Anansesem began.",
+      "holder": "MTA Ghana Studios",
+      "pageUrl": "https://www.youtube.com/watch?v=zBkHGqDhBdA",
+      "embedUrl": "https://www.youtube.com/embed/zBkHGqDhBdA",
+      "canEmbed": true,
+      "license": "MTA Ghana Studios. All rights reserved; free to watch on its official YouTube channel.",
+      "relatedIds": [
+        "cus-akan-anansesem",
+        "sto-akan-how-we-got-the-name-spider-tales"
+      ],
+      "sources": [
+        {
+          "title": "Tete Adankomasem | Anansesem Mfitiase",
+          "institution": "MTA Ghana Studios (YouTube)",
+          "url": "https://www.youtube.com/watch?v=zBkHGqDhBdA",
+          "license": "MTA Ghana Studios. All rights reserved; free to watch on its official YouTube channel."
+        }
+      ]
+    },
+    {
+      "id": "rec-2011-ambolley-kwaku-ananse",
+      "title": "Gyedu-Blay Ambolley tells the tale of Kwaku Ananse",
+      "kind": "story",
+      "medium": "video",
+      "date": "2011-11-15",
+      "place": "Madrid",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-fante"
+      ],
+      "people": [
+        {
+          "name": "Gyedu-Blay Ambolley",
+          "role": "storyteller"
+        }
+      ],
+      "duration": "3:06",
+      "summary": "Gyedu-Blay Ambolley tells the folk tale behind Kwaku Ananse, a song by the Apagya Show Band, at the Red Bull Music Academy in Madrid in 2011.",
+      "holder": "Red Bull Music Academy",
+      "pageUrl": "https://www.youtube.com/watch?v=8HEpweLsIVg",
+      "embedUrl": "https://www.youtube.com/embed/8HEpweLsIVg",
+      "canEmbed": true,
+      "license": "Red Bull Music Academy. All rights reserved; free to watch on its official YouTube channel.",
+      "relatedIds": [
+        "mus-gyedu-blay-ambolley",
+        "cus-akan-anansesem"
+      ],
+      "sources": [
+        {
+          "title": "Gyedu-Blay Ambolley tells the folk tale of Kwaku Ananse",
+          "institution": "Red Bull Music Academy (YouTube)",
+          "url": "https://www.youtube.com/watch?v=8HEpweLsIVg",
+          "license": "Red Bull Music Academy. All rights reserved; free to watch on its official YouTube channel."
+        }
+      ]
+    },
+    {
+      "id": "rec-2024-adom-proverb-woforo-dua-pa",
+      "title": "Proverb of the day: Woforo dua pa a, na yepia wo",
+      "kind": "proverb",
+      "medium": "video",
+      "date": "2024-03-07",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "people": [
+        {
+          "name": "Adom 106.3 FM",
+          "role": "broadcaster"
+        }
+      ],
+      "duration": "2:08",
+      "summary": "Adom FM's proverb of the day for Ghana Month 2024, spoken and explained on air, is the Twi saying \"Woforo dua pa a, na yepia wo\", when you climb a good tree you get a push.",
+      "holder": "Adom 106.3 FM",
+      "pageUrl": "https://www.youtube.com/watch?v=Fp_9V0oqjo0",
+      "embedUrl": "https://www.youtube.com/embed/Fp_9V0oqjo0",
+      "canEmbed": true,
+      "license": "Adom 106.3 FM. All rights reserved; free to watch on its official YouTube channel.",
+      "relatedIds": [
+        "prv-twi-woforo-dua",
+        "art-adinkra-woforo-dua-pa-a"
+      ],
+      "sources": [
+        {
+          "title": "Ghana Month- Proverb Of The Day:  WOFORO DUA PA NA YEPIAWO",
+          "institution": "Adom 106.3 FM (YouTube)",
+          "url": "https://www.youtube.com/watch?v=Fp_9V0oqjo0",
+          "license": "Adom 106.3 FM. All rights reserved; free to watch on its official YouTube channel."
+        }
+      ]
+    },
+    {
+      "id": "rec-2024-adom-proverb-obi-nnim-obi-kyere",
+      "title": "Proverb of the day: Obi nnim a, obi kyere",
+      "kind": "proverb",
+      "medium": "video",
+      "date": "2024-03-17",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "people": [
+        {
+          "name": "Adom TV",
+          "role": "broadcaster"
+        }
+      ],
+      "duration": "1:40",
+      "summary": "Adom TV's proverb of the day for Ghana Month 2024, spoken and explained on air, is the Twi saying \"Obi nnim a, obi kyerɛ\", when one person does not know, another teaches.",
+      "holder": "Adom TV",
+      "pageUrl": "https://www.youtube.com/watch?v=mJTwEerQYr8",
+      "embedUrl": "https://www.youtube.com/embed/mJTwEerQYr8",
+      "canEmbed": true,
+      "license": "Adom TV. All rights reserved; free to watch on its official YouTube channel.",
+      "relatedIds": [
+        "prv-twi-obi-nnim-obi-kyere"
+      ],
+      "sources": [
+        {
+          "title": "GHANA MONTH: Proverb of the day Obi Nnim Obi Kyere, Adom TV News (17-3-24)",
+          "institution": "Adom TV (YouTube)",
+          "url": "https://www.youtube.com/watch?v=mJTwEerQYr8",
+          "license": "Adom TV. All rights reserved; free to watch on its official YouTube channel."
+        }
+      ]
+    },
+    {
+      "id": "rec-2024-adom-proverb-atwe-mmienu-nam",
+      "title": "Proverb of the day: Hu m'aniso ma me nti na atwe mmienu nam",
+      "kind": "proverb",
+      "medium": "video",
+      "date": "2024-03-13",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "people": [
+        {
+          "name": "Adom TV",
+          "role": "broadcaster"
+        }
+      ],
+      "duration": "2:01",
+      "summary": "Adom TV's proverb of the day for Ghana Month 2024, spoken and explained on air, is the Twi saying \"Hu m'aniso ma me nti na atwe mmienu nam\", it is because one blows the dust from the other's eye that two antelopes walk together. The Fante form is \"Huw m'enyi do ma me ntsi na atwe nam beenu beenu\".",
+      "holder": "Adom TV",
+      "pageUrl": "https://www.youtube.com/watch?v=mvEHjdhtV88",
+      "embedUrl": "https://www.youtube.com/embed/mvEHjdhtV88",
+      "canEmbed": true,
+      "license": "Adom TV. All rights reserved; free to watch on its official YouTube channel.",
+      "relatedIds": [
+        "prv-fan-atwe"
+      ],
+      "sources": [
+        {
+          "title": "GHANA MONTH CELEBRATION: Proverb of the day Hu m'aniso mame nti na atwee mmienu nam",
+          "institution": "Adom TV (YouTube)",
+          "url": "https://www.youtube.com/watch?v=mvEHjdhtV88",
+          "license": "Adom TV. All rights reserved; free to watch on its official YouTube channel."
+        }
+      ]
+    },
+    {
+      "id": "rec-ep-church-nunya-adidoe",
+      "title": "Nunya adidoe asi metunɛ o, sung by the EP Church Ambassador Choir",
+      "kind": "proverb",
+      "medium": "video",
+      "date": "2023-05-22",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "people": [
+        {
+          "name": "Ambassador Choir of the EP Church, Ghana",
+          "role": "choir"
+        },
+        {
+          "name": "Walter Blege",
+          "role": "director"
+        },
+        {
+          "name": "Robert Ndɔ",
+          "role": "director"
+        }
+      ],
+      "duration": "3:48",
+      "summary": "The Ambassador Choir of the Evangelical Presbyterian Church sings a song on the Ewe proverb \"Nunya adidoe, asi metunɛ o\", knowledge is a baobab tree that no one pair of arms can embrace.",
+      "holder": "Evangelical Presbyterian Church, Ghana - HQ",
+      "pageUrl": "https://www.youtube.com/watch?v=aW2zJpo9h1Y",
+      "embedUrl": "https://www.youtube.com/embed/aW2zJpo9h1Y",
+      "canEmbed": true,
+      "license": "Evangelical Presbyterian Church, Ghana. All rights reserved; free to watch on its official YouTube channel.",
+      "relatedIds": [
+        "prv-ewe-nunyala"
+      ],
+      "sources": [
+        {
+          "title": "Nunya Adidoe Asi Metune O",
+          "institution": "Evangelical Presbyterian Church, Ghana - HQ (YouTube)",
+          "url": "https://www.youtube.com/watch?v=aW2zJpo9h1Y",
+          "license": "Evangelical Presbyterian Church, Ghana. All rights reserved; free to watch on its official YouTube channel."
+        }
+      ]
+    },
+    {
+      "id": "rec-kakaiku-ohia-ma-adwendwen",
+      "title": "Ohia ma adwendwen, by Kakaiku",
+      "kind": "proverb",
+      "medium": "video",
+      "date": "2022-12-18",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "people": [
+        {
+          "name": "Kakaiku",
+          "role": "singer"
+        }
+      ],
+      "duration": "3:24",
+      "summary": "A song by Kakaiku named after the Twi proverb \"Ohia ma adwenedwene\", poverty sets the mind working.",
+      "holder": "Kakaiku - Topic",
+      "pageUrl": "https://www.youtube.com/watch?v=cFSTH0mQWUU",
+      "embedUrl": "https://www.youtube.com/embed/cFSTH0mQWUU",
+      "canEmbed": true,
+      "license": "Kakaiku. All rights reserved; free to play on the artist's YouTube topic channel.",
+      "relatedIds": [
+        "prv-twi-ohia-adwenedwene",
+        "mus-guitar-band-highlife"
+      ],
+      "sources": [
+        {
+          "title": "Ohia Ma Adwen Dwen",
+          "institution": "Kakaiku - Topic (YouTube)",
+          "url": "https://www.youtube.com/watch?v=cFSTH0mQWUU",
+          "license": "Kakaiku. All rights reserved; free to play on the artist's YouTube topic channel."
+        }
+      ]
+    },
+    {
+      "id": "rec-nana-ampadu-abusua-nnye-asafo",
+      "title": "Abusua nnye asafo, by Nana Kwame Ampadu",
+      "kind": "proverb",
+      "medium": "video",
+      "date": "2014-12-13",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "people": [
+        {
+          "name": "Nana Kwame Ampadu",
+          "role": "singer and songwriter"
+        }
+      ],
+      "duration": "3:12",
+      "summary": "A song by Nana Kwame Ampadu named after the Twi proverb \"Abusua nyɛ asafo\", the family is not a company you can leave, from the compilation Legend's Legacy Vol. 3.",
+      "holder": "NANA KWAME AMPADU",
+      "pageUrl": "https://www.youtube.com/watch?v=sAy9-JP9LBo",
+      "embedUrl": "https://www.youtube.com/embed/sAy9-JP9LBo",
+      "canEmbed": true,
+      "license": "Nana Kwame Ampadu. All rights reserved; free to play on the artist's official YouTube channel.",
+      "relatedIds": [
+        "prv-twi-abusua-asafo",
+        "mus-nana-ampadu",
+        "mus-african-brothers"
+      ],
+      "sources": [
+        {
+          "title": "Abusua Nnye Asafo",
+          "institution": "NANA KWAME AMPADU (YouTube)",
+          "url": "https://www.youtube.com/watch?v=sAy9-JP9LBo",
+          "license": "Nana Kwame Ampadu. All rights reserved; free to play on the artist's official YouTube channel."
+        }
+      ]
+    },
+    {
+      "id": "rec-2025-kwabo-tikoro-nko-agyina",
+      "title": "Tikoro nko agyina, by Kwabo",
+      "kind": "proverb",
+      "medium": "video",
+      "date": "2025-09-26",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "people": [
+        {
+          "name": "Albert Ebo Essuman (Kwabo)",
+          "role": "singer and composer"
+        }
+      ],
+      "duration": "2:50",
+      "summary": "A song by Kwabo, Albert Ebo Essuman, named after the Akan proverb \"Ti koro nkɔ agyina\", one head does not hold council.",
+      "holder": "Kwabo - Topic",
+      "pageUrl": "https://www.youtube.com/watch?v=Y-01wyKiYaY",
+      "embedUrl": "https://www.youtube.com/embed/Y-01wyKiYaY",
+      "canEmbed": true,
+      "license": "Albert Ebo Essuman (Kwabo). All rights reserved; free to play on the artist's YouTube topic channel.",
+      "relatedIds": [
+        "prv-twi-ti-koro"
+      ],
+      "sources": [
+        {
+          "title": "Tikoro Nko Agyina",
+          "institution": "Kwabo - Topic (YouTube)",
+          "url": "https://www.youtube.com/watch?v=Y-01wyKiYaY",
+          "license": "Albert Ebo Essuman (Kwabo). All rights reserved; free to play on the artist's YouTube topic channel."
         }
       ]
     }

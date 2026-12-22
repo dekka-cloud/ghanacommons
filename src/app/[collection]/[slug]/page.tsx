@@ -632,6 +632,8 @@ export default async function RecordPage({ params }: { params: Params }) {
           .filter((r) => r.mediaUrl || (r.canEmbed && r.embedUrl))
           .sort((a, b) => Number(b.medium === "video") - Number(a.medium === "video") || (a.date ?? "9999").localeCompare(b.date ?? "9999"))
           .filter((r, i, all) => all.findIndex((o) => o.title === r.title) === i)
+          // Three at most, and when the record has a sound recording, the first of them keeps the last place.
+          .filter((r, i, all) => i < 2 || (i === 2 && (r.medium === "audio" || !all.some((o) => o.medium === "audio"))) || r === all.find((o, j) => j >= 2 && o.medium === "audio"))
           .slice(0, 3);
 
   return (

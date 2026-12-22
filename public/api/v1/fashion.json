@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "fashion",
   "count": 84,
-  "generatedAt": "2026-12-22T13:39:09.820Z",
+  "generatedAt": "2026-12-22T13:55:49.043Z",
   "data": [
     {
       "id": "plc-bonwire",
@@ -2333,7 +2333,9 @@
       "canEmbed": true,
       "license": "CC BY-NC-SA 3.0 US",
       "relatedIds": [
-        "plc-bonwire"
+        "plc-bonwire",
+        "crf-asante-kente-weaving",
+        "crf-bonwire"
       ],
       "sources": [
         {
@@ -2374,7 +2376,9 @@
       "canEmbed": false,
       "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
       "relatedIds": [
-        "plc-bonwire"
+        "plc-bonwire",
+        "crf-asante-kente-weaving",
+        "crf-bonwire"
       ],
       "sources": [
         {
@@ -2415,7 +2419,9 @@
       "relatedIds": [
         "dir-unesco-ich-ghana",
         "plc-bonwire",
-        "plc-agbozume"
+        "plc-agbozume",
+        "crf-asante-kente-weaving",
+        "crf-ewe-kente-weaving"
       ],
       "sources": [
         {
@@ -2466,7 +2472,9 @@
       "license": "CC BY 4.0",
       "relatedIds": [
         "plc-bonwire",
-        "plc-ntonso"
+        "plc-ntonso",
+        "crf-adinkra-printing",
+        "crf-asante-kente-weaving"
       ],
       "sources": [
         {
@@ -2510,7 +2518,8 @@
       "license": "CC BY 2.0",
       "relatedIds": [
         "plc-adanwomase",
-        "plc-bonwire"
+        "plc-bonwire",
+        "crf-adanwomase"
       ],
       "sources": [
         {
@@ -2561,6 +2570,10 @@
           "year": "2024",
           "license": "CC BY 4.0"
         }
+      ],
+      "relatedIds": [
+        "crf-ewe-kente-weaving",
+        "crf-kente-loom-and-heddles"
       ]
     },
     {
@@ -2800,7 +2813,8 @@
       "relatedIds": [
         "art-krobo-beads",
         "plc-odumase-krobo-beads",
-        "plc-agomanya-market"
+        "plc-agomanya-market",
+        "crf-krobo-powder-glass-beads"
       ],
       "sources": [
         {
@@ -2844,7 +2858,8 @@
       "license": "CC BY-SA 4.0",
       "relatedIds": [
         "art-krobo-beads",
-        "plc-odumase-krobo-beads"
+        "plc-odumase-krobo-beads",
+        "crf-krobo-powder-glass-beads"
       ],
       "sources": [
         {
@@ -2887,7 +2902,8 @@
       "canEmbed": false,
       "license": "CC BY-SA 4.0",
       "relatedIds": [
-        "art-krobo-beads"
+        "art-krobo-beads",
+        "crf-krobo-powder-glass-beads"
       ],
       "sources": [
         {
@@ -2928,7 +2944,8 @@
       "canEmbed": false,
       "license": "CC BY-SA 4.0",
       "relatedIds": [
-        "art-krobo-beads"
+        "art-krobo-beads",
+        "crf-krobo-powder-glass-beads"
       ],
       "sources": [
         {
