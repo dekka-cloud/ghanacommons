@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "data",
   "count": 107,
-  "generatedAt": "2026-12-22T16:14:29.007Z",
+  "generatedAt": "2026-12-22T16:23:07.664Z",
   "data": [
     {
       "id": "dat-census-gold-coast-1891-1931",
@@ -55,7 +55,9 @@
         "dat-census-1960",
         "wri-gold-coast-blue-book-1922",
         "wri-bourret-gold-coast",
-        "wri-gss-2021-census-vol-3c"
+        "wri-gss-2021-census-vol-3c",
+        "dir-ghana-statistical-service",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -68,7 +70,8 @@
           "institution": "Ghana Statistical Service",
           "url": "https://census2021.statsghana.gov.gh/gssmain/fileUpload/reportthemelist/2021%20PHC%20General%20Report%20Vol%203C_Background%20Characteristics_181121.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/census-gold-coast-1891-1931/"
     },
     {
       "id": "dat-census-1960",
@@ -114,7 +117,9 @@
         "wri-census-office-1960-census-volume-3",
         "dat-census-gold-coast-1891-1931",
         "dat-census-1970",
-        "dat-gss-nada"
+        "dat-gss-nada",
+        "dir-gss-microdata-catalogue",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -142,7 +147,8 @@
           "institution": "Ghana Statistical Service",
           "url": "https://census2021.statsghana.gov.gh/gssmain/fileUpload/reportthemelist/Volume%203%20Highlights.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/census-1960/"
     },
     {
       "id": "dat-census-1970",
@@ -178,7 +184,9 @@
         "dat-census-1960",
         "dat-census-1984",
         "dat-gss-nada",
-        "wri-us-census-bureau-ghana-demographic-profile"
+        "wri-us-census-bureau-ghana-demographic-profile",
+        "dir-ghana-statistical-service",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -196,7 +204,8 @@
           "institution": "Ghana Statistical Service microdata catalogue",
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/35"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/census-1970/"
     },
     {
       "id": "dat-census-1984",
@@ -235,7 +244,10 @@
         "dat-census-2000",
         "dat-ipums-ghana",
         "dir-ipums-ghana",
-        "dat-world-bank-microdata"
+        "dat-world-bank-microdata",
+        "dir-ghana-statistical-service",
+        "pln-accra",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -258,7 +270,8 @@
           "institution": "Ghana Statistical Service",
           "url": "https://census2021.statsghana.gov.gh/gssmain/fileUpload/reportthemelist/2021%20PHC%20General%20Report%20Vol%203C_Background%20Characteristics_181121.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/census-1984/"
     },
     {
       "id": "dat-census-2000",
@@ -313,7 +326,8 @@
         "dat-ipums-ghana",
         "dir-gss-microdata-catalogue",
         "wri-gss-2000-census-analysis-vol-1",
-        "wri-gss-2000-census-analysis-vol-2"
+        "wri-gss-2000-census-analysis-vol-2",
+        "dir-ghana-statistical-service"
       ],
       "sources": [
         {
@@ -336,7 +350,8 @@
           "institution": "Ghana Statistical Service",
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/51/download/132"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/census-2000/"
     },
     {
       "id": "dat-census-2010",
@@ -378,7 +393,8 @@
         "dat-gss-nada",
         "dat-ipums-ghana",
         "dat-gss-district-shapefiles",
-        "wri-gss-2010-census-summary-report"
+        "wri-gss-2010-census-summary-report",
+        "dir-ghana-statistical-service"
       ],
       "sources": [
         {
@@ -401,7 +417,8 @@
           "institution": "IPUMS International",
           "url": "https://international.ipums.org/international/sample_designs/sample_designs_gh.shtml"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/census-2010/"
     },
     {
       "id": "dat-census-2021",
@@ -461,7 +478,10 @@
         "wri-gss-2021-census-vol-3b",
         "wri-gss-2021-census-vol-3d",
         "wri-gss-2021-census-vol-3k",
-        "dat-population-projections"
+        "dat-population-projections",
+        "dir-ghana-statistical-service",
+        "pln-accra",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -494,7 +514,8 @@
           "institution": "Ghana Statistical Service",
           "url": "https://census2021.statsghana.gov.gh/gssmain/fileUpload/reportthemesub/Volume%203K_Housing%20Characteristics_240222.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/census-2021/"
     },
     {
       "id": "dat-census-agriculture-2017",
@@ -550,7 +571,8 @@
         "dat-agricultural-production-survey-2013",
         "dat-faostat-ghana",
         "dir-srid-commodity-prices",
-        "wri-gss-census-of-agriculture-2017-18"
+        "wri-gss-census-of-agriculture-2017-18",
+        "dir-ghana-statistical-service"
       ],
       "sources": [
         {
@@ -568,7 +590,8 @@
           "institution": "Ghana Statistical Service",
           "url": "https://statsghana.gov.gh/census-surveys/agricultural-census"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/census-agriculture-2017/"
     },
     {
       "id": "dat-national-industrial-census-2003",
@@ -620,7 +643,8 @@
         "dat-ibes",
         "dat-ibes-2024",
         "dat-gss-nada",
-        "wri-gss-national-industrial-census-2003-report"
+        "wri-gss-national-industrial-census-2003-report",
+        "dir-ghana-statistical-service"
       ],
       "sources": [
         {
@@ -638,7 +662,8 @@
           "institution": "Ghana Statistical Service",
           "url": "https://statsghana.gov.gh/census-surveys/economic-census"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/national-industrial-census-2003/"
     },
     {
       "id": "dat-ghana-fertility-survey-1979",
@@ -690,7 +715,8 @@
       "relatedIds": [
         "dat-dhs-1988",
         "dat-dhs-program",
-        "wri-cbs-ghana-fertility-survey-1983"
+        "wri-cbs-ghana-fertility-survey-1983",
+        "dir-ghana-statistical-service"
       ],
       "sources": [
         {
@@ -703,7 +729,8 @@
           "institution": "Central Bureau of Statistics",
           "url": "https://wfs.dhsprogram.com/WFS-Reports/GHA_1979-1980_WFS_Volume-I-Background,%20Methodology%20and%20Findings.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/ghana-fertility-survey-1979/"
     },
     {
       "id": "dat-dhs-1988",
@@ -754,7 +781,8 @@
         "dat-dhs-1993",
         "wri-gss-gdhs-1988-report",
         "dat-dhs-program",
-        "dir-dhs-ghana"
+        "dir-dhs-ghana",
+        "dir-ghana-statistical-service"
       ],
       "sources": [
         {
@@ -772,7 +800,8 @@
           "institution": "Ghana Statistical Service and Macro International",
           "url": "https://dhsprogram.com/pubs/pdf/FR59/FR59.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/dhs-1988/"
     },
     {
       "id": "dat-dhs-1993",
@@ -823,7 +852,8 @@
         "dat-dhs-1988",
         "dat-dhs-1998",
         "dat-dhs-program",
-        "dir-dhs-ghana"
+        "dir-dhs-ghana",
+        "dir-ghana-statistical-service"
       ],
       "sources": [
         {
@@ -836,7 +866,8 @@
           "institution": "Ghana Statistical Service and Macro International",
           "url": "https://dhsprogram.com/pubs/pdf/FR59/FR59.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/dhs-1993/"
     },
     {
       "id": "dat-dhs-1998",
@@ -883,7 +914,8 @@
         "dat-dhs-1993",
         "dat-dhs-2003",
         "dat-dhs-program",
-        "dir-dhs-ghana"
+        "dir-dhs-ghana",
+        "dir-ghana-statistical-service"
       ],
       "sources": [
         {
@@ -896,7 +928,8 @@
           "institution": "Ghana Statistical Service and Macro International",
           "url": "https://dhsprogram.com/pubs/pdf/FR106/FR106.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/dhs-1998/"
     },
     {
       "id": "dat-dhs-2003",
@@ -951,7 +984,8 @@
         "dat-dhs-1998",
         "dat-dhs-2008",
         "dat-dhs-program",
-        "dir-dhs-ghana"
+        "dir-dhs-ghana",
+        "dir-ghana-statistical-service"
       ],
       "sources": [
         {
@@ -969,7 +1003,8 @@
           "institution": "Ghana Statistical Service, Ghana Health Service and ICF Macro",
           "url": "https://dhsprogram.com/pubs/pdf/FR221/FR221%5B13Aug2012%5D.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/dhs-2003/"
     },
     {
       "id": "dat-dhs-2008",
@@ -1021,7 +1056,9 @@
         "dat-dhs-2014",
         "wri-gss-gdhs-2008-report",
         "dat-dhs-program",
-        "dir-dhs-ghana"
+        "dir-dhs-ghana",
+        "dir-ghana-statistical-service",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1034,7 +1071,8 @@
           "institution": "Ghana Statistical Service, Ghana Health Service and ICF Macro",
           "url": "https://dhsprogram.com/pubs/pdf/FR221/FR221%5B13Aug2012%5D.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/dhs-2008/"
     },
     {
       "id": "dat-dhs-2014",
@@ -1087,7 +1125,8 @@
         "wri-gss-gdhs-2014-report",
         "dat-dhs-program",
         "dir-dhs-ghana",
-        "dat-malaria-indicator-survey"
+        "dat-malaria-indicator-survey",
+        "dir-ghana-statistical-service"
       ],
       "sources": [
         {
@@ -1100,7 +1139,8 @@
           "institution": "Ghana Statistical Service, Ghana Health Service and ICF International",
           "url": "https://dhsprogram.com/pubs/pdf/FR307/FR307.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/dhs-2014/"
     },
     {
       "id": "dat-dhs-2022",
@@ -1157,7 +1197,8 @@
         "dat-dhs-program",
         "dir-dhs-ghana",
         "dat-malaria-indicator-survey",
-        "dat-census-2021"
+        "dat-census-2021",
+        "dir-ghana-statistical-service"
       ],
       "sources": [
         {
@@ -1170,7 +1211,8 @@
           "institution": "Ghana Statistical Service and ICF",
           "url": "https://dhsprogram.com/pubs/pdf/FR387/FR387.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/dhs-2022/"
     },
     {
       "id": "dat-maternal-health-survey-2007",
@@ -1216,7 +1258,10 @@
         "dat-maternal-health-survey-2017",
         "dat-dhs-2008",
         "dat-dhs-program",
-        "wri-gss-gmhs-2007-report"
+        "wri-gss-gmhs-2007-report",
+        "dir-ghana-statistical-service",
+        "pln-accra",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -1229,7 +1274,8 @@
           "institution": "Ghana Statistical Service, Ghana Health Service and Macro International",
           "url": "https://dhsprogram.com/pubs/pdf/FR227/FR227.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/maternal-health-survey-2007/"
     },
     {
       "id": "dat-maternal-health-survey-2017",
@@ -1280,7 +1326,8 @@
         "dat-maternal-health-survey-2007",
         "dat-dhs-2014",
         "dat-dhs-program",
-        "wri-gss-gmhs-2017-report"
+        "wri-gss-gmhs-2017-report",
+        "dir-ghana-statistical-service"
       ],
       "sources": [
         {
@@ -1293,7 +1340,8 @@
           "institution": "Ghana Statistical Service, Ghana Health Service and ICF",
           "url": "https://dhsprogram.com/pubs/pdf/FR340/FR340.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/maternal-health-survey-2017/"
     },
     {
       "id": "dat-malaria-indicator-survey",
@@ -1345,7 +1393,8 @@
         "dat-dhs-2014",
         "dat-dhs-2022",
         "dat-dhs-program",
-        "wri-gss-gmis-2019-report"
+        "wri-gss-gmis-2019-report",
+        "dir-ghana-statistical-service"
       ],
       "sources": [
         {
@@ -1373,7 +1422,8 @@
           "institution": "The DHS Program",
           "url": "https://dhsprogram.com/data/dataset/Ghana_MIS_2016.cfm?flag=0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/malaria-indicator-survey/"
     },
     {
       "id": "dat-mics-2006",
@@ -1413,7 +1463,8 @@
       "relatedIds": [
         "dat-mics-2011",
         "dat-gss-nada",
-        "dir-gss-microdata-catalogue"
+        "dir-gss-microdata-catalogue",
+        "dir-ghana-statistical-service"
       ],
       "sources": [
         {
@@ -1431,7 +1482,8 @@
           "institution": "Ghana Statistical Service",
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/15"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/mics-2006/"
     },
     {
       "id": "dat-mics-2011",
@@ -1480,7 +1532,9 @@
         "dat-mics-2006",
         "dat-mics-2017",
         "dat-mics-accra-2010",
-        "dat-gss-nada"
+        "dat-gss-nada",
+        "dir-ghana-statistical-service",
+        "kng-navrongo"
       ],
       "sources": [
         {
@@ -1498,7 +1552,8 @@
           "institution": "Ghana Statistical Service",
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/88"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/mics-2011/"
     },
     {
       "id": "dat-mics-accra-2010",
@@ -1541,7 +1596,10 @@
       "relatedIds": [
         "dat-mics-2011",
         "dat-world-bank-microdata",
-        "dir-world-bank-microdata-ghana"
+        "dir-world-bank-microdata-ghana",
+        "sch-university-of-ghana",
+        "pln-jamestown",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1554,7 +1612,8 @@
           "institution": "ISSER and UNICEF",
           "url": "https://mics.ipums.org/mics/resources/enum_materials_pdf/report_gh2010b_eng.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/mics-accra-2010/"
     },
     {
       "id": "dat-mics-2017",
@@ -1595,7 +1654,8 @@
         "dat-mics-2011",
         "dat-dhs-2022",
         "dat-gss-nada",
-        "wri-gss-mics-2017-report"
+        "wri-gss-mics-2017-report",
+        "dir-ghana-statistical-service"
       ],
       "sources": [
         {
@@ -1608,7 +1668,8 @@
           "institution": "Ghana Statistical Service",
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/111"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/mics-2017/"
     },
     {
       "id": "dat-tobacco-surveys",
@@ -1673,7 +1734,8 @@
           "institution": "Ghana Statistical Service and ICF",
           "url": "https://dhsprogram.com/pubs/pdf/FR387/FR387.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/tobacco-surveys/"
     },
     {
       "id": "dat-global-school-health-survey",
@@ -1723,7 +1785,8 @@
           "institution": "WHO NCD Microdata Repository",
           "url": "https://extranet.who.int/ncdsmicrodata/index.php/catalog/981/download/7009"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/global-school-health-survey/"
     },
     {
       "id": "dat-sage-ghana",
@@ -1766,7 +1829,8 @@
       },
       "relatedIds": [
         "dat-health-demographic-surveillance",
-        "dat-gss-nada"
+        "dat-gss-nada",
+        "sch-university-of-ghana"
       ],
       "sources": [
         {
@@ -1784,7 +1848,8 @@
           "institution": "PubMed Central",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3681208"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/sage-ghana/"
     },
     {
       "id": "dat-health-demographic-surveillance",
@@ -1846,7 +1911,10 @@
       },
       "relatedIds": [
         "dat-sage-ghana",
-        "dat-mics-2011"
+        "dat-mics-2011",
+        "kng-navrongo",
+        "pln-kintampo",
+        "pln-dodowa"
       ],
       "sources": [
         {
@@ -1869,7 +1937,8 @@
           "institution": "International Journal of Epidemiology",
           "url": "https://doi.org/10.1093/ije/dys111"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/health-demographic-surveillance/"
     },
     {
       "id": "dat-glss-1",
@@ -1919,7 +1988,8 @@
           "institution": "Ghana Statistical Service microdata catalogue",
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/7"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/glss-1/"
     },
     {
       "id": "dat-glss-2",
@@ -1969,7 +2039,8 @@
           "institution": "Ghana Statistical Service microdata catalogue",
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/4"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/glss-2/"
     },
     {
       "id": "dat-glss-3",
@@ -2018,7 +2089,8 @@
         "wri-cooke-ghana-poverty-inequality-report",
         "dat-gss-nada",
         "dir-gss-microdata-catalogue",
-        "dir-ghana-statistical-service"
+        "dir-ghana-statistical-service",
+        "dat-glss-6"
       ],
       "sources": [
         {
@@ -2036,7 +2108,8 @@
           "institution": "UNICEF Ghana, with Ashesi University College and the University of Sussex",
           "url": "https://www.cocoainitiative.org/sites/default/files/resources/The%20Ghana%20Poverty%20and%20Inequality%20Report.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/glss-3/"
     },
     {
       "id": "dat-glss-4",
@@ -2103,7 +2176,8 @@
           "institution": "UNICEF Ghana, with Ashesi University College and the University of Sussex",
           "url": "https://www.cocoainitiative.org/sites/default/files/resources/The%20Ghana%20Poverty%20and%20Inequality%20Report.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/glss-4/"
     },
     {
       "id": "dat-glss-5",
@@ -2173,7 +2247,8 @@
           "institution": "World Bank Microdata Library",
           "url": "https://microdata.worldbank.org/index.php/catalog/2281"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/glss-5/"
     },
     {
       "id": "dat-glss-6",
@@ -2226,7 +2301,8 @@
         "wri-cooke-ghana-poverty-inequality-report",
         "dat-gss-nada",
         "dir-gss-microdata-catalogue",
-        "dir-ghana-statistical-service"
+        "dir-ghana-statistical-service",
+        "sch-ashesi-university"
       ],
       "sources": [
         {
@@ -2244,7 +2320,8 @@
           "institution": "UNICEF Ghana, with Ashesi University College and the University of Sussex",
           "url": "https://www.cocoainitiative.org/sites/default/files/resources/The%20Ghana%20Poverty%20and%20Inequality%20Report.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/glss-6/"
     },
     {
       "id": "dat-glss-7",
@@ -2312,7 +2389,8 @@
           "institution": "World Bank",
           "url": "https://databankfiles.worldbank.org/public/ddpext_download/poverty/987B9C90-CB9F-4D93-AE8C-750588BF00QA/current/Global_POVEQ_GHA.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/glss-7/"
     },
     {
       "id": "dat-ahies",
@@ -2378,7 +2456,8 @@
           "institution": "Ghana Statistical Service, via the Internet Archive",
           "url": "https://web.archive.org/web/20260205152127/https://statsghana.gov.gh/gssmain/fileUpload/pressrelease/AHIES_Q4_Labour_force_Report_10_11_2023.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/ahies/"
     },
     {
       "id": "dat-cwiq",
@@ -2434,7 +2513,8 @@
           "institution": "Ghana Statistical Service microdata catalogue",
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/8"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/cwiq/"
     },
     {
       "id": "dat-quarterly-labour-force-survey",
@@ -2495,7 +2575,8 @@
           "institution": "Ghana Statistical Service",
           "url": "https://statsghana.gov.gh/publications/survey-reports"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/quarterly-labour-force-survey/"
     },
     {
       "id": "dat-ibes",
@@ -2566,7 +2647,8 @@
           "institution": "Ghana Statistical Service, via the Internet Archive",
           "url": "https://web.archive.org/web/20240526151938/https://www2.statsghana.gov.gh/docfiles/publications/IBES/IBESII/IBES%20II%20Summary%20%20Report.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/ibes/"
     },
     {
       "id": "dat-ibes-2024",
@@ -2609,7 +2691,8 @@
         "dat-census-2021",
         "dat-gss-nada",
         "dir-gss-microdata-catalogue",
-        "dir-ghana-statistical-service"
+        "dir-ghana-statistical-service",
+        "prs-daily-graphic"
       ],
       "sources": [
         {
@@ -2632,7 +2715,8 @@
           "institution": "MyJoyOnline",
           "url": "https://www.myjoyonline.com/women-and-urban-hubs-drive-ghanas-2-6-million-business-landscape/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/ibes-2024/"
     },
     {
       "id": "dat-enterprise-surveys",
@@ -2668,7 +2752,10 @@
       "relatedIds": [
         "dat-ibes",
         "dat-world-bank-microdata",
-        "dir-world-bank-microdata-ghana"
+        "dir-world-bank-microdata-ghana",
+        "pln-takoradi",
+        "pln-accra",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -2686,7 +2773,8 @@
           "institution": "World Bank Microdata Library",
           "url": "https://microdata.worldbank.org/index.php/catalog/6444"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/enterprise-surveys/"
     },
     {
       "id": "dat-gsps",
@@ -2739,7 +2827,8 @@
       "relatedIds": [
         "dir-ghana-socioeconomic-panel",
         "dat-glss-6",
-        "dat-world-bank-microdata"
+        "dat-world-bank-microdata",
+        "sch-university-of-ghana"
       ],
       "sources": [
         {
@@ -2757,7 +2846,8 @@
           "institution": "World Bank Microdata Library",
           "url": "https://microdata.worldbank.org/index.php/catalog/2534"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/gsps/"
     },
     {
       "id": "dat-afrobarometer",
@@ -2800,7 +2890,10 @@
       "relatedIds": [
         "dir-afrobarometer-ghana",
         "dat-world-values-survey",
-        "dat-governance-series-2025"
+        "dat-governance-series-2025",
+        "lng-ghanaian-english",
+        "lng-dagbani",
+        "lng-dagaare"
       ],
       "sources": [
         {
@@ -2818,7 +2911,8 @@
           "institution": "Afrobarometer",
           "url": "https://www.afrobarometer.org/data/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/afrobarometer/"
     },
     {
       "id": "dat-world-values-survey",
@@ -2873,7 +2967,8 @@
           "institution": "World Database of Happiness, Erasmus University Rotterdam",
           "url": "https://worlddatabaseofhappiness.eur.nl/studies/World%20Values%20Survey%20(2012):%20study%20GH%202012-11651"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/world-values-survey/"
     },
     {
       "id": "dat-time-use-survey-2009",
@@ -2932,7 +3027,8 @@
           "institution": "Ghana Statistical Service",
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/53/download/165"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/time-use-survey-2009/"
     },
     {
       "id": "dat-child-labour-survey-2001",
@@ -2986,7 +3082,8 @@
           "institution": "Ghana Statistical Service microdata catalogue",
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/10"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/child-labour-survey-2001/"
     },
     {
       "id": "dat-transport-surveys",
@@ -3061,7 +3158,8 @@
           "institution": "Ministry of Roads and Highways, Ministry of Transport and Ghana Statistical Service",
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/82/download/320"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/transport-surveys/"
     },
     {
       "id": "dat-global-findex",
@@ -3123,7 +3221,8 @@
           "institution": "World Bank Indicators API",
           "url": "https://api.worldbank.org/v2/country/GHA/indicator/FX.OWN.TOTL.ZS?format=json"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/global-findex/"
     },
     {
       "id": "dat-step-skills-2013",
@@ -3174,7 +3273,8 @@
           "institution": "World Bank Microdata Library",
           "url": "https://microdata.worldbank.org/index.php/catalog/2015"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/step-skills-2013/"
     },
     {
       "id": "dat-agricultural-production-survey-2013",
@@ -3223,7 +3323,8 @@
           "institution": "Ghana Statistical Service microdata catalogue",
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/87"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/agricultural-production-survey-2013/"
     },
     {
       "id": "dat-tourism-surveys",
@@ -3279,7 +3380,14 @@
         "plc-black-star-square",
         "nat-kakum-national-park",
         "dat-immigration-arrivals",
-        "dat-gss-nada"
+        "dat-gss-nada",
+        "dir-ghana-statistical-service",
+        "lif-kwame-nkrumah",
+        "pln-takoradi",
+        "kng-oguaa",
+        "pln-aflao",
+        "pln-elubo",
+        "kng-edina"
       ],
       "sources": [
         {
@@ -3297,7 +3405,8 @@
           "institution": "Ghana Statistical Service",
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/130/download/516"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/tourism-surveys/"
     },
     {
       "id": "dat-governance-series-2025",
@@ -3341,7 +3450,8 @@
       "relatedIds": [
         "dat-afrobarometer",
         "dat-glss-6",
-        "dat-gss-nada"
+        "dat-gss-nada",
+        "dir-ghana-statistical-service"
       ],
       "sources": [
         {
@@ -3364,7 +3474,8 @@
           "institution": "Daily Graphic",
           "url": "https://www.graphic.com.gh/news/general-news/one-in-six-ghanaians-paid-bribes-in-2024-ghana-statistical-service-report-reveals-alarming-trends.html"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/governance-series-2025/"
     },
     {
       "id": "dat-election-results-ec",
@@ -3399,7 +3510,10 @@
       },
       "relatedIds": [
         "dat-data-gov-gh",
-        "dat-afrobarometer"
+        "dat-afrobarometer",
+        "lif-john-mahama",
+        "dir-ghana-open-data",
+        "lif-mahamudu-bawumia"
       ],
       "sources": [
         {
@@ -3422,7 +3536,8 @@
           "institution": "Ghana Open Data Initiative",
           "url": "https://data.gov.gh/dataset/election-data-1996-presidential-result"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/election-results-ec/"
     },
     {
       "id": "dat-bog-statistics",
@@ -3482,7 +3597,8 @@
           "institution": "Bank of Ghana",
           "url": "https://www.bog.gov.gh/economic-data/time-series/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/bog-statistics/"
     },
     {
       "id": "dat-bog-exchange-rates",
@@ -3533,7 +3649,8 @@
           "institution": "Bank of Ghana",
           "url": "https://www.bog.gov.gh/wp-content/uploads/2026/11/Summary-of-Economic-and-Financial-Data-November-2026-1.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/bog-exchange-rates/"
     },
     {
       "id": "dat-budget-statements",
@@ -3588,7 +3705,8 @@
           "institution": "Ministry of Finance",
           "url": "https://mofep.gov.gh/sites/default/files/budget-statements/2026-Budget-Statement-and-Economic-Policy.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/budget-statements/"
     },
     {
       "id": "dat-fiscal-data",
@@ -3620,7 +3738,8 @@
       "relatedIds": [
         "dat-budget-statements",
         "dat-bog-statistics",
-        "dat-data-gov-gh"
+        "dat-data-gov-gh",
+        "dir-ghana-open-data"
       ],
       "sources": [
         {
@@ -3638,7 +3757,8 @@
           "institution": "Ghana Open Data Initiative",
           "url": "https://data.gov.gh/dataset/2017-economic-financial-budget"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/fiscal-data/"
     },
     {
       "id": "dat-mmda-composite-budgets",
@@ -3673,7 +3793,8 @@
       },
       "relatedIds": [
         "dat-budget-statements",
-        "dat-fiscal-data"
+        "dat-fiscal-data",
+        "dir-ghana-open-data"
       ],
       "sources": [
         {
@@ -3691,7 +3812,8 @@
           "institution": "Ghana Open Data Initiative",
           "url": "https://data.gov.gh/dataset/composite-budget-metropolitan-municipal-district-assembly-series-sector-specific"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/mmda-composite-budgets/"
     },
     {
       "id": "dat-cocoa-statistics",
@@ -3724,7 +3846,8 @@
         "dat-crop-production-estimates",
         "plc-crig-tafo",
         "wri-hill-gold-coast-cocoa-farmer",
-        "wri-cocobod-annual-report-2020-2021"
+        "wri-cocobod-annual-report-2020-2021",
+        "his-cocoa-marketing-board-1947"
       ],
       "sources": [
         {
@@ -3742,7 +3865,8 @@
           "institution": "Ghana Cocoa Board",
           "url": "https://cocobod.gh/annual-purchases"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/cocoa-statistics/"
     },
     {
       "id": "dat-crop-production-estimates",
@@ -3779,7 +3903,8 @@
         "dat-faostat-ghana",
         "dat-cocoa-statistics",
         "dir-srid-commodity-prices",
-        "dat-data-gov-gh"
+        "dat-data-gov-gh",
+        "dir-ghana-open-data"
       ],
       "sources": [
         {
@@ -3792,7 +3917,8 @@
           "institution": "Ghana Open Data Initiative",
           "url": "https://data.gov.gh/dataset/total-production-major-food-crops-ghana-metric-tonnes"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/crop-production-estimates/"
     },
     {
       "id": "dat-faostat-ghana",
@@ -3846,7 +3972,8 @@
           "institution": "Our World in Data",
           "url": "https://ourworldindata.org/grapher/cocoa-bean-production?tab=table&country=~GHA"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/faostat-ghana/"
     },
     {
       "id": "dat-health-facilities-ghs",
@@ -3882,7 +4009,8 @@
         "dat-healthsites",
         "dat-health-facilities-ssa",
         "dat-hotosm-exports",
-        "dat-data-gov-gh"
+        "dat-data-gov-gh",
+        "dir-ghana-open-data"
       ],
       "sources": [
         {
@@ -3895,7 +4023,8 @@
           "institution": "Ghana Open Data Initiative",
           "url": "https://data.gov.gh/dataset/location-health-facilities-dissagregated-region-district-town-type-and-ownership"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/health-facilities-ghs/"
     },
     {
       "id": "dat-healthsites",
@@ -3946,7 +4075,8 @@
           "institution": "Healthsites.io",
           "url": "https://healthsites.io/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/healthsites/"
     },
     {
       "id": "dat-health-facilities-ssa",
@@ -3995,7 +4125,8 @@
           "institution": "Scientific Data",
           "url": "https://www.nature.com/articles/s41597-019-0142-2"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/health-facilities-ssa/"
     },
     {
       "id": "dat-emis-basic-education",
@@ -4034,7 +4165,9 @@
         "dat-annual-schools-census",
         "dat-gtec-institutions",
         "dat-hotosm-exports",
-        "wri-emis-basic-statistics-2008-2009"
+        "wri-emis-basic-statistics-2008-2009",
+        "dir-ghana-open-data",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -4052,7 +4185,8 @@
           "institution": "Ghana Open Data Initiative",
           "url": "https://data.gov.gh/dataset/national-basic-education-profiles-ghana"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/emis-basic-education/"
     },
     {
       "id": "dat-annual-schools-census",
@@ -4121,7 +4255,8 @@
           "institution": "Computerised School Selection and Placement System",
           "url": "https://www.cssps.gov.gh/2026-School-Selection-Guidlines.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/annual-schools-census/"
     },
     {
       "id": "dat-gtec-institutions",
@@ -4170,7 +4305,8 @@
           "institution": "Ghana Tertiary Education Commission",
           "url": "https://gtec.edu.gh/wp-content/uploads/2026/04/2025-GTEC-Annual-Report-Draft-130326.docx"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/gtec-institutions/"
     },
     {
       "id": "dat-gmet-climate",
@@ -4203,7 +4339,8 @@
         "dat-ghcn-stations",
         "dat-data-gov-gh",
         "dat-hdx-ghana",
-        "wri-gmet-state-of-climate-2025"
+        "wri-gmet-state-of-climate-2025",
+        "kng-navrongo"
       ],
       "sources": [
         {
@@ -4231,7 +4368,8 @@
           "institution": "Humanitarian Data Exchange",
           "url": "https://data.humdata.org/dataset/gha-rainfall-subnational"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/gmet-climate/"
     },
     {
       "id": "dat-ghcn-stations",
@@ -4269,7 +4407,12 @@
         "registration": "none"
       },
       "relatedIds": [
-        "dat-gmet-climate"
+        "dat-gmet-climate",
+        "kng-navrongo",
+        "pln-takoradi",
+        "kng-krachi",
+        "pln-kumasi",
+        "kng-sunyani"
       ],
       "sources": [
         {
@@ -4282,7 +4425,8 @@
           "institution": "NOAA National Centers for Environmental Information",
           "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/ghcn-stations/"
     },
     {
       "id": "dat-cpi-inflation",
@@ -4320,7 +4464,8 @@
         "dat-gdp-national-accounts",
         "dat-bog-statistics",
         "dat-gss-statsbank",
-        "dat-gss-website"
+        "dat-gss-website",
+        "dir-ghana-statistical-service"
       ],
       "sources": [
         {
@@ -4338,7 +4483,8 @@
           "institution": "Ghana Statistical Service",
           "url": "https://statsghana.gov.gh/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/cpi-inflation/"
     },
     {
       "id": "dat-gdp-national-accounts",
@@ -4372,7 +4518,8 @@
         "dat-cpi-inflation",
         "dat-bog-statistics",
         "dat-wdi-ghana",
-        "dat-gss-statsbank"
+        "dat-gss-statsbank",
+        "dir-ghana-statistical-service"
       ],
       "sources": [
         {
@@ -4385,7 +4532,8 @@
           "institution": "Bank of Ghana",
           "url": "https://www.bog.gov.gh/wp-content/uploads/2026/11/Summary-of-Economic-and-Financial-Data-November-2026-1.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/gdp-national-accounts/"
     },
     {
       "id": "dat-road-crashes",
@@ -4419,7 +4567,8 @@
       },
       "relatedIds": [
         "dat-data-gov-gh",
-        "dir-accra-trotro-gtfs-2015"
+        "dir-accra-trotro-gtfs-2015",
+        "dir-ghana-open-data"
       ],
       "sources": [
         {
@@ -4432,7 +4581,8 @@
           "institution": "Ghana Open Data Initiative",
           "url": "https://data.gov.gh/sites/default/files/Trends%20in%20Fatalities%201991-2011.csv"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/road-crashes/"
     },
     {
       "id": "dat-immigration-arrivals",
@@ -4467,7 +4617,9 @@
       "relatedIds": [
         "dat-licensed-hotels",
         "dat-data-gov-gh",
-        "dat-tourism-surveys"
+        "dat-tourism-surveys",
+        "dir-ghana-open-data",
+        "dir-ghana-statistical-service"
       ],
       "sources": [
         {
@@ -4480,7 +4632,8 @@
           "institution": "Ghana Open Data Initiative",
           "url": "https://data.gov.gh/dataset/immigration-data-departure"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/immigration-arrivals/"
     },
     {
       "id": "dat-licensed-hotels",
@@ -4515,7 +4668,9 @@
       "relatedIds": [
         "dat-immigration-arrivals",
         "dat-data-gov-gh",
-        "dat-tourism-surveys"
+        "dat-tourism-surveys",
+        "dir-ghana-open-data",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -4523,7 +4678,8 @@
           "institution": "Ghana Open Data Initiative",
           "url": "https://data.gov.gh/dataset/licensed-hotels-ghana"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/licensed-hotels/"
     },
     {
       "id": "dat-energy-statistics",
@@ -4560,7 +4716,9 @@
         "dat-wdi-ghana",
         "dat-ghana-eiti",
         "dat-data-gov-gh",
-        "wri-energy-statistics-2026"
+        "wri-energy-statistics-2026",
+        "dat-bog-statistics",
+        "nat-volta-river"
       ],
       "sources": [
         {
@@ -4578,7 +4736,8 @@
           "institution": "Ghana Open Data Initiative",
           "url": "https://data.gov.gh/dataset/time-series-historical-data-grid-electricity-generation-updated-annually"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/energy-statistics/"
     },
     {
       "id": "dat-public-procurement",
@@ -4613,7 +4772,8 @@
       },
       "relatedIds": [
         "dat-budget-statements",
-        "dat-data-gov-gh"
+        "dat-data-gov-gh",
+        "dir-ghana-open-data"
       ],
       "sources": [
         {
@@ -4626,7 +4786,8 @@
           "institution": "Public Procurement Authority",
           "url": "https://www.ghaneps.gov.gh/epps/home.do"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/public-procurement/"
     },
     {
       "id": "dat-business-registration",
@@ -4664,7 +4825,10 @@
       },
       "relatedIds": [
         "dat-ibes",
-        "dat-data-gov-gh"
+        "dat-data-gov-gh",
+        "dir-ghana-open-data",
+        "pln-accra",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -4677,7 +4841,8 @@
           "institution": "Office of the Registrar of Companies",
           "url": "https://orc.gov.gh/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/business-registration/"
     },
     {
       "id": "dat-ghana-eiti",
@@ -4734,7 +4899,8 @@
           "institution": "Extractive Industries Transparency Initiative",
           "url": "https://eiti.org/countries/ghana"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/ghana-eiti/"
     },
     {
       "id": "dat-trade-data-2022",
@@ -4771,7 +4937,9 @@
       "relatedIds": [
         "dat-bog-statistics",
         "dat-gss-nada",
-        "dat-data-gov-gh"
+        "dat-data-gov-gh",
+        "dir-ghana-statistical-service",
+        "dir-ghana-open-data"
       ],
       "sources": [
         {
@@ -4794,7 +4962,8 @@
           "institution": "Ghana Statistical Service",
           "url": "https://statsghana.gov.gh/news-and-events/press-releases/ghana's-merchandise-trade-statistics-2004-2025-two-decades-in-review-press-release"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/trade-data-2022/"
     },
     {
       "id": "dat-wdi-ghana",
@@ -4846,7 +5015,8 @@
           "institution": "Humanitarian Data Exchange",
           "url": "https://data.humdata.org/dataset/world-bank-combined-indicators-for-ghana"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/wdi-ghana/"
     },
     {
       "id": "dat-un-population-prospects",
@@ -4892,7 +5062,8 @@
           "institution": "Our World in Data",
           "url": "https://ourworldindata.org/grapher/population-with-un-projections"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/un-population-prospects/"
     },
     {
       "id": "dat-wpdx-water-points",
@@ -4934,7 +5105,8 @@
           "institution": "Water Point Data Exchange",
           "url": "https://www.waterpointdata.org/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/wpdx-water-points/"
     },
     {
       "id": "dat-population-projections",
@@ -4972,7 +5144,13 @@
         "dat-un-population-prospects",
         "dat-data-gov-gh",
         "dat-worldpop",
-        "dat-gss-district-shapefiles"
+        "dat-gss-district-shapefiles",
+        "dir-ghana-statistical-service",
+        "dir-ghana-open-data",
+        "pln-accra",
+        "kng-asante",
+        "lng-bono",
+        "kng-ahafo"
       ],
       "sources": [
         {
@@ -4985,7 +5163,8 @@
           "institution": "Ghana Open Data Initiative",
           "url": "https://data.gov.gh/dataset/projected-population-districts-ashanti-region-2011-2020-gender"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/population-projections/"
     },
     {
       "id": "dat-osm-ghana",
@@ -5052,7 +5231,8 @@
           "institution": "OpenStreetMap Ghana",
           "url": "https://www.osmghana.org/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/osm-ghana/"
     },
     {
       "id": "dat-hotosm-exports",
@@ -5113,7 +5293,8 @@
           "institution": "Humanitarian OpenStreetMap Team",
           "url": "https://export.hotosm.org/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/hotosm-exports/"
     },
     {
       "id": "dat-geoboundaries",
@@ -5156,7 +5337,8 @@
         "wri-runfola-geoboundaries",
         "dat-cod-ab-ghana",
         "dat-gadm",
-        "dat-gss-district-shapefiles"
+        "dat-gss-district-shapefiles",
+        "dir-ghana-statistical-service"
       ],
       "sources": [
         {
@@ -5174,7 +5356,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Districts_of_Ghana"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/geoboundaries/"
     },
     {
       "id": "dat-gadm",
@@ -5229,7 +5412,8 @@
           "institution": "GADM",
           "url": "https://geodata.ucdavis.edu/gadm/gadm4.1/json/gadm41_GHA_2.json.zip"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/gadm/"
     },
     {
       "id": "dat-cod-ab-ghana",
@@ -5275,7 +5459,8 @@
         "dat-geoboundaries",
         "dat-gadm",
         "dat-hdx-ghana",
-        "dat-gss-district-shapefiles"
+        "dat-gss-district-shapefiles",
+        "dir-ghana-statistical-service"
       ],
       "sources": [
         {
@@ -5288,7 +5473,8 @@
           "institution": "Humanitarian Data Exchange",
           "url": "https://data.humdata.org/api/3/action/package_show?id=cod-em-gha"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/cod-ab-ghana/"
     },
     {
       "id": "dat-worldpop",
@@ -5348,7 +5534,8 @@
           "institution": "WorldPop",
           "url": "https://hub.worldpop.org/rest/data/pop/wpgp?iso3=GHA"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/worldpop/"
     },
     {
       "id": "dat-meta-population-density",
@@ -5397,7 +5584,8 @@
           "institution": "Humanitarian Data Exchange",
           "url": "https://data.humdata.org/api/3/action/package_show?id=highresolutionpopulationdensitymaps-gha"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/meta-population-density/"
     },
     {
       "id": "dat-gss-district-shapefiles",
@@ -5437,7 +5625,10 @@
         "dir-ghana-open-data",
         "dat-census-2000",
         "dat-census-2010",
-        "dat-geoboundaries"
+        "dat-geoboundaries",
+        "dir-ghana-statistical-service",
+        "kng-asante",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -5455,7 +5646,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Districts_of_Ghana"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/gss-district-shapefiles/"
     },
     {
       "id": "dat-grid3-settlements",
@@ -5504,7 +5696,8 @@
           "institution": "GRID3",
           "url": "https://grid3.org/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/grid3-settlements/"
     },
     {
       "id": "dat-open-buildings",
@@ -5559,7 +5752,8 @@
           "institution": "arXiv",
           "url": "https://arxiv.org/abs/2107.12283"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/open-buildings/"
     },
     {
       "id": "dat-kontur-population",
@@ -5609,7 +5803,8 @@
           "institution": "Ghana Statistical Service",
           "url": "https://www.statsghana.gov.gh/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/kontur-population/"
     },
     {
       "id": "dat-global-forest-watch",
@@ -5666,7 +5861,8 @@
           "institution": "Global Forest Watch",
           "url": "https://data.globalforestwatch.org/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/global-forest-watch/"
     },
     {
       "id": "dat-hydrosheds",
@@ -5704,7 +5900,8 @@
       },
       "relatedIds": [
         "dat-global-forest-watch",
-        "dat-hdx-ghana"
+        "dat-hdx-ghana",
+        "nat-lake-volta"
       ],
       "sources": [
         {
@@ -5717,7 +5914,8 @@
           "institution": "HydroSHEDS",
           "url": "https://www.hydrosheds.org/about"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/hydrosheds/"
     },
     {
       "id": "dat-relative-wealth-index",
@@ -5765,7 +5963,8 @@
           "institution": "Humanitarian Data Exchange",
           "url": "https://data.humdata.org/dataset/76f2a2ea-ba50-40f5-b79c-db95d668b843/resource/4e783c8b-4c8c-463c-9a24-c51b32d71ae8/download/gha_relative_wealth_index.csv"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/relative-wealth-index/"
     },
     {
       "id": "dat-data-gov-gh",
@@ -5832,7 +6031,8 @@
           "institution": "National Information Technology Agency",
           "url": "https://data.gov.gh/api/3/action/current_package_list_with_resources?limit=400"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/data-gov-gh/"
     },
     {
       "id": "dat-gss-statsbank",
@@ -5887,7 +6087,8 @@
           "institution": "Ghana Statistical Service",
           "url": "https://www.statsghana.gov.gh/releases/upcoming/statsbank-2-release"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/gss-statsbank/"
     },
     {
       "id": "dat-gss-nada",
@@ -5928,7 +6129,8 @@
         "dat-dhs-2022",
         "dat-quarterly-labour-force-survey",
         "dat-ibes-2024",
-        "dat-world-bank-microdata"
+        "dat-world-bank-microdata",
+        "dir-ghana-statistical-service"
       ],
       "sources": [
         {
@@ -5941,7 +6143,8 @@
           "institution": "Ghana Statistical Service",
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/97/get-microdata"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/gss-nada/"
     },
     {
       "id": "dat-hdx-ghana",
@@ -5991,7 +6194,8 @@
           "institution": "Humanitarian Data Exchange",
           "url": "https://data.humdata.org/api/3/action/package_search?fq=groups:gha&rows=300"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/hdx-ghana/"
     },
     {
       "id": "dat-world-bank-data",
@@ -6046,7 +6250,8 @@
           "institution": "World Bank",
           "url": "https://api.worldbank.org/v2/sources?format=json&per_page=100"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/world-bank-data/"
     },
     {
       "id": "dat-world-bank-microdata",
@@ -6098,7 +6303,8 @@
           "institution": "World Bank",
           "url": "https://microdata.worldbank.org/index.php/catalog?country[]=85"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/world-bank-microdata/"
     },
     {
       "id": "dat-ipums-ghana",
@@ -6137,7 +6343,8 @@
         "dat-census-1984",
         "dat-census-2000",
         "dat-census-2010",
-        "dat-dhs-program"
+        "dat-dhs-program",
+        "dir-ghana-statistical-service"
       ],
       "sources": [
         {
@@ -6150,7 +6357,8 @@
           "institution": "IPUMS International",
           "url": "https://international.ipums.org/international-action/samples"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/ipums-ghana/"
     },
     {
       "id": "dat-dhs-program",
@@ -6197,7 +6405,8 @@
         "dat-dhs-2022",
         "dat-malaria-indicator-survey",
         "dat-maternal-health-survey-2017",
-        "dat-ipums-ghana"
+        "dat-ipums-ghana",
+        "dir-ghana-statistical-service"
       ],
       "sources": [
         {
@@ -6210,7 +6419,8 @@
           "institution": "The DHS Program",
           "url": "https://api.dhsprogram.com/rest/dhs/surveys/GH?f=json"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/dhs-program/"
     },
     {
       "id": "dat-gss-website",
@@ -6260,7 +6470,8 @@
           "institution": "Ghana Statistical Service",
           "url": "https://ghin.statsghana.gov.gh/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/gss-website/"
     },
     {
       "id": "dat-ghana-sdg-platform",
@@ -6299,7 +6510,8 @@
         "dat-gss-website",
         "dat-glss-7",
         "dat-data-gov-gh",
-        "reg-upper-west"
+        "reg-upper-west",
+        "dir-ghana-statistical-service"
       ],
       "sources": [
         {
@@ -6322,7 +6534,8 @@
           "institution": "Ghana Statistical Service",
           "url": "https://sdgs-ghana.github.io/production-data/en/data/1-2-1.csv"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/data/ghana-sdg-platform/"
     }
   ]
 }

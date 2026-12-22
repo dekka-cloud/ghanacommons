@@ -36,7 +36,8 @@ npm run dev
 
 ```bash
 npm run validate    # every record against its schema, and every cross-link
-npm run build:api   # public/api/v1/*.json
+npm run build:api   # public/api/v1/*.json, graph.json, llms.txt, llms-full.txt and a Markdown copy of every record page
+npx tsx scripts/link-mentions.ts --write   # link each record to the records its text names
 npm run build:og    # public/og/*.png, the cards shown when a page is shared
 ```
 

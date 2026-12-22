@@ -22,7 +22,9 @@
     ],
     "relatedIds": [
       "plc-kejetia-market",
-      "dir-kumasi-trotro-gtfs"
+      "dir-kumasi-trotro-gtfs",
+      "pln-kejetia",
+      "pln-kumasi"
     ],
     "sources": [
       {
@@ -60,7 +62,13 @@
     "relatedIds": [
       "wri-stasik-bus-station-hustle",
       "trn-gprtu",
-      "trn-protoa"
+      "trn-protoa",
+      "pln-accra",
+      "pln-kumasi",
+      "kng-asante",
+      "kng-kwahu",
+      "lng-hausa",
+      "lng-dagbani"
     ],
     "sources": [
       {
@@ -111,7 +119,13 @@
       "plc-kaneshie-market",
       "dir-accra-trotro-gtfs-2015",
       "wri-kenin-ghanaian-values-in-motion",
-      "wri-stasik-bus-station-hustle"
+      "wri-stasik-bus-station-hustle",
+      "pln-kaneshie",
+      "kng-oguaa",
+      "pln-takoradi",
+      "pln-kasoa",
+      "pln-tarkwa",
+      "pln-accra"
     ],
     "sources": [
       {
@@ -168,7 +182,9 @@
     "relatedIds": [
       "trn-tudu-drivers-association",
       "wri-stasik-bus-station-hustle",
-      "wri-gli-informal-transport-workers-accra"
+      "wri-gli-informal-transport-workers-accra",
+      "pln-accra",
+      "trn-okada"
     ],
     "sources": [
       {
@@ -217,7 +233,8 @@
     "summary": "Tema Station in central Accra is a trotro terminal and market under the Korle Klottey Municipal Assembly, serving commuters from many parts of the city. In 2023 the secretary of one driver union there counted about 80 separate driver unions at the terminal, and drivers paid GH¢5 at the gate after loading. The 2015 World Bank trotro feed names two GPRTU branches after it and lists about 50 routes that touch it.",
     "relatedIds": [
       "dir-accra-trotro-gtfs-2015",
-      "wri-clayborne-owner-drivers-trotro"
+      "wri-clayborne-owner-drivers-trotro",
+      "pln-accra"
     ],
     "sources": [
       {
@@ -262,7 +279,11 @@
       "trn-neoplan-station",
       "dir-accra-trotro-gtfs-2015",
       "dir-ama-trotro-gtfs-osm",
-      "wri-kenin-ghanaian-values-in-motion"
+      "wri-kenin-ghanaian-values-in-motion",
+      "pln-kwame-nkrumah-circle",
+      "pln-accra",
+      "kng-teshie",
+      "kng-nungua"
     ],
     "sources": [
       {
@@ -313,7 +334,9 @@
       "plc-madina-market",
       "wri-gli-informal-transport-workers-accra",
       "wri-kenin-ghanaian-values-in-motion",
-      "dir-accra-trotro-gtfs-2015"
+      "dir-accra-trotro-gtfs-2015",
+      "pln-madina",
+      "pln-accra"
     ],
     "sources": [
       {
@@ -402,7 +425,10 @@
     "relatedIds": [
       "plc-takoradi-market-circle",
       "wri-asafo-adjei-sekondi-vehicle-landscape",
-      "wri-asafo-adjei-ahanta-vehicle-inscriptions"
+      "wri-asafo-adjei-ahanta-vehicle-inscriptions",
+      "lng-ghanaian-english",
+      "lng-fante",
+      "kng-ahanta"
     ],
     "sources": [
       {
@@ -452,7 +478,8 @@
     "summary": "Tantri, on the east side of Kotokuraba Market, is the main departure point for travellers leaving Cape Coast. Kotokuraba itself was laid out by the colonial government in the late 1930s, after trade moved up from the old beach market. Cape Coast got its first official lorry park in 1931, two years after Accra's.",
     "relatedIds": [
       "plc-kotokuraba-market",
-      "trn-1929-first-lorry-parks"
+      "trn-1929-first-lorry-parks",
+      "kng-oguaa"
     ],
     "sources": [
       {
@@ -497,7 +524,12 @@
       "plc-koforidua-bead-market",
       "trn-gcta-cooperative",
       "trn-1929-first-lorry-parks",
-      "wri-lawani-gprtu-history"
+      "wri-lawani-gprtu-history",
+      "kng-new-juaben",
+      "pln-asamankese",
+      "pln-accra",
+      "kng-sekondi",
+      "pln-nsawam"
     ],
     "sources": [
       {
@@ -533,7 +565,11 @@
     "relatedIds": [
       "wri-van-der-geest-lorry-inscriptions",
       "trn-slogan-anyway",
-      "wri-lawani-gprtu-history"
+      "wri-lawani-gprtu-history",
+      "prs-daily-graphic",
+      "kng-techiman",
+      "pln-nkawkaw",
+      "pln-mpraeso"
     ],
     "sources": [
       {
@@ -576,7 +612,8 @@
     "relatedIds": [
       "plc-techiman-market",
       "trn-truck-and-wheelbarrow",
-      "wri-van-der-geest-lorry-inscriptions"
+      "wri-van-der-geest-lorry-inscriptions",
+      "kng-techiman"
     ],
     "sources": [
       {
@@ -654,7 +691,11 @@
     "summary": "GPRTU branches load at Bolgatanga's main lorry station, and OpenStreetMap shows its loading points for Tamale, Navrongo, Bawku, Walewale, Tongo and Bongo. In June 2022 the municipal chief executive began a monthly clean-up there with station masters, drivers and traders, and the Upper East GPRTU chairman promised to keep it going.",
     "relatedIds": [
       "plc-bolgatanga-market",
-      "trn-gprtu"
+      "trn-gprtu",
+      "kng-navrongo",
+      "pln-walewale",
+      "kng-bawku",
+      "pln-tongo"
     ],
     "sources": [
       {
@@ -697,7 +738,10 @@
     "relatedIds": [
       "trn-kejetia-station",
       "trn-pragya",
-      "trn-gprtu"
+      "trn-gprtu",
+      "kng-bolgatanga",
+      "pln-kejetia",
+      "pln-kumasi"
     ],
     "sources": [
       {
@@ -843,7 +887,8 @@
       "dir-mit-atlas-popular-transport-accra",
       "wri-hart-automobility-technopolitics",
       "wri-clayborne-owner-drivers-trotro",
-      "trn-1990s-second-hand-vans"
+      "trn-1990s-second-hand-vans",
+      "pln-accra"
     ],
     "sources": [
       {
@@ -886,7 +931,9 @@
     "peopleIds": [],
     "summary": "Metro Mass Transit began with 17 second-hand Fiat-Iveco buses given by the Italian government for a pilot service in Accra in October 2002. Later buses were bodied by Neoplan in Kumasi on DAF chassis paid for partly by the Dutch ORET programme, and more came from Yaxing in China and Tata in India. By 2015 the fleet had passed a thousand buses, running services in every region.",
     "relatedIds": [
-      "trn-2003-metro-mass-transit"
+      "trn-2003-metro-mass-transit",
+      "pln-accra",
+      "pln-kumasi"
     ],
     "sources": [
       {
@@ -926,7 +973,10 @@
     "summary": "Aayalolo was Accra's first bus rapid transit service, run on the Amasaman to Central Business District corridor under the Greater Accra Passenger Transport Executive. President Mahama inaugurated it on 25 November 2016 with buses holding 80 passengers and fitted with GPS, cameras, television screens and phone chargers. Further corridors from Adenta, the Tema Beach Road and Kasoa were planned, but the service ran only until May 2018.",
     "relatedIds": [
       "trn-circle-odawna-station",
-      "wri-gli-informal-transport-workers-accra"
+      "wri-gli-informal-transport-workers-accra",
+      "pln-accra",
+      "pln-adentan",
+      "pln-kasoa"
     ],
     "sources": [
       {
@@ -959,7 +1009,8 @@
       "trn-2012-okada-ban",
       "trn-2025-okada-legalised",
       "trn-okada-riders-associations",
-      "wri-gli-informal-transport-workers-accra"
+      "wri-gli-informal-transport-workers-accra",
+      "pln-accra"
     ],
     "sources": [
       {
@@ -1023,7 +1074,9 @@
       "trn-aboboyaa",
       "trn-okada",
       "dir-mit-atlas-popular-transport-accra",
-      "trn-2025-okada-legalised"
+      "trn-2025-okada-legalised",
+      "kng-bolgatanga",
+      "pln-kumasi"
     ],
     "sources": [
       {
@@ -1069,7 +1122,8 @@
       }
     ],
     "relatedIds": [
-      "trn-pragya"
+      "trn-pragya",
+      "pln-accra"
     ],
     "sources": [
       {
@@ -1104,7 +1158,10 @@
     "relatedIds": [
       "trn-techiman-station",
       "trn-kejetia-station",
-      "wri-van-der-geest-lorry-inscriptions"
+      "wri-van-der-geest-lorry-inscriptions",
+      "kng-techiman",
+      "pln-kejetia",
+      "pln-kumasi"
     ],
     "sources": [
       {
@@ -1175,7 +1232,8 @@
     "relatedIds": [
       "trn-neoplan-station",
       "trn-ho-main-station",
-      "wri-gli-informal-transport-workers-accra"
+      "wri-gli-informal-transport-workers-accra",
+      "pln-accra"
     ],
     "sources": [
       {
@@ -1215,7 +1273,10 @@
     "relatedIds": [
       "trn-koforidua-station",
       "trn-ashaiman-station",
-      "wri-lawani-gprtu-history"
+      "wri-lawani-gprtu-history",
+      "pln-asamankese",
+      "kng-new-juaben",
+      "pln-nsawam"
     ],
     "sources": [
       {
@@ -1272,7 +1333,8 @@
     "relatedIds": [
       "trn-ashaiman-station",
       "trn-gprtu",
-      "trn-gcta-cooperative"
+      "trn-gcta-cooperative",
+      "pln-ashaiman"
     ],
     "sources": [
       {
@@ -1300,7 +1362,12 @@
     "summary": "The Motor Transport Union of Asante was formed in 1931 with about 1,500 members and the Asantehene, Prempeh II, as patron. It represented drivers and owners in Kumasi, Bekwai, Sunyani and Wenchi and reached into the Northern Territories, which made it the widest of the motor unions of the 1930s.",
     "relatedIds": [
       "wri-lawani-gprtu-history",
-      "trn-gold-coast-motor-union"
+      "trn-gold-coast-motor-union",
+      "lif-prempeh-ii",
+      "kng-asante",
+      "pln-kumasi",
+      "kng-sunyani",
+      "kng-wenchi"
     ],
     "sources": [
       {
@@ -1421,7 +1488,8 @@
     "relatedIds": [
       "trn-okada",
       "trn-2026-road-traffic-regulations",
-      "wri-gli-informal-transport-workers-accra"
+      "wri-gli-informal-transport-workers-accra",
+      "pln-accra"
     ],
     "sources": [
       {
@@ -1483,7 +1551,14 @@
     "peopleIds": [],
     "summary": "From 1927 the town councils of Accra, then Kumasi and Sekondi-Takoradi, ran municipal motor buses. In Accra they went out to Teshie through Christiansborg and Labadi, and to Achimota, Abose Okai and Korle Gonno, on routes reserved for them by bye-law.",
     "relatedIds": [
-      "wri-lawani-gprtu-history"
+      "wri-lawani-gprtu-history",
+      "kng-osu",
+      "pln-achimota",
+      "pln-korle-gonno",
+      "pln-accra",
+      "pln-kumasi",
+      "kng-teshie",
+      "kng-la"
     ],
     "sources": [
       {
@@ -1521,7 +1596,11 @@
       "trn-koforidua-station",
       "trn-tantri-station",
       "wri-stasik-bus-station-hustle",
-      "wri-lawani-gprtu-history"
+      "wri-lawani-gprtu-history",
+      "kng-new-juaben",
+      "kng-oguaa",
+      "kng-sekondi",
+      "pln-kumasi"
     ],
     "sources": [
       {
@@ -1580,7 +1659,16 @@
     "summary": "After a mass meeting at Korle Gonno on 21 November 1937, motor unions across the colony struck from the next day. Delegates came from Asamankese, Suhum, Nsawam, Swedru, Prampram, Teshie, Nungua, British Togoland and other towns. The strike overlapped with the cocoa hold-up that had begun in October, so it has often been treated as part of it.",
     "relatedIds": [
       "trn-1934-motor-traffic-ordinance",
-      "wri-lawani-gprtu-history"
+      "wri-lawani-gprtu-history",
+      "his-british-togoland",
+      "pln-korle-gonno",
+      "pln-asamankese",
+      "kng-prampram",
+      "pln-suhum",
+      "pln-nsawam",
+      "pln-agona-swedru",
+      "kng-teshie",
+      "kng-nungua"
     ],
     "sources": [
       {
@@ -1607,7 +1695,9 @@
     "summary": "On 31 May 1940 the President of the Accra Town Council complained to the Colonial Secretary that 'pirate passenger lorries' were carrying fares between Accra and Labadi. Jennifer Hart traces the trotro to drivers like these, whom officials condemned as pirates through the 1930s and 1940s.",
     "relatedIds": [
       "trn-trotro",
-      "wri-hart-automobility-technopolitics"
+      "wri-hart-automobility-technopolitics",
+      "pln-accra",
+      "kng-la"
     ],
     "sources": [
       {
@@ -1664,7 +1754,8 @@
     "summary": "Margaret Field's Search for Security, published in 1960 from case reports of shrine visitors in Asante in 1956, was one of the first works to explain lorry inscriptions to western readers. Many texts in her collection answer envy in blunt terms, and van der Geest drew on it for his own study.",
     "relatedIds": [
       "wri-van-der-geest-lorry-inscriptions",
-      "wri-date-bah-vehicle-inscriptions"
+      "wri-date-bah-vehicle-inscriptions",
+      "kng-asante"
     ],
     "sources": [
       {
@@ -1710,7 +1801,8 @@
     "relatedIds": [
       "trn-gprtu",
       "trn-gold-coast-motor-union",
-      "wri-lawani-gprtu-history"
+      "wri-lawani-gprtu-history",
+      "lif-joseph-ankrah"
     ],
     "sources": [
       {
@@ -1769,7 +1861,8 @@
     "peopleIds": [],
     "summary": "After a pilot service in Accra in October 2002, Metro Mass Transit was incorporated in March 2003 to replace the bankrupt Omnibus Service Authority. The government holds 45 per cent of the shares and six institutions, SSNIT, SIC, NIB, ADB, GOIL and Prudential Bank, hold the other 55.",
     "relatedIds": [
-      "trn-metro-mass-bus"
+      "trn-metro-mass-bus",
+      "pln-accra"
     ],
     "sources": [
       {
@@ -1913,7 +2006,8 @@
       }
     ],
     "relatedIds": [
-      "wri-van-der-geest-lorry-inscriptions"
+      "wri-van-der-geest-lorry-inscriptions",
+      "lif-nana-ampadu"
     ],
     "sources": [
       {
@@ -2105,7 +2199,8 @@
     ],
     "relatedIds": [
       "wri-van-der-geest-lorry-inscriptions",
-      "wri-eshun-tarkwa-vehicle-inscriptions"
+      "wri-eshun-tarkwa-vehicle-inscriptions",
+      "pln-tarkwa"
     ],
     "sources": [
       {
@@ -2388,7 +2483,8 @@
       }
     ],
     "relatedIds": [
-      "wri-van-der-geest-lorry-inscriptions"
+      "wri-van-der-geest-lorry-inscriptions",
+      "lng-ghanaian-english"
     ],
     "sources": [
       {
@@ -2416,7 +2512,8 @@
       }
     ],
     "relatedIds": [
-      "wri-van-der-geest-lorry-inscriptions"
+      "wri-van-der-geest-lorry-inscriptions",
+      "pln-accra"
     ],
     "sources": [
       {
@@ -2569,7 +2666,9 @@
     ],
     "relatedIds": [
       "wri-asafo-adjei-sekondi-vehicle-landscape",
-      "wri-eshun-tarkwa-vehicle-inscriptions"
+      "wri-eshun-tarkwa-vehicle-inscriptions",
+      "pln-takoradi",
+      "pln-tarkwa"
     ],
     "sources": [
       {
@@ -2609,7 +2708,8 @@
       }
     ],
     "relatedIds": [
-      "wri-asafo-adjei-sekondi-vehicle-landscape"
+      "wri-asafo-adjei-sekondi-vehicle-landscape",
+      "pln-takoradi"
     ],
     "sources": [
       {
@@ -2642,7 +2742,8 @@
       }
     ],
     "relatedIds": [
-      "wri-asafo-adjei-sekondi-vehicle-landscape"
+      "wri-asafo-adjei-sekondi-vehicle-landscape",
+      "pln-takoradi"
     ],
     "sources": [
       {
@@ -2675,7 +2776,8 @@
       }
     ],
     "relatedIds": [
-      "wri-asafo-adjei-sekondi-vehicle-landscape"
+      "wri-asafo-adjei-sekondi-vehicle-landscape",
+      "pln-takoradi"
     ],
     "sources": [
       {
@@ -2708,7 +2810,8 @@
       }
     ],
     "relatedIds": [
-      "wri-asafo-adjei-sekondi-vehicle-landscape"
+      "wri-asafo-adjei-sekondi-vehicle-landscape",
+      "pln-takoradi"
     ],
     "sources": [
       {
@@ -2739,7 +2842,8 @@
       }
     ],
     "relatedIds": [
-      "wri-asafo-adjei-sekondi-vehicle-landscape"
+      "wri-asafo-adjei-sekondi-vehicle-landscape",
+      "pln-takoradi"
     ],
     "sources": [
       {
@@ -2771,7 +2875,9 @@
     ],
     "relatedIds": [
       "wri-eshun-tarkwa-vehicle-inscriptions",
-      "wri-asafo-adjei-sekondi-vehicle-landscape"
+      "wri-asafo-adjei-sekondi-vehicle-landscape",
+      "pln-takoradi",
+      "pln-tarkwa"
     ],
     "sources": [
       {
@@ -2817,7 +2923,8 @@
       }
     ],
     "relatedIds": [
-      "wri-eshun-tarkwa-vehicle-inscriptions"
+      "wri-eshun-tarkwa-vehicle-inscriptions",
+      "lng-hausa"
     ],
     "sources": [
       {
@@ -2850,7 +2957,8 @@
       }
     ],
     "relatedIds": [
-      "wri-eshun-tarkwa-vehicle-inscriptions"
+      "wri-eshun-tarkwa-vehicle-inscriptions",
+      "pln-tarkwa"
     ],
     "sources": [
       {
@@ -2883,7 +2991,8 @@
       }
     ],
     "relatedIds": [
-      "wri-eshun-tarkwa-vehicle-inscriptions"
+      "wri-eshun-tarkwa-vehicle-inscriptions",
+      "pln-tarkwa"
     ],
     "sources": [
       {
@@ -2916,7 +3025,8 @@
       }
     ],
     "relatedIds": [
-      "wri-eshun-tarkwa-vehicle-inscriptions"
+      "wri-eshun-tarkwa-vehicle-inscriptions",
+      "pln-tarkwa"
     ],
     "sources": [
       {
@@ -2947,7 +3057,8 @@
       }
     ],
     "relatedIds": [
-      "wri-eshun-tarkwa-vehicle-inscriptions"
+      "wri-eshun-tarkwa-vehicle-inscriptions",
+      "pln-tarkwa"
     ],
     "sources": [
       {
@@ -2978,7 +3089,10 @@
       }
     ],
     "relatedIds": [
-      "wri-kenin-ghanaian-values-in-motion"
+      "wri-kenin-ghanaian-values-in-motion",
+      "pln-accra",
+      "pln-madina",
+      "trn-slogan-god-dey"
     ],
     "sources": [
       {
@@ -3038,7 +3152,8 @@
       }
     ],
     "relatedIds": [
-      "wri-kenin-ghanaian-values-in-motion"
+      "wri-kenin-ghanaian-values-in-motion",
+      "pln-accra"
     ],
     "sources": [
       {
@@ -3068,7 +3183,8 @@
       }
     ],
     "relatedIds": [
-      "wri-kenin-ghanaian-values-in-motion"
+      "wri-kenin-ghanaian-values-in-motion",
+      "pln-accra"
     ],
     "sources": [
       {
@@ -3099,7 +3215,8 @@
     ],
     "relatedIds": [
       "wri-van-der-geest-lorry-inscriptions",
-      "wri-kenin-ghanaian-values-in-motion"
+      "wri-kenin-ghanaian-values-in-motion",
+      "pln-accra"
     ],
     "sources": [
       {
@@ -3141,7 +3258,9 @@
     ],
     "relatedIds": [
       "wri-kenin-ghanaian-values-in-motion",
-      "wri-eshun-tarkwa-vehicle-inscriptions"
+      "wri-eshun-tarkwa-vehicle-inscriptions",
+      "pln-accra",
+      "pln-tarkwa"
     ],
     "sources": [
       {
@@ -3213,7 +3332,9 @@
       }
     ],
     "relatedIds": [
-      "wri-feld-por-por-liner-notes"
+      "wri-feld-por-por-liner-notes",
+      "pln-accra",
+      "crf-paa-joe"
     ],
     "sources": [
       {
@@ -3243,7 +3364,9 @@
       }
     ],
     "relatedIds": [
-      "wri-feld-por-por-liner-notes"
+      "wri-feld-por-por-liner-notes",
+      "trn-slogan-enye-sei-ara",
+      "pln-accra"
     ],
     "sources": [
       {
@@ -3272,7 +3395,8 @@
     ],
     "relatedIds": [
       "wri-hart-african-automobility",
-      "trn-mammy-wagon"
+      "trn-mammy-wagon",
+      "pln-accra"
     ],
     "sources": [
       {

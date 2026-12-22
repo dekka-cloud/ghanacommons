@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "kingdoms",
   "count": 201,
-  "generatedAt": "2026-12-22T16:14:28.999Z",
+  "generatedAt": "2026-12-22T16:23:07.649Z",
   "data": [
     {
       "id": "kng-bono-manso",
@@ -75,7 +75,12 @@
         "kng-techiman",
         "kng-asante",
         "kng-gyaman",
-        "fest-apoo"
+        "fest-apoo",
+        "kng-ohemmaa",
+        "nat-black-volta",
+        "kng-nkoranza",
+        "kng-dormaa",
+        "kng-berekum"
       ],
       "sources": [
         {
@@ -89,7 +94,8 @@
           "url": "https://en.wikipedia.org/wiki/Bono_Manso"
         }
       ],
-      "coordinates": "7.70111° N, 1.84611° W"
+      "coordinates": "7.70111° N, 1.84611° W",
+      "url": "https://ghanacommons.org/kingdoms/bono-manso/"
     },
     {
       "id": "kng-denkyira",
@@ -161,7 +167,17 @@
         "kng-asante",
         "kng-adanse",
         "kng-fante-confederacy",
-        "fest-odwira-denkyira"
+        "fest-odwira-denkyira",
+        "lif-boa-amponsem-iii",
+        "pln-dunkwa-on-offin",
+        "prs-ghana-news-agency",
+        "lif-ntim-gyakari",
+        "kng-agona",
+        "lng-sehwi",
+        "kng-aowin",
+        "kng-wassa",
+        "kng-assin",
+        "kng-twifo"
       ],
       "sources": [
         {
@@ -174,7 +190,8 @@
           "institution": "Ghana News Agency",
           "url": "https://gna.org.gh/2025/10/denkyira-kingdom-installs-26th-king/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/denkyira/"
     },
     {
       "id": "kng-akwamu",
@@ -246,7 +263,17 @@
         "kng-ga-state",
         "kng-asante",
         "fest-akwasidae",
-        "rec-2026-gbc-akwamu-odwira-akyi-akwasidae"
+        "rec-2026-gbc-akwamu-odwira-akyi-akwasidae",
+        "kng-osu",
+        "lif-okomfo-anokye",
+        "pln-asamankese",
+        "pln-akwamufie",
+        "kng-twifo",
+        "kng-agona",
+        "lng-akyem",
+        "pln-accra",
+        "kng-peki",
+        "kng-kwahu"
       ],
       "sources": [
         {
@@ -259,7 +286,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Akwamufie"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/akwamu/"
     },
     {
       "id": "kng-asante",
@@ -434,7 +462,17 @@
         "rec-aodl-asantehene-kramo",
         "rec-aodl-mampong-chiefs",
         "rec-2025-unesco-asante-traditional-buildings",
-        "rec-2017-onu-brasil-asantehene-valongo"
+        "rec-2017-onu-brasil-asantehene-valongo",
+        "lif-osei-tutu-ii",
+        "lif-okomfo-anokye",
+        "kng-denkyira",
+        "lif-prempeh-i",
+        "kng-mampong",
+        "pln-kumasi",
+        "pln-feyiase",
+        "pln-manhyia",
+        "kng-akwamu",
+        "kng-nsuta"
       ],
       "sources": [
         {
@@ -457,7 +495,8 @@
           "institution": "MyJoyOnline",
           "url": "https://www.myjoyonline.com/asanteman-council-the-highest-traditional-authority-in-asante/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/asante/"
     },
     {
       "id": "kng-golden-stool",
@@ -505,7 +544,10 @@
         "rec-2020-bbc-golden-stool-zeinab-badawi",
         "rec-2026-manhyia-golden-stool-27th-anniversary",
         "rec-1922-pathe-silver-stool-princess-mary",
-        "rec-2024-ap-looted-artifacts-returned"
+        "rec-2024-ap-looted-artifacts-returned",
+        "lif-okomfo-anokye",
+        "lif-yaa-asantewaa",
+        "lif-prempeh-ii"
       ],
       "sources": [
         {
@@ -518,7 +560,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Anglo-Ashanti_wars"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/golden-stool/"
     },
     {
       "id": "kng-battle-of-feyiase",
@@ -553,7 +596,11 @@
         "plc-feyiase",
         "kng-asante",
         "kng-denkyira",
-        "plc-abankeseso"
+        "plc-abankeseso",
+        "lif-ntim-gyakari",
+        "pln-huni-valley",
+        "pln-feyiase",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -566,7 +613,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Kingdom_of_Denkyira"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/battle-of-feyiase/"
     },
     {
       "id": "kng-battle-of-nsamankow",
@@ -599,7 +647,10 @@
       "relatedIds": [
         "kng-asante",
         "kng-battle-of-katamanso",
-        "kng-fante-confederacy"
+        "kng-fante-confederacy",
+        "kng-oguaa",
+        "clo-bonsu",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -612,7 +663,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Anglo-Ashanti_wars"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/battle-of-nsamankow/"
     },
     {
       "id": "kng-battle-of-katamanso",
@@ -656,7 +708,15 @@
         "kng-ga-state",
         "kng-akyem-abuakwa",
         "kng-asante",
-        "kng-battle-of-nsamankow"
+        "kng-battle-of-nsamankow",
+        "kng-denkyira",
+        "pln-katamanso",
+        "nat-pra-river",
+        "lng-agotime",
+        "lng-akyem",
+        "kng-akwamu",
+        "pln-dodowa",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -669,7 +729,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Anglo-Ashanti_wars"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/battle-of-katamanso/"
     },
     {
       "id": "kng-bond-of-1844",
@@ -703,7 +764,8 @@
         "kng-asante",
         "wri-sarbah-fanti-national-constitution",
         "wri-casely-hayford-institutions",
-        "plc-gothic-house-cape-coast"
+        "plc-gothic-house-cape-coast",
+        "kng-oguaa"
       ],
       "sources": [
         {
@@ -716,7 +778,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Fante_Confederacy"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/bond-of-1844/"
     },
     {
       "id": "kng-sagrenti-war",
@@ -763,7 +826,12 @@
         "wri-reade-ashantee-campaign",
         "wri-brackenbury-ashanti-war",
         "wri-further-papers-ashantee-invasion-1874",
-        "wri-henty-by-sheer-pluck"
+        "wri-henty-by-sheer-pluck",
+        "lif-kofi-karikari",
+        "kng-oguaa",
+        "kng-edina",
+        "pln-kumasi",
+        "pln-fomena"
       ],
       "sources": [
         {
@@ -781,7 +849,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Adanse"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/sagrenti-war/"
     },
     {
       "id": "kng-exile-of-prempeh",
@@ -827,7 +896,11 @@
         "wri-musgrave-to-kumassi-with-scott",
         "wri-tordoff-ashanti-prempehs",
         "rec-2018-bbc-yaa-asantewaa",
-        "rec-2020-bbc-golden-stool-zeinab-badawi"
+        "rec-2020-bbc-golden-stool-zeinab-badawi",
+        "lif-prempeh-i",
+        "lif-yaa-asantewaa",
+        "lif-yaa-akyaa",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -845,7 +918,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_rulers_of_Asante"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/exile-of-prempeh/"
     },
     {
       "id": "kng-yaa-asantewaa-war",
@@ -893,7 +967,12 @@
         "kng-asante",
         "wri-armitage-ashanti-campaign",
         "wri-willcocks-kabul-to-kumassi",
-        "rec-2018-bbc-yaa-asantewaa"
+        "rec-2018-bbc-yaa-asantewaa",
+        "lif-yaa-asantewaa",
+        "kng-ejisu",
+        "lif-prempeh-i",
+        "pln-kumasi",
+        "lng-hausa"
       ],
       "sources": [
         {
@@ -911,7 +990,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Anglo-Ashanti_wars"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/yaa-asantewaa-war/"
     },
     {
       "id": "kng-return-of-prempeh",
@@ -947,7 +1027,10 @@
         "kng-asante-confederacy-restored",
         "kng-asante",
         "dir-manhyia-palace-museum",
-        "rec-2024-opemsuo-prempeh-return-centenary"
+        "rec-2024-opemsuo-prempeh-return-centenary",
+        "lif-prempeh-i",
+        "pln-kumasi",
+        "pln-manhyia"
       ],
       "sources": [
         {
@@ -970,7 +1053,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Anglo-Ashanti_wars"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/return-of-prempeh/"
     },
     {
       "id": "kng-asante-confederacy-restored",
@@ -1005,7 +1089,13 @@
         "kng-return-of-prempeh",
         "kng-national-house-of-chiefs",
         "wri-tordoff-ashanti-prempehs",
-        "wri-busia-position-of-the-chief"
+        "wri-busia-position-of-the-chief",
+        "sch-kwame-nkrumah-university-of-science-and-technology",
+        "sch-prempeh-college",
+        "lif-prempeh-i",
+        "lif-prempeh-ii",
+        "pln-kumasi",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1023,7 +1113,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Ashanti_Confederacy"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/asante-confederacy-restored/"
     },
     {
       "id": "kng-dagbon",
@@ -1147,7 +1238,17 @@
         "rec-talking-drums-dagbon-2021",
         "rec-nagbiegu-zugu-palace-2022",
         "rec-damba-tamale-2024",
-        "rec-yoo-naa-gonje-2019"
+        "rec-yoo-naa-gonje-2019",
+        "his-german-togoland",
+        "lif-yakubu-andani-ii",
+        "lif-naa-gbewaa",
+        "lng-konkomba",
+        "kng-savelugu",
+        "kng-yendi-elders",
+        "lng-dagbani",
+        "pln-yendi",
+        "kng-gonja",
+        "kng-karaga"
       ],
       "sources": [
         {
@@ -1170,7 +1271,8 @@
           "institution": "MyJoyOnline",
           "url": "https://www.myjoyonline.com/yaa-naa-abubakari-ii-laid-to-rest-at-dawn-in-yendi-as-dagbon-enters-mourning-period/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/dagbon/"
     },
     {
       "id": "kng-yendi-crisis",
@@ -1208,7 +1310,11 @@
         "wri-owusu-mensah-dagbon-regency",
         "rec-2019-joynews-yaa-naa-andani-funeral",
         "rec-2019-joynews-dagbon-a-new-era-1",
-        "rec-2019-joynews-dagbon-a-new-era-2"
+        "rec-2019-joynews-dagbon-a-new-era-2",
+        "lif-yakubu-andani-ii",
+        "kng-skin",
+        "pln-yendi",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1226,7 +1332,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Kingdom_of_Dagbon"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/yendi-crisis/"
     },
     {
       "id": "kng-dagbon-settlement",
@@ -1281,7 +1388,17 @@
         "rec-2019-joynews-yaa-naa-andani-funeral",
         "rec-2019-joynews-ya-na-investiture",
         "rec-2019-joynews-dagbon-a-new-era-1",
-        "rec-2019-joynews-dagbon-a-new-era-2"
+        "rec-2019-joynews-dagbon-a-new-era-2",
+        "lif-osei-tutu-ii",
+        "lif-nana-akufo-addo",
+        "lif-yakubu-andani-ii",
+        "lif-togbe-afede-xiv",
+        "kng-savelugu",
+        "kng-yendi-elders",
+        "kng-gushegu",
+        "lif-gariba-ii",
+        "lif-john-mahama",
+        "lif-ndewura-jakpa"
       ],
       "sources": [
         {
@@ -1304,7 +1421,8 @@
           "institution": "MyJoyOnline",
           "url": "https://www.myjoyonline.com/yaa-naa-abubakari-ii-laid-to-rest-at-dawn-in-yendi-as-dagbon-enters-mourning-period/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/dagbon-settlement/"
     },
     {
       "id": "kng-mamprugu",
@@ -1372,7 +1490,16 @@
         "sto-mamprusi-yantaure-and-the-ruling-house-of-nalerigu",
         "sto-mamprusi-the-wall-of-nalerigu",
         "sto-talensi-how-the-chiefs-of-tongo-came-from-mamprugu",
-        "fest-damba"
+        "fest-damba",
+        "kng-northern-territories-protectorate",
+        "lng-mampruli",
+        "pln-nalerigu",
+        "lif-naa-gbewaa",
+        "nat-white-volta",
+        "kng-bawku",
+        "pln-gambaga",
+        "lng-moore",
+        "lng-dyula"
       ],
       "sources": [
         {
@@ -1395,7 +1522,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Gambaga"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/mamprugu/"
     },
     {
       "id": "kng-nanun",
@@ -1455,7 +1583,13 @@
         "cus-nanumba-zuu-regency",
         "fest-damba",
         "fest-bugum",
-        "fest-kpini-chugu"
+        "fest-kpini-chugu",
+        "pln-bimbilla",
+        "lif-naa-gbewaa",
+        "lng-konkomba",
+        "pln-chamba",
+        "lng-anufo",
+        "lng-nawuri"
       ],
       "sources": [
         {
@@ -1468,7 +1602,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Bimbilla"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/nanun/"
     },
     {
       "id": "kng-gonja",
@@ -1572,7 +1707,17 @@
         "wri-goody-contexts-of-kinship",
         "wri-dawda-gonja-succession",
         "wri-levtzion-muslims-chiefs",
-        "rec-2023-citi-yagbonwura-outdoored"
+        "rec-2023-citi-yagbonwura-outdoored",
+        "lif-ndewura-jakpa",
+        "lng-gonja",
+        "pln-damongo",
+        "pln-buipe",
+        "kng-wasipe",
+        "kng-kpembe",
+        "kng-tuluwe",
+        "kng-kusawgu",
+        "pln-salaga",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -1605,7 +1750,8 @@
           "institution": "International Journal of Development and Sustainability",
           "url": "https://isdsnet.com/ijds/articles/v14n12-01/ijds-v14n12-01.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/gonja/"
     },
     {
       "id": "kng-bole",
@@ -1646,7 +1792,12 @@
         "kng-buipe",
         "kng-wala",
         "cus-gonja-yagbonwura-rotation",
-        "plc-begho"
+        "plc-begho",
+        "lif-ndewura-jakpa",
+        "lng-dyula",
+        "kng-asante",
+        "kng-tuluwe",
+        "kng-kpembe"
       ],
       "sources": [
         {
@@ -1664,7 +1815,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Ndewura_Jakpa"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/bole/"
     },
     {
       "id": "kng-buipe",
@@ -1695,7 +1847,11 @@
         "plc-old-buipe",
         "kng-gonja",
         "kng-bole",
-        "cus-gonja-yagbonwura-rotation"
+        "cus-gonja-yagbonwura-rotation",
+        "lif-ndewura-jakpa",
+        "nat-black-volta",
+        "pln-buipe",
+        "pln-kafaba"
       ],
       "sources": [
         {
@@ -1718,7 +1874,8 @@
           "institution": "International Journal of Development and Sustainability",
           "url": "https://isdsnet.com/ijds/articles/v14n12-01/ijds-v14n12-01.pdf"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/buipe/"
     },
     {
       "id": "kng-wala",
@@ -1779,7 +1936,11 @@
         "wri-bin-salih-waala-chieftaincy",
         "rec-2021-joynews-wa-naa-palace",
         "rec-2024-joynews-wa-naa-damba",
-        "rec-history-of-wa-2026"
+        "rec-history-of-wa-2026",
+        "dir-gmmb",
+        "nat-kulpawn-river",
+        "lng-mampruli",
+        "nat-black-volta"
       ],
       "sources": [
         {
@@ -1802,7 +1963,8 @@
           "institution": "Asian Journal of Social Science Studies",
           "url": "http://journal.julypress.com/index.php/ajsss/article/download/426/322"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/wala/"
     },
     {
       "id": "kng-akyem-abuakwa",
@@ -1894,7 +2056,17 @@
         "cus-akyem-kotoku-installation",
         "fest-ohum",
         "kng-ohemmaa",
-        "rec-2022-adom-ofori-panin-fie"
+        "rec-2022-adom-ofori-panin-fie",
+        "lif-ofori-atta-i",
+        "his-legislative-council-1850",
+        "plc-achimota-school",
+        "kng-akyem-kotoku",
+        "kng-akyem-bosome",
+        "lif-osei-tutu",
+        "lif-prempeh-i",
+        "pln-katamanso",
+        "lng-akyem",
+        "pln-kibi"
       ],
       "sources": [
         {
@@ -1917,7 +2089,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Ofori_Atta_I"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/akyem-abuakwa/"
     },
     {
       "id": "kng-fante-confederacy",
@@ -1988,7 +2161,15 @@
         "fest-fetu",
         "fest-borbor-mfantse-amansi",
         "wri-sarbah-fanti-national-constitution",
-        "wri-casely-hayford-institutions"
+        "wri-casely-hayford-institutions",
+        "kng-mankessim",
+        "kng-nkusukum",
+        "kng-ekumfi",
+        "kng-anomabo",
+        "kng-asante",
+        "kng-edina",
+        "kng-effutu",
+        "pln-komenda"
       ],
       "sources": [
         {
@@ -2001,7 +2182,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Mankessim"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/fante-confederacy/"
     },
     {
       "id": "kng-ga-state",
@@ -2083,7 +2265,17 @@
         "rec-1966-ap-homowo-accra",
         "rec-2015-tv3-new-ga-mantse",
         "rec-1949-pathe-durbar-at-accra",
-        "rec-nungua-kpledzoo-2019"
+        "rec-nungua-kpledzoo-2019",
+        "lif-tackie-tawiah-iii",
+        "pln-katamanso",
+        "pln-accra",
+        "kng-teshie",
+        "kng-nungua",
+        "pln-ayawaso",
+        "kng-la",
+        "lng-agotime",
+        "lng-akyem",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -2106,7 +2298,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Katamanso_War"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/ga-state/"
     },
     {
       "id": "kng-anlo",
@@ -2195,7 +2388,13 @@
         "wri-greene-upper-slave-coast",
         "wri-nukunya-anlo-kinship",
         "rec-2024-veritas-anlo-silver-jubilee-durbar",
-        "rec-koetting-146493"
+        "rec-koetting-146493",
+        "lif-togbi-sri",
+        "pln-anloga",
+        "pln-aflao",
+        "kng-dzodze",
+        "kng-klikor",
+        "kng-fiaga"
       ],
       "sources": [
         {
@@ -2223,7 +2422,8 @@
           "institution": "Graphic Online",
           "url": "https://www.graphic.com.gh/features/features/people-and-places-anlo-kingdom.html"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/anlo/"
     },
     {
       "id": "kng-akuapem",
@@ -2300,7 +2500,15 @@
         "rec-tutu-queen-mother-palace",
         "rec-tutu-gyaasehene-palace",
         "rec-tutu-ankobeahene-palace",
-        "rec-tutu-talking-drum"
+        "rec-tutu-talking-drum",
+        "pln-accra",
+        "pln-larteh",
+        "pln-abiriw",
+        "pln-adukrom",
+        "lng-akyem",
+        "clo-akuffo",
+        "kng-abrafo",
+        "lng-cherepon"
       ],
       "sources": [
         {
@@ -2318,7 +2526,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/List_of_rulers_of_the_Akan_state_of_Akuapem"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/akuapem/"
     },
     {
       "id": "kng-kwahu",
@@ -2370,7 +2579,14 @@
         "kng-destoolment",
         "kng-regional-houses-of-chiefs",
         "fest-kwahu-easter",
-        "wri-ramseyer-four-years"
+        "wri-ramseyer-four-years",
+        "nat-lake-volta",
+        "kng-denkyira",
+        "kng-new-juaben",
+        "pln-abetifi",
+        "kng-agona",
+        "pln-mpraeso",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -2383,7 +2599,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Abetifi"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/kwahu/"
     },
     {
       "id": "kng-krobo",
@@ -2437,7 +2654,14 @@
         "fest-ngmayem",
         "wri-brown-manya-krobo-queen-mothers",
         "wri-affum-beads-krobo-culture",
-        "rec-krobo-dipo-odumase-2014"
+        "rec-krobo-dipo-odumase-2014",
+        "plc-krobo-mountain",
+        "lif-emmanuel-mate-kole",
+        "fest-kloyosikplem",
+        "lng-klogbi",
+        "lng-dangme",
+        "kng-konor",
+        "pln-somanya"
       ],
       "sources": [
         {
@@ -2450,7 +2674,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Odumase-Krobo"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/krobo/"
     },
     {
       "id": "kng-ada",
@@ -2501,7 +2726,11 @@
         "fest-asafotufiam",
         "kng-asafo",
         "kng-krobo",
-        "kng-battle-of-katamanso"
+        "kng-battle-of-katamanso",
+        "lng-dangme",
+        "pln-big-ada",
+        "kng-tongu",
+        "pln-battor"
       ],
       "sources": [
         {
@@ -2519,7 +2748,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Ada_Foah"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/ada/"
     },
     {
       "id": "kng-akwamu-seizes-christiansborg",
@@ -2554,7 +2784,10 @@
         "plc-osu-castle",
         "plc-akwamufie-palace",
         "kng-akwamu",
-        "kng-ga-state"
+        "kng-ga-state",
+        "kng-osu",
+        "pln-akwamufie",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2567,7 +2800,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Akwamu_Empire"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/akwamu-seizes-christiansborg/"
     },
     {
       "id": "kng-fall-of-akwamu",
@@ -2593,7 +2827,10 @@
         "kng-akyem-abuakwa",
         "kng-akuapem",
         "kng-ga-state",
-        "plc-akwamufie-palace"
+        "plc-akwamufie-palace",
+        "pln-akwamufie",
+        "lng-akyem",
+        "kng-agona"
       ],
       "sources": [
         {
@@ -2606,7 +2843,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Akropong"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/fall-of-akwamu/"
     },
     {
       "id": "kng-nzema",
@@ -2649,7 +2887,13 @@
         "plc-fort-apollonia",
         "fest-kundum",
         "dir-eap569-nzema-land",
-        "kng-wassa"
+        "kng-wassa",
+        "dir-nzema-museum-fort-apollonia",
+        "lng-nzema",
+        "pln-beyin",
+        "lng-ghanaian-english",
+        "kng-asante",
+        "kng-ahanta"
       ],
       "sources": [
         {
@@ -2672,7 +2916,8 @@
           "institution": "Ghana Museums and Monuments Board",
           "url": "https://gmmb.gov.gh/fort-apollonia-beyin-1768/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/nzema/"
     },
     {
       "id": "kng-sefwi-wiawso",
@@ -2720,7 +2965,14 @@
       "relatedIds": [
         "kng-denkyira",
         "kng-asante",
-        "fest-elluo-anhwiaso"
+        "fest-elluo-anhwiaso",
+        "kng-sefwi-anhwiaso",
+        "nat-tano-river",
+        "lng-sehwi",
+        "kng-adanse",
+        "kng-aowin",
+        "pln-sefwi-wiawso",
+        "fest-alluolue"
       ],
       "sources": [
         {
@@ -2733,7 +2985,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Sefwi_people"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/sefwi-wiawso/"
     },
     {
       "id": "kng-wassa",
@@ -2774,7 +3027,10 @@
         "kng-destoolment",
         "kng-regional-houses-of-chiefs",
         "kng-nzema",
-        "fest-odwira-mpohor"
+        "fest-odwira-mpohor",
+        "pln-wassa-akropong",
+        "lng-wasa",
+        "pln-tarkwa"
       ],
       "sources": [
         {
@@ -2797,7 +3053,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Kingdom_of_Denkyira"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/wassa/"
     },
     {
       "id": "kng-gyaman",
@@ -2853,7 +3110,15 @@
         "kng-bono-manso",
         "kng-techiman",
         "plc-begho",
-        "art-adinkra-adinkrahene"
+        "art-adinkra-adinkrahene",
+        "nat-black-volta",
+        "kng-dormaa",
+        "kng-akwamu",
+        "lng-kulango",
+        "kng-banda",
+        "lng-ligbi",
+        "lng-french",
+        "kng-sampa"
       ],
       "sources": [
         {
@@ -2866,7 +3131,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Techiman"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/gyaman/"
     },
     {
       "id": "kng-techiman",
@@ -2904,7 +3170,10 @@
         "kng-asante",
         "fest-apoo",
         "plc-techiman-market",
-        "plc-kwaku-firi-shrine"
+        "plc-kwaku-firi-shrine",
+        "lif-prempeh-i",
+        "pln-kumasi",
+        "kng-gonja"
       ],
       "sources": [
         {
@@ -2917,7 +3186,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Bono_State"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/techiman/"
     },
     {
       "id": "kng-adanse",
@@ -2995,7 +3265,14 @@
         "kng-sagrenti-war",
         "kng-okyeame",
         "kng-destoolment",
-        "fest-dwira-adansi"
+        "fest-dwira-adansi",
+        "kng-treaty-of-fomena",
+        "pln-dompoase-adansi",
+        "pln-kumasi",
+        "lng-akyem",
+        "kng-assin",
+        "pln-fomena",
+        "kng-edina"
       ],
       "sources": [
         {
@@ -3008,7 +3285,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Fomena"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/adanse/"
     },
     {
       "id": "kng-stool",
@@ -3071,7 +3349,8 @@
         "rec-2015-tv3-new-ga-mantse",
         "rec-1995-ina-the-golden-stool",
         "rec-1950-movietone-ashanti-stool-returned",
-        "rec-aodl-pinkyendomkohene"
+        "rec-aodl-pinkyendomkohene",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -3099,7 +3378,8 @@
           "institution": "Constitute Project",
           "url": "https://www.constituteproject.org/constitution/Ghana_1996"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/stool/"
     },
     {
       "id": "kng-skin",
@@ -3161,7 +3441,12 @@
         "rec-yoo-naa-nagbegu-2021",
         "rec-praise-singer-chief-2020",
         "rec-warriors-chief-funeral-2021",
-        "rec-1961-pathe-queen-in-north-ghana"
+        "rec-1961-pathe-queen-in-north-ghana",
+        "kng-regional-houses-of-chiefs",
+        "pln-bimbilla",
+        "lng-mampruli",
+        "lng-dagbani",
+        "pln-yendi"
       ],
       "sources": [
         {
@@ -3179,7 +3464,8 @@
           "institution": "Constitute Project",
           "url": "https://www.constituteproject.org/constitution/Ghana_1996"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/skin/"
     },
     {
       "id": "kng-ohemmaa",
@@ -3269,7 +3555,13 @@
         "rec-1922-pathe-silver-stool-princess-mary",
         "rec-1950-movietone-ashanti-stool-returned",
         "rec-tutu-queen-mother-palace",
-        "rec-tutu-mmabaahemea"
+        "rec-tutu-mmabaahemea",
+        "lif-afia-kobi-serwaa-ampem",
+        "kng-national-house-of-chiefs",
+        "lif-konadu-yiadom-iii",
+        "lif-yaa-asantewaa",
+        "pln-kumasi",
+        "kng-ejisu"
       ],
       "sources": [
         {
@@ -3292,7 +3584,8 @@
           "institution": "Constitute Project",
           "url": "https://www.constituteproject.org/constitution/Ghana_1996"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/ohemmaa/"
     },
     {
       "id": "kng-okyeame",
@@ -3343,7 +3636,9 @@
         "cus-ghana-libation",
         "wri-yankah-speaking-for-the-chief",
         "rec-2026-manhyia-okyeame-kofi-nti-destooled",
-        "rec-tutu-talking-drum"
+        "rec-tutu-talking-drum",
+        "lng-ghanaian-english",
+        "prs-okyeame-magazine"
       ],
       "sources": [
         {
@@ -3361,7 +3656,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Adanse"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/okyeame/"
     },
     {
       "id": "kng-akan-divisional-chiefs",
@@ -3439,7 +3735,10 @@
         "rec-aodl-mampong-chiefs",
         "rec-aodl-asokore-mamponghene",
         "rec-bonwire-chief-palanquin-2024",
-        "rec-bonwire-homage-2024"
+        "rec-bonwire-homage-2024",
+        "kng-gyaasehene",
+        "kng-mampong",
+        "pln-abetifi"
       ],
       "sources": [
         {
@@ -3452,7 +3751,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Kwahu"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/akan-divisional-chiefs/"
     },
     {
       "id": "kng-asafo",
@@ -3516,7 +3816,12 @@
         "kng-ada",
         "kng-akan-divisional-chiefs",
         "rec-2021-hearst-asafo-flags",
-        "rec-2015-icaca-oguaa-asafo-sounds"
+        "rec-2015-icaca-oguaa-asafo-sounds",
+        "kng-oguaa",
+        "lif-john-konny",
+        "pln-asafo-kumasi",
+        "pln-takoradi",
+        "kng-edina"
       ],
       "sources": [
         {
@@ -3529,7 +3834,8 @@
           "institution": "Asafotufiami",
           "url": "https://asafotufiami.wordpress.com/about/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/asafo/"
     },
     {
       "id": "kng-national-house-of-chiefs",
@@ -3575,7 +3881,8 @@
           "institution": "Constitute Project",
           "url": "https://www.constituteproject.org/constitution/Ghana_1996"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/national-house-of-chiefs/"
     },
     {
       "id": "kng-regional-houses-of-chiefs",
@@ -3627,7 +3934,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Kwahu"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/regional-houses-of-chiefs/"
     },
     {
       "id": "kng-constitution-1992-chieftaincy",
@@ -3670,7 +3978,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Constitution_of_Ghana"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/constitution-1992-chieftaincy/"
     },
     {
       "id": "kng-destoolment",
@@ -3710,7 +4019,9 @@
         "kng-adanse",
         "kng-regional-houses-of-chiefs",
         "cus-ghana-chieftaincy-act",
-        "rec-2026-manhyia-okyeame-kofi-nti-destooled"
+        "rec-2026-manhyia-okyeame-kofi-nti-destooled",
+        "kng-national-house-of-chiefs",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -3733,7 +4044,8 @@
           "institution": "Constitute Project",
           "url": "https://www.constituteproject.org/constitution/Ghana_1996"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/destoolment/"
     },
     {
       "id": "kng-kingmakers",
@@ -3787,7 +4099,14 @@
         "cus-dagomba-ya-na-enskinment",
         "cus-akyem-abuakwa-okyenhene-nomination",
         "cus-asante-enstoolment",
-        "wri-owusu-mensah-dagbon-kingmakers"
+        "wri-owusu-mensah-dagbon-kingmakers",
+        "lif-gariba-ii",
+        "plc-gbewaa-palace",
+        "kng-yendi-elders",
+        "lif-yakubu-andani-ii",
+        "kng-gushegu",
+        "kng-dagbon",
+        "kng-savelugu"
       ],
       "sources": [
         {
@@ -3810,7 +4129,8 @@
           "institution": "Kwame AI case archive",
           "url": "https://eskwai.kwame.ai/archives/gh/cases/republic-v-akim-abuakwa-traditional-council-ex-parte-sakyiraa-ii-1976"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/kingmakers/"
     },
     {
       "id": "kng-tindana",
@@ -3852,7 +4172,10 @@
         "kng-dagbon",
         "kng-skin",
         "plc-naa-gbewaa-shrine",
-        "kng-mamprugu"
+        "kng-mamprugu",
+        "lng-konkomba",
+        "lng-dagbani",
+        "kng-karaga"
       ],
       "sources": [
         {
@@ -3870,7 +4193,8 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Naa_Gbewaa"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/tindana/"
     },
     {
       "id": "kng-savelugu",
@@ -3927,7 +4251,8 @@
         "kng-dagbon-settlement",
         "kng-skin",
         "plc-savelugu-market",
-        "ppl-zabarma"
+        "ppl-zabarma",
+        "pln-yendi"
       ],
       "sources": [
         {
@@ -3955,7 +4280,8 @@
           "license": "Public law of Ghana",
           "year": "1987"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/savelugu/"
     },
     {
       "id": "kng-karaga",
@@ -4001,7 +4327,8 @@
         "kng-mion",
         "kng-kumbungu",
         "kng-skin",
-        "kng-regional-houses-of-chiefs"
+        "kng-regional-houses-of-chiefs",
+        "pln-yendi"
       ],
       "sources": [
         {
@@ -4029,7 +4356,8 @@
           "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/N-R-House-of-Chiefs-give-Karaga-Regent-48-hours-to-vacate-Karaga-Palace-1693295",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/karaga/"
     },
     {
       "id": "kng-mion",
@@ -4075,7 +4403,8 @@
         "kng-savelugu",
         "kng-karaga",
         "kng-yendi-crisis",
-        "kng-skin"
+        "kng-skin",
+        "pln-yendi"
       ],
       "sources": [
         {
@@ -4108,7 +4437,8 @@
           "url": "https://en.wikipedia.org/wiki/Mion_District",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/mion/"
     },
     {
       "id": "kng-tolon",
@@ -4152,7 +4482,8 @@
         "kng-dagbon",
         "kng-kumbungu",
         "plc-gbewaa-palace",
-        "kng-skin"
+        "kng-skin",
+        "pln-yendi"
       ],
       "sources": [
         {
@@ -4175,7 +4506,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2019"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/tolon/"
     },
     {
       "id": "kng-kumbungu",
@@ -4219,7 +4551,9 @@
         "kng-dagbon",
         "kng-tolon",
         "kng-karaga",
-        "kng-dagbon-settlement"
+        "kng-dagbon-settlement",
+        "lif-yakubu-andani-ii",
+        "pln-yendi"
       ],
       "sources": [
         {
@@ -4241,7 +4575,8 @@
           "url": "https://adrummerstestament.com/2/2-06_Chieftaincy_in_Dagbon.pdf",
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/kumbungu/"
     },
     {
       "id": "kng-gushegu",
@@ -4275,7 +4610,9 @@
         "kng-dagbon",
         "kng-kingmakers",
         "kng-dagbon-settlement",
-        "plc-gbewaa-palace"
+        "plc-gbewaa-palace",
+        "kng-yendi-elders",
+        "kng-tolon"
       ],
       "sources": [
         {
@@ -4303,7 +4640,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2019"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/gushegu/"
     },
     {
       "id": "kng-nanton",
@@ -4373,7 +4711,8 @@
           "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Nanton-Chief-appeals-to-government-to-remove-usurper-785470",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/nanton/"
     },
     {
       "id": "kng-kpembe",
@@ -4425,7 +4764,11 @@
         "plc-salaga",
         "lif-ndewura-jakpa",
         "cus-gonja-yagbonwura-rotation",
-        "kng-bole"
+        "kng-bole",
+        "lif-ja-braimah",
+        "pln-salaga",
+        "lng-dagbani",
+        "kng-nanun"
       ],
       "sources": [
         {
@@ -4455,7 +4798,8 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words.",
           "year": "2020"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/kpembe/"
     },
     {
       "id": "kng-salaga-civil-war",
@@ -4499,7 +4843,10 @@
         "kng-gonja",
         "kng-dagbon",
         "kng-nanun",
-        "plc-salaga"
+        "plc-salaga",
+        "lng-dagbani",
+        "pln-salaga",
+        "pln-yendi"
       ],
       "sources": [
         {
@@ -4508,7 +4855,8 @@
           "url": "https://d.lib.msu.edu/asrv/73/OBJ/download",
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/salaga-civil-war/"
     },
     {
       "id": "kng-wasipe",
@@ -4562,7 +4910,10 @@
         "plc-daboya",
         "lif-ndewura-jakpa",
         "cus-gonja-yagbonwura-rotation",
-        "kng-dagbon"
+        "kng-dagbon",
+        "nat-white-volta",
+        "lng-tampulma",
+        "lng-dagbani"
       ],
       "sources": [
         {
@@ -4590,7 +4941,8 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words.",
           "year": "2020"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/wasipe/"
     },
     {
       "id": "kng-tuluwe",
@@ -4634,7 +4986,8 @@
         "kng-gonja",
         "kng-bole",
         "cus-gonja-yagbonwura-rotation",
-        "lif-ndewura-jakpa"
+        "lif-ndewura-jakpa",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -4663,7 +5016,8 @@
           "url": "https://en.wikipedia.org/wiki/Kingdom_of_Gonja",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/tuluwe/"
     },
     {
       "id": "kng-kusawgu",
@@ -4707,7 +5061,9 @@
         "kng-gonja",
         "kng-tuluwe",
         "kng-dagbon-settlement",
-        "cus-gonja-yagbonwura-rotation"
+        "cus-gonja-yagbonwura-rotation",
+        "lif-ndewura-jakpa",
+        "kng-dagbon"
       ],
       "sources": [
         {
@@ -4736,7 +5092,8 @@
           "url": "https://www.modernghana.com/news/797924/a-rejoinder-the-bole-and-kong-schism-all-you-need-to-know.html",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/kusawgu/"
     },
     {
       "id": "kng-bunkpurugu",
@@ -4775,7 +5132,8 @@
         "kng-mamprugu",
         "cus-bimoba-marriage",
         "nam-bimoba-chiefship",
-        "kng-national-house-of-chiefs"
+        "kng-national-house-of-chiefs",
+        "lng-bimoba"
       ],
       "sources": [
         {
@@ -4798,7 +5156,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/bunkpurugu/"
     },
     {
       "id": "kng-chereponi",
@@ -4834,7 +5193,11 @@
         "kng-dagbon",
         "kng-mamprugu",
         "kng-gonja",
-        "ppl-konkomba"
+        "ppl-konkomba",
+        "lng-konkomba",
+        "lng-anufo",
+        "pln-gambaga",
+        "pln-saboba"
       ],
       "sources": [
         {
@@ -4863,7 +5226,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/chereponi/"
     },
     {
       "id": "kng-kpandai",
@@ -4905,7 +5269,12 @@
         "kng-kpembe",
         "plc-salaga",
         "dir-nawuri-dictionary",
-        "kng-konkomba-nanumba-war"
+        "kng-konkomba-nanumba-war",
+        "his-german-togoland",
+        "lng-konkomba",
+        "lng-nawuri",
+        "kng-krachi",
+        "pln-salaga"
       ],
       "sources": [
         {
@@ -4933,7 +5302,8 @@
           "url": "https://en.wikipedia.org/wiki/Kpandai",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/kpandai/"
     },
     {
       "id": "kng-konkomba-nanumba-war",
@@ -4968,7 +5338,11 @@
         "kng-kpandai",
         "fest-guinea-corn-saboba",
         "cus-konkomba-utindaan",
-        "kng-national-house-of-chiefs"
+        "kng-national-house-of-chiefs",
+        "lng-konkomba",
+        "pln-bimbilla",
+        "lng-dagbani",
+        "pln-saboba"
       ],
       "sources": [
         {
@@ -4995,7 +5369,8 @@
           "url": "https://scholarlypublications.universiteitleiden.nl/access/item%3A2870314/view",
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/konkomba-nanumba-war/"
     },
     {
       "id": "kng-bolgatanga",
@@ -5056,7 +5431,8 @@
         "crf-bolgatanga",
         "dir-elar-gurene-oral-genres",
         "kng-bongo",
-        "kng-skin"
+        "kng-skin",
+        "lng-farefare"
       ],
       "sources": [
         {
@@ -5085,7 +5461,8 @@
           "url": "https://en.wikipedia.org/wiki/Bolgatanga",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/bolgatanga/"
     },
     {
       "id": "kng-navrongo",
@@ -5140,7 +5517,10 @@
         "kng-paga",
         "kng-chiana",
         "plc-navrongo-cathedral",
-        "kng-northern-territories-protectorate"
+        "kng-northern-territories-protectorate",
+        "lng-kasem",
+        "lng-nankani",
+        "pln-navrongo"
       ],
       "sources": [
         {
@@ -5162,7 +5542,8 @@
           "url": "https://en.wikipedia.org/wiki/Navrongo",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/navrongo/"
     },
     {
       "id": "kng-sandema",
@@ -5221,7 +5602,10 @@
         "dir-buluk-bulsa",
         "cus-builsa-funeral",
         "fest-faagu-chuchuliga",
-        "kng-navrongo"
+        "kng-navrongo",
+        "pln-chuchuliga",
+        "pln-sandema",
+        "lng-buli"
       ],
       "sources": [
         {
@@ -5248,7 +5632,8 @@
           "url": "https://buluk.de/new?page_id=4576",
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/sandema/"
     },
     {
       "id": "kng-bawku",
@@ -5292,7 +5677,9 @@
       "relatedIds": [
         "kng-mamprugu",
         "cus-kusasi-sul",
-        "kng-tindana"
+        "kng-tindana",
+        "lng-mampruli",
+        "kng-skin"
       ],
       "sources": [
         {
@@ -5321,7 +5708,8 @@
           "url": "https://journals.co.za/doi/10.4314/contjas.v11i2.1",
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/bawku/"
     },
     {
       "id": "kng-chiana",
@@ -5360,7 +5748,10 @@
         "kng-navrongo",
         "kng-paga",
         "kng-regional-houses-of-chiefs",
-        "kng-sandema"
+        "kng-sandema",
+        "kng-bongo",
+        "lng-kasem",
+        "pln-sandema"
       ],
       "sources": [
         {
@@ -5382,7 +5773,8 @@
           "url": "https://mwbonline.org/court-case-against-chiana-pio-sakoti-naba-logs-out-after-tongraans-defeat",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/chiana/"
     },
     {
       "id": "kng-bongo",
@@ -5431,7 +5823,12 @@
       "relatedIds": [
         "kng-mamprugu",
         "kng-bolgatanga",
-        "kng-tindana"
+        "kng-tindana",
+        "sch-university-of-ghana",
+        "pln-nalerigu",
+        "lng-farefare",
+        "lng-bissa",
+        "food-abongo"
       ],
       "sources": [
         {
@@ -5454,7 +5851,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/bongo/"
     },
     {
       "id": "kng-nangodi",
@@ -5515,7 +5913,8 @@
           "url": "https://www.researchgate.net/publication/291029543_Small-Scale_and_Industrial_Gold_Mining_Histories_in_Nangodi_Upper_East_Region_Ghana",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/nangodi/"
     },
     {
       "id": "kng-asumegya",
@@ -5572,7 +5971,13 @@
         "kng-asante",
         "kng-battle-of-feyiase",
         "kng-kumawu",
-        "kng-denkyira"
+        "kng-denkyira",
+        "kng-ohemmaa",
+        "lif-ntim-gyakari",
+        "pln-feyiase",
+        "kng-agogo",
+        "kng-kokofu",
+        "kng-mampong"
       ],
       "sources": [
         {
@@ -5588,7 +5993,8 @@
           "url": "https://en.wikipedia.org/wiki/Juaben",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/asumegya/"
     },
     {
       "id": "kng-bekwai",
@@ -5639,7 +6045,17 @@
         "kng-asumegya",
         "kng-kokofu",
         "kng-battle-of-feyiase",
-        "kng-adanse"
+        "kng-adanse",
+        "nat-asantemanso",
+        "kng-denkyira",
+        "kng-techiman",
+        "pln-kumasi",
+        "pln-feyiase",
+        "nat-ofin-river",
+        "lng-akyem",
+        "lng-sehwi",
+        "kng-anomabo",
+        "kng-offinso"
       ],
       "sources": [
         {
@@ -5655,7 +6071,8 @@
           "url": "https://en.wikipedia.org/wiki/Bekwai",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/bekwai/"
     },
     {
       "id": "kng-juaben",
@@ -5713,7 +6130,15 @@
         "kng-battle-of-feyiase",
         "kng-denkyira",
         "kng-bekwai",
-        "lif-osei-tutu"
+        "lif-osei-tutu",
+        "lif-kofi-karikari",
+        "kng-akyem-abuakwa",
+        "nat-asantemanso",
+        "lif-ntim-gyakari",
+        "pln-kumasi",
+        "pln-feyiase",
+        "kng-nsuta",
+        "kng-mampong"
       ],
       "sources": [
         {
@@ -5735,7 +6160,8 @@
           "url": "https://en.wikipedia.org/wiki/Koforidua",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/juaben/"
     },
     {
       "id": "kng-new-juaben",
@@ -5769,7 +6195,9 @@
         "kng-juaben",
         "kng-akyem-abuakwa",
         "kng-asante",
-        "kng-sagrenti-war"
+        "kng-sagrenti-war",
+        "lif-kofi-karikari",
+        "pln-effiduase-ashanti"
       ],
       "sources": [
         {
@@ -5790,7 +6218,8 @@
           "url": "https://en.wikipedia.org/wiki/New_Juaben_Municipal_District",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/new-juaben/"
     },
     {
       "id": "kng-kokofu",
@@ -5840,7 +6269,10 @@
         "lif-osei-tutu",
         "nat-asantemanso",
         "kng-nsuta",
-        "kng-battle-of-feyiase"
+        "kng-battle-of-feyiase",
+        "pln-kumasi",
+        "pln-feyiase",
+        "lng-akyem"
       ],
       "sources": [
         {
@@ -5856,7 +6288,8 @@
           "url": "https://en.wikipedia.org/wiki/Kokofu",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/kokofu/"
     },
     {
       "id": "kng-kumawu",
@@ -5905,7 +6338,9 @@
         "kng-asante",
         "kng-asumegya",
         "kng-agogo",
-        "nat-asantemanso"
+        "nat-asantemanso",
+        "pln-kumasi",
+        "kng-adanse"
       ],
       "sources": [
         {
@@ -5927,7 +6362,8 @@
           "url": "https://en.wikipedia.org/wiki/Agogo,_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/kumawu/"
     },
     {
       "id": "kng-mampong",
@@ -5980,7 +6416,11 @@
         "kng-battle-of-feyiase",
         "lif-okomfo-anokye",
         "kng-nsuta",
-        "kng-golden-stool"
+        "kng-golden-stool",
+        "kng-denkyira",
+        "kng-adanse",
+        "pln-feyiase",
+        "pln-atebubu"
       ],
       "sources": [
         {
@@ -6002,7 +6442,8 @@
           "url": "https://en.wikipedia.org/wiki/Akan_chieftaincy",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/mampong/"
     },
     {
       "id": "kng-nsuta",
@@ -6052,7 +6493,12 @@
         "kng-asante",
         "kng-kokofu",
         "kng-mampong",
-        "nat-asantemanso"
+        "nat-asantemanso",
+        "cus-asante-ntam-oath",
+        "kng-denkyira",
+        "wri-mcleod-the-asante",
+        "pln-kumasi",
+        "kng-juaben"
       ],
       "sources": [
         {
@@ -6074,7 +6520,8 @@
           "url": "https://en.wikipedia.org/wiki/Juaben",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/nsuta/"
     },
     {
       "id": "kng-offinso",
@@ -6109,7 +6556,10 @@
         "kng-asante",
         "fest-mmoaninko",
         "lif-osei-tutu",
-        "kng-bekwai"
+        "kng-bekwai",
+        "kng-denkyira",
+        "pln-kumasi",
+        "lng-akyem"
       ],
       "sources": [
         {
@@ -6125,7 +6575,8 @@
           "license": "Public domain",
           "year": "1929"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/offinso/"
     },
     {
       "id": "kng-agogo",
@@ -6162,7 +6613,12 @@
         "kng-kumawu",
         "kng-akwamu",
         "fest-golden-plantain-agogo",
-        "plc-agogo-hospital"
+        "plc-agogo-hospital",
+        "nat-asantemanso",
+        "kng-asumegya",
+        "lng-akyem",
+        "pln-kumasi",
+        "pln-feyiase"
       ],
       "sources": [
         {
@@ -6178,7 +6634,8 @@
           "license": "Public domain",
           "year": "1929"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/agogo/"
     },
     {
       "id": "kng-treaty-of-fomena",
@@ -6217,7 +6674,14 @@
         "kng-asante",
         "kng-adanse",
         "kng-gold-coast-colony-1874",
-        "kng-denkyira"
+        "kng-denkyira",
+        "lif-kofi-karikari",
+        "pln-kumasi",
+        "kng-assin",
+        "lng-akyem",
+        "kng-edina",
+        "kng-gonja",
+        "kng-dagbon"
       ],
       "sources": [
         {
@@ -6232,7 +6696,8 @@
           "url": "https://en.wikipedia.org/wiki/Gold_Coast_(British_colony)",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/treaty-of-fomena/"
     },
     {
       "id": "kng-gold-coast-colony-1874",
@@ -6261,7 +6726,8 @@
         "kng-bond-of-1844",
         "kng-treaty-of-fomena",
         "kng-fante-confederacy",
-        "kng-dutch-leave-the-gold-coast"
+        "kng-dutch-leave-the-gold-coast",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -6276,7 +6742,8 @@
           "url": "https://en.wikipedia.org/wiki/Anglo-Dutch_Gold_Coast_Treaty_(1867)",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/gold-coast-colony-1874/"
     },
     {
       "id": "kng-dutch-leave-the-gold-coast",
@@ -6309,7 +6776,10 @@
         "kng-treaty-of-butre",
         "plc-fort-komenda",
         "kng-sagrenti-war",
-        "kng-gold-coast-colony-1874"
+        "kng-gold-coast-colony-1874",
+        "kng-edina",
+        "pln-komenda",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -6330,7 +6800,8 @@
           "url": "https://en.wikipedia.org/wiki/Treaty_of_Butre",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/dutch-leave-the-gold-coast/"
     },
     {
       "id": "kng-treaty-of-butre",
@@ -6358,7 +6829,9 @@
         "kng-ahanta",
         "plc-fort-batenstein",
         "kng-badu-bonsu-war",
-        "kng-dutch-leave-the-gold-coast"
+        "kng-dutch-leave-the-gold-coast",
+        "lif-badu-bonsu-ii",
+        "pln-busua"
       ],
       "sources": [
         {
@@ -6373,7 +6846,8 @@
           "url": "https://en.wikipedia.org/wiki/Ahanta",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/treaty-of-butre/"
     },
     {
       "id": "kng-ahanta",
@@ -6414,7 +6888,14 @@
         "kng-badu-bonsu-war",
         "plc-fort-batenstein",
         "food-abele-azani",
-        "kng-nzema"
+        "kng-nzema",
+        "lif-badu-bonsu-ii",
+        "pln-takoradi",
+        "pln-princes-town",
+        "pln-busua",
+        "clo-bonsu",
+        "pln-dixcove",
+        "kng-agona"
       ],
       "sources": [
         {
@@ -6435,7 +6916,8 @@
           "url": "https://en.wikipedia.org/wiki/Badu_Bonsu_II",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/ahanta/"
     },
     {
       "id": "kng-badu-bonsu-war",
@@ -6471,7 +6953,8 @@
       "relatedIds": [
         "kng-ahanta",
         "kng-treaty-of-butre",
-        "plc-fort-batenstein"
+        "plc-fort-batenstein",
+        "lif-badu-bonsu-ii"
       ],
       "sources": [
         {
@@ -6486,7 +6969,8 @@
           "url": "https://en.wikipedia.org/wiki/Treaty_of_Butre",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/badu-bonsu-war/"
     },
     {
       "id": "kng-komenda-wars",
@@ -6529,7 +7013,11 @@
       "relatedIds": [
         "kng-eguafo",
         "plc-fort-komenda",
-        "kng-denkyira"
+        "kng-denkyira",
+        "pln-komenda",
+        "lng-ghanaian-english",
+        "kng-twifo",
+        "lng-french"
       ],
       "sources": [
         {
@@ -6544,7 +7032,8 @@
           "url": "https://en.wikipedia.org/wiki/Eguafo",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/komenda-wars/"
     },
     {
       "id": "kng-northern-territories-protectorate",
@@ -6581,7 +7070,10 @@
         "kng-dagbon",
         "wri-northcott-northern-territories",
         "wri-cardinall-natives-northern-territories",
-        "kng-ashanti-annexation-1901"
+        "kng-ashanti-annexation-1901",
+        "lng-mampruli",
+        "pln-gambaga",
+        "lng-french"
       ],
       "sources": [
         {
@@ -6597,7 +7089,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/northern-territories-protectorate/"
     },
     {
       "id": "kng-ashanti-annexation-1901",
@@ -6627,7 +7120,8 @@
         "kng-exile-of-prempeh",
         "kng-asante-confederacy-restored",
         "kng-northern-territories-protectorate",
-        "kng-asante"
+        "kng-asante",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -6636,7 +7130,8 @@
           "url": "https://en.wikipedia.org/wiki/Ashanti_(Crown_Colony)",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/ashanti-annexation-1901/"
     },
     {
       "id": "kng-togoland-plebiscite-1956",
@@ -6666,7 +7161,9 @@
         "kng-asogli",
         "kng-peki",
         "kng-buem",
-        "kng-akpini"
+        "kng-akpini",
+        "his-british-togoland",
+        "lng-french"
       ],
       "sources": [
         {
@@ -6681,7 +7178,8 @@
           "url": "https://en.wikipedia.org/wiki/British_Togoland",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/togoland-plebiscite-1956/"
     },
     {
       "id": "kng-sagbadre-war",
@@ -6723,7 +7221,8 @@
         "kng-anlo",
         "kng-ada",
         "plc-fort-prinzenstein",
-        "kng-osu"
+        "kng-osu",
+        "pln-anloga"
       ],
       "sources": [
         {
@@ -6739,7 +7238,8 @@
           "license": "Public domain",
           "year": "1895"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/sagbadre-war/"
     },
     {
       "id": "kng-osu",
@@ -6796,7 +7296,10 @@
         "kng-la",
         "kng-sagbadre-war",
         "fest-homowo",
-        "ppl-osudoku"
+        "ppl-osudoku",
+        "pln-accra",
+        "lng-dangme",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -6812,7 +7315,8 @@
           "url": "https://en.wikipedia.org/wiki/Osu,_Accra",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/osu/"
     },
     {
       "id": "kng-la",
@@ -6871,7 +7375,10 @@
         "kng-akwamu",
         "fest-homowo",
         "fest-afrimi-la-abese",
-        "kng-shai"
+        "kng-shai",
+        "pln-accra",
+        "kng-akuapem",
+        "kng-agotime"
       ],
       "sources": [
         {
@@ -6887,7 +7394,8 @@
           "url": "https://en.wikipedia.org/wiki/Labadi",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/la/"
     },
     {
       "id": "kng-ningo",
@@ -6932,7 +7440,11 @@
         "kng-la",
         "kng-prampram",
         "kng-ga-state",
-        "fest-homowo"
+        "fest-homowo",
+        "kng-osu",
+        "lng-dangme",
+        "pln-accra",
+        "kng-tema"
       ],
       "sources": [
         {
@@ -6948,7 +7460,8 @@
           "url": "https://en.wikipedia.org/wiki/Ningo_Prampram_District",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/ningo/"
     },
     {
       "id": "kng-tema",
@@ -6982,7 +7495,10 @@
       "relatedIds": [
         "kng-ga-state",
         "kng-la",
-        "fest-tema-kplejoo"
+        "fest-tema-kplejoo",
+        "lif-kwame-nkrumah",
+        "arc-theodore-clerk",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -6998,7 +7514,8 @@
           "url": "https://en.wikipedia.org/wiki/Tema",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/tema/"
     },
     {
       "id": "kng-teshie",
@@ -7039,7 +7556,8 @@
         "kng-la",
         "kng-nungua",
         "plc-fort-augustaborg",
-        "fest-homowo"
+        "fest-homowo",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -7061,7 +7579,8 @@
           "url": "https://en.wikipedia.org/wiki/Teshie",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/teshie/"
     },
     {
       "id": "kng-nungua",
@@ -7131,7 +7650,8 @@
           "url": "https://en.wikipedia.org/wiki/Nungua",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/nungua/"
     },
     {
       "id": "kng-kpone",
@@ -7166,7 +7686,8 @@
       "relatedIds": [
         "kng-tema",
         "kng-prampram",
-        "fest-kpone-kplejoo"
+        "fest-kpone-kplejoo",
+        "lng-dangme"
       ],
       "sources": [
         {
@@ -7188,7 +7709,8 @@
           "license": "Public domain",
           "year": "1895"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/kpone/"
     },
     {
       "id": "kng-prampram",
@@ -7219,7 +7741,10 @@
         "kng-kpone",
         "kng-shai",
         "plc-fort-vernon",
-        "fest-homowo"
+        "fest-homowo",
+        "lng-dangme",
+        "kng-akwamu",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -7241,7 +7766,8 @@
           "url": "https://nipda.gov.gh/departments/tourism.html",
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/prampram/"
     },
     {
       "id": "kng-shai",
@@ -7290,7 +7816,10 @@
         "kng-akwamu",
         "nat-shai-hills-resource-reserve",
         "plc-shai-hills",
-        "fest-ngmayem-shai"
+        "fest-ngmayem-shai",
+        "lng-dangme",
+        "lng-klogbi",
+        "pln-dodowa"
       ],
       "sources": [
         {
@@ -7319,7 +7848,8 @@
           "url": "https://en.wikipedia.org/wiki/Shai_Hills",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/shai/"
     },
     {
       "id": "kng-paga",
@@ -7359,7 +7889,8 @@
         "kng-navrongo",
         "kng-chiana",
         "plc-paga-crocodile-pond",
-        "cus-kasena-paga-crocodiles"
+        "cus-kasena-paga-crocodiles",
+        "lng-kasem"
       ],
       "sources": [
         {
@@ -7382,7 +7913,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2020"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/paga/"
     },
     {
       "id": "kng-lawra",
@@ -7415,7 +7947,8 @@
         "kng-wala",
         "fest-kobine",
         "dnc-kobine",
-        "rec-kobine-lawra-royal-group-2023"
+        "rec-kobine-lawra-royal-group-2023",
+        "nat-black-volta"
       ],
       "sources": [
         {
@@ -7432,7 +7965,8 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words.",
           "year": "2014"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/lawra/"
     },
     {
       "id": "kng-nandom",
@@ -7462,7 +7996,8 @@
         "kng-lambussie",
         "fest-kakube",
         "plc-nandom-basilica",
-        "plc-nandom-market"
+        "plc-nandom-market",
+        "nat-black-volta"
       ],
       "sources": [
         {
@@ -7485,7 +8020,8 @@
           "url": "https://www.peterlang.com/document/1368731",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/nandom/"
     },
     {
       "id": "kng-jirapa",
@@ -7540,7 +8076,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/jirapa/"
     },
     {
       "id": "kng-lambussie",
@@ -7574,7 +8111,8 @@
       "relatedIds": [
         "kng-lawra",
         "kng-nandom",
-        "kng-tumu"
+        "kng-tumu",
+        "flm-hamile"
       ],
       "sources": [
         {
@@ -7590,7 +8128,8 @@
           "url": "https://mofa.gov.gh/site/directorates/district-directorates/upper-west-region/282-jirapa",
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/lambussie/"
     },
     {
       "id": "kng-tumu",
@@ -7656,7 +8195,8 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words.",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/tumu/"
     },
     {
       "id": "kng-gwollu",
@@ -7684,7 +8224,8 @@
       "relatedIds": [
         "plc-gwollu-wall",
         "lif-hilla-limann",
-        "kng-tumu"
+        "kng-tumu",
+        "dir-gmmb"
       ],
       "sources": [
         {
@@ -7706,7 +8247,8 @@
           "url": "https://visitghana.app/places/gwollu",
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/gwollu/"
     },
     {
       "id": "kng-wechiau",
@@ -7738,7 +8280,10 @@
       "relatedIds": [
         "kng-wala",
         "nat-wechiau-hippo-sanctuary",
-        "plc-wechiau-mosque"
+        "plc-wechiau-mosque",
+        "nat-black-volta",
+        "lng-southern-birifor",
+        "lng-hausa"
       ],
       "sources": [
         {
@@ -7754,7 +8299,8 @@
           "url": "https://ucp.manifoldapp.org/read/reinventing-african-chieftaincy-in-the-age-of-aids-gender-governance-and-development/section/e2298d3a-83c7-49b3-81d7-f661bc3a38d2",
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/wechiau/"
     },
     {
       "id": "kng-peki",
@@ -7795,7 +8341,13 @@
         "kng-akwamu",
         "kng-asogli",
         "kng-akpini",
-        "kng-buem"
+        "kng-buem",
+        "pln-katamanso",
+        "pln-accra",
+        "kng-akuapem",
+        "kng-asante",
+        "pln-tsito",
+        "kng-avatime"
       ],
       "sources": [
         {
@@ -7804,7 +8356,8 @@
           "url": "https://en.wikipedia.org/wiki/Peki",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/peki/"
     },
     {
       "id": "kng-asogli",
@@ -7861,7 +8414,8 @@
         "cus-asogli-ho-king-installation",
         "cus-asogli-ho-marriage",
         "fest-asogli-te-za",
-        "kng-togoland-plebiscite-1956"
+        "kng-togoland-plebiscite-1956",
+        "lif-togbe-afede-xiv"
       ],
       "sources": [
         {
@@ -7883,7 +8437,8 @@
           "url": "https://en.wikipedia.org/wiki/Ho,_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/asogli/"
     },
     {
       "id": "kng-akpini",
@@ -7932,7 +8487,8 @@
       "relatedIds": [
         "kng-peki",
         "fest-borborbor-akpini",
-        "kng-togoland-plebiscite-1956"
+        "kng-togoland-plebiscite-1956",
+        "lng-bono"
       ],
       "sources": [
         {
@@ -7947,7 +8503,8 @@
           "url": "https://en.wikipedia.org/wiki/Kpando",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/akpini/"
     },
     {
       "id": "kng-buem",
@@ -7983,7 +8540,12 @@
         "kng-denkyira",
         "kng-peki",
         "fest-buem-lilu",
-        "kng-togoland-plebiscite-1956"
+        "kng-togoland-plebiscite-1956",
+        "lif-ntim-gyakari",
+        "pln-kete-krachi",
+        "pln-jasikan",
+        "lng-bono",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -7999,7 +8561,8 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words.",
           "year": "2003"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/buem/"
     },
     {
       "id": "kng-nkonya",
@@ -8048,7 +8611,8 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words.",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/nkonya/"
     },
     {
       "id": "kng-alavanyo",
@@ -8073,7 +8637,8 @@
       "people": [],
       "relatedIds": [
         "kng-nkonya",
-        "kng-nkonya-alavanyo-conflict"
+        "kng-nkonya-alavanyo-conflict",
+        "kng-gbi"
       ],
       "sources": [
         {
@@ -8090,7 +8655,8 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words.",
           "year": "2013"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/alavanyo/"
     },
     {
       "id": "kng-nkonya-alavanyo-conflict",
@@ -8135,7 +8701,8 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words.",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/nkonya-alavanyo-conflict/"
     },
     {
       "id": "kng-avatime",
@@ -8183,7 +8750,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2008"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/avatime/"
     },
     {
       "id": "kng-agotime",
@@ -8213,7 +8781,8 @@
         "fest-agbamevoza",
         "crf-ewe-kente-weaving",
         "kng-la",
-        "kng-ada"
+        "kng-ada",
+        "lng-dangme"
       ],
       "sources": [
         {
@@ -8236,7 +8805,8 @@
           "license": "Public domain",
           "year": "1895"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/agotime/"
     },
     {
       "id": "kng-gbi",
@@ -8285,7 +8855,8 @@
           "url": "https://www.gbiviwo.com/fr/gbi-history",
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/gbi/"
     },
     {
       "id": "kng-krachi",
@@ -8334,7 +8905,8 @@
           "url": "https://en.wikipedia.org/wiki/Kete_Krachi",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/krachi/"
     },
     {
       "id": "kng-some",
@@ -8372,7 +8944,9 @@
         "kng-klikor",
         "plc-fort-prinzenstein",
         "fest-sometutuza",
-        "kng-sagbadre-war"
+        "kng-sagbadre-war",
+        "lif-togbi-sri",
+        "pln-anloga"
       ],
       "sources": [
         {
@@ -8381,7 +8955,8 @@
           "url": "https://en.wikipedia.org/wiki/Agbozume",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/some/"
     },
     {
       "id": "kng-klikor",
@@ -8422,7 +8997,8 @@
           "url": "https://en.wikipedia.org/wiki/Agbozume",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/klikor/"
     },
     {
       "id": "kng-dzodze",
@@ -8476,7 +9052,8 @@
           "url": "https://en.wikipedia.org/wiki/Dzodze",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/dzodze/"
     },
     {
       "id": "kng-abutia",
@@ -8501,7 +9078,8 @@
       "people": [],
       "relatedIds": [
         "kng-peki",
-        "fest-asafotu-abutia-kloe"
+        "fest-asafotu-abutia-kloe",
+        "his-german-togoland"
       ],
       "sources": [
         {
@@ -8516,7 +9094,8 @@
           "url": "https://en.wikipedia.org/wiki/Peki",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/abutia/"
     },
     {
       "id": "kng-akyode",
@@ -8543,7 +9122,9 @@
       "words": [],
       "people": [],
       "relatedIds": [
-        "kng-krachi"
+        "kng-krachi",
+        "lng-moore",
+        "kng-adele"
       ],
       "sources": [
         {
@@ -8552,7 +9133,8 @@
           "url": "https://en.wikipedia.org/wiki/Kyode_people",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/akyode/"
     },
     {
       "id": "kng-tongu",
@@ -8595,7 +9177,8 @@
       "relatedIds": [
         "kng-dorfor",
         "kng-anlo",
-        "kng-akwamu"
+        "kng-akwamu",
+        "pln-battor"
       ],
       "sources": [
         {
@@ -8605,7 +9188,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/tongu/"
     },
     {
       "id": "kng-dorfor",
@@ -8634,7 +9218,12 @@
       "relatedIds": [
         "kng-tongu",
         "kng-akwamu",
-        "kng-ada"
+        "kng-ada",
+        "fest-ayimagonu",
+        "kng-glover-war-1874",
+        "kng-asante",
+        "lng-klogbi",
+        "lng-akyem"
       ],
       "sources": [
         {
@@ -8644,7 +9233,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/dorfor/"
     },
     {
       "id": "kng-eguafo",
@@ -8674,7 +9264,10 @@
         "kng-komenda-wars",
         "kng-edina",
         "kng-fetu",
-        "plc-fort-komenda"
+        "plc-fort-komenda",
+        "kng-oguaa",
+        "pln-komenda",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -8695,7 +9288,8 @@
           "url": "https://en.wikipedia.org/wiki/Elmina",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/eguafo/"
     },
     {
       "id": "kng-fetu",
@@ -8724,7 +9318,9 @@
         "kng-eguafo",
         "kng-effutu",
         "kng-fante-confederacy",
-        "kng-komenda-wars"
+        "kng-komenda-wars",
+        "kng-edina",
+        "pln-komenda"
       ],
       "sources": [
         {
@@ -8733,7 +9329,8 @@
           "url": "https://en.wikipedia.org/wiki/Fetu_Kingdom",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/fetu/"
     },
     {
       "id": "kng-oguaa",
@@ -8798,7 +9395,8 @@
           "url": "https://en.wikipedia.org/wiki/Fetu_Kingdom",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/oguaa/"
     },
     {
       "id": "kng-edina",
@@ -8849,7 +9447,10 @@
         "kng-dutch-leave-the-gold-coast",
         "kng-eguafo",
         "kng-treaty-of-fomena",
-        "fest-edina-buronya"
+        "fest-edina-buronya",
+        "pln-elmina",
+        "kng-asante",
+        "pln-fomena"
       ],
       "sources": [
         {
@@ -8865,7 +9466,8 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words.",
           "year": "2017"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/edina/"
     },
     {
       "id": "kng-battle-of-elmina-1637",
@@ -8890,7 +9492,9 @@
       "relatedIds": [
         "kng-edina",
         "plc-elmina",
-        "kng-dutch-leave-the-gold-coast"
+        "kng-dutch-leave-the-gold-coast",
+        "pln-elmina",
+        "kng-oguaa"
       ],
       "sources": [
         {
@@ -8905,7 +9509,8 @@
           "url": "https://en.wikipedia.org/wiki/Elmina",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/battle-of-elmina-1637/"
     },
     {
       "id": "kng-asebu",
@@ -8941,7 +9546,8 @@
         "kng-treaty-of-asebu",
         "plc-fort-nassau",
         "kng-fante-confederacy",
-        "sto-fante-the-toothless-man-of-moree"
+        "sto-fante-the-toothless-man-of-moree",
+        "lng-wasa"
       ],
       "sources": [
         {
@@ -8962,7 +9568,8 @@
           "url": "http://erl.ucc.edu.gh:8080/jspui/bitstream/123456789/10710/3/BRIDGET%20ESSILFIE.pdf",
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/asebu/"
     },
     {
       "id": "kng-treaty-of-asebu",
@@ -8987,7 +9594,8 @@
       "relatedIds": [
         "kng-asebu",
         "plc-fort-nassau",
-        "kng-battle-of-elmina-1637"
+        "kng-battle-of-elmina-1637",
+        "kng-edina"
       ],
       "sources": [
         {
@@ -8996,7 +9604,8 @@
           "url": "https://en.wikipedia.org/wiki/Asebu",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/treaty-of-asebu/"
     },
     {
       "id": "kng-assin",
@@ -9030,7 +9639,9 @@
         "kng-denkyira",
         "kng-treaty-of-fomena",
         "plc-assin-manso",
-        "plc-assin-praso"
+        "plc-assin-praso",
+        "kng-asante",
+        "pln-fomena"
       ],
       "sources": [
         {
@@ -9039,7 +9650,8 @@
           "url": "https://en.wikipedia.org/wiki/Kingdom_of_Assin",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/assin/"
     },
     {
       "id": "kng-twifo",
@@ -9074,7 +9686,11 @@
         "kng-assin",
         "kng-denkyira",
         "kng-battle-of-feyiase",
-        "kng-komenda-wars"
+        "kng-komenda-wars",
+        "kng-adanse",
+        "kng-asante",
+        "pln-feyiase",
+        "pln-komenda"
       ],
       "sources": [
         {
@@ -9083,7 +9699,8 @@
           "url": "https://en.wikipedia.org/wiki/Kingdom_of_Twifo",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/twifo/"
     },
     {
       "id": "kng-mankessim",
@@ -9127,7 +9744,8 @@
         "plc-nananom-mpow",
         "plc-mankessim-posuban",
         "plc-mankessim-market",
-        "kng-techiman"
+        "kng-techiman",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -9136,7 +9754,8 @@
           "url": "https://en.wikipedia.org/wiki/Mankessim",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/mankessim/"
     },
     {
       "id": "kng-effutu",
@@ -9166,7 +9785,8 @@
         "fest-aboakyir",
         "fest-winneba-fancy-dress",
         "kng-fetu",
-        "kng-asafo"
+        "kng-asafo",
+        "kng-oguaa"
       ],
       "sources": [
         {
@@ -9181,7 +9801,8 @@
           "url": "https://en.wikipedia.org/wiki/Fetu_Kingdom",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/effutu/"
     },
     {
       "id": "kng-agona",
@@ -9213,7 +9834,13 @@
       ],
       "relatedIds": [
         "kng-asante",
-        "fest-akwambo"
+        "fest-akwambo",
+        "plc-lake-bosomtwe",
+        "pln-worawora",
+        "kng-nsuta",
+        "kng-kwahu",
+        "pln-nyakrom",
+        "pln-kasoa"
       ],
       "sources": [
         {
@@ -9222,7 +9849,8 @@
           "url": "https://en.wikipedia.org/wiki/Nyakrom",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/agona/"
     },
     {
       "id": "kng-dormaa",
@@ -9269,7 +9897,13 @@
         "kng-asumegya",
         "fest-kwafie",
         "kng-berekum",
-        "kng-sunyani"
+        "kng-sunyani",
+        "lif-agyeman-badu-ii",
+        "pln-akwamufie",
+        "kng-denkyira",
+        "pln-dormaa-ahenkro",
+        "pln-kumasi",
+        "pln-bomaa"
       ],
       "sources": [
         {
@@ -9284,7 +9918,8 @@
           "url": "https://dormaaman.org/",
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/dormaa/"
     },
     {
       "id": "kng-berekum",
@@ -9329,7 +9964,13 @@
         "kng-dormaa",
         "kng-gyaman",
         "kng-yaa-asantewaa-war",
-        "fest-kwafie"
+        "fest-kwafie",
+        "kng-denkyira",
+        "wri-mcleod-the-asante",
+        "kng-sunyani",
+        "pln-jukwa",
+        "kng-asante",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -9353,7 +9994,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2010"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/berekum/"
     },
     {
       "id": "kng-sunyani",
@@ -9391,7 +10033,8 @@
       ],
       "relatedIds": [
         "kng-dormaa",
-        "cus-bono-tano"
+        "cus-bono-tano",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -9413,7 +10056,8 @@
           "url": "https://en.wikipedia.org/wiki/Sunyani",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/sunyani/"
     },
     {
       "id": "kng-wenchi",
@@ -9449,7 +10093,8 @@
       "relatedIds": [
         "kng-bono-manso",
         "kng-techiman",
-        "sto-bono-the-people-of-the-amoowi-hole"
+        "sto-bono-the-people-of-the-amoowi-hole",
+        "plc-begho"
       ],
       "sources": [
         {
@@ -9459,7 +10104,8 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words.",
           "year": "2014"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/wenchi/"
     },
     {
       "id": "kng-nkoranza",
@@ -9490,7 +10136,12 @@
         "kng-bono-manso",
         "plc-kintampo",
         "fest-munufie-kese-nkoranza",
-        "kng-salaga-civil-war"
+        "kng-salaga-civil-war",
+        "pln-kintampo",
+        "pln-kumasi",
+        "kng-asante",
+        "pln-salaga",
+        "fest-munufie"
       ],
       "sources": [
         {
@@ -9505,7 +10156,8 @@
           "url": "https://academicjournals.org/journal/JPC/article-abstract/ADC03E157088",
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/nkoranza/"
     },
     {
       "id": "kng-banda",
@@ -9540,7 +10192,8 @@
         "wri-stahl-making-history-in-banda",
         "dir-banda-through-time",
         "plc-banda-nkwanta-mosque",
-        "kng-gyaman"
+        "kng-gyaman",
+        "kng-sampa"
       ],
       "sources": [
         {
@@ -9550,7 +10203,8 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words.",
           "year": "2020"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/banda/"
     },
     {
       "id": "kng-yeji",
@@ -9593,7 +10247,11 @@
       "relatedIds": [
         "plc-yeji-market",
         "kng-asante",
-        "kng-return-of-prempeh"
+        "kng-return-of-prempeh",
+        "lif-kofi-karikari",
+        "pln-larteh",
+        "kng-agogo",
+        "lng-akyem"
       ],
       "sources": [
         {
@@ -9602,7 +10260,8 @@
           "url": "https://ndpc.gov.gh/media/Pru_East.pdf",
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/yeji/"
     },
     {
       "id": "kng-ahafo",
@@ -9634,7 +10293,12 @@
         "kng-exile-of-prempeh",
         "fest-akwansramu-mim",
         "plc-mim-bour",
-        "wri-dunn-robertson-ahafo"
+        "wri-dunn-robertson-ahafo",
+        "kng-denkyira",
+        "lif-prempeh-i",
+        "pln-kumasi",
+        "kng-aowin",
+        "lng-akyem"
       ],
       "sources": [
         {
@@ -9643,7 +10307,8 @@
           "url": "https://ir.ucc.edu.gh/xmlui/bitstream/handle/123456789/6757/AHAFO%20BIG%20MEN,%20SMALL%20BOYS,%20AND%20THE%20POLITICS%20OF.pdf?isAllowed=y&sequence=1",
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/ahafo/"
     },
     {
       "id": "kng-aowin",
@@ -9675,7 +10340,15 @@
         "kng-sefwi-anhwiaso",
         "kng-sefwi-bekwai",
         "kng-ahafo",
-        "kng-nzema"
+        "kng-nzema",
+        "kng-techiman",
+        "lng-mampruli",
+        "nat-spider",
+        "lng-dagbani",
+        "nat-ofin-river",
+        "plc-begho",
+        "kng-asante",
+        "lng-sehwi"
       ],
       "sources": [
         {
@@ -9690,7 +10363,8 @@
           "url": "https://www.akinginghana.org/history/14",
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/aowin/"
     },
     {
       "id": "kng-sefwi-anhwiaso",
@@ -9720,7 +10394,11 @@
         "kng-sefwi-wiawso",
         "kng-sefwi-bekwai",
         "kng-wenchi",
-        "kng-aowin"
+        "kng-aowin",
+        "lng-sehwi",
+        "kng-asante",
+        "kng-adanse",
+        "pln-sefwi-wiawso"
       ],
       "sources": [
         {
@@ -9736,7 +10414,8 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words.",
           "year": "1971"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/sefwi-anhwiaso/"
     },
     {
       "id": "kng-sefwi-bekwai",
@@ -9765,7 +10444,16 @@
         "kng-sefwi-wiawso",
         "kng-sefwi-anhwiaso",
         "kng-adanse",
-        "kng-aowin"
+        "kng-aowin",
+        "kng-denkyira",
+        "lng-sehwi",
+        "pln-fomena",
+        "kng-wassa",
+        "lng-nzema",
+        "kng-agona",
+        "lng-wasa",
+        "pln-sefwi-wiawso",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -9781,7 +10469,8 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words.",
           "year": "1971"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/sefwi-bekwai/"
     },
     {
       "id": "kng-shama",
@@ -9817,7 +10506,12 @@
       ],
       "relatedIds": [
         "kng-eguafo",
-        "kng-dutch-leave-the-gold-coast"
+        "kng-dutch-leave-the-gold-coast",
+        "plc-fort-san-sebastian",
+        "lif-kwame-nkrumah",
+        "kng-sekondi",
+        "pln-komenda",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -9838,7 +10532,8 @@
           "url": "https://en.wikipedia.org/wiki/Eguafo",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/shama/"
     },
     {
       "id": "kng-yendi-elders",
@@ -9883,7 +10578,9 @@
         "kng-tolon",
         "fest-damba",
         "cus-dagomba-ya-na-enskinment",
-        "cus-dagomba-gbong-lana-regency"
+        "cus-dagomba-gbong-lana-regency",
+        "lif-naa-gbewaa",
+        "pln-yendi"
       ],
       "sources": [
         {
@@ -9892,7 +10589,8 @@
           "url": "https://www.adrummerstestament.com/2/2-05_The_Yaa-Naa_and_the_Yendi_Elders.html",
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/yendi-elders/"
     },
     {
       "id": "kng-magajia",
@@ -9931,7 +10629,10 @@
         "kng-ohemmaa",
         "kng-national-house-of-chiefs",
         "kng-tumu",
-        "kng-sarkin-zongo"
+        "kng-sarkin-zongo",
+        "lng-buli",
+        "lng-hausa",
+        "kng-dagbon"
       ],
       "sources": [
         {
@@ -9941,7 +10642,8 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words.",
           "year": "2011"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/magajia/"
     },
     {
       "id": "kng-sarkin-zongo",
@@ -9976,7 +10678,10 @@
       "relatedIds": [
         "cus-zongo-muslim-naming",
         "cus-hausa-zongo-sallah",
-        "kng-magajia"
+        "kng-magajia",
+        "pln-kumasi",
+        "lng-hausa",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -9991,7 +10696,8 @@
           "url": "https://ueaeprints.uea.ac.uk/id/eprint/61149/1/EDauncey_3750701_International_Development_Studies_PhD_Thesis.pdf",
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/sarkin-zongo/"
     },
     {
       "id": "kng-konor",
@@ -10029,7 +10735,10 @@
         "plc-krobo-mountain",
         "cus-krobo-dipo",
         "cus-manya-krobo-queen-mothers",
-        "kng-shai-expulsion-1892"
+        "kng-shai-expulsion-1892",
+        "lif-emmanuel-mate-kole",
+        "lng-klogbi",
+        "sch-st-louis-senior-high-school"
       ],
       "sources": [
         {
@@ -10052,7 +10761,8 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words.",
           "year": "2009"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/konor/"
     },
     {
       "id": "kng-fiaga",
@@ -10106,7 +10816,8 @@
         "kng-peki",
         "kng-asogli",
         "kng-akpini",
-        "kng-tongu"
+        "kng-tongu",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -10129,7 +10840,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "1996"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/fiaga/"
     },
     {
       "id": "kng-fall-of-ayawaso",
@@ -10169,7 +10881,10 @@
         "kng-akwamu",
         "kng-la",
         "kng-ningo",
-        "plc-ayawaso"
+        "plc-ayawaso",
+        "lif-okai-koi",
+        "pln-ayawaso",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -10179,7 +10894,8 @@
           "license": "Public domain",
           "year": "1895"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/fall-of-ayawaso/"
     },
     {
       "id": "kng-battle-of-anomabo-1806",
@@ -10229,7 +10945,10 @@
         "kng-assin",
         "kng-fante-confederacy",
         "plc-fort-william-anomabu",
-        "kng-asante"
+        "kng-asante",
+        "kng-oguaa",
+        "kng-anomabo",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -10246,7 +10965,8 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words.",
           "year": "2017"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/battle-of-anomabo-1806/"
     },
     {
       "id": "kng-gyaman-war-1818",
@@ -10285,7 +11005,11 @@
         "kng-gyaman",
         "kng-berekum",
         "kng-asante",
-        "kng-techiman"
+        "kng-techiman",
+        "lif-osei-bonsu",
+        "kng-gonja",
+        "pln-kumasi",
+        "clo-bonsu"
       ],
       "sources": [
         {
@@ -10301,7 +11025,8 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words.",
           "year": "2014"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/gyaman-war-1818/"
     },
     {
       "id": "kng-zabarma-raids",
@@ -10344,7 +11069,13 @@
         "kng-gwollu",
         "plc-gwollu-wall",
         "kng-navrongo",
-        "kng-northern-territories-protectorate"
+        "kng-northern-territories-protectorate",
+        "kng-bolgatanga",
+        "kng-mamprugu",
+        "lng-kasem",
+        "kng-dagbon",
+        "lng-french",
+        "lng-buli"
       ],
       "sources": [
         {
@@ -10359,7 +11090,8 @@
           "url": "https://www.ghana-materialien.de/BulsaChronology_engl.htm",
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/zabarma-raids/"
     },
     {
       "id": "kng-shai-expulsion-1892",
@@ -10392,7 +11124,9 @@
         "kng-krobo",
         "plc-krobo-mountain",
         "nat-shai-hills-resource-reserve",
-        "plc-shai-hills"
+        "plc-shai-hills",
+        "lng-klogbi",
+        "pln-dodowa"
       ],
       "sources": [
         {
@@ -10415,7 +11149,8 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words.",
           "year": "2009"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/shai-expulsion-1892/"
     },
     {
       "id": "kng-akyem-kotoku",
@@ -10454,7 +11189,16 @@
         "kng-denkyira",
         "kng-fall-of-akwamu",
         "fest-odwira-akyem-kotoku",
-        "plc-big-tree-oda"
+        "plc-big-tree-oda",
+        "plc-lake-bosomtwe",
+        "lng-akyem",
+        "kng-agona",
+        "kng-adanse",
+        "kng-twifo",
+        "kng-ejisu",
+        "kng-asante",
+        "kng-akwamu",
+        "kng-assin"
       ],
       "sources": [
         {
@@ -10470,7 +11214,8 @@
           "url": "https://en.wikipedia.org/wiki/Akyem_Kotoku",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/akyem-kotoku/"
     },
     {
       "id": "kng-akyem-bosome",
@@ -10502,7 +11247,15 @@
         "kng-akyem-kotoku",
         "kng-gyaman-war-1818",
         "fest-odwira",
-        "plc-lake-bosomtwe"
+        "plc-lake-bosomtwe",
+        "kng-denkyira",
+        "fest-kantamanto",
+        "lng-akyem",
+        "kng-agona",
+        "kng-adanse",
+        "kng-asante",
+        "kng-gyaman",
+        "kng-kokofu"
       ],
       "sources": [
         {
@@ -10524,7 +11277,8 @@
           "url": "https://bsda.gov.gh/elements/pages/about",
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/akyem-bosome/"
     },
     {
       "id": "kng-anum",
@@ -10558,7 +11312,10 @@
       "relatedIds": [
         "kng-akwamu",
         "kng-asebu",
-        "plc-anum-mission"
+        "plc-anum-mission",
+        "kng-mampong",
+        "kng-adanse",
+        "prs-okyeame-magazine"
       ],
       "sources": [
         {
@@ -10580,7 +11337,8 @@
           "url": "https://en.wikipedia.org/wiki/Anum",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/anum/"
     },
     {
       "id": "kng-gomoa",
@@ -10616,7 +11374,8 @@
       "relatedIds": [
         "kng-mankessim",
         "kng-fante-confederacy",
-        "fest-gomoa-two-weeks"
+        "fest-gomoa-two-weeks",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -10626,7 +11385,8 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words.",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/gomoa/"
     },
     {
       "id": "kng-ekumfi",
@@ -10661,7 +11421,14 @@
         "kng-mankessim",
         "kng-gomoa",
         "fest-akwambo",
-        "kng-asafo"
+        "kng-asafo",
+        "kng-nkusukum",
+        "kng-denkyira",
+        "pln-ajumako",
+        "kng-assin",
+        "kng-agona",
+        "kng-awutu",
+        "kng-effutu"
       ],
       "sources": [
         {
@@ -10678,7 +11445,8 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words.",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/ekumfi/"
     },
     {
       "id": "kng-awutu",
@@ -10707,7 +11475,10 @@
       "people": [],
       "relatedIds": [
         "fest-awubia",
-        "kng-effutu"
+        "kng-effutu",
+        "plc-fort-good-hope",
+        "lng-awutu",
+        "pln-kasoa"
       ],
       "sources": [
         {
@@ -10722,7 +11493,8 @@
           "url": "https://en.wikipedia.org/wiki/Senya_Beraku",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/awutu/"
     },
     {
       "id": "kng-anomabo",
@@ -10759,7 +11531,11 @@
         "plc-fort-william-anomabu",
         "kng-battle-of-anomabo-1806",
         "kng-fante-confederacy",
-        "kng-mankessim"
+        "kng-mankessim",
+        "kng-oguaa",
+        "plc-fort-william-lighthouse",
+        "lng-ghanaian-english",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -10781,7 +11557,8 @@
           "url": "https://www.cambridge.org/core/journals/africa/article/abs/village-settlement-among-the-fante-a-study-of-the-anomabo-paramountcy/6A2D713713047C6151FD8EB0D37340AD",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/anomabo/"
     },
     {
       "id": "kng-breman",
@@ -10812,7 +11589,9 @@
       ],
       "relatedIds": [
         "kng-agona",
-        "fest-odwira-breman"
+        "fest-odwira-breman",
+        "kng-asante",
+        "pln-tarkwa"
       ],
       "sources": [
         {
@@ -10829,7 +11608,8 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words.",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/breman/"
     },
     {
       "id": "kng-likpe",
@@ -10868,7 +11648,12 @@
       "people": [],
       "relatedIds": [
         "kng-gbi",
-        "kng-buem"
+        "kng-buem",
+        "pln-agbozume",
+        "kng-new-juaben",
+        "pln-kukurantumi",
+        "pln-atebubu",
+        "fest-lekoryi"
       ],
       "sources": [
         {
@@ -10878,7 +11663,8 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words.",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/likpe/"
     },
     {
       "id": "kng-sampa",
@@ -10905,7 +11691,9 @@
       "people": [],
       "relatedIds": [
         "kng-gyaman",
-        "fest-akwele-suma"
+        "fest-akwele-suma",
+        "lng-kulango",
+        "kng-banda"
       ],
       "sources": [
         {
@@ -10915,7 +11703,8 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/sampa/"
     },
     {
       "id": "kng-wungu",
@@ -10952,7 +11741,13 @@
       ],
       "people": [],
       "relatedIds": [
-        "kng-mamprugu"
+        "kng-mamprugu",
+        "pln-walewale",
+        "kng-bolgatanga",
+        "lng-mampruli",
+        "kng-gonja",
+        "lng-kasem",
+        "lng-buli"
       ],
       "sources": [
         {
@@ -10967,7 +11762,8 @@
           "url": "https://nercc.gov.gh/west-mamprusi-district",
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/wungu/"
     },
     {
       "id": "kng-glover-war-1874",
@@ -11003,7 +11799,12 @@
         "kng-sagrenti-war",
         "kng-ada",
         "kng-peki",
-        "kng-gold-coast-colony-1874"
+        "kng-gold-coast-colony-1874",
+        "kng-asante",
+        "pln-accra",
+        "pln-kumasi",
+        "lng-hausa",
+        "pln-adidome"
       ],
       "sources": [
         {
@@ -11025,7 +11826,8 @@
           "url": "https://archivesearch.lib.cam.ac.uk/repositories/2/resources/220",
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/glover-war-1874/"
     },
     {
       "id": "kng-mankralo",
@@ -11057,7 +11859,10 @@
         "kng-ga-state",
         "kng-la",
         "kng-prampram",
-        "kng-ningo"
+        "kng-ningo",
+        "pln-jamestown",
+        "lng-dangme",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -11080,7 +11885,8 @@
           "url": "http://justiceghana.com/blog/our-country/history-and-politics/the-brief-history-of-the-ga-peoples",
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/mankralo/"
     },
     {
       "id": "kng-abrafo",
@@ -11119,7 +11925,11 @@
       "people": [],
       "relatedIds": [
         "kng-asante",
-        "kng-golden-stool"
+        "kng-golden-stool",
+        "lif-okomfo-anokye",
+        "pln-kumasi",
+        "kng-adanse",
+        "kng-akwamu"
       ],
       "sources": [
         {
@@ -11135,7 +11945,8 @@
           "url": "https://quod.lib.umich.edu/m/maize/14689915.0001.001/1:14/--engaging-modernity-asante-in-the-twenty-first-century?rgn=div1&view=fulltext",
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/abrafo/"
     },
     {
       "id": "kng-sekondi",
@@ -11171,7 +11982,10 @@
         "kng-ahanta",
         "kng-badu-bonsu-war",
         "fest-kundum",
-        "plc-fort-orange"
+        "plc-fort-orange",
+        "kng-techiman",
+        "lif-paa-grant",
+        "pln-busua"
       ],
       "sources": [
         {
@@ -11180,7 +11994,8 @@
           "url": "https://ghanaculture.gov.gh/western-region",
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/sekondi/"
     },
     {
       "id": "kng-adele",
@@ -11209,7 +12024,10 @@
       "relatedIds": [
         "kng-akyode",
         "kng-osu",
-        "kng-krachi"
+        "kng-krachi",
+        "his-british-togoland",
+        "pln-accra",
+        "lng-nawuri"
       ],
       "sources": [
         {
@@ -11219,7 +12037,8 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words.",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/adele/"
     },
     {
       "id": "kng-maclean-treaty-1831",
@@ -11264,7 +12083,14 @@
         "kng-poll-tax-1852",
         "kng-asante",
         "kng-assin",
-        "kng-denkyira"
+        "kng-denkyira",
+        "his-poll-tax-1852",
+        "plc-cape-coast",
+        "kng-oguaa",
+        "prs-nkwantabisa",
+        "kng-anomabo",
+        "kng-twifo",
+        "kng-wassa"
       ],
       "sources": [
         {
@@ -11274,7 +12100,8 @@
           "license": "Public domain",
           "year": "1915"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/maclean-treaty-1831/"
     },
     {
       "id": "kng-poll-tax-1852",
@@ -11307,7 +12134,13 @@
         "kng-osu",
         "kng-la",
         "kng-teshie",
-        "kng-krobo"
+        "kng-krobo",
+        "kng-oguaa",
+        "pln-accra",
+        "lng-akyem",
+        "kng-akuapem",
+        "kng-peki",
+        "lng-klogbi"
       ],
       "sources": [
         {
@@ -11317,7 +12150,8 @@
           "license": "Public domain",
           "year": "1915"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/poll-tax-1852/"
     },
     {
       "id": "kng-kaleo",
@@ -11370,7 +12204,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/kaleo/"
     },
     {
       "id": "kng-nadowli",
@@ -11413,7 +12248,8 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words.",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/nadowli/"
     },
     {
       "id": "kng-mo-longoro",
@@ -11456,7 +12292,9 @@
       "relatedIds": [
         "kng-nkoranza",
         "kng-bole",
-        "kng-northern-territories-protectorate"
+        "kng-northern-territories-protectorate",
+        "nat-black-volta",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -11466,7 +12304,8 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words.",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/mo-longoro/"
     },
     {
       "id": "kng-zikpuito",
@@ -11521,7 +12360,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2018"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/zikpuito/"
     },
     {
       "id": "kng-gyaasehene",
@@ -11573,7 +12413,8 @@
           "license": "Public domain",
           "year": "1929"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/gyaasehene/"
     },
     {
       "id": "kng-aggery-deposed-1866",
@@ -11616,7 +12457,8 @@
           "license": "Public domain",
           "year": "1915"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/aggery-deposed-1866/"
     },
     {
       "id": "kng-krepi-war-1869",
@@ -11657,7 +12499,12 @@
         "kng-anum",
         "kng-akwamu",
         "kng-sagrenti-war",
-        "kng-glover-war-1874"
+        "kng-glover-war-1874",
+        "kng-asante",
+        "lng-akyem",
+        "pln-kumasi",
+        "kng-akuapem",
+        "lng-klogbi"
       ],
       "sources": [
         {
@@ -11667,7 +12514,8 @@
           "license": "Public domain",
           "year": "1915"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/krepi-war-1869/"
     },
     {
       "id": "kng-abusuahene",
@@ -11704,7 +12552,8 @@
         "kng-gyaasehene",
         "kng-asante",
         "kng-kumawu",
-        "kng-mampong"
+        "kng-mampong",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -11714,7 +12563,8 @@
           "license": "Public domain",
           "year": "1929"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/abusuahene/"
     },
     {
       "id": "kng-bowdich-treaty-1817",
@@ -11754,7 +12604,12 @@
         "kng-asante",
         "kng-juaben",
         "kng-maclean-treaty-1831",
-        "kng-oguaa"
+        "kng-oguaa",
+        "lif-osei-bonsu",
+        "plc-cape-coast",
+        "pln-kumasi",
+        "kng-edina",
+        "pln-komenda"
       ],
       "sources": [
         {
@@ -11764,7 +12619,8 @@
           "license": "Public domain",
           "year": "1915"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/bowdich-treaty-1817/"
     },
     {
       "id": "kng-zuarungu",
@@ -11795,7 +12651,12 @@
         "kng-bongo",
         "kng-mamprugu",
         "kng-tindana",
-        "kng-northern-territories-protectorate"
+        "kng-northern-territories-protectorate",
+        "plc-bolgatanga-market",
+        "lng-farefare",
+        "lng-mampruli",
+        "pln-nalerigu",
+        "pln-tongo"
       ],
       "sources": [
         {
@@ -11818,7 +12679,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/zuarungu/"
     },
     {
       "id": "kng-mepe",
@@ -11855,7 +12717,9 @@
       "people": [],
       "relatedIds": [
         "kng-tongu",
-        "kng-dorfor"
+        "kng-dorfor",
+        "fest-afenorto",
+        "pln-battor"
       ],
       "sources": [
         {
@@ -11872,7 +12736,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/mepe/"
     },
     {
       "id": "kng-akyem-akuapem-revolt-1811",
@@ -11920,7 +12785,11 @@
         "kng-akuapem",
         "kng-ada",
         "kng-battle-of-anomabo-1806",
-        "kng-asante"
+        "kng-asante",
+        "lif-osei-bonsu",
+        "kng-osu",
+        "kng-oguaa",
+        "lng-akyem"
       ],
       "sources": [
         {
@@ -11930,7 +12799,8 @@
           "license": "Public domain",
           "year": "1915"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/akyem-akuapem-revolt-1811/"
     },
     {
       "id": "kng-nkusukum",
@@ -11961,7 +12831,8 @@
         "kng-ekumfi",
         "fest-odambea",
         "plc-nananom-mpow",
-        "kng-fante-confederacy"
+        "kng-fante-confederacy",
+        "pln-biriwa"
       ],
       "sources": [
         {
@@ -11977,7 +12848,8 @@
           "url": "https://ia801306.us.archive.org/7/items/ICACAUNDERSTANDINGGHANAPDF/AcquahF-%20VARSITY%20OF%20EXETER%20TRAD%20RELIGION%20AND%20XTIANITY%20IN%20EKUMFI%20NKUSUKUM%20AND%20ENYAN.pdf",
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/nkusukum/"
     },
     {
       "id": "kng-ejisu",
@@ -12018,7 +12890,16 @@
         "plc-yaa-asantewaa-museum",
         "kng-asante",
         "kng-juaben",
-        "kng-offinso"
+        "kng-offinso",
+        "lif-okomfo-anokye",
+        "kng-denkyira",
+        "pln-kumasi",
+        "pln-accra",
+        "kng-mampong",
+        "kng-agona",
+        "kng-kokofu",
+        "kng-ahafo",
+        "kng-adanse"
       ],
       "sources": [
         {
@@ -12034,7 +12915,8 @@
           "url": "https://en.wikipedia.org/wiki/Ejisu",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/ejisu/"
     },
     {
       "id": "kng-manowota-war-1782",
@@ -12077,7 +12959,16 @@
         "kng-tema",
         "kng-kpone",
         "plc-ussher-fort",
-        "plc-james-fort"
+        "plc-james-fort",
+        "kng-gomoa",
+        "pln-jamestown",
+        "pln-kwabenya",
+        "pln-accra",
+        "lng-ghanaian-english",
+        "kng-effutu",
+        "kng-agona",
+        "kng-anomabo",
+        "kng-awutu"
       ],
       "sources": [
         {
@@ -12087,7 +12978,8 @@
           "license": "Public domain",
           "year": "1895"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/manowota-war-1782/"
     },
     {
       "id": "kng-dokuwa-joins-alliance-1823",
@@ -12133,7 +13025,12 @@
         "kng-akuapem",
         "kng-battle-of-nsamankow",
         "kng-battle-of-katamanso",
-        "kng-ga-state"
+        "kng-ga-state",
+        "kng-asante",
+        "lng-akyem",
+        "pln-kumasi",
+        "pln-accra",
+        "pln-aburi"
       ],
       "sources": [
         {
@@ -12143,7 +13040,8 @@
           "license": "Public domain",
           "year": "1895"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/dokuwa-joins-alliance-1823/"
     },
     {
       "id": "kng-morck-krobo-expedition",
@@ -12183,7 +13081,12 @@
         "kng-konor",
         "kng-akuapem",
         "plc-krobo-mountain",
-        "kng-shai"
+        "kng-shai",
+        "kng-osu",
+        "lng-klogbi",
+        "kng-ningo",
+        "kng-teshie",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -12193,7 +13096,8 @@
           "license": "Public domain",
           "year": "1895"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/morck-krobo-expedition/"
     },
     {
       "id": "kng-kumase-dwaben-war-1832",
@@ -12239,7 +13143,12 @@
         "kng-battle-of-katamanso",
         "kng-akyem-abuakwa",
         "kng-dokuwa-joins-alliance-1823",
-        "kng-nsuta"
+        "kng-nsuta",
+        "pln-katamanso",
+        "clo-bonsu",
+        "pln-kumasi",
+        "kng-asante",
+        "lng-akyem"
       ],
       "sources": [
         {
@@ -12249,7 +13158,8 @@
           "license": "Public domain",
           "year": "1895"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/kumase-dwaben-war-1832/"
     },
     {
       "id": "kng-bame-expedition-1829",
@@ -12292,7 +13202,13 @@
         "kng-akwamu",
         "kng-peki",
         "kng-ga-state",
-        "kng-anum"
+        "kng-anum",
+        "pln-jamestown",
+        "pln-tsito",
+        "pln-accra",
+        "kng-akuapem",
+        "lng-akyem",
+        "pln-begoro"
       ],
       "sources": [
         {
@@ -12302,7 +13218,8 @@
           "license": "Public domain",
           "year": "1895"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/kingdoms/bame-expedition-1829/"
     }
   ]
 }

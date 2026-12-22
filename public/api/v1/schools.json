@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "schools",
   "count": 241,
-  "generatedAt": "2026-12-22T16:14:29.009Z",
+  "generatedAt": "2026-12-22T16:23:07.675Z",
   "data": [
     {
       "id": "sch-university-of-ghana",
@@ -124,7 +124,15 @@
         "rec-1961-nkrumah-chancellor-legon",
         "rec-2011-ug-oer-vignettes",
         "rec-2016-ap-gandhi-statue-legon",
-        "rec-2026-gsl-universities-in-ghana"
+        "rec-2026-gsl-universities-in-ghana",
+        "lif-elizabeth-sey",
+        "lif-kobina-arku-korsah",
+        "sch-achimota-school",
+        "prs-daily-graphic",
+        "lif-alexander-kwapong",
+        "pln-korle-bu",
+        "pln-legon",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -139,7 +147,8 @@
           "url": "https://www.graphic.com.gh/news/general-news/changing-face-of-the-university-of-ghana-legon.html",
           "year": "2013"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/university-of-ghana/"
     },
     {
       "id": "sch-kwame-nkrumah-university-of-science-and-technology",
@@ -222,7 +231,17 @@
         "rec-1968-knust-great-hall",
         "rec-1977-knust-forest-to-faculty",
         "rec-2023-knust-70th",
-        "rec-2026-gsl-universities-in-ghana"
+        "rec-2026-gsl-universities-in-ghana",
+        "lif-rp-baffour",
+        "lif-prempeh-ii",
+        "pln-achimota",
+        "sch-mfantsipim-school",
+        "pln-korle-bu",
+        "pln-kumasi",
+        "pln-accra",
+        "kng-effutu",
+        "pln-legon",
+        "pln-obuasi"
       ],
       "sources": [
         {
@@ -236,7 +255,8 @@
           "institution": "Kwame Nkrumah University of Science and Technology",
           "url": "https://www.knust.edu.gh/about/knust/history"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/kwame-nkrumah-university-of-science-and-technology/"
     },
     {
       "id": "sch-university-of-cape-coast",
@@ -293,7 +313,9 @@
         "lif-felix-konotey-ahulu",
         "sch-university-of-ghana",
         "rec-2015-ucc-documentary",
-        "rec-2026-gsl-universities-in-ghana"
+        "rec-2026-gsl-universities-in-ghana",
+        "kng-oguaa",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -302,7 +324,8 @@
           "url": "https://en.wikipedia.org/wiki/University_of_Cape_Coast",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/university-of-cape-coast/"
     },
     {
       "id": "sch-university-of-education-winneba",
@@ -326,7 +349,10 @@
       "relatedIds": [
         "sch-university-of-cape-coast",
         "sch-university-of-skills-training-and-entrepreneurial-development",
-        "rec-2013-uew-20th-anniversary"
+        "rec-2013-uew-20th-anniversary",
+        "kng-effutu",
+        "pln-ajumako",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -335,7 +361,8 @@
           "url": "https://en.wikipedia.org/wiki/University_of_Education,_Winneba",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/university-of-education-winneba/"
     },
     {
       "id": "sch-university-for-development-studies",
@@ -369,7 +396,9 @@
         "rec-2026-uds-iftar-quran-recitation",
         "rec-2026-uds-iftar-leadership-talk",
         "rec-2026-uds-iftar-congregational-prayer",
-        "wri-effah-higher-education-governance"
+        "wri-effah-higher-education-governance",
+        "kng-navrongo",
+        "pln-yendi"
       ],
       "sources": [
         {
@@ -383,7 +412,8 @@
           "institution": "University for Development Studies",
           "url": "https://uds.edu.gh/about/history"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/university-for-development-studies/"
     },
     {
       "id": "sch-university-of-mines-and-technology",
@@ -408,7 +438,12 @@
         "The institute became the Tarkwa School of Mines in 1961 to train people for Ghana's mines, and a faculty of the Kwame Nkrumah University of Science and Technology in 1976. On 1 October 2001 it became the Western University College of KNUST, and in 2008 its first students graduated at Tarkwa instead of travelling to Kumasi. On 12 January 2018 it was renamed George Grant University of Mines and Technology after Paa Grant, though Wikipedia says the new name had not come into use by January 2025. A School of Railway and Infrastructural Development opened at Essikado, Takoradi, in 2021, and its motto is Knowledge, Truth and Excellence."
       ],
       "relatedIds": [
-        "sch-kwame-nkrumah-university-of-science-and-technology"
+        "sch-kwame-nkrumah-university-of-science-and-technology",
+        "lif-paa-grant",
+        "kng-sekondi",
+        "pln-takoradi",
+        "pln-tarkwa",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -417,7 +452,8 @@
           "url": "https://en.wikipedia.org/wiki/University_of_Mines_and_Technology",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/university-of-mines-and-technology/"
     },
     {
       "id": "sch-university-of-health-and-allied-sciences",
@@ -448,7 +484,9 @@
         }
       ],
       "relatedIds": [
-        "sch-university-of-energy-and-natural-resources"
+        "sch-university-of-energy-and-natural-resources",
+        "lif-kofi-anyidoho",
+        "kng-gbi"
       ],
       "sources": [
         {
@@ -457,7 +495,8 @@
           "url": "https://en.wikipedia.org/wiki/University_of_Health_and_Allied_Sciences",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/university-of-health-and-allied-sciences/"
     },
     {
       "id": "sch-university-of-energy-and-natural-resources",
@@ -486,7 +525,11 @@
       "relatedIds": [
         "lif-john-atta-mills",
         "sch-kwame-nkrumah-university-of-science-and-technology",
-        "sch-university-of-health-and-allied-sciences"
+        "sch-university-of-health-and-allied-sciences",
+        "kng-dormaa",
+        "kng-sunyani",
+        "lng-bono",
+        "kng-ahafo"
       ],
       "sources": [
         {
@@ -495,7 +538,8 @@
           "url": "https://en.wikipedia.org/wiki/University_of_Energy_and_Natural_Resources",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/university-of-energy-and-natural-resources/"
     },
     {
       "id": "sch-university-of-professional-studies",
@@ -542,7 +586,8 @@
           "url": "https://en.wikipedia.org/wiki/University_of_Professional_Studies",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/university-of-professional-studies/"
     },
     {
       "id": "sch-ghana-institute-of-management-and-public-administration",
@@ -580,7 +625,12 @@
           "url": "https://en.wikipedia.org/wiki/Ghana_Institute_of_Management_and_Public_Administration",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "relatedIds": [
+        "lif-alban-bagbin",
+        "pln-accra"
+      ],
+      "url": "https://ghanacommons.org/schools/ghana-institute-of-management-and-public-administration/"
     },
     {
       "id": "sch-university-of-skills-training-and-entrepreneurial-development",
@@ -609,7 +659,10 @@
         }
       ],
       "relatedIds": [
-        "sch-university-of-education-winneba"
+        "sch-university-of-education-winneba",
+        "lif-appiah-menka",
+        "kng-mampong",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -624,7 +677,8 @@
           "url": "https://www.myjoyonline.com/parliament-renames-key-universities-to-reflect-focus-and-location/",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/university-of-skills-training-and-entrepreneurial-development/"
     },
     {
       "id": "sch-university-of-environment-and-sustainable-development",
@@ -658,7 +712,14 @@
           "url": "https://en.wikipedia.org/wiki/University_of_Environment_and_Sustainable_Development",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "relatedIds": [
+        "lif-john-mahama",
+        "pln-donkorkrom",
+        "pln-somanya",
+        "lng-klogbi"
+      ],
+      "url": "https://ghanacommons.org/schools/university-of-environment-and-sustainable-development/"
     },
     {
       "id": "sch-sd-dombo-university-of-business-and-integrated-development-studies",
@@ -704,7 +765,8 @@
           "url": "https://www.myjoyonline.com/parliament-renames-key-universities-to-reflect-focus-and-location/",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/sd-dombo-university-of-business-and-integrated-development-studies/"
     },
     {
       "id": "sch-university-of-technology-and-applied-sciences-navrongo",
@@ -733,7 +795,9 @@
         }
       ],
       "relatedIds": [
-        "sch-university-for-development-studies"
+        "sch-university-for-development-studies",
+        "kng-navrongo",
+        "lif-ck-tedam"
       ],
       "sources": [
         {
@@ -747,7 +811,8 @@
           "url": "https://www.myjoyonline.com/parliament-renames-key-universities-to-reflect-focus-and-location/",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/university-of-technology-and-applied-sciences-navrongo/"
     },
     {
       "id": "sch-ghana-communication-technology-university",
@@ -777,7 +842,16 @@
           "url": "https://en.wikipedia.org/wiki/Ghana_Communication_Technology_University",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "relatedIds": [
+        "pln-takoradi",
+        "kng-new-juaben",
+        "pln-tesano",
+        "pln-accra",
+        "kng-nungua",
+        "pln-kumasi"
+      ],
+      "url": "https://ghanacommons.org/schools/ghana-communication-technology-university/"
     },
     {
       "id": "sch-university-of-media-arts-and-communication",
@@ -800,7 +874,9 @@
       "relatedIds": [
         "sch-ghana-institute-of-journalism",
         "sch-national-film-and-television-institute",
-        "flm-nafti"
+        "flm-nafti",
+        "pln-dzorwulu",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -814,7 +890,8 @@
           "institution": "University of Media, Arts and Communication",
           "url": "https://unimac.edu.gh/?p=9412"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/university-of-media-arts-and-communication/"
     },
     {
       "id": "sch-regional-maritime-university",
@@ -845,7 +922,8 @@
       "relatedIds": [
         "lif-john-kufuor",
         "sch-university-of-ghana",
-        "rec-1959-pathe-tumultuous-welcome"
+        "rec-1959-pathe-tumultuous-welcome",
+        "kng-nungua"
       ],
       "sources": [
         {
@@ -854,7 +932,8 @@
           "url": "https://en.wikipedia.org/wiki/Regional_Maritime_University",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/regional-maritime-university/"
     },
     {
       "id": "sch-university-of-engineering-and-agricultural-sciences",
@@ -878,7 +957,8 @@
         }
       ],
       "relatedIds": [
-        "sch-university-of-environment-and-sustainable-development"
+        "sch-university-of-environment-and-sustainable-development",
+        "pln-bunso"
       ],
       "sources": [
         {
@@ -887,7 +967,8 @@
           "url": "https://en.wikipedia.org/wiki/University_of_Engineering_and_Agricultural_Sciences",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/university-of-engineering-and-agricultural-sciences/"
     },
     {
       "id": "sch-accra-technical-university",
@@ -912,7 +993,8 @@
       ],
       "relatedIds": [
         "lif-kwame-nkrumah",
-        "sch-ghana-institute-of-journalism"
+        "sch-ghana-institute-of-journalism",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -926,7 +1008,8 @@
           "institution": "Accra Technical University",
           "url": "https://atu.edu.gh/university-history/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/accra-technical-university/"
     },
     {
       "id": "sch-kumasi-technical-university",
@@ -967,7 +1050,11 @@
           "institution": "Kumasi Technical University",
           "url": "https://www.kstu.edu.gh/about-kstu/"
         }
-      ]
+      ],
+      "relatedIds": [
+        "pln-kumasi"
+      ],
+      "url": "https://ghanacommons.org/schools/kumasi-technical-university/"
     },
     {
       "id": "sch-takoradi-technical-university",
@@ -1007,7 +1094,8 @@
           "institution": "Takoradi Technical University",
           "url": "https://ttu.edu.gh/about-us/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/takoradi-technical-university/"
     },
     {
       "id": "sch-cape-coast-technical-university",
@@ -1040,7 +1128,11 @@
           "institution": "Cape Coast Technical University",
           "url": "https://www.cctu.edu.gh/"
         }
-      ]
+      ],
+      "relatedIds": [
+        "kng-oguaa"
+      ],
+      "url": "https://ghanacommons.org/schools/cape-coast-technical-university/"
     },
     {
       "id": "sch-koforidua-technical-university",
@@ -1073,7 +1165,11 @@
           "institution": "Koforidua Technical University",
           "url": "https://www.ktu.edu.gh/about/who-we-are"
         }
-      ]
+      ],
+      "relatedIds": [
+        "kng-new-juaben"
+      ],
+      "url": "https://ghanacommons.org/schools/koforidua-technical-university/"
     },
     {
       "id": "sch-ho-technical-university",
@@ -1113,7 +1209,8 @@
           "institution": "Ho Technical University",
           "url": "https://htu.edu.gh/history/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/ho-technical-university/"
     },
     {
       "id": "sch-tamale-technical-university",
@@ -1147,7 +1244,15 @@
           "institution": "Tamale Technical University",
           "url": "https://tatu.edu.gh/who-we-are/"
         }
-      ]
+      ],
+      "relatedIds": [
+        "kng-oguaa",
+        "pln-takoradi",
+        "pln-yendi",
+        "pln-accra",
+        "pln-kumasi"
+      ],
+      "url": "https://ghanacommons.org/schools/tamale-technical-university/"
     },
     {
       "id": "sch-sunyani-technical-university",
@@ -1181,7 +1286,11 @@
           "institution": "Sunyani Technical University",
           "url": "https://stu.edu.gh/about-us/"
         }
-      ]
+      ],
+      "relatedIds": [
+        "kng-sunyani"
+      ],
+      "url": "https://ghanacommons.org/schools/sunyani-technical-university/"
     },
     {
       "id": "sch-bolgatanga-technical-university",
@@ -1203,7 +1312,9 @@
         "Teaching began in September 2003 in the former Meat Marketing Company building at Bukere, a suburb of Bolgatanga, and the polytechnic moved to its main campus at Sumbrungu in 2007. Bukere still has an evening school. Its motto is Mi'ilum la nu'isi tuuma nde beere."
       ],
       "relatedIds": [
-        "sch-wa-technical-university"
+        "sch-wa-technical-university",
+        "kng-bolgatanga",
+        "kng-navrongo"
       ],
       "sources": [
         {
@@ -1217,7 +1328,8 @@
           "institution": "Bolgatanga Technical University",
           "url": "https://bolgatu.edu.gh/our-history/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/bolgatanga-technical-university/"
     },
     {
       "id": "sch-wa-technical-university",
@@ -1261,7 +1373,8 @@
           "institution": "Dr. Hilla Limann Technical University",
           "url": "https://dhltu.edu.gh/history/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/wa-technical-university/"
     },
     {
       "id": "sch-ghana-institute-of-journalism",
@@ -1297,7 +1410,9 @@
         "sch-university-of-media-arts-and-communication",
         "sch-accra-technical-university",
         "sch-national-film-and-television-institute",
-        "lif-kwame-nkrumah"
+        "lif-kwame-nkrumah",
+        "pln-dzorwulu",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1311,7 +1426,8 @@
           "institution": "University of Media, Arts and Communication",
           "url": "https://unimac.edu.gh/?p=9412"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/ghana-institute-of-journalism/"
     },
     {
       "id": "sch-national-film-and-television-institute",
@@ -1348,7 +1464,9 @@
         "flm-shirley-frimpong-manso",
         "flm-keteke",
         "sch-university-of-media-arts-and-communication",
-        "sch-university-of-ghana"
+        "sch-university-of-ghana",
+        "pln-cantonments",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1362,7 +1480,8 @@
           "url": "https://en.wikipedia.org/wiki/National_Film_and_Television_Institute",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/national-film-and-television-institute/"
     },
     {
       "id": "sch-ghana-school-of-law",
@@ -1395,7 +1514,13 @@
         "sch-kwame-nkrumah-university-of-science-and-technology",
         "sch-ghana-institute-of-management-and-public-administration",
         "sch-university-of-professional-studies",
-        "sch-university-of-ghana"
+        "sch-university-of-ghana",
+        "lif-georgina-wood",
+        "lif-kobina-arku-korsah",
+        "pln-accra",
+        "pln-makola",
+        "pln-legon",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -1404,7 +1529,8 @@
           "url": "https://en.wikipedia.org/wiki/Ghana_School_of_Law",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/ghana-school-of-law/"
     },
     {
       "id": "sch-ghana-military-academy",
@@ -1444,7 +1570,8 @@
       ],
       "relatedIds": [
         "lif-jerry-rawlings",
-        "sch-kofi-annan-international-peacekeeping-training-centre"
+        "sch-kofi-annan-international-peacekeeping-training-centre",
+        "kng-teshie"
       ],
       "sources": [
         {
@@ -1453,7 +1580,8 @@
           "url": "https://en.wikipedia.org/wiki/Ghana_Military_Academy",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/ghana-military-academy/"
     },
     {
       "id": "sch-kofi-annan-international-peacekeeping-training-centre",
@@ -1488,7 +1616,8 @@
         "lif-john-kufuor",
         "rec-2004-ap-schroeder-kufuor",
         "rec-2019-un-thank-you-ghana-peacekeeping",
-        "sch-ghana-military-academy"
+        "sch-ghana-military-academy",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1502,7 +1631,8 @@
           "institution": "Kofi Annan International Peacekeeping Training Centre",
           "url": "https://www.kaiptc.org/about-us/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/kofi-annan-international-peacekeeping-training-centre/"
     },
     {
       "id": "sch-accra-college-of-medicine",
@@ -1530,7 +1660,8 @@
         }
       ],
       "relatedIds": [
-        "sch-university-of-ghana"
+        "sch-university-of-ghana",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1539,7 +1670,8 @@
           "url": "https://en.wikipedia.org/wiki/Accra_College_of_Medicine",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/accra-college-of-medicine/"
     },
     {
       "id": "sch-trinity-theological-seminary-legon",
@@ -1584,7 +1716,9 @@
       ],
       "relatedIds": [
         "lif-mercy-oduyoye",
-        "sch-university-of-ghana"
+        "sch-university-of-ghana",
+        "pln-legon",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1593,7 +1727,8 @@
           "url": "https://en.wikipedia.org/wiki/Trinity_Theological_Seminary,_Legon",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/trinity-theological-seminary-legon/"
     },
     {
       "id": "sch-ashesi-university",
@@ -1645,8 +1780,12 @@
       ],
       "relatedIds": [
         "rec-2016-citi-ashesi-awuah",
-        "rec-2017-pbs-ashesi"
-      ]
+        "rec-2017-pbs-ashesi",
+        "sch-university-of-cape-coast",
+        "lif-patrick-awuah",
+        "pln-accra"
+      ],
+      "url": "https://ghanacommons.org/schools/ashesi-university/"
     },
     {
       "id": "sch-central-university",
@@ -1689,7 +1828,11 @@
       ],
       "relatedIds": [
         "rec-aodl-mensa-otabil",
-        "sch-regent-university-college-of-science-and-technology"
+        "sch-regent-university-college-of-science-and-technology",
+        "lif-john-mahama",
+        "pln-mataheko",
+        "lif-kwesi-yankah",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1703,7 +1846,8 @@
           "institution": "Central University",
           "url": "https://www.central.edu.gh/about"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/central-university/"
     },
     {
       "id": "sch-valley-view-university",
@@ -1736,7 +1880,12 @@
         }
       ],
       "relatedIds": [
-        "lif-john-kufuor"
+        "lif-john-kufuor",
+        "kng-techiman",
+        "pln-accra",
+        "pln-kumasi",
+        "kng-asante",
+        "pln-adentan"
       ],
       "sources": [
         {
@@ -1750,7 +1899,8 @@
           "institution": "Valley View University",
           "url": "https://vvu.edu.gh/about-us/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/valley-view-university/"
     },
     {
       "id": "sch-academic-city-university",
@@ -1795,7 +1945,13 @@
           "url": "https://www.graphic.com.gh/news/general-news/list-these-14-universities-have-received-presidential-charters.html",
           "year": "2024"
         }
-      ]
+      ],
+      "relatedIds": [
+        "lif-nana-akufo-addo",
+        "pln-haatso",
+        "pln-accra"
+      ],
+      "url": "https://ghanacommons.org/schools/academic-city-university/"
     },
     {
       "id": "sch-catholic-university-college-of-ghana",
@@ -1827,7 +1983,13 @@
       ],
       "relatedIds": [
         "sch-methodist-university-college-ghana",
-        "sch-presbyterian-university-ghana"
+        "sch-presbyterian-university-ghana",
+        "sch-university-of-ghana",
+        "sch-university-of-cape-coast",
+        "lif-nana-akufo-addo",
+        "arc-jubilee-house",
+        "pln-fiapre",
+        "kng-sunyani"
       ],
       "sources": [
         {
@@ -1853,7 +2015,8 @@
           "url": "https://www.graphic.com.gh/news/general-news/ghana-news-3-private-universities-receive-charters.html",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/catholic-university-college-of-ghana/"
     },
     {
       "id": "sch-methodist-university-college-ghana",
@@ -1877,7 +2040,13 @@
       ],
       "relatedIds": [
         "sch-catholic-university-college-of-ghana",
-        "sch-presbyterian-university-ghana"
+        "sch-presbyterian-university-ghana",
+        "sch-university-of-ghana",
+        "arc-jubilee-house",
+        "pln-dansoman",
+        "pln-accra",
+        "kng-wenchi",
+        "kng-sunyani"
       ],
       "sources": [
         {
@@ -1897,7 +2066,8 @@
           "url": "https://www.graphic.com.gh/news/general-news/ghana-news-3-private-universities-receive-charters.html",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/methodist-university-college-ghana/"
     },
     {
       "id": "sch-presbyterian-university-ghana",
@@ -1928,7 +2098,16 @@
       "relatedIds": [
         "lif-john-kufuor",
         "sch-catholic-university-college-of-ghana",
-        "sch-methodist-university-college-ghana"
+        "sch-methodist-university-college-ghana",
+        "sch-university-of-ghana",
+        "sch-university-of-cape-coast",
+        "pln-abetifi",
+        "sch-kwame-nkrumah-university-of-science-and-technology",
+        "kng-akuapem",
+        "kng-asante",
+        "lng-akyem",
+        "kng-agogo",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -1949,7 +2128,8 @@
           "url": "https://www.graphic.com.gh/news/general-news/ghana-news-3-private-universities-receive-charters.html",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/presbyterian-university-ghana/"
     },
     {
       "id": "sch-islamic-university-college-ghana",
@@ -1980,7 +2160,13 @@
         }
       ],
       "relatedIds": [
-        "rec-aodl-rashid-gbadamosi"
+        "rec-aodl-rashid-gbadamosi",
+        "sch-university-of-education-winneba",
+        "sch-university-of-ghana",
+        "pln-adjiringanor",
+        "pln-east-legon",
+        "pln-abelenkpe",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1994,7 +2180,8 @@
           "institution": "Islamic University College, Ghana",
           "url": "https://iug.edu.gh/about-us/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/islamic-university-college-ghana/"
     },
     {
       "id": "sch-pentecost-university",
@@ -2035,7 +2222,17 @@
       ],
       "relatedIds": [
         "mus-joe-mettle",
-        "lif-john-kufuor"
+        "lif-john-kufuor",
+        "sch-university-of-cape-coast",
+        "sch-university-of-ghana",
+        "lif-james-mckeown",
+        "lif-nana-akufo-addo",
+        "arc-jubilee-house",
+        "pln-accra",
+        "pln-asokwa",
+        "pln-kumasi",
+        "pln-madina",
+        "sch-kwame-nkrumah-university-of-science-and-technology"
       ],
       "sources": [
         {
@@ -2054,7 +2251,8 @@
           "institution": "Pentecost University",
           "url": "https://pentvars.edu.gh/?p=11166"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/pentecost-university/"
     },
     {
       "id": "sch-christian-service-university",
@@ -2102,7 +2300,17 @@
           "url": "https://gna.org.gh/?p=365746",
           "year": "2024"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-ghana",
+        "sch-university-of-cape-coast",
+        "lif-nana-akufo-addo",
+        "arc-jubilee-house",
+        "prs-ghana-news-agency",
+        "pln-kumasi",
+        "sch-kwame-nkrumah-university-of-science-and-technology"
+      ],
+      "url": "https://ghanacommons.org/schools/christian-service-university/"
     },
     {
       "id": "sch-wisconsin-international-university-college",
@@ -2140,7 +2348,19 @@
           "institution": "Wisconsin International University College, Ghana",
           "url": "https://wiuc-ghana.edu.gh/history"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-for-development-studies",
+        "sch-university-of-ghana",
+        "sch-university-of-cape-coast",
+        "lif-david-asante",
+        "pln-legon",
+        "pln-accra",
+        "pln-feyiase",
+        "pln-kumasi",
+        "sch-kwame-nkrumah-university-of-science-and-technology"
+      ],
+      "url": "https://ghanacommons.org/schools/wisconsin-international-university-college/"
     },
     {
       "id": "sch-regent-university-college-of-science-and-technology",
@@ -2167,7 +2387,12 @@
         }
       ],
       "relatedIds": [
-        "sch-central-university"
+        "sch-central-university",
+        "sch-university-of-education-winneba",
+        "pln-mataheko",
+        "pln-kasoa",
+        "pln-accra",
+        "sch-kwame-nkrumah-university-of-science-and-technology"
       ],
       "sources": [
         {
@@ -2181,7 +2406,8 @@
           "institution": "Regent University College of Science and Technology",
           "url": "https://regent.edu.gh/principal.php"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/regent-university-college-of-science-and-technology/"
     },
     {
       "id": "sch-ghana-baptist-university-college",
@@ -2223,7 +2449,14 @@
           "institution": "Ghana Baptist University College",
           "url": "https://gbuc.edu.gh/meet-gbuc/history-and-traditions.php"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-cape-coast",
+        "sch-kumasi-academy",
+        "pln-asokore-mampong",
+        "pln-kumasi"
+      ],
+      "url": "https://ghanacommons.org/schools/ghana-baptist-university-college/"
     },
     {
       "id": "sch-spiritan-university-college",
@@ -2261,7 +2494,10 @@
         }
       ],
       "relatedIds": [
-        "lif-peter-sarpong"
+        "lif-peter-sarpong",
+        "kng-ejisu",
+        "kng-asante",
+        "sch-kwame-nkrumah-university-of-science-and-technology"
       ],
       "sources": [
         {
@@ -2274,7 +2510,8 @@
           "institution": "Spiritan University College",
           "url": "https://suc.edu.gh/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/spiritan-university-college/"
     },
     {
       "id": "sch-all-nations-university",
@@ -2321,7 +2558,12 @@
           "url": "https://ghanaiantimes.com.gh/3-varsities-awarded-presidential-charter-can-award-own-certificate-degrees-to-students/",
           "year": "2022"
         }
-      ]
+      ],
+      "relatedIds": [
+        "kng-new-juaben",
+        "sch-kwame-nkrumah-university-of-science-and-technology"
+      ],
+      "url": "https://ghanacommons.org/schools/all-nations-university/"
     },
     {
       "id": "sch-garden-city-university-kenyase-kumasi",
@@ -2353,7 +2595,13 @@
       ],
       "relatedIds": [
         "lif-osei-tutu-ii",
-        "plc-manhyia"
+        "plc-manhyia",
+        "lif-nana-akufo-addo",
+        "pln-kenyasi",
+        "pln-kumasi",
+        "kng-asante",
+        "sch-kwame-nkrumah-university-of-science-and-technology",
+        "pln-manhyia"
       ],
       "sources": [
         {
@@ -2374,7 +2622,8 @@
           "url": "https://www.graphic.com.gh/news/general-news/list-these-14-universities-have-received-presidential-charters.html",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/garden-city-university-kenyase-kumasi/"
     },
     {
       "id": "sch-anglican-university-college-of-technology",
@@ -2403,7 +2652,14 @@
           "institution": "Anglican University College of Technology",
           "url": "https://angutech.edu.gh/history"
         }
-      ]
+      ],
+      "relatedIds": [
+        "lif-marian-ewurama-addy",
+        "kng-nkoranza",
+        "pln-kumasi",
+        "sch-kwame-nkrumah-university-of-science-and-technology"
+      ],
+      "url": "https://ghanacommons.org/schools/anglican-university-college-of-technology/"
     },
     {
       "id": "sch-lancaster-university-ghana",
@@ -2435,7 +2691,11 @@
           "url": "https://www.lancaster.ac.uk/news/lancaster-university-ghana-celebrates-opening-of-new-campus",
           "year": "2021"
         }
-      ]
+      ],
+      "relatedIds": [
+        "pln-accra"
+      ],
+      "url": "https://ghanacommons.org/schools/lancaster-university-ghana/"
     },
     {
       "id": "sch-knutsford-university-college",
@@ -2460,7 +2720,16 @@
           "url": "https://www.graphic.com.gh/news/general-news/list-these-14-universities-have-received-presidential-charters.html",
           "year": "2024"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-for-development-studies",
+        "sch-university-of-ghana",
+        "lif-nana-akufo-addo",
+        "pln-east-legon",
+        "pln-accra",
+        "pln-kumasi"
+      ],
+      "url": "https://ghanacommons.org/schools/knutsford-university-college/"
     },
     {
       "id": "sch-african-university-college-of-communications",
@@ -2500,7 +2769,17 @@
           "url": "https://www.graphic.com.gh/news/general-news/list-these-14-universities-have-received-presidential-charters.html",
           "year": "2024"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-ghana-institute-of-journalism",
+        "sch-university-of-ghana",
+        "prs-daily-graphic",
+        "lif-nana-akufo-addo",
+        "pln-adabraka",
+        "prs-kojo-yankah",
+        "pln-accra"
+      ],
+      "url": "https://ghanacommons.org/schools/african-university-college-of-communications/"
     },
     {
       "id": "sch-korle-bu-nurses-training-college",
@@ -2528,7 +2807,13 @@
         }
       ],
       "relatedIds": [
-        "rec-1957-huntley-duchess-visits-hospital"
+        "rec-1957-huntley-duchess-visits-hospital",
+        "arc-korle-bu-hospital",
+        "sch-university-of-cape-coast",
+        "pln-korle-bu",
+        "pln-accra",
+        "sch-kwame-nkrumah-university-of-science-and-technology",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -2542,7 +2827,8 @@
           "institution": "Nursing and Midwifery Training College, Korle Bu",
           "url": "https://www.nmtckb.edu.gh/about/history.php"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/korle-bu-nurses-training-college/"
     },
     {
       "id": "sch-kumasi-nurses-and-midwifery-training-school",
@@ -2567,7 +2853,13 @@
           "url": "https://en.wikipedia.org/wiki/Kumasi_Nurses_and_Midwifery_Training_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "relatedIds": [
+        "arc-komfo-anokye-hospital",
+        "pln-kumasi",
+        "sch-kwame-nkrumah-university-of-science-and-technology"
+      ],
+      "url": "https://ghanacommons.org/schools/kumasi-nurses-and-midwifery-training-school/"
     },
     {
       "id": "sch-cape-coast-nurses-training-college",
@@ -2597,7 +2889,12 @@
           "institution": "Nursing and Midwifery Training College, Cape Coast",
           "url": "https://ccnmtc.edu.gh/wordpress/index.php/history-of-the-college/"
         }
-      ]
+      ],
+      "relatedIds": [
+        "kng-oguaa",
+        "sch-kwame-nkrumah-university-of-science-and-technology"
+      ],
+      "url": "https://ghanacommons.org/schools/cape-coast-nurses-training-college/"
     },
     {
       "id": "sch-nurses-training-college-agogo",
@@ -2616,7 +2913,11 @@
       ],
       "summary": "The Presbyterian Nursing and Midwifery Training College is a mission college at Agogo in Asante Akyem, in the Ashanti Region. Swiss missionaries founded it in March 1935 to train nurses for the Agogo Presbyterian Hospital, which the Basel Mission had opened in 1931. It belongs to the Presbyterian Health Services within the Christian Health Association of Ghana, and KNUST awards its diplomas in nursing and midwifery.",
       "relatedIds": [
-        "plc-agogo-hospital"
+        "plc-agogo-hospital",
+        "kng-agogo",
+        "kng-asante",
+        "lng-akyem",
+        "sch-kwame-nkrumah-university-of-science-and-technology"
       ],
       "sources": [
         {
@@ -2625,7 +2926,8 @@
           "url": "https://en.wikipedia.org/wiki/Nurses_Training_College,_Agogo",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/nurses-training-college-agogo/"
     },
     {
       "id": "sch-rural-training-school-kintampo",
@@ -2664,7 +2966,11 @@
           "url": "https://www.graphic.com.gh/news/education/college-of-health-to-become-a-university.html",
           "year": "2014"
         }
-      ]
+      ],
+      "relatedIds": [
+        "pln-kintampo"
+      ],
+      "url": "https://ghanacommons.org/schools/rural-training-school-kintampo/"
     },
     {
       "id": "sch-ghana-college-of-physicians-and-surgeons",
@@ -2706,7 +3012,8 @@
       ],
       "relatedIds": [
         "lif-john-kufuor",
-        "sch-ghana-college-of-nurses-and-midwives"
+        "sch-ghana-college-of-nurses-and-midwives",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2720,7 +3027,8 @@
           "institution": "Ghana College of Physicians and Surgeons",
           "url": "https://gcps.edu.gh/college-profile/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/ghana-college-of-physicians-and-surgeons/"
     },
     {
       "id": "sch-ghana-college-of-nurses-and-midwives",
@@ -2737,7 +3045,9 @@
       ],
       "summary": "The Ghana College of Nurses and Midwives is the postgraduate college for specialist training of nurses and midwives, housed in the Health Training Institutions building at Legon in Accra. It was established under Part Three of the Specialist Health Training and Plant Medicine Research Act, 2011 (Act 833), and inaugurated in 2013. It trains in four divisions: nursing and adult health, midwifery, mental health nursing, and community and public health nursing.",
       "relatedIds": [
-        "sch-ghana-college-of-physicians-and-surgeons"
+        "sch-ghana-college-of-physicians-and-surgeons",
+        "pln-legon",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2745,7 +3055,8 @@
           "institution": "Ghana College of Nurses and Midwives",
           "url": "https://gcnm.edu.gh/who-we-are-2/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/ghana-college-of-nurses-and-midwives/"
     },
     {
       "id": "sch-ensign-global-college",
@@ -2777,7 +3088,12 @@
           "url": "https://www.graphic.com.gh/news/general-news/list-these-14-universities-have-received-presidential-charters.html",
           "year": "2024"
         }
-      ]
+      ],
+      "relatedIds": [
+        "lif-nana-akufo-addo",
+        "pln-kpong"
+      ],
+      "url": "https://ghanacommons.org/schools/ensign-global-college/"
     },
     {
       "id": "sch-abetifi-presbyterian-college-of-education",
@@ -2827,7 +3143,14 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-cape-coast",
+        "kng-techiman",
+        "pln-abetifi",
+        "kng-kwahu"
+      ],
+      "url": "https://ghanacommons.org/schools/abetifi-presbyterian-college-of-education/"
     },
     {
       "id": "sch-accra-college-of-education",
@@ -2894,7 +3217,13 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-ghana",
+        "pln-east-legon",
+        "pln-accra"
+      ],
+      "url": "https://ghanacommons.org/schools/accra-college-of-education/"
     },
     {
       "id": "sch-ada-college-of-education",
@@ -2927,7 +3256,11 @@
         }
       ],
       "relatedIds": [
-        "lif-kwame-nkrumah"
+        "lif-kwame-nkrumah",
+        "sch-university-of-education-winneba",
+        "sch-university-of-cape-coast",
+        "pln-ada-foah",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2949,7 +3282,8 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/ada-college-of-education/"
     },
     {
       "id": "sch-agogo-presbyterian-college-of-education",
@@ -2983,7 +3317,10 @@
         }
       ],
       "relatedIds": [
-        "plc-akropong-seminary"
+        "plc-akropong-seminary",
+        "sch-university-of-education-winneba",
+        "kng-agogo",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -3005,7 +3342,8 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/agogo-presbyterian-college-of-education/"
     },
     {
       "id": "sch-akatsi-college-of-education",
@@ -3063,7 +3401,15 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-education-winneba",
+        "pln-sogakope",
+        "pln-akatsi",
+        "pln-accra",
+        "pln-aflao"
+      ],
+      "url": "https://ghanacommons.org/schools/akatsi-college-of-education/"
     },
     {
       "id": "sch-akrokerri-college-of-education",
@@ -3116,7 +3462,16 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-kwame-nkrumah-university-of-science-and-technology",
+        "pln-akrokerri",
+        "kng-adanse",
+        "kng-asante",
+        "lng-ghanaian-english",
+        "kng-effutu"
+      ],
+      "url": "https://ghanacommons.org/schools/akrokerri-college-of-education/"
     },
     {
       "id": "sch-al-faruq-college-of-education",
@@ -3155,7 +3510,17 @@
           "url": "https://web.archive.org/web/20190723105726/http://www.ghananewsagency.org/education/work-on-five-private-colleges-of-education-on-course--91983",
           "year": "2015"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-for-development-studies",
+        "sch-university-of-education-winneba",
+        "lif-jane-opoku-agyemang",
+        "kng-wenchi",
+        "pln-kumasi",
+        "lng-ghanaian-english",
+        "lng-arabic"
+      ],
+      "url": "https://ghanacommons.org/schools/al-faruq-college-of-education/"
     },
     {
       "id": "sch-atebubu-college-of-education",
@@ -3206,7 +3571,12 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-cape-coast",
+        "pln-atebubu"
+      ],
+      "url": "https://ghanacommons.org/schools/atebubu-college-of-education/"
     },
     {
       "id": "sch-bagabaga-college-of-education",
@@ -3251,7 +3621,8 @@
       ],
       "relatedIds": [
         "lif-hilla-limann",
-        "lif-sd-dombo"
+        "lif-sd-dombo",
+        "sch-university-of-education-winneba"
       ],
       "sources": [
         {
@@ -3273,7 +3644,8 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/bagabaga-college-of-education/"
     },
     {
       "id": "sch-berekum-college-of-education",
@@ -3330,7 +3702,14 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-cape-coast",
+        "kng-berekum",
+        "kng-sunyani",
+        "kng-effutu"
+      ],
+      "url": "https://ghanacommons.org/schools/berekum-college-of-education/"
     },
     {
       "id": "sch-bia-lamplighter-college-of-education",
@@ -3375,7 +3754,12 @@
           "url": "https://web.archive.org/web/20190723105726/http://www.ghananewsagency.org/education/work-on-five-private-colleges-of-education-on-course--91983",
           "year": "2015"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-education-winneba",
+        "lng-sehwi"
+      ],
+      "url": "https://ghanacommons.org/schools/bia-lamplighter-college-of-education/"
     },
     {
       "id": "sch-dambai-college-of-education",
@@ -3413,7 +3797,9 @@
         }
       ],
       "relatedIds": [
-        "art-adinkra-sankofa"
+        "art-adinkra-sankofa",
+        "sch-university-for-development-studies",
+        "pln-dambai"
       ],
       "sources": [
         {
@@ -3435,7 +3821,8 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/dambai-college-of-education/"
     },
     {
       "id": "sch-enchi-college-of-education",
@@ -3496,7 +3883,13 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-education-winneba",
+        "sch-university-of-ghana",
+        "kng-aowin"
+      ],
+      "url": "https://ghanacommons.org/schools/enchi-college-of-education/"
     },
     {
       "id": "sch-evangelical-presbyterian-college-of-education-amedzofe",
@@ -3528,7 +3921,12 @@
         }
       ],
       "relatedIds": [
-        "plc-amedzofe"
+        "plc-amedzofe",
+        "sch-university-of-ghana",
+        "pln-amedzofe",
+        "lif-christian-baeta",
+        "kng-avatime",
+        "pln-aburi"
       ],
       "sources": [
         {
@@ -3556,7 +3954,8 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/evangelical-presbyterian-college-of-education-amedzofe/"
     },
     {
       "id": "sch-evangelical-presbyterian-college-of-education-bimbilla",
@@ -3609,7 +4008,13 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-kwame-nkrumah-university-of-science-and-technology",
+        "pln-bimbilla",
+        "kng-nanun"
+      ],
+      "url": "https://ghanacommons.org/schools/evangelical-presbyterian-college-of-education-bimbilla/"
     },
     {
       "id": "sch-foso-college-of-education",
@@ -3646,7 +4051,11 @@
         }
       ],
       "relatedIds": [
-        "lif-kwame-nkrumah"
+        "lif-kwame-nkrumah",
+        "sch-university-of-cape-coast",
+        "pln-assin-fosu",
+        "kng-oguaa",
+        "kng-assin"
       ],
       "sources": [
         {
@@ -3668,7 +4077,8 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/foso-college-of-education/"
     },
     {
       "id": "sch-gambaga-college-of-education",
@@ -3700,7 +4110,12 @@
         }
       ],
       "relatedIds": [
-        "plc-gambaga"
+        "plc-gambaga",
+        "sch-university-for-development-studies",
+        "lif-jane-opoku-agyemang",
+        "lng-mampruli",
+        "kng-mamprugu",
+        "pln-gambaga"
       ],
       "sources": [
         {
@@ -3728,7 +4143,8 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/gambaga-college-of-education/"
     },
     {
       "id": "sch-gbewaa-college-of-education",
@@ -3759,7 +4175,10 @@
         }
       ],
       "relatedIds": [
-        "lif-naa-gbewaa"
+        "lif-naa-gbewaa",
+        "his-british-togoland",
+        "sch-university-of-ghana",
+        "kng-bawku"
       ],
       "sources": [
         {
@@ -3787,7 +4206,8 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/gbewaa-college-of-education/"
     },
     {
       "id": "sch-holy-child-college-of-education",
@@ -3834,7 +4254,12 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-cape-coast",
+        "kng-oguaa"
+      ],
+      "url": "https://ghanacommons.org/schools/holy-child-college-of-education/"
     },
     {
       "id": "sch-jasikan-college-of-education",
@@ -3896,7 +4321,12 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-cape-coast",
+        "pln-jasikan"
+      ],
+      "url": "https://ghanacommons.org/schools/jasikan-college-of-education/"
     },
     {
       "id": "sch-kibi-presbyterian-college-of-education",
@@ -3952,7 +4382,11 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-cape-coast"
+      ],
+      "url": "https://ghanacommons.org/schools/kibi-presbyterian-college-of-education/"
     },
     {
       "id": "sch-komenda-college-of-education",
@@ -4022,7 +4456,14 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-education-winneba",
+        "flm-gbc",
+        "lif-kwame-karikari",
+        "pln-komenda"
+      ],
+      "url": "https://ghanacommons.org/schools/komenda-college-of-education/"
     },
     {
       "id": "sch-mampong-technical-college-of-education",
@@ -4071,7 +4512,13 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-education-winneba",
+        "kng-mampong",
+        "kng-asante"
+      ],
+      "url": "https://ghanacommons.org/schools/mampong-technical-college-of-education/"
     },
     {
       "id": "sch-methodist-college-of-education",
@@ -4097,7 +4544,13 @@
           "url": "https://web.archive.org/web/2019/http://www.t-tel.org/coes-network/colleges/articles/methodist-college-of-education",
           "year": "2019"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-education-winneba",
+        "pln-akim-oda",
+        "lng-akyem"
+      ],
+      "url": "https://ghanacommons.org/schools/methodist-college-of-education/"
     },
     {
       "id": "sch-mount-mary-college-of-education",
@@ -4157,7 +4610,13 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-ghana",
+        "pln-somanya",
+        "lng-french"
+      ],
+      "url": "https://ghanacommons.org/schools/mount-mary-college-of-education/"
     },
     {
       "id": "sch-nusrat-jahan-ahmadiyya-college-of-education",
@@ -4204,7 +4663,11 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-education-winneba"
+      ],
+      "url": "https://ghanacommons.org/schools/nusrat-jahan-ahmadiyya-college-of-education/"
     },
     {
       "id": "sch-our-lady-of-apostles-college-of-education",
@@ -4259,7 +4722,12 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-cape-coast",
+        "kng-oguaa"
+      ],
+      "url": "https://ghanacommons.org/schools/our-lady-of-apostles-college-of-education/"
     },
     {
       "id": "sch-offinso-college-of-education",
@@ -4310,7 +4778,14 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-cape-coast",
+        "wri-clifford-gold-coast-blackwoods",
+        "kng-offinso",
+        "kng-asante"
+      ],
+      "url": "https://ghanacommons.org/schools/offinso-college-of-education/"
     },
     {
       "id": "sch-peki-college-of-education",
@@ -4367,7 +4842,13 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-ghana",
+        "pln-accra",
+        "kng-gbi"
+      ],
+      "url": "https://ghanacommons.org/schools/peki-college-of-education/"
     },
     {
       "id": "sch-presbyterian-college-of-education-akropong",
@@ -4445,7 +4926,14 @@
         "wri-obeng-eighteenpence",
         "rec-arion-akropong-singing-band-monyi-moho-adi",
         "rec-2018-pce-170th",
-        "rec-2023-pce-175th"
+        "rec-2023-pce-175th",
+        "sch-university-of-education-winneba",
+        "lif-johann-gottlieb-christaller",
+        "lif-emmanuel-charles-quist",
+        "kng-osu",
+        "kng-akyem-abuakwa",
+        "lif-nii-amaa-ollennu",
+        "kng-akuapem"
       ],
       "sources": [
         {
@@ -4467,7 +4955,8 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/presbyterian-college-of-education-akropong/"
     },
     {
       "id": "sch-presbyterian-womens-college-of-education",
@@ -4522,7 +5011,14 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-education-winneba",
+        "lif-jane-e-clerk",
+        "pln-aburi",
+        "kng-akuapem"
+      ],
+      "url": "https://ghanacommons.org/schools/presbyterian-womens-college-of-education/"
     },
     {
       "id": "sch-adventist-college-of-education",
@@ -4572,7 +5068,14 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-education-winneba",
+        "sch-valley-view-university",
+        "kng-new-juaben",
+        "pln-accra"
+      ],
+      "url": "https://ghanacommons.org/schools/adventist-college-of-education/"
     },
     {
       "id": "sch-st-ambrose-college-of-education",
@@ -4624,7 +5127,14 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-cape-coast",
+        "kng-dormaa",
+        "kng-akwamu",
+        "kng-sunyani"
+      ],
+      "url": "https://ghanacommons.org/schools/st-ambrose-college-of-education/"
     },
     {
       "id": "sch-st-francis-college-of-education",
@@ -4686,7 +5196,13 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-cape-coast",
+        "his-german-togoland",
+        "kng-gbi"
+      ],
+      "url": "https://ghanacommons.org/schools/st-francis-college-of-education/"
     },
     {
       "id": "sch-st-john-boscos-college-of-education",
@@ -4713,7 +5229,9 @@
         }
       ],
       "relatedIds": [
-        "plc-navrongo-cathedral"
+        "plc-navrongo-cathedral",
+        "sch-university-of-education-winneba",
+        "kng-navrongo"
       ],
       "sources": [
         {
@@ -4735,7 +5253,8 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/st-john-boscos-college-of-education/"
     },
     {
       "id": "sch-st-josephs-college-of-education",
@@ -4802,7 +5321,13 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-kwame-nkrumah-university-of-science-and-technology",
+        "pln-bechem",
+        "kng-ahafo"
+      ],
+      "url": "https://ghanacommons.org/schools/st-josephs-college-of-education/"
     },
     {
       "id": "sch-st-louis-college-of-education",
@@ -4852,7 +5377,14 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-education-winneba",
+        "lif-prempeh-ii",
+        "pln-kumasi",
+        "kng-asante"
+      ],
+      "url": "https://ghanacommons.org/schools/st-louis-college-of-education/"
     },
     {
       "id": "sch-st-monicas-college-of-education",
@@ -4898,7 +5430,14 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-cape-coast",
+        "kng-oguaa",
+        "kng-mampong",
+        "kng-asante"
+      ],
+      "url": "https://ghanacommons.org/schools/st-monicas-college-of-education/"
     },
     {
       "id": "sch-st-teresas-college-of-education",
@@ -4951,7 +5490,12 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-cape-coast",
+        "kng-gbi"
+      ],
+      "url": "https://ghanacommons.org/schools/st-teresas-college-of-education/"
     },
     {
       "id": "sch-tamale-college-of-education",
@@ -5000,7 +5544,9 @@
       ],
       "relatedIds": [
         "lif-kwame-nkrumah",
-        "rec-2022-tamale-college-of-education-dasa-chief"
+        "rec-2022-tamale-college-of-education-dasa-chief",
+        "sch-kwame-nkrumah-university-of-science-and-technology",
+        "kng-chereponi"
       ],
       "sources": [
         {
@@ -5028,7 +5574,8 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/tamale-college-of-education/"
     },
     {
       "id": "sch-tumu-college-of-education",
@@ -5074,7 +5621,11 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-for-development-studies"
+      ],
+      "url": "https://ghanacommons.org/schools/tumu-college-of-education/"
     },
     {
       "id": "sch-wesley-college-of-education-kumasi",
@@ -5110,7 +5661,13 @@
         }
       ],
       "relatedIds": [
-        "lif-ka-busia"
+        "lif-ka-busia",
+        "sch-kwame-nkrumah-university-of-science-and-technology",
+        "pln-old-tafo",
+        "lif-joe-appiah",
+        "pln-kumasi",
+        "kng-asante",
+        "pln-aburi"
       ],
       "sources": [
         {
@@ -5138,7 +5695,8 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/wesley-college-of-education-kumasi/"
     },
     {
       "id": "sch-wiawso-college-of-education",
@@ -5198,7 +5756,15 @@
           "license": "CC BY-SA 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-education-winneba",
+        "sch-st-augustines-college",
+        "kng-sefwi-wiawso",
+        "pln-kumasi",
+        "pln-accra"
+      ],
+      "url": "https://ghanacommons.org/schools/wiawso-college-of-education/"
     },
     {
       "id": "sch-st-vincent-college-of-education",
@@ -5239,7 +5805,13 @@
           "url": "https://web.archive.org/web/20190723105726/http://www.ghananewsagency.org/education/work-on-five-private-colleges-of-education-on-course--91983",
           "year": "2015"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-for-development-studies",
+        "sch-university-of-education-winneba",
+        "pln-yendi"
+      ],
+      "url": "https://ghanacommons.org/schools/st-vincent-college-of-education/"
     },
     {
       "id": "sch-mccoy-college-of-education",
@@ -5265,7 +5837,12 @@
           "url": "https://en.wikipedia.org/wiki/List_of_colleges_of_education_in_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-for-development-studies",
+        "kng-nadowli"
+      ],
+      "url": "https://ghanacommons.org/schools/mccoy-college-of-education/"
     },
     {
       "id": "sch-agona-sda-college-of-education",
@@ -5304,7 +5881,13 @@
           "url": "https://en.wikipedia.org/wiki/List_of_colleges_of_education_in_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-of-cape-coast",
+        "kng-agona",
+        "kng-asante"
+      ],
+      "url": "https://ghanacommons.org/schools/agona-sda-college-of-education/"
     },
     {
       "id": "sch-achimota-school",
@@ -5402,7 +5985,10 @@
         "wri-guggisberg-founder-of-achimota-1945",
         "wri-ward-five-ideas",
         "wri-effah-higher-education-governance",
-        "wri-yamada-achimota-character-education"
+        "wri-yamada-achimota-character-education",
+        "lif-gordon-guggisberg",
+        "pln-achimota",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -5416,7 +6002,8 @@
           "institution": "Old Achimotan Association",
           "url": "https://oldachimotan.org/history/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/achimota-school/"
     },
     {
       "id": "sch-accra-academy",
@@ -5483,7 +6070,15 @@
         "spt-asamoah-gyan",
         "cus-cadet-corps",
         "sch-st-marys-senior-high-school",
-        "sch-ghana-senior-high-school-koforidua"
+        "sch-ghana-senior-high-school-koforidua",
+        "sch-university-of-ghana",
+        "lif-samuel-azu-crabbe",
+        "pln-kaneshie",
+        "pln-jamestown",
+        "pln-kokomlemle",
+        "pln-korle-gonno",
+        "lif-joseph-ankrah",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -5492,7 +6087,8 @@
           "url": "https://en.wikipedia.org/wiki/Accra_Academy",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/accra-academy/"
     },
     {
       "id": "sch-presbyterian-boys-senior-high-school",
@@ -5552,7 +6148,13 @@
         "kng-krobo",
         "cus-nsmq",
         "sch-university-of-ghana",
-        "rec-2023-nsmq-grand-finale"
+        "rec-2023-nsmq-grand-finale",
+        "pln-krobo-odumase",
+        "pln-legon",
+        "pln-accra",
+        "pln-aburi",
+        "lng-klogbi",
+        "sch-kwame-nkrumah-university-of-science-and-technology"
       ],
       "sources": [
         {
@@ -5561,7 +6163,8 @@
           "url": "https://en.wikipedia.org/wiki/Presbyterian_Boys%27_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/presbyterian-boys-senior-high-school/"
     },
     {
       "id": "sch-st-marys-senior-high-school",
@@ -5600,7 +6203,10 @@
         }
       ],
       "relatedIds": [
-        "sch-accra-academy"
+        "sch-accra-academy",
+        "pln-korle-gonno",
+        "pln-accra",
+        "mus-mzvee"
       ],
       "sources": [
         {
@@ -5609,7 +6215,8 @@
           "url": "https://en.wikipedia.org/wiki/St_Mary%27s_Senior_High_School_(Ghana)",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/st-marys-senior-high-school/"
     },
     {
       "id": "sch-accra-girls-senior-high-school",
@@ -5647,7 +6254,12 @@
           "url": "https://en.wikipedia.org/wiki/Accra_Girls_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "relatedIds": [
+        "spt-alice-annum",
+        "pln-accra"
+      ],
+      "url": "https://ghanacommons.org/schools/accra-girls-senior-high-school/"
     },
     {
       "id": "sch-st-thomas-aquinas-senior-high-school",
@@ -5693,7 +6305,8 @@
       "relatedIds": [
         "sch-pope-john-senior-high-school-and-minor-seminary",
         "sch-st-peters-boys-senior-high-school",
-        "cus-nsmq"
+        "cus-nsmq",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -5702,7 +6315,8 @@
           "url": "https://en.wikipedia.org/wiki/St._Thomas_Aquinas_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/st-thomas-aquinas-senior-high-school/"
     },
     {
       "id": "sch-tema-senior-high-school",
@@ -5748,7 +6362,8 @@
           "institution": "Ghana High Schools",
           "url": "https://ghanahighschools.com/ghs_schools/tema-senior-high/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/tema-senior-high-school/"
     },
     {
       "id": "sch-labone-senior-high-school",
@@ -5791,7 +6406,9 @@
         }
       ],
       "relatedIds": [
-        "kng-national-house-of-chiefs"
+        "kng-national-house-of-chiefs",
+        "lif-togbe-afede-xiv",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -5800,7 +6417,8 @@
           "url": "https://en.wikipedia.org/wiki/Labone_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/labone-senior-high-school/"
     },
     {
       "id": "sch-accra-high-school",
@@ -5849,7 +6467,11 @@
       "relatedIds": [
         "lif-et-mensah",
         "mus-et-mensah",
-        "mus-highlife"
+        "mus-highlife",
+        "plc-holy-trinity-cathedral-accra",
+        "lif-nii-amaa-ollennu",
+        "lif-atukwei-okai",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -5858,7 +6480,8 @@
           "url": "https://en.wikipedia.org/wiki/Accra_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/accra-high-school/"
     },
     {
       "id": "sch-west-africa-senior-high-school",
@@ -5902,8 +6525,11 @@
         }
       ],
       "relatedIds": [
-        "rec-2017-free-shs-launch"
-      ]
+        "rec-2017-free-shs-launch",
+        "pln-adentan",
+        "pln-accra"
+      ],
+      "url": "https://ghanacommons.org/schools/west-africa-senior-high-school/"
     },
     {
       "id": "sch-ghana-international-school",
@@ -5936,7 +6562,12 @@
           "url": "https://en.wikipedia.org/wiki/Ghana_International_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "relatedIds": [
+        "pln-cantonments",
+        "pln-accra"
+      ],
+      "url": "https://ghanacommons.org/schools/ghana-international-school/"
     },
     {
       "id": "sch-accra-technical-training-center",
@@ -5973,7 +6604,10 @@
         }
       ],
       "relatedIds": [
-        "kng-ga-state"
+        "kng-ga-state",
+        "pln-kokomlemle",
+        "pln-accra",
+        "lng-french"
       ],
       "sources": [
         {
@@ -5982,7 +6616,8 @@
           "url": "https://en.wikipedia.org/wiki/Accra_Technical_Training_Center",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/accra-technical-training-center/"
     },
     {
       "id": "sch-ghana-lebanon-islamic-school",
@@ -6020,7 +6655,14 @@
           "url": "https://en.wikipedia.org/wiki/Ghana-Lebanon_Islamic_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "relatedIds": [
+        "pln-kwame-nkrumah-circle",
+        "lif-aliu-mahama",
+        "pln-accra",
+        "lng-arabic"
+      ],
+      "url": "https://ghanacommons.org/schools/ghana-lebanon-islamic-school/"
     },
     {
       "id": "sch-presbyterian-senior-high-school-osu",
@@ -6054,7 +6696,8 @@
       ],
       "relatedIds": [
         "plc-osu-salem",
-        "sch-presbyterian-boys-senior-high-school"
+        "sch-presbyterian-boys-senior-high-school",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -6063,7 +6706,8 @@
           "url": "https://en.wikipedia.org/wiki/Presbyterian_Senior_High_School,_Osu",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/presbyterian-senior-high-school-osu/"
     },
     {
       "id": "sch-aburi-girls-senior-high-school",
@@ -6111,7 +6755,11 @@
         "sch-presbyterian-boys-senior-high-school",
         "cus-nsmq",
         "kng-akuapem",
-        "rec-2026-aburi-girls-legacy"
+        "rec-2026-aburi-girls-legacy",
+        "lif-elsie-effah-kaufmann",
+        "pln-aburi",
+        "lif-mercy-ffoulkes-crabbe",
+        "clo-akuffo"
       ],
       "sources": [
         {
@@ -6120,7 +6768,8 @@
           "url": "https://en.wikipedia.org/wiki/Aburi_Girls%27_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/aburi-girls-senior-high-school/"
     },
     {
       "id": "sch-krobo-girls-senior-high-school",
@@ -6158,7 +6807,8 @@
       "relatedIds": [
         "sch-presbyterian-boys-senior-high-school",
         "cus-nsmq",
-        "rec-2016-krobo-girls-90th-launch"
+        "rec-2016-krobo-girls-90th-launch",
+        "pln-krobo-odumase"
       ],
       "sources": [
         {
@@ -6167,7 +6817,8 @@
           "url": "https://en.wikipedia.org/wiki/Krobo_Girls_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/krobo-girls-senior-high-school/"
     },
     {
       "id": "sch-pope-john-senior-high-school-and-minor-seminary",
@@ -6219,7 +6870,11 @@
         "sch-st-thomas-aquinas-senior-high-school",
         "sch-st-roses-senior-high",
         "cus-nsmq",
-        "sch-kwame-nkrumah-university-of-science-and-technology"
+        "sch-kwame-nkrumah-university-of-science-and-technology",
+        "pln-effiduase-ashanti",
+        "kng-new-juaben",
+        "kng-oguaa",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -6228,7 +6883,8 @@
           "url": "https://en.wikipedia.org/wiki/Pope_John_Senior_High_School_and_Minor_Seminary",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/pope-john-senior-high-school-and-minor-seminary/"
     },
     {
       "id": "sch-st-peters-boys-senior-high-school",
@@ -6279,7 +6935,9 @@
         "mus-obrafour",
         "sch-st-roses-senior-high",
         "sch-st-thomas-aquinas-senior-high-school",
-        "sch-university-of-ghana"
+        "sch-university-of-ghana",
+        "kng-kwahu",
+        "pln-akwatia"
       ],
       "sources": [
         {
@@ -6288,7 +6946,8 @@
           "url": "https://en.wikipedia.org/wiki/St._Peter%27s_Boys_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/st-peters-boys-senior-high-school/"
     },
     {
       "id": "sch-okuapemman-school",
@@ -6348,7 +7007,8 @@
           "url": "https://en.wikipedia.org/wiki/Okuapemman_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/okuapemman-school/"
     },
     {
       "id": "sch-abuakwa-state-college",
@@ -6396,7 +7056,11 @@
       "relatedIds": [
         "lif-ofori-atta-i",
         "lif-william-ofori-atta",
-        "kng-akyem-abuakwa"
+        "kng-akyem-abuakwa",
+        "lif-kojo-botsio",
+        "lif-asare-konadu",
+        "pln-kibi",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -6405,7 +7069,8 @@
           "url": "https://en.wikipedia.org/wiki/Abuakwa_State_College",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/abuakwa-state-college/"
     },
     {
       "id": "sch-ofori-panin-senior-high-school",
@@ -6449,7 +7114,9 @@
       ],
       "relatedIds": [
         "lif-kwame-nkrumah",
-        "kng-akyem-abuakwa"
+        "kng-akyem-abuakwa",
+        "pln-kukurantumi",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -6458,7 +7125,8 @@
           "url": "https://en.wikipedia.org/wiki/Ofori_Panin_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/ofori-panin-senior-high-school/"
     },
     {
       "id": "sch-koforidua-senior-high-technical-school",
@@ -6495,7 +7163,11 @@
       "relatedIds": [
         "sch-accra-technical-university",
         "sch-ghana-senior-high-school-koforidua",
-        "sch-pope-john-senior-high-school-and-minor-seminary"
+        "sch-pope-john-senior-high-school-and-minor-seminary",
+        "sch-ghana-senior-high-technical-school",
+        "lif-kwame-nkrumah",
+        "kng-new-juaben",
+        "pln-takoradi"
       ],
       "sources": [
         {
@@ -6504,7 +7176,8 @@
           "url": "https://en.wikipedia.org/wiki/Koforidua_Senior_High_Technical_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/koforidua-senior-high-technical-school/"
     },
     {
       "id": "sch-oda-senior-high-school",
@@ -6546,7 +7219,15 @@
           "url": "https://en.wikipedia.org/wiki/Oda_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "relatedIds": [
+        "lif-na-welbeck",
+        "pln-akim-oda",
+        "kng-akyem-kotoku",
+        "kng-effutu",
+        "kng-asante"
+      ],
+      "url": "https://ghanacommons.org/schools/oda-senior-high-school/"
     },
     {
       "id": "sch-mpraeso-senior-high-school",
@@ -6568,7 +7249,12 @@
           "institution": "Ghana High Schools",
           "url": "https://ghanahighschools.com/ghs_schools/mpraeso-senior-high/"
         }
-      ]
+      ],
+      "relatedIds": [
+        "pln-mpraeso",
+        "kng-kwahu"
+      ],
+      "url": "https://ghanacommons.org/schools/mpraeso-senior-high-school/"
     },
     {
       "id": "sch-abetifi-presbyterian-senior-high-school",
@@ -6590,7 +7276,12 @@
           "institution": "Ghana High Schools",
           "url": "https://ghanahighschools.com/ghs_schools/abetifi-presby-senior-high/"
         }
-      ]
+      ],
+      "relatedIds": [
+        "pln-abetifi",
+        "kng-kwahu"
+      ],
+      "url": "https://ghanacommons.org/schools/abetifi-presbyterian-senior-high-school/"
     },
     {
       "id": "sch-methodist-girls-high-school",
@@ -6626,7 +7317,11 @@
           "url": "https://en.wikipedia.org/wiki/Methodist_Girls%27_High_School_(Mamfe)",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "relatedIds": [
+        "kng-akuapem"
+      ],
+      "url": "https://ghanacommons.org/schools/methodist-girls-high-school/"
     },
     {
       "id": "sch-ghana-senior-high-school-koforidua",
@@ -6682,7 +7377,9 @@
       "relatedIds": [
         "lif-kwame-nkrumah",
         "sch-accra-academy",
-        "sch-university-of-health-and-allied-sciences"
+        "sch-university-of-health-and-allied-sciences",
+        "pln-effiduase-ashanti",
+        "kng-new-juaben"
       ],
       "sources": [
         {
@@ -6691,7 +7388,8 @@
           "url": "https://en.wikipedia.org/wiki/Ghana_Senior_High_School,_Koforidua",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/ghana-senior-high-school-koforidua/"
     },
     {
       "id": "sch-st-roses-senior-high",
@@ -6736,7 +7434,9 @@
       ],
       "relatedIds": [
         "sch-st-peters-boys-senior-high-school",
-        "sch-pope-john-senior-high-school-and-minor-seminary"
+        "sch-pope-john-senior-high-school-and-minor-seminary",
+        "pln-akwatia",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -6745,7 +7445,8 @@
           "url": "https://en.wikipedia.org/wiki/St_Rose%27s_Senior_High_(Akwatia)",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/st-roses-senior-high/"
     },
     {
       "id": "sch-akropong-school-for-the-blind",
@@ -6763,7 +7464,9 @@
       ],
       "relatedIds": [
         "plc-akropong-seminary",
-        "sch-okuapemman-school"
+        "sch-okuapemman-school",
+        "prs-ghana-news-agency",
+        "kng-akuapem"
       ],
       "sources": [
         {
@@ -6784,7 +7487,8 @@
           "url": "https://gbcghanaonline.com/wp-json/wp/v2/posts/339053",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/akropong-school-for-the-blind/"
     },
     {
       "id": "sch-demonstration-school-for-the-deaf",
@@ -6811,7 +7515,11 @@
       ],
       "relatedIds": [
         "rec-gsl-greetings-2021",
-        "sch-akuapem-mampong-senior-high-technical-school-for-the-deaf"
+        "sch-akuapem-mampong-senior-high-technical-school-for-the-deaf",
+        "lng-ghanaian-sign-language",
+        "kng-mampong",
+        "kng-akuapem",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -6838,7 +7546,8 @@
           "url": "https://en.wikipedia.org/wiki/Andrew_Foster_(educator)",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/demonstration-school-for-the-deaf/"
     },
     {
       "id": "sch-akuapem-mampong-senior-high-technical-school-for-the-deaf",
@@ -6870,7 +7579,11 @@
       ],
       "relatedIds": [
         "sch-demonstration-school-for-the-deaf",
-        "rec-gsl-greetings-2021"
+        "rec-gsl-greetings-2021",
+        "lif-ignatius-acheampong",
+        "kng-akuapem",
+        "kng-mampong",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -6890,7 +7603,8 @@
           "url": "https://www.graphic.com.gh/news/education/govt-intervenes-to-prevent-closure-of-school-for-the-deaf.html",
           "year": "2013"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/akuapem-mampong-senior-high-technical-school-for-the-deaf/"
     },
     {
       "id": "sch-mfantsipim-school",
@@ -6986,7 +7700,12 @@
         "rec-2023-mfantsipim-story",
         "rec-2026-mfantsipim-150-old-boys",
         "wri-boahen-mfantsipim-making-of-ghana",
-        "wri-bartels-roots-ghana-methodism"
+        "wri-bartels-roots-ghana-methodism",
+        "dir-dacb",
+        "cus-nsmq",
+        "kng-oguaa",
+        "pln-accra",
+        "lng-fante"
       ],
       "sources": [
         {
@@ -7015,7 +7734,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/mfantsipim-school/"
     },
     {
       "id": "sch-wesley-girls-senior-high-school",
@@ -7085,7 +7805,10 @@
         "cus-cadet-corps",
         "sch-mfantsipim-school",
         "sch-holy-child-high-school-ghana",
-        "wri-bartels-roots-ghana-methodism"
+        "wri-bartels-roots-ghana-methodism",
+        "kng-oguaa",
+        "arc-maxwell-fry",
+        "arc-jane-drew"
       ],
       "sources": [
         {
@@ -7101,7 +7824,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/wesley-girls-senior-high-school/"
     },
     {
       "id": "sch-adisadel-college",
@@ -7173,7 +7897,13 @@
         "plc-christ-church-cathedral-cape-coast",
         "cus-cadet-corps",
         "sch-mfantsiman-girls-senior-high-school",
-        "sch-mfantsipim-school"
+        "sch-mfantsipim-school",
+        "cus-nsmq",
+        "plc-cape-coast",
+        "kng-oguaa",
+        "arc-maxwell-fry",
+        "arc-jane-drew",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -7195,7 +7925,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/adisadel-college/"
     },
     {
       "id": "sch-st-augustines-college",
@@ -7268,7 +7999,11 @@
         "sch-st-augustines-senior-high-school",
         "sch-mfantsipim-school",
         "sch-boa-amponsem-senior-high-school",
-        "rec-2024-st-augustines-94th"
+        "rec-2024-st-augustines-94th",
+        "cus-nsmq",
+        "lif-kwame-nkrumah",
+        "kng-oguaa",
+        "kng-edina"
       ],
       "sources": [
         {
@@ -7302,7 +8037,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/st-augustines-college/"
     },
     {
       "id": "sch-holy-child-high-school-ghana",
@@ -7362,7 +8098,9 @@
       "relatedIds": [
         "sch-st-augustines-college",
         "sch-wesley-girls-senior-high-school",
-        "sch-holy-child-college-of-education"
+        "sch-holy-child-college-of-education",
+        "kng-oguaa",
+        "pln-takoradi"
       ],
       "sources": [
         {
@@ -7378,7 +8116,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/holy-child-high-school-ghana/"
     },
     {
       "id": "sch-ghana-national-college",
@@ -7438,7 +8177,9 @@
         "lif-nii-kwabena-bonne",
         "mus-diana-hamilton",
         "sch-st-augustines-college",
-        "sch-mfantsipim-school"
+        "sch-mfantsipim-school",
+        "kng-oguaa",
+        "sch-asanteman-senior-high-school"
       ],
       "sources": [
         {
@@ -7453,7 +8194,8 @@
           "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Allotey/",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/ghana-national-college/"
     },
     {
       "id": "sch-aggrey-memorial-ame-zion-senior-high-school",
@@ -7505,7 +8247,8 @@
       ],
       "relatedIds": [
         "lif-kwegyir-aggrey",
-        "wri-ofosu-ame-zion-public-education"
+        "wri-ofosu-ame-zion-public-education",
+        "kng-oguaa"
       ],
       "sources": [
         {
@@ -7514,7 +8257,8 @@
           "url": "https://en.wikipedia.org/wiki/Aggrey_Memorial_A.M.E._Zion_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/aggrey-memorial-ame-zion-senior-high-school/"
     },
     {
       "id": "sch-mfantsiman-girls-senior-high-school",
@@ -7588,7 +8332,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/mfantsiman-girls-senior-high-school/"
     },
     {
       "id": "sch-edinaman-secondary-school",
@@ -7605,7 +8350,8 @@
       ],
       "summary": "Edinaman Secondary School is a mixed public boarding school at Elmina. It opened on 19 January 1978 in Elmina Castle and moved in 1992 to Paul Isert's Hill, and boarding began in 2008 under the headmaster Francis Amanfo.",
       "relatedIds": [
-        "plc-elmina"
+        "plc-elmina",
+        "kng-edina"
       ],
       "sources": [
         {
@@ -7620,7 +8366,8 @@
           "url": "https://en.wikipedia.org/wiki/List_of_senior_high_schools_in_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/edinaman-secondary-school/"
     },
     {
       "id": "sch-apam-senior-high-school",
@@ -7667,7 +8414,8 @@
         }
       ],
       "relatedIds": [
-        "plc-fort-patience"
+        "plc-fort-patience",
+        "kng-gomoa"
       ],
       "sources": [
         {
@@ -7676,7 +8424,8 @@
           "url": "https://en.wikipedia.org/wiki/Apam_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/apam-senior-high-school/"
     },
     {
       "id": "sch-breman-asikuma-senior-high-school",
@@ -7731,7 +8480,8 @@
         }
       ],
       "relatedIds": [
-        "fest-odwira-breman"
+        "fest-odwira-breman",
+        "kng-breman"
       ],
       "sources": [
         {
@@ -7740,7 +8490,8 @@
           "url": "https://en.wikipedia.org/wiki/Breman_Asikuma_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/breman-asikuma-senior-high-school/"
     },
     {
       "id": "sch-mankessim-senior-high-technical-school",
@@ -7788,7 +8539,8 @@
       ],
       "relatedIds": [
         "lif-jerry-rawlings",
-        "sch-mfantsiman-girls-senior-high-school"
+        "sch-mfantsiman-girls-senior-high-school",
+        "kng-mankessim"
       ],
       "sources": [
         {
@@ -7797,7 +8549,8 @@
           "url": "https://en.wikipedia.org/wiki/Mankessim_Senior_High_Technical_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/mankessim-senior-high-technical-school/"
     },
     {
       "id": "sch-university-practice-senior-high-school",
@@ -7825,7 +8578,8 @@
           "url": "https://en.wikipedia.org/wiki/University_Practice_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/university-practice-senior-high-school/"
     },
     {
       "id": "sch-boa-amponsem-senior-high-school",
@@ -7862,7 +8616,9 @@
       ],
       "relatedIds": [
         "kng-denkyira",
-        "lif-kwame-nkrumah"
+        "lif-kwame-nkrumah",
+        "lif-boa-amponsem-iii",
+        "pln-dunkwa-on-offin"
       ],
       "sources": [
         {
@@ -7871,7 +8627,8 @@
           "url": "https://en.wikipedia.org/wiki/Boa_Amponsem_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/boa-amponsem-senior-high-school/"
     },
     {
       "id": "sch-potsin-ti-ahmadiya-senior-high-school",
@@ -7892,7 +8649,10 @@
       ],
       "relatedIds": [
         "rec-aodl-maulvi-wahab-adam",
-        "cus-ahmadiyya-jalsa-salana"
+        "cus-ahmadiyya-jalsa-salana",
+        "kng-mankessim",
+        "kng-gomoa",
+        "kng-ekumfi"
       ],
       "sources": [
         {
@@ -7919,7 +8679,8 @@
           "url": "https://en.wikipedia.org/wiki/List_of_senior_high_schools_in_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/potsin-ti-ahmadiya-senior-high-school/"
     },
     {
       "id": "sch-ghana-senior-high-technical-school",
@@ -7990,7 +8751,10 @@
       "relatedIds": [
         "cus-cadet-corps",
         "lif-kwame-nkrumah",
-        "sch-st-johns-school-sekondi"
+        "sch-st-johns-school-sekondi",
+        "cus-nsmq",
+        "pln-takoradi",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -8018,7 +8782,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/ghana-senior-high-technical-school/"
     },
     {
       "id": "sch-st-johns-school-sekondi",
@@ -8082,7 +8847,9 @@
         "sch-archbishop-porter-girls-senior-high-school",
         "sch-ghana-senior-high-technical-school",
         "sch-sekondi-college",
-        "sch-fijai-senior-high-school"
+        "sch-fijai-senior-high-school",
+        "pln-takoradi",
+        "kng-sekondi"
       ],
       "sources": [
         {
@@ -8098,7 +8865,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/st-johns-school-sekondi/"
     },
     {
       "id": "sch-fijai-senior-high-school",
@@ -8157,7 +8925,8 @@
       "relatedIds": [
         "lif-efua-sutherland",
         "sch-st-johns-school-sekondi",
-        "sch-archbishop-porter-girls-senior-high-school"
+        "sch-archbishop-porter-girls-senior-high-school",
+        "kng-sekondi"
       ],
       "sources": [
         {
@@ -8173,7 +8942,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/fijai-senior-high-school/"
     },
     {
       "id": "sch-archbishop-porter-girls-senior-high-school",
@@ -8227,7 +8997,9 @@
       ],
       "relatedIds": [
         "sch-st-johns-school-sekondi",
-        "sch-st-augustines-college"
+        "sch-st-augustines-college",
+        "pln-takoradi",
+        "sch-st-louis-senior-high-school"
       ],
       "sources": [
         {
@@ -8243,7 +9015,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/archbishop-porter-girls-senior-high-school/"
     },
     {
       "id": "sch-sekondi-college",
@@ -8287,7 +9060,9 @@
         }
       ],
       "relatedIds": [
-        "sch-st-johns-school-sekondi"
+        "sch-st-johns-school-sekondi",
+        "kng-sekondi",
+        "pln-prestea"
       ],
       "sources": [
         {
@@ -8303,7 +9078,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/sekondi-college/"
     },
     {
       "id": "sch-bompeh-senior-high-technical-school",
@@ -8350,7 +9126,13 @@
           "url": "https://en.wikipedia.org/wiki/Bompeh_Senior_High_Technical_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "relatedIds": [
+        "pln-takoradi",
+        "kng-sekondi",
+        "lng-jwira-pepesa"
+      ],
+      "url": "https://ghanacommons.org/schools/bompeh-senior-high-technical-school/"
     },
     {
       "id": "sch-ahantaman-girls-senior-high-school",
@@ -8392,7 +9174,12 @@
           "url": "https://en.wikipedia.org/wiki/Ahantaman_Girls_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "relatedIds": [
+        "kng-sekondi",
+        "kng-ahanta"
+      ],
+      "url": "https://ghanacommons.org/schools/ahantaman-girls-senior-high-school/"
     },
     {
       "id": "sch-takoradi-senior-high-school",
@@ -8433,7 +9220,11 @@
           "url": "https://en.wikipedia.org/wiki/Takoradi_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "relatedIds": [
+        "pln-takoradi"
+      ],
+      "url": "https://ghanacommons.org/schools/takoradi-senior-high-school/"
     },
     {
       "id": "sch-tarkwa-senior-high-school",
@@ -8473,7 +9264,9 @@
       ],
       "relatedIds": [
         "lif-kwame-nkrumah",
-        "sch-fiaseman-senior-high-school"
+        "sch-fiaseman-senior-high-school",
+        "lif-yaa-asantewaa",
+        "pln-tarkwa"
       ],
       "sources": [
         {
@@ -8488,7 +9281,8 @@
           "url": "https://en.wikipedia.org/wiki/Fiaseman_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/tarkwa-senior-high-school/"
     },
     {
       "id": "sch-nsein-senior-high-school",
@@ -8539,7 +9333,8 @@
       ],
       "relatedIds": [
         "lif-kwame-nkrumah",
-        "sch-axim-girls-senior-high-school"
+        "sch-axim-girls-senior-high-school",
+        "lng-nzema"
       ],
       "sources": [
         {
@@ -8548,7 +9343,8 @@
           "url": "https://en.wikipedia.org/wiki/Nsein_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/nsein-senior-high-school/"
     },
     {
       "id": "sch-half-assini-senior-high-school",
@@ -8576,7 +9372,8 @@
         }
       ],
       "relatedIds": [
-        "lif-kwame-nkrumah"
+        "lif-kwame-nkrumah",
+        "pln-half-assini"
       ],
       "sources": [
         {
@@ -8585,7 +9382,8 @@
           "url": "https://en.wikipedia.org/wiki/Half_Assini_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/half-assini-senior-high-school/"
     },
     {
       "id": "sch-st-augustines-senior-high-school",
@@ -8607,7 +9405,11 @@
         "It shares the nickname Augusco with the Cape Coast college. In 2023 its old students' association, BAPSA, gave the school brass band instruments worth GH¢50,000."
       ],
       "relatedIds": [
-        "sch-st-augustines-college"
+        "sch-st-augustines-college",
+        "pln-huni-valley",
+        "kng-oguaa",
+        "pln-bogoso",
+        "pln-prestea"
       ],
       "sources": [
         {
@@ -8622,7 +9424,8 @@
           "url": "https://en.wikipedia.org/wiki/List_of_senior_high_schools_in_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/st-augustines-senior-high-school/"
     },
     {
       "id": "sch-fiaseman-senior-high-school",
@@ -8654,7 +9457,9 @@
         }
       ],
       "relatedIds": [
-        "sch-tarkwa-senior-high-school"
+        "sch-tarkwa-senior-high-school",
+        "pln-tarkwa",
+        "kng-wassa"
       ],
       "sources": [
         {
@@ -8663,7 +9468,8 @@
           "url": "https://en.wikipedia.org/wiki/Fiaseman_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/fiaseman-senior-high-school/"
     },
     {
       "id": "sch-axim-girls-senior-high-school",
@@ -8687,7 +9493,8 @@
         }
       ],
       "relatedIds": [
-        "sch-nsein-senior-high-school"
+        "sch-nsein-senior-high-school",
+        "lng-nzema"
       ],
       "sources": [
         {
@@ -8696,7 +9503,8 @@
           "url": "https://en.wikipedia.org/wiki/Axim_Girls_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/axim-girls-senior-high-school/"
     },
     {
       "id": "sch-sefwi-wiawso-senior-high-school",
@@ -8733,7 +9541,8 @@
         "lif-osei-tutu-ii",
         "lif-kwame-nkrumah",
         "kng-sefwi-wiawso",
-        "sch-juaboso-senior-high-school"
+        "sch-juaboso-senior-high-school",
+        "lng-sehwi"
       ],
       "sources": [
         {
@@ -8755,7 +9564,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/sefwi-wiawso-senior-high-school/"
     },
     {
       "id": "sch-awaso-stem-senior-high-school",
@@ -8791,7 +9601,11 @@
           "url": "https://en.wikipedia.org/wiki/Awaso",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "relatedIds": [
+        "pln-awaso"
+      ],
+      "url": "https://ghanacommons.org/schools/awaso-stem-senior-high-school/"
     },
     {
       "id": "sch-juaboso-senior-high-school",
@@ -8803,7 +9617,8 @@
       ],
       "summary": "Juaboso Senior High School is a senior high school in the Western North Region. In September 2026 it won one of the region's rounds of the National Public Speaking Competition with 236 of 300 points, ahead of Sefwi Wiawso Senior High School with 233, and went on to the national competition in Accra on 2 October 2026.",
       "relatedIds": [
-        "sch-sefwi-wiawso-senior-high-school"
+        "sch-sefwi-wiawso-senior-high-school",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -8819,7 +9634,8 @@
           "url": "https://en.wikipedia.org/wiki/Juaboso",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/juaboso-senior-high-school/"
     },
     {
       "id": "sch-prempeh-college",
@@ -8883,7 +9699,14 @@
         "kng-asante-confederacy-restored",
         "kng-return-of-prempeh",
         "kng-asante",
-        "lif-john-kufuor"
+        "lif-john-kufuor",
+        "cus-nsmq",
+        "prs-ashanti-pioneer",
+        "prs-daily-graphic",
+        "lif-prempeh-ii",
+        "arc-maxwell-fry",
+        "arc-jane-drew",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -8910,7 +9733,8 @@
           "url": "https://www.myjoyonline.com/prempeh-college-launches-75th-anniversary-celebration/",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/prempeh-college/"
     },
     {
       "id": "sch-opoku-ware-school",
@@ -8976,7 +9800,10 @@
         "sch-st-louis-senior-high-school",
         "sch-st-hubert-seminary-senior-high-school",
         "rec-yaw-tog-sore-2020",
-        "rec-2023-nsmq-grand-finale"
+        "rec-2023-nsmq-grand-finale",
+        "prs-ghana-news-agency",
+        "pln-kumasi",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -9003,7 +9830,8 @@
           "url": "https://yen.com.gh/180260-list-category-a-schools-ashanti-region-ghana.html",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/opoku-ware-school/"
     },
     {
       "id": "sch-yaa-asantewaa-girls-senior-high-school",
@@ -9047,7 +9875,9 @@
         "lif-yaa-asantewaa",
         "kng-yaa-asantewaa-war",
         "lif-kwame-nkrumah",
-        "sch-sunyani-senior-high-school"
+        "sch-sunyani-senior-high-school",
+        "pln-kumasi",
+        "kng-ejisu"
       ],
       "sources": [
         {
@@ -9068,7 +9898,8 @@
           "url": "https://yen.com.gh/180260-list-category-a-schools-ashanti-region-ghana.html",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/yaa-asantewaa-girls-senior-high-school/"
     },
     {
       "id": "sch-st-louis-senior-high-school",
@@ -9120,7 +9951,9 @@
         }
       ],
       "relatedIds": [
-        "sch-opoku-ware-school"
+        "sch-opoku-ware-school",
+        "lif-prempeh-ii",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -9135,7 +9968,8 @@
           "url": "https://yen.com.gh/180260-list-category-a-schools-ashanti-region-ghana.html",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/st-louis-senior-high-school/"
     },
     {
       "id": "sch-kumasi-high-school",
@@ -9186,7 +10020,9 @@
       "relatedIds": [
         "lif-kwame-nkrumah",
         "sch-kumasi-girls-senior-high-school",
-        "sch-prempeh-college"
+        "sch-prempeh-college",
+        "pln-kumasi",
+        "pln-kwadaso"
       ],
       "sources": [
         {
@@ -9207,7 +10043,8 @@
           "url": "https://yen.com.gh/180260-list-category-a-schools-ashanti-region-ghana.html",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/kumasi-high-school/"
     },
     {
       "id": "sch-kumasi-academy",
@@ -9250,7 +10087,8 @@
       ],
       "relatedIds": [
         "mus-black-sherif",
-        "rec-black-sherif-second-sermon-2021"
+        "rec-black-sherif-second-sermon-2021",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -9259,7 +10097,8 @@
           "url": "https://en.wikipedia.org/wiki/Kumasi_Academy",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/kumasi-academy/"
     },
     {
       "id": "sch-kumasi-girls-senior-high-school",
@@ -9288,7 +10127,9 @@
         }
       ],
       "relatedIds": [
-        "sch-kumasi-high-school"
+        "sch-kumasi-high-school",
+        "pln-old-tafo",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -9309,7 +10150,8 @@
           "url": "https://en.wikipedia.org/wiki/Kumasi_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/kumasi-girls-senior-high-school/"
     },
     {
       "id": "sch-ti-ahmadiyya-senior-high-school-kumasi",
@@ -9359,7 +10201,9 @@
       ],
       "relatedIds": [
         "rec-aodl-maulvi-wahab-adam",
-        "rec-aodl-akosua-sekina"
+        "rec-aodl-akosua-sekina",
+        "lif-yaa-asantewaa",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -9374,7 +10218,8 @@
           "url": "https://yen.com.gh/180260-list-category-a-schools-ashanti-region-ghana.html",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/ti-ahmadiyya-senior-high-school-kumasi/"
     },
     {
       "id": "sch-osei-tutu-senior-high-school",
@@ -9422,7 +10267,9 @@
       "relatedIds": [
         "lif-osei-tutu",
         "lif-john-kufuor",
-        "sch-prempeh-college"
+        "sch-prempeh-college",
+        "pln-kumasi",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -9431,7 +10278,8 @@
           "url": "https://en.wikipedia.org/wiki/Osei_Tutu_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/osei-tutu-senior-high-school/"
     },
     {
       "id": "sch-konongo-odumase-senior-high-school",
@@ -9494,7 +10342,12 @@
           "url": "https://yen.com.gh/180260-list-category-a-schools-ashanti-region-ghana.html",
           "year": "2025"
         }
-      ]
+      ],
+      "relatedIds": [
+        "pln-konongo",
+        "kng-asante"
+      ],
+      "url": "https://ghanacommons.org/schools/konongo-odumase-senior-high-school/"
     },
     {
       "id": "sch-st-hubert-seminary-senior-high-school",
@@ -9534,7 +10387,9 @@
       "relatedIds": [
         "lif-peter-sarpong",
         "sch-opoku-ware-school",
-        "sch-st-james-seminary-senior-high-school"
+        "sch-st-james-seminary-senior-high-school",
+        "spt-robert-mensah",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -9552,7 +10407,8 @@
           "institution": "GhanaHighSchools.com",
           "url": "https://ghanahighschools.com/ghs_schools/st-hubert-sem-senior-high-kumasi/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/st-hubert-seminary-senior-high-school/"
     },
     {
       "id": "sch-juaben-senior-high-school",
@@ -9584,7 +10440,11 @@
         }
       ],
       "relatedIds": [
-        "mus-daddy-lumba"
+        "mus-daddy-lumba",
+        "kng-juaben",
+        "pln-kumasi",
+        "kng-asante",
+        "sch-kwame-nkrumah-university-of-science-and-technology"
       ],
       "sources": [
         {
@@ -9593,7 +10453,8 @@
           "url": "https://en.wikipedia.org/wiki/Juaben_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/juaben-senior-high-school/"
     },
     {
       "id": "sch-st-monicas-senior-high-school",
@@ -9656,7 +10517,16 @@
           "institution": "St. Monica's Old Students Association, US chapter",
           "url": "https://smosauschapter.wixsite.com/home/history-of-the-school"
         }
-      ]
+      ],
+      "relatedIds": [
+        "kng-oguaa",
+        "kng-bolgatanga",
+        "kng-mampong",
+        "kng-asante",
+        "pln-kumasi",
+        "sch-kwame-nkrumah-university-of-science-and-technology"
+      ],
+      "url": "https://ghanacommons.org/schools/st-monicas-senior-high-school/"
     },
     {
       "id": "sch-asanteman-senior-high-school",
@@ -9704,7 +10574,8 @@
         }
       ],
       "relatedIds": [
-        "kng-asante"
+        "kng-asante",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -9713,7 +10584,8 @@
           "url": "https://en.wikipedia.org/wiki/Asanteman_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/asanteman-senior-high-school/"
     },
     {
       "id": "sch-anglican-senior-high-school-kumasi",
@@ -9755,7 +10627,9 @@
         }
       ],
       "relatedIds": [
-        "spt-asante-kotoko"
+        "spt-asante-kotoko",
+        "pln-kumasi",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -9764,7 +10638,8 @@
           "url": "https://en.wikipedia.org/wiki/Anglican_Senior_High_School,_Kumasi",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/anglican-senior-high-school-kumasi/"
     },
     {
       "id": "sch-serwaa-nyarko-girls-senior-high-school",
@@ -9783,7 +10658,11 @@
           "url": "https://en.wikipedia.org/wiki/Serwaa_Nyarko_Girls'_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "relatedIds": [
+        "pln-kumasi"
+      ],
+      "url": "https://ghanacommons.org/schools/serwaa-nyarko-girls-senior-high-school/"
     },
     {
       "id": "sch-ashanti-school-for-the-deaf",
@@ -9818,7 +10697,11 @@
           "url": "https://myjoyonline.com/ashanti-school-for-the-deaf-lacks-teaching-learning-aids",
           "year": "2023"
         }
-      ]
+      ],
+      "relatedIds": [
+        "kng-asante"
+      ],
+      "url": "https://ghanacommons.org/schools/ashanti-school-for-the-deaf/"
     },
     {
       "id": "sch-bosomtwe-girls-stem-senior-high-school",
@@ -9847,7 +10730,8 @@
           "url": "https://yen.com.gh/education/231083-list-category-a-schools-ghana-respective-locations",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/bosomtwe-girls-stem-senior-high-school/"
     },
     {
       "id": "sch-bosomtwe-stem-academy",
@@ -9864,7 +10748,8 @@
       ],
       "summary": "Bosomtwe STEM Academy is a public mixed school at Jachie, opened in 2022 to teach science, technology, engineering and mathematics. Yen.com.gh lists courses in engineering, biomedical science, aviation and aerospace robotics, and its lists put the school among the Category A schools of 2025.",
       "relatedIds": [
-        "sch-bosomtwe-girls-stem-senior-high-school"
+        "sch-bosomtwe-girls-stem-senior-high-school",
+        "pln-jachie"
       ],
       "sources": [
         {
@@ -9879,7 +10764,8 @@
           "url": "https://yen.com.gh/education/231083-list-category-a-schools-ghana-respective-locations",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/bosomtwe-stem-academy/"
     },
     {
       "id": "sch-sunyani-senior-high-school",
@@ -9925,7 +10811,9 @@
       "relatedIds": [
         "lif-kwame-nkrumah",
         "sch-yaa-asantewaa-girls-senior-high-school",
-        "sch-st-james-seminary-senior-high-school"
+        "sch-st-james-seminary-senior-high-school",
+        "lif-yaa-asantewaa",
+        "kng-sunyani"
       ],
       "sources": [
         {
@@ -9940,7 +10828,8 @@
           "url": "https://yen.com.gh/education/231083-list-category-a-schools-ghana-respective-locations",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/sunyani-senior-high-school/"
     },
     {
       "id": "sch-notre-dame-high-school",
@@ -9985,7 +10874,9 @@
       ],
       "relatedIds": [
         "sch-st-james-seminary-senior-high-school",
-        "sch-our-lady-of-providence-girls-senior-high-school"
+        "sch-our-lady-of-providence-girls-senior-high-school",
+        "pln-fiapre",
+        "kng-sunyani"
       ],
       "sources": [
         {
@@ -10005,7 +10896,8 @@
           "url": "https://yen.com.gh/education/231083-list-category-a-schools-ghana-respective-locations",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/notre-dame-high-school/"
     },
     {
       "id": "sch-st-james-seminary-senior-high-school",
@@ -10057,7 +10949,9 @@
       "relatedIds": [
         "sch-st-hubert-seminary-senior-high-school",
         "sch-sunyani-senior-high-school",
-        "sch-notre-dame-high-school"
+        "sch-notre-dame-high-school",
+        "spt-robert-mensah",
+        "kng-sunyani"
       ],
       "sources": [
         {
@@ -10072,7 +10966,8 @@
           "url": "https://yen.com.gh/education/231083-list-category-a-schools-ghana-respective-locations",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/st-james-seminary-senior-high-school/"
     },
     {
       "id": "sch-our-lady-of-providence-girls-senior-high-school",
@@ -10103,7 +10998,8 @@
         }
       ],
       "relatedIds": [
-        "sch-notre-dame-high-school"
+        "sch-notre-dame-high-school",
+        "kng-sunyani"
       ],
       "sources": [
         {
@@ -10118,7 +11014,8 @@
           "url": "https://yen.com.gh/education/231083-list-category-a-schools-ghana-respective-locations",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/our-lady-of-providence-girls-senior-high-school/"
     },
     {
       "id": "sch-berekum-presbyterian-senior-high-school",
@@ -10151,7 +11048,11 @@
           "url": "https://yen.com.gh/education/231083-list-category-a-schools-ghana-respective-locations",
           "year": "2025"
         }
-      ]
+      ],
+      "relatedIds": [
+        "kng-berekum"
+      ],
+      "url": "https://ghanacommons.org/schools/berekum-presbyterian-senior-high-school/"
     },
     {
       "id": "sch-dormaa-senior-high-school",
@@ -10190,7 +11091,14 @@
           "url": "https://en.wikipedia.org/wiki/Dormaa_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "relatedIds": [
+        "kng-dormaa",
+        "kng-asante",
+        "lng-bono",
+        "kng-ahafo"
+      ],
+      "url": "https://ghanacommons.org/schools/dormaa-senior-high-school/"
     },
     {
       "id": "sch-st-anns-girls-senior-high-school",
@@ -10209,7 +11117,11 @@
           "url": "https://yen.com.gh/education/231083-list-category-a-schools-ghana-respective-locations",
           "year": "2025"
         }
-      ]
+      ],
+      "relatedIds": [
+        "kng-sampa"
+      ],
+      "url": "https://ghanacommons.org/schools/st-anns-girls-senior-high-school/"
     },
     {
       "id": "sch-techiman-senior-high-school",
@@ -10254,7 +11166,8 @@
           "url": "https://dailyguidenetwork.com/chief-builds-clinic-for-techiman-shs/",
           "year": "2018"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/techiman-senior-high-school/"
     },
     {
       "id": "sch-kintampo-senior-high-school",
@@ -10288,7 +11201,12 @@
           "url": "https://gna.org.gh/2022/10/kintampo-shs-marks-50th-anniversary/",
           "year": "2022"
         }
-      ]
+      ],
+      "relatedIds": [
+        "prs-ghana-news-agency",
+        "pln-kintampo"
+      ],
+      "url": "https://ghanacommons.org/schools/kintampo-senior-high-school/"
     },
     {
       "id": "sch-nkoranza-senior-high-technical-school",
@@ -10325,7 +11243,11 @@
           "url": "https://en.wikipedia.org/wiki/Charles_Konadu-Yiadom",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "relatedIds": [
+        "kng-nkoranza"
+      ],
+      "url": "https://ghanacommons.org/schools/nkoranza-senior-high-technical-school/"
     },
     {
       "id": "sch-serwaa-kesse-girls-senior-high-school",
@@ -10347,7 +11269,8 @@
         "In 1970 it became a mixed secondary school called Duayaw Nkwanta Secondary School, and in 2003 it became a girls' school and was renamed after the first queen mother of the Duayaw Nkwanta traditional area. It won the national debate championship in 2016 and the National Business Pitch Competition in 2022, and Yen.com.gh's list puts it among the Category A schools of 2025."
       ],
       "relatedIds": [
-        "lif-kwame-nkrumah"
+        "lif-kwame-nkrumah",
+        "pln-duayaw-nkwanta"
       ],
       "sources": [
         {
@@ -10362,7 +11285,8 @@
           "url": "https://yen.com.gh/education/231083-list-category-a-schools-ghana-respective-locations",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/serwaa-kesse-girls-senior-high-school/"
     },
     {
       "id": "sch-bechem-presbyterian-senior-high-school",
@@ -10394,7 +11318,11 @@
           "url": "https://www.graphic.com.gh/news/general-news/bechem-presby-shs-holds-50th-anniversary.html",
           "year": "2016"
         }
-      ]
+      ],
+      "relatedIds": [
+        "pln-bechem"
+      ],
+      "url": "https://ghanacommons.org/schools/bechem-presbyterian-senior-high-school/"
     },
     {
       "id": "sch-hwidiem-senior-high-school",
@@ -10442,7 +11370,11 @@
           "url": "https://en.wikipedia.org/wiki/Hwidiem",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "relatedIds": [
+        "kng-berekum"
+      ],
+      "url": "https://ghanacommons.org/schools/hwidiem-senior-high-school/"
     },
     {
       "id": "sch-ahafoman-senior-high-technical-school",
@@ -10470,7 +11402,11 @@
           "url": "https://en.wikipedia.org/wiki/Goaso",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "relatedIds": [
+        "pln-goaso"
+      ],
+      "url": "https://ghanacommons.org/schools/ahafoman-senior-high-technical-school/"
     },
     {
       "id": "sch-ola-girls-senior-high-school-kenyase",
@@ -10489,7 +11425,12 @@
           "url": "https://yen.com.gh/education/231083-list-category-a-schools-ghana-respective-locations",
           "year": "2025"
         }
-      ]
+      ],
+      "relatedIds": [
+        "pln-kenyasi",
+        "kng-ahafo"
+      ],
+      "url": "https://ghanacommons.org/schools/ola-girls-senior-high-school-kenyase/"
     },
     {
       "id": "sch-mawuli-school",
@@ -10552,7 +11493,10 @@
       "relatedIds": [
         "rec-koetting-146477",
         "flm-leila-djansi",
-        "sch-mawuko-girls-senior-high-school"
+        "sch-mawuko-girls-senior-high-school",
+        "his-british-togoland",
+        "prs-elizabeth-ohene",
+        "kng-new-juaben"
       ],
       "sources": [
         {
@@ -10567,7 +11511,8 @@
           "url": "https://www.graphic.com.gh/features/elizabeth-ohene/mawuli-the-standout-school-elizabeth-ohene-writes.html",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/mawuli-school/"
     },
     {
       "id": "sch-bishop-herman-college",
@@ -10632,7 +11577,9 @@
       ],
       "relatedIds": [
         "sch-ola-girls-senior-high-school-ho",
-        "sch-st-marys-seminary-senior-high-school"
+        "sch-st-marys-seminary-senior-high-school",
+        "kng-akpini",
+        "lng-french"
       ],
       "sources": [
         {
@@ -10647,7 +11594,8 @@
           "url": "https://www.myjoyonline.com/old-boys-of-biheco-to-honour-former-head-as-old-skulls-reunion-draws-near/",
           "year": "2014"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/bishop-herman-college/"
     },
     {
       "id": "sch-ola-girls-senior-high-school-ho",
@@ -10709,7 +11657,8 @@
       ],
       "relatedIds": [
         "sch-bishop-herman-college",
-        "sch-mawuko-girls-senior-high-school"
+        "sch-mawuko-girls-senior-high-school",
+        "kng-akpini"
       ],
       "sources": [
         {
@@ -10730,7 +11679,8 @@
           "url": "https://citinewsroom.com/2024/02/ola-girls-celebrates-70-years-of-empowering-girls-in-ghana/",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/ola-girls-senior-high-school-ho/"
     },
     {
       "id": "sch-keta-senior-high-technical-school",
@@ -10788,7 +11738,10 @@
       "relatedIds": [
         "lif-komla-gbedemah",
         "lif-kwame-nkrumah",
-        "sch-anlo-senior-high-school"
+        "sch-anlo-senior-high-school",
+        "cus-nsmq",
+        "lif-ferdinand-kwasi-fiawoo",
+        "lif-emmanuel-kotoka"
       ],
       "sources": [
         {
@@ -10803,7 +11756,8 @@
           "url": "https://graphic.com.gh/features/opinion/ketasco-60-fulfilling-the-founders-dreams.html",
           "year": "2013"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/keta-senior-high-technical-school/"
     },
     {
       "id": "sch-anlo-senior-high-school",
@@ -10851,7 +11805,12 @@
         }
       ],
       "relatedIds": [
-        "sch-keta-senior-high-technical-school"
+        "sch-keta-senior-high-technical-school",
+        "kng-new-juaben",
+        "pln-takoradi",
+        "pln-anloga",
+        "kng-fiaga",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -10860,7 +11819,8 @@
           "url": "https://en.wikipedia.org/wiki/Anlo_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/anlo-senior-high-school/"
     },
     {
       "id": "sch-kpando-senior-high-school",
@@ -10904,7 +11864,9 @@
         }
       ],
       "relatedIds": [
-        "sch-bishop-herman-college"
+        "sch-bishop-herman-college",
+        "cus-nsmq",
+        "kng-akpini"
       ],
       "sources": [
         {
@@ -10913,7 +11875,8 @@
           "url": "https://en.wikipedia.org/wiki/Kpando_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/kpando-senior-high-school/"
     },
     {
       "id": "sch-mawuko-girls-senior-high-school",
@@ -10949,7 +11912,8 @@
       ],
       "relatedIds": [
         "sch-mawuli-school",
-        "sch-ola-girls-senior-high-school-ho"
+        "sch-ola-girls-senior-high-school-ho",
+        "lif-noah-dzobo"
       ],
       "sources": [
         {
@@ -10958,7 +11922,8 @@
           "url": "https://en.wikipedia.org/wiki/Mawuko_Girls_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/mawuko-girls-senior-high-school/"
     },
     {
       "id": "sch-st-marys-seminary-senior-high-school",
@@ -11009,7 +11974,8 @@
         }
       ],
       "relatedIds": [
-        "sch-bishop-herman-college"
+        "sch-bishop-herman-college",
+        "lif-francis-lodonu"
       ],
       "sources": [
         {
@@ -11018,7 +11984,8 @@
           "url": "https://en.wikipedia.org/wiki/St._Mary's_Seminary/Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/st-marys-seminary-senior-high-school/"
     },
     {
       "id": "sch-bueman-senior-high-school",
@@ -11053,7 +12020,11 @@
           "url": "https://www.gbcghanaonline.com/?p=370834",
           "year": "2025"
         }
-      ]
+      ],
+      "relatedIds": [
+        "pln-jasikan"
+      ],
+      "url": "https://ghanacommons.org/schools/bueman-senior-high-school/"
     },
     {
       "id": "sch-kadjebi-asato-senior-high-school",
@@ -11099,7 +12070,8 @@
         }
       ],
       "relatedIds": [
-        "lif-kwame-nkrumah"
+        "lif-kwame-nkrumah",
+        "clo-bonsu"
       ],
       "sources": [
         {
@@ -11108,7 +12080,8 @@
           "url": "https://en.wikipedia.org/wiki/Kadjebi-Asato_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/kadjebi-asato-senior-high-school/"
     },
     {
       "id": "sch-krachi-senior-high-school",
@@ -11140,7 +12113,11 @@
           "url": "https://www.gbcghanaonline.com/news/krasec-launches-50th-anniversary/2023/",
           "year": "2023"
         }
-      ]
+      ],
+      "relatedIds": [
+        "kng-krachi"
+      ],
+      "url": "https://ghanacommons.org/schools/krachi-senior-high-school/"
     },
     {
       "id": "sch-tamale-senior-high-school",
@@ -11205,7 +12182,9 @@
       "relatedIds": [
         "lif-hilla-limann",
         "sch-ghana-senior-high-school-tamale",
-        "rec-2012-tamasco-at-60"
+        "rec-2012-tamasco-at-60",
+        "cus-nsmq",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -11220,7 +12199,8 @@
           "url": "https://www.graphic.com.gh/features/opinion/ghana-news-tamasco-75.html",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/tamale-senior-high-school/"
     },
     {
       "id": "sch-ghana-senior-high-school-tamale",
@@ -11279,7 +12259,8 @@
         "lif-kwame-nkrumah",
         "spt-abedi-pele",
         "sch-tamale-senior-high-school",
-        "rec-2021-ghanasco-at-60"
+        "rec-2021-ghanasco-at-60",
+        "pln-kwame-danso"
       ],
       "sources": [
         {
@@ -11288,7 +12269,8 @@
           "url": "https://en.wikipedia.org/wiki/Ghana_Senior_High_School_(Tamale)",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/ghana-senior-high-school-tamale/"
     },
     {
       "id": "sch-st-charles-minor-seminary-senior-high-school",
@@ -11330,7 +12312,12 @@
         }
       ],
       "relatedIds": [
-        "sch-notre-dame-seminary-senior-high-school-navrongo"
+        "sch-notre-dame-seminary-senior-high-school-navrongo",
+        "prs-catholic-standard",
+        "lif-lucas-abadamloora",
+        "pln-wiaga",
+        "lng-buli",
+        "pln-damongo"
       ],
       "sources": [
         {
@@ -11339,7 +12326,8 @@
           "url": "https://catholicstandardghana.com/2024/03/20/st-charles-minor-seminary-shs-celebrates-70th-anniversary/",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/st-charles-minor-seminary-senior-high-school/"
     },
     {
       "id": "sch-tamale-girls-senior-high-school",
@@ -11379,7 +12367,8 @@
           "url": "https://yen.com.gh/education/231083-list-category-a-schools-ghana-respective-locations",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/tamale-girls-senior-high-school/"
     },
     {
       "id": "sch-business-senior-high-school-tamale",
@@ -11421,7 +12410,12 @@
           "url": "https://gna.org.gh/2024/02/business-senior-high-school-celebrates-60th-anniversary/",
           "year": "2024"
         }
-      ]
+      ],
+      "relatedIds": [
+        "prs-ghanaian-times",
+        "prs-ghana-news-agency"
+      ],
+      "url": "https://ghanacommons.org/schools/business-senior-high-school-tamale/"
     },
     {
       "id": "sch-yendi-senior-high-school",
@@ -11454,7 +12448,12 @@
           "url": "https://en.wikipedia.org/wiki/Yendi_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "relatedIds": [
+        "pln-yendi",
+        "kng-dagbon"
+      ],
+      "url": "https://ghanacommons.org/schools/yendi-senior-high-school/"
     },
     {
       "id": "sch-tamale-islamic-science-senior-high-school",
@@ -11481,7 +12480,12 @@
           "url": "https://en.wikipedia.org/wiki/Tamale_Islamic_Science_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "relatedIds": [
+        "sch-university-for-development-studies",
+        "cus-nsmq"
+      ],
+      "url": "https://ghanacommons.org/schools/tamale-islamic-science-senior-high-school/"
     },
     {
       "id": "sch-damongo-senior-high-school",
@@ -11517,7 +12521,11 @@
           "url": "https://citinewsroom.com/?p=790265",
           "year": "2021"
         }
-      ]
+      ],
+      "relatedIds": [
+        "pln-damongo"
+      ],
+      "url": "https://ghanacommons.org/schools/damongo-senior-high-school/"
     },
     {
       "id": "sch-salaga-senior-high-school",
@@ -11541,7 +12549,11 @@
           "url": "https://en.wikipedia.org/wiki/Salaga_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "relatedIds": [
+        "pln-salaga"
+      ],
+      "url": "https://ghanacommons.org/schools/salaga-senior-high-school/"
     },
     {
       "id": "sch-bole-senior-high-school",
@@ -11562,7 +12574,8 @@
           "url": "https://en.wikipedia.org/wiki/Bole_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/bole-senior-high-school/"
     },
     {
       "id": "sch-walewale-senior-high-technical-school",
@@ -11595,7 +12608,14 @@
           "url": "https://www.myjoyonline.com/nalerigu-shs-ends-bunkpurugus-reign-to-return-to-nsmq-after-three-years/",
           "year": "2026"
         }
-      ]
+      ],
+      "relatedIds": [
+        "cus-nsmq",
+        "pln-walewale",
+        "lng-mampruli",
+        "kng-wungu"
+      ],
+      "url": "https://ghanacommons.org/schools/walewale-senior-high-technical-school/"
     },
     {
       "id": "sch-gambaga-girls-senior-high-school",
@@ -11622,7 +12642,12 @@
           "url": "https://en.wikipedia.org/wiki/Gambaga_Girls_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "relatedIds": [
+        "lif-alima-mahama",
+        "pln-gambaga"
+      ],
+      "url": "https://ghanacommons.org/schools/gambaga-girls-senior-high-school/"
     },
     {
       "id": "sch-nalerigu-senior-high-school",
@@ -11643,7 +12668,12 @@
       ],
       "relatedIds": [
         "sch-tamale-senior-high-school",
-        "sch-walewale-senior-high-technical-school"
+        "sch-walewale-senior-high-technical-school",
+        "cus-nsmq",
+        "pln-nalerigu",
+        "kng-mamprugu",
+        "lng-mampruli",
+        "kng-bunkpurugu"
       ],
       "sources": [
         {
@@ -11657,7 +12687,8 @@
           "url": "https://www.myjoyonline.com/nalerigu-shs-ends-bunkpurugus-reign-to-return-to-nsmq-after-three-years/",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/nalerigu-senior-high-school/"
     },
     {
       "id": "sch-navrongo-senior-high-school",
@@ -11724,7 +12755,10 @@
       ],
       "relatedIds": [
         "lif-kwame-nkrumah",
-        "sch-notre-dame-seminary-senior-high-school-navrongo"
+        "sch-notre-dame-seminary-senior-high-school-navrongo",
+        "prs-ghanaian-times",
+        "lif-ayi-kwei-armah",
+        "kng-navrongo"
       ],
       "sources": [
         {
@@ -11738,7 +12772,8 @@
           "institution": "Ghanaian Times (Salifu Abdul-Rahaman)",
           "url": "https://ghanaiantimes.com.gh/navasco-61-an-exemplar-of-a-rural-school/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/navrongo-senior-high-school/"
     },
     {
       "id": "sch-notre-dame-seminary-senior-high-school-navrongo",
@@ -11785,7 +12820,8 @@
       ],
       "relatedIds": [
         "sch-navrongo-senior-high-school",
-        "sch-st-charles-minor-seminary-senior-high-school"
+        "sch-st-charles-minor-seminary-senior-high-school",
+        "kng-navrongo"
       ],
       "sources": [
         {
@@ -11799,7 +12835,8 @@
           "institution": "Ghana High Schools directory",
           "url": "https://ghanahighschools.com/ghs_schools/notre-dame-sem-senior-high-navrongo/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/notre-dame-seminary-senior-high-school-navrongo/"
     },
     {
       "id": "sch-bolgatanga-senior-high-school",
@@ -11828,7 +12865,9 @@
       ],
       "relatedIds": [
         "sch-zuarungu-senior-high-school",
-        "sch-bolgatanga-girls-senior-high-school"
+        "sch-bolgatanga-girls-senior-high-school",
+        "kng-bolgatanga",
+        "kng-zuarungu"
       ],
       "sources": [
         {
@@ -11843,7 +12882,8 @@
           "url": "https://www.graphic.com.gh/news/general-news/bigboss-past-students-commit-to-develop-school.html",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/bolgatanga-senior-high-school/"
     },
     {
       "id": "sch-bolgatanga-girls-senior-high-school",
@@ -11868,7 +12908,8 @@
         "It celebrated 50 years as a secondary school in November 2023, under Patricia Agoteba Anaba as headmistress, and its old students paid for repairs to the dining hall, library and sickbay and for a borehole. Its nickname is the Lily of the North."
       ],
       "relatedIds": [
-        "sch-bolgatanga-senior-high-school"
+        "sch-bolgatanga-senior-high-school",
+        "kng-bolgatanga"
       ],
       "sources": [
         {
@@ -11883,7 +12924,8 @@
           "url": "https://www.graphic.com.gh/news/general-news/ghana-news-bolgatanga-girls-is-50-years-climax-on-nov-25.html",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/bolgatanga-girls-senior-high-school/"
     },
     {
       "id": "sch-bawku-senior-high-school",
@@ -11929,7 +12971,11 @@
           "url": "https://starrfm.com.gh/?p=303343",
           "year": "2018"
         }
-      ]
+      ],
+      "relatedIds": [
+        "kng-bawku"
+      ],
+      "url": "https://ghanacommons.org/schools/bawku-senior-high-school/"
     },
     {
       "id": "sch-zuarungu-senior-high-school",
@@ -11946,7 +12992,9 @@
         "Enrolment grew from 542 students in 2010 to 1,039 in 2012. Its athletes ran for the regional team in 2001, 2005 and 2008, and in 2012 it won a trophy in the national constitution games."
       ],
       "relatedIds": [
-        "sch-bolgatanga-senior-high-school"
+        "sch-bolgatanga-senior-high-school",
+        "kng-zuarungu",
+        "kng-bolgatanga"
       ],
       "sources": [
         {
@@ -11961,7 +13009,8 @@
           "url": "https://en.wikipedia.org/wiki/Bolgatanga_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/zuarungu-senior-high-school/"
     },
     {
       "id": "sch-wa-senior-high-technical-school",
@@ -12007,7 +13056,8 @@
           "url": "https://en.wikipedia.org/wiki/Wa_Senior_High_Technical_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/wa-senior-high-technical-school/"
     },
     {
       "id": "sch-st-francis-girls-senior-high-school",
@@ -12050,7 +13100,13 @@
           "url": "https://en.wikipedia.org/wiki/St._Francis_Girls'_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "relatedIds": [
+        "lif-peter-dery",
+        "kng-jirapa",
+        "flm-hamile"
+      ],
+      "url": "https://ghanacommons.org/schools/st-francis-girls-senior-high-school/"
     },
     {
       "id": "sch-nandom-senior-high-school",
@@ -12106,7 +13162,11 @@
           "url": "https://en.wikipedia.org/wiki/Nandom_Senior_High_School",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "relatedIds": [
+        "kng-nandom"
+      ],
+      "url": "https://ghanacommons.org/schools/nandom-senior-high-school/"
     },
     {
       "id": "sch-islamic-senior-high-school-wa",
@@ -12144,7 +13204,12 @@
           "institution": "Ghana High Schools directory",
           "url": "https://ghanahighschools.com/ghs_schools/islamic-senior-high-wa/"
         }
-      ]
+      ],
+      "relatedIds": [
+        "lif-john-mahama",
+        "prs-ghana-news-agency"
+      ],
+      "url": "https://ghanacommons.org/schools/islamic-senior-high-school-wa/"
     },
     {
       "id": "sch-lawra-senior-high-school",
@@ -12161,7 +13226,10 @@
         "In 2018 President Nana Akufo-Addo announced a new assembly hall for the school, and the building was unfinished in 2024. In 2025 ten students tried to cross the Black Volta by canoe at Dikpe, and when the canoe overturned seven of them drowned while three swam to safety."
       ],
       "relatedIds": [
-        "sch-nandom-senior-high-school"
+        "sch-nandom-senior-high-school",
+        "lif-nana-akufo-addo",
+        "nat-black-volta",
+        "kng-lawra"
       ],
       "sources": [
         {
@@ -12176,7 +13244,8 @@
           "url": "https://yen.com.gh/education/231083-list-category-a-schools-ghana-respective-locations",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/schools/lawra-senior-high-school/"
     }
   ]
 }

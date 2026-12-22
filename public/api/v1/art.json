@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "art",
   "count": 57,
-  "generatedAt": "2026-12-22T16:14:29.041Z",
+  "generatedAt": "2026-12-22T16:23:07.732Z",
   "data": [
     {
       "id": "plc-gallery-1957",
@@ -21,7 +21,10 @@
       "peopleIds": [],
       "summary": "A contemporary art gallery that Marwan Zakhem opened on Independence Day, 6 March 2016, and named after the year Ghana became independent. It opened in two spaces in the Kempinski Hotel Gold Coast City, also shows in the Galleria Mall next door, and opened a London gallery in October 2020 with an exhibition by Kwesi Botchway co-curated by Ekow Eshun. By 2018 it had shown Serge Attukwei Clottey, Gideon Appah, Modupeola Fadugba, Godfried Donkor, Yaw Owusu and Zohra Opoku. It holds a Cultural Week every October, and in 2021 it launched the Yaa Asantewaa Art Prize for African women artists. The writer and filmmaker Nana Oforiatta Ayim is its creative director.",
       "architecturalNotes": "The galleries are rooms inside the Kempinski Hotel Gold Coast City and its Galleria Mall on Gamel Abdul Nasser Avenue, without a building of their own.",
-      "relatedIds": [],
+      "relatedIds": [
+        "lif-yaa-asantewaa",
+        "dia-ekow-eshun"
+      ],
       "sources": [
         {
           "title": "Gallery 1957: about",
@@ -48,7 +51,8 @@
           "url": "https://www.openstreetmap.org/way/389939160",
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/gallery-1957/"
     },
     {
       "id": "plc-nubuke-foundation",
@@ -66,7 +70,11 @@
       "summary": "A Ghanaian contemporary art and cultural foundation at 7 Lome Close, East Legon, set up in April 2006 by the artist Kofi Setordji, with a second centre in Wa in the Upper West Region. It holds exhibitions, readings, film screenings, talks and workshops, and a drama evening on the last Sunday of each month. In 2014 it showed 17 final-year students of the KNUST art school, and in 2021 it showed hand-painted film posters and barbershop signs from Joseph Oduro-Frimpong's collection. The Ghana Tourism Authority named it the Greater Accra tourist attraction of the year for 2016.",
       "architecturalNotes": "The East Legon building, designed by nav_s with Bärbel Mueller and TAELON7, was planned for day and evening programmes in the grounds as well as indoors.",
       "relatedIds": [
-        "dir-nubuke"
+        "dir-nubuke",
+        "lif-kofi-setordji",
+        "pln-east-legon",
+        "sch-kwame-nkrumah-university-of-science-and-technology",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -108,7 +116,8 @@
           "url": "https://www.openstreetmap.org/node/2940229221",
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/nubuke-foundation/"
     },
     {
       "id": "plc-artists-alliance-gallery",
@@ -126,7 +135,11 @@
       ],
       "summary": "The painter Ablade Glover's gallery in La, the Accra town where he was born. It grew out of a gallery he first ran in the 1960s, was founded as the Artists Alliance Gallery in 1993, and was reopened in its present form by Kofi Annan in 2008. Besides Glover's own palette-knife paintings of lorry parks, crowded markets and the women of Ghana, it shows work by Ghanaian artists such as Owusu-Ankomah and George O. Hughes. In 2012 it published a catalogue for an exhibition of pioneers of contemporary Ghanaian art.",
       "architecturalNotes": "OpenStreetMap places the gallery building on La Road in the Kaajaanor part of La.",
-      "relatedIds": [],
+      "relatedIds": [
+        "lif-owusu-ankomah",
+        "lif-kofi-annan",
+        "pln-accra"
+      ],
       "sources": [
         {
           "title": "Ablade Glover",
@@ -152,7 +165,8 @@
           "url": "https://www.openstreetmap.org/way/477638315",
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/artists-alliance-gallery/"
     },
     {
       "id": "plc-dikan-center",
@@ -168,7 +182,9 @@
       "peopleIds": [],
       "summary": "A library of photography books, with a gallery, studio and classrooms for photography workshops, on Third Kaajaano Street in South La Estate. The photographer Paul Ninson decided to set it up in 2019 while studying at the International Center of Photography in New York, and a crowdfunding campaign by Brandon Stanton of Humans of New York paid to ship thousands of books to Accra. Dikan is Twi for take the lead. It now calls itself an African knowledge and learning institution, with a library and archives open from Tuesday to Sunday.",
       "architecturalNotes": "Amoako Boafo's artist residency dot.ateliers, designed by Adjaye Associates and opened in December 2022, stands down the same road.",
-      "relatedIds": [],
+      "relatedIds": [
+        "pln-accra"
+      ],
       "sources": [
         {
           "title": "Inside the new photography center energizing Accra's art scene",
@@ -189,7 +205,8 @@
           "url": "https://www.openstreetmap.org/node/14067887501",
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/dikan-center/"
     },
     {
       "id": "plc-scca-tamale",
@@ -206,7 +223,9 @@
       "summary": "An artist-run project space, exhibition hall, research centre, library and residency that the Tamale-born artist Ibrahim Mahama opened in March 2019. It is given to art and cultural practices of the twentieth century and works with the blaxTARLINES KUMASI network that grew from the art school at KNUST. Its shows have included In pursuit of something beautiful, perhaps..., a retrospective curated by Bernard Akoi-Jackson It is open every day except Friday.",
       "architecturalNotes": "A building on Montana Street in the Kpambegu area of Tamale, near the Second Ring Road, holding an exhibition hall and a library.",
       "relatedIds": [
-        "dir-scca-tamale"
+        "dir-scca-tamale",
+        "lif-ibrahim-mahama",
+        "sch-kwame-nkrumah-university-of-science-and-technology"
       ],
       "sources": [
         {
@@ -241,7 +260,8 @@
           "url": "https://www.openstreetmap.org/node/9623901127",
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/scca-tamale/"
     },
     {
       "id": "plc-red-clay-studio",
@@ -258,7 +278,8 @@
       "summary": "Ibrahim Mahama's studio and arts complex at Janna Kpeŋŋ, north-east of Tamale, built with the Savannah Centre for Contemporary Art and opened in September 2020. It is planned to hold archives, studios, classrooms, screening halls, a library, sound and photography studios and a gathering hall called the parliament. In 2021 Mahama spent about a million US dollars from the sale of his work on six decommissioned aeroplanes that now serve as classrooms. Some 2,000 school children visit each week for free workshops in robotics, solar energy, drone piloting and coding, and in 2022 it showed Tracy Naa Koshie Thompson's Purple Flows, a hanging of 1,000 kg of gari and other flours, in the exhibition Existing Otherwise.",
       "architecturalNotes": "Archnet gives the site as about 5,000 square metres, completed in 2020. Aircraft bodies stand among the buildings as classrooms.",
       "relatedIds": [
-        "dir-scca-tamale"
+        "dir-scca-tamale",
+        "plc-scca-tamale"
       ],
       "sources": [
         {
@@ -300,7 +321,8 @@
           "url": "https://www.openstreetmap.org/way/1046515880",
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/red-clay-studio/"
     },
     {
       "id": "plc-nkrumah-volini",
@@ -317,7 +339,8 @@
       "summary": "A grain silo from the years after independence that had stood unused since the 1960s until Ibrahim Mahama bought it in 2020. He repaired it and opened it in April 2021 as the third of his institutions in Tamale, after the Savannah Centre for Contemporary Art and Red Clay, with exhibitions and programmes for local people and the young. Ernest Sackitey is its artistic director. When the restoration found a large colony of bats in the rafters, Mahama left them in place.",
       "architecturalNotes": "A grain silo built after independence, converted by Mahama into exhibition and programme space.",
       "relatedIds": [
-        "dir-scca-tamale"
+        "dir-scca-tamale",
+        "lif-ibrahim-mahama"
       ],
       "sources": [
         {
@@ -346,7 +369,8 @@
           "url": "https://www.openstreetmap.org/way/1046522283",
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/nkrumah-volini/"
     },
     {
       "id": "plc-knust-faculty-of-art",
@@ -363,7 +387,12 @@
       "summary": "The art school of the Kwame Nkrumah University of Science and Technology, where El Anatsui took his degree in 1968, Ablade Glover was dean until 1994, Atta Kwami studied and taught, and Ibrahim Mahama was a third-year student in 2008. Its Diploma in Fine Art of 1955 followed the British National Diploma in Design. From 2003 kąrî'kạchä seid'ou's Emancipatory Art Teaching project changed the Department of Painting and Sculpture, and its tutors and graduates set up blaxTARLINES KUMASI, a project space formally established in 2015 that curates the department's end-of-year exhibitions.",
       "architecturalNotes": "The faculty stands on the KNUST campus off Osei Tutu II Boulevard in Ayigya, on the eastern side of Kumasi.",
       "relatedIds": [
-        "dir-knustspace"
+        "dir-knustspace",
+        "sch-kwame-nkrumah-university-of-science-and-technology",
+        "lif-ablade-glover",
+        "lif-ibrahim-mahama",
+        "lif-el-anatsui",
+        "lif-atta-kwami"
       ],
       "sources": [
         {
@@ -405,7 +434,8 @@
           "url": "https://www.openstreetmap.org/node/10719274426",
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/knust-faculty-of-art/"
     },
     {
       "id": "plc-kane-kwei-workshop",
@@ -424,7 +454,12 @@
       "summary": "Seth Kane Kwei (1922 to 1992), a Ga carpenter in Teshie, made the figurative coffins that the Ga call abebuu adekai, boxes with proverbs, and that became widely used in Ga funerals from about 1960. The anthropologist Regula Tschumi has shown that they developed from the figurative palanquins once carried only by chiefs. His sons Sowah and Cedi ran the workshop after him, and his grandson Eric Adjetey Anang has led it since 2005. Paa Joe, who trained here, opened his own workshop, and about ten workshops in and around Accra now make such coffins.",
       "architecturalNotes": "The coffins are carved in wood in the workshop and painted by hand. The same techniques are now used there to make furniture.",
       "relatedIds": [
-        "plc-fort-augustaborg"
+        "plc-fort-augustaborg",
+        "lif-seth-kane-kwei",
+        "crf-eric-adjetey-anang",
+        "kng-teshie",
+        "crf-paa-joe",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -433,7 +468,8 @@
           "url": "https://en.wikipedia.org/wiki/Kane_Kwei_Carpentry_Workshop",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/kane-kwei-workshop/"
     },
     {
       "id": "plc-mankessim-posuban",
@@ -454,7 +490,10 @@
       "architecturalNotes": "The Kyirem No. 2 shrine is a concrete building of several storeys covered in painted sculpture. It shows a winged god with seven heads beside a three-headed dragon, the three founders of the Fante as an elephant, a whale and an eagle, and clocks set at 11:55 above the motto COME AND TRY WHOEVER WILL.",
       "relatedIds": [
         "plc-elmina-posuban",
-        "art-asafo-flag"
+        "art-asafo-flag",
+        "kng-mankessim",
+        "kng-oguaa",
+        "lif-philip-quaque"
       ],
       "sources": [
         {
@@ -468,7 +507,8 @@
           "institution": "VisitGhana.app",
           "url": "https://visitghana.app/attractions/mankessim-posuban-shrines"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/mankessim-posuban/"
     },
     {
       "id": "plc-jilik-rock-paintings",
@@ -494,7 +534,8 @@
           "institution": "Ghana's North East Region",
           "url": "https://northeastghana.com/tanfiok-naamaa-rock-paintings-jilik-ghana/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/jilik-rock-paintings/"
     },
     {
       "id": "plc-kpatiritinga-rock-art",
@@ -514,7 +555,10 @@
       "architecturalNotes": "The structures look like granaries and face north-west, which has kept off the rain. People in the village say their forefathers found them already there, and one idea is that grain was hidden here from slave raiders. Soot from fires covers part of the paintings.",
       "relatedIds": [
         "plc-gingana-rock-art",
-        "plc-jilik-rock-paintings"
+        "plc-jilik-rock-paintings",
+        "dir-gmmb",
+        "lng-mampruli",
+        "pln-gambaga"
       ],
       "sources": [
         {
@@ -522,7 +566,8 @@
           "institution": "Ghana's North East Region",
           "url": "https://northeastghana.com/kpatiritinga-rock-art-granaries/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/kpatiritinga-rock-art/"
     },
     {
       "id": "fest-chale-wote",
@@ -549,7 +594,9 @@
       ],
       "relatedIds": [
         "ppl-ga",
-        "fest-homowo"
+        "fest-homowo",
+        "pln-jamestown",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -564,7 +611,8 @@
           "url": "https://www.ghanaweb.com/GhanaHomePage/entertainment/All-you-need-to-know-about-the-Chale-Wote-Street-Art-Festival-1996656",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/chale-wote/"
     },
     {
       "id": "fest-knust-end-of-year-exhibition",
@@ -592,7 +640,14 @@
       ],
       "relatedIds": [
         "plc-museum-science-technology",
-        "dir-nubuke"
+        "dir-nubuke",
+        "plc-nubuke-foundation",
+        "lif-kwame-nkrumah",
+        "lif-ama-ata-aidoo",
+        "lif-ibrahim-mahama",
+        "pln-kumasi",
+        "pln-accra",
+        "sch-kwame-nkrumah-university-of-science-and-technology"
       ],
       "sources": [
         {
@@ -630,7 +685,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2016"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/knust-end-of-year-exhibition/"
     },
     {
       "id": "fest-tsadidi-street-art",
@@ -696,7 +752,8 @@
           "year": "2026",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/tsadidi-street-art/"
     },
     {
       "id": "fest-black-art-street-festival",
@@ -720,7 +777,11 @@
       ],
       "relatedIds": [
         "fest-chale-wote",
-        "fest-december-in-gh"
+        "fest-december-in-gh",
+        "mus-kwaw-kese",
+        "mus-kwesi-arthur",
+        "mus-sarkodie",
+        "mus-r2bees"
       ],
       "sources": [
         {
@@ -737,14 +798,15 @@
           "year": "2021",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/black-art-street-festival/"
     },
     {
       "id": "dir-nubuke",
       "catalogCode": "GH-DIR-014",
       "name": "Nubuke Foundation",
       "organization": "Nubuke Foundation",
-      "url": "https://www.nubukefoundation.org/",
+      "url": "https://ghanacommons.org/archives/#dir-nubuke",
       "medium": "Research & Publishing",
       "access": "Free Online Archive",
       "pillars": [
@@ -764,7 +826,7 @@
       "catalogCode": "GH-DIR-281",
       "name": "Nubuke Foundation on Google Arts & Culture",
       "organization": "Nubuke Foundation / Google Arts & Culture",
-      "url": "https://artsandculture.google.com/partner/nubuke-foundation",
+      "url": "https://ghanacommons.org/archives/#dir-nubuke-google-arts-culture",
       "medium": "Digital Archive",
       "access": "Free Online Archive",
       "pillars": [
@@ -783,7 +845,7 @@
       "catalogCode": "GH-DIR-132",
       "name": "Savannah Centre for Contemporary Art and Red Clay",
       "organization": "SCCA Tamale",
-      "url": "https://www.sccatamale.org/",
+      "url": "https://ghanacommons.org/archives/#dir-scca-tamale",
       "medium": "Digital Archive",
       "access": "Free Online Archive",
       "pillars": [
@@ -802,7 +864,7 @@
       "catalogCode": "GH-DIR-282",
       "name": "El Anatsui at the National Museum of African Art",
       "organization": "Smithsonian National Museum of African Art",
-      "url": "https://collections.si.edu/search/results.htm?q=%22El+Anatsui%22",
+      "url": "https://ghanacommons.org/archives/#dir-nmafa-el-anatsui",
       "medium": "Museum Open Access",
       "access": "Free Online Archive",
       "pillars": [
@@ -821,7 +883,7 @@
       "catalogCode": "GH-DIR-285",
       "name": "Ghana at the Venice Biennale",
       "organization": "La Biennale di Venezia / ANO Institute of Arts and Knowledge",
-      "url": "https://www.labiennale.org/en/art/2019/national-participations/ghana",
+      "url": "https://ghanacommons.org/archives/#dir-venice-ghana-pavilion",
       "medium": "Digital Archive",
       "access": "Free Online Archive",
       "pillars": [
@@ -840,7 +902,7 @@
       "catalogCode": "GH-DIR-286",
       "name": "Wikidata: Ghanaian visual artists",
       "organization": "Wikidata (Wikimedia Foundation)",
-      "url": "https://query.wikidata.org/#SELECT%20%3Fp%20%3FpLabel%20%3Fb%20%3Fcc%20WHERE%20%7B%0A%20%20%3Fp%20wdt%3AP27%20wd%3AQ117%3B%20wdt%3AP106%20%3Focc.%20VALUES%20%3Focc%20%7Bwd%3AQ1028181%20wd%3AQ1281618%20wd%3AQ483501%20wd%3AQ33231%20wd%3AQ15296811%20wd%3AQ10862983%7D%0A%20%20%3Fp%20wdt%3AP569%20%3Fb.%20FILTER%28YEAR%28%3Fb%29%3E%3D1930%29%0A%20%20OPTIONAL%7B%3Fp%20wdt%3AP373%20%3Fcc%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22.%20%7D%0A%7D",
+      "url": "https://ghanacommons.org/archives/#dir-wikidata-ghanaian-artists",
       "medium": "Digital Archive",
       "access": "Open Access / CC0",
       "pillars": [
@@ -859,7 +921,7 @@
       "catalogCode": "GH-DIR-284",
       "name": "Modern African Art: A Basic Reading List (Ghana)",
       "organization": "Smithsonian Libraries",
-      "url": "https://www.sil.si.edu/silpublications/modernafricanart/maadetail.cfm?subCategory=Ghana",
+      "url": "https://ghanacommons.org/archives/#dir-sil-modern-african-art-ghana",
       "medium": "Research & Publishing",
       "access": "Free Online Archive",
       "pillars": [
@@ -878,7 +940,7 @@
       "catalogCode": "GH-DIR-275",
       "name": "Center for African Popular Culture",
       "organization": "Ashesi University",
-      "url": "https://ashesi.edu.gh/humanities-social-sciences-department/center-for-african-popular-culture",
+      "url": "https://ghanacommons.org/archives/#dir-ashesi-african-popular-culture",
       "medium": "Research & Publishing",
       "access": "Free Online Archive",
       "pillars": [
@@ -897,7 +959,7 @@
       "catalogCode": "GH-DIR-039",
       "name": "Ever Young: photography from James Barnor",
       "organization": "Autograph, London",
-      "url": "https://autograph.org.uk/online-galleries/ever-young-the-photography-of-james-barnor",
+      "url": "https://ghanacommons.org/archives/#dir-autograph-barnor",
       "medium": "Digital Archive",
       "access": "Free Online Archive",
       "pillars": [
@@ -916,7 +978,7 @@
       "catalogCode": "GH-DIR-208",
       "name": "Sirigu Women's Organisation for Pottery and Art (SWOPA)",
       "organization": "SWOPA",
-      "url": "https://swopa.org/Pages/wallpaintings.html",
+      "url": "https://ghanacommons.org/archives/#dir-swopa-sirigu",
       "medium": "Symbols & Textiles",
       "access": "Free Online Archive",
       "pillars": [
@@ -936,7 +998,7 @@
       "catalogCode": "GH-DIR-280",
       "name": "Ghana's hand-painted movie ads",
       "organization": "Nubuke Foundation on Google Arts & Culture",
-      "url": "https://artsandculture.google.com/story/KAVxMc8ydNOLeA",
+      "url": "https://ghanacommons.org/archives/#dir-nubuke-movie-ads",
       "medium": "Museum Open Access",
       "access": "Free Online Archive",
       "pillars": [
@@ -955,7 +1017,7 @@
       "catalogCode": "GH-DIR-233",
       "name": "Ghana movie posters collection",
       "organization": "Cinematic Arts Library, University of Southern California",
-      "url": "https://oac.cdlib.org/findaid/ark:/13030/c8b56s95/",
+      "url": "https://ghanacommons.org/archives/#dir-usc-ghana-movie-posters",
       "medium": "Museum Open Access",
       "access": "Free Online Archive",
       "pillars": [
@@ -974,7 +1036,7 @@
       "catalogCode": "GH-DIR-277",
       "name": "Movie posters from Ghana at QAGOMA",
       "organization": "Queensland Art Gallery | Gallery of Modern Art",
-      "url": "https://collection.qagoma.qld.gov.au/node/47439",
+      "url": "https://ghanacommons.org/archives/#dir-qagoma-ghana-movie-posters",
       "medium": "Museum Open Access",
       "access": "Free Online Archive",
       "pillars": [
@@ -993,7 +1055,7 @@
       "catalogCode": "GH-DIR-278",
       "name": "Ghanaian movie posters at the Bowers Museum",
       "organization": "Bowers Museum",
-      "url": "https://bowers.org/index.php/collection/collections-blog/ghana-s-golden-age-of-movie-posters",
+      "url": "https://ghanacommons.org/archives/#dir-bowers-ghana-movie-posters",
       "medium": "Museum Open Access",
       "access": "Free Online Archive",
       "pillars": [
@@ -1012,7 +1074,7 @@
       "catalogCode": "GH-DIR-279",
       "name": "Ghanaian movie posters in the Escalette Collection",
       "organization": "Escalette Permanent Collection of Art, Chapman University",
-      "url": "https://blogs.chapman.edu/collections/2015/09/28/hand-painted-movie-posters-from-ghana",
+      "url": "https://ghanacommons.org/archives/#dir-escalette-ghana-movie-posters",
       "medium": "Museum Open Access",
       "access": "Free Online Archive",
       "pillars": [
@@ -1031,7 +1093,7 @@
       "catalogCode": "GH-DIR-254",
       "name": "Ga figurative coffins at the National Museum of African Art",
       "organization": "Smithsonian National Museum of African Art",
-      "url": "https://collections.si.edu/search/results.htm?q=coffin+Ghana",
+      "url": "https://ghanacommons.org/archives/#dir-nmafa-ga-coffins",
       "medium": "Museum Open Access",
       "access": "Open Access / CC0",
       "pillars": [
@@ -1051,7 +1113,7 @@
       "catalogCode": "GH-DIR-255",
       "name": "Ga coffins at the British Museum",
       "organization": "British Museum",
-      "url": "https://www.britishmuseum.org/collection/search?keyword=coffin&keyword=ghana",
+      "url": "https://ghanacommons.org/archives/#dir-british-museum-ga-coffins",
       "medium": "Museum Open Access",
       "access": "Free Online Archive",
       "pillars": [
@@ -1071,7 +1133,7 @@
       "catalogCode": "GH-DIR-256",
       "name": "Twenty-eight coffins from the workshop of Paa Joe",
       "organization": "Museum für Sepulkralkultur, Kassel",
-      "url": "https://www.sepulkralmuseum.de/en/sammlungen/einblicke-in-die-sammlung/28-fantastische-saerge-aus-ghana",
+      "url": "https://ghanacommons.org/archives/#dir-kassel-paa-joe-coffins",
       "medium": "Museum Open Access",
       "access": "Free Online Archive",
       "pillars": [
@@ -1091,7 +1153,7 @@
       "catalogCode": "GH-DIR-257",
       "name": "Kane Kwei Studio coffins at the Powerhouse",
       "organization": "Powerhouse Museum, Sydney",
-      "url": "https://collection.powerhouse.com.au/object/525197",
+      "url": "https://ghanacommons.org/archives/#dir-powerhouse-kane-kwei-coffins",
       "medium": "Museum Open Access",
       "access": "Free Online Archive",
       "pillars": [
@@ -1111,7 +1173,7 @@
       "catalogCode": "GH-DIR-259",
       "name": "Fantasy coffins on Wikimedia Commons",
       "organization": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/Category:Fantasy_coffins",
+      "url": "https://ghanacommons.org/archives/#dir-commons-fantasy-coffins",
       "medium": "Digital Archive",
       "access": "Open Access / CC0",
       "pillars": [
@@ -1131,7 +1193,7 @@
       "catalogCode": "GH-DIR-253",
       "name": "AfroFuture and Chale Wote on Wikimedia Commons",
       "organization": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/Category:AfroFuture",
+      "url": "https://ghanacommons.org/archives/#dir-commons-afrofuture-chale-wote",
       "medium": "Digital Archive",
       "access": "Open Access / CC0",
       "pillars": [
@@ -1165,7 +1227,7 @@
         "art-goldweight-sankofa"
       ],
       "access": "Borrow online",
-      "url": "https://archive.org/details/artsofghana0000herb",
+      "url": "https://ghanacommons.org/reading/cole-ross-arts-of-ghana/",
       "urlLabel": "Internet Archive",
       "sources": [
         {
@@ -1193,9 +1255,11 @@
       "summary": "Antubam was Ghana's state artist under Kwame Nkrumah and designed the presidential chair and mace. In this book he sets out what he saw as Ghana's contribution to art and argues for a national art drawn from the country's own symbols, colours and ideas of beauty. It was printed in Leipzig in 1963, a year before his death.",
       "regionIds": [],
       "peopleIds": [],
-      "relatedIds": [],
+      "relatedIds": [
+        "lif-kwame-nkrumah"
+      ],
       "access": "Library only",
-      "url": "https://openlibrary.org/works/OL7380172W",
+      "url": "https://ghanacommons.org/reading/antubam-heritage/",
       "urlLabel": "Open Library",
       "sources": [
         {
@@ -1220,9 +1284,13 @@
         "reg-ashanti"
       ],
       "peopleIds": [],
-      "relatedIds": [],
+      "relatedIds": [
+        "lif-atta-kwami",
+        "sch-kwame-nkrumah-university-of-science-and-technology",
+        "pln-kumasi"
+      ],
       "access": "In print",
-      "url": "https://www.hurstpublishers.com/book/kumasi-realism-1951-2007/",
+      "url": "https://ghanacommons.org/reading/kwami-kumasi-realism/",
       "urlLabel": "Hurst Publishers",
       "sources": [
         {
@@ -1260,9 +1328,11 @@
         "reg-ashanti"
       ],
       "peopleIds": [],
-      "relatedIds": [],
+      "relatedIds": [
+        "sch-kwame-nkrumah-university-of-science-and-technology"
+      ],
       "access": "Free online",
-      "url": "https://ijhss.thebrpi.org/journals/Vol_5_No_10_October_2015/14.pdf",
+      "url": "https://ghanacommons.org/reading/seidou-silent-ruptures/",
       "urlLabel": "IJHSS (PDF)",
       "sources": [
         {
@@ -1291,7 +1361,7 @@
       "peopleIds": [],
       "relatedIds": [],
       "access": "Library only",
-      "url": "https://direct.mit.edu/afar/article/54/2/36/100728/Exposing-Something-to-Someone-While-Exposing",
+      "url": "https://ghanacommons.org/reading/seidou-blaxtarlines-exhibition-cultures/",
       "urlLabel": "MIT Press",
       "sources": [
         {
@@ -1318,9 +1388,13 @@
         "reg-ashanti"
       ],
       "peopleIds": [],
-      "relatedIds": [],
+      "relatedIds": [
+        "lif-atta-kwami",
+        "lif-grace-kwami",
+        "sch-kwame-nkrumah-university-of-science-and-technology"
+      ],
       "access": "Library only",
-      "url": "https://gs.uwpress.org/content/25/1/194",
+      "url": "https://ghanacommons.org/reading/seidou-silverman-contemporary-art/",
       "urlLabel": "University of Wisconsin Press",
       "sources": [
         {
@@ -1347,9 +1421,12 @@
         "reg-volta"
       ],
       "peopleIds": [],
-      "relatedIds": [],
+      "relatedIds": [
+        "lif-el-anatsui",
+        "pln-kumasi"
+      ],
       "access": "Borrow online",
-      "url": "https://archive.org/details/elanatsuiartlife0000voge",
+      "url": "https://ghanacommons.org/reading/vogel-el-anatsui/",
       "urlLabel": "Internet Archive",
       "sources": [
         {
@@ -1379,9 +1456,11 @@
       "summary": "The catalogue of El Anatsui's first career retrospective, organised by the Museum for African Art in New York, which opened at the Royal Ontario Museum in Toronto in October 2010 with 63 works from collections around the world. Kwame Anthony Appiah, Olu Oguibe, Chika Okeke-Agulu and Robert Storr wrote for it.",
       "regionIds": [],
       "peopleIds": [],
-      "relatedIds": [],
+      "relatedIds": [
+        "lif-kwame-anthony-appiah"
+      ],
       "access": "Borrow online",
-      "url": "https://archive.org/details/elanatsuiwhenila0000anat",
+      "url": "https://ghanacommons.org/reading/anatsui-when-i-last-wrote/",
       "urlLabel": "Internet Archive",
       "sources": [
         {
@@ -1409,9 +1488,12 @@
       "peopleIds": [
         "ppl-asante"
       ],
-      "relatedIds": [],
+      "relatedIds": [
+        "sch-kwame-nkrumah-university-of-science-and-technology",
+        "pln-kumasi"
+      ],
       "access": "Free online",
-      "url": "http://www.redfame.com/journal/index.php/smc/article/view/4932",
+      "url": "https://ghanacommons.org/reading/asante-kumasi-urban-arts/",
       "urlLabel": "Redfame Publishing",
       "sources": [
         {
@@ -1440,10 +1522,12 @@
       "peopleIds": [],
       "relatedIds": [
         "dir-usc-ghana-movie-posters",
-        "dir-nubuke"
+        "dir-nubuke",
+        "plc-nubuke-foundation",
+        "pln-accra"
       ],
       "access": "Library only",
-      "url": "https://doi.org/10.3368/gs.25.1.184",
+      "url": "https://ghanacommons.org/reading/oduro-frimpong-dis-no-be-art/",
       "urlLabel": "Ghana Studies",
       "sources": [
         {
@@ -1474,10 +1558,11 @@
       ],
       "relatedIds": [
         "plc-kane-kwei-workshop",
-        "rec-1994-ina-coffins-to-order"
+        "rec-1994-ina-coffins-to-order",
+        "pln-accra"
       ],
       "access": "In print",
-      "url": "https://regulatschumi.ch/en/regula-tschumi-en-2",
+      "url": "https://ghanacommons.org/reading/tschumi-concealed-art/",
       "urlLabel": "Author's site",
       "sources": [
         {
@@ -1514,10 +1599,13 @@
         "ppl-teshie"
       ],
       "relatedIds": [
-        "plc-kane-kwei-workshop"
+        "plc-kane-kwei-workshop",
+        "crf-eric-adjetey-anang",
+        "lif-seth-kane-kwei",
+        "kng-teshie"
       ],
       "access": "Free online",
-      "url": "https://journals.openedition.org/etudesafricaines/18423",
+      "url": "https://ghanacommons.org/reading/bonetti-abebu-adekai/",
       "urlLabel": "OpenEdition Journals",
       "sources": [
         {
@@ -1556,7 +1644,9 @@
       "embedUrl": "https://www.youtube.com/embed/z271K6iqv8w",
       "canEmbed": true,
       "license": "Clark Art Institute. All rights reserved; free to watch on its official YouTube channel.",
-      "relatedIds": [],
+      "relatedIds": [
+        "lif-el-anatsui"
+      ],
       "sources": [
         {
           "title": "Interview with El Anatsui",
@@ -1565,7 +1655,8 @@
           "license": "Clark Art Institute. All rights reserved; free to watch on its official YouTube channel.",
           "year": "2011"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/clark-el-anatsui-2011/"
     },
     {
       "id": "rec-met-el-anatsui-between-earth-and-heaven",
@@ -1592,7 +1683,9 @@
       "pageUrl": "https://www.metmuseum.org/art/collection/search/319872",
       "canEmbed": false,
       "license": "The Metropolitan Museum of Art. All rights reserved; free to play on the museum's website.",
-      "relatedIds": [],
+      "relatedIds": [
+        "lif-el-anatsui"
+      ],
       "sources": [
         {
           "title": "Between Earth and Heaven",
@@ -1600,7 +1693,8 @@
           "url": "https://www.metmuseum.org/art/collection/search/319872",
           "license": "The Metropolitan Museum of Art. All rights reserved; free to play on the museum's website."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/met-el-anatsui-between-earth-and-heaven/"
     },
     {
       "id": "rec-bass-museum-el-anatsui-2014",
@@ -1637,7 +1731,9 @@
       "embedUrl": "https://archive.org/embed/ElAnatsuiAtBassMuseum",
       "canEmbed": true,
       "license": "CC BY-NC-ND 3.0",
-      "relatedIds": [],
+      "relatedIds": [
+        "lif-el-anatsui"
+      ],
       "sources": [
         {
           "title": "El Anatsui at Bass Museum",
@@ -1646,7 +1742,8 @@
           "license": "CC BY-NC-ND 3.0",
           "year": "2014"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/bass-museum-el-anatsui-2014/"
     },
     {
       "id": "rec-vernissagetv-behind-the-red-moon-2023",
@@ -1687,7 +1784,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/vernissagetv-behind-the-red-moon-2023/"
     },
     {
       "id": "rec-louisiana-ibrahim-mahama-2021",
@@ -1718,7 +1816,10 @@
       "embedUrl": "https://www.youtube.com/embed/b4IuATDnYjk",
       "canEmbed": true,
       "license": "Louisiana Museum of Modern Art. All rights reserved; free to watch on the Louisiana Channel and its YouTube channel.",
-      "relatedIds": [],
+      "relatedIds": [
+        "plc-scca-tamale",
+        "lif-ibrahim-mahama"
+      ],
       "sources": [
         {
           "title": "Ibrahim Mahama on history and heritage",
@@ -1727,7 +1828,8 @@
           "license": "Louisiana Museum of Modern Art. All rights reserved; free to watch on the Louisiana Channel and its YouTube channel.",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/louisiana-ibrahim-mahama-2021/"
     },
     {
       "id": "rec-brighton-serge-clottey-2018",
@@ -1754,7 +1856,10 @@
       "embedUrl": "https://www.youtube.com/embed/-z81zTxlXdU",
       "canEmbed": true,
       "license": "University of Brighton. All rights reserved; free to watch on its official YouTube channel.",
-      "relatedIds": [],
+      "relatedIds": [
+        "kng-la",
+        "pln-accra"
+      ],
       "sources": [
         {
           "title": "Artist Serge Attukwei Clottey: turning waste into art",
@@ -1769,7 +1874,8 @@
           "url": "https://en.wikipedia.org/wiki/Serge_Attukwei_Clottey",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/brighton-serge-clottey-2018/"
     },
     {
       "id": "rec-camh-amoako-boafo-2022",
@@ -1800,7 +1906,9 @@
       "embedUrl": "https://www.youtube.com/embed/eQpMV5imQY4",
       "canEmbed": true,
       "license": "Contemporary Arts Museum Houston. All rights reserved; free to watch on its official YouTube channel.",
-      "relatedIds": [],
+      "relatedIds": [
+        "pln-accra"
+      ],
       "sources": [
         {
           "title": "In Conversation: Amoako Boafo and Larry Ossei-Mensah",
@@ -1815,7 +1923,8 @@
           "url": "https://en.wikipedia.org/wiki/Amoako_Boafo",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/camh-amoako-boafo-2022/"
     },
     {
       "id": "rec-1994-ina-coffins-to-order",
@@ -1846,7 +1955,11 @@
           "license": "INA. All rights reserved; free to watch on ina.fr."
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-french",
+        "pln-accra"
+      ],
+      "url": "https://ghanacommons.org/recordings/1994-ina-coffins-to-order/"
     }
   ]
 }

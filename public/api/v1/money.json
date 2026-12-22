@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "money",
   "count": 96,
-  "generatedAt": "2026-12-22T16:14:29.030Z",
+  "generatedAt": "2026-12-22T16:23:07.707Z",
   "data": [
     {
       "id": "mny-gold-dust",
@@ -64,7 +64,9 @@
         "prv-twi-nyansa-nye-sika",
         "plc-obuasi-gold-mine",
         "wri-wiebel-gold-elmina",
-        "wri-dumett-el-dorado"
+        "wri-dumett-el-dorado",
+        "kng-asante",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -93,7 +95,8 @@
           "year": "1995",
           "license": "CC BY-NC 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/money/gold-dust/"
     },
     {
       "id": "mny-akan-gold-weights",
@@ -187,7 +190,8 @@
           "url": "https://en.wikipedia.org/wiki/Gold_Coast_ackey",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/money/akan-gold-weights/"
     },
     {
       "id": "mny-cowries",
@@ -274,7 +278,8 @@
           "url": "https://collections.si.edu/search/detail/edanmdm:nmah_1121723",
           "license": "CC0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/money/cowries/"
     },
     {
       "id": "mny-dagaaba-cowries",
@@ -343,7 +348,9 @@
       ],
       "relatedIds": [
         "mny-cowries",
-        "mny-1982-fifty-cedi-demonetisation"
+        "mny-1982-fifty-cedi-demonetisation",
+        "nat-black-volta",
+        "lng-dagaare"
       ],
       "sources": [
         {
@@ -353,7 +360,8 @@
           "year": "1995",
           "license": "CC BY-NC 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/money/dagaaba-cowries/"
     },
     {
       "id": "mny-manillas",
@@ -389,7 +397,9 @@
         "wri-adjaye-elmina",
         "wri-daaku-trade-politics",
         "mny-cowries",
-        "mny-gold-dust"
+        "mny-gold-dust",
+        "pln-elmina",
+        "kng-edina"
       ],
       "sources": [
         {
@@ -404,7 +414,8 @@
           "url": "https://nmaahc.si.edu/object/nmaahc_2014.182.58.2",
           "license": "CC0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/money/manillas/"
     },
     {
       "id": "mny-gold-coast-ackey",
@@ -439,7 +450,8 @@
         "mny-akan-gold-weights",
         "mny-gold-dust",
         "plc-cape-coast",
-        "wri-martin-english-establishments"
+        "wri-martin-english-establishments",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -461,7 +473,8 @@
           "year": "1916",
           "license": "Public domain"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/money/gold-coast-ackey/"
     },
     {
       "id": "mny-british-west-african-pound",
@@ -512,7 +525,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/british-west-african-pound/"
     },
     {
       "id": "mny-ghana-pound",
@@ -571,7 +585,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/ghana-pound/"
     },
     {
       "id": "mny-first-cedi",
@@ -633,7 +648,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/first-cedi/"
     },
     {
       "id": "mny-new-cedi",
@@ -690,7 +706,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/new-cedi/"
     },
     {
       "id": "mny-ghana-cedi",
@@ -740,7 +757,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/ghana-cedi/"
     },
     {
       "id": "mny-pesewa",
@@ -772,7 +790,9 @@
         "mny-first-cedi-coins-1965",
         "mny-new-cedi-coins-1967",
         "mny-ghana-cedi-coins-2007",
-        "prv-twi-pesewa-pereguan"
+        "prv-twi-pesewa-pereguan",
+        "crf-akan-goldweights",
+        "plc-adomi-bridge"
       ],
       "sources": [
         {
@@ -803,7 +823,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/pesewa/"
     },
     {
       "id": "mny-ecedi",
@@ -839,7 +860,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/ecedi/"
     },
     {
       "id": "mny-bank-of-ghana-founded",
@@ -872,7 +894,10 @@
         "mny-ghana-pound",
         "mny-british-west-african-pound",
         "mny-ten-cedis-2007",
-        "mny-first-cedi-notes-1965"
+        "mny-first-cedi-notes-1965",
+        "mny-bank-of-british-west-africa",
+        "lif-rs-blay",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -889,7 +914,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/bank-of-ghana-founded/"
     },
     {
       "id": "mny-1967-change-of-notes",
@@ -942,7 +968,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/1967-change-of-notes/"
     },
     {
       "id": "mny-1972-cedi-renamed",
@@ -968,7 +995,9 @@
         "mny-new-cedi",
         "mny-cedi-notes-1972",
         "lif-ka-busia",
-        "lif-edward-akufo-addo"
+        "lif-edward-akufo-addo",
+        "plc-larabanga",
+        "pln-akosombo"
       ],
       "sources": [
         {
@@ -993,7 +1022,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/1972-cedi-renamed/"
     },
     {
       "id": "mny-1979-currency-exchange",
@@ -1043,7 +1073,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/1979-currency-exchange/"
     },
     {
       "id": "mny-1982-fifty-cedi-demonetisation",
@@ -1095,7 +1126,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/1982-fifty-cedi-demonetisation/"
     },
     {
       "id": "mny-2007-redenomination",
@@ -1116,7 +1148,8 @@
         "mny-ghana-cedi",
         "mny-ghana-cedi-notes-2007",
         "mny-ghana-cedi-coins-2007",
-        "lif-john-kufuor"
+        "lif-john-kufuor",
+        "mny-pesewa"
       ],
       "sources": [
         {
@@ -1134,7 +1167,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/2007-redenomination/"
     },
     {
       "id": "mny-heritage-series",
@@ -1168,7 +1202,14 @@
         "mny-heritage-hundred-cedis",
         "mny-heritage-two-hundred-cedis",
         "mny-ghana-cedi",
-        "art-adinkra-gye-nyame"
+        "art-adinkra-gye-nyame",
+        "lif-peter-dery",
+        "lif-kwegyir-aggrey",
+        "lif-theodosia-okoh",
+        "lif-kwame-nkrumah",
+        "lif-annie-jiagge",
+        "lif-ephraim-amu",
+        "lif-kofi-annan"
       ],
       "sources": [
         {
@@ -1186,7 +1227,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/heritage-series/"
     },
     {
       "id": "mny-ghana-pound-notes-1958",
@@ -1205,7 +1247,8 @@
         "mny-ghana-pound",
         "mny-bank-of-ghana-founded",
         "mny-british-west-african-pound",
-        "nat-cocoa-tree"
+        "nat-cocoa-tree",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1235,7 +1278,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/ghana-pound-notes-1958/"
     },
     {
       "id": "mny-first-cedi-notes-1965",
@@ -1261,7 +1305,8 @@
         "mny-1967-change-of-notes",
         "plc-black-star-square",
         "mny-bank-of-ghana-founded",
-        "lif-kwame-nkrumah"
+        "lif-kwame-nkrumah",
+        "arc-komfo-anokye-hospital"
       ],
       "sources": [
         {
@@ -1291,7 +1336,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/first-cedi-notes-1965/"
     },
     {
       "id": "mny-new-cedi-notes-1967",
@@ -1340,7 +1386,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/new-cedi-notes-1967/"
     },
     {
       "id": "mny-cedi-notes-1972",
@@ -1361,7 +1408,8 @@
         "plc-larabanga",
         "plc-akosombo-dam",
         "nat-cocoa-tree",
-        "mny-1979-currency-exchange"
+        "mny-1979-currency-exchange",
+        "pln-akosombo"
       ],
       "sources": [
         {
@@ -1391,7 +1439,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/cedi-notes-1972/"
     },
     {
       "id": "mny-cedi-notes-1979",
@@ -1440,7 +1489,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/cedi-notes-1979/"
     },
     {
       "id": "mny-cedi-notes-1983-2003",
@@ -1465,7 +1515,9 @@
         "mny-five-thousand-cedis-1994",
         "mny-ten-thousand-cedis-2002",
         "mny-twenty-thousand-cedis-2002",
-        "mny-2007-redenomination"
+        "mny-2007-redenomination",
+        "lif-yaa-asantewaa",
+        "lif-ephraim-amu"
       ],
       "sources": [
         {
@@ -1489,7 +1541,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/cedi-notes-1983-2003/"
     },
     {
       "id": "mny-ten-cedis-1984",
@@ -1542,7 +1595,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/ten-cedis-1984/"
     },
     {
       "id": "mny-twenty-cedis-1986",
@@ -1566,7 +1620,8 @@
         "plc-yaa-asantewaa-museum",
         "fest-yaa-asantewaa",
         "mny-cedi-notes-1983-2003",
-        "ppl-ejisu"
+        "ppl-ejisu",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -1583,7 +1638,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/twenty-cedis-1986/"
     },
     {
       "id": "mny-hundred-cedis-kisseih",
@@ -1603,7 +1659,9 @@
       ],
       "relatedIds": [
         "mny-cedi-notes-1983-2003",
-        "ppl-manya-krobo"
+        "ppl-manya-krobo",
+        "pln-krobo-odumase",
+        "pln-korle-bu"
       ],
       "sources": [
         {
@@ -1633,7 +1691,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/hundred-cedis-kisseih/"
     },
     {
       "id": "mny-five-hundred-cedis-1986",
@@ -1670,7 +1729,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/five-hundred-cedis-1986/"
     },
     {
       "id": "mny-thousand-cedis-1991",
@@ -1705,7 +1765,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/thousand-cedis-1991/"
     },
     {
       "id": "mny-two-thousand-cedis-1994",
@@ -1742,7 +1803,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/two-thousand-cedis-1994/"
     },
     {
       "id": "mny-five-thousand-cedis-1994",
@@ -1760,7 +1822,9 @@
       "relatedIds": [
         "mny-cedi-notes-1983-2003",
         "plc-takoradi-harbour",
-        "plc-osu-castle"
+        "plc-osu-castle",
+        "lif-amon-kotei",
+        "pln-christiansborg"
       ],
       "sources": [
         {
@@ -1783,7 +1847,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/five-thousand-cedis-1994/"
     },
     {
       "id": "mny-ten-thousand-cedis-2002",
@@ -1843,7 +1908,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/ten-thousand-cedis-2002/"
     },
     {
       "id": "mny-twenty-thousand-cedis-2002",
@@ -1864,7 +1930,8 @@
         "plc-national-theatre",
         "mny-heritage-twenty-cedis",
         "mny-cedi-notes-1983-2003",
-        "mny-2007-redenomination"
+        "mny-2007-redenomination",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1894,7 +1961,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/twenty-thousand-cedis-2002/"
     },
     {
       "id": "mny-ghana-cedi-notes-2007",
@@ -1923,7 +1991,10 @@
         "mny-five-cedis-2007",
         "mny-ten-cedis-2007",
         "mny-twenty-cedis-2007",
-        "mny-fifty-cedis-2007"
+        "mny-fifty-cedis-2007",
+        "sch-university-of-ghana",
+        "kng-osu",
+        "pln-akosombo"
       ],
       "sources": [
         {
@@ -1953,7 +2024,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/ghana-cedi-notes-2007/"
     },
     {
       "id": "mny-one-cedi-2007",
@@ -1966,7 +2038,8 @@
         "plc-akosombo-dam",
         "nat-volta-river",
         "mny-ghana-cedi-notes-2007",
-        "mny-volta-river-project-stamps"
+        "mny-volta-river-project-stamps",
+        "pln-akosombo"
       ],
       "sources": [
         {
@@ -1989,7 +2062,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/one-cedi-2007/"
     },
     {
       "id": "mny-five-cedis-2007",
@@ -2001,7 +2075,8 @@
       "relatedIds": [
         "mny-ghana-cedi-notes-2007",
         "mny-five-cedis-2017",
-        "mny-heritage-five-cedis"
+        "mny-heritage-five-cedis",
+        "sch-university-of-ghana"
       ],
       "sources": [
         {
@@ -2024,7 +2099,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/five-cedis-2007/"
     },
     {
       "id": "mny-ten-cedis-2007",
@@ -2037,7 +2113,8 @@
         "mny-ghana-cedi-notes-2007",
         "mny-bank-of-ghana-founded",
         "mny-first-cedi-notes-1965",
-        "mny-ghana-pound-notes-1958"
+        "mny-ghana-pound-notes-1958",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2060,7 +2137,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/ten-cedis-2007/"
     },
     {
       "id": "mny-twenty-cedis-2007",
@@ -2071,7 +2149,9 @@
       "summary": "The purple 20 cedi note of 2007 shows the Big Six on the front and the Supreme Court of Ghana in Accra on the back. It measures 149 by 74 millimetres. In the Heritage Series of 2026 the Supreme Court moved to the 10 cedi note, beside Annie Jiagge.",
       "relatedIds": [
         "mny-ghana-cedi-notes-2007",
-        "mny-heritage-ten-cedis"
+        "mny-heritage-ten-cedis",
+        "lif-annie-jiagge",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2088,7 +2168,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/twenty-cedis-2007/"
     },
     {
       "id": "mny-fifty-cedis-2007",
@@ -2104,7 +2185,8 @@
         "plc-osu-castle",
         "kng-akwamu-seizes-christiansborg",
         "mny-ghana-cedi-notes-2007",
-        "wri-rask-two-views-christiansborg"
+        "wri-rask-two-views-christiansborg",
+        "kng-osu"
       ],
       "sources": [
         {
@@ -2128,7 +2210,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/fifty-cedis-2007/"
     },
     {
       "id": "mny-two-cedis-2010",
@@ -2150,7 +2233,8 @@
         "lif-kwame-nkrumah",
         "mny-two-cedi-coin-2019",
         "mny-nkrumah-centenary-stamps",
-        "plc-nkrumah-memorial-park"
+        "plc-nkrumah-memorial-park",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2180,7 +2264,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/two-cedis-2010/"
     },
     {
       "id": "mny-five-cedis-2017",
@@ -2209,7 +2294,9 @@
         "lif-kwegyir-aggrey",
         "wri-smith-aggrey-of-africa",
         "mny-heritage-five-cedis",
-        "mny-five-cedis-2007"
+        "mny-five-cedis-2007",
+        "arc-jubilee-house",
+        "lif-kwame-nkrumah"
       ],
       "sources": [
         {
@@ -2233,7 +2320,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/five-cedis-2017/"
     },
     {
       "id": "mny-hundred-and-two-hundred-cedis-2019",
@@ -2256,7 +2344,8 @@
         "mny-two-cedi-coin-2019",
         "mny-heritage-fifty-cedis",
         "lif-kwame-nkrumah",
-        "lif-jb-danquah"
+        "lif-jb-danquah",
+        "arc-jubilee-house"
       ],
       "sources": [
         {
@@ -2280,7 +2369,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/hundred-and-two-hundred-cedis-2019/"
     },
     {
       "id": "mny-heritage-one-cedi",
@@ -2306,7 +2396,8 @@
         "plc-makola-market",
         "wri-hendriks-makola-market-queens",
         "art-adinkra-bese-saka",
-        "nat-kola-tree"
+        "nat-kola-tree",
+        "pln-makola"
       ],
       "sources": [
         {
@@ -2330,7 +2421,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/heritage-one-cedi/"
     },
     {
       "id": "mny-heritage-two-cedis",
@@ -2352,7 +2444,8 @@
         "mny-heritage-series",
         "plc-larabanga",
         "art-adinkra-nyame-dua",
-        "mny-cedi-notes-1972"
+        "mny-cedi-notes-1972",
+        "lif-peter-dery"
       ],
       "sources": [
         {
@@ -2370,7 +2463,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/heritage-two-cedis/"
     },
     {
       "id": "mny-heritage-five-cedis",
@@ -2395,7 +2489,9 @@
         "art-adinkra-nea-onnim",
         "wri-guggisberg-founder-of-achimota-1945",
         "wri-ward-fraser-of-trinity-and-achimota",
-        "mny-five-cedis-2017"
+        "mny-five-cedis-2017",
+        "lif-gordon-guggisberg",
+        "pln-achimota"
       ],
       "sources": [
         {
@@ -2413,7 +2509,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/heritage-five-cedis/"
     },
     {
       "id": "mny-heritage-ten-cedis",
@@ -2435,7 +2532,8 @@
         "mny-heritage-series",
         "lif-annie-jiagge",
         "art-adinkra-epa",
-        "mny-twenty-cedis-2007"
+        "mny-twenty-cedis-2007",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2453,7 +2551,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/heritage-ten-cedis/"
     },
     {
       "id": "mny-heritage-twenty-cedis",
@@ -2477,7 +2576,8 @@
         "mus-ephraim-amu",
         "plc-national-theatre",
         "art-adinkra-dono",
-        "mny-twenty-thousand-cedis-2002"
+        "mny-twenty-thousand-cedis-2002",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2495,7 +2595,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/heritage-twenty-cedis/"
     },
     {
       "id": "mny-heritage-fifty-cedis",
@@ -2517,7 +2618,9 @@
         "mny-heritage-series",
         "lif-theodosia-okoh",
         "art-adinkra-fawohodie",
-        "mny-hundred-and-two-hundred-cedis-2019"
+        "mny-hundred-and-two-hundred-cedis-2019",
+        "arc-jubilee-house",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2535,7 +2638,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/heritage-fifty-cedis/"
     },
     {
       "id": "mny-heritage-hundred-cedis",
@@ -2556,7 +2660,9 @@
       "relatedIds": [
         "mny-heritage-series",
         "lif-kofi-annan",
-        "art-adinkra-bi-nka-bi"
+        "art-adinkra-bi-nka-bi",
+        "sch-kofi-annan-international-peacekeeping-training-centre",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2580,7 +2686,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/heritage-hundred-cedis/"
     },
     {
       "id": "mny-heritage-two-hundred-cedis",
@@ -2608,7 +2715,9 @@
         "plc-nkrumah-memorial-park",
         "art-adinkra-adinkrahene",
         "mny-first-cedi-notes-1965",
-        "mny-two-cedis-2010"
+        "mny-two-cedis-2010",
+        "arc-don-arthur",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2626,7 +2735,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/heritage-two-hundred-cedis/"
     },
     {
       "id": "mny-nkrumah-coins-1958",
@@ -2681,7 +2791,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/nkrumah-coins-1958/"
     },
     {
       "id": "mny-ten-shillings-1958",
@@ -2720,7 +2831,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/ten-shillings-1958/"
     },
     {
       "id": "mny-republic-day-coin-1960",
@@ -2758,7 +2870,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/republic-day-coin-1960/"
     },
     {
       "id": "mny-first-cedi-coins-1965",
@@ -2808,7 +2921,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/first-cedi-coins-1965/"
     },
     {
       "id": "mny-new-cedi-coins-1967",
@@ -2853,7 +2967,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/new-cedi-coins-1967/"
     },
     {
       "id": "mny-cedi-coins-1979-1984",
@@ -2903,7 +3018,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/cedi-coins-1979-1984/"
     },
     {
       "id": "mny-cedi-coins-1991-1997",
@@ -2933,7 +3049,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/cedi-coins-1991-1997/"
     },
     {
       "id": "mny-ghana-cedi-coins-2007",
@@ -2985,7 +3102,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/ghana-cedi-coins-2007/"
     },
     {
       "id": "mny-two-cedi-coin-2019",
@@ -3018,7 +3136,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/two-cedi-coin-2019/"
     },
     {
       "id": "mny-gold-coast-post-1853",
@@ -3038,7 +3157,8 @@
         "plc-cape-coast",
         "plc-accra-general-post-office",
         "mny-gold-coast-victoria-stamps-1875",
-        "mny-nkrumah-centenary-stamps"
+        "mny-nkrumah-centenary-stamps",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -3062,7 +3182,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/gold-coast-post-1853/"
     },
     {
       "id": "mny-gold-coast-victoria-stamps-1875",
@@ -3104,7 +3225,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/gold-coast-victoria-stamps-1875/"
     },
     {
       "id": "mny-judicial-revenue-stamps-1899",
@@ -3128,7 +3250,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/judicial-revenue-stamps-1899/"
     },
     {
       "id": "mny-togo-occupation-overprints",
@@ -3139,7 +3262,8 @@
       "summary": "In August 1914 British troops from the Gold Coast and French troops from Dahomey invaded German Togo and held it until 1919. In the British zone, stamps of the Gold Coast were overprinted and used for the post. From 1922 the British zone was run as part of the Gold Coast.",
       "relatedIds": [
         "mny-gold-coast-victoria-stamps-1875",
-        "mny-gold-coast-post-1853"
+        "mny-gold-coast-post-1853",
+        "lng-french"
       ],
       "sources": [
         {
@@ -3150,7 +3274,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/togo-occupation-overprints/"
     },
     {
       "id": "mny-war-savings-stamps-1943",
@@ -3171,7 +3296,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/war-savings-stamps-1943/"
     },
     {
       "id": "mny-gold-coast-pictorials-1948",
@@ -3188,7 +3314,11 @@
         "plc-osu-castle",
         "ppl-nsuta",
         "nat-cocoa-tree",
-        "mny-independence-overprints-1957"
+        "mny-independence-overprints-1957",
+        "kng-osu",
+        "dir-ghana-place-names",
+        "kng-nsuta",
+        "pln-tarkwa"
       ],
       "sources": [
         {
@@ -3206,7 +3336,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/gold-coast-pictorials-1948/"
     },
     {
       "id": "mny-independence-stamps-1957",
@@ -3254,7 +3385,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/independence-stamps-1957/"
     },
     {
       "id": "mny-independence-overprints-1957",
@@ -3290,7 +3422,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/independence-overprints-1957/"
     },
     {
       "id": "mny-stamp-agency-1957",
@@ -3318,7 +3451,8 @@
       ],
       "relatedIds": [
         "mny-independence-stamps-1957",
-        "mny-pop-stamps-1989"
+        "mny-pop-stamps-1989",
+        "lif-krobo-edusei"
       ],
       "sources": [
         {
@@ -3342,7 +3476,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/stamp-agency-1957/"
     },
     {
       "id": "mny-black-star-line-stamps-1957",
@@ -3353,7 +3488,8 @@
       "summary": "Stamps issued on 27 December 1957 marked the start of the Black Star Line, Ghana's national shipping company, named after Marcus Garvey's earlier line. The design shows a cargo ship under a black star, with a flying fish beside it. Israel helped set up the line, as it did Ghana Airways.",
       "relatedIds": [
         "mny-ghana-airways-stamps-1958",
-        "lif-kwame-nkrumah"
+        "lif-kwame-nkrumah",
+        "his-ghana-airways-1958"
       ],
       "sources": [
         {
@@ -3365,7 +3501,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/black-star-line-stamps-1957/"
     },
     {
       "id": "mny-ghana-airways-stamps-1958",
@@ -3375,7 +3512,8 @@
       "era": "15 July 1958",
       "summary": "A set of 15 July 1958 marked the first flights of Ghana Airways. The 1s 3d stamp shows a four-engined airliner in a blue sky with the national flag at the corner. Wilburn reads it as Ghana flying out of colonial rule to meet other nations as an equal.",
       "relatedIds": [
-        "mny-black-star-line-stamps-1957"
+        "mny-black-star-line-stamps-1957",
+        "his-ghana-airways-1958"
       ],
       "sources": [
         {
@@ -3387,7 +3525,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/ghana-airways-stamps-1958/"
     },
     {
       "id": "mny-african-states-conference-stamps-1958",
@@ -3401,7 +3540,8 @@
       ],
       "relatedIds": [
         "mny-oau-stamps-1964-1965",
-        "lif-kwame-nkrumah"
+        "lif-kwame-nkrumah",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -3413,7 +3553,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/african-states-conference-stamps-1958/"
     },
     {
       "id": "mny-nkrumah-visit-overprints-1958",
@@ -3425,7 +3566,8 @@
       "relatedIds": [
         "mny-independence-stamps-1957",
         "mny-volta-river-project-stamps",
-        "lif-kwame-nkrumah"
+        "lif-kwame-nkrumah",
+        "his-akosombo-dam-1966"
       ],
       "sources": [
         {
@@ -3437,7 +3579,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/nkrumah-visit-overprints-1958/"
     },
     {
       "id": "mny-un-day-stamps-1958",
@@ -3459,7 +3602,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/un-day-stamps-1958/"
     },
     {
       "id": "mny-lincoln-stamps-1959",
@@ -3485,7 +3629,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/lincoln-stamps-1959/"
     },
     {
       "id": "mny-second-anniversary-stamps-1959",
@@ -3508,7 +3653,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/second-anniversary-stamps-1959/"
     },
     {
       "id": "mny-gye-nyame-stamps-1961",
@@ -3520,7 +3666,9 @@
       "relatedIds": [
         "art-adinkra-gye-nyame",
         "mny-second-anniversary-stamps-1959",
-        "mny-five-hundred-cedis-1986"
+        "mny-five-hundred-cedis-1986",
+        "lif-krobo-edusei",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -3532,7 +3680,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/gye-nyame-stamps-1961/"
     },
     {
       "id": "mny-republic-stamps-1960",
@@ -3547,7 +3696,9 @@
       "relatedIds": [
         "lif-kwame-nkrumah",
         "mny-republic-day-coin-1960",
-        "crf-asante-kente-weaving"
+        "crf-asante-kente-weaving",
+        "cus-republic-day",
+        "cus-founders-day"
       ],
       "sources": [
         {
@@ -3559,7 +3710,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/republic-stamps-1960/"
     },
     {
       "id": "mny-royal-visit-stamps",
@@ -3571,7 +3723,8 @@
       "relatedIds": [
         "rec-1961-movietone-queen-west-africa",
         "rec-1959-pathe-duke-in-ghana-tema",
-        "mny-volta-river-project-stamps"
+        "mny-volta-river-project-stamps",
+        "his-akosombo-dam-1966"
       ],
       "sources": [
         {
@@ -3583,7 +3736,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/royal-visit-stamps/"
     },
     {
       "id": "mny-world-without-bomb-stamps-1962",
@@ -3609,7 +3763,8 @@
         }
       ],
       "relatedIds": [
-        "lif-kwame-nkrumah"
+        "lif-kwame-nkrumah",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -3621,7 +3776,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/world-without-bomb-stamps-1962/"
     },
     {
       "id": "mny-lumumba-stamps-1962",
@@ -3632,7 +3788,8 @@
       "summary": "Ghana issued a set on 30 June 1962 for the first anniversary of the death of Patrice Lumumba, the Congolese prime minister, who had been killed in February 1961. The 1s 3d shows his portrait in a circle. Lumumba had twice visited Accra, for the All-African People's Conference of December 1958 and for talks in August 1960.",
       "relatedIds": [
         "lif-kwame-nkrumah",
-        "mny-african-states-conference-stamps-1958"
+        "mny-african-states-conference-stamps-1958",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -3644,7 +3801,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/lumumba-stamps-1962/"
     },
     {
       "id": "mny-tema-harbour-stamps-1962",
@@ -3656,7 +3814,10 @@
       "relatedIds": [
         "ppl-tema",
         "plc-takoradi-harbour",
-        "mny-volta-river-project-stamps"
+        "mny-volta-river-project-stamps",
+        "his-akosombo-dam-1966",
+        "dir-ghana-place-names",
+        "pln-takoradi"
       ],
       "sources": [
         {
@@ -3674,7 +3835,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/tema-harbour-stamps-1962/"
     },
     {
       "id": "mny-roosevelt-stamps-1963",
@@ -3696,7 +3858,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/roosevelt-stamps-1963/"
     },
     {
       "id": "mny-oau-stamps-1964-1965",
@@ -3713,7 +3876,8 @@
         "rec-1963-movietone-addis-conference",
         "rec-1961-movietone-casablanca-foreign-ministers",
         "mny-first-cedi",
-        "lif-kwame-nkrumah"
+        "lif-kwame-nkrumah",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -3731,7 +3895,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/oau-stamps-1964-1965/"
     },
     {
       "id": "mny-football-stamps-1959-1966",
@@ -3755,7 +3920,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/football-stamps-1959-1966/"
     },
     {
       "id": "mny-volta-river-project-stamps",
@@ -3775,7 +3941,10 @@
         "nat-volta-river",
         "plc-adomi-bridge",
         "mny-one-cedi-2007",
-        "mny-nkrumah-centenary-stamps"
+        "mny-nkrumah-centenary-stamps",
+        "his-akosombo-dam-1966",
+        "dir-ghana-place-names",
+        "pln-akosombo"
       ],
       "sources": [
         {
@@ -3793,7 +3962,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/volta-river-project-stamps/"
     },
     {
       "id": "mny-revolution-stamps-1967",
@@ -3815,7 +3985,9 @@
         "rec-1967-ap-death-of-kotoka",
         "rec-1969-pathe-kotoka-statue",
         "lif-jb-danquah",
-        "mny-1967-change-of-notes"
+        "mny-1967-change-of-notes",
+        "dir-ghana-place-names",
+        "lif-joseph-ankrah"
       ],
       "sources": [
         {
@@ -3833,7 +4005,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/revolution-stamps-1967/"
     },
     {
       "id": "mny-pop-stamps-1989",
@@ -3844,7 +4017,9 @@
       "summary": "From 1989 Ghana's stamp programme turned to subjects that sell to collectors abroad, a practice associated with its agency, the Inter-Governmental Philatelic Corporation. Japanese paintings, Shakespeare, the Beatles, Sylvester Stallone and Mickey Mouse appeared on Ghanaian stamps between 1989 and 1998. Wilburn counts only three later appearances by Nkrumah: in a set of national leaders in 1980, for a Non-Aligned ministers' conference in Accra in 1991, and by name only for the fiftieth year of the Kwame Nkrumah University of Science and Technology in 2001.",
       "relatedIds": [
         "mny-stamp-agency-1957",
-        "lif-kwame-nkrumah"
+        "lif-kwame-nkrumah",
+        "sch-kwame-nkrumah-university-of-science-and-technology",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -3862,7 +4037,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/pop-stamps-1989/"
     },
     {
       "id": "mny-festival-stamps-2006",
@@ -3874,7 +4050,10 @@
       "relatedIds": [
         "fest-akwantukese",
         "ppl-new-juaben",
-        "ppl-juaben"
+        "ppl-juaben",
+        "kng-new-juaben",
+        "kng-juaben",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -3885,7 +4064,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/festival-stamps-2006/"
     },
     {
       "id": "mny-jubilee-stamps-2007",
@@ -3897,7 +4077,9 @@
       "relatedIds": [
         "plc-aburi-botanical-gardens",
         "wri-evans-aburi-gardens-catalogue",
-        "mny-2007-redenomination"
+        "mny-2007-redenomination",
+        "kng-akuapem",
+        "pln-daboase"
       ],
       "sources": [
         {
@@ -3908,7 +4090,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/jubilee-stamps-2007/"
     },
     {
       "id": "mny-nkrumah-centenary-stamps",
@@ -3931,7 +4114,12 @@
         "mny-volta-river-project-stamps",
         "mny-two-cedis-2010",
         "plc-accra-general-post-office",
-        "lif-kwame-nkrumah"
+        "lif-kwame-nkrumah",
+        "nat-volta-river",
+        "pln-akosombo",
+        "nat-kpong-reservoir",
+        "pln-takoradi",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -3943,7 +4131,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/nkrumah-centenary-stamps/"
     },
     {
       "id": "mny-mills-stamps-2013",
@@ -3967,7 +4156,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/mills-stamps-2013/"
     },
     {
       "id": "mny-otumfuo-jubilee-stamps-2024",
@@ -3987,7 +4177,10 @@
       ],
       "relatedIds": [
         "lif-osei-tutu-ii",
-        "mny-gold-coast-post-1853"
+        "mny-gold-coast-post-1853",
+        "mus-obour",
+        "kng-mampong",
+        "clo-bonsu"
       ],
       "sources": [
         {
@@ -3999,7 +4192,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/otumfuo-jubilee-stamps-2024/"
     },
     {
       "id": "mny-bank-of-british-west-africa",
@@ -4020,7 +4214,12 @@
         "mny-british-west-african-pound",
         "mny-bank-of-ghana-founded",
         "mny-heritage-one-cedi",
-        "plc-obuasi-gold-mine"
+        "plc-obuasi-gold-mine",
+        "pln-accra",
+        "kng-sekondi",
+        "pln-obuasi",
+        "pln-kumasi",
+        "pln-makola"
       ],
       "sources": [
         {
@@ -4037,7 +4236,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/bank-of-british-west-africa/"
     },
     {
       "id": "mny-goldbod-2025",
@@ -4056,7 +4256,8 @@
         "mny-gold-dust",
         "mny-bank-of-ghana-founded",
         "plc-obuasi-gold-mine",
-        "mny-heritage-series"
+        "mny-heritage-series",
+        "lif-john-mahama"
       ],
       "sources": [
         {
@@ -4067,7 +4268,8 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "url": "https://ghanacommons.org/money/goldbod-2025/"
     }
   ]
 }

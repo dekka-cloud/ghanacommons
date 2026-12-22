@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "words",
   "count": 241,
-  "generatedAt": "2026-12-22T16:14:29.021Z",
+  "generatedAt": "2026-12-22T16:23:07.685Z",
   "data": [
     {
       "id": "wrd-chale",
@@ -31,7 +31,11 @@
       "relatedIds": [
         "wrd-julie",
         "wrd-charley-wote",
-        "fest-chale-wote"
+        "fest-chale-wote",
+        "sch-university-of-mines-and-technology",
+        "lng-ghanaian-english",
+        "pln-tarkwa",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -68,7 +72,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/chale/"
     },
     {
       "id": "wrd-julie",
@@ -77,7 +82,8 @@
       "kind": "Word",
       "summary": "Julie is a name used for any young woman, in the same way that Charley is used for any young man. Roger Blench's dictionary of Ghanaian English enters it as the female counterpart of Charley, as in 'That Julie at the bus stop'.",
       "relatedIds": [
-        "wrd-chale"
+        "wrd-chale",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -87,7 +93,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/julie/"
     },
     {
       "id": "wrd-charley-wote",
@@ -115,7 +122,10 @@
       ],
       "relatedIds": [
         "wrd-chale",
-        "fest-chale-wote"
+        "fest-chale-wote",
+        "lng-ghanaian-english",
+        "pln-jamestown",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -145,7 +155,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/charley-wote/"
     },
     {
       "id": "wrd-akwaaba",
@@ -171,7 +182,9 @@
       ],
       "relatedIds": [
         "wrd-you-are-welcome",
-        "wrd-medaase"
+        "wrd-medaase",
+        "sch-university-of-professional-studies",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -201,7 +214,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/akwaaba/"
     },
     {
       "id": "wrd-you-are-welcome",
@@ -216,7 +230,9 @@
         "Visitors from abroad often note the phrase because it sounds out of place to them. An American volunteer writing in 2017 described being greeted with it by everyone she met on arrival and learning that it is said to anyone returning from a journey."
       ],
       "relatedIds": [
-        "wrd-akwaaba"
+        "wrd-akwaaba",
+        "pln-kumasi",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -233,7 +249,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/you-are-welcome/"
     },
     {
       "id": "wrd-im-coming",
@@ -269,7 +286,11 @@
           "year": "2026"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english",
+        "pln-accra"
+      ],
+      "url": "https://ghanacommons.org/words/im-coming/"
     },
     {
       "id": "wrd-ei",
@@ -279,7 +300,9 @@
       "summary": "Ei! is the exclamation Ghanaians use for surprise, disbelief or alarm, often all at once, as in 'Ei! The price has gone up again?' All About Accra counts it among the words heard every day in Accra, and pairs it with chale in 'Ei, chale' for surprise or sympathy. The blog Indigenous Foreigner notes that a trader who says 'ei' while haggling is surprised at how low the offer is. Roger Blench's dictionary of Ghanaian English records the related yeiii! for surprise at discovering something, which he traces to Twi.",
       "relatedIds": [
         "wrd-chale",
-        "wrd-aba"
+        "wrd-aba",
+        "lng-ghanaian-english",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -309,7 +332,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/ei/"
     },
     {
       "id": "wrd-abi",
@@ -328,7 +352,9 @@
         }
       ],
       "relatedIds": [
-        "wrd-chale"
+        "wrd-chale",
+        "sch-university-of-mines-and-technology",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -351,7 +377,8 @@
           "url": "https://en.wikipedia.org/wiki/Ghanaian_Pidgin_English",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/abi/"
     },
     {
       "id": "wrd-abrokyire",
@@ -380,7 +407,9 @@
       "relatedIds": [
         "wrd-obroni",
         "wrd-burger",
-        "wrd-been-to"
+        "wrd-been-to",
+        "lng-ghanaian-english",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -403,7 +432,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/abrokyire/"
     },
     {
       "id": "wrd-obroni",
@@ -439,7 +469,9 @@
         "wrd-obibini",
         "wrd-broni-wawu",
         "wrd-abrokyire",
-        "wrd-kwasi-broni"
+        "wrd-kwasi-broni",
+        "lng-ghanaian-english",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -476,7 +508,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/obroni/"
     },
     {
       "id": "wrd-obibini",
@@ -499,7 +532,8 @@
         }
       ],
       "relatedIds": [
-        "wrd-obroni"
+        "wrd-obroni",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -516,7 +550,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/obibini/"
     },
     {
       "id": "wrd-broni-wawu",
@@ -546,7 +581,9 @@
       "relatedIds": [
         "wrd-obroni",
         "plc-kantamanto-market",
-        "fest-kantamanto"
+        "fest-kantamanto",
+        "pln-accra",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -569,7 +606,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/broni-wawu/"
     },
     {
       "id": "wrd-kwasi-broni",
@@ -597,7 +635,8 @@
       ],
       "relatedIds": [
         "wrd-obroni",
-        "wrd-day-name"
+        "wrd-day-name",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -607,7 +646,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/kwasi-broni/"
     },
     {
       "id": "wrd-dumsor",
@@ -642,7 +682,10 @@
       ],
       "relatedIds": [
         "wrd-light",
-        "plc-akosombo-dam"
+        "plc-akosombo-dam",
+        "prs-elizabeth-ohene",
+        "lif-john-mahama",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -671,7 +714,8 @@
           "license": "CC BY-NC-ND 4.0",
           "year": "2019"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/dumsor/"
     },
     {
       "id": "wrd-light",
@@ -685,7 +729,9 @@
       "summary": "In Ghana 'light' means mains electricity, not only lamplight, so people ask 'Is there light?' and say 'the light is off' or 'light off' when the power has gone. Roger Blench's dictionary of Ghanaian English records the sense and marks it as shared with Nigerian English. He also notes that Akosombo, the name of the hydroelectric dam, can stand for electric power itself.",
       "relatedIds": [
         "wrd-dumsor",
-        "plc-akosombo-dam"
+        "plc-akosombo-dam",
+        "lng-ghanaian-english",
+        "pln-akosombo"
       ],
       "sources": [
         {
@@ -695,7 +741,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/light/"
     },
     {
       "id": "wrd-trotro",
@@ -728,7 +775,9 @@
         "trn-mammy-wagon",
         "wrd-mate",
         "wrd-ewomu",
-        "trn-gprtu"
+        "trn-gprtu",
+        "prs-ghanaian-times",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -758,7 +807,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/trotro/"
     },
     {
       "id": "wrd-mate",
@@ -777,7 +827,8 @@
         "wrd-trotro",
         "trn-trotro",
         "wrd-bookman",
-        "wrd-ewomu"
+        "wrd-ewomu",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -794,7 +845,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/mate/"
     },
     {
       "id": "wrd-ewomu",
@@ -828,7 +880,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/ewomu/"
     },
     {
       "id": "wrd-chop",
@@ -845,7 +898,8 @@
         "wrd-chop-money",
         "wrd-chop-box",
         "wrd-small-chops",
-        "wrd-chop-chop"
+        "wrd-chop-chop",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -883,7 +937,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/chop/"
     },
     {
       "id": "wrd-chop-bar",
@@ -901,7 +956,10 @@
         "wrd-chop",
         "food-fufu",
         "food-banku",
-        "food-light-soup"
+        "food-light-soup",
+        "sch-university-of-education-winneba",
+        "lng-ghanaian-english",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -924,7 +982,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/chop-bar/"
     },
     {
       "id": "wrd-chop-money",
@@ -937,7 +996,10 @@
       ],
       "relatedIds": [
         "wrd-chop",
-        "wrd-chop-box"
+        "wrd-chop-box",
+        "sch-university-of-education-winneba",
+        "lng-ghanaian-english",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -954,7 +1016,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/chop-money/"
     },
     {
       "id": "wrd-chop-box",
@@ -968,7 +1031,8 @@
       "relatedIds": [
         "wrd-chop",
         "wrd-chop-money",
-        "cus-shs-homo-night"
+        "cus-shs-homo-night",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -978,7 +1042,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/chop-box/"
     },
     {
       "id": "wrd-small-chops",
@@ -991,7 +1056,8 @@
       "summary": "Small chops are snacks and finger food of the kind served at parties and functions. Roger Blench's dictionary of Ghanaian English defines small-chops as fast food or snacks.",
       "relatedIds": [
         "wrd-chop",
-        "wrd-function"
+        "wrd-function",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -1001,7 +1067,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/small-chops/"
     },
     {
       "id": "wrd-chop-chop",
@@ -1012,7 +1079,8 @@
       "summary": "Chop-chop is a word for bribery and the plundering of public funds, from chop in its sense of eating money. The Oxford English Dictionary, which marks it as Nigerian English, dates its earliest evidence to 1966, and Danica Salazar of the OED notes that the same likening of theft to eating appears in the phrase 'to eat money' from 1960. Ghanaian news media also used it, and a 2020 Ghanaweb report on the OED's additions described it as a term mostly used in the Ghanaian press for corruption and reckless spending.",
       "relatedIds": [
         "wrd-chop",
-        "wrd-kalabule"
+        "wrd-kalabule",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -1036,7 +1104,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2020"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/chop-chop/"
     },
     {
       "id": "wrd-wahala",
@@ -1059,7 +1128,10 @@
       ],
       "relatedIds": [
         "wrd-palaver",
-        "wrd-chale"
+        "wrd-chale",
+        "lng-ghanaian-english",
+        "lng-hausa",
+        "lng-arabic"
       ],
       "sources": [
         {
@@ -1089,7 +1161,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/wahala/"
     },
     {
       "id": "wrd-palaver",
@@ -1116,7 +1189,8 @@
         "wrd-sabi",
         "wrd-pikin",
         "wrd-dash",
-        "food-kontomire-stew"
+        "food-kontomire-stew",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -1139,7 +1213,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "1992"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/palaver/"
     },
     {
       "id": "wrd-dash",
@@ -1153,7 +1228,9 @@
       "relatedIds": [
         "wrd-palaver",
         "wrd-sabi",
-        "wrd-pikin"
+        "wrd-pikin",
+        "lng-ghanaian-english",
+        "lif-george-ayittey"
       ],
       "sources": [
         {
@@ -1176,7 +1253,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "1992"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/dash/"
     },
     {
       "id": "wrd-sabi",
@@ -1202,7 +1280,8 @@
         "wrd-pikin",
         "wrd-palaver",
         "wrd-dash",
-        "wrd-sef"
+        "wrd-sef",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -1239,7 +1318,8 @@
           "license": "CC BY 4.0",
           "year": "2013"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/sabi/"
     },
     {
       "id": "wrd-pikin",
@@ -1265,7 +1345,8 @@
       "relatedIds": [
         "wrd-sabi",
         "wrd-palaver",
-        "wrd-dash"
+        "wrd-dash",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -1295,7 +1376,8 @@
           "url": "https://en.wiktionary.org/wiki/pikin",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/pikin/"
     },
     {
       "id": "wrd-comot",
@@ -1313,7 +1395,9 @@
       ],
       "relatedIds": [
         "wrd-chale",
-        "wrd-abi"
+        "wrd-abi",
+        "sch-university-of-mines-and-technology",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -1349,7 +1433,8 @@
           "url": "https://en.wiktionary.org/wiki/comot",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/comot/"
     },
     {
       "id": "wrd-abeg",
@@ -1362,7 +1447,8 @@
       ],
       "relatedIds": [
         "wrd-chale",
-        "wrd-please"
+        "wrd-please",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -1385,7 +1471,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/abeg/"
     },
     {
       "id": "wrd-sef",
@@ -1413,7 +1500,8 @@
       ],
       "relatedIds": [
         "wrd-koraa",
-        "wrd-sabi"
+        "wrd-sabi",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -1437,7 +1525,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2020"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/sef/"
     },
     {
       "id": "wrd-plas",
@@ -1459,7 +1548,8 @@
         }
       ],
       "relatedIds": [
-        "wrd-sef"
+        "wrd-sef",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -1476,7 +1566,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2002"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/plas/"
     },
     {
       "id": "wrd-dey",
@@ -1492,7 +1583,8 @@
       ],
       "relatedIds": [
         "wrd-go-pidgin",
-        "wrd-fit"
+        "wrd-fit",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -1522,7 +1614,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "1992"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/dey/"
     },
     {
       "id": "wrd-go-pidgin",
@@ -1538,7 +1631,8 @@
       ],
       "relatedIds": [
         "wrd-dey",
-        "wrd-fit"
+        "wrd-fit",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -1561,7 +1655,8 @@
           "url": "https://en.wikipedia.org/wiki/Ghanaian_Pidgin_English",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/go-pidgin/"
     },
     {
       "id": "wrd-fit",
@@ -1574,7 +1669,8 @@
       ],
       "relatedIds": [
         "wrd-dey",
-        "wrd-go-pidgin"
+        "wrd-go-pidgin",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -1591,7 +1687,8 @@
           "license": "CC BY 4.0",
           "year": "2013"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/fit/"
     },
     {
       "id": "wrd-barb",
@@ -1606,7 +1703,8 @@
         "The blog Slangs By Ghanaians lists two further senses, to catch someone, as in 'dem barb am' (they caught him), and in 'my body barb me', to be under pressure or in trouble. None of these sources gives an origin for the word."
       ],
       "relatedIds": [
-        "wrd-chale"
+        "wrd-chale",
+        "sch-university-of-mines-and-technology"
       ],
       "sources": [
         {
@@ -1629,7 +1727,8 @@
           "url": "https://globalist.yale.edu/onlinecontent/blogs/ghanas-pidgin",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/barb/"
     },
     {
       "id": "wrd-gbeke",
@@ -1654,7 +1753,8 @@
       "relatedIds": [
         "wrd-gbele",
         "wrd-jie",
-        "wrd-cho"
+        "wrd-cho",
+        "sch-university-of-mines-and-technology"
       ],
       "sources": [
         {
@@ -1677,7 +1777,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2020"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/gbeke/"
     },
     {
       "id": "wrd-gbele",
@@ -1697,7 +1798,8 @@
       ],
       "relatedIds": [
         "wrd-gbeke",
-        "wrd-jie"
+        "wrd-jie",
+        "sch-university-of-mines-and-technology"
       ],
       "sources": [
         {
@@ -1707,7 +1809,8 @@
           "license": "CC BY 4.0",
           "year": "2018"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/gbele/"
     },
     {
       "id": "wrd-jie",
@@ -1730,7 +1833,8 @@
       ],
       "relatedIds": [
         "wrd-gbele",
-        "wrd-gbeke"
+        "wrd-gbeke",
+        "sch-university-of-mines-and-technology"
       ],
       "sources": [
         {
@@ -1747,7 +1851,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/jie/"
     },
     {
       "id": "wrd-cho",
@@ -1763,7 +1868,9 @@
       ],
       "relatedIds": [
         "wrd-chop",
-        "wrd-gbeke"
+        "wrd-gbeke",
+        "sch-university-of-mines-and-technology",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1786,7 +1893,8 @@
           "url": "http://www.timeout.com/accra/things-to-do/a-guide-to-ghanaian-slang-dialect",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/cho/"
     },
     {
       "id": "wrd-waa",
@@ -1796,7 +1904,8 @@
       "summary": "Waa is an intensifier meaning 'very much', placed after what it stresses, as in 'I dey trust you waa' (I trust you very much), the phrase a 2018 study at the University of Mines and Technology used as its title. The study describes waa as coming from Ghanaian languages, Twi or Ga, and meaning 'to a great extent'.",
       "relatedIds": [
         "wrd-paa",
-        "wrd-koraa"
+        "wrd-koraa",
+        "sch-university-of-mines-and-technology"
       ],
       "sources": [
         {
@@ -1806,7 +1915,8 @@
           "license": "CC BY 4.0",
           "year": "2018"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/waa/"
     },
     {
       "id": "wrd-paa",
@@ -1830,7 +1940,8 @@
       "relatedIds": [
         "wrd-waa",
         "wrd-koraa",
-        "wrd-medaase"
+        "wrd-medaase",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -1854,7 +1965,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2002"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/paa/"
     },
     {
       "id": "wrd-koraa",
@@ -1878,7 +1990,9 @@
       "relatedIds": [
         "wrd-sef",
         "wrd-paa",
-        "wrd-waa"
+        "wrd-waa",
+        "lng-ghanaian-english",
+        "lng-hausa"
       ],
       "sources": [
         {
@@ -1902,7 +2016,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2002"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/koraa/"
     },
     {
       "id": "wrd-medaase",
@@ -1929,7 +2044,8 @@
       "relatedIds": [
         "wrd-akwaaba",
         "wrd-paa",
-        "wrd-ete-sen"
+        "wrd-ete-sen",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1946,7 +2062,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/medaase/"
     },
     {
       "id": "wrd-aba",
@@ -1969,7 +2086,9 @@
         }
       ],
       "relatedIds": [
-        "wrd-ei"
+        "wrd-ei",
+        "lng-ghanaian-english",
+        "lng-hausa"
       ],
       "sources": [
         {
@@ -1979,7 +2098,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/aba/"
     },
     {
       "id": "wrd-kalabule",
@@ -1996,7 +2116,9 @@
         "wrd-galamsey",
         "plc-makola-market",
         "rec-1979-ap-food-queues-accra",
-        "rec-1972-ap-acheampong-victory-parade"
+        "rec-1972-ap-acheampong-victory-parade",
+        "prs-elizabeth-ohene",
+        "lng-hausa"
       ],
       "sources": [
         {
@@ -2025,7 +2147,8 @@
           "url": "https://en.wiktionary.org/wiki/kalabule",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/kalabule/"
     },
     {
       "id": "wrd-galamsey",
@@ -2055,7 +2178,9 @@
         "rec-2025-ap-galamsey-ankobra",
         "rec-2021-citi-pra-river-galamsey",
         "rec-2018-gbc-birim-river-after-galamsey-ban",
-        "rec-2022-gtv-house-of-chiefs-galamsey"
+        "rec-2022-gtv-house-of-chiefs-galamsey",
+        "prs-elizabeth-ohene",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -2091,7 +2216,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/galamsey/"
     },
     {
       "id": "wrd-galamseyer",
@@ -2105,7 +2231,10 @@
       ],
       "relatedIds": [
         "wrd-galamsey",
-        "rec-2025-ap-galamsey-ankobra"
+        "rec-2025-ap-galamsey-ankobra",
+        "prs-elizabeth-ohene",
+        "lng-ghanaian-english",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2122,7 +2251,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2017"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/galamseyer/"
     },
     {
       "id": "wrd-sakawa",
@@ -2160,7 +2290,10 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-hausa"
+      ],
+      "url": "https://ghanacommons.org/words/sakawa/"
     },
     {
       "id": "wrd-burger",
@@ -2180,7 +2313,9 @@
       "relatedIds": [
         "wrd-been-to",
         "wrd-abrokyire",
-        "mus-burger-highlife"
+        "mus-burger-highlife",
+        "lng-ghanaian-english",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2210,7 +2345,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/burger/"
     },
     {
       "id": "wrd-been-to",
@@ -2221,7 +2357,8 @@
       "summary": "A been-to is a person who has travelled abroad and come back. Roger Blench's dictionary of Ghanaian English defines it as a person who has been to Europe and marks it as shared with Nigerian English. The Oxford English Dictionary dates its earliest evidence to 1960, in the writing of M. Laurence.",
       "relatedIds": [
         "wrd-burger",
-        "wrd-abrokyire"
+        "wrd-abrokyire",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -2238,7 +2375,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/been-to/"
     },
     {
       "id": "wrd-chairman",
@@ -2270,7 +2408,8 @@
           "url": "https://www.indigenousforeigner.com/blog/ghanaian-slang-what-they-mean-and-what-theynbspactually-mean",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/chairman/"
     },
     {
       "id": "wrd-boss",
@@ -2287,7 +2426,8 @@
       "relatedIds": [
         "wrd-chairman",
         "wrd-big-man",
-        "wrd-master"
+        "wrd-master",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -2310,7 +2450,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/boss/"
     },
     {
       "id": "wrd-aunty",
@@ -2324,7 +2465,9 @@
       "relatedIds": [
         "wrd-uncle",
         "wrd-maame",
-        "wrd-brother"
+        "wrd-brother",
+        "lng-ghanaian-english",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2341,7 +2484,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/aunty/"
     },
     {
       "id": "wrd-uncle",
@@ -2364,7 +2508,8 @@
       ],
       "relatedIds": [
         "wrd-aunty",
-        "wrd-old-lady"
+        "wrd-old-lady",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -2374,7 +2519,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/uncle/"
     },
     {
       "id": "wrd-maame",
@@ -2397,7 +2543,8 @@
       ],
       "relatedIds": [
         "wrd-aunty",
-        "wrd-old-lady"
+        "wrd-old-lady",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -2407,7 +2554,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/maame/"
     },
     {
       "id": "wrd-old-lady",
@@ -2420,7 +2568,8 @@
       "summary": "In Ghanaian English 'my old lady' means my mother, never my wife, and 'my old man' means my father. Roger Blench's dictionary of Ghanaian English points out the difference from British usage for old lady, and glosses old man as an honourable title for the elder of a house.",
       "relatedIds": [
         "wrd-maame",
-        "wrd-uncle"
+        "wrd-uncle",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -2430,7 +2579,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/old-lady/"
     },
     {
       "id": "wrd-master",
@@ -2440,7 +2590,8 @@
       "summary": "Master is a term of respect used by a junior speaking to a senior, for instance an apprentice to the craftsman who trains him or a worker to an employer. Roger Blench's dictionary of Ghanaian English records the sense.",
       "relatedIds": [
         "wrd-boss",
-        "wrd-senior"
+        "wrd-senior",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -2450,7 +2601,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/master/"
     },
     {
       "id": "wrd-senior",
@@ -2461,7 +2613,8 @@
       "relatedIds": [
         "wrd-master",
         "wrd-brother",
-        "cus-shs-homo-night"
+        "cus-shs-homo-night",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -2471,7 +2624,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/senior/"
     },
     {
       "id": "wrd-brother",
@@ -2485,7 +2639,8 @@
       "summary": "Brother and sister in Ghanaian English cover far more than siblings. Roger Blench's dictionary of Ghanaian English gives brother as a real brother or any male of the same generation in an extended family, extended to people of comparable standing in an ethnic group, a church or a party, and sister as a sibling, cousin, girlfriend, friend or fellow woman of the church. To make clear that someone is a full sibling, Ghanaians say 'same mother, same father'.",
       "relatedIds": [
         "wrd-senior",
-        "wrd-aunty"
+        "wrd-aunty",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -2495,7 +2650,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/brother/"
     },
     {
       "id": "wrd-big-man",
@@ -2508,7 +2664,8 @@
       "summary": "A big man is a person of power or wealth: a boss, a chief, a manager or a politician, as in 'He is a big man in the ministry now.' Roger Blench's dictionary of Ghanaian English gives this sense and also records its opposite, small boy, an unimportant person of no account.",
       "relatedIds": [
         "wrd-boss",
-        "wrd-chairman"
+        "wrd-chairman",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -2518,7 +2675,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/big-man/"
     },
     {
       "id": "wrd-osofo",
@@ -2548,7 +2706,10 @@
           "year": "2006"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/osofo/"
     },
     {
       "id": "wrd-please",
@@ -2557,7 +2718,10 @@
       "kind": "Word",
       "summary": "In Ghana 'please' is used to get attention and to interrupt politely, much like 'excuse me', and pupils use it to address a teacher. Roger Blench's dictionary of Ghanaian English glosses please as an exclamation meaning excuse me. The journalist Cameron Duodu, recalling his school in Kyebi in the 1940s, quoted a pupil defending himself to a teacher with 'Please sir, it is only a recitation!'",
       "relatedIds": [
-        "wrd-abeg"
+        "wrd-abeg",
+        "lng-ghanaian-english",
+        "prs-cameron-duodu",
+        "pln-kibi"
       ],
       "sources": [
         {
@@ -2574,7 +2738,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2012"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/please/"
     },
     {
       "id": "wrd-greet",
@@ -2589,7 +2754,9 @@
       "relatedIds": [
         "wrd-ete-sen",
         "wrd-akwaaba",
-        "cus-akan-ayie"
+        "cus-akan-ayie",
+        "lng-ghanaian-english",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2606,7 +2773,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/greet/"
     },
     {
       "id": "wrd-ete-sen",
@@ -2648,7 +2816,9 @@
       "relatedIds": [
         "wrd-greet",
         "wrd-akwaaba",
-        "wrd-medaase"
+        "wrd-medaase",
+        "lng-ghanaian-english",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2665,7 +2835,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/ete-sen/"
     },
     {
       "id": "wrd-beg-for-the-road",
@@ -2678,7 +2849,8 @@
       "summary": "To beg for the road is to ask a host's permission to leave, and the host answers 'The road is there' or simply grants it. Roger Blench's dictionary of Ghanaian English records the phrase and its reply. It is the English form of a leave-taking found in Ghanaian languages, in which a visitor does not simply get up and go.",
       "relatedIds": [
         "wrd-im-coming",
-        "wrd-greet"
+        "wrd-greet",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -2688,7 +2860,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/beg-for-the-road/"
     },
     {
       "id": "wrd-see-ourselves",
@@ -2701,7 +2874,8 @@
       "summary": "'We will see ourselves' means 'we will see each other again' or 'see you later'. Roger Blench's dictionary of Ghanaian English glosses 'see ourselves' as to meet again. The same dictionary gives 'three days!' for 'it has been a long time since we saw each other'.",
       "relatedIds": [
         "wrd-greet",
-        "wrd-beg-for-the-road"
+        "wrd-beg-for-the-road",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -2711,7 +2885,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/see-ourselves/"
     },
     {
       "id": "wrd-take-time",
@@ -2720,7 +2895,8 @@
       "kind": "Phrase",
       "summary": "'Take time!' is a warning to be careful, slow down or calm down, as a passenger might say to a fast driver. Roger Blench's dictionary of Ghanaian English glosses it as take your time, be careful, take it easy or cool off.",
       "relatedIds": [
-        "wrd-small-small"
+        "wrd-small-small",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -2730,7 +2906,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/take-time/"
     },
     {
       "id": "wrd-you-are-invited",
@@ -2755,7 +2932,8 @@
           "url": "https://ieo.ucla.edu/ghana-ghanaian-culture-a-collection-of-useful-pointers",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/you-are-invited/"
     },
     {
       "id": "wrd-knocking",
@@ -2779,7 +2957,9 @@
       ],
       "relatedIds": [
         "cus-ghana-knocking-today",
-        "cus-fante-tsir-nsa"
+        "cus-fante-tsir-nsa",
+        "lng-ghanaian-english",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2796,7 +2976,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/knocking/"
     },
     {
       "id": "wrd-outdooring",
@@ -2815,7 +2996,8 @@
         "cus-akan-abadinto",
         "cus-ga-kpodziemo",
         "cus-efutu-eighth-day-naming",
-        "cus-ewe-birth-naming"
+        "cus-ewe-birth-naming",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -2844,7 +3026,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/outdooring/"
     },
     {
       "id": "wrd-day-name",
@@ -2858,7 +3041,8 @@
       "relatedIds": [
         "wrd-kwasi-broni",
         "nam-akan-god-day-names",
-        "cus-akan-abadinto"
+        "cus-akan-abadinto",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -2868,7 +3052,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/day-name/"
     },
     {
       "id": "wrd-function",
@@ -2879,7 +3064,8 @@
       "relatedIds": [
         "wrd-small-chops",
         "wrd-outdooring",
-        "wrd-funeral"
+        "wrd-funeral",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -2889,7 +3075,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/function/"
     },
     {
       "id": "wrd-funeral",
@@ -2909,7 +3096,8 @@
         "cus-akan-ayie",
         "cus-kwahu-funeral",
         "cus-anlo-funeral",
-        "cus-dagomba-funeral"
+        "cus-dagomba-funeral",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -2919,7 +3107,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/funeral/"
     },
     {
       "id": "wrd-stranger",
@@ -2932,7 +3121,8 @@
       "summary": "In Ghanaian English a stranger is a guest or visitor, as in 'I have strangers in the house', not simply an unknown person. Roger Blench's dictionary of Ghanaian English notes that many African languages use one word for both ideas. The same dictionary records country, meaning a fellow countryman or member of one's own ethnic group.",
       "relatedIds": [
         "wrd-akwaaba",
-        "wrd-you-are-welcome"
+        "wrd-you-are-welcome",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -2942,7 +3132,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/stranger/"
     },
     {
       "id": "wrd-joking-relations",
@@ -2952,7 +3143,8 @@
       "summary": "Joking relations are the relationships, between certain kin or between whole peoples, in which teasing, mock insult and rough humour are expected rather than resented. Roger Blench's dictionary of Ghanaian English enters the phrase as rough humour and mock quarrelling, and notes that boss is used of a superior only where such a relationship exists.",
       "relatedIds": [
         "cus-dagaaba-frafra-joking",
-        "wrd-boss"
+        "wrd-boss",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -2962,7 +3154,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/joking-relations/"
     },
     {
       "id": "wrd-borrow",
@@ -2979,7 +3172,10 @@
           "year": "2006"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/borrow/"
     },
     {
       "id": "wrd-branch",
@@ -2988,7 +3184,8 @@
       "kind": "Word",
       "summary": "To branch is to turn aside and call somewhere on the way to another place, as in 'I am going to branch at his house.' Roger Blench's dictionary of Ghanaian English gives the sense and marks it as shared with Nigerian English.",
       "relatedIds": [
-        "wrd-curve"
+        "wrd-curve",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -2998,7 +3195,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/branch/"
     },
     {
       "id": "wrd-curve",
@@ -3010,7 +3208,8 @@
       "kind": "Word",
       "summary": "Curve is used as a verb for turning, as in 'Curve left at the junction', and curve curve describes a winding road. Roger Blench's dictionary of Ghanaian English records both, with branch and bend as related words.",
       "relatedIds": [
-        "wrd-branch"
+        "wrd-branch",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -3020,7 +3219,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/curve/"
     },
     {
       "id": "wrd-climb",
@@ -3034,7 +3234,8 @@
       "summary": "To climb a vehicle is to get into it, as in 'I will climb this car', and to drop is to get out. Roger Blench's dictionary of Ghanaian English records climb as to enter a vehicle and drop as to get out of one, and gives follow for riding in a vehicle, as in 'They will follow the bus to Wa.'",
       "relatedIds": [
         "wrd-trotro",
-        "wrd-dropping"
+        "wrd-dropping",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -3044,7 +3245,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/climb/"
     },
     {
       "id": "wrd-dropping",
@@ -3058,7 +3260,9 @@
       "summary": "Dropping is hiring a taxi to go straight to a destination off its usual route, instead of sharing it. 'Dropping?' is the question a driver asks, and All About Accra advises agreeing the fare first, since Ghanaian taxis have no meters; the alternative is a shared taxi on a fixed route. Roger Blench's dictionary of Ghanaian English notes that the word originally meant following the fixed route and dropping passengers along the way, and has come to mean the opposite.",
       "relatedIds": [
         "wrd-climb",
-        "wrd-trotro"
+        "wrd-trotro",
+        "lng-ghanaian-english",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -3075,7 +3279,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/dropping/"
     },
     {
       "id": "wrd-pick",
@@ -3084,7 +3289,8 @@
       "kind": "Word",
       "summary": "To pick someone is to give them a ride or collect them, as in 'I will pick you at six.' Roger Blench's dictionary of Ghanaian English records this sense, and a second one meaning to take something out or away.",
       "relatedIds": [
-        "wrd-climb"
+        "wrd-climb",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -3094,7 +3300,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/pick/"
     },
     {
       "id": "wrd-perch",
@@ -3111,7 +3318,10 @@
           "year": "2006"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/perch/"
     },
     {
       "id": "wrd-stay",
@@ -3128,7 +3338,10 @@
           "year": "2006"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/stay/"
     },
     {
       "id": "wrd-reach",
@@ -3149,7 +3362,10 @@
           "year": "2006"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/reach/"
     },
     {
       "id": "wrd-off",
@@ -3162,7 +3378,8 @@
       "summary": "Off and on are used as verbs, so people ask someone to 'off the light' or 'on the fan'. Roger Blench's dictionary of Ghanaian English enters off as a verb meaning to switch off.",
       "relatedIds": [
         "wrd-light",
-        "wrd-dumsor"
+        "wrd-dumsor",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -3172,7 +3389,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/off/"
     },
     {
       "id": "wrd-small-small",
@@ -3189,7 +3407,9 @@
       "relatedIds": [
         "wrd-sharp-sharp",
         "wrd-big-big",
-        "wrd-take-time"
+        "wrd-take-time",
+        "sch-valley-view-university",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -3219,7 +3439,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/small-small/"
     },
     {
       "id": "wrd-sharp-sharp",
@@ -3234,7 +3455,8 @@
       "relatedIds": [
         "wrd-small-small",
         "wrd-one-time",
-        "wrd-im-coming"
+        "wrd-im-coming",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -3244,7 +3466,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/sharp-sharp/"
     },
     {
       "id": "wrd-one-time",
@@ -3253,7 +3476,8 @@
       "kind": "Phrase",
       "summary": "One time means all at once and very quickly, as in 'He paid one time.' Roger Blench's dictionary of Ghanaian English records the sense.",
       "relatedIds": [
-        "wrd-sharp-sharp"
+        "wrd-sharp-sharp",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -3263,7 +3487,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/one-time/"
     },
     {
       "id": "wrd-big-big",
@@ -3281,7 +3506,8 @@
       ],
       "relatedIds": [
         "wrd-small-small",
-        "wrd-waa"
+        "wrd-waa",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -3298,7 +3524,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2015"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/big-big/"
     },
     {
       "id": "wrd-as-for",
@@ -3322,7 +3549,10 @@
           "year": "1992"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/as-for/"
     },
     {
       "id": "wrd-vex",
@@ -3335,7 +3565,8 @@
       "kind": "Word",
       "summary": "To vex is to be annoyed, or to annoy someone, as in 'Don't vex me' or 'I am vexed.' Roger Blench's dictionary of Ghanaian English records both uses. The same dictionary gives disturb for begging or troubling someone persistently, and worry for bothering or harassing.",
       "relatedIds": [
-        "wrd-humbug"
+        "wrd-humbug",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -3345,7 +3576,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/vex/"
     },
     {
       "id": "wrd-humbug",
@@ -3354,7 +3586,8 @@
       "kind": "Word",
       "summary": "To humbug someone is to harass, disturb or annoy them, as in 'Stop humbugging me.' Roger Blench's dictionary of Ghanaian English glosses it as to harass, disturb or annoy, and notes it is also used of sexual harassment.",
       "relatedIds": [
-        "wrd-vex"
+        "wrd-vex",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -3364,7 +3597,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/humbug/"
     },
     {
       "id": "wrd-bluff",
@@ -3373,7 +3607,8 @@
       "kind": "Word",
       "summary": "To bluff in Ghana is to show off, to pose or to brag, not to deceive, so a well-dressed person may be told 'You are bluffing today.' Roger Blench's dictionary of Ghanaian English glosses it as to posture, show off, try to impress or boast.",
       "relatedIds": [
-        "wrd-burger"
+        "wrd-burger",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -3383,7 +3618,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/bluff/"
     },
     {
       "id": "wrd-chew",
@@ -3395,7 +3631,9 @@
       "kind": "Word",
       "summary": "To chew is to cram for an examination, and chew and pour is the students' name for last-minute memorising that is poured out in the exam the next day. Roger Blench's dictionary of Ghanaian English records both. All About Accra describes past questions, old exam papers, as the centre of exam preparation in Ghana.",
       "relatedIds": [
-        "wrd-booklong"
+        "wrd-booklong",
+        "lng-ghanaian-english",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -3412,7 +3650,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/chew/"
     },
     {
       "id": "wrd-booklong",
@@ -3425,7 +3664,8 @@
       "kind": "Word",
       "summary": "Booklong describes someone learned, with knowledge from school and books, as in 'He is booklong.' Roger Blench's dictionary of Ghanaian English records it, and book doctor for a holder of a PhD as against a medical doctor. In Student Pidgin, Charles Oppong recorded 'He tear book' for someone who is clever.",
       "relatedIds": [
-        "wrd-chew"
+        "wrd-chew",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -3442,7 +3682,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2015"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/booklong/"
     },
     {
       "id": "wrd-condemn",
@@ -3462,7 +3703,10 @@
           "year": "2006"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/condemn/"
     },
     {
       "id": "wrd-vulcaniser",
@@ -3483,7 +3727,10 @@
           "year": "2006"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/vulcaniser/"
     },
     {
       "id": "wrd-chemical-seller",
@@ -3509,7 +3756,10 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/chemical-seller/"
     },
     {
       "id": "wrd-comm-centre",
@@ -3526,7 +3776,10 @@
           "year": "2006"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/comm-centre/"
     },
     {
       "id": "wrd-pass-out",
@@ -3543,7 +3796,10 @@
           "year": "2006"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/pass-out/"
     },
     {
       "id": "wrd-sand-winning",
@@ -3552,7 +3808,8 @@
       "kind": "Phrase",
       "summary": "Sand winning is digging sand for sale, for building, often from beaches and riverbeds. Roger Blench's dictionary of Ghanaian English glosses sand-winning as digging sand for sale.",
       "relatedIds": [
-        "wrd-galamsey"
+        "wrd-galamsey",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -3562,7 +3819,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/sand-winning/"
     },
     {
       "id": "wrd-lorry",
@@ -3580,7 +3838,8 @@
         "wrd-trotro",
         "trn-mammy-wagon",
         "trn-1929-first-lorry-parks",
-        "trn-kejetia-station"
+        "trn-kejetia-station",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -3597,7 +3856,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/lorry/"
     },
     {
       "id": "wrd-bookman",
@@ -3611,7 +3871,8 @@
       "relatedIds": [
         "wrd-lorry",
         "wrd-mate",
-        "trn-1958-bookmen-banned"
+        "trn-1958-bookmen-banned",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -3621,7 +3882,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/bookman/"
     },
     {
       "id": "wrd-mammy-wagon",
@@ -3644,7 +3906,8 @@
         "trn-mammy-wagon",
         "wri-lewis-mammy-wagon-mottos",
         "wrd-trotro",
-        "wrd-lorry"
+        "wrd-lorry",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -3660,7 +3923,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/mammy-wagon/"
     },
     {
       "id": "wrd-one-man-one-seat",
@@ -3673,7 +3937,10 @@
       "summary": "A one man one seat bus sells a ticket for every seat, so no one stands or squeezes in. Roger Blench's dictionary of Ghanaian English records the phrase, and also one pound one pound, the fast Peugeot taxis that once ran between Accra and Kumasi.",
       "relatedIds": [
         "wrd-lorry",
-        "wrd-trotro"
+        "wrd-trotro",
+        "lng-ghanaian-english",
+        "pln-accra",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -3683,7 +3950,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/one-man-one-seat/"
     },
     {
       "id": "wrd-articulator",
@@ -3692,7 +3960,8 @@
       "kind": "Word",
       "summary": "An articulator is an articulated lorry, a tractor unit pulling a trailer. Roger Blench's dictionary of Ghanaian English derives the name from articulated lorry.",
       "relatedIds": [
-        "wrd-lorry"
+        "wrd-lorry",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -3702,7 +3971,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/articulator/"
     },
     {
       "id": "wrd-means",
@@ -3719,7 +3989,10 @@
           "year": "2006"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/means/"
     },
     {
       "id": "wrd-balance",
@@ -3729,7 +4002,8 @@
       "summary": "The balance is the change due after paying, so a passenger tells the mate 'Give me my balance.' Roger Blench's dictionary of Ghanaian English records balance as change from a sum paid, and as a verb meaning to give change or make up a sum.",
       "relatedIds": [
         "wrd-mate",
-        "wrd-reduce"
+        "wrd-reduce",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -3739,7 +4013,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/balance/"
     },
     {
       "id": "wrd-reduce",
@@ -3753,7 +4028,8 @@
       "relatedIds": [
         "wrd-balance",
         "wrd-husband",
-        "wrd-aunty"
+        "wrd-aunty",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -3763,7 +4039,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/reduce/"
     },
     {
       "id": "wrd-husband",
@@ -3773,7 +4050,8 @@
       "summary": "In the market a trader's husband or customer is a regular buyer with whom she has a standing relationship, often rewarded with a better price or a little extra. Roger Blench's dictionary of Ghanaian English glosses husband as a customer, a relationship in the market.",
       "relatedIds": [
         "wrd-reduce",
-        "plc-makola-market"
+        "plc-makola-market",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -3783,7 +4061,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/husband/"
     },
     {
       "id": "wrd-cedi",
@@ -3802,7 +4081,10 @@
         "Blench also recorded sack, older slang for 200 cedis, and kudi, a word for money from Hausa."
       ],
       "relatedIds": [
-        "crf-cedi-beads"
+        "crf-cedi-beads",
+        "lng-ghanaian-english",
+        "pln-accra",
+        "lng-hausa"
       ],
       "sources": [
         {
@@ -3819,7 +4101,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/cedi/"
     },
     {
       "id": "wrd-lampo",
@@ -3843,7 +4126,11 @@
           "year": "2006"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english",
+        "lng-french"
+      ],
+      "url": "https://ghanacommons.org/words/lampo/"
     },
     {
       "id": "wrd-control-price",
@@ -3855,7 +4142,8 @@
       "kind": "Phrase",
       "summary": "A control price, or simply control, was the price fixed or subsidised by government, as against the market price. Roger Blench's dictionary of Ghanaian English records control in this sense, shortened from controlled price. The term belongs to the years of price controls, when goods sold above the control price were part of kalabule.",
       "relatedIds": [
-        "wrd-kalabule"
+        "wrd-kalabule",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -3865,7 +4153,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/control-price/"
     },
     {
       "id": "wrd-moon-die",
@@ -3874,7 +4163,8 @@
       "kind": "Phrase",
       "summary": "Moon die is the end of the month, pay day, when salaries come in. Roger Blench's dictionary of Ghanaian English records the phrase.",
       "relatedIds": [
-        "wrd-chop-money"
+        "wrd-chop-money",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -3884,7 +4174,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/moon-die/"
     },
     {
       "id": "wrd-susu",
@@ -3917,7 +4208,11 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english",
+        "pln-accra"
+      ],
+      "url": "https://ghanacommons.org/words/susu/"
     },
     {
       "id": "wrd-chamber-and-hall",
@@ -3933,7 +4228,9 @@
       ],
       "relatedIds": [
         "wrd-compound-house",
-        "wrd-boys-quarters"
+        "wrd-boys-quarters",
+        "lng-ghanaian-english",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -3950,7 +4247,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/chamber-and-hall/"
     },
     {
       "id": "wrd-compound-house",
@@ -3960,7 +4258,9 @@
       "summary": "A compound house is a house in which several households live in separate rooms arranged around a shared central yard, sharing a bathroom, kitchen and washing space. All About Accra describes it in these terms, and Roger Blench's dictionary of Ghanaian English as rented rooms in a house of square plan.",
       "relatedIds": [
         "wrd-chamber-and-hall",
-        "wrd-boys-quarters"
+        "wrd-boys-quarters",
+        "lng-ghanaian-english",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -3977,7 +4277,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/compound-house/"
     },
     {
       "id": "wrd-boys-quarters",
@@ -3991,7 +4292,9 @@
       "summary": "Boys' quarters, often shortened to BQ, is a small separate unit in the compound of a larger house, built originally for domestic staff. All About Accra notes that the name is colonial and has stuck, and that BQs are now ordinary rentals, often self-contained and good value, sharing a gate and compound with the main house. Roger Blench's dictionary of Ghanaian English described it in 2006 as usually a row of small rooms behind a large house where servants or younger relatives live.",
       "relatedIds": [
         "wrd-chamber-and-hall",
-        "wrd-compound-house"
+        "wrd-compound-house",
+        "lng-ghanaian-english",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -4008,7 +4311,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/boys-quarters/"
     },
     {
       "id": "wrd-coalpot",
@@ -4025,7 +4329,10 @@
           "year": "2006"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/coalpot/"
     },
     {
       "id": "wrd-kvip",
@@ -4042,7 +4349,10 @@
           "year": "2006"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/kvip/"
     },
     {
       "id": "wrd-louvre-blades",
@@ -4063,7 +4373,10 @@
           "year": "2006"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/louvre-blades/"
     },
     {
       "id": "wrd-pomade",
@@ -4072,7 +4385,8 @@
       "kind": "Word",
       "summary": "Pomade in Ghana means petroleum jelly, rubbed on skin and hair. Roger Blench's dictionary of Ghanaian English glosses it as petroleum jelly or Vaseline, one of several brand or trade names used for a whole class of goods.",
       "relatedIds": [
-        "wrd-maggi"
+        "wrd-maggi",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -4082,7 +4396,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/pomade/"
     },
     {
       "id": "wrd-maggi",
@@ -4094,7 +4409,8 @@
       "kind": "Word",
       "summary": "Maggi is used for any stock cube, whatever the brand, as in 'Put two Maggi in the stew.' Roger Blench's dictionary of Ghanaian English records it as a brand name used generically, like Omo for any washing powder.",
       "relatedIds": [
-        "wrd-pomade"
+        "wrd-pomade",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -4104,7 +4420,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/maggi/"
     },
     {
       "id": "wrd-head-pad",
@@ -4117,7 +4434,8 @@
       "kind": "Phrase",
       "summary": "A head pad is the ring of cloth or fibre placed on the head to cushion a load such as a basin or pan. Roger Blench's dictionary of Ghanaian English records head-pad, and head-pan for the metal pans carried on the head on building sites.",
       "relatedIds": [
-        "wrd-kayayei"
+        "wrd-kayayei",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -4127,7 +4445,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/head-pad/"
     },
     {
       "id": "wrd-cutlass",
@@ -4144,7 +4463,10 @@
           "year": "2006"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/cutlass/"
     },
     {
       "id": "wrd-star-screwdriver",
@@ -4164,7 +4486,10 @@
           "year": "2006"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/star-screwdriver/"
     },
     {
       "id": "wrd-mineral",
@@ -4173,7 +4498,8 @@
       "kind": "Word",
       "summary": "A mineral is any bottled soft drink, as in 'Bring two minerals.' Roger Blench's dictionary of Ghanaian English glosses it as soft drink or soda.",
       "relatedIds": [
-        "food-sobolo"
+        "food-sobolo",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -4183,7 +4509,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/mineral/"
     },
     {
       "id": "wrd-swallow",
@@ -4195,7 +4522,9 @@
         "food-fufu",
         "food-banku",
         "food-tuo-zaafi",
-        "wrd-soup"
+        "wrd-soup",
+        "lng-ghanaian-english",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -4212,7 +4541,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/swallow/"
     },
     {
       "id": "wrd-soup",
@@ -4224,7 +4554,8 @@
         "wrd-swallow",
         "food-light-soup",
         "food-groundnut-soup",
-        "food-abenkwan"
+        "food-abenkwan",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -4234,7 +4565,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/soup/"
     },
     {
       "id": "wrd-face-the-wall",
@@ -4247,7 +4579,8 @@
       "summary": "Face the wall is a joking name for konkonte, the dough made from dried cassava flour. Roger Blench's dictionary of Ghanaian English records face the wall as a popular name for konkonte, and concrete as a nickname for a mix of gari, rice, beans and oil. Blench does not explain how either nickname arose.",
       "relatedIds": [
         "food-kokonte",
-        "food-gari"
+        "food-gari",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -4257,7 +4590,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/face-the-wall/"
     },
     {
       "id": "wrd-chop-time",
@@ -4269,7 +4603,8 @@
       "kind": "Phrase",
       "summary": "Chop time is mealtime, and the chop master is the person who buys the food and decides the menu. Roger Blench's dictionary of Ghanaian English records both.",
       "relatedIds": [
-        "wrd-chop"
+        "wrd-chop",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -4279,7 +4614,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/chop-time/"
     },
     {
       "id": "wrd-akpeteshie",
@@ -4307,7 +4643,9 @@
       "relatedIds": [
         "food-akpeteshie",
         "food-palm-wine",
-        "wri-akyeampong-drink-power"
+        "wri-akyeampong-drink-power",
+        "lng-ghanaian-english",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -4336,7 +4674,8 @@
           "url": "https://en.wiktionary.org/wiki/kill-me-quick",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/akpeteshie/"
     },
     {
       "id": "wrd-pure-water",
@@ -4348,7 +4687,8 @@
       "kind": "Phrase",
       "summary": "Pure water is drinking water sold in 500 ml plastic sachets, bitten open at the corner. All About Accra describes it as cheap and safe but an environmental problem, since the empty sachets litter streets and drains.",
       "relatedIds": [
-        "food-sachet-water"
+        "food-sachet-water",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -4358,7 +4698,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/pure-water/"
     },
     {
       "id": "wrd-polytank",
@@ -4378,7 +4719,10 @@
           "year": "2026"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "pln-accra"
+      ],
+      "url": "https://ghanacommons.org/words/polytank/"
     },
     {
       "id": "wrd-olonka",
@@ -4395,7 +4739,9 @@
       ],
       "relatedIds": [
         "wrd-reduce",
-        "food-gari"
+        "food-gari",
+        "lng-ghanaian-english",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -4418,7 +4764,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/olonka/"
     },
     {
       "id": "wrd-land-guard",
@@ -4445,7 +4792,10 @@
           "year": "2026"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "pln-accra"
+      ],
+      "url": "https://ghanacommons.org/words/land-guard/"
     },
     {
       "id": "wrd-goro-boys",
@@ -4454,7 +4804,8 @@
       "kind": "Phrase",
       "summary": "Goro boys are unofficial fixers who hang around government offices, offering to hurry along a passport, licence or other paperwork for a fee. All About Accra describes them and advises against using them.",
       "relatedIds": [
-        "wrd-protocol"
+        "wrd-protocol",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -4464,7 +4815,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/goro-boys/"
     },
     {
       "id": "wrd-protocol",
@@ -4473,7 +4825,8 @@
       "kind": "Word",
       "summary": "Protocol is the use of a personal connection to get a school place, a job, a posting or a file moved ahead of others, as in 'He got in through protocol.' All About Accra notes that everyone deplores it and many people use it.",
       "relatedIds": [
-        "wrd-goro-boys"
+        "wrd-goro-boys",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -4483,7 +4836,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/protocol/"
     },
     {
       "id": "wrd-momo",
@@ -4510,7 +4864,10 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "pln-accra"
+      ],
+      "url": "https://ghanacommons.org/words/momo/"
     },
     {
       "id": "wrd-detty-december",
@@ -4521,7 +4878,8 @@
       "relatedIds": [
         "fest-december-in-gh",
         "fest-detty-rave",
-        "wrd-burger"
+        "wrd-burger",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -4531,7 +4889,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/detty-december/"
     },
     {
       "id": "wrd-aban",
@@ -4550,7 +4909,8 @@
         }
       ],
       "relatedIds": [
-        "wrd-protocol"
+        "wrd-protocol",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -4560,7 +4920,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/aban/"
     },
     {
       "id": "wrd-absorption",
@@ -4577,7 +4938,10 @@
           "year": "2026"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "pln-accra"
+      ],
+      "url": "https://ghanacommons.org/words/absorption/"
     },
     {
       "id": "wrd-past-questions",
@@ -4590,7 +4954,8 @@
       "kind": "Phrase",
       "summary": "Past questions are old examination papers, revised from closely before exams. All About Accra calls them the central method of exam preparation in Ghana, and notes that the Aki-Ola series is so common that its name stands for the whole genre. At university, a pamphlet is the bound handout a lecturer sells for their own course.",
       "relatedIds": [
-        "wrd-chew"
+        "wrd-chew",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -4600,7 +4965,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/past-questions/"
     },
     {
       "id": "wrd-magazine",
@@ -4621,7 +4987,8 @@
           "url": "https://en.wiktionary.org/wiki/magazine",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/magazine/"
     },
     {
       "id": "wrd-mobisquad",
@@ -4640,7 +5007,10 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/mobisquad/"
     },
     {
       "id": "wrd-slay-queen",
@@ -4656,7 +5026,8 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [],
+      "url": "https://ghanacommons.org/words/slay-queen/"
     },
     {
       "id": "wrd-churile",
@@ -4672,7 +5043,10 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/churile/"
     },
     {
       "id": "wrd-kayayei",
@@ -4710,7 +5084,11 @@
       ],
       "relatedIds": [
         "wrd-head-pad",
-        "plc-makola-market"
+        "plc-makola-market",
+        "lng-ghanaian-english",
+        "pln-accra",
+        "lng-hausa",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -4739,7 +5117,8 @@
           "url": "https://en.wiktionary.org/wiki/kayayei",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/kayayei/"
     },
     {
       "id": "wrd-zongo",
@@ -4766,7 +5145,10 @@
       "relatedIds": [
         "cus-hausa-zongo-sallah",
         "cus-zongo-muslim-naming",
-        "cus-hausa-zongo-madandala"
+        "cus-hausa-zongo-madandala",
+        "lng-ghanaian-english",
+        "pln-accra",
+        "lng-hausa"
       ],
       "sources": [
         {
@@ -4783,7 +5165,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/zongo/"
     },
     {
       "id": "wrd-ayekoo",
@@ -4806,7 +5189,8 @@
         }
       ],
       "relatedIds": [
-        "wrd-medaase"
+        "wrd-medaase",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -4822,7 +5206,8 @@
           "url": "https://en.wiktionary.org/wiki/ayeeko",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/ayekoo/"
     },
     {
       "id": "wrd-kakra",
@@ -4841,7 +5226,8 @@
         }
       ],
       "relatedIds": [
-        "wrd-small-small"
+        "wrd-small-small",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -4851,7 +5237,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/kakra/"
     },
     {
       "id": "wrd-konkonsa",
@@ -4870,7 +5257,8 @@
         }
       ],
       "relatedIds": [
-        "wrd-dzi-wo-fie-asem"
+        "wrd-dzi-wo-fie-asem",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -4880,7 +5268,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/konkonsa/"
     },
     {
       "id": "wrd-basabasa",
@@ -4903,7 +5292,10 @@
           "year": "2006"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/basabasa/"
     },
     {
       "id": "wrd-nkyenkyema",
@@ -4919,7 +5311,8 @@
       "summary": "An nkyenkyema is a rickety old car, an old banger, and konkrompe is the place where old car parts are sold. Roger Blench's dictionary of Ghanaian English records both as Twi words.",
       "relatedIds": [
         "wrd-magazine",
-        "wrd-condemn"
+        "wrd-condemn",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -4929,7 +5322,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/nkyenkyema/"
     },
     {
       "id": "wrd-koliko",
@@ -4941,7 +5335,8 @@
       ],
       "summary": "Koliko is fried yam or cassava chips, sold by the roadside. Roger Blench's dictionary of Ghanaian English records the word as Twi.",
       "relatedIds": [
-        "food-kelewele"
+        "food-kelewele",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -4951,7 +5346,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/koliko/"
     },
     {
       "id": "wrd-tupaya",
@@ -4963,7 +5359,8 @@
       ],
       "summary": "Tupaya is a name for any medicine in capsule form, usually an antibiotic. Roger Blench's dictionary of Ghanaian English records it as a Twi word.",
       "relatedIds": [
-        "wrd-chemical-seller"
+        "wrd-chemical-seller",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -4973,7 +5370,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/tupaya/"
     },
     {
       "id": "wrd-wanzam",
@@ -4992,7 +5390,9 @@
         }
       ],
       "relatedIds": [
-        "wrd-sakora"
+        "wrd-sakora",
+        "lng-ghanaian-english",
+        "lng-hausa"
       ],
       "sources": [
         {
@@ -5002,7 +5402,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/wanzam/"
     },
     {
       "id": "wrd-sakora",
@@ -5014,7 +5415,9 @@
       ],
       "summary": "Sakora is a clean-shaven head or a very close haircut, and a bald man may be called sakora. Culture Trip compares the feel of it to a baby's skin, and Roger Blench's dictionary of Ghanaian English glosses it as a bald head, and also a bald tyre, from Hausa.",
       "relatedIds": [
-        "wrd-wanzam"
+        "wrd-wanzam",
+        "lng-ghanaian-english",
+        "lng-hausa"
       ],
       "sources": [
         {
@@ -5038,7 +5441,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/sakora/"
     },
     {
       "id": "wrd-juju",
@@ -5054,7 +5458,9 @@
       ],
       "relatedIds": [
         "flm-juju",
-        "wrd-four-eyes"
+        "wrd-four-eyes",
+        "lng-ghanaian-english",
+        "lng-french"
       ],
       "sources": [
         {
@@ -5070,7 +5476,8 @@
           "url": "https://en.wiktionary.org/wiki/juju",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/juju/"
     },
     {
       "id": "wrd-oga",
@@ -5091,7 +5498,8 @@
       "relatedIds": [
         "wrd-boss",
         "wrd-big-man",
-        "wrd-master"
+        "wrd-master",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -5121,7 +5529,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "1992"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/oga/"
     },
     {
       "id": "wrd-abokyi",
@@ -5137,7 +5546,9 @@
         }
       ],
       "relatedIds": [
-        "wrd-chale"
+        "wrd-chale",
+        "sch-valley-view-university",
+        "lng-hausa"
       ],
       "sources": [
         {
@@ -5147,7 +5558,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2015"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/abokyi/"
     },
     {
       "id": "wrd-kai",
@@ -5157,7 +5569,8 @@
       "summary": "Kai! is an exclamation of surprise mixed with annoyance or disagreement, as in 'Kai! Is that what you did?' Roger Blench's dictionary of Ghanaian English records it in this sense. Wikipedia separately lists kai as a Ghanaian Pidgin verb meaning to remember, a different word.",
       "relatedIds": [
         "wrd-ei",
-        "wrd-aba"
+        "wrd-aba",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -5173,7 +5586,8 @@
           "url": "https://en.wikipedia.org/wiki/Ghanaian_Pidgin_English",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/kai/"
     },
     {
       "id": "wrd-kabako",
@@ -5183,7 +5597,8 @@
       "summary": "Kabako! is an exclamation meaning 'we have a big problem!' Roger Blench's dictionary of Ghanaian English records it.",
       "relatedIds": [
         "wrd-wahala",
-        "wrd-ei"
+        "wrd-ei",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -5193,7 +5608,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/kabako/"
     },
     {
       "id": "wrd-how",
@@ -5207,7 +5623,8 @@
       "kind": "Word",
       "summary": "'How!' used as an exclamation expresses strong disagreement, and 'Who told you!' means 'I don't agree with what you said!' Roger Blench's dictionary of Ghanaian English records both, along with 'Are you sure?' and 'I see!', which are used to say the speaker does not believe what they have heard.",
       "relatedIds": [
-        "wrd-kai"
+        "wrd-kai",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -5217,7 +5634,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/how/"
     },
     {
       "id": "wrd-you-will-see",
@@ -5234,7 +5652,10 @@
           "year": "2006"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/you-will-see/"
     },
     {
       "id": "wrd-unless-god",
@@ -5247,7 +5668,8 @@
       "kind": "Phrase",
       "summary": "'Unless God' or 'except God' places an outcome in God's hands, as in 'Unless God, we will not finish today.' Roger Blench's dictionary of Ghanaian English glosses 'Unless God!' as if not for God or in the hands of God, and 'Except God!' as unless through God's help. It also records 'We don't want that!' for 'Heaven forbid!'",
       "relatedIds": [
-        "wrd-onyame"
+        "wrd-onyame",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -5257,7 +5679,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/unless-god/"
     },
     {
       "id": "wrd-onyame",
@@ -5276,7 +5699,8 @@
         }
       ],
       "relatedIds": [
-        "wrd-unless-god"
+        "wrd-unless-god",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -5286,7 +5710,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/onyame/"
     },
     {
       "id": "wrd-sorry",
@@ -5303,7 +5728,10 @@
           "year": "2006"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/sorry/"
     },
     {
       "id": "wrd-wonderful",
@@ -5323,7 +5751,10 @@
           "year": "2006"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/wonderful/"
     },
     {
       "id": "wrd-yoo",
@@ -5335,7 +5766,8 @@
       "kind": "Word",
       "summary": "Yoo means 'okay, I have heard you' or 'well then', and closes an exchange, as in 'Yoo, I'll come tomorrow.' Roger Blench's dictionary of Ghanaian English records the word.",
       "relatedIds": [
-        "wrd-ibi-so"
+        "wrd-ibi-so",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -5345,7 +5777,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/yoo/"
     },
     {
       "id": "wrd-ibi-so",
@@ -5358,7 +5791,8 @@
       "summary": "'Ibi so ibi so!' means 'that is how it is!', a Pidgin phrase of resigned agreement. Roger Blench's dictionary of Ghanaian English records it, along with 'Aheeehn!', for strong agreement, 'Yes, that's my point!'",
       "relatedIds": [
         "wrd-yoo",
-        "wrd-eye-asem"
+        "wrd-eye-asem",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -5368,7 +5802,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/ibi-so/"
     },
     {
       "id": "wrd-adjei",
@@ -5383,7 +5818,8 @@
       ],
       "summary": "Adjei! is an exclamation of sharp pain or at bad news. Roger Blench's dictionary of Ghanaian English records it as Twi, and records Pue! as a sound made in mourning the death of a loved one.",
       "relatedIds": [
-        "wrd-ei"
+        "wrd-ei",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -5393,7 +5829,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/adjei/"
     },
     {
       "id": "wrd-sssst",
@@ -5406,7 +5843,8 @@
       "summary": "Sssst! or psst is the hiss used to call someone's attention, especially to hail a taxi. Roger Blench's dictionary of Ghanaian English records it.",
       "relatedIds": [
         "wrd-dropping",
-        "wrd-please"
+        "wrd-please",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -5416,7 +5854,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/sssst/"
     },
     {
       "id": "wrd-look-ooo",
@@ -5433,7 +5872,10 @@
           "year": "2006"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/look-ooo/"
     },
     {
       "id": "wrd-modin-sane",
@@ -5445,7 +5887,9 @@
       ],
       "summary": "Modin sane! is a Ga warning to beware of jealousy and witchcraft. Roger Blench's dictionary of Ghanaian English records it.",
       "relatedIds": [
-        "wrd-four-eyes"
+        "wrd-four-eyes",
+        "lng-ghanaian-english",
+        "trn-slogan-modin-sane"
       ],
       "sources": [
         {
@@ -5455,7 +5899,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/modin-sane/"
     },
     {
       "id": "wrd-cho-boi",
@@ -5475,7 +5920,10 @@
           "year": "2006"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/cho-boi/"
     },
     {
       "id": "wrd-papaapa",
@@ -5490,7 +5938,8 @@
       ],
       "summary": "Papaapa means 'the very best', a superlative of praise, from Twi. Roger Blench's dictionary of Ghanaian English records it. The same dictionary gives kwa, from Twi, for doing something for nothing.",
       "relatedIds": [
-        "wrd-paa"
+        "wrd-paa",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -5500,7 +5949,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/papaapa/"
     },
     {
       "id": "wrd-hmmm",
@@ -5510,7 +5960,8 @@
       "summary": "Hmmm! is a sound that says a great deal in Ghana. Roger Blench's dictionary of Ghanaian English notes that in the north it signals disapproval and in the south worry.",
       "relatedIds": [
         "wrd-ei",
-        "wrd-eye-asem"
+        "wrd-eye-asem",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -5520,7 +5971,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/hmmm/"
     },
     {
       "id": "wrd-eye-asem",
@@ -5544,7 +5996,8 @@
       ],
       "relatedIds": [
         "wrd-wahala",
-        "wrd-dzi-wo-fie-asem"
+        "wrd-dzi-wo-fie-asem",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -5561,7 +6014,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/eye-asem/"
     },
     {
       "id": "wrd-dzi-wo-fie-asem",
@@ -5589,7 +6043,8 @@
       ],
       "relatedIds": [
         "wrd-eye-asem",
-        "wrd-konkonsa"
+        "wrd-konkonsa",
+        "lif-john-atta-mills"
       ],
       "sources": [
         {
@@ -5606,7 +6061,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2020"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/dzi-wo-fie-asem/"
     },
     {
       "id": "wrd-yentua",
@@ -5635,7 +6091,8 @@
       "relatedIds": [
         "wrd-dzi-wo-fie-asem",
         "rec-1972-ap-acheampong-press-conference",
-        "wrd-kalabule"
+        "wrd-kalabule",
+        "lif-ignatius-acheampong"
       ],
       "sources": [
         {
@@ -5645,7 +6102,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2011"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/yentua/"
     },
     {
       "id": "wrd-enstool",
@@ -5669,7 +6127,8 @@
         "kng-destoolment",
         "cus-asante-enstoolment",
         "cus-asante-destoolment",
-        "rec-1999-graphic-osei-tutu-enstoolment"
+        "rec-1999-graphic-osei-tutu-enstoolment",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -5703,7 +6162,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/enstool/"
     },
     {
       "id": "wrd-enskin",
@@ -5726,7 +6186,9 @@
         "wrd-enstool",
         "kng-skin",
         "cus-dagomba-ya-na-enskinment",
-        "cus-mamprusi-nayiri-enskinment"
+        "cus-mamprusi-nayiri-enskinment",
+        "lng-ghanaian-english",
+        "pln-yendi"
       ],
       "sources": [
         {
@@ -5749,7 +6211,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/enskin/"
     },
     {
       "id": "wrd-ghana-must-go",
@@ -5764,7 +6227,8 @@
       "relatedIds": [
         "rec-1983-ap-ghanaians-expelled-from-nigeria",
         "wrd-burger",
-        "wrd-abrokyire"
+        "wrd-abrokyire",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -5793,7 +6257,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/ghana-must-go/"
     },
     {
       "id": "wrd-veronica-bucket",
@@ -5833,7 +6298,10 @@
           "year": "2020"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/veronica-bucket/"
     },
     {
       "id": "wrd-phobian",
@@ -5852,7 +6320,9 @@
       ],
       "relatedIds": [
         "spt-hearts-of-oak",
-        "spt-asante-kotoko"
+        "spt-asante-kotoko",
+        "food-abongo",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -5861,7 +6331,8 @@
           "url": "https://en.wiktionary.org/wiki/Phobian",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/phobian/"
     },
     {
       "id": "wrd-spirit-child",
@@ -5873,7 +6344,8 @@
       "kind": "Phrase",
       "summary": "A spirit child is a child, often one born with a disability or chronic illness, believed to be a harmful spirit that will bring misfortune on the family. Wiktionary records the phrase as Ghanaian English. Wikipedia describes how such children may be blamed for crop failure or deaths and how the belief has led parents to kill them, and compares the witch babies of Benin and the snake children of Mali and Côte d'Ivoire.",
       "relatedIds": [
-        "cus-kasena-nankana-chuchuru"
+        "cus-kasena-nankana-chuchuru",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -5888,7 +6360,8 @@
           "url": "https://en.wikipedia.org/wiki/Spirit_children",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/spirit-child/"
     },
     {
       "id": "wrd-bottom-power",
@@ -5916,7 +6389,8 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [],
+      "url": "https://ghanacommons.org/words/bottom-power/"
     },
     {
       "id": "wrd-four-eyes",
@@ -5930,7 +6404,8 @@
       "relatedIds": [
         "wrd-juju",
         "wrd-modin-sane",
-        "wrd-day-name"
+        "wrd-day-name",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -5940,7 +6415,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/four-eyes/"
     },
     {
       "id": "wrd-cine",
@@ -5954,7 +6430,8 @@
       "kind": "Word",
       "summary": "Cine is a film, a cinema or a video show, as in 'We are going to the cine.' Roger Blench's dictionary of Ghanaian English records it, along with America film for American action films, India film for Indian films, popular for their romance, and story film for a drama with a plot rather than action.",
       "relatedIds": [
-        "flm-video-theatres"
+        "flm-video-theatres",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -5964,7 +6441,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/cine/"
     },
     {
       "id": "wrd-rastah",
@@ -5977,7 +6455,8 @@
       "kind": "Word",
       "summary": "Rastah, in Ghanaian English, is a women's hairstyle of fine braids, not dreadlocks. Roger Blench's dictionary of Ghanaian English records it, with low hair for hair shaved close to the head, as schoolchildren wear it, and motorway, a joke name for a bald head.",
       "relatedIds": [
-        "wrd-sakora"
+        "wrd-sakora",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -5987,7 +6466,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/rastah/"
     },
     {
       "id": "wrd-up-and-down",
@@ -5999,7 +6479,8 @@
       "kind": "Phrase",
       "summary": "An up and down is a top and trousers or skirt sewn from the same cloth. Roger Blench's dictionary of Ghanaian English records the phrase, and Joromi for a style of embroidery on the front of shirts.",
       "relatedIds": [
-        "wrd-kaba"
+        "wrd-kaba",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -6009,7 +6490,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/up-and-down/"
     },
     {
       "id": "wrd-kaba",
@@ -6028,7 +6510,8 @@
       "relatedIds": [
         "wrd-up-and-down",
         "clo-naming-wax-prints",
-        "crf-wax-print-making"
+        "crf-wax-print-making",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -6038,7 +6521,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/kaba/"
     },
     {
       "id": "wrd-skirt-and-blouse",
@@ -6055,7 +6539,10 @@
           "year": "2006"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/skirt-and-blouse/"
     },
     {
       "id": "wrd-akuffo",
@@ -6072,7 +6559,11 @@
           "year": "2006"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english",
+        "food-club-beer"
+      ],
+      "url": "https://ghanacommons.org/words/akuffo/"
     },
     {
       "id": "wrd-simpa",
@@ -6090,7 +6581,8 @@
       "relatedIds": [
         "mus-highlife",
         "rhy-kpanlogo",
-        "dnc-kpanlogo"
+        "dnc-kpanlogo",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -6100,7 +6592,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/simpa/"
     },
     {
       "id": "wrd-make-cheers",
@@ -6109,7 +6602,8 @@
       "kind": "Phrase",
       "summary": "To make cheers is to propose or drink a toast. Roger Blench's dictionary of Ghanaian English records the phrase.",
       "relatedIds": [
-        "wrd-function"
+        "wrd-function",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -6119,7 +6613,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/make-cheers/"
     },
     {
       "id": "wrd-excuse-me-to-say",
@@ -6143,7 +6638,8 @@
         }
       ],
       "relatedIds": [
-        "wrd-please"
+        "wrd-please",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -6153,7 +6649,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/excuse-me-to-say/"
     },
     {
       "id": "wrd-how-be",
@@ -6167,7 +6664,8 @@
       "summary": "'How be?' is a Pidgin greeting meaning 'how are you?' Roger Blench's dictionary of Ghanaian English records it, along with 'morning morning' for good morning and 'Hunger idey kill me!' for being very hungry.",
       "relatedIds": [
         "wrd-ete-sen",
-        "wrd-dey"
+        "wrd-dey",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -6177,7 +6675,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/how-be/"
     },
     {
       "id": "wrd-fos",
@@ -6190,7 +6689,8 @@
       "summary": "Fos is second-hand clothing, and Roger Blench's dictionary of Ghanaian English derives it from English 'folks'. He also records home second hand for used goods imported from Europe.",
       "relatedIds": [
         "wrd-broni-wawu",
-        "plc-kantamanto-market"
+        "plc-kantamanto-market",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -6200,7 +6700,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/fos/"
     },
     {
       "id": "wrd-chock",
@@ -6213,7 +6714,9 @@
       "summary": "Chock, from the wedge that stops a wheel, means stop, wait or don't move in Student Pidgin, so 'Charley, chock!' means 'Friend, wait!' Charles Oppong's 2015 study at Valley View University records it as an English noun turned into a verb. He records wedge used in the same way, as in 'Charley, wedge!' (stop!) or 'You for wedge here small' (wait here a while), and also for hiding.",
       "relatedIds": [
         "wrd-chale",
-        "wrd-small-small"
+        "wrd-small-small",
+        "sch-valley-view-university",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -6223,7 +6726,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2015"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/chock/"
     },
     {
       "id": "wrd-kyee",
@@ -6252,7 +6756,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2015"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/kyee/"
     },
     {
       "id": "wrd-tease",
@@ -6274,7 +6779,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2015"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/tease/"
     },
     {
       "id": "wrd-bele",
@@ -6295,7 +6801,10 @@
           "year": "2015"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/bele/"
     },
     {
       "id": "wrd-belle",
@@ -6304,7 +6813,9 @@
       "kind": "Word",
       "summary": "In student pidgin belle means to ring or call someone on the phone, from English 'bell', as in 'Who dey belle me?' (who is calling me?). A 2018 study of student speech at the University of Mines and Technology recorded the phrase.",
       "relatedIds": [
-        "wrd-flash"
+        "wrd-flash",
+        "sch-university-of-mines-and-technology",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -6314,7 +6825,8 @@
           "license": "CC BY 4.0",
           "year": "2018"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/belle/"
     },
     {
       "id": "wrd-figa",
@@ -6342,7 +6854,10 @@
           "year": "1992"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "sch-university-of-mines-and-technology"
+      ],
+      "url": "https://ghanacommons.org/words/figa/"
     },
     {
       "id": "wrd-dab",
@@ -6359,7 +6874,11 @@
           "year": "2018"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "sch-university-of-mines-and-technology",
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/dab/"
     },
     {
       "id": "wrd-waten",
@@ -6379,7 +6898,10 @@
           "year": "2018"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "sch-university-of-mines-and-technology"
+      ],
+      "url": "https://ghanacommons.org/words/waten/"
     },
     {
       "id": "wrd-how-muchee-you-chop",
@@ -6388,7 +6910,8 @@
       "kind": "Phrase",
       "summary": "'How muchee you chop?' is a joking way of asking 'how old are you?', not 'how much did you eat?' A 2018 study of student speech at the University of Mines and Technology recorded it.",
       "relatedIds": [
-        "wrd-chop"
+        "wrd-chop",
+        "sch-university-of-mines-and-technology"
       ],
       "sources": [
         {
@@ -6398,7 +6921,8 @@
           "license": "CC BY 4.0",
           "year": "2018"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/how-muchee-you-chop/"
     },
     {
       "id": "wrd-biz",
@@ -6421,7 +6945,8 @@
           "year": "2021"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [],
+      "url": "https://ghanacommons.org/words/biz/"
     },
     {
       "id": "wrd-huk",
@@ -6438,7 +6963,8 @@
           "year": "2002"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [],
+      "url": "https://ghanacommons.org/words/huk/"
     },
     {
       "id": "wrd-wikit",
@@ -6458,7 +6984,10 @@
           "year": "2002"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "url": "https://ghanacommons.org/words/wikit/"
     },
     {
       "id": "wrd-kru-brofo",
@@ -6497,7 +7026,12 @@
           "year": "2013"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "lng-ghanaian-pidgin",
+        "lng-ghanaian-english",
+        "food-abongo"
+      ],
+      "url": "https://ghanacommons.org/words/kru-brofo/"
     },
     {
       "id": "wrd-flash",
@@ -6516,7 +7050,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/flash/"
     },
     {
       "id": "wrd-chempe",
@@ -6533,7 +7068,8 @@
           "year": "2025"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [],
+      "url": "https://ghanacommons.org/words/chempe/"
     },
     {
       "id": "wrd-eye-red",
@@ -6550,7 +7086,8 @@
           "year": "2025"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [],
+      "url": "https://ghanacommons.org/words/eye-red/"
     },
     {
       "id": "wrd-kubolor",
@@ -6577,7 +7114,11 @@
           "year": "2025"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "mus-wanlov",
+        "pln-accra"
+      ],
+      "url": "https://ghanacommons.org/words/kubolor/"
     },
     {
       "id": "wrd-jot",
@@ -6586,7 +7127,8 @@
       "kind": "Word",
       "summary": "A jot is a cigarette, as in 'Abeg, you get jot?' (please, do you have a cigarette?). Culture Trip and Time Out Accra both record it.",
       "relatedIds": [
-        "wrd-abeg"
+        "wrd-abeg",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -6603,7 +7145,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/jot/"
     },
     {
       "id": "wrd-feeli-feeli",
@@ -6620,7 +7163,10 @@
           "year": "2025"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "pln-accra"
+      ],
+      "url": "https://ghanacommons.org/words/feeli-feeli/"
     },
     {
       "id": "wrd-awam",
@@ -6629,7 +7175,8 @@
       "kind": "Word",
       "summary": "Awam means fake or a fraud. Time Out Accra derives it from the initials of the Association of West African Merchants, which it says cheated people of their money.",
       "relatedIds": [
-        "wrd-azaa"
+        "wrd-azaa",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -6639,7 +7186,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/awam/"
     },
     {
       "id": "wrd-azaa",
@@ -6648,7 +7196,8 @@
       "kind": "Word",
       "summary": "Azaa means dubious or of doubtful quality. Time Out Accra records the word.",
       "relatedIds": [
-        "wrd-awam"
+        "wrd-awam",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -6658,7 +7207,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/azaa/"
     },
     {
       "id": "wrd-babylon",
@@ -6667,7 +7217,8 @@
       "kind": "Word",
       "summary": "Babylon is a slang name for England. Time Out Accra records it.",
       "relatedIds": [
-        "wrd-abrokyire"
+        "wrd-abrokyire",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -6677,7 +7228,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/babylon/"
     },
     {
       "id": "wrd-chao",
@@ -6689,7 +7241,8 @@
       "kind": "Word",
       "summary": "Chao means a lot or plenty, as in 'Food dey chao' (there is plenty of food). Time Out Accra records it, and Charles Oppong's 2015 study of Student Pidgin records the doubled chaw chaw for many, as in 'De girls dey there chaw chaw.'",
       "relatedIds": [
-        "wrd-waa"
+        "wrd-waa",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -6706,7 +7259,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2015"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/chao/"
     },
     {
       "id": "wrd-hot",
@@ -6715,7 +7269,8 @@
       "kind": "Word",
       "summary": "To be hot is to be under pressure, as in 'Chale, I'm hot!' Time Out Accra records the sense, and the blog Slangs By Ghanaians gives the related 'my body barb me' for being in trouble.",
       "relatedIds": [
-        "wrd-barb"
+        "wrd-barb",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -6732,7 +7287,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/hot/"
     },
     {
       "id": "wrd-skin-pain",
@@ -6756,7 +7312,10 @@
           "year": "1992"
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "pln-accra"
+      ],
+      "url": "https://ghanacommons.org/words/skin-pain/"
     },
     {
       "id": "wrd-saa",
@@ -6768,7 +7327,8 @@
       ],
       "summary": "Saa? is the Akan for 'is that so?', said on hearing news. Time Out Accra records it.",
       "relatedIds": [
-        "wrd-ei"
+        "wrd-ei",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -6778,7 +7338,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/saa/"
     },
     {
       "id": "wrd-obolo",
@@ -6794,7 +7355,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "relatedIds": []
+      "relatedIds": [],
+      "url": "https://ghanacommons.org/words/obolo/"
     },
     {
       "id": "wrd-borla",
@@ -6818,7 +7380,8 @@
         }
       ],
       "relatedIds": [
-        "wrd-kayayei"
+        "wrd-kayayei",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -6835,7 +7398,8 @@
           "license": "CC BY 4.0",
           "year": "2013"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/borla/"
     },
     {
       "id": "wrd-mek",
@@ -6864,7 +7428,8 @@
           "license": "CC BY 4.0",
           "year": "2013"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/mek/"
     },
     {
       "id": "wrd-fufu-word",
@@ -6886,7 +7451,9 @@
       "relatedIds": [
         "food-fufu",
         "wrd-swallow",
-        "wrd-kenkey-word"
+        "wrd-kenkey-word",
+        "lng-ghanaian-english",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -6902,7 +7469,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/fufu-word/"
     },
     {
       "id": "wrd-kenkey-word",
@@ -6918,7 +7486,8 @@
       "relatedIds": [
         "food-kenkey",
         "wrd-fufu-word",
-        "wrd-banku-word"
+        "wrd-banku-word",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -6927,7 +7496,8 @@
           "url": "https://www.oed.com/dictionary/kenkey_n",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/kenkey-word/"
     },
     {
       "id": "wrd-banku-word",
@@ -6939,7 +7509,8 @@
       "relatedIds": [
         "food-banku",
         "wrd-kenkey-word",
-        "wrd-swallow"
+        "wrd-swallow",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -6949,7 +7520,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/banku-word/"
     },
     {
       "id": "wrd-ampesi-word",
@@ -6963,7 +7535,8 @@
       "summary": "Ampesi, boiled yam, plantain, cocoyam or cassava eaten with stew, entered the Oxford English Dictionary in its December 2025 update. The OED gives it as a borrowing from Twi and dates its earliest evidence to 1854, in a translation by H. N. Riis.",
       "relatedIds": [
         "food-ampesi",
-        "wrd-light-soup-word"
+        "wrd-light-soup-word",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -6973,7 +7546,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/ampesi-word/"
     },
     {
       "id": "wrd-light-soup-word",
@@ -6984,7 +7558,8 @@
       "summary": "Light soup, the thin tomato and pepper soup eaten with fufu, entered the Oxford English Dictionary in its December 2025 update, with earliest evidence from 1987 in the writing of A. Djoleto. Roger Blench's dictionary of Ghanaian English had recorded it in 2006 as a soup with a thin texture like consommé.",
       "relatedIds": [
         "food-light-soup",
-        "wrd-soup"
+        "wrd-soup",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -7001,7 +7576,8 @@
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/light-soup-word/"
     },
     {
       "id": "wrd-kente-word",
@@ -7018,7 +7594,9 @@
         "crf-asante-kente-weaving",
         "crf-ewe-kente-weaving",
         "clo-kente-colours",
-        "fest-bonwire-kente"
+        "fest-bonwire-kente",
+        "kng-asante",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -7028,7 +7606,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "1976"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/kente-word/"
     },
     {
       "id": "wrd-adowa-word",
@@ -7042,7 +7621,9 @@
       "summary": "Adowa, the Akan dance performed at funerals and festivals, entered the Oxford English Dictionary in its December 2025 update as a borrowing from Twi. Its earliest evidence in English is from 1928, in the writing of J. B. Danquah.",
       "relatedIds": [
         "dnc-adowa",
-        "rhy-adowa"
+        "rhy-adowa",
+        "lif-jb-danquah",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -7052,7 +7633,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/adowa-word/"
     },
     {
       "id": "wrd-kpanlogo-word",
@@ -7067,7 +7649,8 @@
       "relatedIds": [
         "dnc-kpanlogo",
         "rhy-kpanlogo",
-        "wrd-azonto-word"
+        "wrd-azonto-word",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -7077,7 +7660,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/kpanlogo-word/"
     },
     {
       "id": "wrd-azonto-word",
@@ -7089,7 +7673,10 @@
       "relatedIds": [
         "dnc-azonto",
         "mus-azonto",
-        "wrd-kpanlogo-word"
+        "wrd-kpanlogo-word",
+        "pln-accra",
+        "lng-ghanaian-english",
+        "lng-farefare"
       ],
       "sources": [
         {
@@ -7099,7 +7686,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/azonto-word/"
     },
     {
       "id": "wrd-hiplife-word",
@@ -7111,7 +7699,9 @@
       "relatedIds": [
         "mus-hiplife",
         "mus-highlife",
-        "wrd-burger"
+        "wrd-burger",
+        "pln-accra",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -7121,7 +7711,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/words/hiplife-word/"
     }
   ]
 }

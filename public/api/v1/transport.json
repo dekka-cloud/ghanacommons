@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "transport",
   "count": 93,
-  "generatedAt": "2026-12-22T16:14:28.985Z",
+  "generatedAt": "2026-12-22T16:23:07.620Z",
   "data": [
     {
       "id": "trn-kejetia-station",
@@ -30,7 +30,9 @@
       ],
       "relatedIds": [
         "plc-kejetia-market",
-        "dir-kumasi-trotro-gtfs"
+        "dir-kumasi-trotro-gtfs",
+        "pln-kejetia",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -47,7 +49,8 @@
           "license": "ODbL 1.0",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/kejetia-station/"
     },
     {
       "id": "trn-neoplan-station",
@@ -68,7 +71,13 @@
       "relatedIds": [
         "wri-stasik-bus-station-hustle",
         "trn-gprtu",
-        "trn-protoa"
+        "trn-protoa",
+        "pln-accra",
+        "pln-kumasi",
+        "kng-asante",
+        "kng-kwahu",
+        "lng-hausa",
+        "lng-dagbani"
       ],
       "sources": [
         {
@@ -92,7 +101,8 @@
           "license": "ODbL 1.0",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/neoplan-station/"
     },
     {
       "id": "trn-kaneshie-station",
@@ -119,7 +129,13 @@
         "plc-kaneshie-market",
         "dir-accra-trotro-gtfs-2015",
         "wri-kenin-ghanaian-values-in-motion",
-        "wri-stasik-bus-station-hustle"
+        "wri-stasik-bus-station-hustle",
+        "pln-kaneshie",
+        "kng-oguaa",
+        "pln-takoradi",
+        "pln-kasoa",
+        "pln-tarkwa",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -157,7 +173,8 @@
           "license": "ODbL 1.0",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/kaneshie-station/"
     },
     {
       "id": "trn-tudu-station",
@@ -176,7 +193,9 @@
       "relatedIds": [
         "trn-tudu-drivers-association",
         "wri-stasik-bus-station-hustle",
-        "wri-gli-informal-transport-workers-accra"
+        "wri-gli-informal-transport-workers-accra",
+        "pln-accra",
+        "trn-okada"
       ],
       "sources": [
         {
@@ -207,7 +226,8 @@
           "license": "ODbL 1.0",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/tudu-station/"
     },
     {
       "id": "trn-tema-station-accra",
@@ -225,7 +245,8 @@
       "summary": "Tema Station in central Accra is a trotro terminal and market under the Korle Klottey Municipal Assembly, serving commuters from many parts of the city. In 2023 the secretary of one driver union there counted about 80 separate driver unions at the terminal, and drivers paid GH¢5 at the gate after loading. The 2015 World Bank trotro feed names two GPRTU branches after it and lists about 50 routes that touch it.",
       "relatedIds": [
         "dir-accra-trotro-gtfs-2015",
-        "wri-clayborne-owner-drivers-trotro"
+        "wri-clayborne-owner-drivers-trotro",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -249,7 +270,8 @@
           "license": "ODbL 1.0",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/tema-station-accra/"
     },
     {
       "id": "trn-circle-odawna-station",
@@ -270,7 +292,11 @@
         "trn-neoplan-station",
         "dir-accra-trotro-gtfs-2015",
         "dir-ama-trotro-gtfs-osm",
-        "wri-kenin-ghanaian-values-in-motion"
+        "wri-kenin-ghanaian-values-in-motion",
+        "pln-kwame-nkrumah-circle",
+        "pln-accra",
+        "kng-teshie",
+        "kng-nungua"
       ],
       "sources": [
         {
@@ -301,7 +327,8 @@
           "license": "ODbL 1.0",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/circle-odawna-station/"
     },
     {
       "id": "trn-madina-station",
@@ -321,7 +348,9 @@
         "plc-madina-market",
         "wri-gli-informal-transport-workers-accra",
         "wri-kenin-ghanaian-values-in-motion",
-        "dir-accra-trotro-gtfs-2015"
+        "dir-accra-trotro-gtfs-2015",
+        "pln-madina",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -352,7 +381,8 @@
           "license": "ODbL 1.0",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/madina-station/"
     },
     {
       "id": "trn-ashaiman-station",
@@ -390,7 +420,8 @@
           "license": "ODbL 1.0",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/ashaiman-station/"
     },
     {
       "id": "trn-takoradi-market-circle-station",
@@ -410,7 +441,10 @@
       "relatedIds": [
         "plc-takoradi-market-circle",
         "wri-asafo-adjei-sekondi-vehicle-landscape",
-        "wri-asafo-adjei-ahanta-vehicle-inscriptions"
+        "wri-asafo-adjei-ahanta-vehicle-inscriptions",
+        "lng-ghanaian-english",
+        "lng-fante",
+        "kng-ahanta"
       ],
       "sources": [
         {
@@ -441,7 +475,8 @@
           "license": "ODbL 1.0",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/takoradi-market-circle-station/"
     },
     {
       "id": "trn-tantri-station",
@@ -460,7 +495,8 @@
       "summary": "Tantri, on the east side of Kotokuraba Market, is the main departure point for travellers leaving Cape Coast. Kotokuraba itself was laid out by the colonial government in the late 1930s, after trade moved up from the old beach market. Cape Coast got its first official lorry park in 1931, two years after Accra's.",
       "relatedIds": [
         "plc-kotokuraba-market",
-        "trn-1929-first-lorry-parks"
+        "trn-1929-first-lorry-parks",
+        "kng-oguaa"
       ],
       "sources": [
         {
@@ -484,7 +520,8 @@
           "license": "ODbL 1.0",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/tantri-station/"
     },
     {
       "id": "trn-koforidua-station",
@@ -505,7 +542,12 @@
         "plc-koforidua-bead-market",
         "trn-gcta-cooperative",
         "trn-1929-first-lorry-parks",
-        "wri-lawani-gprtu-history"
+        "wri-lawani-gprtu-history",
+        "kng-new-juaben",
+        "pln-asamankese",
+        "pln-accra",
+        "kng-sekondi",
+        "pln-nsawam"
       ],
       "sources": [
         {
@@ -522,7 +564,8 @@
           "license": "ODbL 1.0",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/koforidua-station/"
     },
     {
       "id": "trn-nkawkaw-station",
@@ -541,7 +584,11 @@
       "relatedIds": [
         "wri-van-der-geest-lorry-inscriptions",
         "trn-slogan-anyway",
-        "wri-lawani-gprtu-history"
+        "wri-lawani-gprtu-history",
+        "prs-daily-graphic",
+        "kng-techiman",
+        "pln-nkawkaw",
+        "pln-mpraeso"
       ],
       "sources": [
         {
@@ -565,7 +612,8 @@
           "license": "ODbL 1.0",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/nkawkaw-station/"
     },
     {
       "id": "trn-techiman-station",
@@ -584,7 +632,8 @@
       "relatedIds": [
         "plc-techiman-market",
         "trn-truck-and-wheelbarrow",
-        "wri-van-der-geest-lorry-inscriptions"
+        "wri-van-der-geest-lorry-inscriptions",
+        "kng-techiman"
       ],
       "sources": [
         {
@@ -601,7 +650,8 @@
           "license": "ODbL 1.0",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/techiman-station/"
     },
     {
       "id": "trn-tamale-main-station",
@@ -643,7 +693,8 @@
           "license": "ODbL 1.0",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/tamale-main-station/"
     },
     {
       "id": "trn-bolgatanga-station",
@@ -662,7 +713,11 @@
       "summary": "GPRTU branches load at Bolgatanga's main lorry station, and OpenStreetMap shows its loading points for Tamale, Navrongo, Bawku, Walewale, Tongo and Bongo. In June 2022 the municipal chief executive began a monthly clean-up there with station masters, drivers and traders, and the Upper East GPRTU chairman promised to keep it going.",
       "relatedIds": [
         "plc-bolgatanga-market",
-        "trn-gprtu"
+        "trn-gprtu",
+        "kng-navrongo",
+        "pln-walewale",
+        "kng-bawku",
+        "pln-tongo"
       ],
       "sources": [
         {
@@ -679,7 +734,8 @@
           "license": "ODbL 1.0",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/bolgatanga-station/"
     },
     {
       "id": "trn-wa-kejetia-station",
@@ -705,7 +761,10 @@
       "relatedIds": [
         "trn-kejetia-station",
         "trn-pragya",
-        "trn-gprtu"
+        "trn-gprtu",
+        "kng-bolgatanga",
+        "pln-kejetia",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -729,7 +788,8 @@
           "license": "ODbL 1.0",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/wa-kejetia-station/"
     },
     {
       "id": "trn-ho-main-station",
@@ -765,7 +825,8 @@
           "license": "ODbL 1.0",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/ho-main-station/"
     },
     {
       "id": "trn-mammy-wagon",
@@ -823,7 +884,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/mammy-wagon/"
     },
     {
       "id": "trn-trotro",
@@ -851,7 +913,8 @@
         "dir-mit-atlas-popular-transport-accra",
         "wri-hart-automobility-technopolitics",
         "wri-clayborne-owner-drivers-trotro",
-        "trn-1990s-second-hand-vans"
+        "trn-1990s-second-hand-vans",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -882,7 +945,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/trotro/"
     },
     {
       "id": "trn-metro-mass-bus",
@@ -894,7 +958,9 @@
       "peopleIds": [],
       "summary": "Metro Mass Transit began with 17 second-hand Fiat-Iveco buses given by the Italian government for a pilot service in Accra in October 2002. Later buses were bodied by Neoplan in Kumasi on DAF chassis paid for partly by the Dutch ORET programme, and more came from Yaxing in China and Tata in India. By 2015 the fleet had passed a thousand buses, running services in every region.",
       "relatedIds": [
-        "trn-2003-metro-mass-transit"
+        "trn-2003-metro-mass-transit",
+        "pln-accra",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -918,7 +984,8 @@
           "license": "CC BY-SA 4.0",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/metro-mass-bus/"
     },
     {
       "id": "trn-aayalolo-bus",
@@ -934,7 +1001,10 @@
       "summary": "Aayalolo was Accra's first bus rapid transit service, run on the Amasaman to Central Business District corridor under the Greater Accra Passenger Transport Executive. President Mahama inaugurated it on 25 November 2016 with buses holding 80 passengers and fitted with GPS, cameras, television screens and phone chargers. Further corridors from Adenta, the Tema Beach Road and Kasoa were planned, but the service ran only until May 2018.",
       "relatedIds": [
         "trn-circle-odawna-station",
-        "wri-gli-informal-transport-workers-accra"
+        "wri-gli-informal-transport-workers-accra",
+        "pln-accra",
+        "pln-adentan",
+        "pln-kasoa"
       ],
       "sources": [
         {
@@ -951,7 +1021,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/aayalolo-bus/"
     },
     {
       "id": "trn-okada",
@@ -967,7 +1038,8 @@
         "trn-2012-okada-ban",
         "trn-2025-okada-legalised",
         "trn-okada-riders-associations",
-        "wri-gli-informal-transport-workers-accra"
+        "wri-gli-informal-transport-workers-accra",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1005,7 +1077,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/okada/"
     },
     {
       "id": "trn-pragya",
@@ -1031,7 +1104,9 @@
         "trn-aboboyaa",
         "trn-okada",
         "dir-mit-atlas-popular-transport-accra",
-        "trn-2025-okada-legalised"
+        "trn-2025-okada-legalised",
+        "kng-bolgatanga",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -1055,7 +1130,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/pragya/"
     },
     {
       "id": "trn-aboboyaa",
@@ -1077,7 +1153,8 @@
         }
       ],
       "relatedIds": [
-        "trn-pragya"
+        "trn-pragya",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1094,7 +1171,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/aboboyaa/"
     },
     {
       "id": "trn-truck-and-wheelbarrow",
@@ -1112,7 +1190,10 @@
       "relatedIds": [
         "trn-techiman-station",
         "trn-kejetia-station",
-        "wri-van-der-geest-lorry-inscriptions"
+        "wri-van-der-geest-lorry-inscriptions",
+        "kng-techiman",
+        "pln-kejetia",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -1129,7 +1210,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/truck-and-wheelbarrow/"
     },
     {
       "id": "trn-gprtu",
@@ -1169,7 +1251,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/gprtu/"
     },
     {
       "id": "trn-protoa",
@@ -1183,7 +1266,8 @@
       "relatedIds": [
         "trn-neoplan-station",
         "trn-ho-main-station",
-        "wri-gli-informal-transport-workers-accra"
+        "wri-gli-informal-transport-workers-accra",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1207,7 +1291,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/protoa/"
     },
     {
       "id": "trn-gcta-cooperative",
@@ -1223,7 +1308,10 @@
       "relatedIds": [
         "trn-koforidua-station",
         "trn-ashaiman-station",
-        "wri-lawani-gprtu-history"
+        "wri-lawani-gprtu-history",
+        "pln-asamankese",
+        "kng-new-juaben",
+        "pln-nsawam"
       ],
       "sources": [
         {
@@ -1240,7 +1328,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/gcta-cooperative/"
     },
     {
       "id": "trn-gtpcwu",
@@ -1263,7 +1352,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/gtpcwu/"
     },
     {
       "id": "trn-amptocc",
@@ -1280,7 +1370,8 @@
       "relatedIds": [
         "trn-ashaiman-station",
         "trn-gprtu",
-        "trn-gcta-cooperative"
+        "trn-gcta-cooperative",
+        "pln-ashaiman"
       ],
       "sources": [
         {
@@ -1290,7 +1381,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/amptocc/"
     },
     {
       "id": "trn-mtua",
@@ -1308,7 +1400,12 @@
       "summary": "The Motor Transport Union of Asante was formed in 1931 with about 1,500 members and the Asantehene, Prempeh II, as patron. It represented drivers and owners in Kumasi, Bekwai, Sunyani and Wenchi and reached into the Northern Territories, which made it the widest of the motor unions of the 1930s.",
       "relatedIds": [
         "wri-lawani-gprtu-history",
-        "trn-gold-coast-motor-union"
+        "trn-gold-coast-motor-union",
+        "lif-prempeh-ii",
+        "kng-asante",
+        "pln-kumasi",
+        "kng-sunyani",
+        "kng-wenchi"
       ],
       "sources": [
         {
@@ -1318,7 +1415,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/mtua/"
     },
     {
       "id": "trn-gold-coast-motor-union",
@@ -1342,7 +1440,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/gold-coast-motor-union/"
     },
     {
       "id": "trn-tudu-drivers-association",
@@ -1369,7 +1468,8 @@
           "license": "CC BY 4.0",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/tudu-drivers-association/"
     },
     {
       "id": "trn-la-drivers-union-por-por",
@@ -1414,7 +1514,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2018"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/la-drivers-union-por-por/"
     },
     {
       "id": "trn-okada-riders-associations",
@@ -1429,7 +1530,8 @@
       "relatedIds": [
         "trn-okada",
         "trn-2026-road-traffic-regulations",
-        "wri-gli-informal-transport-workers-accra"
+        "wri-gli-informal-transport-workers-accra",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1446,7 +1548,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/okada-riders-associations/"
     },
     {
       "id": "trn-1902-first-motor-car",
@@ -1475,7 +1578,8 @@
           "license": "CC BY 4.0",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/1902-first-motor-car/"
     },
     {
       "id": "trn-1927-municipal-omnibus",
@@ -1491,7 +1595,14 @@
       "peopleIds": [],
       "summary": "From 1927 the town councils of Accra, then Kumasi and Sekondi-Takoradi, ran municipal motor buses. In Accra they went out to Teshie through Christiansborg and Labadi, and to Achimota, Abose Okai and Korle Gonno, on routes reserved for them by bye-law.",
       "relatedIds": [
-        "wri-lawani-gprtu-history"
+        "wri-lawani-gprtu-history",
+        "kng-osu",
+        "pln-achimota",
+        "pln-korle-gonno",
+        "pln-accra",
+        "pln-kumasi",
+        "kng-teshie",
+        "kng-la"
       ],
       "sources": [
         {
@@ -1508,7 +1619,8 @@
           "license": "CC BY-SA 4.0",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/1927-municipal-omnibus/"
     },
     {
       "id": "trn-1929-first-lorry-parks",
@@ -1529,7 +1641,11 @@
         "trn-koforidua-station",
         "trn-tantri-station",
         "wri-stasik-bus-station-hustle",
-        "wri-lawani-gprtu-history"
+        "wri-lawani-gprtu-history",
+        "kng-new-juaben",
+        "kng-oguaa",
+        "kng-sekondi",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -1546,7 +1662,8 @@
           "license": "CC BY-NC 4.0",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/1929-first-lorry-parks/"
     },
     {
       "id": "trn-1934-motor-traffic-ordinance",
@@ -1569,7 +1686,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/1934-motor-traffic-ordinance/"
     },
     {
       "id": "trn-1937-drivers-strike",
@@ -1588,7 +1706,16 @@
       "summary": "After a mass meeting at Korle Gonno on 21 November 1937, motor unions across the colony struck from the next day. Delegates came from Asamankese, Suhum, Nsawam, Swedru, Prampram, Teshie, Nungua, British Togoland and other towns. The strike overlapped with the cocoa hold-up that had begun in October, so it has often been treated as part of it.",
       "relatedIds": [
         "trn-1934-motor-traffic-ordinance",
-        "wri-lawani-gprtu-history"
+        "wri-lawani-gprtu-history",
+        "his-british-togoland",
+        "pln-korle-gonno",
+        "pln-asamankese",
+        "kng-prampram",
+        "pln-suhum",
+        "pln-nsawam",
+        "pln-agona-swedru",
+        "kng-teshie",
+        "kng-nungua"
       ],
       "sources": [
         {
@@ -1598,7 +1725,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/1937-drivers-strike/"
     },
     {
       "id": "trn-1940-pirate-lorries-labadi",
@@ -1615,7 +1743,9 @@
       "summary": "On 31 May 1940 the President of the Accra Town Council complained to the Colonial Secretary that 'pirate passenger lorries' were carrying fares between Accra and Labadi. Jennifer Hart traces the trotro to drivers like these, whom officials condemned as pirates through the 1930s and 1940s.",
       "relatedIds": [
         "trn-trotro",
-        "wri-hart-automobility-technopolitics"
+        "wri-hart-automobility-technopolitics",
+        "pln-accra",
+        "kng-la"
       ],
       "sources": [
         {
@@ -1632,7 +1762,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2018"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/1940-pirate-lorries-labadi/"
     },
     {
       "id": "trn-1958-bookmen-banned",
@@ -1655,7 +1786,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2021"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/1958-bookmen-banned/"
     },
     {
       "id": "trn-1960-field-lorry-slogans",
@@ -1672,7 +1804,8 @@
       "summary": "Margaret Field's Search for Security, published in 1960 from case reports of shrine visitors in Asante in 1956, was one of the first works to explain lorry inscriptions to western readers. Many texts in her collection answer envy in blunt terms, and van der Geest drew on it for his own study.",
       "relatedIds": [
         "wri-van-der-geest-lorry-inscriptions",
-        "wri-date-bah-vehicle-inscriptions"
+        "wri-date-bah-vehicle-inscriptions",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -1682,7 +1815,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/1960-field-lorry-slogans/"
     },
     {
       "id": "trn-1965-state-transport-corporation",
@@ -1702,7 +1836,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/1965-state-transport-corporation/"
     },
     {
       "id": "trn-1967-gprtu-founded",
@@ -1718,7 +1853,8 @@
       "relatedIds": [
         "trn-gprtu",
         "trn-gold-coast-motor-union",
-        "wri-lawani-gprtu-history"
+        "wri-lawani-gprtu-history",
+        "lif-joseph-ankrah"
       ],
       "sources": [
         {
@@ -1735,7 +1871,8 @@
           "license": "CC BY-SA 4.0",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/1967-gprtu-founded/"
     },
     {
       "id": "trn-1990s-second-hand-vans",
@@ -1765,7 +1902,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2023"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/1990s-second-hand-vans/"
     },
     {
       "id": "trn-2003-metro-mass-transit",
@@ -1777,7 +1915,8 @@
       "peopleIds": [],
       "summary": "After a pilot service in Accra in October 2002, Metro Mass Transit was incorporated in March 2003 to replace the bankrupt Omnibus Service Authority. The government holds 45 per cent of the shares and six institutions, SSNIT, SIC, NIB, ADB, GOIL and Prudential Bank, hold the other 55.",
       "relatedIds": [
-        "trn-metro-mass-bus"
+        "trn-metro-mass-bus",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1808,7 +1947,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2018"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/2003-metro-mass-transit/"
     },
     {
       "id": "trn-2012-okada-ban",
@@ -1832,7 +1972,8 @@
           "license": "CC BY 4.0",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/2012-okada-ban/"
     },
     {
       "id": "trn-2025-okada-legalised",
@@ -1871,7 +2012,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/2025-okada-legalised/"
     },
     {
       "id": "trn-2026-road-traffic-regulations",
@@ -1901,7 +2043,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/2026-road-traffic-regulations/"
     },
     {
       "id": "trn-slogan-onyame-bekyere",
@@ -1921,7 +2064,8 @@
         }
       ],
       "relatedIds": [
-        "wri-van-der-geest-lorry-inscriptions"
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu"
       ],
       "sources": [
         {
@@ -1932,7 +2076,8 @@
           "year": "2009"
         }
       ],
-      "year": "1985"
+      "year": "1985",
+      "url": "https://ghanacommons.org/transport/slogan-onyame-bekyere/"
     },
     {
       "id": "trn-slogan-otan-nni-aduru",
@@ -1963,7 +2108,8 @@
           "year": "2009"
         }
       ],
-      "year": "1985"
+      "year": "1985",
+      "url": "https://ghanacommons.org/transport/slogan-otan-nni-aduru/"
     },
     {
       "id": "trn-slogan-aho-ya",
@@ -1994,7 +2140,8 @@
           "year": "2009"
         }
       ],
-      "year": "1985"
+      "year": "1985",
+      "url": "https://ghanacommons.org/transport/slogan-aho-ya/"
     },
     {
       "id": "trn-slogan-odo-ye-owu",
@@ -2025,7 +2172,8 @@
           "year": "2009"
         }
       ],
-      "year": "1985"
+      "year": "1985",
+      "url": "https://ghanacommons.org/transport/slogan-odo-ye-owu/"
     },
     {
       "id": "trn-slogan-sea-never-dry",
@@ -2054,7 +2202,8 @@
           "year": "2009"
         }
       ],
-      "year": "1985"
+      "year": "1985",
+      "url": "https://ghanacommons.org/transport/slogan-sea-never-dry/"
     },
     {
       "id": "trn-slogan-abele",
@@ -2087,7 +2236,8 @@
           "year": "2009"
         }
       ],
-      "year": "1985"
+      "year": "1985",
+      "url": "https://ghanacommons.org/transport/slogan-abele/"
     },
     {
       "id": "trn-slogan-wano-pe-asem",
@@ -2113,7 +2263,8 @@
       ],
       "relatedIds": [
         "wri-van-der-geest-lorry-inscriptions",
-        "wri-eshun-tarkwa-vehicle-inscriptions"
+        "wri-eshun-tarkwa-vehicle-inscriptions",
+        "pln-tarkwa"
       ],
       "sources": [
         {
@@ -2131,7 +2282,8 @@
           "year": "2018"
         }
       ],
-      "year": "1985"
+      "year": "1985",
+      "url": "https://ghanacommons.org/transport/slogan-wano-pe-asem/"
     },
     {
       "id": "trn-slogan-ofie-mmosia",
@@ -2162,7 +2314,8 @@
           "year": "2009"
         }
       ],
-      "year": "1985"
+      "year": "1985",
+      "url": "https://ghanacommons.org/transport/slogan-ofie-mmosia/"
     },
     {
       "id": "trn-slogan-abusua-ye-dom",
@@ -2193,7 +2346,8 @@
           "year": "2009"
         }
       ],
-      "year": "1985"
+      "year": "1985",
+      "url": "https://ghanacommons.org/transport/slogan-abusua-ye-dom/"
     },
     {
       "id": "trn-slogan-abuburo-nkosua",
@@ -2224,7 +2378,8 @@
           "year": "2009"
         }
       ],
-      "year": "1985"
+      "year": "1985",
+      "url": "https://ghanacommons.org/transport/slogan-abuburo-nkosua/"
     },
     {
       "id": "trn-slogan-enye-sei-ara",
@@ -2255,7 +2410,8 @@
           "year": "2009"
         }
       ],
-      "year": "1985"
+      "year": "1985",
+      "url": "https://ghanacommons.org/transport/slogan-enye-sei-ara/"
     },
     {
       "id": "trn-slogan-sika-nti",
@@ -2286,7 +2442,8 @@
           "year": "2009"
         }
       ],
-      "year": "1985"
+      "year": "1985",
+      "url": "https://ghanacommons.org/transport/slogan-sika-nti/"
     },
     {
       "id": "trn-slogan-onyame-nnae",
@@ -2316,7 +2473,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-onyame-nnae/"
     },
     {
       "id": "trn-slogan-obi-mmodenbo",
@@ -2346,7 +2504,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-obi-mmodenbo/"
     },
     {
       "id": "trn-slogan-anyway",
@@ -2378,7 +2537,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-anyway/"
     },
     {
       "id": "trn-slogan-observers-are-worried",
@@ -2396,7 +2556,8 @@
         }
       ],
       "relatedIds": [
-        "wri-van-der-geest-lorry-inscriptions"
+        "wri-van-der-geest-lorry-inscriptions",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -2406,7 +2567,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-observers-are-worried/"
     },
     {
       "id": "trn-slogan-i-shall-return",
@@ -2424,7 +2586,8 @@
         }
       ],
       "relatedIds": [
-        "wri-van-der-geest-lorry-inscriptions"
+        "wri-van-der-geest-lorry-inscriptions",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2435,7 +2598,8 @@
           "year": "2009"
         }
       ],
-      "year": "1979"
+      "year": "1979",
+      "url": "https://ghanacommons.org/transport/slogan-i-shall-return/"
     },
     {
       "id": "trn-slogan-aboa-a-onni-dua",
@@ -2465,7 +2629,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-aboa-a-onni-dua/"
     },
     {
       "id": "trn-slogan-kakra-yebedi-nti",
@@ -2495,7 +2660,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-kakra-yebedi-nti/"
     },
     {
       "id": "trn-slogan-allah-sarakyi",
@@ -2525,7 +2691,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-allah-sarakyi/"
     },
     {
       "id": "trn-slogan-jar-bless",
@@ -2554,7 +2721,8 @@
           "year": "2009"
         }
       ],
-      "year": "1985"
+      "year": "1985",
+      "url": "https://ghanacommons.org/transport/slogan-jar-bless/"
     },
     {
       "id": "trn-slogan-bisa-awurade",
@@ -2577,7 +2745,9 @@
       ],
       "relatedIds": [
         "wri-asafo-adjei-sekondi-vehicle-landscape",
-        "wri-eshun-tarkwa-vehicle-inscriptions"
+        "wri-eshun-tarkwa-vehicle-inscriptions",
+        "pln-takoradi",
+        "pln-tarkwa"
       ],
       "sources": [
         {
@@ -2595,7 +2765,8 @@
           "year": "2018"
         }
       ],
-      "year": "2023"
+      "year": "2023",
+      "url": "https://ghanacommons.org/transport/slogan-bisa-awurade/"
     },
     {
       "id": "trn-slogan-megyefo-te-ase",
@@ -2617,7 +2788,8 @@
         }
       ],
       "relatedIds": [
-        "wri-asafo-adjei-sekondi-vehicle-landscape"
+        "wri-asafo-adjei-sekondi-vehicle-landscape",
+        "pln-takoradi"
       ],
       "sources": [
         {
@@ -2628,7 +2800,8 @@
           "year": "2025"
         }
       ],
-      "year": "2023"
+      "year": "2023",
+      "url": "https://ghanacommons.org/transport/slogan-megyefo-te-ase/"
     },
     {
       "id": "trn-slogan-nhyira-nka-boafo",
@@ -2650,7 +2823,8 @@
         }
       ],
       "relatedIds": [
-        "wri-asafo-adjei-sekondi-vehicle-landscape"
+        "wri-asafo-adjei-sekondi-vehicle-landscape",
+        "pln-takoradi"
       ],
       "sources": [
         {
@@ -2661,7 +2835,8 @@
           "year": "2025"
         }
       ],
-      "year": "2023"
+      "year": "2023",
+      "url": "https://ghanacommons.org/transport/slogan-nhyira-nka-boafo/"
     },
     {
       "id": "trn-slogan-dwen-adwen-pa",
@@ -2683,7 +2858,8 @@
         }
       ],
       "relatedIds": [
-        "wri-asafo-adjei-sekondi-vehicle-landscape"
+        "wri-asafo-adjei-sekondi-vehicle-landscape",
+        "pln-takoradi"
       ],
       "sources": [
         {
@@ -2694,7 +2870,8 @@
           "year": "2025"
         }
       ],
-      "year": "2023"
+      "year": "2023",
+      "url": "https://ghanacommons.org/transport/slogan-dwen-adwen-pa/"
     },
     {
       "id": "trn-slogan-wo-ye-wo-ho-se-adofo",
@@ -2716,7 +2893,8 @@
         }
       ],
       "relatedIds": [
-        "wri-asafo-adjei-sekondi-vehicle-landscape"
+        "wri-asafo-adjei-sekondi-vehicle-landscape",
+        "pln-takoradi"
       ],
       "sources": [
         {
@@ -2727,7 +2905,8 @@
           "year": "2025"
         }
       ],
-      "year": "2023"
+      "year": "2023",
+      "url": "https://ghanacommons.org/transport/slogan-wo-ye-wo-ho-se-adofo/"
     },
     {
       "id": "trn-slogan-life-is-not-a-race",
@@ -2747,7 +2926,8 @@
         }
       ],
       "relatedIds": [
-        "wri-asafo-adjei-sekondi-vehicle-landscape"
+        "wri-asafo-adjei-sekondi-vehicle-landscape",
+        "pln-takoradi"
       ],
       "sources": [
         {
@@ -2758,7 +2938,8 @@
           "year": "2025"
         }
       ],
-      "year": "2023"
+      "year": "2023",
+      "url": "https://ghanacommons.org/transport/slogan-life-is-not-a-race/"
     },
     {
       "id": "trn-slogan-fear-not",
@@ -2779,7 +2960,9 @@
       ],
       "relatedIds": [
         "wri-eshun-tarkwa-vehicle-inscriptions",
-        "wri-asafo-adjei-sekondi-vehicle-landscape"
+        "wri-asafo-adjei-sekondi-vehicle-landscape",
+        "pln-takoradi",
+        "pln-tarkwa"
       ],
       "sources": [
         {
@@ -2803,7 +2986,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2007"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-fear-not/"
     },
     {
       "id": "trn-slogan-naagode-allah",
@@ -2825,7 +3009,8 @@
         }
       ],
       "relatedIds": [
-        "wri-eshun-tarkwa-vehicle-inscriptions"
+        "wri-eshun-tarkwa-vehicle-inscriptions",
+        "lng-hausa"
       ],
       "sources": [
         {
@@ -2836,7 +3021,8 @@
           "year": "2018"
         }
       ],
-      "year": "2018"
+      "year": "2018",
+      "url": "https://ghanacommons.org/transport/slogan-naagode-allah/"
     },
     {
       "id": "trn-slogan-zaman-lafiya",
@@ -2858,7 +3044,8 @@
         }
       ],
       "relatedIds": [
-        "wri-eshun-tarkwa-vehicle-inscriptions"
+        "wri-eshun-tarkwa-vehicle-inscriptions",
+        "pln-tarkwa"
       ],
       "sources": [
         {
@@ -2869,7 +3056,8 @@
           "year": "2018"
         }
       ],
-      "year": "2018"
+      "year": "2018",
+      "url": "https://ghanacommons.org/transport/slogan-zaman-lafiya/"
     },
     {
       "id": "trn-slogan-allah-baka-lada",
@@ -2891,7 +3079,8 @@
         }
       ],
       "relatedIds": [
-        "wri-eshun-tarkwa-vehicle-inscriptions"
+        "wri-eshun-tarkwa-vehicle-inscriptions",
+        "pln-tarkwa"
       ],
       "sources": [
         {
@@ -2902,7 +3091,8 @@
           "year": "2018"
         }
       ],
-      "year": "2018"
+      "year": "2018",
+      "url": "https://ghanacommons.org/transport/slogan-allah-baka-lada/"
     },
     {
       "id": "trn-slogan-yesu-mo",
@@ -2924,7 +3114,8 @@
         }
       ],
       "relatedIds": [
-        "wri-eshun-tarkwa-vehicle-inscriptions"
+        "wri-eshun-tarkwa-vehicle-inscriptions",
+        "pln-tarkwa"
       ],
       "sources": [
         {
@@ -2935,7 +3126,8 @@
           "year": "2018"
         }
       ],
-      "year": "2018"
+      "year": "2018",
+      "url": "https://ghanacommons.org/transport/slogan-yesu-mo/"
     },
     {
       "id": "trn-slogan-if-7-plus-2-is-11",
@@ -2955,7 +3147,8 @@
         }
       ],
       "relatedIds": [
-        "wri-eshun-tarkwa-vehicle-inscriptions"
+        "wri-eshun-tarkwa-vehicle-inscriptions",
+        "pln-tarkwa"
       ],
       "sources": [
         {
@@ -2966,7 +3159,8 @@
           "year": "2018"
         }
       ],
-      "year": "2018"
+      "year": "2018",
+      "url": "https://ghanacommons.org/transport/slogan-if-7-plus-2-is-11/"
     },
     {
       "id": "trn-slogan-vote-for-god",
@@ -2986,7 +3180,10 @@
         }
       ],
       "relatedIds": [
-        "wri-kenin-ghanaian-values-in-motion"
+        "wri-kenin-ghanaian-values-in-motion",
+        "pln-accra",
+        "pln-madina",
+        "trn-slogan-god-dey"
       ],
       "sources": [
         {
@@ -2996,7 +3193,8 @@
           "license": "CC BY-NC-ND 4.0",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-vote-for-god/"
     },
     {
       "id": "trn-slogan-god-dey",
@@ -3026,7 +3224,8 @@
           "license": "CC BY-NC-ND 4.0",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-god-dey/"
     },
     {
       "id": "trn-slogan-accra-stay-by-plan",
@@ -3046,7 +3245,8 @@
         }
       ],
       "relatedIds": [
-        "wri-kenin-ghanaian-values-in-motion"
+        "wri-kenin-ghanaian-values-in-motion",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -3056,7 +3256,8 @@
           "license": "CC BY-NC-ND 4.0",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-accra-stay-by-plan/"
     },
     {
       "id": "trn-slogan-no-food-for-lazy-man",
@@ -3076,7 +3277,8 @@
         }
       ],
       "relatedIds": [
-        "wri-kenin-ghanaian-values-in-motion"
+        "wri-kenin-ghanaian-values-in-motion",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -3086,7 +3288,8 @@
           "license": "CC BY-NC-ND 4.0",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-no-food-for-lazy-man/"
     },
     {
       "id": "trn-slogan-envy-no-man",
@@ -3107,7 +3310,8 @@
       ],
       "relatedIds": [
         "wri-van-der-geest-lorry-inscriptions",
-        "wri-kenin-ghanaian-values-in-motion"
+        "wri-kenin-ghanaian-values-in-motion",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -3125,7 +3329,8 @@
           "year": "2024"
         }
       ],
-      "year": "1985"
+      "year": "1985",
+      "url": "https://ghanacommons.org/transport/slogan-envy-no-man/"
     },
     {
       "id": "trn-slogan-alhamdu-lillah",
@@ -3149,7 +3354,9 @@
       ],
       "relatedIds": [
         "wri-kenin-ghanaian-values-in-motion",
-        "wri-eshun-tarkwa-vehicle-inscriptions"
+        "wri-eshun-tarkwa-vehicle-inscriptions",
+        "pln-accra",
+        "pln-tarkwa"
       ],
       "sources": [
         {
@@ -3166,7 +3373,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2018"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-alhamdu-lillah/"
     },
     {
       "id": "trn-slogan-mv-labadi",
@@ -3199,7 +3407,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2007"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-mv-labadi/"
     },
     {
       "id": "trn-slogan-modin-sane",
@@ -3221,7 +3430,9 @@
         }
       ],
       "relatedIds": [
-        "wri-feld-por-por-liner-notes"
+        "wri-feld-por-por-liner-notes",
+        "pln-accra",
+        "crf-paa-joe"
       ],
       "sources": [
         {
@@ -3231,7 +3442,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2007"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-modin-sane/"
     },
     {
       "id": "trn-slogan-no-condition-is-permanent",
@@ -3251,7 +3463,9 @@
         }
       ],
       "relatedIds": [
-        "wri-feld-por-por-liner-notes"
+        "wri-feld-por-por-liner-notes",
+        "trn-slogan-enye-sei-ara",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -3261,7 +3475,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2007"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-no-condition-is-permanent/"
     },
     {
       "id": "trn-slogan-wages-of-sin-is-death",
@@ -3280,7 +3495,8 @@
       ],
       "relatedIds": [
         "wri-hart-african-automobility",
-        "trn-mammy-wagon"
+        "trn-mammy-wagon",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -3291,7 +3507,8 @@
           "year": "2018"
         }
       ],
-      "year": "1971"
+      "year": "1971",
+      "url": "https://ghanacommons.org/transport/slogan-wages-of-sin-is-death/"
     }
   ]
 }

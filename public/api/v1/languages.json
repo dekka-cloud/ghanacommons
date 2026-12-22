@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "languages",
   "count": 105,
-  "generatedAt": "2026-12-22T16:14:29.012Z",
+  "generatedAt": "2026-12-22T16:23:07.679Z",
   "data": [
     {
       "id": "lng-akan",
@@ -114,7 +114,14 @@
         "lng-akyem",
         "lng-kwahu",
         "lng-wasa",
-        "lng-akan-orthography"
+        "lng-akan-orthography",
+        "lif-johann-gottlieb-christaller",
+        "kng-akyem-bosome",
+        "kng-asante",
+        "kng-akuapem",
+        "kng-agona",
+        "kng-ahafo",
+        "kng-kwahu"
       ],
       "sources": [
         {
@@ -141,7 +148,8 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/110/data-dictionary/F9",
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/akan/"
     },
     {
       "id": "lng-asante-twi",
@@ -207,7 +215,14 @@
         "nam-asante-family",
         "lng-akan",
         "lng-akan-orthography",
-        "lng-ghanaian-language-orthographies"
+        "lng-ghanaian-language-orthographies",
+        "lng-akuapem-twi",
+        "kng-asante",
+        "lng-akyem",
+        "kng-kwahu",
+        "pln-accra",
+        "kng-akuapem",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -261,7 +276,8 @@
           "url": "https://en.wikipedia.org/wiki/Twi-Fante_language",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/asante-twi/"
     },
     {
       "id": "lng-akuapem-twi",
@@ -327,7 +343,13 @@
         "lng-akan-orthography",
         "lng-larteh",
         "lng-cherepon",
-        "lng-ghanaian-language-orthographies"
+        "lng-ghanaian-language-orthographies",
+        "lif-johann-gottlieb-christaller",
+        "lif-theophilus-opoku",
+        "lif-david-asante",
+        "kng-akuapem",
+        "lng-ghanaian-english",
+        "lng-akyem"
       ],
       "sources": [
         {
@@ -368,7 +390,8 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/110/data-dictionary/F9",
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/akuapem-twi/"
     },
     {
       "id": "lng-fante",
@@ -438,7 +461,11 @@
         "nam-fante-mon",
         "lng-akan",
         "lng-akan-orthography",
-        "lng-ghanaian-language-orthographies"
+        "lng-ghanaian-language-orthographies",
+        "kng-agona",
+        "kng-anomabo",
+        "kng-gomoa",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -485,7 +512,8 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/110/data-dictionary/F9",
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/fante/"
     },
     {
       "id": "lng-bono",
@@ -535,7 +563,10 @@
         "nam-bono-sun",
         "nam-bono-mon",
         "nam-bono-tue",
-        "lng-akan"
+        "lng-akan",
+        "lng-asante-twi",
+        "kng-sunyani",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -562,7 +593,8 @@
           "url": "https://find.bible/bibles/ABRBSG/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/bono/"
     },
     {
       "id": "lng-akyem",
@@ -593,7 +625,14 @@
       "people": [],
       "relatedIds": [
         "nam-akyem-family",
-        "lng-akan"
+        "lng-akan",
+        "lif-johann-gottlieb-christaller",
+        "kng-akyem-bosome",
+        "lng-asante-twi",
+        "kng-akyem-kotoku",
+        "kng-asante",
+        "kng-kwahu",
+        "kng-akuapem"
       ],
       "sources": [
         {
@@ -614,7 +653,8 @@
           "url": "https://en.wikipedia.org/wiki/Akuapem_Twi",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/akyem/"
     },
     {
       "id": "lng-kwahu",
@@ -651,7 +691,11 @@
       "people": [],
       "relatedIds": [
         "nam-kwahu-family",
-        "lng-akan"
+        "lng-akan",
+        "nat-lake-volta",
+        "kng-kwahu",
+        "kng-asante",
+        "lng-akyem"
       ],
       "sources": [
         {
@@ -666,7 +710,8 @@
           "url": "https://glottolog.org/resource/languoid/id/akan1250",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/kwahu/"
     },
     {
       "id": "lng-wasa",
@@ -694,7 +739,8 @@
       "words": [],
       "people": [],
       "relatedIds": [
-        "lng-akan"
+        "lng-akan",
+        "lng-bono"
       ],
       "sources": [
         {
@@ -715,7 +761,8 @@
           "url": "https://find.bible/bibles/WSSMFG/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/wasa/"
     },
     {
       "id": "lng-ewe",
@@ -865,7 +912,8 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/110/data-dictionary/F9",
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/ewe/"
     },
     {
       "id": "lng-anlo-ewe",
@@ -931,7 +979,8 @@
           "url": "https://glottolog.org/resource/languoid/id/ewee1241",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/anlo-ewe/"
     },
     {
       "id": "lng-ho-ewe",
@@ -968,7 +1017,9 @@
         "sto-ewe-the-spider-and-the-grinding-stone",
         "sto-ewe-sehle-and-her-catfish-husband",
         "sto-ewe-the-seven-hunters-and-toini",
-        "lng-ewe"
+        "lng-ewe",
+        "kng-akpini",
+        "kng-asogli"
       ],
       "sources": [
         {
@@ -989,7 +1040,8 @@
           "url": "https://find.bible/bibles/EWEECV/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/ho-ewe/"
     },
     {
       "id": "lng-ga",
@@ -1079,7 +1131,9 @@
         "nam-ga-wed",
         "nam-ga-thu",
         "lng-dangme",
-        "lng-ghanaian-language-orthographies"
+        "lng-ghanaian-language-orthographies",
+        "lng-asante-twi",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -1134,7 +1188,8 @@
           "url": "https://lughayangu.com/post/common-ga-phrases-and-their-meaning",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/ga/"
     },
     {
       "id": "lng-dangme",
@@ -1200,7 +1255,10 @@
         "lng-ada-dangme",
         "lng-ga",
         "lng-agotime",
-        "lng-ghanaian-language-orthographies"
+        "lng-ghanaian-language-orthographies",
+        "kng-prampram",
+        "pln-accra",
+        "kng-ningo"
       ],
       "sources": [
         {
@@ -1240,7 +1298,8 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/110/data-dictionary/F9",
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/dangme/"
     },
     {
       "id": "lng-klogbi",
@@ -1298,7 +1357,8 @@
           "year": "1939",
           "license": "Public domain"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/klogbi/"
     },
     {
       "id": "lng-ada-dangme",
@@ -1324,7 +1384,11 @@
       "words": [],
       "people": [],
       "relatedIds": [
-        "lng-dangme"
+        "lng-dangme",
+        "kng-krobo",
+        "kng-prampram",
+        "kng-ningo",
+        "lng-klogbi"
       ],
       "sources": [
         {
@@ -1339,7 +1403,8 @@
           "url": "https://en.wikipedia.org/wiki/Dangme_language",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/ada-dangme/"
     },
     {
       "id": "lng-dagbani",
@@ -1429,7 +1494,13 @@
         "lng-mampruli",
         "lng-ajami",
         "lng-africa-alphabet",
-        "lng-ghanaian-language-orthographies"
+        "lng-ghanaian-language-orthographies",
+        "lif-ibrahim-mahama",
+        "pln-sogakope",
+        "kng-dagbon",
+        "lng-arabic",
+        "pln-yendi",
+        "kng-nanun"
       ],
       "sources": [
         {
@@ -1483,7 +1554,8 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/110/data-dictionary/F9",
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/dagbani/"
     },
     {
       "id": "lng-nanuni",
@@ -1509,7 +1581,12 @@
       "words": [],
       "people": [],
       "relatedIds": [
-        "lng-dagbani"
+        "lng-dagbani",
+        "pln-bimbilla",
+        "lng-mampruli",
+        "lng-konkomba",
+        "kng-nanun",
+        "kng-dagbon"
       ],
       "sources": [
         {
@@ -1524,7 +1601,8 @@
           "url": "https://en.wikipedia.org/wiki/Dagbani_language",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/nanuni/"
     },
     {
       "id": "lng-dagaare",
@@ -1596,7 +1674,8 @@
         "lng-wali",
         "lng-southern-birifor",
         "lng-safaliba",
-        "lng-ghanaian-language-orthographies"
+        "lng-ghanaian-language-orthographies",
+        "lng-dyula"
       ],
       "sources": [
         {
@@ -1648,7 +1727,8 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/110/data-dictionary/F9",
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/dagaare/"
     },
     {
       "id": "lng-gonja",
@@ -1753,7 +1833,8 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/110/data-dictionary/F9",
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/gonja/"
     },
     {
       "id": "lng-kasem",
@@ -1812,7 +1893,9 @@
         "nam-kasem-gwala",
         "nam-kasem-gwala-defiance",
         "nam-kasem-prefix",
-        "lng-ghanaian-language-orthographies"
+        "lng-ghanaian-language-orthographies",
+        "kng-navrongo",
+        "lng-farefare"
       ],
       "sources": [
         {
@@ -1853,7 +1936,8 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/110/data-dictionary/F9",
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/kasem/"
     },
     {
       "id": "lng-nzema",
@@ -1911,7 +1995,10 @@
         "lng-anyin",
         "lng-ahanta",
         "lng-jwira-pepesa",
-        "lng-ghanaian-language-orthographies"
+        "lng-ghanaian-language-orthographies",
+        "pln-half-assini",
+        "pln-nkroful",
+        "pln-beyin"
       ],
       "sources": [
         {
@@ -1951,7 +2038,8 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/110/data-dictionary/F9",
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/nzema/"
     },
     {
       "id": "lng-farefare",
@@ -2020,7 +2108,14 @@
         "sto-frafra-something-worse-than-death",
         "nam-frafra-circ",
         "nam-nankani-aiyamaga",
-        "nam-nankani-animals"
+        "nam-nankani-animals",
+        "kng-bolgatanga",
+        "kng-okyeame",
+        "lng-moore",
+        "lng-kasem",
+        "lng-nankani",
+        "lng-nabit",
+        "lng-talni"
       ],
       "sources": [
         {
@@ -2060,7 +2155,8 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/110/data-dictionary/F9",
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/farefare/"
     },
     {
       "id": "lng-nankani",
@@ -2088,7 +2184,9 @@
       "words": [],
       "people": [],
       "relatedIds": [
-        "sto-frafra-the-crocodile-that-carried-the-old-man-across-the-volta"
+        "sto-frafra-the-crocodile-that-carried-the-old-man-across-the-volta",
+        "lng-farefare",
+        "lng-kasem"
       ],
       "sources": [
         {
@@ -2103,7 +2201,8 @@
           "url": "https://glottolog.org/resource/languoid/id/fare1241",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/nankani/"
     },
     {
       "id": "lng-kusaal",
@@ -2172,7 +2271,8 @@
         "prv-kus-bunyaang",
         "nam-kusaal-wed",
         "nam-kusaal-first",
-        "nam-kusaal-proverbial"
+        "nam-kusaal-proverbial",
+        "kng-bawku"
       ],
       "sources": [
         {
@@ -2205,7 +2305,8 @@
           "url": "http://users.elite.net/runner/jennifers/Greetings%20K.htm",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/kusaal/"
     },
     {
       "id": "lng-mampruli",
@@ -2270,7 +2371,17 @@
         "sto-mamprusi-yantaure-and-the-ruling-house-of-nalerigu",
         "nam-mamprusi-wed",
         "nam-mamprusi-sat",
-        "lng-dagbani"
+        "lng-dagbani",
+        "pln-nakpanduri",
+        "pln-nalerigu",
+        "pln-walewale",
+        "pln-gambaga",
+        "kng-nanun",
+        "lng-kamara",
+        "lng-hanga",
+        "lng-kusaal",
+        "lng-nabit",
+        "lng-talni"
       ],
       "sources": [
         {
@@ -2309,7 +2420,8 @@
           "url": "https://baptistmedicalcenter.org/wp-content/uploads/2007/12/bmc-learn-mampruli.pdf",
           "license": "No licence stated. Credited to Baptist Medical Centre, Nalerigu and used as fair use."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/mampruli/"
     },
     {
       "id": "lng-buli",
@@ -2368,7 +2480,13 @@
         "sto-builsa-akana-the-blacksmith-and-the-name-of-kanjaga",
         "nam-buli-sun",
         "nam-buli-mon",
-        "nam-buli-tue"
+        "nam-buli-tue",
+        "pln-chuchuliga",
+        "kng-navrongo",
+        "pln-sandema",
+        "pln-wiaga",
+        "lng-konni",
+        "lng-kasem"
       ],
       "sources": [
         {
@@ -2396,7 +2514,8 @@
           "year": "2020",
           "license": "No licence stated. Credited to Buluk and used as fair use."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/buli/"
     },
     {
       "id": "lng-konni",
@@ -2430,7 +2549,9 @@
       "relatedIds": [
         "dir-koma-dictionary",
         "nam-koma-newborn",
-        "nam-koma-twins"
+        "nam-koma-twins",
+        "lng-mampruli",
+        "lng-hanga"
       ],
       "sources": [
         {
@@ -2451,7 +2572,8 @@
           "url": "https://find.bible/bibles/KMAWBT/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/konni/"
     },
     {
       "id": "lng-konkomba",
@@ -2517,7 +2639,12 @@
         "sto-konkomba-a-man-should-love-his-wives-equally",
         "sto-konkomba-an-orphans-tears",
         "nam-konkomba-proverbial",
-        "nam-konkomba-uwumbor"
+        "nam-konkomba-uwumbor",
+        "lng-bimoba",
+        "lng-ntcham",
+        "lng-bono",
+        "kng-ahafo",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2557,7 +2684,8 @@
           "url": "http://users.elite.net/runner/jennifers/Greetings%20K.htm",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/konkomba/"
     },
     {
       "id": "lng-bimoba",
@@ -2599,7 +2727,9 @@
         "dir-bimoba-dictionary",
         "nam-bimoba-days",
         "nam-bimoba-koant",
-        "nam-bimoba-koant-chief"
+        "nam-bimoba-koant-chief",
+        "lng-konkomba",
+        "lng-ntcham"
       ],
       "sources": [
         {
@@ -2626,7 +2756,8 @@
           "url": "https://find.bible/bibles/BIMWBT/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/bimoba/"
     },
     {
       "id": "lng-ntcham",
@@ -2707,7 +2838,8 @@
           "year": "2010",
           "license": "No licence stated. Credited to Peace Corps Togo and used as fair use."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/ntcham/"
     },
     {
       "id": "lng-tem",
@@ -2747,7 +2879,13 @@
       ],
       "people": [],
       "relatedIds": [
-        "plc-nima-market"
+        "plc-nima-market",
+        "lng-arabic",
+        "pln-madina",
+        "pln-dodowa",
+        "kng-gbi",
+        "pln-dambai",
+        "lng-chala"
       ],
       "sources": [
         {
@@ -2781,7 +2919,8 @@
           "year": "2010",
           "license": "No licence stated. Credited to Peace Corps Togo and used as fair use."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/tem/"
     },
     {
       "id": "lng-kabiye",
@@ -2837,7 +2976,8 @@
           "url": "https://find.bible/bibles/KBPABT/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/kabiye/"
     },
     {
       "id": "lng-nawdm",
@@ -2864,7 +3004,9 @@
       "steps": [],
       "words": [],
       "people": [],
-      "relatedIds": [],
+      "relatedIds": [
+        "pln-accra"
+      ],
       "sources": [
         {
           "title": "Nawdm language",
@@ -2884,7 +3026,8 @@
           "url": "https://find.bible/bibles/NMZWSB/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/nawdm/"
     },
     {
       "id": "lng-talni",
@@ -2912,7 +3055,11 @@
       "relatedIds": [
         "sto-talensi-how-the-chiefs-of-tongo-came-from-mamprugu",
         "nam-talen-yin",
-        "nam-talen-yin-vehicle"
+        "nam-talen-yin-vehicle",
+        "lng-farefare",
+        "lng-mampruli",
+        "kng-mamprugu",
+        "pln-tongo"
       ],
       "sources": [
         {
@@ -2933,7 +3080,8 @@
           "url": "https://en.wikipedia.org/wiki/Farefare_language",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/talni/"
     },
     {
       "id": "lng-nabit",
@@ -2962,7 +3110,9 @@
       "words": [],
       "people": [],
       "relatedIds": [
-        "sto-nabdam-loro-and-zan-and-the-chieftainship-of-thorns"
+        "sto-nabdam-loro-and-zan-and-the-chieftainship-of-thorns",
+        "lng-farefare",
+        "kng-nangodi"
       ],
       "sources": [
         {
@@ -2983,7 +3133,8 @@
           "url": "https://en.wikipedia.org/wiki/Farefare_language",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/nabit/"
     },
     {
       "id": "lng-moore",
@@ -3012,7 +3163,10 @@
       "relatedIds": [
         "wri-rattray-mole-grammar",
         "nam-mossi-wende-plea",
-        "nam-mossi-wende-trust"
+        "nam-mossi-wende-trust",
+        "lng-farefare",
+        "lng-dagbani",
+        "lng-kantosi"
       ],
       "sources": [
         {
@@ -3027,7 +3181,8 @@
           "url": "https://glottolog.org/resource/languoid/id/moss1236",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/moore/"
     },
     {
       "id": "lng-bissa",
@@ -3070,7 +3225,10 @@
         }
       ],
       "people": [],
-      "relatedIds": [],
+      "relatedIds": [
+        "lng-moore",
+        "lng-dyula"
+      ],
       "sources": [
         {
           "title": "Bissa language",
@@ -3103,7 +3261,8 @@
           "year": "2018",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/bissa/"
     },
     {
       "id": "lng-hanga",
@@ -3130,7 +3289,12 @@
       "people": [],
       "relatedIds": [
         "dir-hanga-dictionary",
-        "lng-tampulma"
+        "lng-tampulma",
+        "lng-mampruli",
+        "lng-kamara",
+        "lng-dagbani",
+        "pln-damongo",
+        "lng-konni"
       ],
       "sources": [
         {
@@ -3151,7 +3315,8 @@
           "url": "https://en.wikipedia.org/wiki/Mampruli_language",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/hanga/"
     },
     {
       "id": "lng-kamara",
@@ -3174,7 +3339,12 @@
       "words": [],
       "people": [],
       "relatedIds": [
-        "lng-tampulma"
+        "lng-tampulma",
+        "lng-safaliba",
+        "lng-mampruli",
+        "lng-hanga",
+        "lng-dagbani",
+        "kng-nanun"
       ],
       "sources": [
         {
@@ -3201,7 +3371,8 @@
           "url": "https://en.wikipedia.org/wiki/Mampruli_language",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/kamara/"
     },
     {
       "id": "lng-kantosi",
@@ -3227,7 +3398,10 @@
       "steps": [],
       "words": [],
       "people": [],
-      "relatedIds": [],
+      "relatedIds": [
+        "lng-moore",
+        "lng-paasaal"
+      ],
       "sources": [
         {
           "title": "Kantosi language",
@@ -3247,7 +3421,8 @@
           "url": "https://en.wikipedia.org/wiki/Languages_of_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/kantosi/"
     },
     {
       "id": "lng-wali",
@@ -3320,7 +3495,8 @@
           "url": "https://find.bible/bibles/WLXBIV/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/wali/"
     },
     {
       "id": "lng-southern-birifor",
@@ -3398,7 +3574,8 @@
           "url": "https://en.wikipedia.org/wiki/Dagaare_language",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/southern-birifor/"
     },
     {
       "id": "lng-tumulung-sisaala",
@@ -3481,7 +3658,8 @@
           "year": "2018",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/tumulung-sisaala/"
     },
     {
       "id": "lng-western-sisaala",
@@ -3529,7 +3707,8 @@
           "url": "https://en.wikipedia.org/wiki/Languages_of_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/western-sisaala/"
     },
     {
       "id": "lng-paasaal",
@@ -3598,7 +3777,8 @@
           "year": "2018",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/paasaal/"
     },
     {
       "id": "lng-chakali",
@@ -3645,7 +3825,8 @@
           "url": "https://en.wikipedia.org/wiki/Languages_of_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/chakali/"
     },
     {
       "id": "lng-vagla",
@@ -3676,7 +3857,9 @@
         "sto-vagla-the-dogs-head-and-the-coming-of-the-gonja",
         "lng-tampulma",
         "lng-chakali",
-        "lng-deg"
+        "lng-deg",
+        "pln-sawla",
+        "kng-gonja"
       ],
       "sources": [
         {
@@ -3697,7 +3880,8 @@
           "url": "https://find.bible/bibles/VAGWBT/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/vagla/"
     },
     {
       "id": "lng-tampulma",
@@ -3730,7 +3914,12 @@
         "lng-vagla",
         "lng-chakali",
         "lng-hanga",
-        "lng-kamara"
+        "lng-kamara",
+        "lng-mampruli",
+        "nat-white-volta",
+        "lng-western-sisaala",
+        "kng-gonja",
+        "kng-dagbon"
       ],
       "sources": [
         {
@@ -3751,7 +3940,8 @@
           "url": "https://find.bible/bibles/TPMWNT/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/tampulma/"
     },
     {
       "id": "lng-deg",
@@ -3801,7 +3991,9 @@
       ],
       "relatedIds": [
         "dir-deg-dictionary",
-        "lng-vagla"
+        "lng-vagla",
+        "pln-kintampo",
+        "kng-mo-longoro"
       ],
       "sources": [
         {
@@ -3829,7 +4021,8 @@
           "year": "2018",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/deg/"
     },
     {
       "id": "lng-safaliba",
@@ -3885,7 +4078,8 @@
           "url": "https://en.wikipedia.org/wiki/Languages_of_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/safaliba/"
     },
     {
       "id": "lng-ligbi",
@@ -3926,7 +4120,9 @@
       "people": [],
       "relatedIds": [
         "lng-dyula",
-        "lng-nafaanra"
+        "lng-nafaanra",
+        "plc-begho",
+        "kng-banda"
       ],
       "sources": [
         {
@@ -3948,7 +4144,8 @@
           "year": "2018",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/ligbi/"
     },
     {
       "id": "lng-nafaanra",
@@ -3985,7 +4182,9 @@
       "relatedIds": [
         "dir-nafaanra-dictionary",
         "lng-dompo",
-        "lng-ligbi"
+        "lng-ligbi",
+        "kng-banda",
+        "pln-tsito"
       ],
       "sources": [
         {
@@ -4006,7 +4205,8 @@
           "url": "https://find.bible/bibles/NFRIBS/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/nafaanra/"
     },
     {
       "id": "lng-kulango",
@@ -4053,7 +4253,8 @@
           "url": "https://en.wikipedia.org/wiki/Languages_of_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/kulango/"
     },
     {
       "id": "lng-lobi",
@@ -4102,7 +4303,8 @@
           "url": "https://find.bible/bibles/LOBBSB/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/lobi/"
     },
     {
       "id": "lng-dompo",
@@ -4127,7 +4329,9 @@
       "people": [],
       "relatedIds": [
         "lng-nafaanra",
-        "lng-gonja"
+        "lng-gonja",
+        "kng-banda",
+        "kng-gonja"
       ],
       "sources": [
         {
@@ -4148,7 +4352,8 @@
           "url": "https://en.wikipedia.org/wiki/Languages_of_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/dompo/"
     },
     {
       "id": "lng-mpra",
@@ -4172,7 +4377,10 @@
       "words": [],
       "people": [],
       "relatedIds": [
-        "lng-mpur"
+        "lng-mpur",
+        "kng-techiman",
+        "nat-white-volta",
+        "kng-gonja"
       ],
       "sources": [
         {
@@ -4187,7 +4395,8 @@
           "url": "https://glottolog.org/resource/languoid/id/mpra1235",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/mpra/"
     },
     {
       "id": "lng-mpur",
@@ -4209,7 +4418,10 @@
       "words": [],
       "people": [],
       "relatedIds": [
-        "lng-mpra"
+        "lng-mpra",
+        "nat-white-volta",
+        "kng-tuluwe",
+        "kng-kusawgu"
       ],
       "sources": [
         {
@@ -4224,7 +4436,8 @@
           "url": "https://en.wikipedia.org/wiki/Mpra_language",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/mpur/"
     },
     {
       "id": "lng-ntrapo",
@@ -4250,7 +4463,9 @@
       "words": [],
       "people": [],
       "relatedIds": [
-        "lng-gonja"
+        "lng-gonja",
+        "kng-gonja",
+        "lng-dompo"
       ],
       "sources": [
         {
@@ -4265,7 +4480,8 @@
           "url": "https://glottolog.org/resource/languoid/id/nter1234",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/ntrapo/"
     },
     {
       "id": "lng-hausa",
@@ -4327,7 +4543,9 @@
         "nam-hausa-mon",
         "nam-hausa-tue",
         "lng-ajami",
-        "lng-arabic"
+        "lng-arabic",
+        "pln-accra",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -4367,7 +4585,8 @@
           "url": "https://wisc.pb.unizin.org/lctlresources/chapter/hausa-greetings",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/hausa/"
     },
     {
       "id": "lng-fulfulde",
@@ -4399,7 +4618,8 @@
       "relatedIds": [
         "nam-fulani-visitor",
         "nam-fulani-migration",
-        "lng-ajami"
+        "lng-ajami",
+        "lng-arabic"
       ],
       "sources": [
         {
@@ -4426,7 +4646,8 @@
           "url": "https://find.bible/bibles/FFMWBT/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/fulfulde/"
     },
     {
       "id": "lng-dyula",
@@ -4454,7 +4675,10 @@
       "people": [],
       "relatedIds": [
         "lng-ligbi",
-        "lng-ajami"
+        "lng-ajami",
+        "lng-arabic",
+        "lng-moore",
+        "lng-bissa"
       ],
       "sources": [
         {
@@ -4481,7 +4705,8 @@
           "url": "https://en.wikipedia.org/wiki/Ligbi_language",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/dyula/"
     },
     {
       "id": "lng-anufo",
@@ -4521,7 +4746,9 @@
       ],
       "people": [],
       "relatedIds": [
-        "kng-chereponi"
+        "kng-chereponi",
+        "lng-hausa",
+        "lng-french"
       ],
       "sources": [
         {
@@ -4549,7 +4776,8 @@
           "year": "2010",
           "license": "No licence stated. Credited to Peace Corps Togo and used as fair use."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/anufo/"
     },
     {
       "id": "lng-chala",
@@ -4576,7 +4804,9 @@
       "people": [],
       "relatedIds": [
         "lng-delo",
-        "lng-gikyode"
+        "lng-gikyode",
+        "kng-akyode",
+        "lng-kabiye"
       ],
       "sources": [
         {
@@ -4597,7 +4827,8 @@
           "url": "https://en.wikipedia.org/wiki/Languages_of_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/chala/"
     },
     {
       "id": "lng-delo",
@@ -4629,7 +4860,9 @@
         }
       ],
       "relatedIds": [
-        "lng-chala"
+        "lng-chala",
+        "lif-kwame-nkrumah",
+        "arc-swish-and-landcrete"
       ],
       "sources": [
         {
@@ -4650,7 +4883,8 @@
           "url": "https://find.bible/bibles/NTRWBT/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/delo/"
     },
     {
       "id": "lng-awutu",
@@ -4688,7 +4922,9 @@
         "rec-koetting-146338",
         "rec-koetting-146353",
         "lng-larteh",
-        "lng-cherepon"
+        "lng-cherepon",
+        "kng-effutu",
+        "pln-larteh"
       ],
       "sources": [
         {
@@ -4709,7 +4945,8 @@
           "url": "https://en.wikipedia.org/wiki/Gua_language",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/awutu/"
     },
     {
       "id": "lng-larteh",
@@ -4738,7 +4975,9 @@
         "cus-larteh-akonnedi",
         "lng-awutu",
         "lng-cherepon",
-        "lng-akuapem-twi"
+        "lng-akuapem-twi",
+        "kng-awutu",
+        "fest-akonnedi"
       ],
       "sources": [
         {
@@ -4759,7 +4998,8 @@
           "url": "https://en.wikipedia.org/wiki/Gua_language",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/larteh/"
     },
     {
       "id": "lng-cherepon",
@@ -4789,7 +5029,9 @@
       "relatedIds": [
         "lng-awutu",
         "lng-larteh",
-        "lng-akuapem-twi"
+        "lng-akuapem-twi",
+        "pln-larteh",
+        "kng-awutu"
       ],
       "sources": [
         {
@@ -4804,7 +5046,8 @@
           "url": "https://glottolog.org/resource/languoid/id/cher1271",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/cherepon/"
     },
     {
       "id": "lng-gua",
@@ -4843,7 +5086,8 @@
       "people": [],
       "relatedIds": [
         "plc-anum-mission",
-        "kng-anum"
+        "kng-anum",
+        "sch-university-of-education-winneba"
       ],
       "sources": [
         {
@@ -4864,7 +5108,8 @@
           "url": "https://ir.uew.edu.gh/bitstream/handle/123456789/4343/Routine%20expressions%20in%20Anum.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/gua/"
     },
     {
       "id": "lng-nkonya",
@@ -4888,7 +5133,8 @@
       "people": [],
       "relatedIds": [
         "dir-nkonya-dictionary",
-        "kng-nkonya"
+        "kng-nkonya",
+        "nat-lake-volta"
       ],
       "sources": [
         {
@@ -4909,7 +5155,8 @@
           "url": "https://find.bible/bibles/NKOWBT/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/nkonya/"
     },
     {
       "id": "lng-nkami",
@@ -4946,7 +5193,8 @@
           "url": "https://glottolog.org/resource/languoid/id/nkam1239",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/nkami/"
     },
     {
       "id": "lng-krache",
@@ -4983,7 +5231,8 @@
         "prv-kra-okyeminapu",
         "prv-kra-dikpa-nso",
         "prv-kra-abibte",
-        "lng-chumburung"
+        "lng-chumburung",
+        "pln-kete-krachi"
       ],
       "sources": [
         {
@@ -5004,7 +5253,8 @@
           "url": "https://find.bible/bibles/KYEGIL/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/krache/"
     },
     {
       "id": "lng-chumburung",
@@ -5055,7 +5305,9 @@
         "lng-kplang",
         "lng-krache",
         "lng-dwang",
-        "lng-nchumbulu"
+        "lng-nchumbulu",
+        "nat-lake-volta",
+        "pln-prang"
       ],
       "sources": [
         {
@@ -5090,7 +5342,8 @@
           "year": "2018",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/chumburung/"
     },
     {
       "id": "lng-nchumbulu",
@@ -5134,7 +5387,8 @@
           "url": "https://glottolog.org/resource/languoid/id/nchu1238",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/nchumbulu/"
     },
     {
       "id": "lng-dwang",
@@ -5177,7 +5431,8 @@
           "url": "https://glottolog.org/resource/languoid/id/dwan1238",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/dwang/"
     },
     {
       "id": "lng-kplang",
@@ -5203,7 +5458,8 @@
       "people": [],
       "relatedIds": [
         "fest-prang-maulid",
-        "lng-chumburung"
+        "lng-chumburung",
+        "pln-prang"
       ],
       "sources": [
         {
@@ -5224,7 +5480,8 @@
           "url": "https://find.bible/bibles/NCUWBT/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/kplang/"
     },
     {
       "id": "lng-nawuri",
@@ -5259,7 +5516,9 @@
         "nam-nawuri-god",
         "nam-nawuri-proverbs",
         "nam-nawuri-complaints",
-        "lng-gikyode"
+        "lng-gikyode",
+        "kng-akyode",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -5280,7 +5539,8 @@
           "url": "https://find.bible/bibles/NAWWBT/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/nawuri/"
     },
     {
       "id": "lng-gikyode",
@@ -5313,7 +5573,8 @@
         "kng-akyode",
         "food-kpakro",
         "lng-chala",
-        "lng-nawuri"
+        "lng-nawuri",
+        "lng-moore"
       ],
       "sources": [
         {
@@ -5334,7 +5595,8 @@
           "url": "https://find.bible/bibles/ACDWBT/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/gikyode/"
     },
     {
       "id": "lng-avatime",
@@ -5374,7 +5636,8 @@
         "kng-avatime",
         "wri-lapushkina-avatime-rites",
         "lng-nyangbo-tafi",
-        "lng-logba"
+        "lng-logba",
+        "pln-amedzofe"
       ],
       "sources": [
         {
@@ -5396,7 +5659,8 @@
           "year": "2008",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/avatime/"
     },
     {
       "id": "lng-nyangbo-tafi",
@@ -5441,7 +5705,8 @@
         "fest-tafi-atome-monkey",
         "rec-art-of-ewe-kente-tafi-abuife",
         "lng-avatime",
-        "lng-logba"
+        "lng-logba",
+        "kng-avatime"
       ],
       "sources": [
         {
@@ -5463,7 +5728,8 @@
           "year": "2008",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/nyangbo-tafi/"
     },
     {
       "id": "lng-logba",
@@ -5511,7 +5777,9 @@
         "prv-lgb-ubi-otso-avu",
         "prv-lgb-adzi-odo",
         "lng-avatime",
-        "lng-nyangbo-tafi"
+        "lng-nyangbo-tafi",
+        "pln-accra",
+        "kng-gbi"
       ],
       "sources": [
         {
@@ -5533,7 +5801,8 @@
           "year": "2008",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/logba/"
     },
     {
       "id": "lng-sekpele",
@@ -5565,7 +5834,8 @@
         "kng-likpe",
         "lng-selee",
         "lng-siwu",
-        "lng-tuwuli"
+        "lng-tuwuli",
+        "kng-gbi"
       ],
       "sources": [
         {
@@ -5592,7 +5862,8 @@
           "url": "https://find.bible/bibles/BOVWBT/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/sekpele/"
     },
     {
       "id": "lng-selee",
@@ -5622,7 +5893,8 @@
         "fest-okyonsa-santrokofi",
         "lng-sekpele",
         "lng-siwu",
-        "lng-tuwuli"
+        "lng-tuwuli",
+        "kng-gbi"
       ],
       "sources": [
         {
@@ -5643,7 +5915,8 @@
           "url": "https://find.bible/bibles/SNWWBT/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/selee/"
     },
     {
       "id": "lng-siwu",
@@ -5675,7 +5948,9 @@
         "wri-schosser-akpafu",
         "lng-sekpele",
         "lng-selee",
-        "lng-tuwuli"
+        "lng-tuwuli",
+        "kng-gbi",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -5696,7 +5971,8 @@
           "url": "https://find.bible/bibles/AKPWBT/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/siwu/"
     },
     {
       "id": "lng-lelemi",
@@ -5739,7 +6015,9 @@
       "relatedIds": [
         "fest-buem-lilu",
         "kng-buem",
-        "sch-bueman-senior-high-school"
+        "sch-bueman-senior-high-school",
+        "pln-jasikan",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -5767,7 +6045,8 @@
           "year": "2018",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/lelemi/"
     },
     {
       "id": "lng-tuwuli",
@@ -5798,7 +6077,9 @@
         "dir-tuwuli-dictionary",
         "lng-sekpele",
         "lng-selee",
-        "lng-siwu"
+        "lng-siwu",
+        "kng-gbi",
+        "pln-jasikan"
       ],
       "sources": [
         {
@@ -5819,7 +6100,8 @@
           "url": "https://find.bible/bibles/BOVWBT/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/tuwuli/"
     },
     {
       "id": "lng-adele",
@@ -5849,7 +6131,8 @@
         "food-aposie",
         "kng-adele",
         "lng-animere",
-        "lng-ikposo"
+        "lng-ikposo",
+        "lng-french"
       ],
       "sources": [
         {
@@ -5870,7 +6153,8 @@
           "url": "https://find.bible/bibles/ADETBL/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/adele/"
     },
     {
       "id": "lng-ikposo",
@@ -5931,7 +6215,8 @@
           "year": "2010",
           "license": "No licence stated. Credited to Peace Corps Togo and used as fair use."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/ikposo/"
     },
     {
       "id": "lng-agotime",
@@ -5977,7 +6262,8 @@
           "url": "https://glottolog.org/resource/languoid/id/adan1248",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/agotime/"
     },
     {
       "id": "lng-akebu",
@@ -6015,7 +6301,8 @@
           "url": "https://glottolog.org/resource/languoid/id/akeb1238",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/akebu/"
     },
     {
       "id": "lng-animere",
@@ -6044,7 +6331,8 @@
       "relatedIds": [
         "dir-elar-animere",
         "lng-akebu",
-        "lng-adele"
+        "lng-adele",
+        "kng-adele"
       ],
       "sources": [
         {
@@ -6059,7 +6347,8 @@
           "url": "https://glottolog.org/resource/languoid/id/anim1239",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/animere/"
     },
     {
       "id": "lng-sehwi",
@@ -6092,7 +6381,10 @@
         "kng-sefwi-bekwai",
         "fest-alie-sefwi",
         "fest-elluo-anhwiaso",
-        "lng-anyin"
+        "lng-anyin",
+        "lif-florence-dolphyne",
+        "pln-sefwi-wiawso",
+        "kng-aowin"
       ],
       "sources": [
         {
@@ -6114,7 +6406,8 @@
           "year": "2023",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/sehwi/"
     },
     {
       "id": "lng-ahanta",
@@ -6144,7 +6437,8 @@
         "sch-ahantaman-girls-senior-high-school",
         "lng-nzema",
         "lng-jwira-pepesa",
-        "lng-ghanaian-language-orthographies"
+        "lng-ghanaian-language-orthographies",
+        "prs-bureau-of-ghana-languages"
       ],
       "sources": [
         {
@@ -6165,7 +6459,8 @@
           "url": "https://en.wikipedia.org/wiki/Bureau_of_Ghana_Languages",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/ahanta/"
     },
     {
       "id": "lng-jwira-pepesa",
@@ -6192,7 +6487,12 @@
       "people": [],
       "relatedIds": [
         "lng-nzema",
-        "lng-ahanta"
+        "lng-ahanta",
+        "kng-agona",
+        "pln-tarkwa",
+        "kng-ahanta",
+        "lng-anyin",
+        "lng-sehwi"
       ],
       "sources": [
         {
@@ -6207,7 +6507,8 @@
           "url": "https://glottolog.org/resource/languoid/id/jwir1241",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/jwira-pepesa/"
     },
     {
       "id": "lng-anyin",
@@ -6238,7 +6539,8 @@
         "kng-aowin",
         "fest-eluelie-aowin",
         "lng-sehwi",
-        "lng-nzema"
+        "lng-nzema",
+        "lif-florence-dolphyne"
       ],
       "sources": [
         {
@@ -6265,7 +6567,8 @@
           "url": "https://find.bible/bibles/ANYWBT/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/anyin/"
     },
     {
       "id": "lng-ghanaian-english",
@@ -6312,7 +6615,8 @@
           "year": "2022",
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/ghanaian-english/"
     },
     {
       "id": "lng-ghanaian-pidgin",
@@ -6363,7 +6667,8 @@
         "wri-yakpo-west-african-pidgin-world-language",
         "wri-amoako-ghanaian-pidgin-english-1992",
         "mus-hiplife",
-        "lng-ghanaian-english"
+        "lng-ghanaian-english",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -6378,7 +6683,8 @@
           "url": "https://en.wikipedia.org/wiki/Languages_of_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/ghanaian-pidgin/"
     },
     {
       "id": "lng-arabic",
@@ -6409,7 +6715,11 @@
         "rec-aodl-chief-imam-sharubutu",
         "cus-zongo-muslim-naming",
         "lng-ajami",
-        "lng-hausa"
+        "lng-hausa",
+        "pln-accra",
+        "kng-asante",
+        "lng-ghanaian-english",
+        "lng-french"
       ],
       "sources": [
         {
@@ -6419,7 +6729,8 @@
           "year": "2022",
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/arabic/"
     },
     {
       "id": "lng-french",
@@ -6443,7 +6754,8 @@
       "people": [],
       "relatedIds": [
         "rec-1957-ina-ghana-independence",
-        "lng-ghanaian-english"
+        "lng-ghanaian-english",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -6459,7 +6771,8 @@
           "url": "https://en.wikipedia.org/wiki/Languages_of_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/french/"
     },
     {
       "id": "lng-ghanaian-sign-language",
@@ -6494,7 +6807,9 @@
         "sch-akuapem-mampong-senior-high-technical-school-for-the-deaf",
         "sch-ashanti-school-for-the-deaf",
         "lng-adamorobe-sign-language",
-        "lng-nanabin-sign-language"
+        "lng-nanabin-sign-language",
+        "kng-navrongo",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -6515,7 +6830,8 @@
           "url": "https://en.wikipedia.org/wiki/Languages_of_Ghana",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/ghanaian-sign-language/"
     },
     {
       "id": "lng-adamorobe-sign-language",
@@ -6574,7 +6890,8 @@
           "year": "2007",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/adamorobe-sign-language/"
     },
     {
       "id": "lng-nanabin-sign-language",
@@ -6599,7 +6916,9 @@
       "relatedIds": [
         "dir-elar-nanabin-sign-language",
         "lng-ghanaian-sign-language",
-        "lng-adamorobe-sign-language"
+        "lng-adamorobe-sign-language",
+        "kng-mankessim",
+        "kng-ekumfi"
       ],
       "sources": [
         {
@@ -6614,7 +6933,8 @@
           "url": "https://en.wikipedia.org/wiki/Varieties_of_American_Sign_Language#Ghanaian_Sign_Language",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/nanabin-sign-language/"
     },
     {
       "id": "lng-africa-alphabet",
@@ -6645,7 +6965,9 @@
         "wri-new-script-gold-coast-languages",
         "lng-ewe",
         "lng-dagbani",
-        "lng-ghanaian-language-orthographies"
+        "lng-ghanaian-language-orthographies",
+        "wri-clifford-gold-coast-blackwoods",
+        "lng-ghanaian-english"
       ],
       "sources": [
         {
@@ -6673,7 +6995,8 @@
           "year": "1930",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/africa-alphabet/"
     },
     {
       "id": "lng-ajami",
@@ -6734,7 +7057,8 @@
           "url": "https://en.wikipedia.org/wiki/Dyula_language",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/ajami/"
     },
     {
       "id": "lng-akan-orthography",
@@ -6762,7 +7086,11 @@
         "lng-asante-twi",
         "lng-akuapem-twi",
         "lng-fante",
-        "lng-ghanaian-language-orthographies"
+        "lng-ghanaian-language-orthographies",
+        "lif-johann-gottlieb-christaller",
+        "lif-theophilus-opoku",
+        "lif-david-asante",
+        "kng-akuapem"
       ],
       "sources": [
         {
@@ -6777,7 +7105,8 @@
           "url": "https://en.wikipedia.org/wiki/Akuapem_Twi",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/akan-orthography/"
     },
     {
       "id": "lng-ghanaian-language-orthographies",
@@ -6813,7 +7142,15 @@
         "lng-dagbani",
         "lng-dagaare",
         "lng-gonja",
-        "lng-kasem"
+        "lng-kasem",
+        "prs-bureau-of-ghana-languages",
+        "dir-national-commission-on-culture",
+        "kng-gonja",
+        "pln-accra",
+        "kng-ahanta",
+        "lng-vagla",
+        "lng-selee",
+        "kng-akyode"
       ],
       "sources": [
         {
@@ -6840,7 +7177,8 @@
           "url": "https://find.bible/bibles/KYEGIL/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/languages/ghanaian-language-orthographies/"
     }
   ]
 }

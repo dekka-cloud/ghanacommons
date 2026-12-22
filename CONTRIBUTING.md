@@ -10,7 +10,7 @@ Every record lives in a JSON file under `data/`, one file per collection, such a
 
 1. Fork [dekka-cloud/ghanacommons](https://github.com/dekka-cloud/ghanacommons) and create a branch.
 2. Edit the record in its file under `data/`. Cite every fact in its `sources`, write names in their own orthography (ɛ, ɔ, ŋ, ɖ, ʋ, ɣ), and link related records through `regionIds`, `peopleIds` and `relatedIds`.
-3. Run `npm run validate`, which checks every record against the schema and every link against the other files.
+3. Run `npx tsx scripts/link-mentions.ts --write`, which links your record to the records its text names, then `npm run validate`, which checks every record against the schema and every link against the other files.
 4. Open a pull request that says what you changed and where it comes from.
 
 Photographs are kept in the library's storage, not in this repository. To suggest one, give its Wikimedia Commons page, or another page that states its licence, in your pull request or email.

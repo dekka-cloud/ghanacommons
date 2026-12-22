@@ -16,6 +16,7 @@ import { TOPIC_KINDS } from "@/lib/schema";
 
 const isTopic = (k: string) => k in TOPIC_KINDS;
 import { collectionFor, entryFor, shareCard, getCollection, hrefFor, langCode, MONTHS, parseCoordinates, peopleName, plainCase, regionName, SITE, slugOf } from "@/lib/site";
+import { recordLd } from "@/lib/structured";
 import { dateWords, formulas, minutes, paragraphs } from "@/lib/tales";
 import { glossOf, mapRegions, placeKind, sentenceList } from "@/lib/view";
 
@@ -35,7 +36,9 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const e = entryFor(collection, slug);
   if (!e) return {};
   const description = e.kind === "proverb" ? (e.raw as Proverb).meaning : e.summary;
-  return { title: headline(e), description, ...shareCard(collection, headline(e), description, `/${collection}/${slug}/`) };
+  const card = shareCard(collection, headline(e), description, `/${collection}/${slug}/`);
+  // The Markdown copy of the page, written by scripts/build-agents.ts, is offered to programs that read Markdown.
+  return { title: headline(e), description, ...card, alternates: { ...card.alternates, types: { "text/markdown": `/${collection}/${slug}.md` } } };
 }
 
 function RegionLinks({ ids }: { ids: string[] }) {
@@ -639,19 +642,32 @@ export default async function RecordPage({ params }: { params: Params }) {
   return (
     <article className="wrap" data-c={c.key}>
       <JsonLd
-        data={{
-          "@type": e.kind === "place" ? "LandmarksOrHistoricalBuildings" : recording ? (recording.medium === "video" ? "VideoObject" : "AudioObject") : "CreativeWork",
-          ...(recording?.mediaUrl ? { contentUrl: recording.mediaUrl } : {}),
-          ...(recording?.embedUrl && recording.canEmbed ? { embedUrl: recording.embedUrl } : {}),
-          ...(recording ? { sourceOrganization: { "@type": "Organization", name: recording.holder }, sameAs: recording.pageUrl } : {}),
-          name: headline(e),
-          description: proverb ? proverb.meaning : e.summary,
-          url: `${SITE.url}/${c.key}/${slugOf(e.id)}/`,
-          ...(picture ? { image: `${SITE.url}${picture.src}` } : {}),
-          isPartOf: { "@type": "CollectionPage", name: `${c.title}, Ghana Commons`, url: `${SITE.url}/${c.key}/` },
-          // The words of a record are the library's. A recording belongs to its holder, so no licence is claimed for it here.
-          ...(recording ? {} : { license: "https://creativecommons.org/licenses/by-sa/4.0/" }),
-        }}
+        data={
+          recording
+            ? {
+                "@type": recording.medium === "video" ? "VideoObject" : "AudioObject",
+                ...(recording.mediaUrl ? { contentUrl: recording.mediaUrl } : {}),
+                ...(recording.embedUrl && recording.canEmbed ? { embedUrl: recording.embedUrl } : {}),
+                sourceOrganization: { "@type": "Organization", name: recording.holder },
+                sameAs: recording.pageUrl,
+                name: headline(e),
+                description: e.summary,
+                url: `${SITE.url}/${c.key}/${slugOf(e.id)}/`,
+                ...(picture ? { image: `${SITE.url}${picture.src}` } : {}),
+                isPartOf: { "@type": "CollectionPage", name: `${c.title}, Ghana Commons`, url: `${SITE.url}/${c.key}/` },
+                // A recording belongs to its holder, so no licence is claimed for it here.
+              }
+            : recordLd(e, {
+                name: headline(e),
+                description: proverb ? proverb.meaning : e.summary,
+                url: `${SITE.url}/${c.key}/${slugOf(e.id)}/`,
+                collectionTitle: c.title,
+                collectionUrl: `${SITE.url}/${c.key}/`,
+                image: picture ? (picture.src.startsWith("http") ? picture.src : `${SITE.url}${picture.src}`) : undefined,
+                connected,
+                regions: e.regionIds.map((id) => ({ id, name: regionName(id) })),
+              })
+        }
       />
       <JsonLd
         data={{

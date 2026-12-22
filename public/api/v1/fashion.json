@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "fashion",
   "count": 84,
-  "generatedAt": "2026-12-22T16:14:29.041Z",
+  "generatedAt": "2026-12-22T16:23:07.733Z",
   "data": [
     {
       "id": "plc-bonwire",
@@ -25,7 +25,9 @@
       "architecturalNotes": "Open-sided weaving sheds aligned so warp threads stretch across the yard to weighted dragstones.",
       "relatedIds": [
         "art-kente-adwenasa",
-        "plc-manhyia"
+        "plc-manhyia",
+        "kng-asante",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -33,7 +35,8 @@
           "institution": "The Kente Registry",
           "url": "https://www.kenteregistry.org/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/bonwire/"
     },
     {
       "id": "plc-adanwomase",
@@ -56,7 +59,9 @@
         "plc-bonwire",
         "art-kente-adwenasa",
         "plc-ntonso",
-        "plc-manhyia"
+        "plc-manhyia",
+        "pln-adanwomase",
+        "pln-bonwire"
       ],
       "sources": [
         {
@@ -77,7 +82,8 @@
           "url": "https://adanwomase.com/the-sasea-and-royal-kente-weavers-of-adanwomase/",
           "year": "2019"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/adanwomase/"
     },
     {
       "id": "plc-sakora-wonoo",
@@ -100,7 +106,13 @@
         "plc-bonwire",
         "plc-adanwomase",
         "plc-ntonso",
-        "plc-kpetoe"
+        "plc-kpetoe",
+        "crf-asante-kente-weaving",
+        "crf-agotime-kpetoe",
+        "pln-adanwomase",
+        "pln-kumasi",
+        "pln-bonwire",
+        "pln-ntonso"
       ],
       "sources": [
         {
@@ -121,7 +133,8 @@
           "url": "https://ir.uew.edu.gh/bitstream/handle/123456789/2939/The%20impact%20of%20kente%20weaving%20on%20the%20development%20of%20contemporary%20fashion%20in%20Ghana%20%28casestudy%20of%20bonwire%2c%20adanwomase%2c%20sakora%20wonoo%20in%20Ashanti%20Region%29.pdf?isAllowed=y&sequence=1",
           "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/sakora-wonoo/"
     },
     {
       "id": "plc-ntonso",
@@ -143,7 +156,10 @@
       "relatedIds": [
         "plc-bonwire",
         "plc-adanwomase",
-        "plc-ahwiaa"
+        "plc-ahwiaa",
+        "pln-ntonso",
+        "pln-kumasi",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -158,7 +174,8 @@
           "url": "https://en.wikipedia.org/wiki/Ntonso",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/ntonso/"
     },
     {
       "id": "plc-kpetoe",
@@ -176,7 +193,8 @@
       "architecturalNotes": "In 2019 Agotime-Ziope District began building a kente village as one place to see and buy the cloth.",
       "relatedIds": [
         "art-ewe-adanudo",
-        "plc-agbozume"
+        "plc-agbozume",
+        "kng-agotime"
       ],
       "sources": [
         {
@@ -191,7 +209,8 @@
           "url": "https://en.wikipedia.org/wiki/Kpetoe",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/kpetoe/"
     },
     {
       "id": "plc-tafi-abuife",
@@ -214,7 +233,8 @@
         "rec-art-of-ewe-kente-tafi-abuife",
         "plc-agbozume",
         "plc-kpetoe",
-        "fest-tafi-atome-monkey"
+        "fest-tafi-atome-monkey",
+        "kng-some"
       ],
       "sources": [
         {
@@ -243,7 +263,8 @@
           "url": "https://www.openstreetmap.org/search?query=Tafi%20Abuife",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/tafi-abuife/"
     },
     {
       "id": "plc-agbozume",
@@ -263,7 +284,9 @@
       "architecturalNotes": "Looms stand in the family houses, and the cloth is sold in the town market.",
       "relatedIds": [
         "art-ewe-adanudo",
-        "plc-kpetoe"
+        "plc-kpetoe",
+        "kng-some",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -277,7 +300,8 @@
           "institution": "Agbozume Kente Weavers",
           "url": "https://agbozumekenteweavers.org/about-us/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/agbozume/"
     },
     {
       "id": "plc-daboya",
@@ -299,7 +323,9 @@
       "relatedIds": [
         "art-fugu-smock",
         "plc-old-buipe",
-        "plc-salaga"
+        "plc-salaga",
+        "nat-white-volta",
+        "kng-gonja"
       ],
       "sources": [
         {
@@ -313,7 +339,8 @@
           "url": "https://humanitiesacrossborders.org/stories-toolkit/indigo-textile-dyeing-daboya-ghana",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/daboya/"
     },
     {
       "id": "plc-odumase-krobo-beads",
@@ -335,7 +362,8 @@
       "relatedIds": [
         "art-krobo-beads",
         "plc-krobo-mountain",
-        "fest-ngmayem"
+        "fest-ngmayem",
+        "pln-krobo-odumase"
       ],
       "sources": [
         {
@@ -350,7 +378,8 @@
           "url": "https://blastours.com/tours/beads-crafts-tour/",
           "year": "2022"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/odumase-krobo-beads/"
     },
     {
       "id": "plc-koforidua-bead-market",
@@ -372,7 +401,9 @@
       "relatedIds": [
         "plc-odumase-krobo-beads",
         "plc-agomanya-market",
-        "plc-jackson-park-koforidua"
+        "plc-jackson-park-koforidua",
+        "kng-new-juaben",
+        "lng-klogbi"
       ],
       "sources": [
         {
@@ -387,7 +418,8 @@
           "url": "https://visitghana.app/attractions/koforidua-beads-market",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/koforidua-bead-market/"
     },
     {
       "id": "plc-agomanya-market",
@@ -409,7 +441,11 @@
         "plc-odumase-krobo-beads",
         "plc-koforidua-bead-market",
         "plc-krobo-mountain",
-        "fest-dipo"
+        "fest-dipo",
+        "art-krobo-beads",
+        "lng-klogbi",
+        "pln-somanya",
+        "pln-kpong"
       ],
       "sources": [
         {
@@ -426,7 +462,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2017"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/agomanya-market/"
     },
     {
       "id": "plc-kantamanto-market",
@@ -446,7 +483,9 @@
       "architecturalNotes": "Densely packed stalls without fire hydrants, which has made each fire harder to put out.",
       "relatedIds": [
         "plc-makola-market",
-        "plc-accra-central-station"
+        "plc-accra-central-station",
+        "fest-kantamanto",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -461,7 +500,8 @@
           "url": "https://www.openstreetmap.org/way/666914878",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/markets/kantamanto-market/"
     },
     {
       "id": "plc-gtp-tema",
@@ -506,7 +546,8 @@
           "url": "https://www.openstreetmap.org/search?query=GTP%20Tema",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/gtp-tema/"
     },
     {
       "id": "plc-akosombo-textiles",
@@ -523,7 +564,10 @@
       "summary": "Akosombo Textiles Limited, now Akosombo Industrial Company Limited, was founded in 1967 and prints wax and fancy cloth at its factory near Akosombo. For fifty years it printed two families of design, ABC Wax designs drawn and printed in England and Java designs made in Ghana, and since 2018 it has printed both in Ghana. By 2022 its designs numbered 19,837. In 2011 it bought cotton from Ejura, Nsuta, Kwamang and Afrancho in the savannah.",
       "architecturalNotes": "A textile mill on the Volta near the Akosombo dam, in the Asuogyaman district.",
       "relatedIds": [
-        "plc-akosombo-dam"
+        "plc-akosombo-dam",
+        "pln-akosombo",
+        "pln-ejura",
+        "kng-nsuta"
       ],
       "sources": [
         {
@@ -552,7 +596,8 @@
           "url": "https://www.openstreetmap.org/search?query=Akosombo%20Textiles",
           "license": "ODbL 1.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/places/akosombo-textiles/"
     },
     {
       "id": "fest-bonwire-kente",
@@ -579,7 +624,8 @@
       ],
       "relatedIds": [
         "ppl-asante",
-        "ppl-akan"
+        "ppl-akan",
+        "pln-bonwire"
       ],
       "sources": [
         {
@@ -600,7 +646,8 @@
           "url": "https://en.wikipedia.org/wiki/Kente_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/bonwire-kente/"
     },
     {
       "id": "fest-agbamevoza",
@@ -628,7 +675,9 @@
       ],
       "relatedIds": [
         "ppl-ga-adangbe",
-        "ppl-ewe"
+        "ppl-ewe",
+        "kng-agotime",
+        "lng-dangme"
       ],
       "sources": [
         {
@@ -648,7 +697,8 @@
           "institution": "GhanaNice",
           "url": "https://www.ghananice.com/festivals/agbamevoza/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/agbamevoza/"
     },
     {
       "id": "fest-kente-keporte",
@@ -693,7 +743,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/kente-keporte/"
     },
     {
       "id": "fest-batakari-festival",
@@ -722,7 +773,13 @@
       "relatedIds": [
         "rec-king-ayisoba-batakari-2020",
         "rec-xylophone-batakari-2020",
-        "art-fugu-smock"
+        "art-fugu-smock",
+        "mus-wanlov",
+        "mus-king-ayisoba",
+        "mus-kwaw-kese",
+        "pln-accra",
+        "mus-wiyaala",
+        "crf-smock-weaving"
       ],
       "sources": [
         {
@@ -745,7 +802,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2017"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/batakari-festival/"
     },
     {
       "id": "fest-winneba-fancy-dress",
@@ -772,7 +830,8 @@
       ],
       "relatedIds": [
         "ppl-efutu",
-        "fest-aboakyir"
+        "fest-aboakyir",
+        "kng-effutu"
       ],
       "sources": [
         {
@@ -792,7 +851,8 @@
           "url": "https://en.wikipedia.org/wiki/Fancy_Dress_Festival",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/winneba-fancy-dress/"
     },
     {
       "id": "fest-accra-fashion-week",
@@ -838,7 +898,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/accra-fashion-week/"
     },
     {
       "id": "fest-glitz-africa-fashion-week",
@@ -884,7 +945,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/festivals/glitz-africa-fashion-week/"
     },
     {
       "id": "art-kente-adwenasa",
@@ -917,7 +979,9 @@
         "plc-bonwire",
         "fest-akwasidae",
         "ppl-akan",
-        "rhy-adowa"
+        "rhy-adowa",
+        "kng-asante",
+        "pln-bonwire"
       ],
       "sources": [
         {
@@ -930,7 +994,8 @@
           "institution": "Smarthistory",
           "url": "https://smarthistory.org/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/objects/kente-adwenasa/"
     },
     {
       "id": "art-ewe-adanudo",
@@ -962,7 +1027,9 @@
       "relatedIds": [
         "ppl-ewe",
         "fest-hogbetsotso",
-        "rhy-agbadza"
+        "rhy-agbadza",
+        "kng-agotime",
+        "kng-asante"
       ],
       "sources": [
         {
@@ -970,7 +1037,8 @@
           "institution": "Cornell University Library",
           "url": "https://library.cornell.edu/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/objects/ewe-adanudo/"
     },
     {
       "id": "art-fugu-smock",
@@ -1007,7 +1075,10 @@
         "ppl-mole-dagbani",
         "fest-damba",
         "rhy-bamaya",
-        "rhy-takai"
+        "rhy-takai",
+        "lif-kwame-nkrumah",
+        "kng-bolgatanga",
+        "pln-yendi"
       ],
       "sources": [
         {
@@ -1015,7 +1086,8 @@
           "institution": "Smithsonian National Museum of African Art",
           "url": "https://africa.si.edu/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/objects/fugu-smock/"
     },
     {
       "id": "art-krobo-beads",
@@ -1047,7 +1119,9 @@
       "license": "No photograph or drawing under an open licence yet.",
       "relatedIds": [
         "ppl-ga-adangbe",
-        "fest-ngmayem"
+        "fest-ngmayem",
+        "pln-somanya",
+        "lng-klogbi"
       ],
       "sources": [
         {
@@ -1055,14 +1129,15 @@
           "institution": "Smithsonian National Museum of African Art",
           "url": "https://africa.si.edu/"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/objects/krobo-beads/"
     },
     {
       "id": "dir-kente-registry",
       "catalogCode": "GH-DIR-015",
       "name": "The Global Registry of Kente Weavers and Cloth",
       "organization": "The Kente Registry",
-      "url": "https://www.kenteregistry.org/",
+      "url": "https://ghanacommons.org/archives/#dir-kente-registry",
       "medium": "Symbols & Textiles",
       "access": "Free Online Archive",
       "pillars": [
@@ -1081,7 +1156,7 @@
       "catalogCode": "GH-DIR-293",
       "name": "Kente in the Princeton University Art Museum",
       "organization": "Princeton University Art Museum",
-      "url": "https://artmuseum.princeton.edu/art/collections/objects/37057",
+      "url": "https://ghanacommons.org/archives/#dir-princeton-kente",
       "medium": "Museum Open Access",
       "access": "Free Online Archive",
       "pillars": [
@@ -1100,7 +1175,7 @@
       "catalogCode": "GH-DIR-054",
       "name": "Kente on Wikimedia Commons",
       "organization": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/Category:Kente",
+      "url": "https://ghanacommons.org/archives/#dir-commons-kente",
       "medium": "Symbols & Textiles",
       "access": "Open Access / CC0",
       "pillars": [
@@ -1119,7 +1194,7 @@
       "catalogCode": "GH-DIR-053",
       "name": "Adinkra on Wikimedia Commons",
       "organization": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/Category:Adinkra",
+      "url": "https://ghanacommons.org/archives/#dir-commons-adinkra",
       "medium": "Symbols & Textiles",
       "access": "Open Access / CC0",
       "pillars": [
@@ -1139,7 +1214,7 @@
       "catalogCode": "GH-DIR-287",
       "name": "Krobo beads on Wikimedia Commons",
       "organization": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/Category:Krobo_beads",
+      "url": "https://ghanacommons.org/archives/#dir-commons-krobo-beads",
       "medium": "Symbols & Textiles",
       "access": "Open Access / CC0",
       "pillars": [
@@ -1158,7 +1233,7 @@
       "catalogCode": "GH-DIR-197",
       "name": "Krobo coming of age: the magic of bodum beads",
       "organization": "Africa Online Museum",
-      "url": "https://africaonlinemuseum.org/map/ghana/krobo-coming-of-age/intro/",
+      "url": "https://ghanacommons.org/archives/#dir-africa-online-museum-krobo",
       "medium": "Digital Archive",
       "access": "Free Online Archive",
       "pillars": [
@@ -1178,7 +1253,7 @@
       "catalogCode": "GH-DIR-288",
       "name": "Ghanaian smocks on Wikimedia Commons",
       "organization": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/Category:Ghanaian_smocks",
+      "url": "https://ghanacommons.org/archives/#dir-commons-ghanaian-smocks",
       "medium": "Symbols & Textiles",
       "access": "Open Access / CC0",
       "pillars": [
@@ -1197,7 +1272,7 @@
       "catalogCode": "GH-DIR-289",
       "name": "Hair fashion in Ghana on Wikimedia Commons",
       "organization": "Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/Category:Hair_fashion_in_Ghana",
+      "url": "https://ghanacommons.org/archives/#dir-commons-hair-fashion-ghana",
       "medium": "Digital Archive",
       "access": "Open Access / CC0",
       "pillars": [
@@ -1216,7 +1291,7 @@
       "catalogCode": "GH-DIR-290",
       "name": "Textiles in Ghana, a free course",
       "organization": "The Open University, OpenLearn",
-      "url": "https://www.open.edu/openlearn/history-the-arts/visual-art/textiles-ghana",
+      "url": "https://ghanacommons.org/archives/#dir-openlearn-textiles-ghana",
       "medium": "Research & Publishing",
       "access": "Free Online Archive",
       "pillars": [
@@ -1235,7 +1310,7 @@
       "catalogCode": "GH-DIR-291",
       "name": "Vlisco and West African printed textiles, Textile Research Centre",
       "organization": "Textile Research Centre, Leiden",
-      "url": "https://trc-leiden.nl/trc-digital-exhibition/index.php/textile-travels/item/275-vlisco-and-west-african-printed-textiles",
+      "url": "https://ghanacommons.org/archives/#dir-trc-leiden-vlisco",
       "medium": "Symbols & Textiles",
       "access": "Free Online Archive",
       "pillars": [
@@ -1254,7 +1329,7 @@
       "catalogCode": "GH-DIR-292",
       "name": "Ghanaian barbershop and hairdresser signs, Weltmuseum Wien",
       "organization": "Weltmuseum Wien",
-      "url": "https://www.weltmuseumwien.at/en/objects/hairdresser-sign-414081",
+      "url": "https://ghanacommons.org/archives/#dir-weltmuseum-wien-ghana-signs",
       "medium": "Museum Open Access",
       "access": "Free Online Archive",
       "pillars": [
@@ -1290,10 +1365,11 @@
       "relatedIds": [
         "art-kente-adwenasa",
         "art-ewe-adanudo",
-        "plc-bonwire"
+        "plc-bonwire",
+        "kng-asante"
       ],
       "access": "Borrow online",
-      "url": "https://archive.org/details/wrappedinpridegh00ross",
+      "url": "https://ghanacommons.org/reading/ross-wrapped-in-pride/",
       "urlLabel": "Internet Archive",
       "sources": [
         {
@@ -1325,10 +1401,11 @@
       "relatedIds": [
         "art-kente-adwenasa",
         "art-ewe-adanudo",
-        "plc-bonwire"
+        "plc-bonwire",
+        "kng-asante"
       ],
       "access": "Borrow online",
-      "url": "https://archive.org/details/westafricanweavi0000lamb",
+      "url": "https://ghanacommons.org/reading/lamb-west-african-weaving/",
       "urlLabel": "Internet Archive",
       "sources": [
         {
@@ -1361,9 +1438,11 @@
         "ppl-akan",
         "ppl-asante"
       ],
-      "relatedIds": [],
+      "relatedIds": [
+        "pln-legon"
+      ],
       "access": "Borrow online",
-      "url": "https://archive.org/details/clothasmetaphorr0000arth",
+      "url": "https://ghanacommons.org/reading/arthur-cloth-as-metaphor/",
       "urlLabel": "Internet Archive",
       "sources": [
         {
@@ -1390,10 +1469,11 @@
       ],
       "peopleIds": [],
       "relatedIds": [
-        "plc-akosombo-textiles"
+        "plc-akosombo-textiles",
+        "pln-akosombo"
       ],
       "access": "Free online",
-      "url": "https://journals.uew.edu.gh/index.php/jaac/article/view/568",
+      "url": "https://ghanacommons.org/reading/ghartey-essel-atl-wax-print-history/",
       "urlLabel": "University of Education, Winneba",
       "sources": [
         {
@@ -1423,10 +1503,11 @@
       "peopleIds": [],
       "relatedIds": [
         "plc-gtp-tema",
-        "plc-akosombo-textiles"
+        "plc-akosombo-textiles",
+        "pln-akosombo"
       ],
       "access": "Free online",
-      "url": "https://www.taylorfrancis.com/chapters/oa-edit/10.4324/9780429295607-6/global-trade-wax-fabric-anne-grosfilley",
+      "url": "https://ghanacommons.org/reading/grosfilley-global-trade-wax-fabric/",
       "urlLabel": "Taylor & Francis (open access)",
       "sources": [
         {
@@ -1457,7 +1538,7 @@
         "plc-gtp-tema"
       ],
       "access": "Free online",
-      "url": "https://www.ifeas.uni-mainz.de/wp-content/uploads/sites/396/2025/04/AP_54.pdf",
+      "url": "https://ghanacommons.org/reading/gerlich-waxprints-ghana/",
       "urlLabel": "Johannes Gutenberg-Universität Mainz",
       "sources": [
         {
@@ -1488,10 +1569,11 @@
       "relatedIds": [
         "plc-gtp-tema",
         "plc-akosombo-textiles",
-        "wri-axelsson-wearing-ghanaian-border"
+        "wri-axelsson-wearing-ghanaian-border",
+        "crf-wax-print-making"
       ],
       "access": "Free online",
-      "url": "https://su.diva-portal.org/smash/record.jsf?pid=diva2%3A551083",
+      "url": "https://ghanacommons.org/reading/axelsson-making-borders/",
       "urlLabel": "DiVA, Stockholm University",
       "sources": [
         {
@@ -1521,7 +1603,7 @@
         "wri-adadewa-fianu-friday-wear"
       ],
       "access": "Free online",
-      "url": "https://www.diva-portal.org/smash/record.jsf?pid=diva2%3A1535093",
+      "url": "https://ghanacommons.org/reading/axelsson-wearing-ghanaian-border/",
       "urlLabel": "DiVA, Stockholm University",
       "sources": [
         {
@@ -1557,7 +1639,7 @@
         "wri-axelsson-wearing-ghanaian-border"
       ],
       "access": "Free online",
-      "url": "https://ugspace.ug.edu.gh/items/a7d53661-ee97-4621-ba0d-dbcb0a6bd6c7",
+      "url": "https://ghanacommons.org/reading/adadewa-fianu-friday-wear/",
       "urlLabel": "UGSpace, University of Ghana",
       "sources": [
         {
@@ -1591,7 +1673,7 @@
       "peopleIds": [],
       "relatedIds": [],
       "access": "Free online",
-      "url": "https://theses.gla.ac.uk/82319/",
+      "url": "https://ghanacommons.org/reading/tordzro-decolonising-african-textiles/",
       "urlLabel": "Enlighten, University of Glasgow",
       "sources": [
         {
@@ -1622,7 +1704,7 @@
         "wri-boateng-print-fabric-names-akan"
       ],
       "access": "Free online",
-      "url": "https://ir.uew.edu.gh/bitstream/handle/123456789/4351/The%20art%20of%20fabric%20Nameology%20in%20the%20Ghanaian%20culture.pdf?isAllowed=y&sequence=1",
+      "url": "https://ghanacommons.org/reading/lartey-fabric-nameology/",
       "urlLabel": "UEW Institutional Repository",
       "sources": [
         {
@@ -1654,10 +1736,13 @@
       ],
       "relatedIds": [
         "wri-lartey-fabric-nameology",
-        "wri-ampa-korsah-fabric-names"
+        "wri-ampa-korsah-fabric-names",
+        "pln-kejetia",
+        "pln-kumasi",
+        "clo-aniwa"
       ],
       "access": "Free online",
-      "url": "https://journals.uew.edu.gh/index.php/gjolll/issue/download/34/24",
+      "url": "https://ghanacommons.org/reading/boateng-print-fabric-names-akan/",
       "urlLabel": "University of Education, Winneba",
       "sources": [
         {
@@ -1685,10 +1770,14 @@
         "ppl-akan"
       ],
       "relatedIds": [
-        "wri-boateng-print-fabric-names-akan"
+        "wri-boateng-print-fabric-names-akan",
+        "clo-efie-mmosea",
+        "clo-yaw-donkor",
+        "clo-ama-serwaa",
+        "clo-nsubura"
       ],
       "access": "Free online",
-      "url": "https://eajournals.org/wp-content/uploads/Consumers-Knowledge-of-Symbolic-Names-and-Meanings.pdf",
+      "url": "https://ghanacommons.org/reading/ampa-korsah-fabric-names/",
       "urlLabel": "European-American Journals",
       "sources": [
         {
@@ -1719,10 +1808,12 @@
       ],
       "relatedIds": [
         "plc-akosombo-textiles",
-        "wri-ghartey-essel-atl-wax-print-history"
+        "wri-ghartey-essel-atl-wax-print-history",
+        "pln-akosombo",
+        "clo-wafa-me-nwa"
       ],
       "access": "Free online",
-      "url": "https://creativehandsfoundation.org/wp-content/uploads/2015/10/cross-cultural-textiles1.pdf",
+      "url": "https://ghanacommons.org/reading/smith-ayavoro-cross-cultural-textiles/",
       "urlLabel": "Creative Hands Foundation",
       "sources": [
         {
@@ -1753,10 +1844,15 @@
       "peopleIds": [],
       "relatedIds": [
         "plc-gtp-tema",
-        "plc-akosombo-textiles"
+        "plc-akosombo-textiles",
+        "pln-akosombo",
+        "fest-kantamanto",
+        "clo-printex",
+        "pln-juapong",
+        "pln-accra"
       ],
       "access": "Free online",
-      "url": "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/%40ed_emp/%40emp_ent/%40ifp_seed/documents/publication/wcms_906974.pdf",
+      "url": "https://ghanacommons.org/reading/waddington-onumah-ilo-textiles-ghana/",
       "urlLabel": "International Labour Organization",
       "sources": [
         {
@@ -1786,10 +1882,11 @@
       "peopleIds": [],
       "relatedIds": [
         "plc-gtp-tema",
-        "plc-akosombo-textiles"
+        "plc-akosombo-textiles",
+        "pln-akosombo"
       ],
       "access": "Free online",
-      "url": "https://air.ashesi.edu.gh/server/api/core/bitstreams/eee2b0d2-b34b-41cb-9680-e986ccb508f9/content",
+      "url": "https://ghanacommons.org/reading/korley-textile-industry-gtp-atl/",
       "urlLabel": "Ashesi Institutional Repository",
       "sources": [
         {
@@ -1820,7 +1917,7 @@
         "wri-richards-cosmopolitanism-womens-fashion"
       ],
       "access": "Free online",
-      "url": "https://direct.mit.edu/afar/article/49/3/8/54920/The-Models-for-Africa-Accra-s-Independence-Era",
+      "url": "https://ghanacommons.org/reading/richards-models-for-africa-chez-julie/",
       "urlLabel": "MIT Press Direct",
       "sources": [
         {
@@ -1851,7 +1948,7 @@
         "wri-richards-models-for-africa-chez-julie"
       ],
       "access": "In print",
-      "url": "https://www.taylorfrancis.com/books/mono/10.4324/9781003148340/cosmopolitanism-women-fashion-ghana-christopher-richards",
+      "url": "https://ghanacommons.org/reading/richards-cosmopolitanism-womens-fashion/",
       "urlLabel": "Taylor & Francis",
       "sources": [
         {
@@ -1881,10 +1978,11 @@
         "ppl-asante"
       ],
       "relatedIds": [
-        "wri-kuma-kpobee-slit-and-kaba"
+        "wri-kuma-kpobee-slit-and-kaba",
+        "pln-kumasi"
       ],
       "access": "Library only",
-      "url": "https://gs.uwpress.org/content/25/1/162",
+      "url": "https://ghanacommons.org/reading/gott-life-fashion-goes-on/",
       "urlLabel": "Ghana Studies",
       "sources": [
         {
@@ -1912,10 +2010,11 @@
       ],
       "peopleIds": [],
       "relatedIds": [
-        "wri-gott-life-fashion-goes-on"
+        "wri-gott-life-fashion-goes-on",
+        "sch-ho-technical-university"
       ],
       "access": "Free online",
-      "url": "https://ijtmr.ktu.edu.gh/index.php/ijtmr/article/view/24",
+      "url": "https://ghanacommons.org/reading/kuma-kpobee-slit-and-kaba/",
       "urlLabel": "Koforidua Technical University",
       "sources": [
         {
@@ -1952,7 +2051,7 @@
         "wri-abaah-fugu-weaving"
       ],
       "access": "Free online",
-      "url": "https://iiste.org/Journals/index.php/HRL/article/view/20560",
+      "url": "https://ghanacommons.org/reading/essel-amissah-smock-fashion/",
       "urlLabel": "IISTE",
       "sources": [
         {
@@ -1985,10 +2084,12 @@
       ],
       "relatedIds": [
         "art-fugu-smock",
-        "wri-essel-amissah-smock-fashion"
+        "wri-essel-amissah-smock-fashion",
+        "dir-gmmb",
+        "sch-university-of-education-winneba"
       ],
       "access": "Free online",
-      "url": "https://medcraveonline.com/JTEFT/dress-aesthetics-of-smock-in-northern-ghana-form-function-and-context.html",
+      "url": "https://ghanacommons.org/reading/acquaah-smock-aesthetics/",
       "urlLabel": "MedCrave",
       "sources": [
         {
@@ -2023,7 +2124,7 @@
         "wri-essel-amissah-smock-fashion"
       ],
       "access": "Free online",
-      "url": "https://iiste.org/Journals/index.php/ADS/article/view/62255",
+      "url": "https://ghanacommons.org/reading/abaah-fugu-weaving/",
       "urlLabel": "IISTE",
       "sources": [
         {
@@ -2058,10 +2159,11 @@
         "fest-dipo",
         "fest-ngmayem",
         "plc-odumase-krobo-beads",
-        "wri-francis-where-beads-are-loved"
+        "wri-francis-where-beads-are-loved",
+        "lng-klogbi"
       ],
       "access": "Free online",
-      "url": "https://ir.knust.edu.gh/server/api/core/bitstreams/8c541ea9-4863-43ec-b448-872d382c2381/content",
+      "url": "https://ghanacommons.org/reading/affum-beads-krobo-culture/",
       "urlLabel": "KNUST Institutional Repository",
       "sources": [
         {
@@ -2096,10 +2198,14 @@
         "art-krobo-beads",
         "plc-koforidua-bead-market",
         "plc-agomanya-market",
-        "wri-affum-beads-krobo-culture"
+        "wri-affum-beads-krobo-culture",
+        "kng-new-juaben",
+        "lng-klogbi",
+        "pln-kumasi",
+        "kng-asante"
       ],
       "access": "Free online",
-      "url": "https://beadresearch.org/wp-content/uploads/Repeating_Material/CBR/Ghana_Where_Beads_are_Loved.pdf",
+      "url": "https://ghanacommons.org/reading/francis-where-beads-are-loved/",
       "urlLabel": "Society of Bead Researchers",
       "sources": [
         {
@@ -2129,10 +2235,11 @@
         "ppl-krobo"
       ],
       "relatedIds": [
-        "art-krobo-beads"
+        "art-krobo-beads",
+        "lng-klogbi"
       ],
       "access": "Library only",
-      "url": "https://link.springer.com/article/10.1007/s11422-025-10250-w",
+      "url": "https://ghanacommons.org/reading/lawer-beadmaking-pedagogical-site/",
       "urlLabel": "Springer Nature Link",
       "sources": [
         {
@@ -2159,9 +2266,11 @@
         "reg-greater-accra"
       ],
       "peopleIds": [],
-      "relatedIds": [],
+      "relatedIds": [
+        "pln-accra"
+      ],
       "access": "Library only",
-      "url": "https://www.semanticscholar.org/paper/Fashioning-the-Nation:-Hairdressing,-and-the-of-in-Essah/024bbdd18d7a2df695f2b3dab81d07b1bd969161",
+      "url": "https://ghanacommons.org/reading/essah-fashioning-the-nation-hairdressing/",
       "urlLabel": "Semantic Scholar record",
       "sources": [
         {
@@ -2190,9 +2299,12 @@
       "peopleIds": [
         "ppl-fante"
       ],
-      "relatedIds": [],
+      "relatedIds": [
+        "fest-bakatue",
+        "kng-edina"
+      ],
       "access": "Free online",
-      "url": "https://www.ijassjournal.com/2023/V6I10/4146663681.pdf",
+      "url": "https://ghanacommons.org/reading/botsio-makai-hairstyle-elmina/",
       "urlLabel": "International Journal of Arts and Social Science",
       "sources": [
         {
@@ -2224,10 +2336,11 @@
         "ppl-asante"
       ],
       "relatedIds": [
-        "wri-quampah-asante-hairstyles"
+        "wri-quampah-asante-hairstyles",
+        "pln-kumasi"
       ],
       "access": "Free online",
-      "url": "https://www.ajaronline.com/index.php/AJAR/article/view/814",
+      "url": "https://ghanacommons.org/reading/quampah-threaded-hairstyles/",
       "urlLabel": "African Journal of Applied Research",
       "sources": [
         {
@@ -2257,10 +2370,12 @@
         "ppl-asante"
       ],
       "relatedIds": [
-        "wri-quampah-threaded-hairstyles"
+        "wri-quampah-threaded-hairstyles",
+        "kng-asante",
+        "pln-kumasi"
       ],
       "access": "Library only",
-      "url": "https://ir.ucc.edu.gh/items/d2a70cf0-eda5-4b9c-b969-c69d3e83c0cf",
+      "url": "https://ghanacommons.org/reading/quampah-asante-hairstyles/",
       "urlLabel": "UCC Institutional Repository",
       "sources": [
         {
@@ -2289,7 +2404,7 @@
       ],
       "relatedIds": [],
       "access": "Free online",
-      "url": "https://www.iiste.org/Journals/index.php/JCSD/article/download/48285/49886",
+      "url": "https://ghanacommons.org/reading/asenso-dansinkran-hairstyle/",
       "urlLabel": "IISTE",
       "sources": [
         {
@@ -2335,7 +2450,9 @@
       "relatedIds": [
         "plc-bonwire",
         "crf-asante-kente-weaving",
-        "crf-bonwire"
+        "crf-bonwire",
+        "pln-bonwire",
+        "pln-kumasi"
       ],
       "sources": [
         {
@@ -2345,7 +2462,8 @@
           "license": "CC BY-NC-SA 3.0 US",
           "year": "2005"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/2005-carvin-kente-weavers-bonwire/"
     },
     {
       "id": "rec-2019-kwasi-asare-kente-folklife",
@@ -2388,7 +2506,8 @@
           "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
           "year": "2019"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/2019-kwasi-asare-kente-folklife/"
     },
     {
       "id": "rec-2023-nfb-kente-unesco-nomination",
@@ -2438,7 +2557,8 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/2023-nfb-kente-unesco-nomination/"
     },
     {
       "id": "rec-2024-designing-kente-bonwire",
@@ -2474,7 +2594,8 @@
         "plc-bonwire",
         "plc-ntonso",
         "crf-adinkra-printing",
-        "crf-asante-kente-weaving"
+        "crf-asante-kente-weaving",
+        "pln-bonwire"
       ],
       "sources": [
         {
@@ -2484,7 +2605,8 @@
           "license": "CC BY 4.0",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/2024-designing-kente-bonwire/"
     },
     {
       "id": "rec-2010-kente-tailor-adanwomase",
@@ -2519,7 +2641,8 @@
       "relatedIds": [
         "plc-adanwomase",
         "plc-bonwire",
-        "crf-adanwomase"
+        "crf-adanwomase",
+        "pln-adanwomase"
       ],
       "sources": [
         {
@@ -2529,7 +2652,8 @@
           "license": "CC BY 2.0",
           "year": "2010"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/2010-kente-tailor-adanwomase/"
     },
     {
       "id": "rec-art-of-ewe-kente-tafi-abuife",
@@ -2574,7 +2698,8 @@
       "relatedIds": [
         "crf-ewe-kente-weaving",
         "crf-kente-loom-and-heddles"
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/art-of-ewe-kente-tafi-abuife/"
     },
     {
       "id": "rec-1949-pathe-weaving-in-togoland",
@@ -2613,7 +2738,10 @@
           "license": "British Pathé. All rights reserved; free to watch on britishpathe.com and its official YouTube channel."
         }
       ],
-      "relatedIds": []
+      "relatedIds": [
+        "his-british-togoland"
+      ],
+      "url": "https://ghanacommons.org/recordings/1949-pathe-weaving-in-togoland/"
     },
     {
       "id": "rec-1950s-huntley-weaving-gold-coast-village",
@@ -2641,7 +2769,8 @@
           "license": "Huntley Film Archives. All rights reserved; free to watch on its official YouTube channel."
         }
       ],
-      "relatedIds": []
+      "relatedIds": [],
+      "url": "https://ghanacommons.org/recordings/1950s-huntley-weaving-gold-coast-village/"
     },
     {
       "id": "rec-smock-weavers-wa-2026",
@@ -2681,7 +2810,11 @@
           "year": "2026",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "relatedIds": [
+        "lng-dagaare"
+      ],
+      "url": "https://ghanacommons.org/recordings/smock-weavers-wa-2026/"
     },
     {
       "id": "rec-2020-king-ayisoba-explains-batakari-festival",
@@ -2721,7 +2854,9 @@
       "relatedIds": [
         "rec-king-ayisoba-batakari-2020",
         "rec-xylophone-batakari-2020",
-        "art-fugu-smock"
+        "art-fugu-smock",
+        "mus-king-ayisoba",
+        "crf-smock-weaving"
       ],
       "sources": [
         {
@@ -2731,7 +2866,8 @@
           "license": "CC BY-SA 4.0",
           "year": "2020"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/2020-king-ayisoba-explains-batakari-festival/"
     },
     {
       "id": "rec-2020-wiyaala-batakari-festival",
@@ -2768,7 +2904,9 @@
       "license": "CC BY-SA 4.0",
       "relatedIds": [
         "rec-king-ayisoba-batakari-2020",
-        "art-fugu-smock"
+        "art-fugu-smock",
+        "mus-wiyaala",
+        "crf-smock-weaving"
       ],
       "sources": [
         {
@@ -2778,7 +2916,8 @@
           "license": "CC BY-SA 4.0",
           "year": "2020"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/2020-wiyaala-batakari-festival/"
     },
     {
       "id": "rec-2025-traditional-bead-making-ghana",
@@ -2814,7 +2953,8 @@
         "art-krobo-beads",
         "plc-odumase-krobo-beads",
         "plc-agomanya-market",
-        "crf-krobo-powder-glass-beads"
+        "crf-krobo-powder-glass-beads",
+        "lng-klogbi"
       ],
       "sources": [
         {
@@ -2824,7 +2964,8 @@
           "license": "CC BY-SA 4.0",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/2025-traditional-bead-making-ghana/"
     },
     {
       "id": "rec-2025-piercing-powder-glass-beads",
@@ -2859,7 +3000,8 @@
       "relatedIds": [
         "art-krobo-beads",
         "plc-odumase-krobo-beads",
-        "crf-krobo-powder-glass-beads"
+        "crf-krobo-powder-glass-beads",
+        "lng-klogbi"
       ],
       "sources": [
         {
@@ -2869,7 +3011,8 @@
           "license": "CC BY-SA 4.0",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/2025-piercing-powder-glass-beads/"
     },
     {
       "id": "rec-2025-bead-colour-pigments",
@@ -2903,7 +3046,8 @@
       "license": "CC BY-SA 4.0",
       "relatedIds": [
         "art-krobo-beads",
-        "crf-krobo-powder-glass-beads"
+        "crf-krobo-powder-glass-beads",
+        "lng-klogbi"
       ],
       "sources": [
         {
@@ -2913,7 +3057,8 @@
           "license": "CC BY-SA 4.0",
           "year": "2025"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/2025-bead-colour-pigments/"
     },
     {
       "id": "rec-2024-bead-maker-arts-centre-accra",
@@ -2945,7 +3090,8 @@
       "license": "CC BY-SA 4.0",
       "relatedIds": [
         "art-krobo-beads",
-        "crf-krobo-powder-glass-beads"
+        "crf-krobo-powder-glass-beads",
+        "pln-accra"
       ],
       "sources": [
         {
@@ -2955,7 +3101,8 @@
           "license": "CC BY-SA 4.0",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/2024-bead-maker-arts-centre-accra/"
     },
     {
       "id": "rec-2024-ghanaian-tailor-sewing",
@@ -2992,7 +3139,8 @@
           "license": "CC BY-SA 4.0",
           "year": "2024"
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/2024-ghanaian-tailor-sewing/"
     },
     {
       "id": "rec-openlearn-kumasi-market-wax-prints",
@@ -3029,7 +3177,8 @@
           "url": "https://www.open.edu/openlearn/history-the-arts/visual-art/textiles-ghana/content-section-6.2",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "url": "https://ghanacommons.org/recordings/openlearn-kumasi-market-wax-prints/"
     }
   ]
 }
