@@ -4,7 +4,7 @@
   "description": "Static Open Data API for Ghanaian cultural heritage, atlas, naming systems, rhythms, proverbs, textiles, food, and curated archives.",
   "license": "CC BY-SA 4.0 / CC0",
   "version": "v1",
-  "generatedAt": "2026-12-22T11:16:39.544Z",
+  "generatedAt": "2026-12-22T13:39:09.823Z",
   "endpoints": [
     {
       "collection": "regions",
@@ -68,7 +68,7 @@
     },
     {
       "collection": "recordings",
-      "count": 1141,
+      "count": 1231,
       "endpoint": "/api/v1/recordings.json"
     },
     {

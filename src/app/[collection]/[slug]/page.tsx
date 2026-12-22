@@ -1,3 +1,5 @@
+import { DataStatus } from "@/components/DataStatus";
+import { srcSet } from "@/lib/photo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -137,7 +139,7 @@ function Aside({ e }: { e: UnifiedEntry }) {
                   <figure>
                     <div className="fig">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={o.src} width={o.width} height={o.height} alt={o.alt} className="cut" decoding="async" />
+                      <img src={o.src} srcSet={srcSet(o.src, o.width)} sizes="(max-width: 700px) 45vw, 18vw" width={o.width} height={o.height} alt={o.alt} className="cut" decoding="async" />
                     </div>
                     <figcaption>
                       <b>{o.title}</b>
@@ -422,6 +424,7 @@ function Body({ e }: { e: UnifiedEntry }) {
                   <dd className="t-mute">{x.access.formats.join(", ")}</dd>
                 </div>
               ) : null}
+              <DataStatus id={x.id} />
             </dl>
           </section>
         ) : null}
@@ -619,6 +622,17 @@ export default async function RecordPage({ params }: { params: Params }) {
   const rhythm = e.kind === "rhythm" ? rhythmViews.find((r) => r.id === e.id) : null;
   const recording = e.kind === "recording" ? (e.raw as Recording) : null;
   const long = headline(e).length > 60;
+  // Recordings this record is linked to that can play here, oldest first, so a reader can hear or watch what they are reading about.
+  const playable =
+    recording || e.kind === "region"
+      ? []
+      : connected
+          .filter((x) => x.kind === "recording")
+          .map((x) => x.raw as Recording)
+          .filter((r) => r.mediaUrl || (r.canEmbed && r.embedUrl))
+          .sort((a, b) => Number(b.medium === "video") - Number(a.medium === "video") || (a.date ?? "9999").localeCompare(b.date ?? "9999"))
+          .filter((r, i, all) => all.findIndex((o) => o.title === r.title) === i)
+          .slice(0, 3);
 
   return (
     <article className="wrap" data-c={c.key}>
@@ -678,6 +692,26 @@ export default async function RecordPage({ params }: { params: Params }) {
           <Aside e={e} />
         </aside>
       </div>
+      {playable.length ? (
+        <section className="part">
+          <h2 className="t-h3" style={{ marginBottom: 28 }}>
+            {playable.every((r) => r.medium === "video") ? "Watch" : playable.every((r) => r.medium === "audio") ? "Listen" : "Watch and listen"}
+          </h2>
+          <div className="views">
+            {playable.map((r) => (
+              <figure key={r.id} style={{ display: "grid", gap: 14, margin: 0, alignContent: "start" }}>
+                <figcaption className="t-body">
+                  <Link className="link" href={hrefFor(r.id)}>
+                    {r.title}
+                  </Link>
+                  <span className="t-mute">{r.date ? `, ${r.date.slice(0, 4)}` : ""}</span>
+                </figcaption>
+                <Player title={r.title} medium={r.medium} mediaUrl={r.mediaUrl} mediaAlt={r.mediaAlt} embedUrl={r.embedUrl} canEmbed={r.canEmbed} pageUrl={r.pageUrl} holder={r.holder} />
+              </figure>
+            ))}
+          </div>
+        </section>
+      ) : null}
       {rhythm && (
         <section className="part">
           <h2 className="t-h3" style={{ marginBottom: 28 }}>
