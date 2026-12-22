@@ -373,7 +373,7 @@ a.row .go, .row .go { justify-self: end; transition: transform 0.25s var(--out);
 .row[aria-current="true"] { border-top-color: var(--ink); }
 .row[aria-current="true"] .row-title { color: var(--accent); }
 .row-title { font-size: clamp(20px, 1.9vw, 28px); line-height: 1.14; letter-spacing: -0.03em; overflow-wrap: anywhere; }
-.row .c1 { grid-column: span 1; } .row .c2 { grid-column: span 2; } .row .c3 { grid-column: span 3; } .row .c4 { grid-column: span 4; } .row .c5 { grid-column: span 5; } .row .c6 { grid-column: span 6; } .row .c7 { grid-column: span 7; } .row .c8 { grid-column: span 8; } .row .c12 { grid-column: 1 / -1; }
+.row .c1 { grid-column: span 1; } .row .c2 { grid-column: span 2; } .row .c3 { grid-column: span 3; } .row .c4 { grid-column: span 4; } .row .c5 { grid-column: span 5; } .row .c6 { grid-column: span 6; } .row .c7 { grid-column: span 7; } .row .c8 { grid-column: span 8; } .row .c9 { grid-column: span 9; } .row .c10 { grid-column: span 10; } .row .c11 { grid-column: span 11; } .row .c12 { grid-column: 1 / -1; }
 @media (max-width: 860px) {
   .row > * { grid-column: 1 / -1 !important; }
   .row .go { display: none; }
