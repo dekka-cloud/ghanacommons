@@ -3,7 +3,7 @@
   "homepage": "https://ghanacommons.org",
   "license": "CC BY-SA 4.0 / CC0",
   "version": "v1",
-  "generatedAt": "2026-12-22T14:42:52.900Z",
+  "generatedAt": "2026-12-22T15:28:33.294Z",
   "collections": {
     "regions": [
       {
@@ -208375,6 +208375,4897 @@
             "license": "CC BY-SA 4.0"
           }
         ]
+      },
+      {
+        "id": "spt-accra-great-olympics",
+        "catalogCode": "GH-SPT-044",
+        "name": "Accra Great Olympics",
+        "kind": "Team",
+        "sport": "Football",
+        "date": "1954",
+        "place": "Accra",
+        "regionIds": [
+          "reg-greater-accra"
+        ],
+        "summary": "An Accra club formed in 1954 that plays at the Accra Sports Stadium and has a long rivalry with its neighbours Hearts of Oak. Olympics won the league in 1970 and 1974 and the FA Cup in 1975, 1983 and 1995, and reached the semi-final of the African Cup of Champions Clubs in 1971. Cecil Jones Attuquayefio coached the side from 1974 to 1984.",
+        "people": [
+          {
+            "name": "Cecil Jones Attuquayefio",
+            "role": "coach, 1974 to 1984"
+          },
+          {
+            "name": "Annor Walker",
+            "role": "coach from 2020"
+          }
+        ],
+        "relatedIds": [
+          "spt-hearts-of-oak",
+          "plc-accra-sports-stadium"
+        ],
+        "sources": [
+          {
+            "title": "Accra Great Olympics F.C.",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Accra_Great_Olympics_F.C.",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-real-tamale-united",
+        "catalogCode": "GH-SPT-045",
+        "name": "Real Tamale United",
+        "kind": "Team",
+        "sport": "Football",
+        "date": "1976",
+        "place": "Tamale",
+        "regionIds": [
+          "reg-northern"
+        ],
+        "summary": "RTU was founded in Tamale in 1976 under its first chairman, Alhaji Adam, and is the best known club of the north. It moved from Kaladan Park to the Aliu Mahama Sports Stadium after the 2008 Africa Cup of Nations, fell to the second tier in 2013 and won promotion back in 2021 by beating Unity FC 2-0 on the last day. Its local rivals are Steadfast FC and Tamale City.",
+        "people": [
+          {
+            "name": "Alhaji Adam",
+            "role": "first chairman"
+          }
+        ],
+        "sources": [
+          {
+            "title": "Real Tamale United",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Real_Tamale_United",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": [],
+        "relatedIds": []
+      },
+      {
+        "id": "spt-ashanti-gold",
+        "catalogCode": "GH-SPT-046",
+        "name": "Ashanti Gold",
+        "kind": "Team",
+        "sport": "Football",
+        "date": "1978",
+        "place": "Obuasi",
+        "regionIds": [
+          "reg-ashanti"
+        ],
+        "summary": "Workers at the Ashanti Goldfields mine in Obuasi founded the club in 1978 as Goldfields Sporting Club and paid its costs themselves until the company took it on after it reached the FA Cup final in 1984. AshGold won three league titles in a row from 1993-94 to 1995-96 and another in 2015, and reached the final of the CAF Champions League in 1997. It plays at the Len Clay Stadium.",
+        "people": [],
+        "sources": [
+          {
+            "title": "Ashanti Gold S.C.",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ashanti_Gold_S.C.",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": [],
+        "relatedIds": []
+      },
+      {
+        "id": "spt-hasaacas-ladies",
+        "catalogCode": "GH-SPT-047",
+        "name": "Hasaacas Ladies",
+        "kind": "Team",
+        "sport": "Football",
+        "date": "2003",
+        "place": "Sekondi-Takoradi",
+        "regionIds": [
+          "reg-western"
+        ],
+        "summary": "A women's club formed in Sekondi in June 2003 as part of Sekondi Hasaacas, after Ben Hassan brought the idea home from Germany. It won the first Ghana Women's Premier League in 2012-13, beating Fabulous Ladies 2-1 in the final, and has won the league four times. In 2021 it won the West African qualifiers and finished runner-up in the first CAF Women's Champions League.",
+        "people": [
+          {
+            "name": "Ben Hassan",
+            "role": "founder"
+          },
+          {
+            "name": "Samira Suleman",
+            "role": "captain, best player of the 2012-13 season"
+          },
+          {
+            "name": "Janet Egyir",
+            "role": "defender"
+          }
+        ],
+        "relatedIds": [
+          "spt-black-queens"
+        ],
+        "sources": [
+          {
+            "title": "Hasaacas Ladies F.C.",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Hasaacas_Ladies_F.C.",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-medeama",
+        "catalogCode": "GH-SPT-048",
+        "name": "Medeama",
+        "kind": "Team",
+        "sport": "Football",
+        "date": "2008",
+        "place": "Tarkwa",
+        "regionIds": [
+          "reg-western"
+        ],
+        "summary": "Medeama began in the third division in 2008, bought the licence of the defunct Kessben FC of Abrankese in 2010 and took the name Medeama in Tarkwa in January 2011. It won the FA Cup in 2013 and 2015 and the Premier League in 2022-23 and again in 2025-26. Its home since August 2024 is the T&A Stadium in Tarkwa, which holds just over 10,000.",
+        "people": [
+          {
+            "name": "Moses Armah",
+            "role": "chairman"
+          },
+          {
+            "name": "Samuel Boadu",
+            "role": "coach, 2018 to 2021"
+          }
+        ],
+        "sources": [
+          {
+            "title": "Medeama S.C.",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Medeama_S.C.",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": [],
+        "relatedIds": []
+      },
+      {
+        "id": "spt-aduana-fc",
+        "catalogCode": "GH-SPT-049",
+        "name": "Aduana FC",
+        "kind": "Team",
+        "sport": "Football",
+        "date": "1985",
+        "place": "Dormaa Ahenkro",
+        "regionIds": [
+          "reg-bono"
+        ],
+        "peopleIds": [
+          "ppl-dormaa"
+        ],
+        "summary": "Four men of Dormaa Ahenkro led by the goldsmith Agya Donkor registered the club in the regional fourth division in 1984, and it took the emblem of the Aduana clan with the Aduanahene's leave. Aduana Stars won the Premier League in its first top-flight season, 2009-10, with only 19 goals in 30 matches, and won it again in 2017.",
+        "people": [
+          {
+            "name": "Agya Donkor",
+            "role": "founder"
+          },
+          {
+            "name": "Kofi Boahen",
+            "role": "founder"
+          },
+          {
+            "name": "Iddrisa Issaka",
+            "role": "founder"
+          }
+        ],
+        "sources": [
+          {
+            "title": "Aduana Football Club",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Aduana_Stars_F.C.",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "relatedIds": []
+      },
+      {
+        "id": "spt-dreams-fc",
+        "catalogCode": "GH-SPT-050",
+        "name": "Dreams FC",
+        "kind": "Team",
+        "sport": "Football",
+        "date": "2009",
+        "place": "Dawu",
+        "regionIds": [
+          "reg-eastern"
+        ],
+        "summary": "Kurt Okraku, later president of the Ghana Football Association, founded Dreams in Kweiman in 2009, and the club moved to Madina and then to Dawu. On 18 June 2023 it beat King Faisal to win the FA Cup and took its first place in the CAF Confederation Cup. Abdul-Karim Zito coached the team in two spells.",
+        "people": [
+          {
+            "name": "Kurt Okraku",
+            "role": "founder"
+          },
+          {
+            "name": "Abdul-Karim Zito",
+            "role": "coach"
+          }
+        ],
+        "relatedIds": [
+          "spt-king-faisal"
+        ],
+        "sources": [
+          {
+            "title": "Dreams F.C.",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Dreams_F.C.",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-berekum-chelsea",
+        "catalogCode": "GH-SPT-051",
+        "name": "Berekum Chelsea",
+        "kind": "Team",
+        "sport": "Football",
+        "date": "2004-07-21",
+        "place": "Berekum",
+        "regionIds": [
+          "reg-bono"
+        ],
+        "summary": "Formed on 21 July 2004 and named and dressed after the London club, Berekum Chelsea reached the Premier League in 2008 and won it in 2010-11, then played twice in the CAF Champions League. The club is now called Berekum United. In April 2026 its winger Dominic Frimpong was killed when armed men robbed the team bus on the way home from a match.",
+        "people": [
+          {
+            "name": "Dominic Frimpong",
+            "role": "winger, killed in 2026"
+          }
+        ],
+        "sources": [
+          {
+            "title": "Berekum Chelsea F.C.",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Berekum_Chelsea_F.C.",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": [],
+        "relatedIds": []
+      },
+      {
+        "id": "spt-bechem-united",
+        "catalogCode": "GH-SPT-052",
+        "name": "Bechem United",
+        "kind": "Team",
+        "sport": "Football",
+        "place": "Bechem",
+        "regionIds": [
+          "reg-ahafo"
+        ],
+        "summary": "The Hunters of Bechem won promotion to the Premier League in September 2011 and scored their first top-flight goal through an Eric Fordjour penalty against Aduana Stars. They won the FA Cup in September 2016, beating Okwawu United 2-1 at Cape Coast with two goals from Yaw Annor. Home games are at Nana Gyeabour's Park.",
+        "people": [
+          {
+            "name": "Yaw Annor",
+            "role": "scorer of both goals in the 2016 cup final"
+          },
+          {
+            "name": "Eric Fordjour",
+            "role": "scorer of the first top-flight goal"
+          }
+        ],
+        "relatedIds": [
+          "spt-aduana-fc"
+        ],
+        "sources": [
+          {
+            "title": "Bechem United F.C.",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bechem_United_F.C.",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-sekondi-eleven-wise",
+        "catalogCode": "GH-SPT-053",
+        "name": "Sekondi Eleven Wise",
+        "kind": "Team",
+        "sport": "Football",
+        "date": "1919",
+        "place": "Sekondi",
+        "regionIds": [
+          "reg-western"
+        ],
+        "summary": "Railway workers in Sekondi formed the club in 1919, and it became known as the Western Show Boys for its dribbling game. Led by the forward Edward Acquah it won the national league in 1960, but lost him the next year to the new state club Real Republikans and could not defend the title.",
+        "people": [
+          {
+            "name": "Edward Acquah",
+            "role": "forward"
+          }
+        ],
+        "relatedIds": [
+          "spt-real-republikans"
+        ],
+        "sources": [
+          {
+            "title": "Sekondi Eleven Wise F.C.",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Sekondi_Eleven_Wise_F.C.",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-king-faisal",
+        "catalogCode": "GH-SPT-054",
+        "name": "King Faisal Babes",
+        "kind": "Team",
+        "sport": "Football",
+        "place": "Kumasi",
+        "regionIds": [
+          "reg-ashanti"
+        ],
+        "summary": "A Kumasi club owned by the city's Muslim community and named after King Faisal of Saudi Arabia, under its chairman Alhaji Karim Gruza. The Babes won the Top Four Cup in 2004 and played in the CAF Confederation Cup three years running from 2004. Their left-back Habib Mohamed went to the 2006 World Cup.",
+        "people": [
+          {
+            "name": "Alhaji Karim Gruza",
+            "role": "chairman"
+          },
+          {
+            "name": "Habib Mohamed",
+            "role": "left-back"
+          }
+        ],
+        "sources": [
+          {
+            "title": "King Faisal F.C.",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/King_Faisal_F.C.",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": [],
+        "relatedIds": []
+      },
+      {
+        "id": "spt-sekondi-hasaacas",
+        "catalogCode": "GH-SPT-055",
+        "name": "Sekondi Hasaacas",
+        "kind": "Team",
+        "sport": "Football",
+        "date": "1931",
+        "place": "Sekondi-Takoradi",
+        "regionIds": [
+          "reg-western"
+        ],
+        "summary": "Founded in 1931 and called Hasmal, the most followed club in the Western Region won the league in 1977. Its supporters, known as the Council, shout 'Dooo' instead of 'gooal' when the team scores. Hasaacas went down from the Premier League in 2016 despite beating the champions Wa All Stars 3-0 in its last game.",
+        "people": [],
+        "relatedIds": [
+          "spt-hasaacas-ladies",
+          "spt-legon-cities"
+        ],
+        "sources": [
+          {
+            "title": "Sekondi Hasaacas F.C.",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Sekondi_Hasaacas_F.C.",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-ebusua-dwarfs",
+        "catalogCode": "GH-SPT-056",
+        "name": "Cape Coast Ebusua Dwarfs",
+        "kind": "Team",
+        "sport": "Football",
+        "date": "1932",
+        "place": "Cape Coast",
+        "regionIds": [
+          "reg-central"
+        ],
+        "peopleIds": [
+          "ppl-fante"
+        ],
+        "summary": "Founded in Cape Coast in 1932, the Mysterious Dwarfs were among the founding members of the national league and won it in 1966. Ebusua means family in the local language. The club won the first Presidential Cup in 1970 and the first SWAG Cup, beating Hearts of Oak 4-2. Home games are at the Cape Coast Sports Stadium.",
+        "people": [],
+        "relatedIds": [
+          "spt-hearts-of-oak"
+        ],
+        "sources": [
+          {
+            "title": "Cape Coast Ebusua Dwarfs",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ebusua_Dwarfs",
+            "license": "CC BY-SA 4.0"
+          }
+        ]
+      },
+      {
+        "id": "spt-liberty-professionals",
+        "catalogCode": "GH-SPT-057",
+        "name": "Liberty Professionals",
+        "kind": "Team",
+        "sport": "Football",
+        "date": "1996",
+        "place": "Dansoman, Accra",
+        "regionIds": [
+          "reg-greater-accra"
+        ],
+        "summary": "The Accra businessmen Felix Ansong and Alhaji Sly Tetteh founded Liberty in 1996 as one of the first Ghanaian clubs run on professional lines. It reached the Premier League in 1998 and stayed there for 22 years until relegation in 2021, and plays at Dansoman Park.",
+        "people": [
+          {
+            "name": "Felix Ansong",
+            "role": "founder"
+          },
+          {
+            "name": "Alhaji Sly Tetteh",
+            "role": "founder"
+          }
+        ],
+        "sources": [
+          {
+            "title": "Liberty Professionals F.C.",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Liberty_Professionals_F.C.",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": [],
+        "relatedIds": []
+      },
+      {
+        "id": "spt-legon-cities",
+        "catalogCode": "GH-SPT-058",
+        "name": "Wa All Stars and Legon Cities",
+        "kind": "Team",
+        "sport": "Football",
+        "date": "2006",
+        "place": "Wa, later Accra",
+        "regionIds": [
+          "reg-upper-west",
+          "reg-greater-accra"
+        ],
+        "summary": "Kwesi Nyantakyi founded Wa All Stars in Wa in January 2006, and in 2016 it became the first club from the Upper West to win the Premier League. The club was sold in December 2019, renamed Legon Cities and moved to Accra, where it plays at the Accra Sports Stadium.",
+        "people": [
+          {
+            "name": "Kwesi Nyantakyi",
+            "role": "founder"
+          },
+          {
+            "name": "Bashir Hayford",
+            "role": "coach from 2020"
+          }
+        ],
+        "relatedIds": [
+          "plc-accra-sports-stadium"
+        ],
+        "sources": [
+          {
+            "title": "Legon Cities FC",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Legon_Cities_F.C.",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-heart-of-lions",
+        "catalogCode": "GH-SPT-059",
+        "name": "Heart of Lions",
+        "kind": "Team",
+        "sport": "Football",
+        "place": "Kpando",
+        "regionIds": [
+          "reg-volta"
+        ],
+        "summary": "A Kpando club promoted to the Premier League in 2002-03, the best known side in the Volta Region. It won the Top Four competition in 2005 and 2009, was the last winner of the SWAG Cup in 2009, and finished runner-up to Gold Stars in the 2024-25 league.",
+        "people": [],
+        "sources": [
+          {
+            "title": "Heart of Lions F.C.",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Heart_of_Lions_F.C.",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": [],
+        "relatedIds": []
+      },
+      {
+        "id": "spt-bofoakwa-tano",
+        "catalogCode": "GH-SPT-060",
+        "name": "Bofoakwa Tano",
+        "kind": "Team",
+        "sport": "Football",
+        "place": "Sunyani",
+        "regionIds": [
+          "reg-bono"
+        ],
+        "summary": "A Sunyani club that first reached the top division in 1967 and plays at Coronation Park. Its best years were in the 1970s: runner-up to Asante Kotoko in 1972, third in 1974 and 1975, and winner of the SWAG Cup in 1975. It has since gone up and down between the top two divisions many times.",
+        "people": [],
+        "relatedIds": [
+          "spt-asante-kotoko"
+        ],
+        "sources": [
+          {
+            "title": "Bofoakwa Tano F.C.",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Bofoakwa_Tano_F.C.",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-wafa",
+        "catalogCode": "GH-SPT-061",
+        "name": "West African Football Academy",
+        "kind": "Team",
+        "sport": "Football",
+        "date": "2014",
+        "place": "near Sogakope",
+        "regionIds": [
+          "reg-volta"
+        ],
+        "summary": "WAFA was formed in August 2014 when the Feyenoord academy at Gomoa Fetteh, opened with the chief of Fetteh's permission in 1998, merged with the Red Bull academy near Sogakope. In 2016-17 the young side finished second in the Premier League and beat Hearts of Oak 5-0 on the way.",
+        "people": [
+          {
+            "name": "Jorien van den Herik",
+            "role": "Feyenoord chairman who opened the first academy"
+          }
+        ],
+        "relatedIds": [
+          "spt-hearts-of-oak"
+        ],
+        "sources": [
+          {
+            "title": "West African Football Academy",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/West_African_Football_Academy",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-right-to-dream",
+        "catalogCode": "GH-SPT-062",
+        "name": "Right to Dream Academy",
+        "kind": "Team",
+        "sport": "Football",
+        "date": "1999",
+        "place": "Accra",
+        "regionIds": [
+          "reg-greater-accra"
+        ],
+        "summary": "Tom Vernon, Manchester United's former head scout in Africa, started Right to Dream in 1999 as a residential school and training centre in Accra. It is now owned by the Mansour Group and runs academies and professional teams that include FC Nordsjælland in Denmark and San Diego FC.",
+        "people": [
+          {
+            "name": "Tom Vernon",
+            "role": "founder"
+          }
+        ],
+        "sources": [
+          {
+            "title": "Right to Dream Academy",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Right_to_Dream_Academy",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": [],
+        "relatedIds": []
+      },
+      {
+        "id": "spt-ampem-darkoa-ladies",
+        "catalogCode": "GH-SPT-063",
+        "name": "Ampem Darkoa Ladies",
+        "kind": "Team",
+        "sport": "Football",
+        "date": "2009",
+        "place": "Techiman",
+        "regionIds": [
+          "reg-bono-east"
+        ],
+        "summary": "A Techiman women's club formed in 2009 and one of the founding sides of the Women's Premier League in 2012-13, which it has won twice. It won the West African qualifiers in 2023 and finished fourth in that year's CAF Women's Champions League, and won the qualifiers again in 2026 after a protest over the final against Edo Queens.",
+        "people": [
+          {
+            "name": "Joe Nana Adarkwa",
+            "role": "coach"
+          }
+        ],
+        "relatedIds": [
+          "spt-hasaacas-ladies"
+        ],
+        "sources": [
+          {
+            "title": "Ampem Darkoa Ladies F.C.",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ampem_Darkoa_Ladies_F.C.",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-real-republikans",
+        "catalogCode": "GH-SPT-064",
+        "name": "Real Republikans",
+        "kind": "Team",
+        "sport": "Football",
+        "date": "1960",
+        "place": "Accra",
+        "regionIds": [
+          "reg-greater-accra"
+        ],
+        "summary": "Kwame Nkrumah had Ohene Djan, his Director of Sports from 1 July 1960, form a club that was also called Osagyefo's Own Club. It drew players such as Baba Yara and Dogo Moro from Kotoko and Addo Odametey from Hearts, and formed the core of the early Black Stars. Republikans won the league once, in 1962-63, and the FA Cup four times in a row, and lost the 1965 African club semi-final to Oryx Douala before 50,000 in Accra. The club was dissolved in 1966.",
+        "people": [
+          {
+            "name": "Kwame Nkrumah",
+            "role": "patron"
+          },
+          {
+            "name": "Ohene Djan",
+            "role": "Director of Sports"
+          },
+          {
+            "name": "Edward Aggrey-Fynn",
+            "role": "captain"
+          },
+          {
+            "name": "Baba Yara",
+            "role": "winger"
+          },
+          {
+            "name": "Dogo Moro",
+            "role": "player"
+          },
+          {
+            "name": "Addo Odametey",
+            "role": "player"
+          }
+        ],
+        "relatedIds": [
+          "lif-kwame-nkrumah",
+          "lif-ohene-djan",
+          "spt-baba-yara",
+          "spt-black-stars",
+          "spt-asante-kotoko",
+          "spt-hearts-of-oak",
+          "spt-sekondi-eleven-wise"
+        ],
+        "sources": [
+          {
+            "title": "Real Republicans F.C. (Ghana)",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Real_Republicans_F.C._(Ghana)",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-1968-afcon-final",
+        "catalogCode": "GH-SPT-065",
+        "name": "Africa Cup of Nations final, 1968",
+        "kind": "Moment",
+        "sport": "Football",
+        "date": "1968-01-21",
+        "place": "Haile Selassie Stadium, Addis Ababa, Ethiopia",
+        "summary": "Ghana reached their third final in a row as holders, with Wilberforce Mfum scoring five goals and Osei Kofi four on the way. Congo-Kinshasa won the final 1-0 through Kalala in the 66th minute before 25,000. After this tournament the Cup of Nations was held every two years instead of every three.",
+        "people": [
+          {
+            "name": "Wilberforce Mfum",
+            "role": "forward, five goals"
+          },
+          {
+            "name": "Osei Kofi",
+            "role": "forward, four goals"
+          }
+        ],
+        "relatedIds": [
+          "spt-black-stars",
+          "spt-afcon-1965",
+          "rec-1968-pathe-africa-cup-addis-1",
+          "rec-1968-pathe-congo-beats-ghana-africa-cup"
+        ],
+        "sources": [
+          {
+            "title": "1968 African Cup of Nations",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/1968_African_Cup_of_Nations",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-1970-afcon-final",
+        "catalogCode": "GH-SPT-066",
+        "name": "Africa Cup of Nations final, 1970",
+        "kind": "Moment",
+        "sport": "Football",
+        "date": "1970-02-16",
+        "place": "Municipal Stadium, Khartoum, Sudan",
+        "summary": "Ghana's fourth final in a row ended in a 1-0 defeat by the hosts Sudan, whose Hasabu El-Sagheer scored after 12 minutes. Kwasi Owusu was Ghana's top scorer at the tournament with three goals.",
+        "people": [
+          {
+            "name": "Kwasi Owusu",
+            "role": "forward, three goals"
+          },
+          {
+            "name": "Ibrahim Sunday",
+            "role": "midfielder"
+          },
+          {
+            "name": "Malik Jabir",
+            "role": "player"
+          }
+        ],
+        "relatedIds": [
+          "spt-black-stars",
+          "spt-1968-afcon-final"
+        ],
+        "sources": [
+          {
+            "title": "1970 African Cup of Nations",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/1970_African_Cup_of_Nations",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-1992-afcon-final",
+        "catalogCode": "GH-SPT-067",
+        "name": "Africa Cup of Nations final, 1992",
+        "kind": "Moment",
+        "sport": "Football",
+        "date": "1992-01-26",
+        "place": "Dakar, Senegal",
+        "summary": "Ghana and Ivory Coast drew 0-0 after extra time in Dakar, and Ivory Coast won their first title 11-10 in a shoot-out in which all 22 players took a kick. Abedi Pele scored three goals and was named the best player of the tournament.",
+        "people": [
+          {
+            "name": "Abedi Pele",
+            "role": "best player of the tournament"
+          },
+          {
+            "name": "Otto Pfister",
+            "role": "coach"
+          }
+        ],
+        "relatedIds": [
+          "spt-black-stars",
+          "spt-abedi-pele",
+          "spt-otto-pfister"
+        ],
+        "sources": [
+          {
+            "title": "1992 African Cup of Nations",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/1992_African_Cup_of_Nations",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-2000-afcon-co-hosts",
+        "catalogCode": "GH-SPT-068",
+        "name": "Ghana and Nigeria host the Cup of Nations, 2000",
+        "kind": "Moment",
+        "sport": "Football",
+        "date": "2000",
+        "place": "Accra and Kumasi, with Lagos and Kano",
+        "summary": "CAF took the 2000 tournament from Zimbabwe and on 15 March 1999 gave it jointly to Ghana and Nigeria, the first time the Cup of Nations had two hosts. It was Ghana's third time as host after 1963 and 1978. The Black Stars went out in the quarter-final, beaten 1-0 by South Africa at the Kumasi Sports Stadium on 6 February, and Cameroon won the final on penalties against Nigeria.",
+        "people": [
+          {
+            "name": "Kwame Ayew",
+            "role": "forward"
+          },
+          {
+            "name": "Alex Quartey",
+            "role": "Ghanaian referee at the tournament"
+          }
+        ],
+        "regionIds": [
+          "reg-greater-accra",
+          "reg-ashanti"
+        ],
+        "relatedIds": [
+          "spt-black-stars",
+          "spt-afcon-1978",
+          "plc-baba-yara-stadium"
+        ],
+        "sources": [
+          {
+            "title": "2000 African Cup of Nations",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-2008-afcon-ghana",
+        "catalogCode": "GH-SPT-069",
+        "name": "Ghana hosts the Cup of Nations, 2008",
+        "kind": "Moment",
+        "sport": "Football",
+        "date": "2008-01-20",
+        "place": "Accra, Kumasi, Sekondi-Takoradi and Tamale",
+        "summary": "Ghana staged the 26th Cup of Nations from 20 January to 10 February 2008 at the Ohene Djan Stadium in Accra, the Baba Yara Stadium in Kumasi and the stadiums at Tamale and Sekondi-Takoradi. The ball was named Wawa Aba after the Adinkra symbol of hardiness. The Black Stars opened with a 2-1 win over Guinea, Sulley Muntari scoring in the last minute, won their group, lost the semi-final 1-0 to Cameroon and beat Ivory Coast 4-2 for third place in Kumasi. Egypt won the title.",
+        "people": [
+          {
+            "name": "Asamoah Gyan",
+            "role": "scorer against Guinea"
+          },
+          {
+            "name": "Sulley Muntari",
+            "role": "scorer"
+          },
+          {
+            "name": "Junior Agogo",
+            "role": "scorer in the third-place match"
+          },
+          {
+            "name": "Owusu-Abeyie",
+            "role": "scorer in the third-place match"
+          }
+        ],
+        "regionIds": [
+          "reg-greater-accra",
+          "reg-ashanti",
+          "reg-western",
+          "reg-northern"
+        ],
+        "relatedIds": [
+          "spt-black-stars",
+          "spt-asamoah-gyan",
+          "plc-accra-sports-stadium",
+          "plc-baba-yara-stadium",
+          "spt-real-tamale-united"
+        ],
+        "sources": [
+          {
+            "title": "2008 Africa Cup of Nations",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/2008_Africa_Cup_of_Nations",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-2010-afcon-final",
+        "catalogCode": "GH-SPT-070",
+        "name": "Africa Cup of Nations final, 2010",
+        "kind": "Moment",
+        "sport": "Football",
+        "date": "2010-01-31",
+        "place": "Estádio 11 de Novembro, Luanda, Angola",
+        "summary": "Ghana reached the final in Angola in a tournament overshadowed by the attack on Togo's team bus before their opening match against Ghana, after which Togo withdrew. Egypt won the final 1-0 before 50,000 with a goal from Gedo five minutes from time, Egypt's seventh title.",
+        "people": [
+          {
+            "name": "Milovan Rajevac",
+            "role": "coach"
+          },
+          {
+            "name": "Gedo",
+            "role": "Egypt's scorer"
+          }
+        ],
+        "relatedIds": [
+          "spt-black-stars"
+        ],
+        "sources": [
+          {
+            "title": "2010 Africa Cup of Nations final",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/2010_Africa_Cup_of_Nations_final",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-2015-afcon-final",
+        "catalogCode": "GH-SPT-071",
+        "name": "Africa Cup of Nations final, 2015",
+        "kind": "Moment",
+        "sport": "Football",
+        "date": "2015-02-08",
+        "place": "Estadio de Bata, Bata, Equatorial Guinea",
+        "summary": "Ghana and Ivory Coast drew 0-0 after extra time, and Christian Atsu hit the post from 30 yards. Ghana led the shoot-out after Wilfried Bony and Tallo missed, but it went to sudden death and every outfield player scored. Ghana's goalkeeper Brimah Razak then had his kick saved by Boubacar Barry, who scored the next to win it 9-8 for Ivory Coast. Afriyie Acquah was named man of the match.",
+        "people": [
+          {
+            "name": "Avram Grant",
+            "role": "coach"
+          },
+          {
+            "name": "Brimah Razak",
+            "role": "goalkeeper"
+          },
+          {
+            "name": "Christian Atsu",
+            "role": "winger"
+          },
+          {
+            "name": "André Ayew",
+            "role": "penalty scorer"
+          },
+          {
+            "name": "Afriyie Acquah",
+            "role": "midfielder, man of the match"
+          },
+          {
+            "name": "Mubarak Wakaso",
+            "role": "first penalty taker"
+          }
+        ],
+        "relatedIds": [
+          "spt-black-stars",
+          "spt-1992-afcon-final"
+        ],
+        "sources": [
+          {
+            "title": "2015 Africa Cup of Nations final",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations_final",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-2014-world-cup",
+        "catalogCode": "GH-SPT-072",
+        "name": "Ghana at the 2014 World Cup",
+        "kind": "Moment",
+        "sport": "Football",
+        "date": "2014-06-21",
+        "place": "Brazil",
+        "summary": "Clint Dempsey scored for the United States after 29 seconds of the opening game and they won 2-1. In Fortaleza on 21 June Ghana drew 2-2 with Germany, with goals from André Ayew and Asamoah Gyan before Miroslav Klose equalised. Before the last game the Ghana Football Association suspended Sulley Muntari and Kevin-Prince Boateng for indiscipline, and Portugal won 2-1. Gyan's header in that game was his sixth World Cup goal, more than any other African player.",
+        "people": [
+          {
+            "name": "Asamoah Gyan",
+            "role": "captain and scorer"
+          },
+          {
+            "name": "André Ayew",
+            "role": "scorer"
+          },
+          {
+            "name": "Sulley Muntari",
+            "role": "suspended"
+          },
+          {
+            "name": "Kevin-Prince Boateng",
+            "role": "suspended"
+          },
+          {
+            "name": "Fatau Dauda",
+            "role": "goalkeeper"
+          }
+        ],
+        "relatedIds": [
+          "spt-black-stars",
+          "spt-asamoah-gyan"
+        ],
+        "sources": [
+          {
+            "title": "2014 FIFA World Cup Group G",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_Group_G",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-2022-world-cup",
+        "catalogCode": "GH-SPT-073",
+        "name": "Ghana at the 2022 World Cup",
+        "kind": "Moment",
+        "sport": "Football",
+        "date": "2022-11-28",
+        "place": "Qatar",
+        "summary": "Ghana lost 3-2 to Portugal after André Ayew and Osman Bukari scored. On 28 November at Education City Stadium they beat South Korea 3-2, Mohammed Kudus scoring twice and becoming the first Ghanaian to score two in a World Cup match. In a rematch of 2010 they lost 2-0 to Uruguay after Ayew's penalty was saved, but the result also knocked Uruguay out.",
+        "people": [
+          {
+            "name": "Mohammed Kudus",
+            "role": "scorer"
+          },
+          {
+            "name": "André Ayew",
+            "role": "captain"
+          },
+          {
+            "name": "Mohammed Salisu",
+            "role": "defender and scorer"
+          },
+          {
+            "name": "Lawrence Ati-Zigi",
+            "role": "goalkeeper"
+          },
+          {
+            "name": "Osman Bukari",
+            "role": "scorer"
+          },
+          {
+            "name": "Iñaki Williams",
+            "role": "forward"
+          }
+        ],
+        "relatedIds": [
+          "spt-black-stars",
+          "spt-2010-uruguay-quarter-final"
+        ],
+        "sources": [
+          {
+            "title": "2022 FIFA World Cup Group H",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_H",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-1993-u20-final",
+        "catalogCode": "GH-SPT-074",
+        "name": "World Youth Championship final, 1993",
+        "kind": "Moment",
+        "sport": "Football",
+        "date": "1993-03-20",
+        "place": "Sydney Football Stadium, Sydney, Australia",
+        "summary": "Ghana's under-20 side reached its first world final and led Brazil through Emmanuel Duah after 15 minutes. Brazil equalised early in the second half and won 2-1 with a goal two minutes from the end.",
+        "people": [
+          {
+            "name": "Emmanuel Duah",
+            "role": "scorer"
+          }
+        ],
+        "relatedIds": [
+          "spt-black-satellites"
+        ],
+        "sources": [
+          {
+            "title": "1993 FIFA World Youth Championship",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/1993_FIFA_World_Youth_Championship",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-2001-u20-final",
+        "catalogCode": "GH-SPT-075",
+        "name": "World Youth Championship final, 2001",
+        "kind": "Moment",
+        "sport": "Football",
+        "date": "2001-07-08",
+        "place": "José Amalfitani Stadium, Buenos Aires, Argentina",
+        "summary": "The Black Satellites reached their second under-20 world final and met the hosts in Buenos Aires. Argentina won 3-0, with goals from Colotto, Javier Saviola and Rodríguez.",
+        "people": [],
+        "relatedIds": [
+          "spt-black-satellites",
+          "spt-1993-u20-final",
+          "spt-2009-u20-world-title"
+        ],
+        "sources": [
+          {
+            "title": "2001 FIFA World Youth Championship",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/2001_FIFA_World_Youth_Championship",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-1993-u17-final",
+        "catalogCode": "GH-SPT-076",
+        "name": "Under-17 World Championship final, 1993",
+        "kind": "Moment",
+        "sport": "Football",
+        "date": "1993-09-04",
+        "place": "National Stadium, Tokyo, Japan",
+        "summary": "Ghana came to Tokyo as holders of the 1991 title and met Nigeria in an all-African final before 22,000. Wilson Oruma scored for Nigeria in the third minute, and Joseph Fameye's late goal for Ghana came after Nigeria had scored a second. Nigeria won 2-1.",
+        "people": [
+          {
+            "name": "Joseph Fameye",
+            "role": "scorer"
+          }
+        ],
+        "relatedIds": [
+          "spt-black-starlets",
+          "spt-1991-u17-world-title"
+        ],
+        "sources": [
+          {
+            "title": "1993 FIFA U-17 World Championship",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/1993_FIFA_U-17_World_Championship",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-1997-u17-final",
+        "catalogCode": "GH-SPT-077",
+        "name": "Under-17 World Championship final, 1997",
+        "kind": "Moment",
+        "sport": "Football",
+        "date": "1997-09-21",
+        "place": "Cairo International Stadium, Cairo, Egypt",
+        "summary": "Two years after their second title, the Black Starlets reached a fourth final in a row and led Brazil through Owusu Afriyie after 39 minutes. Brazil scored through Matuzalém and Andrey in the second half and won 2-1 before 35,000.",
+        "people": [
+          {
+            "name": "Owusu Afriyie",
+            "role": "scorer"
+          }
+        ],
+        "relatedIds": [
+          "spt-black-starlets",
+          "spt-1995-u17-world-title"
+        ],
+        "sources": [
+          {
+            "title": "1997 FIFA U-17 World Championship",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/1997_FIFA_U-17_World_Championship",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-black-princesses",
+        "catalogCode": "GH-SPT-078",
+        "name": "Black Princesses",
+        "kind": "Team",
+        "sport": "Football",
+        "summary": "Ghana's women's under-20 team, first coached by Kuuku Dadzie from 2009. It played its first African qualifiers in 2006 and has gone to seven Under-20 Women's World Cups from 2010 to 2024, without yet getting past the group stage.",
+        "people": [
+          {
+            "name": "Kuuku Dadzie",
+            "role": "coach, 2009 to 2011"
+          }
+        ],
+        "relatedIds": [
+          "spt-black-queens"
+        ],
+        "sources": [
+          {
+            "title": "Ghana women's national under-20 football team",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_women%27s_national_under-20_football_team",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-ghana-women-under-17",
+        "catalogCode": "GH-SPT-079",
+        "name": "Ghana women's under-17 team",
+        "kind": "Team",
+        "sport": "Football",
+        "summary": "The girls' team went to every Under-17 Women's World Cup from the first in 2008 until it missed the 2022 tournament in India, the only African side to do so. It won the African qualifying competition in 2010, 2012, 2013, 2016 and 2018, and its best World Cup was third place in 2012.",
+        "people": [],
+        "relatedIds": [
+          "spt-2012-u17-women-bronze",
+          "spt-black-princesses",
+          "spt-black-queens"
+        ],
+        "sources": [
+          {
+            "title": "Ghana women's national under-17 football team",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_women%27s_national_under-17_football_team",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-2012-u17-women-bronze",
+        "catalogCode": "GH-SPT-080",
+        "name": "Under-17 Women's World Cup bronze, 2012",
+        "kind": "Title",
+        "sport": "Football",
+        "date": "2012-10-13",
+        "place": "Tofiq Bahramov Stadium, Baku, Azerbaijan",
+        "summary": "Ghana's girls beat Germany 1-0 in the third-place match in Baku before 27,128, with a goal from Priscilla Okyere after 38 minutes. It is the best finish by a Ghanaian team at a women's World Cup.",
+        "people": [
+          {
+            "name": "Priscilla Okyere",
+            "role": "scorer"
+          },
+          {
+            "name": "Jane Ayieyam",
+            "role": "player"
+          },
+          {
+            "name": "Alberta Ahialey",
+            "role": "player"
+          },
+          {
+            "name": "Sherifatu Sumaila",
+            "role": "player"
+          }
+        ],
+        "relatedIds": [
+          "spt-ghana-women-under-17"
+        ],
+        "sources": [
+          {
+            "title": "2012 FIFA U-17 Women's World Cup",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/2012_FIFA_U-17_Women%27s_World_Cup",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-2018-wafcon-ghana",
+        "catalogCode": "GH-SPT-081",
+        "name": "Ghana hosts the Women's Africa Cup of Nations, 2018",
+        "kind": "Moment",
+        "sport": "Football",
+        "date": "2018-11-17",
+        "place": "Accra and Cape Coast",
+        "regionIds": [
+          "reg-greater-accra",
+          "reg-central"
+        ],
+        "summary": "Ghana hosted the women's championship for the first time from 17 November to 1 December 2018, at Accra and the Cape Coast Sports Stadium, with an eagle called Agrohemaa as mascot. The Black Queens beat Algeria 1-0, lost 2-1 to Mali and drew 1-1 with Cameroon, and went out in the group stage. Nigeria won the title.",
+        "people": [
+          {
+            "name": "Elizabeth Addo",
+            "role": "forward"
+          },
+          {
+            "name": "Portia Boakye",
+            "role": "player"
+          },
+          {
+            "name": "Gladys Amfobea",
+            "role": "player"
+          }
+        ],
+        "relatedIds": [
+          "spt-black-queens",
+          "plc-accra-sports-stadium"
+        ],
+        "sources": [
+          {
+            "title": "2018 Women's Africa Cup of Nations",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/2018_Women%27s_Africa_Cup_of_Nations",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-black-meteors",
+        "catalogCode": "GH-SPT-082",
+        "name": "Black Meteors",
+        "kind": "Team",
+        "sport": "Football",
+        "summary": "Ghana's Olympic and under-23 side. When the Olympic tournament was still for full national teams Ghana reached the quarter-final in 1964, losing to Romania, and qualified in 1976 but withdrew. The team won bronze in 1992, the first Olympic football medal for an African country, reached the quarter-final again in 1996, and won gold at the 2011 All-Africa Games.",
+        "people": [],
+        "relatedIds": [
+          "spt-1992-olympic-football-bronze",
+          "spt-black-stars"
+        ],
+        "sources": [
+          {
+            "title": "Ghana national under-23 football team",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_national_under-23_football_team",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-ghana-premier-league",
+        "catalogCode": "GH-SPT-083",
+        "name": "Ghana Premier League",
+        "kind": "Title",
+        "sport": "Football",
+        "date": "1958",
+        "summary": "Ghana has had a national top division since 1958, after the Gold Coast club competition that ran from 1933 to 1953-54, and the league turned professional and took its present name in 1989-90. Asante Kotoko have won it 25 times and Hearts of Oak 20. The 2017-18 season was abandoned in June 2018 after the Number 12 bribery exposé, and the 2019-20 season was cancelled because of COVID-19.",
+        "people": [],
+        "relatedIds": [
+          "spt-asante-kotoko",
+          "spt-hearts-of-oak"
+        ],
+        "sources": [
+          {
+            "title": "Ghana Premier League",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_Premier_League",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-ghana-fa-cup",
+        "catalogCode": "GH-SPT-084",
+        "name": "Ghana FA Cup",
+        "kind": "Title",
+        "sport": "Football",
+        "date": "1958",
+        "summary": "The knockout cup for all Ghanaian clubs began in 1958, a year after independence, and was not played between 2002 and 2010. Hearts of Oak have won it 11 times and Asante Kotoko 10, the last by beating Golden Kick 2-1 in the 2025 final.",
+        "people": [],
+        "relatedIds": [
+          "spt-hearts-of-oak",
+          "spt-asante-kotoko",
+          "spt-real-republikans"
+        ],
+        "sources": [
+          {
+            "title": "Ghana FA Cup",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghanaian_FA_Cup",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-ghana-womens-premier-league",
+        "catalogCode": "GH-SPT-085",
+        "name": "Ghana Women's Premier League",
+        "kind": "Title",
+        "sport": "Football",
+        "date": "2012",
+        "summary": "Regional women's leagues ran until 2006, when a zonal league first produced a national champion. The present league began in 2012-13 with two divisions whose winners meet in a final, and Hasaacas Ladies won the first one 2-1 against Fabulous Ladies.",
+        "people": [],
+        "relatedIds": [
+          "spt-hasaacas-ladies",
+          "spt-ampem-darkoa-ladies"
+        ],
+        "sources": [
+          {
+            "title": "Ghana Women's Premier League",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_Women%27s_Premier_League",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-fred-osam-duodu",
+        "catalogCode": "GH-SPT-086",
+        "name": "Fred Osam-Duodu",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1938-06-04",
+        "summary": "Frederick Osam-Duodu, born on 4 June 1938, was a coach and FIFA instructor who won the 1978 Africa Cup of Nations with the Black Stars. He also won the 1993 African under-20 championship and took that side to second place at the World Youth Championship, and coached Ghana at the 2002 Cup of Nations in Mali. In 2005 he led Gambia's under-17s to the African title. He later served the Ghana Football Association as technical director and general secretary, and died on 4 October 2016.",
+        "people": [],
+        "relatedIds": [
+          "spt-afcon-1978",
+          "spt-1993-u20-final",
+          "spt-black-stars"
+        ],
+        "sources": [
+          {
+            "title": "Fred Osam-Duodu",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Fred_Osam-Duodu",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-sam-arday",
+        "catalogCode": "GH-SPT-087",
+        "name": "Sam Arday",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1945-11-02",
+        "summary": "A police superintendent and coach, born on 2 November 1945, who coached the Olympic team to bronze at Barcelona in 1992 and the Black Starlets to the 1995 under-17 world title. He managed the Black Stars in 1996-97 and again in 2004. Arday was known for his 'multi system', switching between 4-3-3, 4-2-3-1 and 4-4-2 within a game. He died on 12 February 2017.",
+        "people": [],
+        "relatedIds": [
+          "spt-1992-olympic-football-bronze",
+          "spt-1995-u17-world-title",
+          "spt-black-starlets",
+          "spt-black-meteors"
+        ],
+        "sources": [
+          {
+            "title": "Sam Arday",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Sam_Arday",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-ratomir-dujkovic",
+        "catalogCode": "GH-SPT-088",
+        "name": "Ratomir Dujković",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1946-02-24",
+        "summary": "A Serbian former goalkeeper who took over the Black Stars in December 2004 after Mariano Barreto left. Many wanted a Ghanaian coach, and calls for his sacking grew when Ghana went out in the group stage of the 2006 Cup of Nations after losing to Zimbabwe. Months later he led Ghana in its first World Cup match, at Hanover on 12 June 2006, and to wins over the Czech Republic and the United States that took them to the round of 16.",
+        "people": [],
+        "relatedIds": [
+          "spt-2006-world-cup-debut",
+          "spt-2006-czech-republic-ghana",
+          "spt-black-stars"
+        ],
+        "sources": [
+          {
+            "title": "Ratomir Dujković",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ratomir_Dujkovi%C4%87",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-milovan-rajevac",
+        "catalogCode": "GH-SPT-089",
+        "name": "Milovan Rajevac",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1954-01-02",
+        "summary": "A Serbian former defender, born in Čajetina, who became Ghana's coach in August 2008. He took the Black Stars to the final of the 2010 Cup of Nations and to the quarter-final of the 2010 World Cup, where they lost to Uruguay on penalties. He left on 8 September 2010 and returned for a second spell in 2021.",
+        "people": [],
+        "relatedIds": [
+          "spt-2010-uruguay-quarter-final",
+          "spt-2010-ghana-usa-round-of-16",
+          "spt-2010-afcon-final",
+          "spt-black-stars"
+        ],
+        "sources": [
+          {
+            "title": "Milovan Rajevac",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Milovan_Rajevac",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "Otto Addo",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Otto_Addo",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-kwesi-appiah",
+        "catalogCode": "GH-SPT-090",
+        "name": "James Kwesi Appiah",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1960-06-30",
+        "place": "Kumasi",
+        "regionIds": [
+          "reg-ashanti"
+        ],
+        "summary": "Born in Kumasi on 30 June 1960 and educated at Opoku Ware School, Appiah played left-back for Asante Kotoko from 1983 to 1993 and won the 1982 Cup of Nations with Ghana, later as captain. He coached the under-23s to gold at the 2011 All-Africa Games, and when Ghana qualified for the 2014 World Cup he became the first black African coach to take the country there. He coached the Black Stars again from 2017 to 2020.",
+        "people": [],
+        "relatedIds": [
+          "spt-asante-kotoko",
+          "spt-afcon-1982",
+          "spt-2014-world-cup",
+          "spt-black-meteors"
+        ],
+        "sources": [
+          {
+            "title": "James Kwesi Appiah",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/James_Kwesi_Appiah",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-jones-attuquayefio",
+        "catalogCode": "GH-SPT-091",
+        "name": "Cecil Jones Attuquayefio",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1944-10-18",
+        "summary": "Born on 18 October 1944, Attuquayefio played in the side that won the 1965 Cup of Nations. As a coach he led Hearts of Oak to the 2000 African Champions League, losing only one match, and was named African coach of the year. He also won the 2004 CAF Confederation Cup with Hearts, took Benin to the 2004 Cup of Nations and coached Ghana. He died of throat cancer at Korle Bu on 12 May 2015.",
+        "people": [],
+        "relatedIds": [
+          "spt-hearts-of-oak",
+          "spt-afcon-1965",
+          "spt-accra-great-olympics"
+        ],
+        "sources": [
+          {
+            "title": "Cecil Jones Attuquayefio",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Cecil_Jones_Attuquayefio",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-sellas-tetteh",
+        "catalogCode": "GH-SPT-092",
+        "name": "Sellas Tetteh",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1956-12-12",
+        "place": "Adabraka, Accra",
+        "regionIds": [
+          "reg-greater-accra"
+        ],
+        "summary": "Sellas Tetteh Teivi was born in Adabraka on 12 December 1956, the eldest of eight children of a mechanic, and played for Great Mao Mao, Hearts of Oak and clubs in Nigeria and Bangladesh. He coached the under-20s to the 2009 African Youth Championship and then to the 2009 Under-20 World Cup, Ghana's first world title at that level, and took them to second place in Africa in 2013.",
+        "people": [],
+        "relatedIds": [
+          "spt-2009-u20-world-title",
+          "spt-black-satellites"
+        ],
+        "sources": [
+          {
+            "title": "Sellas Tetteh",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Sellas_Tetteh",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-otto-addo",
+        "catalogCode": "GH-SPT-093",
+        "name": "Otto Addo",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1975-06-09",
+        "summary": "Born in Hamburg to Ghanaian parents on 9 June 1975, Addo played for Ghana from 1999, including at the 2006 World Cup. He coached the Black Stars at the 2022 World Cup, becoming the first Ghanaian to play for and coach the team at a World Cup, and in October 2025 Ghana qualified for 2026 unbeaten with a 1-0 win over Comoros in Accra. After losses to Austria and Germany he was dismissed on 31 March 2026.",
+        "people": [],
+        "relatedIds": [
+          "spt-2022-world-cup",
+          "spt-2026-world-cup",
+          "spt-black-stars"
+        ],
+        "sources": [
+          {
+            "title": "Otto Addo",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Otto_Addo",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-mercy-tagoe-quarcoo",
+        "catalogCode": "GH-SPT-094",
+        "name": "Mercy Tagoe-Quarcoo",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1974-02-05",
+        "summary": "Born on 5 February 1974, she played in defence for Bluna Ladies and for Ghana at the 1999 Women's World Cup, then took up refereeing in 1995 and in 2007 became the first Ghanaian woman to referee at a Women's World Cup. In February 2018, as the first woman to coach the Black Queens, she won the first WAFU women's tournament in Abidjan.",
+        "people": [],
+        "relatedIds": [
+          "spt-black-queens"
+        ],
+        "sources": [
+          {
+            "title": "Mercy Tagoe",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mercy_Tagoe-Quarcoo",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-otto-pfister",
+        "catalogCode": "GH-SPT-095",
+        "name": "Otto Pfister",
+        "kind": "Person",
+        "sport": "Football",
+        "summary": "A German coach who spent 23 years managing African teams. He took Ghana's under-17s to the 1991 world title in Italy, where they beat Brazil and Qatar and then Spain 1-0 in the final at Florence on 31 August. He then coached the Black Stars to the final of the 1992 Cup of Nations and was named Africa's coach of the year in 1992.",
+        "people": [
+          {
+            "name": "Mohammed Gargo",
+            "role": "scorer against Brazil, 1991"
+          },
+          {
+            "name": "Nii Lamptey",
+            "role": "scorer against Brazil, 1991"
+          }
+        ],
+        "relatedIds": [
+          "spt-1991-u17-world-title",
+          "spt-1992-afcon-final",
+          "spt-nii-lamptey"
+        ],
+        "sources": [
+          {
+            "title": "Otto Pfister",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Otto_Pfister",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-2026-world-cup",
+        "catalogCode": "GH-SPT-096",
+        "name": "Ghana at the 2026 World Cup",
+        "kind": "Moment",
+        "sport": "Football",
+        "date": "2026-06-17",
+        "place": "Canada and the United States",
+        "summary": "Carlos Queiroz took over in April 2026, and Ghana arrived as the lowest-ranked African side in the tournament. Caleb Yirenkyi's goal in the fifth minute of stoppage time beat Panama 1-0 in Toronto on 17 June. Ghana then drew 0-0 with England at Foxborough and lost 2-1 to Croatia in Philadelphia, Derrick Luckassen scoring. They went out in the round of 32, beaten 1-0 by Colombia in Kansas City on 3 July.",
+        "people": [
+          {
+            "name": "Carlos Queiroz",
+            "role": "coach"
+          },
+          {
+            "name": "Caleb Yirenkyi",
+            "role": "scorer against Panama"
+          },
+          {
+            "name": "Derrick Luckassen",
+            "role": "scorer against Croatia"
+          },
+          {
+            "name": "Jordan Ayew",
+            "role": "captain"
+          }
+        ],
+        "relatedIds": [
+          "spt-black-stars",
+          "spt-otto-addo"
+        ],
+        "sources": [
+          {
+            "title": "Ghana national football team",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_national_football_team",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "Ghana 1-0 Panama: match report and highlights",
+            "institution": "FIFA",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/ghana-panama-highlights-match-report",
+            "year": "2026",
+            "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-edward-acquah",
+        "catalogCode": "GH-SPT-097",
+        "name": "Edward Acquah",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1935-07-23",
+        "place": "Sekondi",
+        "regionIds": [
+          "reg-western"
+        ],
+        "summary": "Edward Kobina Acquah, born on 23 July 1935, followed his father Kojo Acquah, a noted striker, into Sekondi Eleven Wise. Tall, he began in goal and moved up front only when the club's first-choice keeper left. He scored four goals at the 1963 Cup of Nations, which Ghana won, and played at the 1964 Olympics. He died on 5 October 2011.",
+        "people": [
+          {
+            "name": "Kojo Acquah",
+            "role": "father, striker for Eleven Wise"
+          }
+        ],
+        "relatedIds": [
+          "spt-sekondi-eleven-wise",
+          "spt-afcon-1963",
+          "spt-real-republikans"
+        ],
+        "sources": [
+          {
+            "title": "Edward Acquah",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Edward_Acquah",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-wilberforce-mfum",
+        "catalogCode": "GH-SPT-098",
+        "name": "Wilberforce Mfum",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1936-08-28",
+        "summary": "A forward for Asante Kotoko, born on 28 August 1936, who played at the 1964 Olympics and scored five goals at the 1968 Cup of Nations. He then played in the United States for the Baltimore Bays, shared the American Soccer League scoring title in 1970 and signed for the New York Cosmos in 1971. He died on 11 May 2025.",
+        "people": [],
+        "relatedIds": [
+          "spt-asante-kotoko",
+          "spt-1968-afcon-final"
+        ],
+        "sources": [
+          {
+            "title": "Wilberforce Mfum",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Wilberforce_Mfum",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-osei-kofi",
+        "catalogCode": "GH-SPT-099",
+        "name": "Osei Kofi",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1940-06-03",
+        "summary": "Called the wizard dribbler, Osei Kofi played for Asante Kotoko and was joint top scorer at the 1965 Cup of Nations in Tunis, which Ghana won, and third highest scorer in 1968. He turned down an offer to play in Europe in 1969, later became a priest and worked as national coordinator of the National Games.",
+        "people": [],
+        "relatedIds": [
+          "spt-asante-kotoko",
+          "spt-afcon-1965",
+          "spt-1968-afcon-final"
+        ],
+        "sources": [
+          {
+            "title": "Osei Kofi",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Osei_Kofi",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-robert-mensah",
+        "catalogCode": "GH-SPT-100",
+        "name": "Robert Mensah",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1939-06-12",
+        "summary": "The Asante Kotoko goalkeeper, born on 12 June 1939, who won the African Cup of Champions Clubs in 1970. Kotoko lost the 1967 final without playing the replay because the Ghana Football Association never told the club it had been arranged. Mensah also played in the 1968 Cup of Nations final and at the 1968 Olympics. He was stabbed with a broken bottle in a bar at Tema Community 7 and died on 2 November 1971.",
+        "people": [],
+        "relatedIds": [
+          "spt-asante-kotoko",
+          "spt-1968-afcon-final",
+          "spt-1970-kotoko-african-champions"
+        ],
+        "sources": [
+          {
+            "title": "Robert Mensah",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Robert_Mensah",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-ibrahim-sunday",
+        "catalogCode": "GH-SPT-101",
+        "name": "Ibrahim Sunday",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1944-07-22",
+        "place": "Koforidua",
+        "regionIds": [
+          "reg-eastern"
+        ],
+        "summary": "Born in Koforidua on 22 July 1944, Sunday captained Asante Kotoko to the African Cup of Champions in 1970 and was African Footballer of the Year in 1971. He joined Werder Bremen in 1975 and made one league appearance, against Rot-Weiss Essen on 6 June 1976, the first by an African player in the Bundesliga.",
+        "people": [],
+        "relatedIds": [
+          "spt-asante-kotoko",
+          "spt-1970-afcon-final",
+          "spt-1970-kotoko-african-champions"
+        ],
+        "sources": [
+          {
+            "title": "Ibrahim Sunday",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ibrahim_Sunday",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-opoku-afriyie",
+        "catalogCode": "GH-SPT-102",
+        "name": "Opoku Afriyie",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1955-02-02",
+        "summary": "A striker known as Bayie, born on 2 February 1955, who played for Asante Kotoko and later Hearts of Oak and was the league's top scorer in 1979 and 1981. He scored both goals in the 2-0 win over Uganda in the 1978 Cup of Nations final in Accra. France Football placed him eighth for African Footballer of the Year in 1982. He later worked as Kotoko's team manager and died on 29 March 2020.",
+        "people": [],
+        "relatedIds": [
+          "spt-asante-kotoko",
+          "spt-hearts-of-oak",
+          "spt-afcon-1982"
+        ],
+        "sources": [
+          {
+            "title": "Opoku Afriyie",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Opoku_Afriyie",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-mohammed-polo",
+        "catalogCode": "GH-SPT-103",
+        "name": "Mohammed Polo",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1956-11-11",
+        "summary": "Alhaji Mohammed Ahmed, born on 11 November 1956 and called the Dribbling Magician, was a left winger for Hearts of Oak in the 1970s and 1980s after playing for Auroras and Great Olympics. He was a key player in the side that won the 1978 Cup of Nations on home soil.",
+        "people": [],
+        "relatedIds": [
+          "spt-hearts-of-oak",
+          "spt-afcon-1978",
+          "spt-accra-great-olympics"
+        ],
+        "sources": [
+          {
+            "title": "Mohammed Polo",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mohammed_Polo",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-opoku-nti",
+        "catalogCode": "GH-SPT-104",
+        "name": "Opoku Nti",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1961-01-23",
+        "place": "Kumasi",
+        "regionIds": [
+          "reg-ashanti"
+        ],
+        "summary": "Samuel Opoku Nti, born in Kumasi on 23 January 1961 and nicknamed Zico, was thought Ghana's best player of the early and middle 1980s, before Abedi Pele. He won the 1982 Cup of Nations and was controversially kept on the bench for most of the 1992 tournament.",
+        "people": [],
+        "relatedIds": [
+          "spt-afcon-1982",
+          "spt-1992-afcon-final",
+          "spt-asante-kotoko"
+        ],
+        "sources": [
+          {
+            "title": "Opoku Nti",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Opoku_Nti",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-anthony-baffoe",
+        "catalogCode": "GH-SPT-105",
+        "name": "Anthony Baffoe",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1965-05-25",
+        "summary": "The son of a Ghanaian diplomat, born in Bad Godesberg near Bonn on 25 May 1965, Baffoe was a popular defender for 1. FC Köln and Fortuna Düsseldorf in the 1980s, played for clubs on four continents and for Ghana. He became deputy general secretary of the Confederation of African Football.",
+        "people": [],
+        "relatedIds": [
+          "spt-black-stars"
+        ],
+        "sources": [
+          {
+            "title": "Anthony Baffoe",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Anthony_Baffoe",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-samuel-kuffour",
+        "catalogCode": "GH-SPT-106",
+        "name": "Samuel Kuffour",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1976-09-03",
+        "summary": "Samuel Osei Kuffour, born on 3 September 1976, won Olympic bronze in 1992 at 16, left for Torino at 15 and joined Bayern Munich in 1993. In more than a decade there he won 14 honours, including the 2000-01 Champions League, and scored the winning goal in the 2001 Intercontinental Cup. He played at the 2006 World Cup and five Cups of Nations.",
+        "people": [],
+        "relatedIds": [
+          "spt-1992-olympic-football-bronze",
+          "spt-2006-world-cup-debut"
+        ],
+        "sources": [
+          {
+            "title": "Samuel Kuffour",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Samuel_Kuffour",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-sulley-muntari",
+        "catalogCode": "GH-SPT-107",
+        "name": "Sulley Muntari",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1984-08-27",
+        "summary": "A midfielder born on 27 August 1984 who started at Liberty Professionals, made his name at Udinese, won the FA Cup with Portsmouth in 2008 and played for Inter Milan and AC Milan. He scored Ghana's goal against Uruguay in the 2010 quarter-final and the late winner against Guinea at the 2008 Cup of Nations.",
+        "people": [],
+        "relatedIds": [
+          "spt-liberty-professionals",
+          "spt-2010-uruguay-quarter-final",
+          "spt-2008-afcon-ghana",
+          "spt-2014-world-cup"
+        ],
+        "sources": [
+          {
+            "title": "Sulley Muntari",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Sulley_Muntari",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-john-mensah",
+        "catalogCode": "GH-SPT-108",
+        "name": "John Mensah",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1982-11-29",
+        "place": "Obuasi",
+        "regionIds": [
+          "reg-ashanti"
+        ],
+        "summary": "A centre-half from Obuasi, born on 29 November 1982 and called the Rock of Gibraltar, who played at the 2006 and 2010 World Cups and sometimes captained Ghana. He spent two seasons on loan at Sunderland, and his penalty was saved in the 2010 quarter-final shoot-out against Uruguay.",
+        "people": [],
+        "relatedIds": [
+          "spt-2010-uruguay-quarter-final",
+          "spt-black-stars"
+        ],
+        "sources": [
+          {
+            "title": "John Mensah",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/John_Mensah",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-richard-kingson",
+        "catalogCode": "GH-SPT-109",
+        "name": "Richard Kingson",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1978-06-13",
+        "summary": "A goalkeeper born on 13 June 1978 who played in Turkey under the name Faruk Gürsoy and in England for Birmingham, Wigan and Blackpool. He was Ghana's first-choice keeper at the 2006 and 2010 World Cups and captained the side to the final of the 2010 Cup of Nations, and later became the Black Stars' goalkeeping coach. His brother is Laryea Kingston, the spelling of the surname differing because of an error in his papers.",
+        "people": [
+          {
+            "name": "Laryea Kingston",
+            "role": "brother"
+          }
+        ],
+        "relatedIds": [
+          "spt-2010-uruguay-quarter-final",
+          "spt-2010-afcon-final",
+          "spt-2006-world-cup-debut"
+        ],
+        "sources": [
+          {
+            "title": "Richard Kingson",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Richard_Kingson",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-kevin-prince-boateng",
+        "catalogCode": "GH-SPT-110",
+        "name": "Kevin-Prince Boateng",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1987-03-06",
+        "summary": "Born in Berlin on 6 March 1987 to a German mother and a Ghanaian father, Boateng played youth football for Germany but chose Ghana and played for them 15 times from 2010 to 2014, at two World Cups. At AC Milan on 3 January 2013 he kicked the ball into the crowd and walked off after racist chanting in a friendly at Pro Patria, and his teammates followed him.",
+        "people": [],
+        "relatedIds": [
+          "spt-2014-world-cup",
+          "spt-2010-uruguay-quarter-final"
+        ],
+        "sources": [
+          {
+            "title": "Kevin-Prince Boateng",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kevin-Prince_Boateng",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-andre-ayew",
+        "catalogCode": "GH-SPT-111",
+        "name": "André Ayew",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1989-12-17",
+        "summary": "André Ayew, called Dede in Ghana, is the second son of Abedi Pele and was born on 17 December 1989. He captained the under-20s to the African and world titles in 2009, has played for Ghana since 2008 and won 120 caps, and played at the 2010, 2014 and 2022 World Cups. He was BBC African Footballer of the Year in 2011.",
+        "people": [
+          {
+            "name": "Abedi Pele",
+            "role": "father"
+          },
+          {
+            "name": "Jordan Ayew",
+            "role": "brother"
+          }
+        ],
+        "relatedIds": [
+          "spt-abedi-pele",
+          "spt-jordan-ayew",
+          "spt-2009-u20-world-title",
+          "spt-2022-world-cup",
+          "spt-2014-world-cup"
+        ],
+        "sources": [
+          {
+            "title": "André Ayew",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Andr%C3%A9_Ayew",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-jordan-ayew",
+        "catalogCode": "GH-SPT-112",
+        "name": "Jordan Ayew",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1991-09-11",
+        "summary": "A son of Abedi Pele, born in France on 11 September 1991, scored on his senior debut for Marseille in 2009 and was top scorer for Aston Villa and later Swansea in seasons that ended in relegation. He became captain of the Black Stars.",
+        "people": [
+          {
+            "name": "Abedi Pele",
+            "role": "father"
+          },
+          {
+            "name": "André Ayew",
+            "role": "brother"
+          }
+        ],
+        "relatedIds": [
+          "spt-abedi-pele",
+          "spt-andre-ayew",
+          "spt-2026-world-cup"
+        ],
+        "sources": [
+          {
+            "title": "Jordan Ayew",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Jordan_Ayew",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-thomas-partey",
+        "catalogCode": "GH-SPT-113",
+        "name": "Thomas Partey",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1993-06-13",
+        "place": "Krobo Odumase",
+        "regionIds": [
+          "reg-eastern"
+        ],
+        "peopleIds": [
+          "ppl-krobo"
+        ],
+        "summary": "Thomas Teye Partey, born on 13 June 1993 in Krobo Odumase, came through the local club Odometah and joined Atlético Madrid, with whom he won the Europa League and Super Cup in 2018. His £45 million move to Arsenal in 2020 made him the most expensive Ghanaian player.",
+        "people": [],
+        "relatedIds": [
+          "spt-black-stars"
+        ],
+        "sources": [
+          {
+            "title": "Thomas Partey",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Thomas_Partey",
+            "license": "CC BY-SA 4.0"
+          }
+        ]
+      },
+      {
+        "id": "spt-mohammed-kudus",
+        "catalogCode": "GH-SPT-114",
+        "name": "Mohammed Kudus",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "2000-08-02",
+        "summary": "A product of the Right to Dream Academy, born on 2 August 2000, who began at FC Nordsjælland and won two Dutch titles with Ajax before moving to West Ham in 2023 and Tottenham in 2025. He scored twice against South Korea at the 2022 World Cup.",
+        "people": [],
+        "relatedIds": [
+          "spt-right-to-dream",
+          "spt-2022-world-cup"
+        ],
+        "sources": [
+          {
+            "title": "Mohammed Kudus",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mohammed_Kudus",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-kwadwo-asamoah",
+        "catalogCode": "GH-SPT-115",
+        "name": "Kwadwo Asamoah",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1988-12-09",
+        "place": "Accra",
+        "regionIds": [
+          "reg-greater-accra"
+        ],
+        "summary": "Born in Accra on 9 December 1988 and recommended to Liberty Professionals' Alhaji Sly Tetteh as a boy, Asamoah went to Udinese in 2008 and to Juventus in 2012, where he won six Serie A titles in a row. He played left midfield or left-back for Ghana and crossed for Asamoah Gyan's goal against Portugal in 2014.",
+        "people": [],
+        "relatedIds": [
+          "spt-liberty-professionals",
+          "spt-2014-world-cup"
+        ],
+        "sources": [
+          {
+            "title": "Kwadwo Asamoah",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kwadwo_Asamoah",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-alberta-sackey",
+        "catalogCode": "GH-SPT-116",
+        "name": "Alberta Sackey",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1972-11-06",
+        "summary": "A forward born on 6 November 1972 who played for the Black Queens at the 1999 and 2003 Women's World Cups. Her goal against Australia in 2003 was nominated by FIFA as the greatest goal in Women's World Cup history, and she was African Women's Footballer of the Year in 2002.",
+        "people": [],
+        "relatedIds": [
+          "spt-black-queens"
+        ],
+        "sources": [
+          {
+            "title": "Alberta Sackey",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Alberta_Sackey",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-adjoa-bayor",
+        "catalogCode": "GH-SPT-117",
+        "name": "Adjoa Bayor",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1979-05-17",
+        "summary": "Grace Adjoa Bayor, born on 17 May 1979, was a midfielder for Ghatel Ladies in Accra who captained the Black Queens and played at the 1999 Women's World Cup. She was picked for a world all-star team against China in Wuhan in 2007, played in the United States and Germany, and later worked for CAF.",
+        "people": [],
+        "relatedIds": [
+          "spt-black-queens"
+        ],
+        "sources": [
+          {
+            "title": "Adjoa Bayor",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Adjoa_Bayor",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-elizabeth-addo",
+        "catalogCode": "GH-SPT-118",
+        "name": "Elizabeth Addo",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1993-09-01",
+        "summary": "A forward born on 1 September 1993 who began with Tesano Ladies, played for Athleta Ladies of Ashaiman and won two Nigerian league titles with Rivers Angels before going abroad. She captains the Black Queens.",
+        "people": [],
+        "relatedIds": [
+          "spt-black-queens",
+          "spt-2018-wafcon-ghana"
+        ],
+        "sources": [
+          {
+            "title": "Elizabeth Addo",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Elizabeth_Addo",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-gerald-asamoah",
+        "catalogCode": "GH-SPT-119",
+        "name": "Gerald Asamoah",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1978-10-03",
+        "place": "Mampong",
+        "regionIds": [
+          "reg-ashanti"
+        ],
+        "summary": "Born in Mampong on 3 October 1978, Asamoah moved to Germany with his family in 1990 and in May 2001 became the first African-born black player to play for Germany. He won 43 caps, played at the 2002 and 2006 World Cups, spent most of his career at Schalke 04 and became the club's first-team manager.",
+        "people": [],
+        "sources": [
+          {
+            "title": "Gerald Asamoah",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Gerald_Asamoah",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": [],
+        "relatedIds": []
+      },
+      {
+        "id": "spt-christian-atsu",
+        "catalogCode": "GH-SPT-120",
+        "name": "Christian Atsu",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1992-01-10",
+        "place": "Ada Foah",
+        "regionIds": [
+          "reg-greater-accra"
+        ],
+        "peopleIds": [
+          "ppl-ada"
+        ],
+        "summary": "A winger from Ada Foah, born on 10 January 1992, who came through the Feyenoord academy and played for Porto, Chelsea and Newcastle. He was player of the tournament at the 2015 Cup of Nations. On 5 February 2023 he scored a late winner for Hatayspor, and the next day was trapped when the earthquake brought down the building where he lived in Antakya. His body was found on 18 February, and after a state-assisted funeral in Accra he was buried at Dogobome in Ada Foah.",
+        "people": [
+          {
+            "name": "Mahamudu Bawumia",
+            "role": "spoke at the funeral"
+          }
+        ],
+        "relatedIds": [
+          "spt-2015-afcon-final",
+          "spt-wafa",
+          "spt-2014-world-cup"
+        ],
+        "sources": [
+          {
+            "title": "Christian Atsu",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Christian_Atsu",
+            "license": "CC BY-SA 4.0"
+          }
+        ]
+      },
+      {
+        "id": "spt-marcel-desailly",
+        "catalogCode": "GH-SPT-121",
+        "name": "Marcel Desailly",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1968-09-07",
+        "place": "Accra",
+        "regionIds": [
+          "reg-greater-accra"
+        ],
+        "summary": "Born in Accra on 7 September 1968 to Elizabeth Addy and adopted by the French diplomat Marcel Desailly, he became a centre-back for France. He won 116 caps, the 1998 World Cup and Euro 2000, and won the Champions League with Marseille and AC Milan.",
+        "people": [],
+        "sources": [
+          {
+            "title": "Marcel Desailly",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Marcel_Desailly",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": [],
+        "relatedIds": []
+      },
+      {
+        "id": "spt-kwame-ayew",
+        "catalogCode": "GH-SPT-122",
+        "name": "Kwame Ayew",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1973-12-28",
+        "place": "Tamale",
+        "regionIds": [
+          "reg-northern"
+        ],
+        "summary": "A striker born in Tamale on 28 December 1973 who turned professional at FC Metz at 17 and played in six countries over nearly 20 years, scoring 51 goals in 131 games in Portugal's top division.",
+        "people": [],
+        "relatedIds": [
+          "spt-2000-afcon-co-hosts"
+        ],
+        "sources": [
+          {
+            "title": "Kwame Ayew",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kwame_Ayew",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-charles-addo-odametey",
+        "catalogCode": "GH-SPT-123",
+        "name": "Charles Addo Odametey",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1937-02-23",
+        "summary": "A Hearts of Oak defender, born on 23 February 1937 and one of the first Black Stars, who played in three Cup of Nations finals: the wins of 1963 and 1965, the second as captain, and the defeat of 1968. He also played at the 1964 and 1968 Olympics, and died on 29 December 2006.",
+        "people": [],
+        "relatedIds": [
+          "spt-hearts-of-oak",
+          "spt-afcon-1963",
+          "spt-afcon-1965",
+          "spt-1968-afcon-final",
+          "spt-real-republikans"
+        ],
+        "sources": [
+          {
+            "title": "Charles Addo Odametey",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Charles_Addo_Odametey",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-1970-kotoko-african-champions",
+        "catalogCode": "GH-SPT-124",
+        "name": "Asante Kotoko, African champions 1970",
+        "kind": "Title",
+        "sport": "Football",
+        "date": "1971-01-24",
+        "place": "Kumasi and Kinshasa",
+        "regionIds": [
+          "reg-ashanti"
+        ],
+        "summary": "Kotoko beat Young Africans of Tanzania and Ismaily of Egypt to reach the final of the 1970 African Cup of Champions Clubs against TP Englebert of Congo-Kinshasa, who had been given the 1967 title when Kotoko missed the replay of that final. The first leg in Kumasi on 10 January 1971 ended 1-1, and in Kinshasa on 24 January Abukari Gariba and Malik Jabir scored in a 2-1 win that made Kotoko the first Ghanaian club to be champions of Africa.",
+        "people": [
+          {
+            "name": "Abukari Gariba",
+            "role": "scorer in both legs"
+          },
+          {
+            "name": "Malik Jabir",
+            "role": "scorer of the winning goal"
+          },
+          {
+            "name": "Ibrahim Sunday",
+            "role": "captain"
+          },
+          {
+            "name": "Robert Mensah",
+            "role": "goalkeeper"
+          }
+        ],
+        "relatedIds": [
+          "spt-asante-kotoko",
+          "spt-ibrahim-sunday",
+          "spt-robert-mensah"
+        ],
+        "sources": [
+          {
+            "title": "1970 African Cup of Champions Clubs",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/1970_African_Cup_of_Champions_Clubs",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-1983-kotoko-african-champions",
+        "catalogCode": "GH-SPT-125",
+        "name": "Asante Kotoko, African champions 1983",
+        "kind": "Title",
+        "sport": "Football",
+        "date": "1983-12-11",
+        "place": "Kumasi Sports Stadium, Kumasi",
+        "regionIds": [
+          "reg-ashanti"
+        ],
+        "summary": "Kotoko won their second African club title by holding Al Ahly 0-0 before 90,000 in Cairo on 27 November 1983 and beating them 1-0 in Kumasi on 11 December, with a goal from Opoku Nti after 22 minutes before 50,000. On the way they had knocked out AS Bilima of Zaire and ASC Diaraf of Senegal.",
+        "people": [
+          {
+            "name": "Opoku Nti",
+            "role": "scorer"
+          }
+        ],
+        "relatedIds": [
+          "spt-asante-kotoko",
+          "spt-opoku-nti",
+          "spt-1970-kotoko-african-champions",
+          "plc-baba-yara-stadium"
+        ],
+        "sources": [
+          {
+            "title": "1983 African Cup of Champions Clubs",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/1983_African_Cup_of_Champions_Clubs",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-2000-hearts-champions-league",
+        "catalogCode": "GH-SPT-126",
+        "name": "Hearts of Oak, CAF Champions League 2000",
+        "kind": "Title",
+        "sport": "Football",
+        "date": "2000-12-17",
+        "place": "Ohene Djan Stadium, Accra",
+        "regionIds": [
+          "reg-greater-accra"
+        ],
+        "summary": "Hearts won the first leg of the final 2-1 against Espérance in Tunis on 2 December 2000, with goals from Ishmael Addo and Emmanuel Osei Kuffour. In Accra on 17 December they were 1-0 down when police fired teargas into rioting crowds and a canister landed in the VIP box, stopping play for 18 minutes. Kuffour then scored twice and Addo once in the last seven minutes for a 3-1 win and Hearts' first African title. Their coach was Cecil Jones Attuquayefio.",
+        "people": [
+          {
+            "name": "Ishmael Addo",
+            "role": "scorer"
+          },
+          {
+            "name": "Emmanuel Osei Kuffour",
+            "role": "scorer"
+          },
+          {
+            "name": "Cecil Jones Attuquayefio",
+            "role": "coach"
+          }
+        ],
+        "relatedIds": [
+          "spt-hearts-of-oak",
+          "spt-jones-attuquayefio",
+          "plc-accra-sports-stadium"
+        ],
+        "sources": [
+          {
+            "title": "2000 CAF Champions League",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/2000_CAF_Champions_League",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "Cecil Jones Attuquayefio",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Cecil_Jones_Attuquayefio",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-1952-gold-coast-olympic-debut",
+        "catalogCode": "GH-SPT-127",
+        "name": "The Gold Coast at the Helsinki Olympics",
+        "kind": "Moment",
+        "sport": "Athletics",
+        "date": "1952",
+        "place": "Helsinki, Finland",
+        "summary": "The Gold Coast, with British Togoland, first went to the Olympics in 1952 with seven male athletes. Gabriel Laryea and George Acquaah ran the 100 metres, Mohamed Sanni-Thomas the 800 metres, and the sprint relay team of Laryea, Acquaah, John Owusu and Augustus Lawson went out in the heats. The high jumper James Owoo reached the final and placed 20th.",
+        "people": [
+          {
+            "name": "Gabriel Laryea",
+            "role": "sprinter"
+          },
+          {
+            "name": "George Acquaah",
+            "role": "sprinter"
+          },
+          {
+            "name": "Mohamed Sanni-Thomas",
+            "role": "800 metres runner"
+          },
+          {
+            "name": "John Owusu",
+            "role": "relay runner"
+          },
+          {
+            "name": "Augustus Lawson",
+            "role": "relay runner"
+          },
+          {
+            "name": "James Owoo",
+            "role": "high jumper"
+          },
+          {
+            "name": "William Laing",
+            "role": "triple jumper"
+          }
+        ],
+        "relatedIds": [
+          "spt-ghana-olympic-committee"
+        ],
+        "sources": [
+          {
+            "title": "Gold Coast at the 1952 Summer Olympics",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Gold_Coast_at_the_1952_Summer_Olympics",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "Ghana at the Olympics",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_at_the_Olympics",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-ghana-olympic-committee",
+        "catalogCode": "GH-SPT-128",
+        "name": "Ghana Olympic Committee",
+        "kind": "Team",
+        "sport": "Multi-sport",
+        "date": "1951",
+        "summary": "Founded as the Gold Coast Olympic Committee and recognised by the International Olympic Committee in 1951, it enters Ghana at the Olympics, which it first did in 1952, and at the Commonwealth Games, first in 1954. Its general assembly meets each year and elects a board after every Summer Olympics. Ghana missed the 1956 Games, boycotted those of 1976 and 1980, and first went to the Winter Olympics in 2010. Its five Olympic medals are four in boxing and the footballers' bronze of 1992.",
+        "people": [],
+        "relatedIds": [
+          "spt-1952-gold-coast-olympic-debut",
+          "spt-clement-quartey",
+          "spt-eddie-blay",
+          "spt-prince-amartey",
+          "spt-samuel-takyi",
+          "spt-1992-olympic-football-bronze"
+        ],
+        "sources": [
+          {
+            "title": "Ghana Olympic Committee",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_Olympic_Committee",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "Ghana at the Olympics",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_at_the_Olympics",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-national-sports-authority",
+        "catalogCode": "GH-SPT-129",
+        "name": "National Sports Authority",
+        "kind": "Team",
+        "sport": "Multi-sport",
+        "date": "2016-12-16",
+        "summary": "The government agency that runs public sports facilities and promotes sport under the Ministry of Sports and Recreation. It descends from the Gold Coast Amateur Sports Council of 1952 and the National Sports Council set up by military decree in 1976, and took its present form under the Sports Act of 2016, which received assent on 16 December 2016.",
+        "people": [],
+        "relatedIds": [
+          "plc-accra-sports-stadium",
+          "plc-baba-yara-stadium"
+        ],
+        "sources": [
+          {
+            "title": "National Sports Authority",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/National_Sports_Authority_(Ghana)",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-1962-commonwealth-games",
+        "catalogCode": "GH-SPT-130",
+        "name": "Ghana's first Commonwealth gold medals, 1962",
+        "kind": "Title",
+        "sport": "Multi-sport",
+        "date": "1962-11-26",
+        "place": "Perth, Australia",
+        "summary": "At Perth in 1962 Ghana won its first three Commonwealth golds: Michael Ahey in the long jump on 26 November, and the boxers Eddie Blay at lightweight and Clement Quartey at light welterweight. The sprint relay team of Ahey, Bukari Bashiru, Bonner Mends and Michael Okantey took silver, as did four more boxers, and Ghana won nine medals in all.",
+        "people": [
+          {
+            "name": "Michael Ahey",
+            "role": "long jump gold"
+          },
+          {
+            "name": "Eddie Blay",
+            "role": "boxing gold"
+          },
+          {
+            "name": "Clement Quartey",
+            "role": "boxing gold"
+          },
+          {
+            "name": "Michael Okantey",
+            "role": "relay silver"
+          },
+          {
+            "name": "Isaac Aryee",
+            "role": "boxing silver"
+          },
+          {
+            "name": "Thomas Arimi",
+            "role": "boxing silver"
+          }
+        ],
+        "relatedIds": [
+          "spt-eddie-blay",
+          "spt-clement-quartey",
+          "spt-ghana-commonwealth-games"
+        ],
+        "sources": [
+          {
+            "title": "Ghana at the 1962 British Empire and Commonwealth Games",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_at_the_1962_British_Empire_and_Commonwealth_Games",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-ghana-commonwealth-games",
+        "catalogCode": "GH-SPT-131",
+        "name": "Ghana at the Commonwealth Games",
+        "kind": "Title",
+        "sport": "Multi-sport",
+        "date": "1954",
+        "summary": "Ghana has gone to every Commonwealth Games since Vancouver in 1954 except Edinburgh in 1986, and has won 63 medals, 15 of them gold, almost all in athletics and boxing. The best years were 1962 and 1966, with nine medals each, and five golds at Kingston in 1966.",
+        "people": [],
+        "relatedIds": [
+          "spt-1962-commonwealth-games",
+          "spt-ghana-olympic-committee"
+        ],
+        "sources": [
+          {
+            "title": "Ghana at the Commonwealth Games",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_at_the_Commonwealth_Games",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-2006-commonwealth-games",
+        "catalogCode": "GH-SPT-132",
+        "name": "Two golds at Melbourne, 2006",
+        "kind": "Title",
+        "sport": "Multi-sport",
+        "date": "2006-03-19",
+        "place": "Melbourne, Australia",
+        "summary": "At the 2006 Commonwealth Games Majeti Fetrie won the men's 77 kg weightlifting and Ignisious Gaisah the long jump, Ghana's first golds at the Games since 1998. The heavyweight boxer Awusone Yekeni took bronze.",
+        "people": [
+          {
+            "name": "Majeti Fetrie",
+            "role": "weightlifting gold"
+          },
+          {
+            "name": "Ignisious Gaisah",
+            "role": "long jump gold"
+          },
+          {
+            "name": "Awusone Yekeni",
+            "role": "boxing bronze"
+          }
+        ],
+        "relatedIds": [
+          "spt-ghana-commonwealth-games",
+          "spt-ignisious-gaisah"
+        ],
+        "sources": [
+          {
+            "title": "Ghana at the 2006 Commonwealth Games",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_at_the_2006_Commonwealth_Games",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-2022-commonwealth-games",
+        "catalogCode": "GH-SPT-133",
+        "name": "Ghana at Birmingham, 2022",
+        "kind": "Title",
+        "sport": "Multi-sport",
+        "date": "2022-08-07",
+        "place": "Birmingham, England",
+        "summary": "Ghana's 17th Commonwealth Games brought five medals. The boxers Abraham Mensah at bantamweight and Joseph Commey at featherweight won silver on 7 August, and Joseph Amoah in the 200 metres, Deborah Acquah in the long jump and the boxer Abdul Omar won bronze.",
+        "people": [
+          {
+            "name": "Abraham Mensah",
+            "role": "boxing silver"
+          },
+          {
+            "name": "Joseph Commey",
+            "role": "boxing silver"
+          },
+          {
+            "name": "Joseph Amoah",
+            "role": "200 metres bronze"
+          },
+          {
+            "name": "Deborah Acquah",
+            "role": "long jump bronze"
+          },
+          {
+            "name": "Abdul Omar",
+            "role": "boxing bronze"
+          }
+        ],
+        "relatedIds": [
+          "spt-ghana-commonwealth-games",
+          "spt-joseph-amoah"
+        ],
+        "sources": [
+          {
+            "title": "Ghana at the 2022 Commonwealth Games",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_at_the_2022_Commonwealth_Games",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-2026-commonwealth-games",
+        "catalogCode": "GH-SPT-134",
+        "name": "Ghana at Glasgow, 2026",
+        "kind": "Title",
+        "sport": "Multi-sport",
+        "date": "2026-07-27",
+        "place": "Glasgow, Scotland",
+        "summary": "At its 18th Commonwealth Games Ghana won two medals: silver for Zinabu Issah in the women's F57 shot put on 27 July, and bronze for the boxer Amadu Mohammed at 55 kg.",
+        "people": [
+          {
+            "name": "Zinabu Issah",
+            "role": "para shot put silver"
+          },
+          {
+            "name": "Amadu Mohammed",
+            "role": "boxing bronze"
+          }
+        ],
+        "relatedIds": [
+          "spt-ghana-commonwealth-games",
+          "spt-ghana-paralympics"
+        ],
+        "sources": [
+          {
+            "title": "Ghana at the 2026 Commonwealth Games",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_at_the_2026_Commonwealth_Games",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-2023-african-games",
+        "catalogCode": "GH-SPT-135",
+        "name": "African Games, Accra 2023",
+        "kind": "Moment",
+        "sport": "Multi-sport",
+        "date": "2024-03-08",
+        "place": "Accra, Kumasi and Cape Coast",
+        "regionIds": [
+          "reg-greater-accra",
+          "reg-ashanti",
+          "reg-central"
+        ],
+        "summary": "Ghana won the right to host the 13th African Games in October 2018. Delays to the venues and a dispute over marketing money moved them from August 2023 to 8-23 March 2024, held in Accra with events in Kumasi and Cape Coast and a new stadium at the University of Ghana and sports complex at Borteyman. The mascot was an eagle called Ɔkɔdeɛ, meaning come on. Ghana finished sixth with 19 golds and 69 medals. The Auditor-General later found that the sports ministry had awarded 55 single-source contracts worth over GH₵2.7 billion without justification.",
+        "people": [],
+        "relatedIds": [
+          "spt-2023-african-games-ghana-golds"
+        ],
+        "sources": [
+          {
+            "title": "2023 African Games",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/2023_African_Games",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "University of Ghana Sports Stadium",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/University_of_Ghana_Sports_Stadium",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "Borteyman Sports Complex",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Borteyman_Sports_Complex",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-2023-african-games-ghana-golds",
+        "catalogCode": "GH-SPT-136",
+        "name": "Ghana's golds at the Accra African Games",
+        "kind": "Title",
+        "sport": "Multi-sport",
+        "date": "2024-03-22",
+        "place": "Accra",
+        "summary": "Ghana's 19 golds at home included eight in arm wrestling, the women's 49 kg weightlifting for Winnifred Ntumi on the first day, and the high jumps for Rose Amoanimaa Yeboah and Cadman Evans Yamoah. On 22 March Joseph Amoah won the 200 metres, the boxers Mohammed Aryeetey, Mohammed Amadu, Joseph Commey and Samuel Takyi won their finals, and Ghana won the men's football and the women's hockey. The women's footballers had won their final the day before.",
+        "people": [
+          {
+            "name": "Winnifred Ntumi",
+            "role": "weightlifting gold"
+          },
+          {
+            "name": "Rose Amoanimaa Yeboah",
+            "role": "high jump gold"
+          },
+          {
+            "name": "Cadman Evans Yamoah",
+            "role": "high jump gold"
+          },
+          {
+            "name": "Joseph Amoah",
+            "role": "200 metres gold"
+          },
+          {
+            "name": "Samuel Takyi",
+            "role": "boxing gold"
+          },
+          {
+            "name": "Joseph Commey",
+            "role": "boxing gold"
+          },
+          {
+            "name": "Edward Asamoah",
+            "role": "arm wrestling gold"
+          },
+          {
+            "name": "Grace Minta",
+            "role": "arm wrestling gold"
+          }
+        ],
+        "relatedIds": [
+          "spt-2023-african-games",
+          "spt-samuel-takyi",
+          "spt-joseph-amoah"
+        ],
+        "sources": [
+          {
+            "title": "Ghana at the 2023 African Games",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_at_the_2023_African_Games",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-kwame-nkrumah-acheampong",
+        "catalogCode": "GH-SPT-137",
+        "name": "Kwame Nkrumah-Acheampong",
+        "kind": "Person",
+        "sport": "Alpine skiing",
+        "date": "1974-12-19",
+        "summary": "Called the Snow Leopard, he was born in Glasgow on 19 December 1974, learned to ski on the artificial slope in Milton Keynes where he worked, and became the first Ghanaian at a Winter Olympics. In the slalom at Vancouver in 2010 he finished 53rd of 102 starters, of whom only 54 finished.",
+        "people": [],
+        "relatedIds": [
+          "rec-2010-voa-ghana-ski-team",
+          "spt-akwasi-frimpong",
+          "spt-ghana-olympic-committee"
+        ],
+        "sources": [
+          {
+            "title": "Kwame Nkrumah-Acheampong",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kwame_Nkrumah-Acheampong",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-akwasi-frimpong",
+        "catalogCode": "GH-SPT-138",
+        "name": "Akwasi Frimpong",
+        "kind": "Person",
+        "sport": "Skeleton",
+        "date": "1986-02-11",
+        "place": "Kumasi",
+        "regionIds": [
+          "reg-ashanti"
+        ],
+        "summary": "Born on 11 February 1986, Frimpong spent his first eight years in a one-room home in Kumasi before moving to the Netherlands, where he became Dutch junior champion at 200 metres. He took up skeleton, won Africa's continental place at the 2018 Winter Olympics in Pyeongchang and finished 30th as Ghana's only competitor. On 29 February 2020 he became the first African to win an elite skeleton race, at Park City in Utah.",
+        "people": [],
+        "relatedIds": [
+          "spt-kwame-nkrumah-acheampong"
+        ],
+        "sources": [
+          {
+            "title": "Akwasi Frimpong",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Akwasi_Frimpong",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "Ghana at the 2018 Winter Olympics",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_at_the_2018_Winter_Olympics",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-raphael-botsyo-nkegbe",
+        "catalogCode": "GH-SPT-139",
+        "name": "Raphael Botsyo Nkegbe",
+        "kind": "Person",
+        "sport": "Para athletics",
+        "date": "1979-07-02",
+        "place": "Sunyani",
+        "regionIds": [
+          "reg-bono"
+        ],
+        "summary": "A T54 wheelchair racer from Sunyani, born on 2 July 1979, who had polio at five, began with wheelchair basketball in 1993 and athletics in 2001. He raced at the 2004, 2008, 2012 and 2020 Paralympics and carried Ghana's flag in 2008 and 2012. In 2019 he set an African record of 14.22 seconds for 100 metres in Arizona, and the Sports Writers Association of Ghana later named him its sports personality of the year.",
+        "people": [],
+        "relatedIds": [
+          "spt-ghana-paralympics",
+          "spt-ajara-mohammed"
+        ],
+        "sources": [
+          {
+            "title": "Raphael Botsyo Nkegbe",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Raphael_Botsyo_Nkegbe",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "Ghana at the 2008 Summer Paralympics",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_at_the_2008_Summer_Paralympics",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "Ghana's Botsyo Nkegbe owes his life to Paralympics",
+            "institution": "International Paralympic Committee",
+            "url": "https://www.paralympic.org/feature/ghana-s-botsyo-nkegbe-owes-his-life-paralympics",
+            "year": "2020",
+            "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+          },
+          {
+            "title": "Ghana: Botsyo, the paralympic athlete who defied the stigma",
+            "institution": "One Global Voice",
+            "url": "https://oneglobalvoice.it/ghana-botsyo-the-paralympic-athlete-who-defied-the-stigma",
+            "year": "2020",
+            "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-ajara-mohammed",
+        "catalogCode": "GH-SPT-140",
+        "name": "Ajara Mohammed",
+        "kind": "Person",
+        "sport": "Para athletics",
+        "date": "2004",
+        "summary": "A T54 wheelchair racer who went to Ghana's first Paralympics at Athens in 2004 and finished seventh in the women's 800 metres. She won the 1,500 metres T54 at the 2007 All-Africa Games in Algeria and again in Maputo on 12 September 2011, Ghana's first gold of those Games.",
+        "people": [
+          {
+            "name": "Anita Fodjour",
+            "role": "bronze in the same race, 2011"
+          }
+        ],
+        "relatedIds": [
+          "spt-ghana-paralympics",
+          "spt-raphael-botsyo-nkegbe"
+        ],
+        "sources": [
+          {
+            "title": "Ghana claims 1st gold at All-Africa Games",
+            "institution": "International Paralympic Committee",
+            "url": "https://www.paralympic.org/news/ghana-claims-1st-gold-all-africa-games",
+            "year": "2011",
+            "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+          },
+          {
+            "title": "Athens 2004 athletics, women's 800 m T54",
+            "institution": "International Paralympic Committee",
+            "url": "https://www.paralympic.org/athens-2004/results/athletics/womens-800-m-t54",
+            "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-ghana-paralympics",
+        "catalogCode": "GH-SPT-141",
+        "name": "Ghana at the Paralympics",
+        "kind": "Title",
+        "sport": "Para sport",
+        "date": "2004",
+        "summary": "Ghana first sent athletes to the Paralympics at Athens in 2004 and has been at every Summer Games since, without yet winning a medal. At Paris in 2024 four athletes went, in athletics, cycling, powerlifting and taekwondo: Zinabu Issah in the F57 shot put and discus, Frederick Assor in cycling, Tahiru Haruna, seventh in the +107 kg powerlifting, and Patricia Kyeremaa in taekwondo.",
+        "people": [
+          {
+            "name": "Zinabu Issah",
+            "role": "shot put and discus, 2024"
+          },
+          {
+            "name": "Tahiru Haruna",
+            "role": "powerlifter, 2024"
+          },
+          {
+            "name": "Patricia Kyeremaa",
+            "role": "taekwondo, 2024"
+          },
+          {
+            "name": "Frederick Assor",
+            "role": "cyclist, 2024"
+          }
+        ],
+        "relatedIds": [
+          "spt-raphael-botsyo-nkegbe",
+          "spt-ajara-mohammed",
+          "spt-2026-commonwealth-games"
+        ],
+        "sources": [
+          {
+            "title": "Ghana at the Paralympics",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_at_the_Paralympics",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "Ghana at the 2024 Summer Paralympics",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_at_the_2024_Summer_Paralympics",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-ignisious-gaisah",
+        "catalogCode": "GH-SPT-142",
+        "name": "Ignisious Gaisah",
+        "kind": "Person",
+        "sport": "Athletics",
+        "date": "1983-07-20",
+        "summary": "A long jumper born on 20 July 1983 who moved to the Netherlands in 2001 and trained in Rotterdam while competing for Ghana. He won silver at the 2005 World Championships in Helsinki with 8.34 metres, set an African indoor record of 8.36 metres in Stockholm in February 2006, then won the World Indoor title and the Commonwealth gold in Melbourne. He later switched to compete for the Netherlands.",
+        "people": [],
+        "relatedIds": [
+          "spt-2006-commonwealth-games"
+        ],
+        "sources": [
+          {
+            "title": "Ignisious Gaisah",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ignisious_Gaisah",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "Ghana at the 2006 Commonwealth Games",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_at_the_2006_Commonwealth_Games",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-joseph-amoah",
+        "catalogCode": "GH-SPT-143",
+        "name": "Joseph Paul Amoah",
+        "kind": "Person",
+        "sport": "Athletics",
+        "date": "1997-01-12",
+        "summary": "A sprinter born on 12 January 1997 who won the 4 x 100 metres relay at the 2019 African Games. His 200 metres best of 20.08 seconds took the national record from Emmanuel Tuffour. He won bronze over 200 metres at the 2022 Commonwealth Games and gold at the African Games in Accra in March 2024.",
+        "people": [],
+        "relatedIds": [
+          "spt-2022-commonwealth-games",
+          "spt-2023-african-games-ghana-golds",
+          "spt-emmanuel-tuffour"
+        ],
+        "sources": [
+          {
+            "title": "Joseph Amoah (sprinter)",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Joseph_Amoah_(sprinter)",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-benjamin-azamati",
+        "catalogCode": "GH-SPT-144",
+        "name": "Benjamin Azamati",
+        "kind": "Person",
+        "sport": "Athletics",
+        "date": "1998-01-14",
+        "place": "Akim Oda",
+        "regionIds": [
+          "reg-eastern"
+        ],
+        "summary": "Benjamin Azamati-Kwaku was born in Akim Oda on 14 January 1998 to John and Faustina Azamati and preferred football as a boy. On 26 March 2021 in Texas he ran 100 metres in 9.97 seconds, breaking Leo Myles-Mills's national record after 22 years and qualifying for the Tokyo Olympics.",
+        "people": [
+          {
+            "name": "Leo Myles-Mills",
+            "role": "previous record holder"
+          }
+        ],
+        "relatedIds": [
+          "spt-leo-myles-mills",
+          "spt-abdul-rasheed-saminu"
+        ],
+        "sources": [
+          {
+            "title": "Benjamin Azamati",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Benjamin_Azamati",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-abdul-rasheed-saminu",
+        "catalogCode": "GH-SPT-145",
+        "name": "Abdul-Rasheed Saminu",
+        "kind": "Person",
+        "sport": "Athletics",
+        "date": "1997-10-06",
+        "place": "Kukuo",
+        "regionIds": [
+          "reg-northern"
+        ],
+        "peopleIds": [
+          "ppl-nanumba"
+        ],
+        "summary": "A sprinter born on 6 October 1997 at Kukuo in the Nanumba area of the north, who played football before he was steered towards athletics and studied in the United States. He ran for Ghana at the 2024 Olympics and the 2025 World Championships, and his 9.84 seconds for 100 metres at Jacksonville in 2025 is the national record.",
+        "people": [],
+        "relatedIds": [
+          "spt-benjamin-azamati",
+          "spt-leo-myles-mills"
+        ],
+        "sources": [
+          {
+            "title": "Abdul-Rasheed Saminu",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Abdul-Rasheed_Saminu",
+            "license": "CC BY-SA 4.0"
+          }
+        ]
+      },
+      {
+        "id": "spt-leo-myles-mills",
+        "catalogCode": "GH-SPT-146",
+        "name": "Leo Myles-Mills",
+        "kind": "Person",
+        "sport": "Athletics",
+        "date": "1973-05-09",
+        "place": "Accra",
+        "regionIds": [
+          "reg-greater-accra"
+        ],
+        "summary": "Leonard Myles-Mills, born in Accra on 9 May 1973, ran 100 metres in 9.98 seconds in 1998, the first Ghanaian under ten seconds, and his 6.45 seconds for 60 metres is an African record. He won twice at the NCAA championships for Brigham Young University and won gold at the 1999 All-Africa Games. His elder brother John was also a sprinter.",
+        "people": [
+          {
+            "name": "John Myles-Mills",
+            "role": "brother"
+          }
+        ],
+        "relatedIds": [
+          "spt-john-myles-mills",
+          "spt-benjamin-azamati"
+        ],
+        "sources": [
+          {
+            "title": "Leo Myles-Mills",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Leo_Myles-Mills",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-john-myles-mills",
+        "catalogCode": "GH-SPT-147",
+        "name": "John Myles-Mills",
+        "kind": "Person",
+        "sport": "Athletics",
+        "date": "1966-04-19",
+        "place": "Accra",
+        "regionIds": [
+          "reg-greater-accra"
+        ],
+        "summary": "A sprinter born in Accra on 19 April 1966 who carried Ghana's flag at the 1988 and 1992 Olympics. He ran in the national relay team at the 1987 and 1991 World Championships with Eric Akogyiram, Salaam Gariba and Emmanuel Tuffour, and studied at George Mason University.",
+        "people": [
+          {
+            "name": "Leo Myles-Mills",
+            "role": "younger brother"
+          },
+          {
+            "name": "Emmanuel Tuffour",
+            "role": "relay teammate"
+          }
+        ],
+        "relatedIds": [
+          "spt-leo-myles-mills",
+          "spt-emmanuel-tuffour"
+        ],
+        "sources": [
+          {
+            "title": "John Myles-Mills",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/John_Myles-Mills",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-emmanuel-tuffour",
+        "catalogCode": "GH-SPT-148",
+        "name": "Emmanuel Tuffour",
+        "kind": "Person",
+        "sport": "Athletics",
+        "date": "1966-12-02",
+        "summary": "A sprinter born on 2 December 1966 and a three-time Olympian who missed the 1992 Olympic final by a hundredth of a second and finished seventh at the 1993 World Championships. He held the national 200 metres record until Joseph Amoah broke it and ran in the relay team that set the national record at the 1997 World Championships.",
+        "people": [],
+        "relatedIds": [
+          "spt-1997-world-relay-record",
+          "spt-joseph-amoah",
+          "spt-john-myles-mills"
+        ],
+        "sources": [
+          {
+            "title": "Emmanuel Tuffour",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Emmanuel_Tuffour",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "Joseph Amoah (sprinter)",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Joseph_Amoah_(sprinter)",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-1997-world-relay-record",
+        "catalogCode": "GH-SPT-149",
+        "name": "The 4 x 100 metres relay record, Athens 1997",
+        "kind": "Moment",
+        "sport": "Athletics",
+        "date": "1997",
+        "place": "Athens, Greece",
+        "summary": "At the 1997 World Championships in Athens Ghana's men's sprint relay team reached the final and finished fifth in 38.12 seconds, which still stands as the national record. Eric Nkansah and Emmanuel Tuffour were in the team.",
+        "people": [
+          {
+            "name": "Eric Nkansah",
+            "role": "relay runner"
+          },
+          {
+            "name": "Emmanuel Tuffour",
+            "role": "relay runner"
+          }
+        ],
+        "relatedIds": [
+          "spt-emmanuel-tuffour"
+        ],
+        "sources": [
+          {
+            "title": "Eric Nkansah",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Eric_Nkansah",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "Emmanuel Tuffour",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Emmanuel_Tuffour",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-aziz-zakari",
+        "catalogCode": "GH-SPT-150",
+        "name": "Aziz Zakari",
+        "kind": "Person",
+        "sport": "Athletics",
+        "date": "1976-09-02",
+        "place": "Accra",
+        "regionIds": [
+          "reg-greater-accra"
+        ],
+        "summary": "Abdul Aziz Zakari, born in Accra on 2 September 1976, ran 100 metres in 9.99 seconds and reached the Olympic final twice. At Sydney in 2000 he pulled up injured at about 35 metres, and at Athens in 2004, after winning his second-round heat, he again failed to finish the final.",
+        "people": [],
+        "relatedIds": [
+          "spt-leo-myles-mills"
+        ],
+        "sources": [
+          {
+            "title": "Aziz Zakari",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Aziz_Zakari",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-vida-anim",
+        "catalogCode": "GH-SPT-151",
+        "name": "Vida Anim",
+        "kind": "Person",
+        "sport": "Athletics",
+        "date": "1983-12-07",
+        "summary": "A sprinter born on 7 December 1983 who, with Mavis Akoto, Monica Twum and Vida Nsiah, set the women's 4 x 100 metres national record of 43.19 seconds in the heats at the Sydney Olympics in 2000. At Beijing in 2008 she reached the second round of the 100 metres, running 11.32 seconds.",
+        "people": [
+          {
+            "name": "Mavis Akoto",
+            "role": "relay teammate"
+          },
+          {
+            "name": "Monica Twum",
+            "role": "relay teammate"
+          },
+          {
+            "name": "Vida Nsiah",
+            "role": "relay teammate"
+          }
+        ],
+        "relatedIds": [],
+        "sources": [
+          {
+            "title": "Vida Anim",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Vida_Anim",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "Mavis Akoto",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mavis_Akoto",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-rose-amoanimaa-yeboah",
+        "catalogCode": "GH-SPT-152",
+        "name": "Rose Amoanimaa Yeboah",
+        "kind": "Person",
+        "sport": "Athletics",
+        "date": "2001-12-23",
+        "place": "Accra",
+        "regionIds": [
+          "reg-greater-accra"
+        ],
+        "summary": "A high jumper born in Accra on 23 December 2001 who studied at the University of Illinois and has cleared 1.97 metres. She won gold at the African Games in Accra in March 2024, and in Tokyo in September 2025 became the first Ghanaian to reach the women's high jump final at the World Championships.",
+        "people": [
+          {
+            "name": "Petros Kyprianou",
+            "role": "coach"
+          }
+        ],
+        "relatedIds": [
+          "spt-2023-african-games-ghana-golds"
+        ],
+        "sources": [
+          {
+            "title": "Rose Amoanimaa Yeboah",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Rose_Amoanimaa_Yeboah",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "Ghana at the 2023 African Games",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_at_the_2023_African_Games",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-michael-ahey",
+        "catalogCode": "GH-SPT-153",
+        "name": "Michael Ahey",
+        "kind": "Person",
+        "sport": "Athletics",
+        "date": "1939-11-22",
+        "summary": "Michael Kofi Ahey, born on 22 November 1939, won Ghana's first Commonwealth gold in the long jump at Perth on 26 November 1962 and a silver in the sprint relay. He ran and jumped for Ghana at the 1964, 1968 and 1972 Olympics.",
+        "people": [],
+        "relatedIds": [
+          "spt-1962-commonwealth-games"
+        ],
+        "sources": [
+          {
+            "title": "Michael Ahey",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Michael_Ahey",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "Ghana at the 1962 British Empire and Commonwealth Games",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_at_the_1962_British_Empire_and_Commonwealth_Games",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-deborah-acquah",
+        "catalogCode": "GH-SPT-154",
+        "name": "Deborah Acquah",
+        "kind": "Person",
+        "sport": "Athletics",
+        "date": "1996-05-23",
+        "summary": "A long jumper born on 23 May 1996 who went to Fiaseman Senior High School and later Texas A&M. She won silver at the 2019 African Games in Rabat and bronze at the 2022 Commonwealth Games, and holds Ghana's indoor long and triple jump records.",
+        "people": [],
+        "relatedIds": [
+          "spt-2022-commonwealth-games"
+        ],
+        "sources": [
+          {
+            "title": "Deborah Acquah",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Deborah_Acquah",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-abeiku-jackson",
+        "catalogCode": "GH-SPT-155",
+        "name": "Abeiku Jackson",
+        "kind": "Person",
+        "sport": "Swimming",
+        "date": "2000-04-12",
+        "place": "Accra",
+        "regionIds": [
+          "reg-greater-accra"
+        ],
+        "summary": "Abeiku Gyekye Jackson, born in Accra on 12 April 2000, is a butterfly swimmer who holds Ghanaian records in 13 events from 50 to 400 metres. He swam at the 2014 Commonwealth Games at 14 and won silver in the 50 metres butterfly at the African Games in Accra in 2024.",
+        "people": [
+          {
+            "name": "Kwesi Abbiw Jackson",
+            "role": "elder brother, swimmer"
+          }
+        ],
+        "relatedIds": [
+          "spt-2023-african-games"
+        ],
+        "sources": [
+          {
+            "title": "Abeiku Jackson",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Abeiku_Jackson",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "Ghana at the 2023 African Games",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_at_the_2023_African_Games",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-winnifred-ntumi",
+        "catalogCode": "GH-SPT-156",
+        "name": "Winnifred Ntumi",
+        "kind": "Person",
+        "sport": "Weightlifting",
+        "date": "2002-09-28",
+        "place": "Accra",
+        "regionIds": [
+          "reg-greater-accra"
+        ],
+        "summary": "A weightlifter born on 28 September 2002 who in 2019 became the first Ghanaian to win a medal at the African Weightlifting Championships, a bronze at 49 kg. On 10 March 2024, the first day of the African Games in Accra, she won gold in the 49 kg total and silver in the snatch and the clean and jerk.",
+        "people": [],
+        "relatedIds": [
+          "spt-2023-african-games-ghana-golds"
+        ],
+        "sources": [
+          {
+            "title": "Winnifred Ntumi",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Winnifred_Ntumi",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "Ghana at the 2023 African Games",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_at_the_2023_African_Games",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-joseph-agbeko",
+        "catalogCode": "GH-SPT-157",
+        "name": "Joseph Agbeko",
+        "kind": "Person",
+        "sport": "Boxing",
+        "date": "1980-03-22",
+        "place": "Accra",
+        "regionIds": [
+          "reg-greater-accra"
+        ],
+        "summary": "A bantamweight from Accra, born on 22 March 1980, who held the Commonwealth title from 2004 to 2006 and took the IBF world title from Luis Alberto Pérez on 29 September 2007. He did not defend it for more than a year, then beat William González in December 2008. He held the IBF belt twice between 2007 and 2011.",
+        "people": [],
+        "relatedIds": [
+          "plc-bukom-boxing-arena"
+        ],
+        "sources": [
+          {
+            "title": "Joseph Agbeko",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Joseph_Agbeko",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-isaac-dogboe",
+        "catalogCode": "GH-SPT-158",
+        "name": "Isaac Dogboe",
+        "kind": "Person",
+        "sport": "Boxing",
+        "date": "1994-09-26",
+        "place": "Accra",
+        "regionIds": [
+          "reg-greater-accra"
+        ],
+        "summary": "Born in Accra on 26 September 1994 and raised in London, Dogboe boxed for Ghana at the 2012 Olympics after taking silver at the African qualifying event. As a professional he stopped Cesar Juarez for the interim WBO junior featherweight title and in April 2018 knocked out Jessie Magdaleno to become the full champion.",
+        "people": [],
+        "relatedIds": [],
+        "sources": [
+          {
+            "title": "Isaac Dogboe",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Isaac_Dogboe",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-richard-commey",
+        "catalogCode": "GH-SPT-159",
+        "name": "Richard Commey",
+        "kind": "Person",
+        "sport": "Boxing",
+        "date": "1987-03-10",
+        "summary": "Richard Oblitey Commey, born on 10 March 1987, won the Ghanaian lightweight title in 2011 and the Commonwealth title in 2014. He lost a split decision to Robert Easter Jr. for the IBF title in September 2016 despite knocking him down, then won it against Isa Chaniev in 2019, and lost it to Teófimo López in December that year.",
+        "people": [],
+        "relatedIds": [],
+        "sources": [
+          {
+            "title": "Richard Commey",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Richard_Commey",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-alfred-kotey",
+        "catalogCode": "GH-SPT-160",
+        "name": "Alfred Kotey",
+        "kind": "Person",
+        "sport": "Boxing",
+        "date": "1968-06-03",
+        "summary": "A flyweight at the 1988 Olympics, born on 3 June 1968, who held the Commonwealth flyweight title from 1989 to 1990. In 1994 at York Hall in London he beat Rafael del Valle for the WBO bantamweight title and became Ghana's fifth world champion. He boxed until 2012 and died in New York on 30 June 2020 after a stroke.",
+        "people": [],
+        "relatedIds": [
+          "spt-dk-poison",
+          "spt-azumah-nelson"
+        ],
+        "sources": [
+          {
+            "title": "Alfred Kotey",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Alfred_Kotey",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-floyd-robertson",
+        "catalogCode": "GH-SPT-161",
+        "name": "Floyd Robertson",
+        "kind": "Person",
+        "sport": "Boxing",
+        "date": "1937-01-07",
+        "place": "Accra",
+        "regionIds": [
+          "reg-greater-accra"
+        ],
+        "summary": "Floyd 'Klutei' Robertson, born in Accra on 7 January 1937, won the Ghanaian and West African featherweight titles and the Commonwealth super featherweight title in the 1950s and 1960s. He challenged twice for a world featherweight title, against Sugar Ramos and Vicente Saldívar. He died on 1 January 1983.",
+        "people": [
+          {
+            "name": "Sugar Ramos",
+            "role": "opponent"
+          },
+          {
+            "name": "Vicente Saldívar",
+            "role": "opponent"
+          }
+        ],
+        "relatedIds": [],
+        "sources": [
+          {
+            "title": "Floyd Robertson (boxer)",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Floyd_Robertson_(boxer)",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-bukom-banku",
+        "catalogCode": "GH-SPT-162",
+        "name": "Bukom Banku",
+        "kind": "Person",
+        "sport": "Boxing",
+        "date": "1980-08-17",
+        "place": "Bukom, Accra",
+        "regionIds": [
+          "reg-greater-accra"
+        ],
+        "peopleIds": [
+          "ppl-ga"
+        ],
+        "summary": "Braimah Isaac Kamoko, born on 17 August 1980 and known as Bukom Banku, won heavyweight bronze at the 1999 All-Africa Games in Johannesburg. As a professional he won WBO Africa titles at light heavyweight in 2011 and cruiserweight in 2012 and was unbeaten in 28 fights until Bastie Samir stopped him at the Bukom Boxing Arena on 21 October 2017.",
+        "people": [
+          {
+            "name": "Bastie Samir",
+            "role": "opponent, 2017"
+          }
+        ],
+        "relatedIds": [
+          "plc-bukom-boxing-arena"
+        ],
+        "sources": [
+          {
+            "title": "Braimah Kamoko",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Braimah_Kamoko",
+            "license": "CC BY-SA 4.0"
+          }
+        ]
+      },
+      {
+        "id": "spt-emmanuel-tagoe",
+        "catalogCode": "GH-SPT-163",
+        "name": "Emmanuel Tagoe",
+        "kind": "Person",
+        "sport": "Boxing",
+        "date": "1989-01-10",
+        "summary": "A lightweight born on 10 January 1989 who lost his first professional fight in Accra in 2004 and then won 26 of the next 27. On 2 December 2016 at the Bukom Boxing Arena he knocked down the former world champion Mzonke Fana twice in the first round and won the IBO title on every scorecard. He held it until 2018.",
+        "people": [
+          {
+            "name": "Mzonke Fana",
+            "role": "opponent"
+          }
+        ],
+        "relatedIds": [
+          "plc-bukom-boxing-arena"
+        ],
+        "sources": [
+          {
+            "title": "Emmanuel Tagoe",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Emmanuel_Tagoe",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-kofi-jantuah",
+        "catalogCode": "GH-SPT-164",
+        "name": "Kofi Jantuah",
+        "kind": "Person",
+        "sport": "Boxing",
+        "date": "1974-06-16",
+        "place": "Kumasi",
+        "regionIds": [
+          "reg-ashanti"
+        ],
+        "summary": "Born in Kumasi on 16 June 1974 and later based in Las Vegas, Jantuah held the Ghanaian light welterweight and Commonwealth welterweight titles. He challenged for IBF world titles twice, losing on points to Kassim Ouma at light middleweight and to Arthur Abraham at middleweight.",
+        "people": [],
+        "relatedIds": [],
+        "sources": [
+          {
+            "title": "Kofi Jantuah",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kofi_Jantuah",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-ghana-mens-hockey",
+        "catalogCode": "GH-SPT-165",
+        "name": "Ghana men's hockey team",
+        "kind": "Team",
+        "sport": "Hockey",
+        "summary": "Run by the Ghana Hockey Association and based at the Theodosia Okoh Hockey Stadium in Accra, the men's team won the first African championship in Cairo in 1974 and played at the 1975 World Cup, finishing 12th. It has won four bronzes at the Africa Cup since, reached a highest world ranking of 25th in 2003, and won silver at the African Games in Accra in 2024.",
+        "people": [],
+        "relatedIds": [
+          "lif-theodosia-okoh",
+          "spt-ghana-womens-hockey",
+          "spt-2023-african-games"
+        ],
+        "sources": [
+          {
+            "title": "Ghana men's national field hockey team",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_men%27s_national_field_hockey_team",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-ghana-womens-hockey",
+        "catalogCode": "GH-SPT-166",
+        "name": "Ghana women's hockey team",
+        "kind": "Team",
+        "sport": "Hockey",
+        "summary": "The women's team first played the Africa Cup in 2005 and has finished second six times. It won both pool games against Kenya and Nigeria in the first round of the 2016-17 Hockey World League and placed eighth in round two at Valencia, and won gold at the African Games in Accra in March 2024.",
+        "people": [
+          {
+            "name": "Richmond Attipoe",
+            "role": "coach"
+          },
+          {
+            "name": "Elizabeth Opoku",
+            "role": "captain"
+          }
+        ],
+        "relatedIds": [
+          "spt-ghana-mens-hockey",
+          "spt-2023-african-games-ghana-golds",
+          "lif-theodosia-okoh"
+        ],
+        "sources": [
+          {
+            "title": "Ghana women's national field hockey team",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_women%27s_national_field_hockey_team",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-ghana-cricket",
+        "catalogCode": "GH-SPT-167",
+        "name": "Ghana cricket team",
+        "kind": "Team",
+        "sport": "Cricket",
+        "date": "1904",
+        "summary": "A Gold Coast side played its first recorded match in Lagos on 25 May 1904 and its first internationals from 1907, mostly against other West African teams. From 1976 Ghanaian players played for the West Africa Cricket Council's combined team. After that council broke up, the Ghana Cricket Association joined the ICC in 2002, and the national side won Division Three of the African World Cricket League in 2008 by beating Swaziland in the final.",
+        "people": [],
+        "relatedIds": [],
+        "sources": [
+          {
+            "title": "Ghana national cricket team",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_national_cricket_team",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-ghana-rugby",
+        "catalogCode": "GH-SPT-168",
+        "name": "Ghana rugby union team",
+        "kind": "Team",
+        "sport": "Rugby union",
+        "date": "2003",
+        "summary": "Ghana played its first rugby international in 2003, beating Mauritania 29-8. The national side was built up by Guy Chaley, a coach from Cameroon, who recruited players including Amuzu Salim, and after Chaley's death Salim trained as a coach and took on the under-18s.",
+        "people": [
+          {
+            "name": "Guy Chaley",
+            "role": "founder and coach"
+          },
+          {
+            "name": "Amuzu Salim",
+            "role": "player and coach"
+          }
+        ],
+        "relatedIds": [],
+        "sources": [
+          {
+            "title": "Ghana national rugby union team",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_national_rugby_union_team",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-1982-nelson-sanchez",
+        "catalogCode": "GH-SPT-169",
+        "name": "Azumah Nelson v Salvador Sánchez",
+        "kind": "Moment",
+        "sport": "Boxing",
+        "date": "1982-07-21",
+        "place": "Madison Square Garden, New York, United States",
+        "summary": "Azumah Nelson, then unknown, came in as a late substitute for Mario Miranda to challenge the WBC featherweight champion Salvador Sánchez and was expected to last only a few rounds. Sánchez knocked him down in the seventh, but Nelson kept trading blows until Sánchez stopped him in the 15th and last round. Three weeks later Sánchez was killed in a car crash in Mexico.",
+        "people": [
+          {
+            "name": "Azumah Nelson",
+            "role": "challenger"
+          },
+          {
+            "name": "Salvador Sánchez",
+            "role": "champion"
+          }
+        ],
+        "relatedIds": [
+          "spt-azumah-nelson",
+          "spt-1984-nelson-gomez"
+        ],
+        "sources": [
+          {
+            "title": "Salvador Sánchez",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Salvador_S%C3%A1nchez",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-1984-nelson-gomez",
+        "catalogCode": "GH-SPT-170",
+        "name": "Azumah Nelson becomes world champion",
+        "kind": "Moment",
+        "sport": "Boxing",
+        "date": "1984-12-08",
+        "place": "Puerto Rico",
+        "summary": "Azumah Nelson won all four of his fights in 1983 and on 8 December 1984 met Wilfredo Gómez for the WBC featherweight title in Puerto Rico. Behind on all three scorecards, he knocked Gómez out in the 11th round to become champion.",
+        "people": [
+          {
+            "name": "Azumah Nelson",
+            "role": "challenger"
+          },
+          {
+            "name": "Wilfredo Gómez",
+            "role": "champion"
+          }
+        ],
+        "relatedIds": [
+          "spt-azumah-nelson",
+          "spt-1982-nelson-sanchez",
+          "rec-2022-familysearch-azumah-nelson"
+        ],
+        "sources": [
+          {
+            "title": "Azumah Nelson",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Azumah_Nelson",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-george-alhassan",
+        "catalogCode": "GH-SPT-171",
+        "name": "George Alhassan",
+        "kind": "Person",
+        "sport": "Football",
+        "place": "Accra",
+        "regionIds": [
+          "reg-greater-accra"
+        ],
+        "summary": "A forward nicknamed Jair because he played like the Brazilian Jairzinho. He played for Accra Great Olympics from 1974 to 1982 and again from 1985 to 1990, and also in Gabon and Korea. He won the Cup of Nations twice and scored Ghana's goal in the 1982 final.",
+        "people": [],
+        "relatedIds": [
+          "spt-accra-great-olympics",
+          "spt-afcon-1982",
+          "spt-afcon-1978"
+        ],
+        "sources": [
+          {
+            "title": "George Alhassan",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/George_Alhassan",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-malik-jabir",
+        "catalogCode": "GH-SPT-172",
+        "name": "Malik Jabir",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1944-12-08",
+        "summary": "A striker for Asante Kotoko, born on 8 December 1944, who scored the winning goal in Kinshasa when Kotoko won the African club title for 1970 and played for Ghana at the 1968 and 1972 Olympics. He coached Ghana in 2003, as well as Kotoko, ASFA Yennenga of Burkina Faso and Kano Pillars, and became Kotoko's technical director.",
+        "people": [],
+        "relatedIds": [
+          "spt-asante-kotoko",
+          "spt-1970-kotoko-african-champions",
+          "spt-1970-afcon-final"
+        ],
+        "sources": [
+          {
+            "title": "Malik Jabir",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Malik_Jabir",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "1970 African Cup of Champions Clubs",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/1970_African_Cup_of_Champions_Clubs",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-mohammed-gargo",
+        "catalogCode": "GH-SPT-173",
+        "name": "Mohammed Gargo",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1975-06-19",
+        "summary": "A defender born on 19 June 1975 whose play at the 1991 under-17 World Championship, where he scored against Brazil in the quarter-final, drew European scouts. He agreed to join Bayer Leverkusen with his teammate Sebastian Barnes, but Torino outbid them in October 1991. He won Olympic bronze in 1992.",
+        "people": [
+          {
+            "name": "Sebastian Barnes",
+            "role": "under-17 teammate"
+          }
+        ],
+        "relatedIds": [
+          "spt-1991-u17-world-title",
+          "spt-1992-olympic-football-bronze",
+          "spt-otto-pfister"
+        ],
+        "sources": [
+          {
+            "title": "Mohammed Gargo",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mohammed_Gargo",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "Otto Pfister",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Otto_Pfister",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "Ghana at the Olympics",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_at_the_Olympics",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-yaw-preko",
+        "catalogCode": "GH-SPT-174",
+        "name": "Yaw Preko",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1974-09-08",
+        "place": "Accra",
+        "regionIds": [
+          "reg-greater-accra"
+        ],
+        "summary": "A striker born in Accra on 8 September 1974 who started at Kotobabi Powerlines, won the 1991 under-17 world title and Olympic bronze in 1992, and was Belgian champion three times with Anderlecht. He later admitted using a false date of birth in youth football. He won 68 caps, played in Turkey, Sweden, Saudi Arabia and Vietnam, and went on to coach Great Olympics, Medeama and the under-20s.",
+        "people": [],
+        "relatedIds": [
+          "spt-1991-u17-world-title",
+          "spt-1992-olympic-football-bronze",
+          "spt-accra-great-olympics",
+          "spt-medeama"
+        ],
+        "sources": [
+          {
+            "title": "Yaw Preko",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Yaw_Preko",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "Accra Great Olympics F.C.",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Accra_Great_Olympics_F.C.",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "Medeama S.C.",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Medeama_S.C.",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-laryea-kingston",
+        "catalogCode": "GH-SPT-175",
+        "name": "Laryea Kingston",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1980-11-07",
+        "place": "Accra",
+        "regionIds": [
+          "reg-greater-accra"
+        ],
+        "summary": "An attacking midfielder born in Accra on 7 November 1980 who began at Great Olympics. He became assistant coach of Ghana's under-17s in December 2022 and in 2025 took charge of Uganda at the Under-17 World Cup. His brother is the goalkeeper Richard Kingson.",
+        "people": [
+          {
+            "name": "Richard Kingson",
+            "role": "brother"
+          }
+        ],
+        "relatedIds": [
+          "spt-richard-kingson",
+          "spt-accra-great-olympics"
+        ],
+        "sources": [
+          {
+            "title": "Laryea Kingston",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Laryea_Kingston",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-black-galaxies",
+        "catalogCode": "GH-SPT-176",
+        "name": "Black Galaxies",
+        "kind": "Team",
+        "sport": "Football",
+        "date": "2009",
+        "summary": "Ghana's team of home-based players, open only to footballers in the domestic league, which plays the African Nations Championship and the WAFU Nations Cup. It finished second at the African Nations Championship in 2009 and 2014 and won the WAFU Nations Cup in 2013 and 2017.",
+        "people": [
+          {
+            "name": "Annor Walker",
+            "role": "coach"
+          }
+        ],
+        "relatedIds": [
+          "spt-black-stars",
+          "spt-ghana-premier-league"
+        ],
+        "sources": [
+          {
+            "title": "Ghana A' national football team",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_A%27_national_football_team",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-1999-womens-world-cup",
+        "catalogCode": "GH-SPT-177",
+        "name": "The Black Queens' first World Cup, 1999",
+        "kind": "Moment",
+        "sport": "Football",
+        "date": "1999",
+        "place": "United States",
+        "summary": "Ghana qualified as runners-up of the African championship and made their Women's World Cup debut in 1999. In their first match, at Foxboro Stadium, Barikisu Tettey-Quao was sent off after 25 minutes and Australia scored, but the substitute Nana Gyamfuah equalised within two minutes for a 1-1 draw. China then beat Ghana 7-0 in Portland and Sweden won 2-0 in Chicago.",
+        "people": [
+          {
+            "name": "Nana Gyamfuah",
+            "role": "scorer"
+          },
+          {
+            "name": "Barikisu Tettey-Quao",
+            "role": "midfielder, sent off"
+          },
+          {
+            "name": "Alberta Sackey",
+            "role": "forward"
+          },
+          {
+            "name": "Adjoa Bayor",
+            "role": "midfielder"
+          },
+          {
+            "name": "Mercy Tagoe",
+            "role": "defender"
+          }
+        ],
+        "relatedIds": [
+          "spt-black-queens",
+          "spt-alberta-sackey",
+          "spt-adjoa-bayor",
+          "spt-mercy-tagoe-quarcoo"
+        ],
+        "sources": [
+          {
+            "title": "1999 FIFA Women's World Cup",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/1999_FIFA_Women%27s_World_Cup",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-accra-turf-club",
+        "catalogCode": "GH-SPT-178",
+        "name": "Horse racing and the Accra Turf Club",
+        "kind": "Team",
+        "sport": "Horse racing",
+        "place": "Accra",
+        "regionIds": [
+          "reg-greater-accra"
+        ],
+        "summary": "Accra's first racecourse was built near Jamestown in the late 1870s, and another opened in Tudu by 1925. Racing began with colonial officials but spread to the African and Afro-European elite and then to ordinary Gold Coasters, and Lebanese, Syrian, northern and Yoruba traders in Tudu imported the horses. In 1957 the Turf Club ran the Ga Homowo Cup at Homowo, the 555 Challenge Cup, the Presidential Cup, the National Gold Cup and an Easter meeting, and it still holds races.",
+        "people": [
+          {
+            "name": "Imoru Mobalaji Peregrino-Brimah",
+            "role": "horse trader and patron, known as Imoru Lincoln"
+          },
+          {
+            "name": "Alhaji Bako",
+            "role": "jockey, 1913 to 1977"
+          },
+          {
+            "name": "Kantara Kamara",
+            "role": "jockey"
+          },
+          {
+            "name": "Seidu Alash",
+            "role": "jockey"
+          }
+        ],
+        "relatedIds": [
+          "spt-1966-jockeys-strike",
+          "plc-jamestown-usshertown",
+          "rec-1961-movietone-queen-west-africa"
+        ],
+        "sources": [
+          {
+            "title": "Horse racing in Accra: a brief history",
+            "institution": "Accra Architecture Archive",
+            "url": "https://www.accraarchive.com/blog/horse-races-in-accra-a-brief-history",
+            "year": "2020",
+            "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-1966-jockeys-strike",
+        "catalogCode": "GH-SPT-179",
+        "name": "The jockeys' strike at the Accra race course",
+        "kind": "Moment",
+        "sport": "Horse racing",
+        "date": "1966",
+        "place": "Accra",
+        "regionIds": [
+          "reg-greater-accra"
+        ],
+        "summary": "By 1966 eleven jockeys had died on one dangerous bend of the Accra race course. The jockeys asked the Turf Club to sacrifice a cow there to cleanse the bend and ward off more deaths, and when the authorities refused, a group of them went on strike.",
+        "people": [],
+        "relatedIds": [
+          "spt-accra-turf-club"
+        ],
+        "sources": [
+          {
+            "title": "Horse racing in Accra: a brief history",
+            "institution": "Accra Architecture Archive",
+            "url": "https://www.accraarchive.com/blog/horse-races-in-accra-a-brief-history",
+            "year": "2020",
+            "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-accra-polo-club",
+        "catalogCode": "GH-SPT-180",
+        "name": "Accra Polo Club",
+        "kind": "Team",
+        "sport": "Polo",
+        "date": "1902",
+        "place": "Accra",
+        "regionIds": [
+          "reg-greater-accra"
+        ],
+        "summary": "Founded in 1902 and holding its first official tournament in 1903, the club introduced polo to the country and is one of its oldest sporting clubs. It has one regulation field, stables, a riding school and polo academy, and its season runs from August to the end of April.",
+        "people": [],
+        "relatedIds": [
+          "spt-accra-turf-club"
+        ],
+        "sources": [
+          {
+            "title": "About the club",
+            "institution": "Accra Polo Club",
+            "url": "https://accrapoloclub.com/club/about",
+            "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-kwasi-owusu",
+        "catalogCode": "GH-SPT-181",
+        "name": "Kwasi Owusu",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1945-11-05",
+        "place": "Sunyani",
+        "regionIds": [
+          "reg-bono"
+        ],
+        "summary": "A forward for Bofoakwa Tano of Sunyani, born on 5 November 1945, who scored 36 goals in 52 games for Ghana, the third most by any Black Stars player. He was Ghana's top scorer at the 1970 Cup of Nations, where they reached the final. He died in Sunyani on 30 March 2020.",
+        "people": [],
+        "relatedIds": [
+          "spt-bofoakwa-tano",
+          "spt-1970-afcon-final",
+          "spt-black-stars"
+        ],
+        "sources": [
+          {
+            "title": "Kwasi Owusu",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kwasi_Owusu",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "1970 African Cup of Nations",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/1970_African_Cup_of_Nations",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-portia-boakye",
+        "catalogCode": "GH-SPT-182",
+        "name": "Portia Boakye",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1989-04-17",
+        "summary": "A defender born on 17 April 1989 who has played in Sweden for Östersunds DFF and Djurgården and in Mexico for UNAM. She was retained as captain of the Black Queens for the 2024 Women's Cup of Nations, at which Ghana won bronze.",
+        "people": [],
+        "relatedIds": [
+          "spt-black-queens",
+          "spt-2024-wafcon-bronze",
+          "spt-2018-wafcon-ghana"
+        ],
+        "sources": [
+          {
+            "title": "Portia Boakye",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Portia_Boakye",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "Ghana women's national football team",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_women%27s_national_football_team",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-janet-egyir",
+        "catalogCode": "GH-SPT-183",
+        "name": "Janet Egyir",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1992-05-07",
+        "place": "Sekondi-Takoradi",
+        "regionIds": [
+          "reg-western"
+        ],
+        "summary": "A defender born in Sekondi-Takoradi on 7 May 1992 who was player of the season for Hasaacas Ladies when they won the 2013-14 league, and played for Ghana at the 2014 African Women's Championship. She was best player of the 2018 WAFU Women's Cup, which Ghana won, and has played in Iceland and Israel.",
+        "people": [],
+        "relatedIds": [
+          "spt-hasaacas-ladies",
+          "spt-black-queens",
+          "spt-mercy-tagoe-quarcoo"
+        ],
+        "sources": [
+          {
+            "title": "Janet Egyir",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Janet_Egyir",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "Hasaacas Ladies F.C.",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Hasaacas_Ladies_F.C.",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-florence-okoe",
+        "catalogCode": "GH-SPT-184",
+        "name": "Florence Okoe",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1984-11-12",
+        "summary": "A midfielder for Ghatel Ladies, born on 12 November 1984, who played for the Black Queens at the 2003 and 2007 Women's World Cups and later captained the side.",
+        "people": [],
+        "relatedIds": [
+          "spt-black-queens"
+        ],
+        "sources": [
+          {
+            "title": "Florence Okoe",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Florence_Okoe",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "Ghana women's national football team",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_women%27s_national_football_team",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-2024-wafcon-bronze",
+        "catalogCode": "GH-SPT-185",
+        "name": "Women's Cup of Nations bronze, 2024",
+        "kind": "Title",
+        "sport": "Football",
+        "date": "2025-07-25",
+        "place": "Larbi Zaouli Stadium, Casablanca, Morocco",
+        "summary": "The 2024 Women's Cup of Nations was delayed to July 2025 in Morocco. Ghana met the hosts in the semi-final in Rabat on 22 July, scored first through Nyamekye and lost the shoot-out 4-2 after a 1-1 draw. In the third-place match against the holders South Africa in Casablanca on 25 July they drew 1-1 again and won the shoot-out 4-3, with Alice Kusi among the scorers.",
+        "people": [
+          {
+            "name": "Alice Kusi",
+            "role": "penalty scorer"
+          },
+          {
+            "name": "Portia Boakye",
+            "role": "captain"
+          }
+        ],
+        "relatedIds": [
+          "spt-black-queens",
+          "spt-portia-boakye"
+        ],
+        "sources": [
+          {
+            "title": "2024 Women's Africa Cup of Nations",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/2024_Women%27s_Africa_Cup_of_Nations",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-christian-amoah",
+        "catalogCode": "GH-SPT-186",
+        "name": "Christian Amoah",
+        "kind": "Person",
+        "sport": "Weightlifting",
+        "date": "1999-07-25",
+        "summary": "Born on 25 July 1999, Amoah lifted at the 2014 Commonwealth Games and at Rio in 2016 became the first Ghanaian man to compete in Olympic weightlifting, and the youngest lifter there. He competed again at the Tokyo Olympics.",
+        "people": [],
+        "relatedIds": [
+          "spt-winnifred-ntumi"
+        ],
+        "sources": [
+          {
+            "title": "Christian Amoah",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Christian_Amoah",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-emmanuel-agyemang-badu",
+        "catalogCode": "GH-SPT-187",
+        "name": "Emmanuel Agyemang-Badu",
+        "kind": "Person",
+        "sport": "Football",
+        "place": "Berekum",
+        "regionIds": [
+          "reg-bono"
+        ],
+        "summary": "A midfielder from Berekum who began at Berlin FC and Berekum Arsenal, joined Asante Kotoko on loan in 2008 and spent ten years at Udinese. He scored the winning sudden-death penalty against Brazil in the 2009 under-20 World Cup final in Egypt, which made Ghana the first African winners, earned 78 caps, and scored his kick in the sudden-death shoot-out of the 2015 Cup of Nations final.",
+        "people": [],
+        "relatedIds": [
+          "spt-2009-u20-world-title",
+          "spt-2015-afcon-final",
+          "spt-accra-great-olympics"
+        ],
+        "sources": [
+          {
+            "title": "Emmanuel Agyemang-Badu",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Emmanuel_Agyemang-Badu",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "2015 Africa Cup of Nations final",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/2015_Africa_Cup_of_Nations_final",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-dominic-adiyiah",
+        "catalogCode": "GH-SPT-188",
+        "name": "Dominic Adiyiah",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1989-11-29",
+        "summary": "A striker born on 29 November 1989 who came through the Feyenoord academy at Gomoa Fetteh and Heart of Lions in Kpando. At the 2009 under-20 World Cup in Egypt, which Ghana won, he was top scorer with eight goals in seven games and named best player. In the 2010 World Cup quarter-final his header was handled off the line by Luis Suárez, and his kick was saved in the shoot-out.",
+        "people": [],
+        "relatedIds": [
+          "spt-2009-u20-world-title",
+          "spt-2010-uruguay-quarter-final",
+          "spt-heart-of-lions",
+          "spt-wafa"
+        ],
+        "sources": [
+          {
+            "title": "Dominic Adiyiah",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Dominic_Adiyiah",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-2018-number-12-expose",
+        "catalogCode": "GH-SPT-189",
+        "name": "The Number 12 exposé",
+        "kind": "Moment",
+        "sport": "Football",
+        "date": "2018-06-07",
+        "summary": "In 2018 the investigative journalist Anas Aremeyaw Anas released a video in which the Ghana Football Association's president, Kwesi Nyantakyi, appeared to take a bribe and to claim he could 'take over the whole country'. Nyantakyi, president since December 2005, left office on 7 June 2018, the Premier League season was abandoned the same day, and FIFA banned him for life in October 2018, a ban later cut to 15 years by the Court of Arbitration for Sport.",
+        "people": [
+          {
+            "name": "Kwesi Nyantakyi",
+            "role": "president of the Ghana Football Association"
+          },
+          {
+            "name": "Anas Aremeyaw Anas",
+            "role": "journalist"
+          }
+        ],
+        "relatedIds": [
+          "spt-ghana-premier-league",
+          "spt-legon-cities"
+        ],
+        "sources": [
+          {
+            "title": "Kwesi Nyantakyi",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Kwesi_Nyantakyi",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "Ghana Premier League",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_Premier_League",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-black-sharks",
+        "catalogCode": "GH-SPT-190",
+        "name": "Black Sharks",
+        "kind": "Team",
+        "sport": "Beach soccer",
+        "summary": "Ghana's beach soccer team, run by the Ghana Football Association. It first played the African championship in 2013 and finished seventh in 2015 and 2016.",
+        "people": [
+          {
+            "name": "Daniel Kotey",
+            "role": "coach"
+          }
+        ],
+        "relatedIds": [
+          "spt-black-stars"
+        ],
+        "sources": [
+          {
+            "title": "Ghana national beach soccer team",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_national_beach_soccer_team",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-emmanuel-clottey",
+        "catalogCode": "GH-SPT-191",
+        "name": "Emmanuel Clottey",
+        "kind": "Person",
+        "sport": "Football",
+        "date": "1987-08-30",
+        "summary": "Emmanuel Atukwei Clottey, born on 30 August 1987, came through Brazil Academy and Mighty Victory and joined Great Olympics in 2004. He was the league's top scorer in 2007 and then went on loan to Wacker Innsbruck in Austria and Odense in Denmark.",
+        "people": [],
+        "relatedIds": [
+          "spt-accra-great-olympics"
+        ],
+        "sources": [
+          {
+            "title": "Emmanuel Clottey",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Emmanuel_Clottey",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-joseph-commey",
+        "catalogCode": "GH-SPT-192",
+        "name": "Joseph Commey",
+        "kind": "Person",
+        "sport": "Boxing",
+        "date": "2003-05-05",
+        "summary": "Joseph Nii Commey, born on 5 May 2003, reached the featherweight final at the 2022 Commonwealth Games but fell ill and could not box, so Jude Gallagher won on a walkover and Commey took silver. He won gold at the African Games in Accra in March 2024.",
+        "people": [
+          {
+            "name": "Jude Gallagher",
+            "role": "opponent in the 2022 final"
+          }
+        ],
+        "relatedIds": [
+          "spt-2022-commonwealth-games",
+          "spt-2023-african-games-ghana-golds"
+        ],
+        "sources": [
+          {
+            "title": "Joseph Commey",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Joseph_Commey",
+            "license": "CC BY-SA 4.0"
+          },
+          {
+            "title": "Ghana at the 2023 African Games",
+            "institution": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ghana_at_the_2023_African_Games",
+            "license": "CC BY-SA 4.0"
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-ethel-jacks",
+        "catalogCode": "GH-SPT-193",
+        "name": "Ethel Jacks",
+        "kind": "Person",
+        "sport": "Table tennis",
+        "date": "1964",
+        "summary": "Ethel Jacks won the women's singles at the African Championships three times, in Accra in 1964, Lagos in 1968 and Alexandria in 1974, one of only three women to do so. With her doubles partner Ernestina Akuetteh she also won gold in 1964 and 1968. In April 2019, aged 76, she was honoured by the African Table Tennis Federation at the African youth championships in Accra.",
+        "people": [
+          {
+            "name": "Ernestina Akuetteh",
+            "role": "doubles partner"
+          },
+          {
+            "name": "Mawuko Afadzinu",
+            "role": "president of the Ghana Table Tennis Association, 2019"
+          }
+        ],
+        "relatedIds": [
+          "spt-emmanuel-quaye"
+        ],
+        "sources": [
+          {
+            "title": "Africa honours Ghana's legend",
+            "institution": "International Table Tennis Federation",
+            "url": "https://www.ittf.com/2019/04/11/africa-honours-ghanas-legend",
+            "year": "2019",
+            "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-emmanuel-quaye",
+        "catalogCode": "GH-SPT-194",
+        "name": "Emmanuel Quaye",
+        "kind": "Person",
+        "sport": "Table tennis",
+        "date": "1962",
+        "summary": "The African Table Tennis Federation was formed in Cairo in December 1961, and at its first African Championships, held in Alexandria in 1962, Ghana's Emmanuel Quaye won the men's singles to become the first African champion.",
+        "people": [],
+        "relatedIds": [
+          "spt-ethel-jacks"
+        ],
+        "sources": [
+          {
+            "title": "Unprecedented times for Africa",
+            "institution": "International Table Tennis Federation",
+            "url": "https://www.ittf.com/2022/05/06/unprecedented-times-africa",
+            "year": "2022",
+            "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+          }
+        ],
+        "regionIds": [],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-royal-golf-club-kumasi",
+        "catalogCode": "GH-SPT-195",
+        "name": "Royal Golf Club, Kumasi",
+        "kind": "Team",
+        "sport": "Golf",
+        "date": "1921",
+        "place": "Kumasi",
+        "regionIds": [
+          "reg-ashanti"
+        ],
+        "summary": "Golf has been played in Kumasi since the early 1920s, when the governor Sir Hugh Clifford gave the club its silver Governor's Cup. The first course stood where the Okomfo Anokye Teaching Hospital and the Cultural Centre are now, and a nine-hole course in the Wahi River valley near the Residency opened in 1952. Its founding members included the Asantehene Sir Osei Agyemang Prempeh II, and until about 1970 more than 95 per cent of members were expatriates.",
+        "people": [
+          {
+            "name": "Sir Osei Agyemang Prempeh II",
+            "role": "Asantehene and founding member"
+          },
+          {
+            "name": "Sir Hugh Clifford",
+            "role": "governor who gave the Governor's Cup"
+          },
+          {
+            "name": "F. K. Poku",
+            "role": "early Ghanaian member"
+          },
+          {
+            "name": "S. K. Appiah",
+            "role": "early Ghanaian member"
+          }
+        ],
+        "relatedIds": [
+          "spt-asantehene-open"
+        ],
+        "sources": [
+          {
+            "title": "About us",
+            "institution": "Royal Golf Club, Kumasi",
+            "url": "https://royalgolfkumasi.com/about-us",
+            "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+          }
+        ],
+        "peopleIds": []
+      },
+      {
+        "id": "spt-asantehene-open",
+        "catalogCode": "GH-SPT-196",
+        "name": "Asantehene Open",
+        "kind": "Title",
+        "sport": "Golf",
+        "date": "1955",
+        "place": "Royal Golf Club, Kumasi",
+        "regionIds": [
+          "reg-ashanti"
+        ],
+        "summary": "An amateur golf championship first played at Kumasi in 1955 in honour of the Asantehene and won that year by L. C. Lingley. S. K. Appiah broke the expatriates' hold on it in 1963 and won it seven times in all, and Ghanaians have dominated it since 1975. A professional category has grown since the late 2010s, dominated by Vincent Torgah with five wins between 2017 and 2023 and Sunday Olapade with three.",
+        "people": [
+          {
+            "name": "S. K. Appiah",
+            "role": "seven-time winner"
+          },
+          {
+            "name": "L. C. Lingley",
+            "role": "first winner"
+          },
+          {
+            "name": "Vincent Torgah",
+            "role": "professional winner"
+          },
+          {
+            "name": "Sunday Olapade",
+            "role": "professional winner"
+          }
+        ],
+        "relatedIds": [
+          "spt-royal-golf-club-kumasi"
+        ],
+        "sources": [
+          {
+            "title": "History: Asantehene Open",
+            "institution": "Royal Golf Club, Kumasi",
+            "url": "https://royalgolfkumasi.com/competitions/history-asantehene-open",
+            "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+          }
+        ],
+        "peopleIds": []
       }
     ],
     "transport": [
