@@ -1,5 +1,6 @@
 "use client";
 
+import { srcSet, thumb } from "@/lib/photo";
 import { Cap } from "./Cap";
 import Link from "next/link";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
@@ -411,7 +412,7 @@ export function FestivalYear({ months, buildMonth }: { months: Array<Array<{ nam
               .map((f) => (
                 <Link key={f.href} href={f.href} className="month-photo">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={f.photo!.src} width={f.photo!.width} height={f.photo!.height} alt={f.photo!.alt} loading="lazy" decoding="async" />
+                  <img src={f.photo!.src} srcSet={srcSet(f.photo!.src, f.photo!.width)} sizes="(max-width: 700px) 100vw, 33vw" width={f.photo!.width} height={f.photo!.height} alt={f.photo!.alt} loading="lazy" decoding="async" />
                   <span className="t-small">{f.name}</span>
                   {f.photo!.credit && <span className="t-small t-mute">Photo by {f.photo!.credit}</span>}
                 </Link>
@@ -544,7 +545,7 @@ export function PlacesAtlas({ places, pins, regions, c = "places" }: { places: P
                   </span>
                   {p.photos[0] ? (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img src={p.photos[0].src} width={p.photos[0].width} height={p.photos[0].height} alt="" loading="lazy" decoding="async" />
+                    <img src={thumb(p.photos[0].src)} width={p.photos[0].width} height={p.photos[0].height} alt="" loading="lazy" decoding="async" />
                   ) : null}
                 </Link>
               ))}
@@ -578,7 +579,7 @@ export function PlacesAtlas({ places, pins, regions, c = "places" }: { places: P
                       <Link key={photo.src} href={place.href} style={{ width: wide }}>
                         <figure>
                           {/* eslint-disable-next-line @next/next/no-img-element */}
-                          <img src={photo.src} width={photo.width} height={photo.height} alt={photo.alt} className="photo" loading="lazy" decoding="async" />
+                          <img src={photo.src} srcSet={srcSet(photo.src, photo.width)} sizes={`${wide}px`} width={photo.width} height={photo.height} alt={photo.alt} className="photo" loading="lazy" decoding="async" />
                           <figcaption>
                             <b>{place.name}</b>
                             {wide >= 300 && photo.title ? `${photo.title.replace(/\.$/, "")}${photo.year && !photo.title.includes(photo.year.slice(0, 3)) ? `, ${photo.year}` : ""}. ` : photo.year ? `${photo.year}. ` : ""}

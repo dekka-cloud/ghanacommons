@@ -1,3 +1,4 @@
+import { srcSet } from "@/lib/photo";
 import Link from "next/link";
 import { LinkCap } from "@/components/LinkCap";
 import type { UnifiedEntry } from "@/lib/data";
@@ -72,7 +73,7 @@ export function Photo({ pic, title, priority = false }: { pic: Picture; title?: 
   return (
     <figure style={{ display: "grid", gap: 10 }}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={pic.src} width={pic.width} height={pic.height} alt={pic.alt} className="photo" loading={priority ? "eager" : "lazy"} decoding="async" />
+      <img src={pic.src} srcSet={srcSet(pic.src, pic.width)} sizes="(max-width: 900px) 100vw, 60vw" width={pic.width} height={pic.height} alt={pic.alt} className="photo" loading={priority ? "eager" : "lazy"} fetchPriority={priority ? "high" : undefined} decoding="async" />
       <figcaption className="t-small t-mute">
         {title ? `${title}. ` : ""}
         <a className="link" href={pic.source} rel="noreferrer">

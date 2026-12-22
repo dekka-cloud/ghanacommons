@@ -1,5 +1,6 @@
 "use client";
 
+import { srcSet } from "@/lib/photo";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
 import type { Picture } from "@/lib/media";
@@ -308,6 +309,16 @@ function Tilt({ children }: { children: ReactNode }) {
 function ObjectsPlate({ data }: { data: HeroData }) {
   const [i, setI] = useState(0);
   const o = data.objects[i];
+  // The objects either side are fetched ahead, so stepping to one shows it at once.
+  useEffect(() => {
+    for (const k of [i + 1, i - 1]) {
+      const next = data.objects[(k + data.objects.length) % data.objects.length];
+      const img = new Image();
+      img.sizes = "(max-width: 900px) 80vw, 40vw";
+      img.srcset = srcSet(next.src, next.width) ?? "";
+      img.src = next.src;
+    }
+  }, [i, data.objects]);
   return (
     <Frame
       cap={
@@ -319,7 +330,7 @@ function ObjectsPlate({ data }: { data: HeroData }) {
     >
       <Tilt>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img key={o.src} src={o.src} width={o.width} height={o.height} alt={o.alt} className="cut tilt" style={{ maxHeight: "92%", maxWidth: "88%" }} decoding="async" />
+        <img key={o.src} src={o.src} srcSet={srcSet(o.src, o.width)} sizes="(max-width: 900px) 80vw, 40vw" width={o.width} height={o.height} alt={o.alt} className="cut tilt" style={{ maxHeight: "92%", maxWidth: "88%" }} decoding="async" />
       </Tilt>
     </Frame>
   );

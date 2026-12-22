@@ -1,3 +1,4 @@
+import { srcSet, thumb } from "@/lib/photo";
 import { Cap } from "./Cap";
 import Link from "next/link";
 import { customs, directory, festivals, food, marketDays, places, naming, peoples, proverbs, recordings, sport, stageWord, stories, topics, transport, writings } from "@/lib/data";
@@ -385,7 +386,7 @@ function Objects() {
             <figure>
               <div className="fig">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={o.src} width={o.width} height={o.height} alt={o.alt} className="cut" loading="lazy" decoding="async" />
+                <img src={o.src} srcSet={srcSet(o.src, o.width)} sizes="(max-width: 700px) 45vw, 18vw" width={o.width} height={o.height} alt={o.alt} className="cut" loading="lazy" decoding="async" />
               </div>
               <figcaption>
                 <b>{o.title}</b>
@@ -706,7 +707,7 @@ function Sport() {
                   <span className="c1 thumb">
                     {photosOf(x.id)[0] ? (
                       // eslint-disable-next-line @next/next/no-img-element
-                      <img src={photosOf(x.id)[0].src} alt="" width={96} height={72} loading="lazy" decoding="async" />
+                      <img src={thumb(photosOf(x.id)[0].src)} alt="" width={96} height={72} loading="lazy" decoding="async" />
                     ) : null}
                   </span>
                 </Link>
@@ -738,7 +739,7 @@ function Gathered({ k, lead, intro }: { k: "art" | "fashion"; lead: typeof objec
               <figure>
                 <div className="fig">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={o.src} width={o.width} height={o.height} alt={o.alt} className="cut" loading="lazy" decoding="async" />
+                  <img src={o.src} srcSet={srcSet(o.src, o.width)} sizes="(max-width: 700px) 45vw, 18vw" width={o.width} height={o.height} alt={o.alt} className="cut" loading="lazy" decoding="async" />
                 </div>
                 <figcaption>
                   <b>{o.title}</b>
@@ -871,7 +872,7 @@ function Faith() {
           {lead.map(({ id, pic, name }) => (
             <Link key={id} href={hrefFor(id)} className="month-photo">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={pic.src} width={pic.width} height={pic.height} alt={pic.alt} loading="lazy" decoding="async" />
+              <img src={pic.src} srcSet={srcSet(pic.src, pic.width)} sizes="(max-width: 700px) 100vw, 33vw" width={pic.width} height={pic.height} alt={pic.alt} loading="lazy" decoding="async" />
               <span className="t-small">{name}</span>
               <span className="t-small t-mute">
                 {pic.credit}, {pic.license}
@@ -886,12 +887,12 @@ function Faith() {
               y.relatedId ? (
                 <Link key={y.year + y.text} className="row" href={hrefFor(y.relatedId)}>
                   <span className="c2 t-mute">{y.year}</span>
-                  <span className="c10">{y.text}</span>
+                  <span className="c8">{y.text}</span>
                 </Link>
               ) : (
                 <div key={y.year + y.text} className="row">
                   <span className="c2 t-mute">{y.year}</span>
-                  <span className="c10">{y.text}</span>
+                  <span className="c8">{y.text}</span>
                 </div>
               ),
             )}
@@ -1056,7 +1057,7 @@ function TopicIndex({ k }: { k: TopicKey }) {
             {lead.slice(0, 3).map(({ t, pic }) => (
               <Link key={t.id} href={hrefFor(t.id)} className="month-photo">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={pic.src} width={pic.width} height={pic.height} alt={pic.alt} loading="lazy" decoding="async" />
+                <img src={pic.src} srcSet={srcSet(pic.src, pic.width)} sizes="(max-width: 700px) 100vw, 33vw" width={pic.width} height={pic.height} alt={pic.alt} loading="lazy" decoding="async" />
                 <span className="t-small">{t.name}</span>
                 <span className="t-small t-mute">
                   {pic.credit}, {pic.license}
@@ -1084,7 +1085,7 @@ function TopicIndex({ k }: { k: TopicKey }) {
                   <span className="c1 thumb">
                     {pic ? (
                       // eslint-disable-next-line @next/next/no-img-element
-                      <img src={pic.src} width={pic.width} height={pic.height} alt="" loading="lazy" decoding="async" />
+                      <img src={thumb(pic.src)} width={pic.width} height={pic.height} alt="" loading="lazy" decoding="async" />
                     ) : null}
                   </span>
                 </Link>

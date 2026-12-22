@@ -14,6 +14,7 @@
     "validate": "tsx scripts/validate.ts",
     "build:api": "tsx scripts/build-api.ts",
     "build:og": "tsx scripts/build-og.ts",
+    "build:thumbs": "tsx scripts/build-thumbs.ts",
     "crawl": "tsx scripts/crawl-firecrawl.ts",
     "fetch:cc0": "tsx scripts/fetch-cc0-media.ts",
     "fetch:books": "tsx scripts/fetch-books.ts"

@@ -1,3 +1,4 @@
+import { srcSet } from "@/lib/photo";
 import Link from "next/link";
 import { rhythmViews } from "@/components/collections";
 import { FestivalYear, NamesTool, RhythmExplorer } from "@/components/explorers";
@@ -37,7 +38,7 @@ export default function Home() {
               <figure>
                 <div className="fig">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={o.src} width={o.width} height={o.height} alt={o.alt} className="cut" loading="lazy" decoding="async" />
+                  <img src={o.src} srcSet={srcSet(o.src, o.width)} sizes="(max-width: 700px) 45vw, 18vw" width={o.width} height={o.height} alt={o.alt} className="cut" loading="lazy" decoding="async" />
                 </div>
                 <figcaption>
                   <b>{o.title}</b>
