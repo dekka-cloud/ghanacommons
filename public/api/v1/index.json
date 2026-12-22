@@ -5,7 +5,7 @@
   "graph": "/api/v1/graph.json",
   "license": "CC BY-SA 4.0 / CC0",
   "version": "v1",
-  "generatedAt": "2026-12-22T16:23:07.742Z",
+  "generatedAt": "2026-12-22T17:30:15.408Z",
   "endpoints": [
     {
       "collection": "regions",
@@ -94,12 +94,12 @@
     },
     {
       "collection": "music",
-      "count": 205,
+      "count": 305,
       "endpoint": "/api/v1/music.json"
     },
     {
       "collection": "film",
-      "count": 66,
+      "count": 166,
       "endpoint": "/api/v1/film.json"
     },
     {
@@ -114,7 +114,7 @@
     },
     {
       "collection": "lives",
-      "count": 334,
+      "count": 537,
       "endpoint": "/api/v1/lives.json"
     },
     {
@@ -149,7 +149,7 @@
     },
     {
       "collection": "history",
-      "count": 148,
+      "count": 268,
       "endpoint": "/api/v1/history.json"
     },
     {
@@ -164,7 +164,7 @@
     },
     {
       "collection": "place-names",
-      "count": 297,
+      "count": 599,
       "endpoint": "/api/v1/place-names.json"
     },
     {

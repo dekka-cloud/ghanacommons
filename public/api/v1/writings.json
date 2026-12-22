@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "writings",
   "count": 614,
-  "generatedAt": "2026-12-22T16:23:07.547Z",
+  "generatedAt": "2026-12-22T17:30:15.275Z",
   "data": [
     {
       "id": "wri-bowdich-mission",
@@ -438,7 +438,9 @@
       "peopleIds": [
         "ppl-ewe"
       ],
-      "relatedIds": [],
+      "relatedIds": [
+        "mus-akpalu"
+      ],
       "access": "Library only",
       "url": "https://ghanacommons.org/reading/awoonor-guardians/",
       "urlLabel": "Open Library",
@@ -536,7 +538,8 @@
       ],
       "relatedIds": [
         "rhy-takai",
-        "rhy-agbadza"
+        "rhy-agbadza",
+        "mus-alhaji-ibrahim-abdulai"
       ],
       "access": "In print",
       "url": "https://ghanacommons.org/reading/chernoff-rhythm/",
@@ -2187,7 +2190,8 @@
         "rhy-bamaya",
         "fest-damba",
         "kng-dagbon",
-        "pln-yendi"
+        "pln-yendi",
+        "mus-alhaji-ibrahim-abdulai"
       ],
       "access": "Free online",
       "url": "https://ghanacommons.org/reading/drummers-testament/",
@@ -3232,7 +3236,8 @@
       ],
       "relatedIds": [
         "lif-asare-konadu",
-        "kng-asante"
+        "kng-asante",
+        "pln-asaman"
       ],
       "access": "Borrow online",
       "url": "https://ghanacommons.org/reading/konadu-woman-in-her-prime/",
@@ -5125,7 +5130,8 @@
         "pln-accra",
         "pln-aburi",
         "kng-sekondi",
-        "kng-wassa"
+        "kng-wassa",
+        "pln-sanwoma"
       ],
       "access": "Free online",
       "url": "https://ghanacommons.org/reading/thompson-report-on-forests/",
@@ -8157,7 +8163,9 @@
       "summary": "Number 1602 in the Colonial Reports series. In 94 pages it reports on population, health, housing, production, trade, wages, schools, communications, justice and public finance for the year, including how forest reserves were being set up under the Forests Ordinance.",
       "regionIds": [],
       "peopleIds": [],
-      "relatedIds": [],
+      "relatedIds": [
+        "his-forest-bill-1911"
+      ],
       "access": "Free online",
       "url": "https://ghanacommons.org/reading/annual-report-gold-coast-1931/",
       "urlLabel": "Internet Archive",
@@ -15364,7 +15372,8 @@
         "dir-gbc-gram-library",
         "flm-station-zoy",
         "flm-gbc",
-        "pln-accra"
+        "pln-accra",
+        "his-station-zoy-1935"
       ],
       "access": "Free online",
       "url": "https://ghanacommons.org/reading/gadzekpo-tuning-in-to-his-story/",
@@ -15399,7 +15408,8 @@
         "flm-gbc",
         "pln-achimota",
         "flm-station-zoy",
-        "sch-ghana-institute-of-management-and-public-administration"
+        "sch-ghana-institute-of-management-and-public-administration",
+        "his-station-zoy-1935"
       ],
       "access": "Free online",
       "url": "https://ghanacommons.org/reading/karikari-independent-broadcasting-in-ghana/",
@@ -16560,7 +16570,8 @@
         "fest-kantamanto",
         "clo-printex",
         "pln-juapong",
-        "pln-accra"
+        "pln-accra",
+        "flm-volta-star"
       ],
       "access": "Free online",
       "url": "https://ghanacommons.org/reading/waddington-onumah-ilo-textiles-ghana/",
@@ -17660,7 +17671,9 @@
         "mus-gospel",
         "wri-carl-gospel-ritualization",
         "mus-cecilia-marfo",
-        "sch-university-of-cape-coast"
+        "sch-university-of-cape-coast",
+        "mus-ohemaa-mercy",
+        "flm-adom-fm"
       ],
       "access": "Free online",
       "url": "https://ghanacommons.org/reading/carl-never-go-back/",
@@ -17848,7 +17861,8 @@
       "relatedIds": [
         "gam-adifofo",
         "gam-tolovi",
-        "gam-devi-metsitsiwo"
+        "gam-devi-metsitsiwo",
+        "pln-ziope"
       ],
       "access": "Free online",
       "url": "https://ghanacommons.org/reading/yekple-ewe-play-games/",
@@ -19564,7 +19578,8 @@
       "relatedIds": [
         "sch-achimota-school",
         "plc-achimota-school",
-        "pln-accra"
+        "pln-accra",
+        "lif-francis-agbodeka"
       ],
       "access": "Library only",
       "url": "https://ghanacommons.org/reading/agbodeka-achimota-national-setting/",
