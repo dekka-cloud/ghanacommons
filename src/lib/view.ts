@@ -259,7 +259,7 @@ const readableIds = new Set((readable as Array<{ id: string }>).map((b) => b.id)
 export const spines: Array<Spine & { access: string; url: string; urlLabel: string; readHref?: string; shuffle: number }> = writings.map((w) => {
   const cloth = look(w.title);
   const subject = w.subject ?? "History";
-  const regions = w.regionIds.filter((r) => r in GEO.regions);
+  const regions = (w.regionIds ?? []).filter((r) => r in GEO.regions);
   // A grammar or a dictionary carries a letter of its language, and a book about one corner of the country can carry its map. Every other front is the luck of the draw.
   const device: Spine["device"] =
     subject === "Language and proverbs" ? "letter" : regions.length > 0 && regions.length <= 3 && cloth.cut < 2 ? "map" : (["year", "band", "label", "plain"] as const)[cloth.cut];

@@ -1,1 +1,2185 @@
-[]
+[
+  {
+    "id": "dnc-adowa",
+    "catalogCode": "GH-DNC-001",
+    "name": "Adowa",
+    "otherNames": [
+      "Adoa"
+    ],
+    "kind": "Dance",
+    "place": "Asante, Bono, Akyem, Akuapem and Kwahu towns",
+    "regionIds": [
+      "reg-ashanti",
+      "reg-bono",
+      "reg-eastern"
+    ],
+    "peopleIds": [
+      "ppl-akan",
+      "ppl-asante",
+      "ppl-bono",
+      "ppl-akyem",
+      "ppl-akuapem",
+      "ppl-kwahu"
+    ],
+    "summary": "Adowa is a dance found widely among the Akan, seen at funerals and also at festivals, engagements and the installation of chiefs. Its singers, nearly always middle-aged women, lead the songs with handclaps and a dawuro or atoke bell, while a pair of atumpan drums leads the drummers. The dancer speaks with the hands, often holding a white cloth, and the gestures change with the occasion, so that the same dance can carry grief at a funeral and joy at a wedding.",
+    "body": [
+      "Asante tradition says the dance came from an antelope, adowa in Asante Twi. A queen mother fell ill, the gods asked for a live antelope as a sacrifice, and the warriors who went to catch one saw it leaping in strange and beautiful ways. When she recovered, the women imitated those movements in celebration and older women refined them into the dance. The Ghana Dance Ensemble names the queen mother Berea Tutuwa and Graphic Online's 2022 account names her Abrewa Tutuwa.",
+      "The drummers play a pair of atumpan tuned a fourth or a fifth apart, with the lower drum taken as female and the higher as male, beside an apentemma, a petia, a brenko and a donno hourglass drum. The dance is in compound triple time, and the songs speak of chiefs who have died, of the bereaved family and of Akan faith. J. H. Kwabena Nketia studied adowa closely in Folk Songs of Ghana (1963, pages 88 to 99).",
+      "Funeral adowa is danced in red and black or in black and white cloth, with black sandals, and the women tie a red or black cloth around the head. The dance has since become a recreation for men as well as women, and the Ghana Dance Ensemble stages it in a joyful mood."
+    ],
+    "steps": [
+      "The singers and drummers set the dance going, and the dancer enters the ring facing the drums.",
+      "The dancer presses down on the right foot and moves it forward, keeping the steps short so that the eye goes to the upper body.",
+      "The hands, arms, head and torso carry the meaning, with the white cloth held in one hand to mark each gesture.",
+      "At a funeral a finger placed in the mouth, or hands held behind the back or on the stomach, shows grief.",
+      "Throughout, the dancer answers the master drummer in a quiet exchange that onlookers may not notice."
+    ],
+    "words": [
+      {
+        "term": "adowa",
+        "meaning": "antelope, the animal the dance is said to imitate (otwi in Fante)",
+        "language": "Twi"
+      },
+      {
+        "term": "dawuro",
+        "meaning": "the double bell that keeps time for the singers",
+        "language": "Twi"
+      },
+      {
+        "term": "atoke",
+        "meaning": "a single boat-shaped bell, used in place of the dawuro",
+        "language": "Twi"
+      },
+      {
+        "term": "atumpan",
+        "meaning": "the pair of talking drums that leads the ensemble",
+        "language": "Twi"
+      }
+    ],
+    "people": [
+      {
+        "name": "J. H. Kwabena Nketia",
+        "role": "studied adowa in Folk Songs of Ghana (1963)"
+      }
+    ],
+    "relatedIds": [
+      "rhy-adowa",
+      "cus-akan-ayie",
+      "cus-kwahu-funeral",
+      "rec-adowa-independence-day-kumasi-2020",
+      "rec-koetting-146226",
+      "rec-koetting-146358",
+      "rec-koetting-146673",
+      "dnc-adzewa",
+      "dnc-kete",
+      "dir-ghana-dance-ensemble",
+      "wri-nketia-drumming",
+      "rec-adowa-funeral-group-2020",
+      "rec-adowa-boy-kumasi-2020"
+    ],
+    "sources": [
+      {
+        "title": "Adowa dance",
+        "institution": "Royal Museum for Central Africa (RMCA), Tervuren",
+        "url": "https://music.africamuseum.be/instruments/english/ghana/ashanti/adowa.html"
+      },
+      {
+        "title": "Dances",
+        "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
+        "url": "https://ias.ug.edu.gh/content/dances"
+      },
+      {
+        "title": "Ghanaian traditional dances: Histories buried in body movements (Zadok Kwame Gyesi, 15 December 2022)",
+        "institution": "Graphic Online",
+        "url": "https://www.graphic.com.gh/features/features/ghanaian-traditional-dances-histories-buried-in-body-movements.html"
+      },
+      {
+        "title": "Adowa dance",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adowa_dance"
+      }
+    ]
+  },
+  {
+    "id": "dnc-kete",
+    "catalogCode": "GH-DNC-002",
+    "name": "Kete",
+    "kind": "Dance",
+    "place": "Kumasi and the courts of Asante chiefs",
+    "regionIds": [
+      "reg-ashanti"
+    ],
+    "peopleIds": [
+      "ppl-asante",
+      "ppl-akan"
+    ],
+    "summary": "Kete is the court dance of Asante, danced for paramount chiefs, nobles and the royal household, and it has long been the favourite dance of the Asantehene. Women dance it with graceful, contained movements and men with a strutting show of strength. A shorter kete open to everyone is now danced at funerals and other large occasions.",
+    "body": [
+      "The full kete joins kete drums, singers and odurugya flutes. According to the Ghana Dance Ensemble, the full form is played only for the Asantehene's private entertainment in the palace, where he keeps time with a rattle covered in red as he dances with his wives, and guards the queen mother with a gun when he dances with her.",
+      "Akwasi Boateng, a dance drummer in Kumasi, told Graphic Online in 2022 that each kete instrument goes with a particular movement, so nobody can dance kete well without knowing its drumming. Albert Mawere Opoku set a piece called Kete Apintim for the Ghana Dance Ensemble, whose repertoire keeps both the full court kete adapted for the stage and the social version."
+    ],
+    "words": [
+      {
+        "term": "odurugya",
+        "meaning": "the flute played in the full kete ensemble",
+        "language": "Twi"
+      }
+    ],
+    "people": [
+      {
+        "name": "Albert Mawere Opoku",
+        "role": "choreographed Kete Apintim for the Ghana Dance Ensemble"
+      }
+    ],
+    "relatedIds": [
+      "rhy-kete",
+      "rec-koetting-146234",
+      "rec-koetting-146785",
+      "rec-koetting-146315",
+      "fest-akwasidae",
+      "cus-asante-enstoolment",
+      "dnc-adowa",
+      "dnc-fontomfrom",
+      "dir-ghana-dance-ensemble"
+    ],
+    "sources": [
+      {
+        "title": "Dances",
+        "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
+        "url": "https://ias.ug.edu.gh/content/dances"
+      },
+      {
+        "title": "Ghanaian traditional dances: Histories buried in body movements (Zadok Kwame Gyesi, 15 December 2022)",
+        "institution": "Graphic Online",
+        "url": "https://www.graphic.com.gh/features/features/ghanaian-traditional-dances-histories-buried-in-body-movements.html"
+      },
+      {
+        "title": "Albert Mawere Opoku",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Albert_Opoku"
+      }
+    ]
+  },
+  {
+    "id": "dnc-fontomfrom",
+    "catalogCode": "GH-DNC-003",
+    "name": "Fontomfrom",
+    "otherNames": [
+      "Fontonfrom"
+    ],
+    "kind": "Dance",
+    "place": "Akan royal courts, from Asante to the Fante coast",
+    "regionIds": [
+      "reg-ashanti",
+      "reg-central",
+      "reg-bono"
+    ],
+    "peopleIds": [
+      "ppl-akan",
+      "ppl-asante",
+      "ppl-fante",
+      "ppl-bono"
+    ],
+    "summary": "Fontomfrom is the Akan court dance of warriors, played by a royal drum ensemble of the same name that only a chief has the right to own. Its dances form a suite in which a dancer mimes combat and the return of victorious warriors. The drums go before a chief at processions, durbars and funerals, so that everyone within earshot knows an important person is present.",
+    "body": [
+      "One of its dances, Akantam or the pledge, is danced to seventy-seven proverbs and maxims played on the drums, and the suite includes the processional dance of the civil guard. Albert Mawere Opoku arranged Fontonfrom for the Ghana Dance Ensemble.",
+      "Roger Vetter recorded the fontomfrom of Nana Baisie IV, chief of Amoanda near Anomabu, in 1992 and 1993. The chief had to call in drummers from Mankessim, led by Francis Eku, who had learned the music as a freelance and knew that every piece had a name without knowing the names themselves.",
+      "The Wikipedia article on the drum gives it a Bono origin and says Bonohene Akumfi Ameyaw I and Bonohemaa Owusuaa Abrafi brought it to Bonoman in about the 1320s. The other sources here treat fontomfrom as the royal ensemble of Akan chiefs in general and give no date."
+    ],
+    "words": [
+      {
+        "term": "akantam",
+        "meaning": "the pledge, a fontomfrom dance set to seventy-seven drummed proverbs",
+        "language": "Twi"
+      },
+      {
+        "term": "fromkasi",
+        "meaning": "the large drum of the fontomfrom set played by Francis Eku at Amoanda",
+        "language": "Fante"
+      }
+    ],
+    "people": [
+      {
+        "name": "Francis Eku",
+        "role": "fontomfrom drummer from Mankessim, recorded in 1992 to 1993"
+      },
+      {
+        "name": "Albert Mawere Opoku",
+        "role": "choreographed Fontonfrom for the Ghana Dance Ensemble"
+      }
+    ],
+    "relatedIds": [
+      "rhy-fontomfrom",
+      "rec-koetting-146231",
+      "rec-koetting-146299",
+      "rec-koetting-146519",
+      "rec-grinnell-fontomfrom-amoanda-video",
+      "fest-akwasidae",
+      "fest-odwira",
+      "plc-bono-manso",
+      "dnc-kete",
+      "dir-ghana-dance-ensemble",
+      "rec-grinnell-fontomfrom-amoanda-audio"
+    ],
+    "sources": [
+      {
+        "title": "Dances",
+        "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
+        "url": "https://ias.ug.edu.gh/content/dances"
+      },
+      {
+        "title": "Fontomfrom",
+        "institution": "Anomabu, Ghana: Musicking in a Fante Community (Roger Vetter), Grinnell College",
+        "url": "https://vetter.sites.grinnell.edu/ghana/uncategorized/fontomfrom/"
+      },
+      {
+        "title": "Fontomfrom",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fontomfrom"
+      }
+    ]
+  },
+  {
+    "id": "dnc-sikyi",
+    "catalogCode": "GH-DNC-004",
+    "name": "Sikyi",
+    "kind": "Dance",
+    "era": "1920s to today",
+    "place": "Ashanti and Bono",
+    "regionIds": [
+      "reg-ashanti",
+      "reg-bono"
+    ],
+    "peopleIds": [
+      "ppl-asante",
+      "ppl-akan"
+    ],
+    "summary": "Sikyi is an Asante recreational dance of courtship that took shape in the 1920s. Boys and girls flirt through it in play, strutting, bobbing up and down and posing with a theatrical elegance. Its music fed into highlife, and highlife dancers still draw on its movements.",
+    "body": [
+      "The Ghana Dance Ensemble dresses its sikyi dancers in the fashions of the dance's heyday. James Koetting recorded a sikyi group from the Brong-Ahafo Region at the first National Youth Festival of the Arts in Koforidua in August 1974."
+    ],
+    "relatedIds": [
+      "rhy-sikyi",
+      "rec-koetting-146512",
+      "rec-koetting-146271",
+      "dnc-highlife-dancing",
+      "dir-ghana-dance-ensemble"
+    ],
+    "sources": [
+      {
+        "title": "Dances",
+        "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
+        "url": "https://ias.ug.edu.gh/content/dances"
+      }
+    ]
+  },
+  {
+    "id": "dnc-sanga",
+    "catalogCode": "GH-DNC-005",
+    "name": "Sanga",
+    "kind": "Dance",
+    "era": "Popular in the mid-20th century",
+    "place": "Asante",
+    "regionIds": [
+      "reg-ashanti"
+    ],
+    "peopleIds": [
+      "ppl-asante"
+    ],
+    "summary": "Sanga was a popular Asante dance of the mid-1900s, whose drums and rhythms point to an origin in northern Ghana. The women dancers wear bustles to catch the eye of the young men, who answer with exaggerated advances. The Ghana Dance Ensemble keeps it in its repertoire as a comic, cheeky dance and compares it to the can-can.",
+    "relatedIds": [
+      "dnc-sikyi",
+      "dir-ghana-dance-ensemble"
+    ],
+    "sources": [
+      {
+        "title": "Dances",
+        "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
+        "url": "https://ias.ug.edu.gh/content/dances"
+      }
+    ]
+  },
+  {
+    "id": "dnc-akom",
+    "catalogCode": "GH-DNC-006",
+    "name": "Akom",
+    "otherNames": [
+      "Akɔm"
+    ],
+    "kind": "Dance",
+    "place": "Shrines of the abosom in Akan and Ga towns",
+    "regionIds": [
+      "reg-central",
+      "reg-ashanti",
+      "reg-eastern"
+    ],
+    "peopleIds": [
+      "ppl-akan",
+      "ppl-fante",
+      "ppl-asante",
+      "ppl-ga"
+    ],
+    "summary": "Akom, meaning possession, is the religious dance of the akomfo, the priests and priestesses of the Akan abosom (deities), and it belongs to the Ga as well. Trained akomfo dance at or near a shrine while drummers, bell players and a male chorus answer the songs the deity asks for through them. Only the akomfo dance it, which sets it apart from most Akan music, where anyone moved to dance may join.",
+    "body": [
+      "An akomfo is called into service by being possessed and then spends three to five years as the apprentice of a senior priestess, learning the deity's character, herbal medicine and the akom dances. In Anomabu, where Roger Vetter recorded akom in 1992 and 1993, most akomfo were women, and they danced in public at intersections near the shrines on propitious days.",
+      "The sources disagree on what the dance does. Vetter writes that the akomfo dance themselves into possession and are then led away to be questioned by someone who knows the language of the gods. The Ghana Dance Ensemble says the idea that priests dance themselves into trance is false, and that the dances mainly release them from the trances they must enter to act as mediums.",
+      "After an act of healing the priest walks among the people greeting them and scattering powdered white clay, and acknowledges God and the four winds that carry God's words. The Ghana Dance Ensemble stages akom as a suite of these dances."
+    ],
+    "steps": [
+      "Before the dance an initiate marks out the circular dance space on the ground with white powder.",
+      "The dances begin with ntwaho, a circling in pivot turns that shows the wholeness and oneness of God.",
+      "Adaban follows, a retreating and advancing movement with spins and turns in the air, in which the dancer controls the changes of rhythm.",
+      "The priest calls for songs in the voice of the deity, and the chorus and drummers take each one up at once, so that no performance can be rehearsed."
+    ],
+    "words": [
+      {
+        "term": "akom",
+        "meaning": "possession",
+        "language": "Fante"
+      },
+      {
+        "term": "akomfo",
+        "meaning": "the possessed ones, the priests and priestesses who dance akom",
+        "language": "Fante"
+      },
+      {
+        "term": "ntwaho",
+        "meaning": "the opening dance of circling pivot turns",
+        "language": "Twi"
+      },
+      {
+        "term": "adaban",
+        "meaning": "the retreating and advancing dance with spins",
+        "language": "Twi"
+      }
+    ],
+    "relatedIds": [
+      "cus-asante-abosom",
+      "cus-larteh-akonnedi",
+      "rec-grinnell-akom-anomabu",
+      "rec-akom-akwasidae-koforidua",
+      "fest-akwasidae",
+      "dir-ghana-dance-ensemble",
+      "rec-grinnell-akom-possession",
+      "rec-grinnell-akom-audio"
+    ],
+    "sources": [
+      {
+        "title": "Dances",
+        "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
+        "url": "https://ias.ug.edu.gh/content/dances"
+      },
+      {
+        "title": "Akom",
+        "institution": "Anomabu, Ghana: Musicking in a Fante Community (Roger Vetter), Grinnell College",
+        "url": "https://vetter.sites.grinnell.edu/ghana/uncategorized/akom/"
+      },
+      {
+        "title": "Akom audio and video selections",
+        "institution": "Anomabu, Ghana: Musicking in a Fante Community (Roger Vetter), Grinnell College",
+        "url": "https://vetter.sites.grinnell.edu/ghana/uncategorized/akom-audio-and-video-selections/"
+      }
+    ]
+  },
+  {
+    "id": "dnc-asafo",
+    "catalogCode": "GH-DNC-007",
+    "name": "Asafo",
+    "kind": "Dance",
+    "era": "Since at least the 17th century",
+    "place": "Fante towns of the Central Region coast",
+    "regionIds": [
+      "reg-central"
+    ],
+    "peopleIds": [
+      "ppl-fante",
+      "ppl-akan"
+    ],
+    "summary": "Asafo is the warrior dance of the asafo companies, the town militias of the Fante and other Akan communities. It once led armies into battle and was danced again in jubilation after the fight, and today the companies dance it at festivals, funerals and processions. It mixes fast regimental group movements with displays of individual skill, and its central figure is the flag bearer.",
+    "body": [
+      "Every Fante town has between two and seven asafo companies, and membership passes from father to child. Each company has its own name, number, officers, drum and flags. Its principal drum, the asafokyen, is carved from an odum tree and treated as the company's most powerful obosom, and when asked how many companies a town has, people often answer with the number of drums.",
+      "The flag bearer carries the spirit of the company and dances with quick, light steps, helped by attendants. The songs are meant to drive out fear and leave the fighters wanting only to defend their homeland. In Anomabu, Roger Vetter recorded the drums and singers of Kyirem Company No. 6 at the funeral of one of its officers in 1992 or 1993, with the bells announcing the death of a captain of the warriors."
+    ],
+    "words": [
+      {
+        "term": "asafo",
+        "meaning": "war people, from sa (war) and fo (people)",
+        "language": "Fante"
+      },
+      {
+        "term": "asafokyen",
+        "meaning": "the principal drum of a company",
+        "language": "Fante"
+      },
+      {
+        "term": "frankaa",
+        "meaning": "the company flag",
+        "language": "Fante"
+      }
+    ],
+    "relatedIds": [
+      "art-asafo-flag",
+      "dir-commons-asafo-flags",
+      "plc-anomabu-posuban",
+      "fest-fetu",
+      "fest-aboakyir",
+      "fest-akwambo",
+      "dnc-adzewa",
+      "rec-grinnell-asafo-funeral",
+      "rec-korye-asafo-flag-dance",
+      "rec-grinnell-asafo-audio"
+    ],
+    "sources": [
+      {
+        "title": "Dances",
+        "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
+        "url": "https://ias.ug.edu.gh/content/dances"
+      },
+      {
+        "title": "Asafo",
+        "institution": "Anomabu, Ghana: Musicking in a Fante Community (Roger Vetter), Grinnell College",
+        "url": "https://vetter.sites.grinnell.edu/ghana/uncategorized/asafo/"
+      },
+      {
+        "title": "Asafo audio and video selections",
+        "institution": "Anomabu, Ghana: Musicking in a Fante Community (Roger Vetter), Grinnell College",
+        "url": "https://vetter.sites.grinnell.edu/ghana/uncategorized/asafo-audio-and-video-selections/"
+      },
+      {
+        "title": "Asafo",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Asafo"
+      }
+    ]
+  },
+  {
+    "id": "dnc-adzewa",
+    "catalogCode": "GH-DNC-008",
+    "name": "Adzewa",
+    "kind": "Dance",
+    "place": "Fante towns such as Anomabu and Mankessim",
+    "regionIds": [
+      "reg-central"
+    ],
+    "peopleIds": [
+      "ppl-fante"
+    ],
+    "summary": "Adzewa is the singing and dancing of the women's groups attached to Fante asafo companies. The members are mostly older women, all of them daughters of men in the company, and they play danka gourd rattles as they sing. They come out with their company at festival processions and funerals, and in the past they followed it to war to support the fighters.",
+    "body": [
+      "The leader of an adzewa group holds the title asafoakyere, sister of the warriors. Because Fante women do not drum, a man from the company plays the single drum, while the women keep time on gourd rattles and a metal plaque. In Anomabu the group of Kyirem No. 6, led by Ama Sektiwah, had been active for more than a hundred years when Roger Vetter filmed it in 1992 and 1993, once at a recording session that opened with a libation and once walking beside a hearse at the funeral of the contractor K. B. Annan.",
+      "The Obidan Women's Group near Mankessim, filmed in 2022, describes adzewa as the Fante counterpart of Asante adowa and sings about social ills, good conduct and faith."
+    ],
+    "words": [
+      {
+        "term": "asafoakyere",
+        "meaning": "sister of the warriors, the title of the group's leader",
+        "language": "Fante"
+      },
+      {
+        "term": "danka",
+        "meaning": "the gourd rattle the women play",
+        "language": "Fante"
+      }
+    ],
+    "people": [
+      {
+        "name": "Ama Sektiwah",
+        "role": "asafoakyere of the Kyirem No. 6 adzewa group of Anomabu"
+      }
+    ],
+    "relatedIds": [
+      "dnc-asafo",
+      "dnc-adowa",
+      "rec-obidan-adzewa-2022",
+      "rec-grinnell-adzewa-funeral",
+      "rec-grinnell-adzewa-anomabu"
+    ],
+    "sources": [
+      {
+        "title": "Adzewa",
+        "institution": "Anomabu, Ghana: Musicking in a Fante Community (Roger Vetter), Grinnell College",
+        "url": "https://vetter.sites.grinnell.edu/ghana/uncategorized/adzewa/"
+      },
+      {
+        "title": "Adzewa audio and video selections",
+        "institution": "Anomabu, Ghana: Musicking in a Fante Community (Roger Vetter), Grinnell College",
+        "url": "https://vetter.sites.grinnell.edu/ghana/uncategorized/adzewa-audio-and-video-selections/"
+      },
+      {
+        "title": "OBIDAN WOMEN'S GROUP-MANKESSIM.C/R GHANA",
+        "institution": "Internet Archive",
+        "url": "https://archive.org/details/img-1590_202201"
+      }
+    ]
+  },
+  {
+    "id": "dnc-apatampa",
+    "catalogCode": "GH-DNC-009",
+    "name": "Apatampa",
+    "kind": "Dance",
+    "place": "Fante coast, and Akan towns inland",
+    "regionIds": [
+      "reg-central",
+      "reg-eastern"
+    ],
+    "peopleIds": [
+      "ppl-fante",
+      "ppl-akan"
+    ],
+    "summary": "Apatampa is a Fante recreational dance done by women and girls to a band whose lead drum is a large plywood crate. A story tells of a giant who killed Fante men at night until a woman danced so gracefully that she distracted him, and she was praised for ending the fight, apata ampa. It is relaxed and slower than most Fante recreational music.",
+    "body": [
+      "The band Roger Vetter recorded in Anomabu in 1993 had been together for three years. Its lead drummer struck a rectangular plywood box called adaka, about four feet by two, with fists and open palms, beside an akonkon drum of European make, a single-pitch metal whistle (aben) and the afirikyiwa castanet that keeps the highlife bell pattern. Women did most of the singing and moved to the beat as they sang.",
+      "James Koetting recorded a women's apatampa group from Asuokaw in the Eastern Region in 1974, introduced as a dance for festivals, puberty rites and weddings. Maame Esiaba Nyamekye, who was 62 in 2022, told Graphic Online she had danced apatampa in her youth."
+    ],
+    "steps": [
+      "The dancer makes the beat on her own body, striking both thighs with both hands twice.",
+      "She claps on the third beat.",
+      "She beats her chest twice, on the fourth and fifth beats.",
+      "She repeats the pattern while moving with the band, smiling throughout."
+    ],
+    "words": [
+      {
+        "term": "apata ampa",
+        "meaning": "she has really ended the fight, the phrase the dance is named from",
+        "language": "Fante"
+      },
+      {
+        "term": "adaka",
+        "meaning": "the plywood box used as the lead drum",
+        "language": "Fante"
+      },
+      {
+        "term": "aben",
+        "meaning": "a metal whistle",
+        "language": "Fante"
+      },
+      {
+        "term": "afirikyiwa",
+        "meaning": "a metal castanet worn on the thumb and finger",
+        "language": "Fante"
+      }
+    ],
+    "relatedIds": [
+      "rhy-apatampa",
+      "rec-koetting-146491",
+      "rec-koetting-146338",
+      "rec-grinnell-apatampa-anomabu",
+      "rec-grinnell-apatampa-audio"
+    ],
+    "sources": [
+      {
+        "title": "Apatampa",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Apatampa"
+      },
+      {
+        "title": "Apatampa",
+        "institution": "Anomabu, Ghana: Musicking in a Fante Community (Roger Vetter), Grinnell College",
+        "url": "https://vetter.sites.grinnell.edu/ghana/uncategorized/apatampa/"
+      },
+      {
+        "title": "Apatampa audio and video selections",
+        "institution": "Anomabu, Ghana: Musicking in a Fante Community (Roger Vetter), Grinnell College",
+        "url": "https://vetter.sites.grinnell.edu/ghana/uncategorized/apatampa-audio-and-video-selections/"
+      },
+      {
+        "title": "Ghanaian traditional dances: Histories buried in body movements (Zadok Kwame Gyesi, 15 December 2022)",
+        "institution": "Graphic Online",
+        "url": "https://www.graphic.com.gh/features/features/ghanaian-traditional-dances-histories-buried-in-body-movements.html"
+      }
+    ]
+  },
+  {
+    "id": "dnc-adenkum",
+    "catalogCode": "GH-DNC-010",
+    "name": "Adenkum",
+    "kind": "Dance",
+    "place": "Akan towns, including Anomabu and Akropong",
+    "regionIds": [
+      "reg-central",
+      "reg-eastern"
+    ],
+    "peopleIds": [
+      "ppl-akan",
+      "ppl-fante",
+      "ppl-akuapem"
+    ],
+    "summary": "Adenkum is a recreational band and dance style of several Akan peoples, made almost entirely of women singers who shake adenkum gourd rattles. The only men are usually a pair of dondo players, whose hourglass drums run a fast, unbroken stream of strokes under the songs. The bands play at funerals and at large community celebrations.",
+    "body": [
+      "The one adenkum band of Anomabu had been active for about thirty years when Roger Vetter recorded it in November 1992. A few women lead as cantors and the rest answer in unison or now and then in two parts, with songs about morals, history, current events or the band's own skill. James Koetting recorded seven adenkum songs by a women's group from Akropong at the University of Ghana in December 1974."
+    ],
+    "words": [
+      {
+        "term": "adenkum",
+        "meaning": "the gourd rattle that gives the band its name",
+        "language": "Twi"
+      },
+      {
+        "term": "dondo",
+        "meaning": "the hourglass pressure drum",
+        "language": "Twi"
+      }
+    ],
+    "relatedIds": [
+      "rec-koetting-146348",
+      "rec-koetting-146339",
+      "rec-adenkum-in-play-2026",
+      "rec-grinnell-adenkum-anomabu",
+      "rec-grinnell-adenkum-audio"
+    ],
+    "sources": [
+      {
+        "title": "Adenkum",
+        "institution": "Anomabu, Ghana: Musicking in a Fante Community (Roger Vetter), Grinnell College",
+        "url": "https://vetter.sites.grinnell.edu/ghana/uncategorized/adenkum/"
+      },
+      {
+        "title": "Adenkum audio and video selections",
+        "institution": "Anomabu, Ghana: Musicking in a Fante Community (Roger Vetter), Grinnell College",
+        "url": "https://vetter.sites.grinnell.edu/ghana/uncategorized/adenkum-audio-and-video-selections/"
+      }
+    ]
+  },
+  {
+    "id": "dnc-kolomashie",
+    "catalogCode": "GH-DNC-011",
+    "name": "Kolomashie",
+    "kind": "Dance",
+    "place": "Accra and the Fante coast",
+    "regionIds": [
+      "reg-greater-accra",
+      "reg-central"
+    ],
+    "peopleIds": [
+      "ppl-ga",
+      "ppl-fante"
+    ],
+    "summary": "Kolomashie is a Ga recreational music and dance that began as a game for young men imitating the ways of Europeans. It became a social dance for light entertainment at gatherings, and highlife music and dance of the mid-20th century owe a good deal to it. It reached Fante towns along the coast such as Anomabu, probably through contact between Ga and Fante fishermen.",
+    "body": [
+      "In Anomabu, Roger Vetter recorded a group called Kolomashie No. 2, nicknamed Club Boys after the playing-card clubs painted on its drum, in 1993. Its rectangular frame drums and akonkon drum mark the music as foreign to the Fante, and its cantors sang at full volume with topical songs about people present at the session. Kpanlogo later drew some of its music from kolomashie, along with gome and oge."
+    ],
+    "relatedIds": [
+      "dnc-kpanlogo",
+      "dnc-highlife-dancing",
+      "rec-grinnell-kolomashie-anomabu",
+      "dir-ghana-dance-ensemble",
+      "rec-grinnell-kolomashie-audio"
+    ],
+    "sources": [
+      {
+        "title": "Dances",
+        "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
+        "url": "https://ias.ug.edu.gh/content/dances"
+      },
+      {
+        "title": "Kolomashie",
+        "institution": "Anomabu, Ghana: Musicking in a Fante Community (Roger Vetter), Grinnell College",
+        "url": "https://vetter.sites.grinnell.edu/ghana/uncategorized/kolomashie/"
+      },
+      {
+        "title": "Kpanlogo",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kpanlogo"
+      }
+    ]
+  },
+  {
+    "id": "dnc-kpanlogo",
+    "catalogCode": "GH-DNC-012",
+    "name": "Kpanlogo",
+    "kind": "Dance",
+    "era": "Early 1960s to today",
+    "place": "Jamestown, Bukom and the Ga quarters of Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [
+      "ppl-ga",
+      "ppl-ga-adangbe",
+      "ppl-ga-mashie"
+    ],
+    "summary": "Kpanlogo is a Ga recreational dance that young people in Accra created in the early 1960s, in the first years of independence. It took its music from older Ga drumming such as gome, oge and kolomashie, and some of its movements from the leisure dances of Liberian fishermen in Kru Town, Jamestown, and from the religious dance kple. It is danced low to the ground with bent knees and back, is full of mime and has sexual undertones that drew the police in its early years.",
+    "body": [
+      "The young dancers used kpanlogo to set themselves apart from their elders, and it showed the influence of American rock and roll. There are accounts of police seizing drums and detaining performers when it was new. The Ewe master drummer C. K. Ladzekpo called it an urban youth dance-drumming that carried the views of a fast-growing neighbourhood youth about the politics of post-colonial Africa.",
+      "From the Ga quarters of Accra kpanlogo spread through the whole country. Albert Mawere Opoku set it for the Ghana Dance Ensemble. Azonto, the dance craze of the early 2010s, grew out of the same coastal Ga towns and is connected to kpanlogo.",
+      "The music uses a nono bell, a fao gourd rattle and usually three kpanlogo drums, called the male voice, the female voice and the master drum. The bell pattern is one of the oldest key patterns in Africa south of the Sahara and is the same as the son clave of Cuban music."
+    ],
+    "words": [
+      {
+        "term": "nono",
+        "meaning": "the iron bell that plays the key pattern",
+        "language": "Ga"
+      },
+      {
+        "term": "fao",
+        "meaning": "the gourd rattle",
+        "language": "Ga"
+      }
+    ],
+    "people": [
+      {
+        "name": "C. K. Ladzekpo",
+        "role": "master drummer who wrote about kpanlogo"
+      },
+      {
+        "name": "Albert Mawere Opoku",
+        "role": "choreographed Kpanlogo for the Ghana Dance Ensemble"
+      }
+    ],
+    "relatedIds": [
+      "rhy-kpanlogo",
+      "rec-koetting-146482",
+      "rec-koetting-146532",
+      "rec-koetting-146807",
+      "rec-koetting-146253",
+      "dnc-kple",
+      "dnc-kolomashie",
+      "dnc-azonto",
+      "fest-homowo",
+      "dir-ghana-dance-ensemble"
+    ],
+    "sources": [
+      {
+        "title": "Kpanlogo",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kpanlogo"
+      },
+      {
+        "title": "Dances",
+        "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
+        "url": "https://ias.ug.edu.gh/content/dances"
+      },
+      {
+        "title": "Gã-Dangme",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ga_people"
+      },
+      {
+        "title": "Albert Mawere Opoku",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Albert_Opoku"
+      }
+    ]
+  },
+  {
+    "id": "dnc-kple",
+    "catalogCode": "GH-DNC-013",
+    "name": "Kple",
+    "otherNames": [
+      "Kpele"
+    ],
+    "kind": "Dance",
+    "place": "Ga shrines of Greater Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [
+      "ppl-ga",
+      "ppl-ga-adangbe"
+    ],
+    "summary": "Kple is the old religious dance of the Ga, danced by the wɔyei, the priestesses of the shrines who act as mediums of the gods. Its chants, in old forms of the language, tell of the migrations of the Ga, and its songs hold their history and religious knowledge. It is danced only on important occasions, above all the Homowo festival.",
+    "body": [
+      "The movements are graceful and dramatic and take on the characters of the gods who speak through the dancers. The Ghana Dance Ensemble presents kple as a reminder that Ga-Dangme society was once governed by its priests, and kpanlogo later borrowed some of its movements."
+    ],
+    "words": [
+      {
+        "term": "wɔyei",
+        "meaning": "priestesses of the Ga shrines, mediums of the gods",
+        "language": "Ga"
+      }
+    ],
+    "relatedIds": [
+      "fest-homowo",
+      "rec-nungua-kpledzoo-2019",
+      "rec-nungua-kpledzoo-2019-2",
+      "fest-tema-kplejoo",
+      "fest-kpone-kplejoo",
+      "dnc-kpanlogo",
+      "dir-ghana-dance-ensemble"
+    ],
+    "sources": [
+      {
+        "title": "Dances",
+        "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
+        "url": "https://ias.ug.edu.gh/content/dances"
+      }
+    ]
+  },
+  {
+    "id": "dnc-kpatsa",
+    "catalogCode": "GH-DNC-014",
+    "name": "Kpatsa",
+    "kind": "Dance",
+    "place": "Ada and the Dangme towns",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [
+      "ppl-ada",
+      "ppl-ga-adangbe"
+    ],
+    "summary": "Kpatsa is a recreational dance of the Dangme for men and women, and it is fast becoming their main traditional recreational music. The Dangme say they learned it from the music and dance of dwarfs, and the name itself suggests the limping gait they tell of. It is danced at the Asafotufiam festival in Big Ada, at durbars of chiefs and at funerals.",
+    "relatedIds": [
+      "rhy-kpatsa",
+      "fest-asafotufiam",
+      "dir-ghana-dance-ensemble"
+    ],
+    "sources": [
+      {
+        "title": "Dances",
+        "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
+        "url": "https://ias.ug.edu.gh/content/dances"
+      }
+    ]
+  },
+  {
+    "id": "dnc-ayika",
+    "catalogCode": "GH-DNC-015",
+    "name": "Ayika",
+    "kind": "Dance",
+    "place": "Greater Accra fishing towns",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [
+      "ppl-ga"
+    ],
+    "summary": "Ayika is a recreational dance of the people of the Greater Accra Region. It is said to have been created by a woman who paid off her sister's debts after many demands, which she could only do once the fishermen brought in a big catch and she made her profit from it. The stances of the dance show the creditors' repeated demands.",
+    "relatedIds": [
+      "dir-ghana-dance-ensemble"
+    ],
+    "sources": [
+      {
+        "title": "Dances",
+        "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
+        "url": "https://ias.ug.edu.gh/content/dances"
+      }
+    ]
+  },
+  {
+    "id": "dnc-klama",
+    "catalogCode": "GH-DNC-016",
+    "name": "Klama",
+    "otherNames": [
+      "Dipo dance"
+    ],
+    "kind": "Dance",
+    "place": "Krobo towns such as Odumase, and Dodowa",
+    "regionIds": [
+      "reg-eastern",
+      "reg-greater-accra"
+    ],
+    "peopleIds": [
+      "ppl-krobo",
+      "ppl-ga-adangbe",
+      "ppl-manya-krobo",
+      "ppl-yilo-krobo"
+    ],
+    "summary": "Klama is the Krobo dance that girls perform with singing and drumming when they come out at the end of the Dipo rite, which makes them women. Dressed in kente, with beads at the waist, neck and arms and the straw dipo-pe hat on their heads, they dance for the chief, their families and the whole town. In a 2014 study of the rite, Lartey describes the dance as one of graceful movements of the hands and the feet.",
+    "body": [
+      "Dipo usually takes place in March and April, and the girls spend about a week with ritual mothers before they are outdoored. Their beads are often family heirlooms, and some were traded in from Venice and the Netherlands. Once the girls have danced, men interested in marrying one of them may begin asking about her family.",
+      "Klama groups also sing and play away from the rite. James Koetting recorded the Klama Group of Dodowa giving a run of short klama songs at the University of Ghana's festival of music in December 1974."
+    ],
+    "words": [
+      {
+        "term": "dipo-yo",
+        "meaning": "a girl going through the Dipo rite",
+        "language": "Krobo"
+      },
+      {
+        "term": "dipo-pe",
+        "meaning": "the cylindrical straw hat worn at the outdooring",
+        "language": "Krobo"
+      }
+    ],
+    "relatedIds": [
+      "cus-krobo-dipo",
+      "fest-dipo",
+      "sto-krobo-nana-klowekis-dipo",
+      "rec-koetting-146310",
+      "fest-ngmayem"
+    ],
+    "sources": [
+      {
+        "title": "Dipo",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dipo"
+      }
+    ]
+  },
+  {
+    "id": "dnc-agbadza",
+    "catalogCode": "GH-DNC-017",
+    "name": "Agbadza",
+    "otherNames": [
+      "Atrikpui"
+    ],
+    "kind": "Dance",
+    "era": "From about the 1920s, from the older war dance atrikpui",
+    "place": "Anlo and the Ewe towns of the Volta Region",
+    "regionIds": [
+      "reg-volta"
+    ],
+    "peopleIds": [
+      "ppl-ewe",
+      "ppl-anlo"
+    ],
+    "summary": "Agbadza is the best-known Ewe dance, done at funerals, weddings and parties and at any occasion that calls for a show of Ewe identity. It grew from atrikpui, a war dance that trained and encouraged warriors, and became a recreational dance in the period of peace of about the 1920s, keeping many of the old war songs. Anyone may join in, unlike some Ewe dances kept for one age, faith or sex, and its bird-like arm movements have earned it the nickname chicken dance.",
+    "body": [
+      "The Anlo dance it at the Hogbetsotso festival, and Ewe communities in Togo and Benin dance it too. The songs, in call and response, sing of battle, life and death, heroism and cowardice, migration and conquest.",
+      "The ensemble has a bell (gankogui or atoke) that keeps the timeline, an axatse rattle, handclaps, the sogo lead drum that tells the other drums and the dancers what to do, the kidi that answers it, and the kagan support drum. David Locke of Tufts University has published a critical edition of agbadza songs and drumming."
+    ],
+    "steps": [
+      "Banyinyi opens the dance, a short introduction offered as a prayer to the gods and ancestors.",
+      "Vutsortsor follows, the main dance.",
+      "Adzo is a less energetic section in which only the master drummer plays, with the gankogui and axatse.",
+      "Hatsatsa brings in the historical songs, with gankogui and atoke.",
+      "Vutsortsor returns for a last round of the main dance, which can last for hours."
+    ],
+    "words": [
+      {
+        "term": "gankogui",
+        "meaning": "the iron bell struck with a stick",
+        "language": "Ewe"
+      },
+      {
+        "term": "axatse",
+        "meaning": "the beaded gourd rattle",
+        "language": "Ewe"
+      },
+      {
+        "term": "sogo",
+        "meaning": "the lead drum",
+        "language": "Ewe"
+      },
+      {
+        "term": "vutsortsor",
+        "meaning": "the main dance section",
+        "language": "Ewe"
+      }
+    ],
+    "people": [
+      {
+        "name": "David Locke",
+        "role": "ethnomusicologist who edited agbadza for Tufts University"
+      }
+    ],
+    "relatedIds": [
+      "rhy-agbadza",
+      "fest-hogbetsotso",
+      "fest-mafi-hogbetsotso",
+      "cus-anlo-funeral",
+      "dir-locke-agbadza",
+      "rec-agbadza-funeral-volta-2018",
+      "rec-agbadza-anlo-funeral-2018",
+      "rec-koetting-146235",
+      "rec-koetting-146311",
+      "rec-koetting-146604",
+      "rec-koetting-146340",
+      "rec-agbadza-01",
+      "dnc-atsiagbekor"
+    ],
+    "sources": [
+      {
+        "title": "Agbadza",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Agbadza"
+      },
+      {
+        "title": "Ewe drumming",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ewe_drumming"
+      }
+    ]
+  },
+  {
+    "id": "dnc-atsiagbekor",
+    "catalogCode": "GH-DNC-018",
+    "name": "Atsiagbekor",
+    "otherNames": [
+      "Agbekor",
+      "Agbekɔ",
+      "Atamga"
+    ],
+    "kind": "Dance",
+    "place": "Anlo and Dzogadze near Akatsi",
+    "regionIds": [
+      "reg-volta"
+    ],
+    "peopleIds": [
+      "ppl-ewe",
+      "ppl-anlo"
+    ],
+    "summary": "Atsiagbekor is the Ewe war dance once danced after a successful battle, to show the people at home the movements of the battlefield in platoon formations, scouting, surprise attack and combat. It descends from an older dance called atamga, the great oath, after the oath the ancestors swore before going to war. Today it is a dance for cultural shows, festivals and schools, and the people of Dzogadze near Akatsi are among those who keep it.",
+    "body": [
+      "The Ghana Dance Ensemble relates the name to atsia, like the Twi akyea, meaning to show off, and the dancers display agility, strength and pride. The Wikipedia article on the dance translates the name instead as life display through drumming. Dancers once wore raffia, and the red cloth they wear is read as blood and sacrifice and the cowries as protection.",
+      "The master drum, atimevu, leads the dancers through the piece, and the Ghana Dance Ensemble presents it in a slow and a fast form."
+    ],
+    "steps": [
+      "The dance opens with a slow section, which stands for preparation and stealth.",
+      "The lead drummer calls each figure, and every figure is preceded and followed by the call to turn.",
+      "Between sections the group may sing hatsiatsia, the interlude songs.",
+      "A fast section follows, which stands for the heat of battle."
+    ],
+    "words": [
+      {
+        "term": "atamga",
+        "meaning": "great oath, the old name of the dance",
+        "language": "Ewe"
+      },
+      {
+        "term": "atsia",
+        "meaning": "to show off",
+        "language": "Ewe"
+      },
+      {
+        "term": "atimevu",
+        "meaning": "the master drum",
+        "language": "Ewe"
+      }
+    ],
+    "relatedIds": [
+      "rhy-atsiagbekor",
+      "rec-koetting-146236",
+      "fest-hogbetsotso",
+      "dnc-agbadza",
+      "dir-ghana-dance-ensemble"
+    ],
+    "sources": [
+      {
+        "title": "Atsiagbekor",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Atsiagbekor"
+      },
+      {
+        "title": "Agbekor",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Agbekor"
+      },
+      {
+        "title": "Dances",
+        "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
+        "url": "https://ias.ug.edu.gh/content/dances"
+      }
+    ]
+  },
+  {
+    "id": "dnc-gahu",
+    "catalogCode": "GH-DNC-019",
+    "name": "Gahu",
+    "otherNames": [
+      "Agahu"
+    ],
+    "kind": "Dance",
+    "era": "1950s to today in Ghana",
+    "place": "Ewe towns of the Volta Region",
+    "regionIds": [
+      "reg-volta"
+    ],
+    "peopleIds": [
+      "ppl-ewe"
+    ],
+    "summary": "Gahu is a light-hearted social dance for couples that reached the Ewe of Ghana from the Yoruba of Nigeria by way of Benin. Its name is Fon for money dance, from ga, money or an important person, and hu, drum or music. Danced in a circle, it is flirtatious, with the woman coyly moving away as her partner advances.",
+    "body": [
+      "The Ewe made a new master drum for it, the agboba, in the 1950s. The agboba is the deepest Ewe drum, fat-bodied and played leaning over."
+    ],
+    "words": [
+      {
+        "term": "ga",
+        "meaning": "money, or a very important person",
+        "language": "Fon"
+      },
+      {
+        "term": "hu",
+        "meaning": "drum or kind of music",
+        "language": "Fon"
+      },
+      {
+        "term": "agboba",
+        "meaning": "the bass master drum made for gahu",
+        "language": "Ewe"
+      }
+    ],
+    "relatedIds": [
+      "rhy-gahu",
+      "rec-koetting-146230",
+      "rec-koetting-146675",
+      "dir-ghana-dance-ensemble"
+    ],
+    "sources": [
+      {
+        "title": "Dances",
+        "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
+        "url": "https://ias.ug.edu.gh/content/dances"
+      },
+      {
+        "title": "Ewe drumming",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ewe_drumming"
+      }
+    ]
+  },
+  {
+    "id": "dnc-borborbor",
+    "catalogCode": "GH-DNC-020",
+    "name": "Borborbor",
+    "otherNames": [
+      "Bɔbɔɔbɔ",
+      "Bobobo",
+      "Akpese",
+      "Have Etoi"
+    ],
+    "kind": "Dance",
+    "era": "1950s to today",
+    "place": "Northern Ewe towns of the Volta Region",
+    "regionIds": [
+      "reg-volta"
+    ],
+    "peopleIds": [
+      "ppl-ewe"
+    ],
+    "summary": "Borborbor is a social dance that the youth of the Volta Region created in the 1950s, and Francis Kudzo Nuatro is usually named as its originator. Men and women dance it in groups, varying the movements without end and twirling handkerchiefs, while the master drum leads and a bugle sounds at the peaks. Churches in the Volta Region took it up, so it is now often sung to Christian words.",
+    "body": [
+      "Borborbor belongs above all to the northern Ewe, north of the Anlo, and is danced at festivals of chiefs and people and in southern Togo as far as Kpalime and Lomé. Women dancers wear long, colourful garments and carry two white handkerchiefs. Albert Mawere Opoku set it for the Ghana Dance Ensemble under the name Have Etoi.",
+      "On 16 April 2022 Togbe Tepreh Hodo IV, paramount chief of the Anfoega Traditional Area, objected publicly when dancers added twerking to borborbor."
+    ],
+    "people": [
+      {
+        "name": "Francis Kudzo Nuatro",
+        "role": "named as the originator of borborbor"
+      },
+      {
+        "name": "Albert Mawere Opoku",
+        "role": "choreographed it as Have Etoi"
+      }
+    ],
+    "relatedIds": [
+      "rhy-borborbor",
+      "fest-borborbor-akpini",
+      "rec-koetting-146272",
+      "dir-ghana-dance-ensemble"
+    ],
+    "sources": [
+      {
+        "title": "Borborbor",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Borborbor"
+      },
+      {
+        "title": "Dances",
+        "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
+        "url": "https://ias.ug.edu.gh/content/dances"
+      },
+      {
+        "title": "Ghanaian traditional dances: Histories buried in body movements (Zadok Kwame Gyesi, 15 December 2022)",
+        "institution": "Graphic Online",
+        "url": "https://www.graphic.com.gh/features/features/ghanaian-traditional-dances-histories-buried-in-body-movements.html"
+      },
+      {
+        "title": "Albert Mawere Opoku",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Albert_Opoku"
+      }
+    ]
+  },
+  {
+    "id": "dnc-gota",
+    "catalogCode": "GH-DNC-021",
+    "name": "Gota",
+    "kind": "Dance",
+    "place": "South-eastern Ewe towns",
+    "regionIds": [
+      "reg-volta"
+    ],
+    "peopleIds": [
+      "ppl-ewe"
+    ],
+    "summary": "Gota is a religious dance that came to the Ewe of south-eastern Ghana from the Republic of Benin. A devotee dances it to thank the deity after coming through an ordeal, and so to show the deity's power. Men and women both dance it.",
+    "relatedIds": [
+      "rhy-gota",
+      "dir-ghana-dance-ensemble"
+    ],
+    "sources": [
+      {
+        "title": "Dances",
+        "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
+        "url": "https://ias.ug.edu.gh/content/dances"
+      }
+    ]
+  },
+  {
+    "id": "dnc-adzogbo",
+    "catalogCode": "GH-DNC-022",
+    "name": "Adzogbo",
+    "kind": "Dance",
+    "place": "Ewe towns, from Benin",
+    "regionIds": [
+      "reg-volta"
+    ],
+    "peopleIds": [
+      "ppl-ewe"
+    ],
+    "summary": "Adzogbo is a war dance from the Republic of Benin, the former Dahomey, which is danced in Ghana as a social and recreational dance. It has two parts. Kadodo, danced mainly by women, opens the performance with graceful arm gestures against the taps and hops of the leading foot, and atsia is a series of dances in which strong men show their agility and toughness.",
+    "body": [
+      "Some atsia movements come from the arms drill of French colonial soldiers, including leaping over a wooden horse, wrestling and boxing. The Ghana Dance Ensemble also performs a women's atsia from Togo, danced with horsetail whisks in precise, delicate movements."
+    ],
+    "words": [
+      {
+        "term": "kadodo",
+        "meaning": "the women's opening part of adzogbo",
+        "language": "Ewe"
+      },
+      {
+        "term": "atsia",
+        "meaning": "the men's part of adzogbo",
+        "language": "Ewe"
+      }
+    ],
+    "relatedIds": [
+      "dir-ghana-dance-ensemble",
+      "dir-ias-dances"
+    ],
+    "sources": [
+      {
+        "title": "Dances",
+        "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
+        "url": "https://ias.ug.edu.gh/content/dances"
+      }
+    ]
+  },
+  {
+    "id": "dnc-bamaya",
+    "catalogCode": "GH-DNC-023",
+    "name": "Bamaya",
+    "otherNames": [
+      "Baamaaya",
+      "Baamaya"
+    ],
+    "kind": "Dance",
+    "era": "Early 19th century to today",
+    "place": "Dagbon",
+    "regionIds": [
+      "reg-northern"
+    ],
+    "peopleIds": [
+      "ppl-dagomba",
+      "ppl-mole-dagbani"
+    ],
+    "summary": "Bamaya is a Dagomba social dance in which young men dress in women's skirts, beads and make-up and dance with fast feet and swift twists of the waist. Its name means the river, or the valley, is wet. Oral tradition ties it to a drought in Dagbon in the early 19th century, when the men dressed as women and danced to the earth god until the rain came, and it is now among the dances most often seen at public events in the Northern Region.",
+    "body": [
+      "In the story, the rainmakers' sacrifices had failed, and someone remembered that the earth god Tingban answered women's prayers more quickly. The young men put on women's clothes, marched to the head priest with drums and danced round the grove until heavy rain fell. Graphic Online's version says an oracle told the men to dress as women, and that the foot movements come from the men dancing in the mud the rain left.",
+      "A troupe has a lead dancer who sets the moves, other dancers, and drummers who also sing the chorus, with flutes and drums setting the tempo. The dancers tie beads and small bells at the waist and chin. Like takai and tora it is a suite of sections, each with its own music and movements, and because it is not a dance of the chiefs, the drummer Alhaji Abubakari Lunna told David Locke it has no long history story. The Ghana Dance Ensemble stages it as an example of hip isolation, with the men poking fun at women through exaggerated make-up and gestures and a costume that gains new accessories over the years."
+    ],
+    "words": [
+      {
+        "term": "baamaaya",
+        "meaning": "the river (or valley) is wet",
+        "language": "Dagbani"
+      },
+      {
+        "term": "Tingban",
+        "meaning": "the earth god to whom the first bamaya was danced",
+        "language": "Dagbani"
+      },
+      {
+        "term": "Naa Daa",
+        "meaning": "the first section of the bamaya suite",
+        "language": "Dagbani"
+      },
+      {
+        "term": "Maze",
+        "meaning": "the third section of the bamaya suite",
+        "language": "Dagbani"
+      }
+    ],
+    "people": [
+      {
+        "name": "Alhaji Abubakari Lunna",
+        "role": "Dagomba drummer who taught the bamaya suite to David Locke"
+      }
+    ],
+    "relatedIds": [
+      "rhy-bamaya",
+      "rhy-naa-daa",
+      "rhy-maze",
+      "rec-baamaya-performance-2021",
+      "rec-baamaya-woman-2022",
+      "rec-koetting-146228",
+      "rec-ddd-naa-daa",
+      "rec-ddd-baamaaya",
+      "rec-ddd-maze",
+      "rec-ddd-nyagboli-baamaaya",
+      "dnc-takai",
+      "dnc-tora",
+      "dir-dagomba-dance-drumming",
+      "dir-ghana-dance-ensemble"
+    ],
+    "sources": [
+      {
+        "title": "Dances",
+        "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
+        "url": "https://ias.ug.edu.gh/content/dances"
+      },
+      {
+        "title": "Ghanaian traditional dances: Histories buried in body movements (Zadok Kwame Gyesi, 15 December 2022)",
+        "institution": "Graphic Online",
+        "url": "https://www.graphic.com.gh/features/features/ghanaian-traditional-dances-histories-buried-in-body-movements.html"
+      },
+      {
+        "title": "Baamaaya (Baamaaya 2)",
+        "institution": "Dagomba Dance Drumming (David Locke), Tufts University",
+        "url": "https://sites.tufts.edu/dagomba/the-repertory/baamaaya-baamaaya-2/"
+      }
+    ]
+  },
+  {
+    "id": "dnc-takai",
+    "catalogCode": "GH-DNC-024",
+    "name": "Takai",
+    "kind": "Dance",
+    "place": "Dagbon",
+    "regionIds": [
+      "reg-northern"
+    ],
+    "peopleIds": [
+      "ppl-dagomba",
+      "ppl-mole-dagbani"
+    ],
+    "summary": "Takai is a Dagomba dance for men in which the dancers move round a large circle in flaring smocks and strike rods together on the cadence of the drums. Its rhythm is among the oldest of the Dagomba, and it is a dance of princes whose variations anyone may dance. The click of the rods becomes part of the music, and the pleasure of it lies in drummers and dancers meeting on every cadence.",
+    "body": [
+      "The story the drummers tell is of a war between the Dagomba and the Mossi, in which a Dagomba woman lost in the bush was found and raised by a Mossi hunter. Years later, when fighting broke out again, her history came to light and the two sides stopped. The drum language of all the takai parts together says chief says listen, stop the fight.",
+      "Takai is a suite of five sections, each with its own name, phrases and movements, and its music is also used for the women's dance tora. The Ghana Dance Ensemble presents it with damba as a suite of Dagbon court dances, to donno and brekete drums."
+    ],
+    "steps": [
+      "The dancers form a large circle, each holding a rod in the right hand.",
+      "They move round the circle, wheeling so that their smocks flare out.",
+      "On the cadence of the drum phrase each dancer strikes the rod to the front and then to the rear.",
+      "The drummers recycle the theme, and dancers and drummers meet again at each cadence as the suite moves from section to section."
+    ],
+    "words": [
+      {
+        "term": "Nyagboli",
+        "meaning": "the second section of the takai suite",
+        "language": "Dagbani"
+      },
+      {
+        "term": "Tanchili Gong",
+        "meaning": "the third section",
+        "language": "Dagbani"
+      },
+      {
+        "term": "Nunda Nyuli",
+        "meaning": "the fourth section",
+        "language": "Dagbani"
+      },
+      {
+        "term": "Kondaliya",
+        "meaning": "the fifth section",
+        "language": "Dagbani"
+      }
+    ],
+    "relatedIds": [
+      "rhy-takai",
+      "rhy-kondaliya",
+      "rec-takai-dagbon-2022",
+      "rec-ddd-takai",
+      "rec-ddd-nyagboli-takai",
+      "rec-ddd-tanchili-gong",
+      "rec-ddd-nunda-nyuli",
+      "rec-ddd-kondaliya",
+      "fest-damba",
+      "dnc-damba",
+      "dnc-tora",
+      "dir-dagomba-dance-drumming"
+    ],
+    "sources": [
+      {
+        "title": "Takai (Takai 1)",
+        "institution": "Dagomba Dance Drumming (David Locke), Tufts University",
+        "url": "https://sites.tufts.edu/dagomba/the-repertory/takai-takai-1/"
+      },
+      {
+        "title": "Dances",
+        "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
+        "url": "https://ias.ug.edu.gh/content/dances"
+      }
+    ]
+  },
+  {
+    "id": "dnc-damba",
+    "catalogCode": "GH-DNC-025",
+    "name": "Damba",
+    "kind": "Dance",
+    "place": "Tamale and the palaces of Dagbon",
+    "regionIds": [
+      "reg-northern"
+    ],
+    "peopleIds": [
+      "ppl-dagomba",
+      "ppl-mole-dagbani"
+    ],
+    "summary": "Damba is the dance of royals and elders at the Damba festival, which the Dagomba hold in the month of Damba to mark the birth of the Prophet Muhammad. Princes dance it in full batakari smocks, setting them swinging with pivot turns and swings of the torso and stamping in handsome boots. Its music comes in two pieces, the slow Damba Sochendi for processions and the intense Damba Mangli for lively dancing.",
+    "body": [
+      "The festival runs over eighteen days and lets the people of Dagbon pay homage to their chiefs and renew ties of kinship. Its days include Somo Damba on the 11th, Naa Damba (the king's Damba) on the 17th and the climax on the 18th, with dancing at the palaces and horse displays. Young people hold their own Binchera Damba in worn but fashionable smocks.",
+      "Takai variations can be danced by any citizen, while damba is kept for the royals and elders. David Locke wrote a whole book on its drumming with the drummer Alhaji Abubakari Lunna, Drum Damba: Talking Drum Lessons (1990)."
+    ],
+    "words": [
+      {
+        "term": "Damba Sochendi",
+        "meaning": "walking Damba, the slow processional piece",
+        "language": "Dagbani"
+      },
+      {
+        "term": "Damba Mangli",
+        "meaning": "real Damba, the lively dance piece",
+        "language": "Dagbani"
+      },
+      {
+        "term": "batakari",
+        "meaning": "the northern smock worn for the dance",
+        "language": "Dagbani"
+      }
+    ],
+    "people": [
+      {
+        "name": "Alhaji Abubakari Lunna",
+        "role": "drummer who taught damba to David Locke"
+      }
+    ],
+    "relatedIds": [
+      "fest-damba",
+      "rhy-damba-mangli",
+      "rec-damba-tamale-2016-1",
+      "rec-damba-tamale-2016-2",
+      "rec-damba-tamale-2024",
+      "rec-ddd-damba-sochendi",
+      "rec-ddd-damba-mangli",
+      "dnc-takai",
+      "dir-dagomba-dance-drumming",
+      "rec-damba-tamale-2016-3",
+      "rec-damba-tamale-2016-4"
+    ],
+    "sources": [
+      {
+        "title": "Damba Mangli (Damba 2)",
+        "institution": "Dagomba Dance Drumming (David Locke), Tufts University",
+        "url": "https://sites.tufts.edu/dagomba/damba-mangli-damba-2/"
+      },
+      {
+        "title": "Dances",
+        "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
+        "url": "https://ias.ug.edu.gh/content/dances"
+      },
+      {
+        "title": "Damba festival",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Damba_festival"
+      }
+    ]
+  },
+  {
+    "id": "dnc-tora",
+    "catalogCode": "GH-DNC-026",
+    "name": "Tora",
+    "otherNames": [
+      "Tɔra"
+    ],
+    "kind": "Dance",
+    "place": "Dagbon",
+    "regionIds": [
+      "reg-northern"
+    ],
+    "peopleIds": [
+      "ppl-dagomba",
+      "ppl-mole-dagbani"
+    ],
+    "summary": "Tora is a Dagomba women's dance, played like a game, in which two dancers knock their hips together on the cadence of the drums. The wives of a chief first danced it before him for his entertainment, to the rhythms of the court dance takai, and it is now a popular social dance for women across the Northern Region.",
+    "body": [
+      "Tora, like takai and bamaya, is a suite. The slow Ayiko accompanies the dancers as they walk to the dance ground, and Alhaji Abubakari Lunna said Ayiko did not originate in Dagbon. The drummers time their playing to make a drama of the moment the dancers meet, and the dancers listen above all to the gung-gong drum."
+    ],
+    "steps": [
+      "The women form a line at the edge of the dance ground and sing songs in call and response.",
+      "The dancer at the front goes out into the ring.",
+      "She knocks hips twice with the next woman in line, each knock on the cadence of the drum phrase.",
+      "She then goes to the back of the line, and the woman she met takes her place in the ring for the next turn."
+    ],
+    "words": [
+      {
+        "term": "Ayiko",
+        "meaning": "the slow processional opening of the tora suite",
+        "language": "Dagbani"
+      },
+      {
+        "term": "gung-gong",
+        "meaning": "the barrel drum whose part the dancers follow",
+        "language": "Dagbani"
+      }
+    ],
+    "relatedIds": [
+      "rhy-ayiko-tora",
+      "rec-tora-night-2023",
+      "rec-ddd-ayiko",
+      "rec-ddd-tora",
+      "rec-ddd-nyagboli-tora",
+      "rec-calambo-dagbani-2018",
+      "dnc-takai",
+      "dnc-bamaya",
+      "dir-dagomba-dance-drumming",
+      "dir-ghana-dance-ensemble"
+    ],
+    "sources": [
+      {
+        "title": "Tora (Tora 2)",
+        "institution": "Dagomba Dance Drumming (David Locke), Tufts University",
+        "url": "https://sites.tufts.edu/dagomba/the-repertory/tora-tora-2/"
+      },
+      {
+        "title": "Dances",
+        "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
+        "url": "https://ias.ug.edu.gh/content/dances"
+      }
+    ]
+  },
+  {
+    "id": "dnc-jera",
+    "catalogCode": "GH-DNC-027",
+    "name": "Jera",
+    "kind": "Dance",
+    "place": "Dagbamba villages of the Northern Region",
+    "regionIds": [
+      "reg-northern"
+    ],
+    "peopleIds": [
+      "ppl-dagomba",
+      "ppl-mole-dagbani"
+    ],
+    "summary": "Jera began as the religious dance-drumming of the Kparibas in Dagbon, danced before and after a hunting expedition. Most Dagbamba villages now dance it at festivals and funerals and for recreation after a hard day's work, and the dancers still wear the ritual costume.",
+    "body": [
+      "The dancers wear leg rattles, the jera chagla, which the Royal Museum for Central Africa compares to the samba rattles of the Bimoba and the dza'ala of the Mamprusi."
+    ],
+    "words": [
+      {
+        "term": "jera chagla",
+        "meaning": "the metal leg rattles worn for jera",
+        "language": "Dagbani"
+      }
+    ],
+    "relatedIds": [
+      "rec-jera-dagbon-2020",
+      "rec-jera-tune-audio-2020"
+    ],
+    "sources": [
+      {
+        "title": "Jera (dance)",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jera_(dance)"
+      },
+      {
+        "title": "File:Jera, dance of the dagomba people.webm",
+        "institution": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Jera,_dance_of_the_dagomba_people.webm"
+      },
+      {
+        "title": "Samba",
+        "institution": "Royal Museum for Central Africa (RMCA), Tervuren",
+        "url": "https://music.africamuseum.be/instruments/english/ghana/bimoba/samba.html"
+      }
+    ]
+  },
+  {
+    "id": "dnc-nagbiegu",
+    "catalogCode": "GH-DNC-028",
+    "name": "Naɣbiegu",
+    "otherNames": [
+      "Naɣ'biɛɣu",
+      "Nagbiegu"
+    ],
+    "kind": "Dance",
+    "place": "Dagbon, including the Zuɣu palace",
+    "regionIds": [
+      "reg-northern"
+    ],
+    "peopleIds": [
+      "ppl-dagomba",
+      "ppl-mole-dagbani"
+    ],
+    "summary": "Naɣbiegu is the drummed appellation of Naa Abudu of Dagbon, and chiefs and others dance to it in regalia at the palaces. The name means bad cow. When the Chemba chief threatened to take back land that Naa Tutuari had seized, Naa Abudu answered that he was a nagbiegu who would come, take what he wanted from them and spoil the rest.",
+    "body": [
+      "Films made for Wiki Loves Folklore show the Yoo Naa dancing naɣbiegu in 2021, and a chief drummer at the Zuɣu palace choosing who will dance it next in 2022."
+    ],
+    "words": [
+      {
+        "term": "naɣbiegu",
+        "meaning": "bad cow, the appellation of Naa Abudu",
+        "language": "Dagbani"
+      }
+    ],
+    "relatedIds": [
+      "rec-ddd-nagbiegu",
+      "rec-yoo-naa-nagbegu-2021",
+      "rec-nagbiegu-chief-drummer-2022",
+      "rec-nagbiegu-zugu-palace-2022",
+      "dir-dagomba-dance-drumming",
+      "rec-nagbiegu-boy-2020",
+      "rec-nagbiegu-tamale-woman-2022"
+    ],
+    "sources": [
+      {
+        "title": "Nagbiegu",
+        "institution": "Dagomba Dance Drumming (David Locke), Tufts University",
+        "url": "https://sites.tufts.edu/dagomba/nagbiegu/"
+      },
+      {
+        "title": "File:A chief(Yoo Naa) dancing naɣ'begu in Northern Ghana.webm",
+        "institution": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:A_chief(Yoo_Naa)_dancing_na%C9%A3%27begu_in_Northern_Ghana.webm"
+      },
+      {
+        "title": "File:Naɣ' biɛɣu Dance.webm",
+        "institution": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Na%C9%A3%27_bi%C9%9B%C9%A3u_Dance.webm"
+      }
+    ]
+  },
+  {
+    "id": "dnc-nakohi-waa",
+    "catalogCode": "GH-DNC-029",
+    "name": "Nakɔhi-waa",
+    "otherNames": [
+      "Nakohi-waa",
+      "Nakohiwa"
+    ],
+    "kind": "Dance",
+    "place": "Dagbon",
+    "regionIds": [
+      "reg-northern"
+    ],
+    "peopleIds": [
+      "ppl-dagomba",
+      "ppl-mole-dagbani"
+    ],
+    "summary": "Nakɔhi-waa is the dance of the Dagomba butchers. Naa Dimani brought the butchers into Dagomba society, and like the drummers they form a patrilineage of their own, with their own drummed dance.",
+    "words": [
+      {
+        "term": "nakɔhi",
+        "meaning": "butchers",
+        "language": "Dagbani"
+      }
+    ],
+    "relatedIds": [
+      "rhy-nakohi-waa",
+      "rec-ddd-nakohi-waa",
+      "dir-dagomba-dance-drumming"
+    ],
+    "sources": [
+      {
+        "title": "Nakohi-waa",
+        "institution": "Dagomba Dance Drumming (David Locke), Tufts University",
+        "url": "https://sites.tufts.edu/dagomba/nakohi-waa/"
+      }
+    ]
+  },
+  {
+    "id": "dnc-bawa",
+    "catalogCode": "GH-DNC-030",
+    "name": "Bawa",
+    "otherNames": [
+      "Bawaa",
+      "Bewaa"
+    ],
+    "kind": "Dance",
+    "place": "Dagaaba country of the Upper West",
+    "regionIds": [
+      "reg-upper-west"
+    ],
+    "peopleIds": [
+      "ppl-dagaaba",
+      "ppl-dagaaba-sissala"
+    ],
+    "summary": "Bawa is a series of Dagaaba harvest dances that close the season's celebrations in thanks for the community's wellbeing. Old and young, men and women all take part, after a libation to the gods and ancestors for the harvest. The master drummer gives the cues for each of the many variations, and the circle of dancers surges forward with energy.",
+    "body": [
+      "The Ghana Dance Ensemble's notes place the Dagarti in the Upper East Region, but the Dagaaba live in the Upper West. James Koetting recorded bawa by the Tangkpelle Bawa Group at the first National Youth Festival of the Arts in Koforidua in August 1974, and a Dagarti xylophone ensemble playing it in Accra."
+    ],
+    "relatedIds": [
+      "rec-bawa-dance-2016",
+      "rec-koetting-146509",
+      "rec-koetting-146269",
+      "rec-koetting-146483",
+      "dnc-kobine",
+      "dir-ghana-dance-ensemble"
+    ],
+    "sources": [
+      {
+        "title": "Dances",
+        "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
+        "url": "https://ias.ug.edu.gh/content/dances"
+      }
+    ]
+  },
+  {
+    "id": "dnc-kobine",
+    "catalogCode": "GH-DNC-031",
+    "name": "Kobine",
+    "kind": "Dance",
+    "place": "Lawra",
+    "regionIds": [
+      "reg-upper-west"
+    ],
+    "peopleIds": [
+      "ppl-dagaaba"
+    ],
+    "summary": "Kobine is a harvest dance of the Dagaaba of the Lawra area, danced in September and October at the festival of the same name, which thanks the gods and ancestors for the harvest. A dance competition follows the speeches at the festival, and men and women dance with rings of bells at their ankles to quick, rhythmic movements of the upper body.",
+    "body": [
+      "The music comes from the kuor, a drum built on a gourd, and the dalar, a smaller drum made from the neck of a clay pot. James Koetting recorded a xylophone group from Birifu playing for kobine at Koforidua in 1974."
+    ],
+    "steps": [
+      "The men dance bare-chested in decorated skirts, and the women in similar dress with blouses, all with bells around the ankles.",
+      "The dancers move the trunk and upper body in quick rhythmic moves that the ankle bells sound out.",
+      "At the peak of the dance the women cut in and dance in front of the man they favour."
+    ],
+    "words": [
+      {
+        "term": "kuor",
+        "meaning": "a drum built on a gourd",
+        "language": "Dagaare"
+      },
+      {
+        "term": "dalar",
+        "meaning": "a small drum made from the neck of a clay pot",
+        "language": "Dagaare"
+      }
+    ],
+    "relatedIds": [
+      "fest-kobine",
+      "rec-koetting-146492",
+      "dnc-bawa"
+    ],
+    "sources": [
+      {
+        "title": "Kobine",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kobine"
+      }
+    ]
+  },
+  {
+    "id": "dnc-sebire",
+    "catalogCode": "GH-DNC-032",
+    "name": "Sebire",
+    "otherNames": [
+      "Lobi dance suite"
+    ],
+    "kind": "Dance",
+    "place": "Lobi country of the Upper West",
+    "regionIds": [
+      "reg-upper-west"
+    ],
+    "peopleIds": [
+      "ppl-birifor-lobi"
+    ],
+    "summary": "Sebire is a Lobi dance for young men, marked by a tremor of fast contraction and release in the upper body that shows restrained strength and was once used to frighten enemies. The Lobi build their houses communally, and the Ghana Dance Ensemble's Lobi suite follows the work songs of those days, opening with bobina, danced by two girls with a chorus, before the men dance sebire.",
+    "words": [
+      {
+        "term": "bobina",
+        "meaning": "the girls' dance that opens the Lobi suite",
+        "language": "Lobi"
+      }
+    ],
+    "relatedIds": [
+      "dir-ghana-dance-ensemble"
+    ],
+    "sources": [
+      {
+        "title": "Dances",
+        "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
+        "url": "https://ias.ug.edu.gh/content/dances"
+      }
+    ]
+  },
+  {
+    "id": "dnc-nagila",
+    "catalogCode": "GH-DNC-033",
+    "name": "Nagila",
+    "otherNames": [
+      "Nagla"
+    ],
+    "kind": "Dance",
+    "place": "Paga, Navrongo and the Frafra country",
+    "regionIds": [
+      "reg-upper-east"
+    ],
+    "peopleIds": [
+      "ppl-kasena",
+      "ppl-frafra"
+    ],
+    "summary": "Nagila is a fast solo dance of the Kasena and the Frafra, in which the dancer stamps out a rhythm with the feet in exchange with the drums. It was first danced at funerals, and in Paga it still is, but it is now danced on all important occasions, at gatherings of chiefs, at festivals and for entertainment. The Ghana Dance Ensemble likens its supple movements to those of the sacred crocodiles of Paga.",
+    "body": [
+      "Each dancer's turn is short, and a good dancer comes out about six times before giving way. James Koetting recorded flute players at Vonania turning a highlife song into a nagila tune in 1974."
+    ],
+    "steps": [
+      "The dancer takes the centre and bends forward at the hips until back and thighs make almost a right angle, knees bent and heels off the ground.",
+      "With elbows held out in front or behind, the dancer moves the forearms quickly up and down and stamps a rhythmic pattern for about thirty seconds.",
+      "The dancer pauses while only the percussion plays.",
+      "When the dancer is ready again the drums play louder and more precisely, and the dance resumes, about six times in all before a new dancer comes out."
+    ],
+    "relatedIds": [
+      "rec-nagila-dance-2019",
+      "rec-koetting-146558",
+      "dnc-jongo",
+      "dir-ghana-dance-ensemble"
+    ],
+    "sources": [
+      {
+        "title": "Nagila dance",
+        "institution": "Royal Museum for Central Africa (RMCA), Tervuren",
+        "url": "https://music.africamuseum.be/instruments/english/ghana/frafra/nagila.html"
+      },
+      {
+        "title": "The Kassena",
+        "institution": "Royal Museum for Central Africa (RMCA), Tervuren",
+        "url": "https://music.africamuseum.be/instruments/english/ghana/kassena/kassena.html"
+      },
+      {
+        "title": "Dances",
+        "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
+        "url": "https://ias.ug.edu.gh/content/dances"
+      },
+      {
+        "title": "Nagila",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nagila"
+      }
+    ]
+  },
+  {
+    "id": "dnc-jongo",
+    "catalogCode": "GH-DNC-034",
+    "name": "Jongo",
+    "kind": "Dance",
+    "place": "Paga and the Kasena country around Navrongo",
+    "regionIds": [
+      "reg-upper-east"
+    ],
+    "peopleIds": [
+      "ppl-kasena"
+    ],
+    "summary": "Jongo is a Kasena dance tied to the millet harvest, which men and women dance together at weddings and funerals. Two wua flutes play short melodies over two kori drums and a gungonga drum, repeating each phrase several times.",
+    "body": [
+      "James Koetting recorded jongo many times in 1974 and 1975, in the Kasena country around Navrongo and among Kasena migrants in Accra, including the Paga Flute and Drum Ensemble at Legon and calabash jongo sung at a wedding in Navrongo in 1975."
+    ],
+    "words": [
+      {
+        "term": "wua",
+        "meaning": "the flutes of the jongo ensemble",
+        "language": "Kasem"
+      },
+      {
+        "term": "kori",
+        "meaning": "the pair of drums",
+        "language": "Kasem"
+      },
+      {
+        "term": "gungonga",
+        "meaning": "the bass drum",
+        "language": "Kasem"
+      }
+    ],
+    "relatedIds": [
+      "rec-koetting-146748",
+      "rec-koetting-146404",
+      "rec-koetting-146343",
+      "rec-koetting-146847",
+      "rec-koetting-146599",
+      "rec-koetting-146773",
+      "rec-koetting-146646",
+      "rec-koetting-146546",
+      "rec-koetting-146699",
+      "dnc-nagila"
+    ],
+    "sources": [
+      {
+        "title": "The Kassena",
+        "institution": "Royal Museum for Central Africa (RMCA), Tervuren",
+        "url": "https://music.africamuseum.be/instruments/english/ghana/kassena/kassena.html"
+      }
+    ]
+  },
+  {
+    "id": "dnc-kundum",
+    "catalogCode": "GH-DNC-035",
+    "name": "Kundum",
+    "kind": "Dance",
+    "place": "Axim and the Nzema and Ahanta towns",
+    "regionIds": [
+      "reg-western"
+    ],
+    "peopleIds": [
+      "ppl-nzema",
+      "ppl-ahanta",
+      "ppl-nzema-ahanta"
+    ],
+    "summary": "Kundum is the warrior's dance of the Nzema and Ahanta at the Kundum harvest festival in the Western Region. The men dance bravery and endurance while the women hail them as conquerors, and the dancers use plantain leaves, raffia and bamboo as props and costume. The dancing drives evil spirits out of the town to make way for another good year.",
+    "body": [
+      "Oral history says a hunter called Akpoley came upon dwarfs dancing in a circle and brought their dance home. The festival lasts four weeks, and for the first three the drummers and dancers practise only at night on the outskirts of the towns. In the last week the chief joins the dancing, some dances are for men, some for women and some for all, and the dancing ends in front of the castle at Axim.",
+      "One of the earliest written accounts of the festival is by Bosman, a Dutchman who travelled to the Gold Coast in the 17th century."
+    ],
+    "relatedIds": [
+      "fest-kundum",
+      "dir-ghana-dance-ensemble"
+    ],
+    "sources": [
+      {
+        "title": "Dances",
+        "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
+        "url": "https://ias.ug.edu.gh/content/dances"
+      },
+      {
+        "title": "Kundum festival",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kundum_Festival"
+      }
+    ]
+  },
+  {
+    "id": "dnc-azonto",
+    "catalogCode": "GH-DNC-036",
+    "name": "Azonto",
+    "otherNames": [
+      "Apaa"
+    ],
+    "kind": "Dance",
+    "era": "2011 to today",
+    "place": "Chorkor, Jamestown, Teshie, Nungua and Tema",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [
+      "ppl-ga"
+    ],
+    "summary": "Azonto is a dance and music craze from the Ga coastal towns of Greater Accra that went around the world from 2011. It grew from a dance called apaa, meaning to work, whose hand movements mimed people's trades, and it is connected to kpanlogo. Dancers mime ironing, washing, driving, boxing, praying or swimming over a pivoting step, and the moves grew from one or two steps into near acrobatics.",
+    "body": [
+      "Amateur videos posted on YouTube in 2011 spread it, above all a montage of azonto competitions in Accra high schools set to Sarkodie and E.L's U Go Kill Me and a clip of a boy dancing it on the stage of the National Theatre. Guru's Lapaz Toyota and many other songs followed, among them Fuse ODG's Azonto and Antenna. The popular music researcher Jesse Weaver Shipley wrote that Ghanaians abroad heard azonto as indigenous and those at home as cosmopolitan."
+    ],
+    "steps": [
+      "One foot stays planted and stiff while the other rests on its ball so the dancer can pivot and twist.",
+      "The shoulders slouch and the head turns to one side.",
+      "The hands point down and move in flowing circles around the body, rising and falling between head and waist.",
+      "With knees bent and hips moving, the dancer mimes an everyday task or a joke for the onlookers."
+    ],
+    "words": [
+      {
+        "term": "apaa",
+        "meaning": "to work, the older dance azonto grew from",
+        "language": "Ga"
+      }
+    ],
+    "people": [
+      {
+        "name": "Sarkodie",
+        "role": "rapper on U Go Kill Me"
+      },
+      {
+        "name": "Guru",
+        "role": "singer of Lapaz Toyota"
+      }
+    ],
+    "relatedIds": [
+      "dnc-kpanlogo",
+      "dnc-alkayida",
+      "dnc-kakalika",
+      "plc-national-theatre",
+      "wri-ofosu-afropop-dance"
+    ],
+    "sources": [
+      {
+        "title": "Azonto",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Azonto"
+      }
+    ]
+  },
+  {
+    "id": "dnc-alkayida",
+    "catalogCode": "GH-DNC-037",
+    "name": "Alkayida",
+    "otherNames": [
+      "Akayida"
+    ],
+    "kind": "Dance",
+    "era": "From 2013",
+    "place": "Kumasi and across Ghana",
+    "regionIds": [
+      "reg-ashanti"
+    ],
+    "peopleIds": [
+      "ppl-akan",
+      "ppl-asante"
+    ],
+    "summary": "Alkayida is a Ghanaian dance craze of 2013 made of side-to-side moves with swaying hands and shoulders, danced in groups and in competition. The hiplife musician Guru popularised it with his song Akayida (Boys Abrɛ), whose answering line, boys abrɛ, the boys are tired, passed into the speech of young Akan speakers. Guru asks for the name to be spelt Akayida.",
+    "body": [
+      "It started slowly, with moves that seemed to copy the armed group whose name it echoes, and grew faster and more elaborate. In 2014 the Panamanian deejay Japanese and the Honduran artist AlBeezy released La Caída on a similar beat with the same moves, which brought the dance briefly to Panama."
+    ],
+    "words": [
+      {
+        "term": "abrɛ",
+        "meaning": "tired",
+        "language": "Twi"
+      }
+    ],
+    "people": [
+      {
+        "name": "Guru",
+        "role": "hiplife musician who popularised the dance"
+      }
+    ],
+    "relatedIds": [
+      "dnc-azonto",
+      "dnc-kakalika"
+    ],
+    "sources": [
+      {
+        "title": "Alkayida",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alkayida"
+      }
+    ]
+  },
+  {
+    "id": "dnc-kakalika",
+    "catalogCode": "GH-DNC-038",
+    "name": "Kakalika",
+    "kind": "Dance",
+    "era": "2025 to today",
+    "place": "Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [
+      "ppl-ga"
+    ],
+    "summary": "Kakalika is a swinging dance that spread with the song of the same name by DopeNation, released in October 2025. Its name means cockroach in Ga. Footballers took it up as a goal celebration, and in 2026 Chloe Kelly, Olivia Smith, Abdul Fatawu Issahaku and William Osula all danced it after scoring, as did the Black Stars in camp.",
+    "body": [
+      "Asamoah Gyan has said the dance began in Nima in 2012 with a young dancer known there as Agaya Sexy Dancer, years before the song. The song reached number 35 on the US Billboard Afrobeats chart in February 2026."
+    ],
+    "words": [
+      {
+        "term": "kakalika",
+        "meaning": "cockroach",
+        "language": "Ga"
+      }
+    ],
+    "people": [
+      {
+        "name": "DopeNation",
+        "role": "released the song Kakalika"
+      }
+    ],
+    "relatedIds": [
+      "dnc-azonto",
+      "dnc-alkayida"
+    ],
+    "sources": [
+      {
+        "title": "Kakalika",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kakalika"
+      }
+    ]
+  },
+  {
+    "id": "dnc-dancing-pallbearers",
+    "catalogCode": "GH-DNC-039",
+    "name": "Dancing pallbearers",
+    "kind": "Dance",
+    "era": "2003 to today",
+    "place": "Prampram",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [
+      "ppl-prampram",
+      "ppl-ga-adangbe"
+    ],
+    "summary": "The dancing pallbearers of Nana Otafrija Pallbearing and Waiting Service, based in Prampram, dance in step with the coffin on their shoulders at funerals for an extra fee. Benjamin Aidoo started the service in 2003 and later added choreography. A BBC report made them known abroad in 2017, and in 2020 clips of them set to the song Astronomia became a worldwide meme.",
+    "body": [
+      "During the Covid-19 pandemic the clips were used in campaigns telling people to stay at home, and the group put out its own video saying stay home or dance with us. Police in Colombia and Peru imitated the dance with a coffin on their shoulders."
+    ],
+    "people": [
+      {
+        "name": "Benjamin Aidoo",
+        "role": "founder and leader of the group"
+      }
+    ],
+    "relatedIds": [
+      "rec-2017-bbc-dancing-pallbearers",
+      "rec-2017-ap-pallbearers",
+      "cus-akan-ayie"
+    ],
+    "sources": [
+      {
+        "title": "Dancing Pallbearers",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dancing_Pallbearers"
+      }
+    ]
+  },
+  {
+    "id": "dnc-highlife-dancing",
+    "catalogCode": "GH-DNC-040",
+    "name": "Highlife dancing",
+    "otherNames": [
+      "Highlife ballroom"
+    ],
+    "kind": "Dance",
+    "era": "1920s to today",
+    "place": "Clubs and dance halls of Accra, Cape Coast, Sekondi and Kumasi",
+    "regionIds": [
+      "reg-greater-accra",
+      "reg-central",
+      "reg-western",
+      "reg-ashanti"
+    ],
+    "peopleIds": [
+      "ppl-akan",
+      "ppl-fante",
+      "ppl-ga"
+    ],
+    "summary": "Highlife began in the 1920s as music for couples dancing in the exclusive clubs of the Gold Coast, where bands such as the Jazz Kings, the Cape Coast Sugar Babies and the Accra Orchestra played Ghanaian songs arranged for dance orchestra alongside the foxtrot. The name came from the people outside, who could not afford the entrance fee of about seven shillings and sixpence or the full evening dress, top hats included, that the couples going in had to wear. UNESCO inscribed highlife music and dance as intangible cultural heritage in 2025.",
+    "body": [
+      "The bandleader Yebuah Mensah, elder brother of E. T. Mensah, gave that account of the name to John Collins in 1973. After the Second World War smaller professional dance bands such as E. T. Mensah and the Tempos replaced the big orchestras, and their audiences became mostly Ghanaian. Older dance music fed into highlife, including the brass-band styles adaha and konkoma, the Ga kolomashie and the Asante sikyi."
+    ],
+    "people": [
+      {
+        "name": "E. T. Mensah",
+        "role": "leader of the Tempos dance band"
+      },
+      {
+        "name": "Yebuah Mensah",
+        "role": "dance orchestra leader who explained the name"
+      }
+    ],
+    "relatedIds": [
+      "dnc-sikyi",
+      "dnc-kolomashie",
+      "rec-gold-coast-police-band-high-life",
+      "rec-koetting-146319",
+      "rec-osei-nyantakyi-mini-siki-daho",
+      "wri-coester-highlife-unbound",
+      "wri-collins-entertainment-venues",
+      "dir-langlois-highlife-repertoire",
+      "rec-highlife-dancers-2016"
+    ],
+    "sources": [
+      {
+        "title": "Highlife",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Highlife"
+      },
+      {
+        "title": "Dances",
+        "institution": "Ghana Dance Ensemble, Institute of African Studies, University of Ghana",
+        "url": "https://ias.ug.edu.gh/content/dances"
+      }
+    ]
+  }
+]

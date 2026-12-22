@@ -1,1 +1,2300 @@
-[]
+[
+  {
+    "id": "gam-oware",
+    "catalogCode": "GH-GAM-001",
+    "name": "Oware",
+    "otherNames": [
+      "Wari",
+      "Awale (Ga)",
+      "Adji (Ewe)",
+      "Wali (Dagbani)",
+      "Abapa"
+    ],
+    "kind": "Game",
+    "era": "Since at least the early 18th century",
+    "regionIds": [
+      "reg-ashanti",
+      "reg-bono",
+      "reg-bono-east",
+      "reg-ahafo",
+      "reg-central",
+      "reg-western",
+      "reg-eastern"
+    ],
+    "peopleIds": [
+      "ppl-akan",
+      "ppl-asante",
+      "ppl-bono",
+      "ppl-ga",
+      "ppl-ewe",
+      "ppl-dagomba"
+    ],
+    "summary": "Oware is the board game of two rows of six pits and forty-eight seeds, played by two people sitting face to face across a carved board or two rows of holes scooped in the ground. It belongs to the mancala family and is widely held to be of Asante origin. Wikipedia lists it as played in the Ashanti, Bono, Bono East, Ahafo, Central, Western and Eastern regions, and gives its names elsewhere in Ghana as awale in Ga, adji in Ewe and wali in Dagbani. Abapa is the version adults play seriously and in competitions.",
+    "body": [
+      "At Drobo in the Bono Region, Charles Mariwah found players who name several versions of the game. Ane-nam is for beginners, and kofi krukruwa, twɔ and abapa are for players who have graduated from it. The Drobo boards are carved with six pits in each row and filled with marbles, four to a pit, so each player starts with twenty-four.",
+      "R. S. Rattray recorded the Asante tradition that when the Kumasi army defeated Denkyira at Feyiase, the Denkyira king Ntim Gyakari was found sitting in golden fetters, playing wari with one of his wives. The fetters, the sika dayanfo, were added to the insignia of the Golden Stool. Rattray also found a wari board resting on a stool among the designs painted on the walls of the temple of the god Ta Kora.",
+      "Oware is played in the open, and onlookers talk over the game and advise the players while it goes on. The Twi name is often explained by a story of a man and a woman who played so long that they married in order to keep playing, since oware also means 'he or she marries'. In 2024 Graphic Showbiz listed it among the games Ghanaians remember from childhood, and it appears in Ghana's senior high school Physical Education syllabus as a game that trains counting and planning."
+    ],
+    "steps": [
+      "Two players sit facing each other with the board between them, each owning the six pits, or houses, on their side.",
+      "Four seeds go into each of the twelve pits, forty-eight in all.",
+      "The players agree who starts. The first player lifts all the seeds from one of their own pits.",
+      "The player sows the seeds one at a time into the pits that follow, counter-clockwise, leaving the starting pit empty and skipping it if a big handful goes right round the board.",
+      "If the last seed lands in an opponent's pit and makes it two or three, the player takes those seeds. The pit before it is taken too if it also holds two or three, and so on back along the opponent's row.",
+      "A move may not take every seed the opponent has, and a player whose opponent's side is empty must make a move that gives them seeds if one exists.",
+      "Play passes back and forth until one player has captured twenty-five seeds, or both have twenty-four for a draw."
+    ],
+    "words": [
+      {
+        "term": "abapa",
+        "meaning": "the full version played by adults and in competitions",
+        "language": "Twi"
+      },
+      {
+        "term": "ane-nam",
+        "meaning": "the beginner's version played at Drobo",
+        "language": "Twi"
+      },
+      {
+        "term": "kofi krukruwa",
+        "meaning": "a version for practised players at Drobo",
+        "language": "Twi"
+      },
+      {
+        "term": "sika dayanfo",
+        "meaning": "the golden fetters taken from Ntim Gyakari at the oware board",
+        "language": "Twi"
+      },
+      {
+        "term": "awale",
+        "meaning": "the Ga name of the game, said to mean 'spoons'",
+        "language": "Ga"
+      }
+    ],
+    "people": [
+      {
+        "name": "Ntim Gyakari",
+        "role": "king of Denkyira, said to have been playing wari when Feyiase was lost"
+      }
+    ],
+    "relatedIds": [
+      "cus-akan-oware",
+      "plc-feyiase",
+      "wri-rattray-ashanti",
+      "wri-mariwah-akan-games",
+      "art-samai-awalete",
+      "gam-dame",
+      "gam-krodom"
+    ],
+    "sources": [
+      {
+        "title": "Oware",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oware",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "The aesthetic and socio-cultural values of selected Akan traditional games (MPhil thesis)",
+        "institution": "Charles Kwame Mariwah, Kwame Nkrumah University of Science and Technology",
+        "url": "https://ir.knust.edu.gh/server/api/core/bitstreams/1a8bd34d-8473-493c-b2be-55f902f626f2/content",
+        "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
+        "year": "2017"
+      },
+      {
+        "title": "Ashanti",
+        "institution": "R. S. Rattray, Clarendon Press; Internet Archive",
+        "url": "https://archive.org/details/ashanti0000ratt",
+        "license": "Public domain",
+        "year": "1923"
+      },
+      {
+        "title": "Here are some classic local games from back in the day",
+        "institution": "Bernice Borkor Borketey, Graphic Showbiz (Graphic Online)",
+        "url": "https://www.graphic.com.gh/entertainment/showbiz-news/here-are-some-classic-local-games-from-back-in-the-day.html",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2024"
+      },
+      {
+        "title": "Physical Education and Health (Core) teacher manual, year two",
+        "institution": "Ministry of Education and the National Council for Curriculum and Assessment (NaCCA), Ghana",
+        "url": "https://curriculumresources.edu.gh/wp-content/uploads/2026/06/PEH-CORE-Teacher-manual.pdf",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2025"
+      }
+    ]
+  },
+  {
+    "id": "gam-ampe",
+    "catalogCode": "GH-GAM-002",
+    "name": "Ampe",
+    "kind": "Game",
+    "era": "1920s to today",
+    "regionIds": [
+      "reg-eastern",
+      "reg-bono",
+      "reg-ashanti",
+      "reg-greater-accra"
+    ],
+    "peopleIds": [
+      "ppl-akan",
+      "ppl-bono",
+      "ppl-asante",
+      "ppl-ga"
+    ],
+    "summary": "Ampe is the jumping and clapping game that girls play in schoolyards and compounds all over Ghana. Two players clap, jump and land with one foot thrown forward, and the point goes to one side when the same feet meet and to the other when opposite feet meet. It needs no equipment, and the Ministry of Education's manual describes it as played by the children of almost every people in Ghana.",
+    "body": [
+      "Ampe was once a contest between villages. In 2007 the filmmaker Tim Hull recorded Rose Animah of Kwamoso, then over a hundred years old, and her sister Elizabeth Kyei, 88, of Bewase, in the Eastern Region, who remembered girls from four or more villages coming together for organised ampe contests, either at a ceremony or as an event of their own. The players were girls of about fifteen to twenty in short, tight skirts, and spectators called 'okpeng', short, to which the girls answered 'odadwee', tight. Elizabeth Kyei blamed the coming of Christianity, and later the 'sound systems' of electrified DJ music, for the loss of the old village games.",
+      "At Drobo in the Bono Region, Charles Mariwah recorded the terms ohyiwa, when the same feet meet, and opare, when different feet meet. One girl takes on a whole line and stays in front for as long as her kind of meeting keeps coming; when it fails she goes to the back of the line. The players make up short songs of a single line and sing them over and over to keep the rhythm, and they watch each other closely, because throwing the foot late is cheating.",
+      "Hull's film of the Kwamoso schoolgirls' tournament ends with the new champion being interviewed, and it was shown at the Environmental Film Festival of Accra. The Mmofra Foundation names the champion as Sandra Ampofoah, 15, of Mampong-Akuapem, and she is in the film's credits, though Hull's own notes call the winner Sarah. In 2018 Nana Boateng Gyimah called for ampe to be made an international sport."
+    ],
+    "steps": [
+      "The players agree, by lot or by choice, which side scores when the same feet meet and which scores when opposite feet meet.",
+      "Two players stand face to face, a foot or two apart.",
+      "Both jump at the same moment, clapping their hands, and as they land each throws one foot forward.",
+      "If the feet match, the player or team that chose the same foot wins the point; if they differ, the other side wins it.",
+      "In a line game the leader plays each girl in turn. While she keeps winning she moves down the line, and when she loses she goes to the end and the girl who beat her leads.",
+      "In the team version Tim Hull filmed at Kwamoso, a girl who wins moves on to the next girl of the other team, and when one team has beaten every girl on the other side it may send one of them out, until a whole team is gone.",
+      "Two players alone play to an agreed number of points."
+    ],
+    "words": [
+      {
+        "term": "ohyiwa",
+        "meaning": "a meeting of the same feet",
+        "language": "Twi"
+      },
+      {
+        "term": "opare",
+        "meaning": "a meeting of different feet",
+        "language": "Twi"
+      },
+      {
+        "term": "okpeng",
+        "meaning": "short, called by spectators about the players' skirts",
+        "language": "Twi"
+      },
+      {
+        "term": "odadwee",
+        "meaning": "tight, the players' answer",
+        "language": "Twi"
+      }
+    ],
+    "people": [
+      {
+        "name": "Rose Animah",
+        "role": "former ampe champion of Kwamoso, interviewed in 2007"
+      },
+      {
+        "name": "Elizabeth Kyei",
+        "role": "former ampe player of Bewase, interviewed in 2007"
+      },
+      {
+        "name": "Tim Jules Hull",
+        "role": "filmed the Kwamoso ampe tournament"
+      }
+    ],
+    "relatedIds": [
+      "cus-akan-ampe",
+      "wri-mariwah-akan-games",
+      "rec-globaltimoto-ampe-short-and-tight",
+      "rec-icaca-ghanaian-folk-games",
+      "gam-mpeewa",
+      "gam-teele",
+      "wri-asare-aboagye-akan-folk-games"
+    ],
+    "sources": [
+      {
+        "title": "Physical Education and Health (Core) teacher manual, year two",
+        "institution": "Ministry of Education and the National Council for Curriculum and Assessment (NaCCA), Ghana",
+        "url": "https://curriculumresources.edu.gh/wp-content/uploads/2026/06/PEH-CORE-Teacher-manual.pdf",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2025"
+      },
+      {
+        "title": "The aesthetic and socio-cultural values of selected Akan traditional games (MPhil thesis)",
+        "institution": "Charles Kwame Mariwah, Kwame Nkrumah University of Science and Technology",
+        "url": "https://ir.knust.edu.gh/server/api/core/bitstreams/1a8bd34d-8473-493c-b2be-55f902f626f2/content",
+        "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
+        "year": "2017"
+      },
+      {
+        "title": "Ampe",
+        "institution": "Tim Jules Hull, Globaltimoto",
+        "url": "http://www.globaltimoto.com/pages/game_11_Ampe.htm",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Short & tight",
+        "institution": "Tim Jules Hull, Globaltimoto",
+        "url": "http://www.globaltimoto.com/africa/ghana/games/ampe/videos/short-and-tight/",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "World games: ampe!",
+        "institution": "Mmofra Foundation (Internet Archive copy)",
+        "url": "https://web.archive.org/web/20191016090602/https://mmofraghana.org/interesting-finds/world-games-ampe/",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2011"
+      },
+      {
+        "title": "Ampe (game)",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ampe_(game)",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "Cultural performance practices of Akan folk games across three Ghanaian communities",
+        "institution": "Isaac Asare-Aboagye, Dickson Adom and Steve Kquofi, Journal of African Arts and Culture 9(2), University of Education, Winneba",
+        "url": "https://journals.uew.edu.gh/index.php/jaac/article/download/968/513/2014",
+        "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
+        "year": "2026"
+      }
+    ]
+  },
+  {
+    "id": "gam-pilolo",
+    "catalogCode": "GH-GAM-003",
+    "name": "Pilolo",
+    "kind": "Game",
+    "era": "20th century to today",
+    "summary": "Pilolo is the hunt for hidden sticks. A leader hides small pieces of stick while the others look away, then calls 'pilolo!' and everyone runs to find one and bring it back first. The Ministry of Education's manual gives the meaning of the name as 'time to search for' and says children of almost every people in Ghana play it, usually five or more at a time.",
+    "body": [
+      "The manual describes a scoring version for schools in which the first child back with a stick scores the most and each later finder a little less, so that with ten players the first scores ten and the last scores one. Wikipedia describes the older play, in which a child who spots a stick may pretend not to have seen it, pick it up quietly and run to touch the leader, and the children sing while they search. Graphic Showbiz remembers it as a race from a start line and back."
+    ],
+    "steps": [
+      "The players choose a leader by lot, by volunteering, or by giving the role to the last winner or loser.",
+      "The leader breaks a stick into small pieces, as many as the group agrees for the number playing.",
+      "The other players go out of sight or turn to face a wall, sometimes with a helper making sure nobody peeps.",
+      "The leader hides the pieces within agreed bounds: under stones, in grass, on low branches, never too hard and never too obvious.",
+      "The leader shouts 'pilolo!' and the players run from their hiding place to search.",
+      "A player who finds a piece runs it back to the leader at the finishing line without showing the others where it was.",
+      "The leader scores each round, and after the agreed number of rounds the player with the most sticks or points wins."
+    ],
+    "words": [
+      {
+        "term": "pilolo",
+        "meaning": "the leader's call to start searching, given as 'time to search for'"
+      },
+      {
+        "term": "Pilolo yafo be mli",
+        "meaning": "a searching song, given by Wikipedia as 'pilolo, nobody is expected to cry'",
+        "language": "Ga"
+      }
+    ],
+    "relatedIds": [
+      "cus-ga-pilolo",
+      "wri-owusu-alikoto",
+      "gam-ahyehyeaba",
+      "gam-sibesibe"
+    ],
+    "sources": [
+      {
+        "title": "Physical Education and Health (Core) teacher manual, year two",
+        "institution": "Ministry of Education and the National Council for Curriculum and Assessment (NaCCA), Ghana",
+        "url": "https://curriculumresources.edu.gh/wp-content/uploads/2026/06/PEH-CORE-Teacher-manual.pdf",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2025"
+      },
+      {
+        "title": "Pilolo",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pilolo",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "Here are some classic local games from back in the day",
+        "institution": "Bernice Borkor Borketey, Graphic Showbiz (Graphic Online)",
+        "url": "https://www.graphic.com.gh/entertainment/showbiz-news/here-are-some-classic-local-games-from-back-in-the-day.html",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2024"
+      }
+    ]
+  },
+  {
+    "id": "gam-antoakyire",
+    "catalogCode": "GH-GAM-004",
+    "name": "Antoakyire",
+    "otherNames": [
+      "Antoankyire",
+      "Do not look back"
+    ],
+    "kind": "Game",
+    "era": "20th century to today",
+    "regionIds": [
+      "reg-bono",
+      "reg-ashanti",
+      "reg-eastern"
+    ],
+    "peopleIds": [
+      "ppl-akan",
+      "ppl-bono",
+      "ppl-asante",
+      "ppl-akyem"
+    ],
+    "summary": "Antoakyire, 'do not look back', is the Akan circle game in which the players squat and sing while one runs round behind them with a folded or knotted cloth and drops it behind someone. Nobody may turn to look. Boys and girls play it in the day and on moonlit evenings, four or more at a time and sometimes as many as twenty.",
+    "body": [
+      "Isaac Asare-Aboagye, Dickson Adom and Steve Kquofi recorded the game at Asotwe in the Ashanti Region, Drobo in the Bono Region and Kade in the Eastern Region. At Drobo the chorus answers 'yeee ye' and at Kade, in Akyem, it answers 'kyin-kɔ'. Kade elders told them that 'Antɔ w'akyi?' is a question while 'Atɔ w'akyi?' is a warning that something has fallen behind you, so a small change of sound changes the meaning.",
+      "Drobo elders said the game began as a lesson in keeping the town clean. The squatting players are houses, the runner is an inspector, and the cloth left behind is filth found behind a house, which its owner must notice and answer for. Graphic Showbiz adds that players may agree on a place of refuge where a runner who reaches it cannot be beaten."
+    ],
+    "steps": [
+      "Four or more players squat or sit in a circle facing inward, and one takes the cloth.",
+      "The runner leads the song and the others clap and sing the chorus.",
+      "The runner circles behind the players and quietly drops the cloth behind one of them.",
+      "No player may look back, but each must feel or sense whether the cloth is behind them.",
+      "A player who finds the cloth jumps up and chases the runner round the circle, and the runner tries to reach the empty place.",
+      "If the cloth is not noticed before the runner comes round again, the runner strikes that player on the back, and at Drobo that player is out of the game.",
+      "The one now holding the cloth becomes the runner, and play goes on until the players tire."
+    ],
+    "words": [
+      {
+        "term": "Antoakyire ei",
+        "meaning": "do not look back (the cantor's call)",
+        "language": "Twi"
+      },
+      {
+        "term": "Obi reba o",
+        "meaning": "somebody is coming after you",
+        "language": "Twi"
+      },
+      {
+        "term": "Ɔrebekye wo o",
+        "meaning": "he will catch you",
+        "language": "Twi"
+      },
+      {
+        "term": "Atɔ w'akyi?",
+        "meaning": "has something fallen behind you? (Akyem, Kade)",
+        "language": "Twi"
+      }
+    ],
+    "relatedIds": [
+      "cus-akan-antoakyire",
+      "cus-ewe-dae-de-megbe",
+      "gam-dae-de-megbe",
+      "wri-mariwah-akan-games",
+      "wri-agyeman-akan-musical-games",
+      "sto-asante-why-evil-is-done-by-night-and-cases-heard-by-day",
+      "wri-asare-aboagye-akan-folk-games"
+    ],
+    "sources": [
+      {
+        "title": "The aesthetic and socio-cultural values of selected Akan traditional games (MPhil thesis)",
+        "institution": "Charles Kwame Mariwah, Kwame Nkrumah University of Science and Technology",
+        "url": "https://ir.knust.edu.gh/server/api/core/bitstreams/1a8bd34d-8473-493c-b2be-55f902f626f2/content",
+        "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
+        "year": "2017"
+      },
+      {
+        "title": "Cultural performance practices of Akan folk games across three Ghanaian communities",
+        "institution": "Isaac Asare-Aboagye, Dickson Adom and Steve Kquofi, Journal of African Arts and Culture 9(2), University of Education, Winneba",
+        "url": "https://journals.uew.edu.gh/index.php/jaac/article/download/968/513/2014",
+        "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
+        "year": "2026"
+      },
+      {
+        "title": "Here are some classic local games from back in the day",
+        "institution": "Bernice Borkor Borketey, Graphic Showbiz (Graphic Online)",
+        "url": "https://www.graphic.com.gh/entertainment/showbiz-news/here-are-some-classic-local-games-from-back-in-the-day.html",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2024"
+      }
+    ]
+  },
+  {
+    "id": "gam-chaskele",
+    "catalogCode": "GH-GAM-005",
+    "name": "Chaskele",
+    "kind": "Game",
+    "era": "20th century to today",
+    "summary": "Chaskele is the street bat-and-ball game of Ghanaian children, played with a crushed tin can for a ball, a stick for a bat and an old car tyre or a bucket for the target. One player guards the tyre with the stick while the other tries to throw the can into it. It is often compared to cricket, and two players can start a game or two teams of two can play.",
+    "body": [
+      "The sources describe the game differently. Wikipedia and Graphic Showbiz describe the thrower aiming the can at the tyre or bucket while the defender bats it away. The Ministry of Education's manual describes a ball of rolled-up socks or rubber that is hit with a stick, after which the batter runs to marked spots before the ball comes back, and it treats chaskele as a game that took on the shape of baseball in the colonial period. The ICACA film of Ghanaian folk games on the Internet Archive names chaskele among its games."
+    ],
+    "steps": [
+      "The players crush a tin can into a ball, find a stick for a bat, and set an old tyre or a bucket on the ground as the target.",
+      "One player, the defender, stands at the tyre with the stick.",
+      "The scorer throws the can from a distance, trying to land it in the tyre or bucket.",
+      "The defender swings the stick to bat the can away before it lands.",
+      "A throw that lands in the target wins the turn, and the players change places."
+    ],
+    "relatedIds": [
+      "cus-chaskele",
+      "rec-icaca-ghanaian-folk-games",
+      "gam-counters"
+    ],
+    "sources": [
+      {
+        "title": "Chaskele",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chaskele",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "Here are some classic local games from back in the day",
+        "institution": "Bernice Borkor Borketey, Graphic Showbiz (Graphic Online)",
+        "url": "https://www.graphic.com.gh/entertainment/showbiz-news/here-are-some-classic-local-games-from-back-in-the-day.html",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2024"
+      },
+      {
+        "title": "Physical Education and Health (Core) teacher manual, year two",
+        "institution": "Ministry of Education and the National Council for Curriculum and Assessment (NaCCA), Ghana",
+        "url": "https://curriculumresources.edu.gh/wp-content/uploads/2026/06/PEH-CORE-Teacher-manual.pdf",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2025"
+      },
+      {
+        "title": "ICACA Arts Ghana studies: our folk games",
+        "institution": "International Center for African Culture and Arts (ICACA); Internet Archive",
+        "url": "https://archive.org/details/ICACAARTSGHANASTUDIES-OURFOLKGAMES",
+        "license": "No licence stated; credited to ICACA"
+      }
+    ]
+  },
+  {
+    "id": "gam-alikoto",
+    "catalogCode": "GH-GAM-006",
+    "name": "Alikoto",
+    "otherNames": [
+      "Alokoto",
+      "Spinning top"
+    ],
+    "kind": "Game",
+    "era": "20th century to today",
+    "summary": "Alikoto is the spinning top and the game children play with it. The Ministry of Education lists it among Ghana's traditional games, and Graphic Showbiz describes the top children make for themselves from the cap of a pen and the covers of size D batteries. The trick is to set it spinning and then slap its base with the side of the palm so that it flips upright and keeps turning, and anyone who fails is struck on the hand with the top by the players who managed it.",
+    "steps": [
+      "Each player makes a top, for example from a pen cap and battery covers.",
+      "The players set their tops spinning on the ground.",
+      "Each tries to slap the base of the spinning top with the side of the palm so that it flips upright and keeps spinning.",
+      "Players who fail hold out a hand, and those who succeeded strike it with their tops.",
+      "The next round begins."
+    ],
+    "relatedIds": [
+      "cus-ga-alikoto",
+      "wri-owusu-alikoto",
+      "gam-kpitinge"
+    ],
+    "sources": [
+      {
+        "title": "Here are some classic local games from back in the day",
+        "institution": "Bernice Borkor Borketey, Graphic Showbiz (Graphic Online)",
+        "url": "https://www.graphic.com.gh/entertainment/showbiz-news/here-are-some-classic-local-games-from-back-in-the-day.html",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2024"
+      },
+      {
+        "title": "Physical Education and Health (Core) teacher manual, year two",
+        "institution": "Ministry of Education and the National Council for Curriculum and Assessment (NaCCA), Ghana",
+        "url": "https://curriculumresources.edu.gh/wp-content/uploads/2026/06/PEH-CORE-Teacher-manual.pdf",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2025"
+      }
+    ]
+  },
+  {
+    "id": "gam-zanzama",
+    "catalogCode": "GH-GAM-007",
+    "name": "Zanzama",
+    "kind": "Game",
+    "era": "20th century to today",
+    "summary": "Zanzama is a forfeit game about sitting down. While the game is on, every player must say 'zanzama' before sitting, and anyone who sits without saying it may be knocked on the head by the others. Graphic Showbiz lists it among the games Ghanaians remember from childhood, and the Ministry of Education's manual names it among the traditional games teachers can use in class.",
+    "steps": [
+      "While the game is on, a player about to sit must first say 'zanzama'.",
+      "A player who sits without saying the word may be knocked on the head by the others."
+    ],
+    "words": [
+      {
+        "term": "zanzama",
+        "meaning": "the word that must be said before sitting"
+      }
+    ],
+    "relatedIds": [
+      "gam-alikoto"
+    ],
+    "sources": [
+      {
+        "title": "Here are some classic local games from back in the day",
+        "institution": "Bernice Borkor Borketey, Graphic Showbiz (Graphic Online)",
+        "url": "https://www.graphic.com.gh/entertainment/showbiz-news/here-are-some-classic-local-games-from-back-in-the-day.html",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2024"
+      },
+      {
+        "title": "Physical Education and Health (Core) teacher manual, year two",
+        "institution": "Ministry of Education and the National Council for Curriculum and Assessment (NaCCA), Ghana",
+        "url": "https://curriculumresources.edu.gh/wp-content/uploads/2026/06/PEH-CORE-Teacher-manual.pdf",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2025"
+      }
+    ]
+  },
+  {
+    "id": "gam-tumatu",
+    "catalogCode": "GH-GAM-008",
+    "name": "Tumatu",
+    "otherNames": [
+      "Tomato"
+    ],
+    "kind": "Game",
+    "era": "20th century to today",
+    "summary": "Tumatu is Ghanaian hopscotch. The players draw a grid on the ground and hop across it, and a player who gets through can claim a box, which the others must then jump over. The Ministry of Education's manual describes it simply as the game 'played by hopping'.",
+    "body": [
+      "Graphic Showbiz describes the strategy: as players claim boxes, the jumps left for their opponents grow longer until they are close to impossible. The ICACA film of Ghanaian folk games on the Internet Archive lists the game as 'tomato'. The Akyem game kurope, recorded at Kade, has the same shape and treats the claimed boxes as towns."
+    ],
+    "steps": [
+      "The players draw a grid of boxes on the ground.",
+      "Each in turn hops across the grid.",
+      "A player who gets across can claim a box, which the others may not land in.",
+      "As more boxes are claimed, the jumps left for the others grow longer and harder."
+    ],
+    "relatedIds": [
+      "gam-kurope",
+      "rec-icaca-ghanaian-folk-games"
+    ],
+    "sources": [
+      {
+        "title": "Here are some classic local games from back in the day",
+        "institution": "Bernice Borkor Borketey, Graphic Showbiz (Graphic Online)",
+        "url": "https://www.graphic.com.gh/entertainment/showbiz-news/here-are-some-classic-local-games-from-back-in-the-day.html",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2024"
+      },
+      {
+        "title": "Physical Education and Health (Core) teacher manual, year two",
+        "institution": "Ministry of Education and the National Council for Curriculum and Assessment (NaCCA), Ghana",
+        "url": "https://curriculumresources.edu.gh/wp-content/uploads/2026/06/PEH-CORE-Teacher-manual.pdf",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2025"
+      },
+      {
+        "title": "ICACA Arts Ghana studies: our folk games",
+        "institution": "International Center for African Culture and Arts (ICACA); Internet Archive",
+        "url": "https://archive.org/details/ICACAARTSGHANASTUDIES-OURFOLKGAMES",
+        "license": "No licence stated; credited to ICACA"
+      }
+    ]
+  },
+  {
+    "id": "gam-kurope",
+    "catalogCode": "GH-GAM-009",
+    "name": "Kurope",
+    "otherNames": [
+      "Kuropɛ",
+      "Town search"
+    ],
+    "kind": "Game",
+    "place": "Kade",
+    "regionIds": [
+      "reg-eastern"
+    ],
+    "peopleIds": [
+      "ppl-akan",
+      "ppl-akyem"
+    ],
+    "summary": "Kuropɛ, 'searching for a town', is the Akyem hopping game recorded at Kade in the Eastern Region. The players hop through spaces marked on the ground, and a player who gets through can claim a space as a town, which the others must respect or ask permission to cross. A Kade elder told the researchers that the spaces stand for land that people once had to fight for and settle before they could call it their town.",
+    "steps": [
+      "The players mark out spaces on the ground.",
+      "Each in turn hops through the spaces without stepping on a forbidden line.",
+      "A player who completes the course claims one space as a town.",
+      "Other players may not enter a claimed town without the owner's permission and must hop over it.",
+      "Stepping on a line or entering a town without leave ends the turn."
+    ],
+    "words": [
+      {
+        "term": "kuropɛ",
+        "meaning": "searching for a town",
+        "language": "Twi"
+      }
+    ],
+    "relatedIds": [
+      "gam-tumatu",
+      "gam-krodom",
+      "wri-asare-aboagye-akan-folk-games"
+    ],
+    "sources": [
+      {
+        "title": "Cultural performance practices of Akan folk games across three Ghanaian communities",
+        "institution": "Isaac Asare-Aboagye, Dickson Adom and Steve Kquofi, Journal of African Arts and Culture 9(2), University of Education, Winneba",
+        "url": "https://journals.uew.edu.gh/index.php/jaac/article/download/968/513/2014",
+        "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
+        "year": "2026"
+      }
+    ]
+  },
+  {
+    "id": "gam-dame",
+    "catalogCode": "GH-GAM-010",
+    "name": "Dame",
+    "otherNames": [
+      "Draughts"
+    ],
+    "kind": "Game",
+    "era": "20th century to today",
+    "regionIds": [
+      "reg-bono",
+      "reg-ashanti"
+    ],
+    "peopleIds": [
+      "ppl-akan",
+      "ppl-bono"
+    ],
+    "summary": "Dame is draughts as Ghanaians play it, on a painted board of black and white squares with twenty pieces a side. It was first a men's game, played in the evenings, at leisure hours and on holidays, with no referee because the players keep the rules themselves. Players form associations that hold competitions for trophies and help members in trouble.",
+    "body": [
+      "At Drobo in the Bono Region, Charles Mariwah found that beginners are kept away from the strong players, and that the pieces are cut in different shapes or colours so each side can tell its own. A player reduced to a single piece may not play on and loses. Mariwah's informants said that people learn language and local history at the places where dame is played.",
+      "The adinkra symbol dame-dame takes its pattern from the board and stands for cleverness and strategy. The Ministry of Education's manual lists dame among the traditional games taught in senior high school."
+    ],
+    "steps": [
+      "Two players face each other across the board, and each sets out twenty pieces on the dark squares of their half.",
+      "They move in turn, with no referee, each holding the other to the rules.",
+      "Pieces are taken by the rules of draughts, and a player whose pieces are all trapped, or who is left with only one, loses."
+    ],
+    "words": [
+      {
+        "term": "dame",
+        "meaning": "draughts",
+        "language": "Twi"
+      }
+    ],
+    "relatedIds": [
+      "cus-akan-dame",
+      "art-adinkra-dame-dame",
+      "wri-mariwah-akan-games",
+      "gam-oware",
+      "gam-ludo"
+    ],
+    "sources": [
+      {
+        "title": "The aesthetic and socio-cultural values of selected Akan traditional games (MPhil thesis)",
+        "institution": "Charles Kwame Mariwah, Kwame Nkrumah University of Science and Technology",
+        "url": "https://ir.knust.edu.gh/server/api/core/bitstreams/1a8bd34d-8473-493c-b2be-55f902f626f2/content",
+        "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
+        "year": "2017"
+      },
+      {
+        "title": "Physical Education and Health (Core) teacher manual, year two",
+        "institution": "Ministry of Education and the National Council for Curriculum and Assessment (NaCCA), Ghana",
+        "url": "https://curriculumresources.edu.gh/wp-content/uploads/2026/06/PEH-CORE-Teacher-manual.pdf",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2025"
+      }
+    ]
+  },
+  {
+    "id": "gam-ludo",
+    "catalogCode": "GH-GAM-011",
+    "name": "Ludo",
+    "kind": "Game",
+    "era": "20th century to today",
+    "summary": "Ludo is the race game of four tokens and one die for two to four players. Graphic Showbiz lists it among the games of Ghanaian childhood, and the Ministry of Education counts it among the traditional games taught in senior high school. Wikipedia records a set of rules played in Ghana, Nigeria and other African countries that makes the game more combative than the European original.",
+    "body": [
+      "Under those African rules a player cannot bring a first token into the home column without having captured an opponent's piece, and a token that lands on an opponent sends both pieces back, the opponent's to its start and the capturing piece to its home square. Each capture earns another roll, and two partners sitting opposite may swap their numbers."
+    ],
+    "steps": [
+      "Each player takes the four tokens of one colour and puts them in the yard of that colour.",
+      "Players roll the die in turn, and a six is needed to bring a token out onto its starting square.",
+      "Tokens move round the board by the number thrown, toward the player's home column.",
+      "A token landing on an opponent's token sends it back to its yard, and under Ghanaian rules sends the capturing token to its own home square too, with a bonus roll.",
+      "Two tokens of the same colour on one square make a block that others cannot easily pass.",
+      "A player must have captured at least once before taking a token into the home column, and the first to bring all four home wins."
+    ],
+    "relatedIds": [
+      "gam-dame",
+      "gam-oware",
+      "gam-spar"
+    ],
+    "sources": [
+      {
+        "title": "Ludo",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ludo",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "Here are some classic local games from back in the day",
+        "institution": "Bernice Borkor Borketey, Graphic Showbiz (Graphic Online)",
+        "url": "https://www.graphic.com.gh/entertainment/showbiz-news/here-are-some-classic-local-games-from-back-in-the-day.html",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2024"
+      },
+      {
+        "title": "Physical Education and Health (Core) teacher manual, year two",
+        "institution": "Ministry of Education and the National Council for Curriculum and Assessment (NaCCA), Ghana",
+        "url": "https://curriculumresources.edu.gh/wp-content/uploads/2026/06/PEH-CORE-Teacher-manual.pdf",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2025"
+      }
+    ]
+  },
+  {
+    "id": "gam-spar",
+    "catalogCode": "GH-GAM-012",
+    "name": "Spar",
+    "kind": "Game",
+    "era": "20th century to today",
+    "summary": "Spar is the most popular card game in Ghana, a trick-taking game in which the only trick that counts is the last. Two to four people usually play, sometimes up to seven, with a pack of thirty-five cards from ace down to six with the ace of spades taken out. The winner of the fifth trick wins the hand, and wins more if the last trick is taken with a low card.",
+    "body": [
+      "John McLeod's page on pagat.com, which credits Eric Aboagye and Alexey Lobashev for their help, records that serious players deal one card at a time and that spar is often played for money, with the winner collecting one, two or three stakes from each of the others. A Ghanaian variant reported by Joseph Essilfy pays for winning both of the last two tricks with sixes and sevens and keeps score with a 'c' for every three points, so that nine is written c9. Related games are played as sipa in Togo, jeu de carte in Benin and agram in Niger and northern Mali."
+    ],
+    "steps": [
+      "Take out the ace of spades and all cards below the six, leaving thirty-five cards.",
+      "The dealer gives each player five cards, three and then two, starting on the left.",
+      "The player after the dealer leads any card face up.",
+      "Each other player must follow suit if they can, and may play any card if they cannot.",
+      "The highest card of the suit led wins the trick, and its winner leads the next.",
+      "After five tricks, the winner of the last trick wins the hand: three points if it was taken with a six, two with a seven and one with any higher card.",
+      "The winner of each hand deals the next, and play goes on for as long as the players want or to an agreed score."
+    ],
+    "words": [
+      {
+        "term": "c",
+        "meaning": "a mark for each three points on a Ghanaian spar score sheet"
+      }
+    ],
+    "relatedIds": [
+      "gam-ludo",
+      "gam-lotto"
+    ],
+    "sources": [
+      {
+        "title": "Spar",
+        "institution": "John McLeod, pagat.com",
+        "url": "https://www.pagat.com/last/spar.html",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2012"
+      }
+    ]
+  },
+  {
+    "id": "gam-lotto",
+    "catalogCode": "GH-GAM-013",
+    "name": "Lotto",
+    "otherNames": [
+      "5/90"
+    ],
+    "kind": "Game",
+    "era": "1958 to today",
+    "summary": "Lotto in Ghana is the numbers draw in which players pick up to five numbers from one to ninety and stake on them at licensed point-of-sale terminals. The state has run it since the government of Kwame Nkrumah set up the Department of National Lotteries under the Lotteries Act of 1958, and the National Lottery Authority, which holds the legal monopoly, works under the National Lotto Act 722 of 2006. Draws are held on every day but Sunday, each with its own name.",
+    "body": [
+      "The weekly 5/90 draws are Monday Special, Lucky Tuesday, Midweek, Fortune Thursday, Friday Bonanza and the National Weekly Lotto on Saturday, with the evening draws at half past six. Players stake directly on single numbers or combine them in a 'perm', and since 2019 they can also play by phone with short codes. The Authority has regional and district offices in about fifteen towns, among them Kumasi, Tamale and Wa."
+    ],
+    "steps": [
+      "The player chooses a draw, such as Lucky Tuesday or the Saturday National Weekly Lotto.",
+      "The player picks one to five numbers from one to ninety.",
+      "The player chooses how to stake, directly on the numbers or as a perm that combines them in pairs.",
+      "The stake is paid at a licensed terminal or by phone.",
+      "Five numbers are drawn, and winnings are paid at fixed odds according to how many of the player's numbers came up and how they were staked."
+    ],
+    "words": [
+      {
+        "term": "5/90",
+        "meaning": "a draw of five numbers from ninety"
+      },
+      {
+        "term": "perm",
+        "meaning": "a stake that combines chosen numbers in groups, such as 10-20, 10-30 and 20-30"
+      }
+    ],
+    "people": [
+      {
+        "name": "Kwame Nkrumah",
+        "role": "his government set up the Department of National Lotteries"
+      }
+    ],
+    "relatedIds": [
+      "gam-spar"
+    ],
+    "sources": [
+      {
+        "title": "National Lottery Authority",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/National_Lottery_Authority",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "National Lottery Authority: about, games and how to play, shortcode, results",
+        "institution": "Chris Ndetei, YEN.com.gh",
+        "url": "https://yen.com.gh/facts-lifehacks/guides/202217-national-lottery-authority-games-play-shortcode-results/",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2022"
+      }
+    ]
+  },
+  {
+    "id": "gam-pempenaa",
+    "catalogCode": "GH-GAM-014",
+    "name": "Pempenaa",
+    "kind": "Game",
+    "era": "20th century to today",
+    "regionIds": [
+      "reg-bono",
+      "reg-ashanti"
+    ],
+    "peopleIds": [
+      "ppl-akan",
+      "ppl-bono",
+      "ppl-asante"
+    ],
+    "summary": "Pempenaa is a counting-out game that Akan children play on moonlit nights, boys and girls together. They sit on the ground in a row with their legs stretched out in front, and the leader touches the legs one after another to a song. Whichever leg the song ends on is drawn up with the knee bent, and a child with both legs folded stands up and waits out the rest of the game.",
+    "body": [
+      "Charles Mariwah recorded the full song at Drobo in the Bono Region. Graphic Showbiz gives the name 'pampanaa' to a different game altogether, in which children hide and shoot at each other with sticks for guns."
+    ],
+    "steps": [
+      "The children sit on the ground side by side, legs stretched out in front.",
+      "The leader sweeps a hand over all the legs from one end of the row, calling 'pem-pe-naa', and the others answer 'na-naa'.",
+      "The leader comes back and touches the legs one by one in time with the song.",
+      "The leg touched on the last word is folded, knee pointing up.",
+      "The song starts again from the next leg, and so on round the row.",
+      "A child whose two legs are both folded stands up and waits until the game ends."
+    ],
+    "words": [
+      {
+        "term": "Pem-pe-naa",
+        "meaning": "the leader's opening call",
+        "language": "Twi"
+      },
+      {
+        "term": "Na-naa",
+        "meaning": "the players' answer",
+        "language": "Twi"
+      }
+    ],
+    "relatedIds": [
+      "wri-mariwah-akan-games",
+      "wri-agyeman-akan-musical-games",
+      "sto-asante-why-evil-is-done-by-night-and-cases-heard-by-day",
+      "gam-dua-o-dua"
+    ],
+    "sources": [
+      {
+        "title": "The aesthetic and socio-cultural values of selected Akan traditional games (MPhil thesis)",
+        "institution": "Charles Kwame Mariwah, Kwame Nkrumah University of Science and Technology",
+        "url": "https://ir.knust.edu.gh/server/api/core/bitstreams/1a8bd34d-8473-493c-b2be-55f902f626f2/content",
+        "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
+        "year": "2017"
+      },
+      {
+        "title": "Here are some classic local games from back in the day",
+        "institution": "Bernice Borkor Borketey, Graphic Showbiz (Graphic Online)",
+        "url": "https://www.graphic.com.gh/entertainment/showbiz-news/here-are-some-classic-local-games-from-back-in-the-day.html",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2024"
+      }
+    ]
+  },
+  {
+    "id": "gam-mpeewa",
+    "catalogCode": "GH-GAM-015",
+    "name": "Mpeewa",
+    "kind": "Game",
+    "era": "20th century to today",
+    "regionIds": [
+      "reg-bono",
+      "reg-ashanti",
+      "reg-eastern"
+    ],
+    "peopleIds": [
+      "ppl-akan",
+      "ppl-bono"
+    ],
+    "summary": "Mpeewa is the hand-slapping and clapping game Akan girls play in the evening once the housework is done. Two or more stand in a circle, clap their own hands and slap each other's palms in time with a song, and step to the right on the last beat. A player who breaks the rhythm can be put out of the round.",
+    "body": [
+      "One of the songs Charles Mariwah recorded at Drobo in the Bono Region begins 'Tuutu bɔ me', Tuutu hits me, and runs through a girl called Isha who stole money to buy a wig, a teacher who sent the singer to Asafo market, and a lorry ride on the second of November. It ends in a naming round in which the players take turns to call out towns, 'Sunyani gɔlɔn gɔlɔn, Techiman gɔlɔn gɔlɔn', and anyone who repeats a town already named is out. Isaac Asare-Aboagye, Dickson Adom and Steve Kquofi found mpeewa at Asotwe, Drobo and Kade, and gloss the name as 'slap palm and clap'."
+    ],
+    "steps": [
+      "Two or more girls stand in a circle facing each other.",
+      "They sing, clapping their own hands and slapping their partners' palms in a set pattern.",
+      "On the last beat of each verse they step to the right, and the cycle starts again.",
+      "In the naming round each girl calls out a town in turn, and the others answer 'gɔlɔn gɔlɔn'.",
+      "A girl who loses the rhythm or repeats a town is out."
+    ],
+    "words": [
+      {
+        "term": "Tuutu bɔ me",
+        "meaning": "Tuutu hits me, the first line of a mpeewa song",
+        "language": "Twi"
+      },
+      {
+        "term": "gɔlɔn gɔlɔn",
+        "meaning": "the refrain after each town named",
+        "language": "Twi"
+      }
+    ],
+    "relatedIds": [
+      "wri-mariwah-akan-games",
+      "gam-ampe",
+      "gam-ya-ye-ye",
+      "wri-asare-aboagye-akan-folk-games"
+    ],
+    "sources": [
+      {
+        "title": "The aesthetic and socio-cultural values of selected Akan traditional games (MPhil thesis)",
+        "institution": "Charles Kwame Mariwah, Kwame Nkrumah University of Science and Technology",
+        "url": "https://ir.knust.edu.gh/server/api/core/bitstreams/1a8bd34d-8473-493c-b2be-55f902f626f2/content",
+        "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
+        "year": "2017"
+      },
+      {
+        "title": "Cultural performance practices of Akan folk games across three Ghanaian communities",
+        "institution": "Isaac Asare-Aboagye, Dickson Adom and Steve Kquofi, Journal of African Arts and Culture 9(2), University of Education, Winneba",
+        "url": "https://journals.uew.edu.gh/index.php/jaac/article/download/968/513/2014",
+        "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
+        "year": "2026"
+      }
+    ]
+  },
+  {
+    "id": "gam-teele",
+    "catalogCode": "GH-GAM-016",
+    "name": "Teele",
+    "otherNames": [
+      "Asɔ"
+    ],
+    "kind": "Game",
+    "era": "20th century to today",
+    "regionIds": [
+      "reg-bono",
+      "reg-ashanti"
+    ],
+    "peopleIds": [
+      "ppl-akan",
+      "ppl-bono",
+      "ppl-asante"
+    ],
+    "summary": "Teele, 'throw and catch', is a moonlight dance game for ten or more girls and young women, played between about six and eight in the evening once the house chores are done. The players stand in a circle singing and clapping, and one dancer runs to any point and flings herself into her friends' arms, and they toss her upward and forward. It is called asɔ at Asotwe in the Ashanti Region and teele at Drobo in the Bono Region.",
+    "body": [
+      "The songs Charles Mariwah recorded at Drobo are about love and the evening. In one the singer asks handsome Kwame to bring her keys so she can go to sleep, and in another she hears that her love has fallen into the water and says she will go and rescue him this evening. The players once wore pieces of cloth and now wear ordinary dresses, always barefoot."
+    ],
+    "steps": [
+      "Ten or more girls form a circle, singing and clapping.",
+      "One dancer runs to any point of the circle and throws herself toward her friends.",
+      "They catch her and throw her upward and forward, and she lands to jump again once or twice.",
+      "She returns to the circle and the next dancer takes her turn, the song setting the pace of the jumping, tossing and clapping."
+    ],
+    "words": [
+      {
+        "term": "teele",
+        "meaning": "throw and catch",
+        "language": "Twi"
+      },
+      {
+        "term": "M'adeɛ m'adeɛ, anwummere",
+        "meaning": "my love, my love, in the evening",
+        "language": "Twi"
+      }
+    ],
+    "relatedIds": [
+      "cus-akan-teele",
+      "wri-mariwah-akan-games",
+      "gam-ampe",
+      "sto-asante-why-evil-is-done-by-night-and-cases-heard-by-day",
+      "wri-asare-aboagye-akan-folk-games"
+    ],
+    "sources": [
+      {
+        "title": "The aesthetic and socio-cultural values of selected Akan traditional games (MPhil thesis)",
+        "institution": "Charles Kwame Mariwah, Kwame Nkrumah University of Science and Technology",
+        "url": "https://ir.knust.edu.gh/server/api/core/bitstreams/1a8bd34d-8473-493c-b2be-55f902f626f2/content",
+        "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
+        "year": "2017"
+      },
+      {
+        "title": "Cultural performance practices of Akan folk games across three Ghanaian communities",
+        "institution": "Isaac Asare-Aboagye, Dickson Adom and Steve Kquofi, Journal of African Arts and Culture 9(2), University of Education, Winneba",
+        "url": "https://journals.uew.edu.gh/index.php/jaac/article/download/968/513/2014",
+        "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
+        "year": "2026"
+      }
+    ]
+  },
+  {
+    "id": "gam-sansankroma",
+    "catalogCode": "GH-GAM-017",
+    "name": "Sansankrɔma",
+    "otherNames": [
+      "Sansankroma",
+      "Sansa kroma",
+      "The stone-passing game"
+    ],
+    "kind": "Game",
+    "era": "20th century to today",
+    "regionIds": [
+      "reg-bono",
+      "reg-ashanti"
+    ],
+    "peopleIds": [
+      "ppl-akan",
+      "ppl-bono"
+    ],
+    "summary": "Sansankrɔma, the hawk, is the stone-passing game played in a circle. Each player squats behind a stone, and in time with the song they tap their stones and pass them to the right, grabbing the new stone that lands in front of them. Children play it on moonlit evenings, in schools and on picnics, and the Ministry of Education's manual holds it up as a game in which nobody needs to win.",
+    "body": [
+      "The song tells of a hawk whose mother and father are dead and who has sworn to do no work, so it roams about hunting chicks. Charles Mariwah was told at Drobo that only boys played it in the past and that girls play it now as well. A collection of Ghanaian and Zimbabwean songs published by World Music Press in 1986 includes it as an Akan stone-passing and movement song."
+    ],
+    "steps": [
+      "Each child chooses a stone of a good size, and the players squat or sit in a circle with a stone in front of each.",
+      "The leader starts the song and the others answer in chorus.",
+      "In time with the beat the players tap their stones, pass them to the player on their right and grab the stone pushed in front of them.",
+      "The passing goes on in a steady 'pass, grab, pass, grab' for as long as the song lasts."
+    ],
+    "words": [
+      {
+        "term": "Sansankrɔma ne ni ewuo",
+        "meaning": "the hawk's mother is dead",
+        "language": "Twi"
+      },
+      {
+        "term": "Ɔkyekyere nkokɔmma",
+        "meaning": "it is hunting chicks",
+        "language": "Twi"
+      }
+    ],
+    "relatedIds": [
+      "cus-akan-sansankroma",
+      "wri-mariwah-akan-games",
+      "wri-let-your-voice-be-heard",
+      "gam-bankye-ma-akrakuro"
+    ],
+    "sources": [
+      {
+        "title": "The aesthetic and socio-cultural values of selected Akan traditional games (MPhil thesis)",
+        "institution": "Charles Kwame Mariwah, Kwame Nkrumah University of Science and Technology",
+        "url": "https://ir.knust.edu.gh/server/api/core/bitstreams/1a8bd34d-8473-493c-b2be-55f902f626f2/content",
+        "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
+        "year": "2017"
+      },
+      {
+        "title": "Physical Education and Health (Core) teacher manual, year two",
+        "institution": "Ministry of Education and the National Council for Curriculum and Assessment (NaCCA), Ghana",
+        "url": "https://curriculumresources.edu.gh/wp-content/uploads/2026/06/PEH-CORE-Teacher-manual.pdf",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2025"
+      },
+      {
+        "title": "Let your voice be heard! Songs from Ghana and Zimbabwe: call-and-response, multipart, and game songs (catalogue record)",
+        "institution": "World Music Press; Internet Archive",
+        "url": "https://archive.org/details/letyourvoicebehe0000unse",
+        "year": "1986"
+      }
+    ]
+  },
+  {
+    "id": "gam-bankye-ma-akrakuro",
+    "catalogCode": "GH-GAM-018",
+    "name": "Bankye ma akrakuro",
+    "otherNames": [
+      "Cassava gives doughnut"
+    ],
+    "kind": "Game",
+    "regionIds": [
+      "reg-ashanti",
+      "reg-bono",
+      "reg-eastern"
+    ],
+    "peopleIds": [
+      "ppl-akan"
+    ],
+    "summary": "Bankye ma akrakuro, 'cassava produces doughnut', is a passing game in which the players move stones or small objects round the group in time with a song and a set movement of the hands. Isaac Asare-Aboagye, Dickson Adom and Steve Kquofi recorded it among thirteen Akan folk games at Asotwe, Drobo and Kade, and found that the game depends on everyone keeping the same timing.",
+    "steps": [
+      "The players sit in a group, each with a stone or small object.",
+      "They sing the song together.",
+      "In time with the song they pass the objects along with the same hand movement, so that nobody's hands fall out of step."
+    ],
+    "words": [
+      {
+        "term": "bankye",
+        "meaning": "cassava",
+        "language": "Twi"
+      }
+    ],
+    "relatedIds": [
+      "gam-sansankroma",
+      "wri-agyeman-akan-musical-games",
+      "wri-asare-aboagye-akan-folk-games"
+    ],
+    "sources": [
+      {
+        "title": "Cultural performance practices of Akan folk games across three Ghanaian communities",
+        "institution": "Isaac Asare-Aboagye, Dickson Adom and Steve Kquofi, Journal of African Arts and Culture 9(2), University of Education, Winneba",
+        "url": "https://journals.uew.edu.gh/index.php/jaac/article/download/968/513/2014",
+        "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
+        "year": "2026"
+      }
+    ]
+  },
+  {
+    "id": "gam-ahyehyeaba",
+    "catalogCode": "GH-GAM-019",
+    "name": "Ahyehyɛaba",
+    "otherNames": [
+      "Ahyehyeaba",
+      "Hiding the seed"
+    ],
+    "kind": "Game",
+    "era": "20th century to today",
+    "regionIds": [
+      "reg-bono"
+    ],
+    "peopleIds": [
+      "ppl-akan",
+      "ppl-bono"
+    ],
+    "summary": "Ahyehyɛaba, hiding a seed and searching, is counted among the oldest Akan games. Two leaders are chosen: one hides a seed in the cloth of one of the players and the other must find out who has it. Each guess decides which leader the player joins, and when everyone has been taken the two sides finish with a tug of war.",
+    "body": [
+      "At Drobo in the Bono Region the players tie cloths at the waist so the seed can be hidden well. The searcher introduces the guess with a short chant, 'Abo nwunu, abo hye', cold and hot, then 'me tu, me tu, me tu', I uproot, and finally names the player chosen."
+    ],
+    "steps": [
+      "Four or more players gather and choose two leaders, a planter and a searcher.",
+      "The planter hides a seed in the cloth worn by one player, then calls the searcher.",
+      "The searcher is called back, chants 'abo nwunu, abo hye, me tu, me tu, me tu' and names a player, as in 'me tu Kwaku'.",
+      "If the named player has the seed, that player joins the searcher's side; if not, the player joins the planter's side.",
+      "The leaders go on in turns until every player has been taken.",
+      "The two sides line up behind their leaders for a tug of war, and the side that pulls the other over wins."
+    ],
+    "words": [
+      {
+        "term": "aba",
+        "meaning": "seed",
+        "language": "Twi"
+      },
+      {
+        "term": "Abo nwunu, abo hye",
+        "meaning": "cold and hot",
+        "language": "Twi"
+      },
+      {
+        "term": "Me tu",
+        "meaning": "I uproot",
+        "language": "Twi"
+      }
+    ],
+    "relatedIds": [
+      "cus-akan-ahyehyeaba",
+      "wri-mariwah-akan-games",
+      "gam-tug-of-war",
+      "gam-pilolo"
+    ],
+    "sources": [
+      {
+        "title": "The aesthetic and socio-cultural values of selected Akan traditional games (MPhil thesis)",
+        "institution": "Charles Kwame Mariwah, Kwame Nkrumah University of Science and Technology",
+        "url": "https://ir.knust.edu.gh/server/api/core/bitstreams/1a8bd34d-8473-493c-b2be-55f902f626f2/content",
+        "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
+        "year": "2017"
+      }
+    ]
+  },
+  {
+    "id": "gam-karikokoo",
+    "catalogCode": "GH-GAM-020",
+    "name": "Karikokoo",
+    "otherNames": [
+      "See-saw",
+      "Kari kokoo"
+    ],
+    "kind": "Game",
+    "era": "20th century to today",
+    "regionIds": [
+      "reg-bono",
+      "reg-ashanti",
+      "reg-eastern"
+    ],
+    "peopleIds": [
+      "ppl-akan",
+      "ppl-bono"
+    ],
+    "summary": "Karikokoo, 'weigh the cocoa', is a strength game in which two players stand back to back with their arms locked and take turns lifting each other off the ground while the group sings. Charles Mariwah was told at Drobo that it began in the cocoa-growing areas as a test for young men who wanted paid work loading bags of cocoa onto lorries. Boys and girls play it today, and in some places it is called see-saw.",
+    "body": [
+      "The call is 'kari kokoo' and the answer 'kari waa waa', repeated until one player tires. A see-saw song recorded at Drobo warns that the game is death's work: if you are hurt the doctor is there, and if you die the coffin is ready."
+    ],
+    "steps": [
+      "Two players stand back to back and lock their arms together at the elbows.",
+      "The group calls 'kari kokoo' and answers 'kari waa waa'.",
+      "One player bends forward and lifts the other onto their back, feet off the ground.",
+      "The lifted player is set down and lifts the first in turn, the pair rocking back and forth with the song.",
+      "The player who tires first loses."
+    ],
+    "words": [
+      {
+        "term": "kari kokoo",
+        "meaning": "weigh the cocoa",
+        "language": "Twi"
+      },
+      {
+        "term": "kari waa waa",
+        "meaning": "the answering call",
+        "language": "Twi"
+      }
+    ],
+    "relatedIds": [
+      "wri-mariwah-akan-games",
+      "gam-tug-of-war",
+      "wri-asare-aboagye-akan-folk-games"
+    ],
+    "sources": [
+      {
+        "title": "The aesthetic and socio-cultural values of selected Akan traditional games (MPhil thesis)",
+        "institution": "Charles Kwame Mariwah, Kwame Nkrumah University of Science and Technology",
+        "url": "https://ir.knust.edu.gh/server/api/core/bitstreams/1a8bd34d-8473-493c-b2be-55f902f626f2/content",
+        "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
+        "year": "2017"
+      },
+      {
+        "title": "Cultural performance practices of Akan folk games across three Ghanaian communities",
+        "institution": "Isaac Asare-Aboagye, Dickson Adom and Steve Kquofi, Journal of African Arts and Culture 9(2), University of Education, Winneba",
+        "url": "https://journals.uew.edu.gh/index.php/jaac/article/download/968/513/2014",
+        "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
+        "year": "2026"
+      }
+    ]
+  },
+  {
+    "id": "gam-mepe-kwan-masen",
+    "catalogCode": "GH-GAM-021",
+    "name": "Mepɛ kwan m'asen",
+    "otherNames": [
+      "Mepe kwan masen",
+      "Mepɛ kwan m'akɔ",
+      "I want a way out"
+    ],
+    "kind": "Game",
+    "era": "20th century to today",
+    "regionIds": [
+      "reg-bono",
+      "reg-ashanti",
+      "reg-eastern"
+    ],
+    "peopleIds": [
+      "ppl-akan",
+      "ppl-bono"
+    ],
+    "summary": "Mepɛ kwan m'asen, 'I want a way to pass', is a breakout game for boys and girls. The players join hands in a ring with one child inside, who walks round testing the joined hands and leading a song, then charges the weakest point to break free. One of the two who let the runner escape goes into the ring for the next round.",
+    "steps": [
+      "The children join hands in a ring, and one stands in the middle.",
+      "The child inside walks round asking which way leads out, and the others answer with the names of nearby towns and villages.",
+      "The child inside leads the song, 'Mepɛ kwan m'asen', and the ring answers 'oowa'.",
+      "Still singing, the child taps the joined hands to find where they are weakest.",
+      "At the chosen spot the child shouts, strikes hard and breaks out, then runs away.",
+      "One of the two players whose hands were broken goes into the ring, and a new round starts."
+    ],
+    "words": [
+      {
+        "term": "Mepɛ kwan m'asen",
+        "meaning": "I want a way to pass",
+        "language": "Twi"
+      },
+      {
+        "term": "Menya kwan mensen",
+        "meaning": "I cannot find a way to pass",
+        "language": "Twi"
+      },
+      {
+        "term": "oowa",
+        "meaning": "the ring's answer",
+        "language": "Twi"
+      }
+    ],
+    "relatedIds": [
+      "wri-mariwah-akan-games",
+      "gam-antoakyire",
+      "wri-asare-aboagye-akan-folk-games"
+    ],
+    "sources": [
+      {
+        "title": "The aesthetic and socio-cultural values of selected Akan traditional games (MPhil thesis)",
+        "institution": "Charles Kwame Mariwah, Kwame Nkrumah University of Science and Technology",
+        "url": "https://ir.knust.edu.gh/server/api/core/bitstreams/1a8bd34d-8473-493c-b2be-55f902f626f2/content",
+        "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
+        "year": "2017"
+      },
+      {
+        "title": "Cultural performance practices of Akan folk games across three Ghanaian communities",
+        "institution": "Isaac Asare-Aboagye, Dickson Adom and Steve Kquofi, Journal of African Arts and Culture 9(2), University of Education, Winneba",
+        "url": "https://journals.uew.edu.gh/index.php/jaac/article/download/968/513/2014",
+        "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
+        "year": "2026"
+      }
+    ]
+  },
+  {
+    "id": "gam-hwehwe-mu-koyi-wo-dofo",
+    "catalogCode": "GH-GAM-022",
+    "name": "Hwehwɛ mu kɔyi wo dɔfo",
+    "otherNames": [
+      "Search and choose your lover",
+      "Hwehwɛ mu kɔyi mpena"
+    ],
+    "kind": "Game",
+    "era": "20th century to today",
+    "regionIds": [
+      "reg-bono"
+    ],
+    "peopleIds": [
+      "ppl-akan",
+      "ppl-bono"
+    ],
+    "summary": "Hwehwɛ mu kɔyi wo dɔfo, 'search and choose your lover', is a singing game for boys and girls in their youth. The boys and girls line up in two groups facing each other about five metres apart, and one at a time each player crosses over during the song to pick the partner they admire most. Charles Mariwah was told at Drobo in the Bono Region that marriages have come out of it.",
+    "steps": [
+      "Boys form one line and girls the other, in equal numbers, about five metres apart and facing each other.",
+      "The group sings the song of the game.",
+      "One player crosses to the other line and picks the partner they admire most.",
+      "The turns go on until every player has chosen."
+    ],
+    "relatedIds": [
+      "wri-mariwah-akan-games",
+      "gam-teele"
+    ],
+    "sources": [
+      {
+        "title": "The aesthetic and socio-cultural values of selected Akan traditional games (MPhil thesis)",
+        "institution": "Charles Kwame Mariwah, Kwame Nkrumah University of Science and Technology",
+        "url": "https://ir.knust.edu.gh/server/api/core/bitstreams/1a8bd34d-8473-493c-b2be-55f902f626f2/content",
+        "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
+        "year": "2017"
+      }
+    ]
+  },
+  {
+    "id": "gam-dua-o-dua",
+    "catalogCode": "GH-GAM-023",
+    "name": "Dua o dua",
+    "otherNames": [
+      "Dua ooo dua",
+      "Tail, oh tail"
+    ],
+    "kind": "Game",
+    "era": "20th century to today",
+    "regionIds": [
+      "reg-ashanti",
+      "reg-bono",
+      "reg-eastern"
+    ],
+    "peopleIds": [
+      "ppl-akan"
+    ],
+    "summary": "Dua o dua, 'tail, oh tail', is a call and response game about animals. The leader calls out an animal and the players answer 'dua' only if it has a tail, and a player who answers for an animal without one is caught out. Isaac Asare-Aboagye, Dickson Adom and Steve Kquofi recorded it at Asotwe, Drobo and Kade as a lesson in sorting animals and listening fast.",
+    "steps": [
+      "The players gather round a leader.",
+      "The leader calls 'dua', tail, followed by the name of an animal.",
+      "If the animal has a tail, the players answer 'dua'; if it has none, they stay silent.",
+      "A player who answers wrongly is corrected by the group, by being chased or given a light penalty, and play goes on."
+    ],
+    "words": [
+      {
+        "term": "dua",
+        "meaning": "tail",
+        "language": "Twi"
+      }
+    ],
+    "relatedIds": [
+      "cus-akan-dua-o-dua",
+      "wri-agyeman-akan-musical-games",
+      "gam-pempenaa",
+      "wri-asare-aboagye-akan-folk-games"
+    ],
+    "sources": [
+      {
+        "title": "Cultural performance practices of Akan folk games across three Ghanaian communities",
+        "institution": "Isaac Asare-Aboagye, Dickson Adom and Steve Kquofi, Journal of African Arts and Culture 9(2), University of Education, Winneba",
+        "url": "https://journals.uew.edu.gh/index.php/jaac/article/download/968/513/2014",
+        "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
+        "year": "2026"
+      }
+    ]
+  },
+  {
+    "id": "gam-krodom",
+    "catalogCode": "GH-GAM-024",
+    "name": "Krodom",
+    "kind": "Game",
+    "place": "Kade",
+    "regionIds": [
+      "reg-eastern"
+    ],
+    "peopleIds": [
+      "ppl-akan",
+      "ppl-akyem"
+    ],
+    "summary": "Krodom is an Akyem strategy game recorded at Kade in the Eastern Region. The players draw circles and paths on the ground, measure distances with hand-spans and move turkey berries through the field. Kade elders connected it with a warrior or traveller who must remember the way back home, and the researchers who recorded it describe it as a lesson in counting, measuring and direction.",
+    "steps": [
+      "The players draw circles and connecting paths on the ground.",
+      "Each player has turkey berries for pieces.",
+      "Distances along the paths are measured in hand-spans.",
+      "The players move their berries through the field by these measures, planning a route out and back."
+    ],
+    "relatedIds": [
+      "gam-kurope",
+      "gam-oware",
+      "gam-tolovi",
+      "wri-asare-aboagye-akan-folk-games"
+    ],
+    "sources": [
+      {
+        "title": "Cultural performance practices of Akan folk games across three Ghanaian communities",
+        "institution": "Isaac Asare-Aboagye, Dickson Adom and Steve Kquofi, Journal of African Arts and Culture 9(2), University of Education, Winneba",
+        "url": "https://journals.uew.edu.gh/index.php/jaac/article/download/968/513/2014",
+        "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
+        "year": "2026"
+      }
+    ]
+  },
+  {
+    "id": "gam-kyem-pe",
+    "catalogCode": "GH-GAM-025",
+    "name": "Kyem-pɛ",
+    "otherNames": [
+      "Kyempe",
+      "Kyemper",
+      "Let us share evenly"
+    ],
+    "kind": "Game",
+    "regionIds": [
+      "reg-ashanti",
+      "reg-bono",
+      "reg-eastern"
+    ],
+    "peopleIds": [
+      "ppl-akan"
+    ],
+    "summary": "Kyem-pɛ, 'let us share evenly', is an Akan sharing game in which the players divide or swap items according to rules they agree beforehand. Isaac Asare-Aboagye, Dickson Adom and Steve Kquofi recorded it among the folk games of Asotwe, Drobo and Kade, and describe it as practice in fairness and keeping one's word.",
+    "words": [
+      {
+        "term": "kyem pɛ",
+        "meaning": "share evenly",
+        "language": "Twi"
+      }
+    ],
+    "relatedIds": [
+      "gam-bankye-ma-akrakuro",
+      "wri-asare-aboagye-akan-folk-games"
+    ],
+    "sources": [
+      {
+        "title": "Cultural performance practices of Akan folk games across three Ghanaian communities",
+        "institution": "Isaac Asare-Aboagye, Dickson Adom and Steve Kquofi, Journal of African Arts and Culture 9(2), University of Education, Winneba",
+        "url": "https://journals.uew.edu.gh/index.php/jaac/article/download/968/513/2014",
+        "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
+        "year": "2026"
+      }
+    ]
+  },
+  {
+    "id": "gam-tug-of-war",
+    "catalogCode": "GH-GAM-026",
+    "name": "Tug of war",
+    "otherNames": [
+      "Twe-ma-mentwe",
+      "Atwetwe ne atwe"
+    ],
+    "kind": "Game",
+    "era": "20th century to today",
+    "regionIds": [
+      "reg-bono",
+      "reg-eastern"
+    ],
+    "peopleIds": [
+      "ppl-akan"
+    ],
+    "summary": "Tug of war is played at festivals, durbars, school sports days and old students' reunions across Ghana. In the Akan children's version, twe-ma-mentwe, the two teams hold on to each other rather than a rope and pull across a marked line. Elders at Drobo and Kade told researchers that the contest was once a way of testing men for war.",
+    "body": [
+      "The Ministry of Education's manual notes that rural communities use tug of war at durbars to celebrate and to settle disputes in friendly competition, and that companies in Ghana use it for team-building. The seed-hiding game ahyehyɛaba ends with the two sides pulling against each other in the same way."
+    ],
+    "steps": [
+      "Two teams of equal size line up facing each other across a marked line, with the strongest puller, the anchor, at the back.",
+      "The players take hold of the rope, or in twe-ma-mentwe take hold of one another.",
+      "On the signal both teams pull, without sitting or lying down.",
+      "The team that drags the other across the line wins."
+    ],
+    "words": [
+      {
+        "term": "twe-ma-mentwe",
+        "meaning": "tug of war, the name of the children's game at Drobo and Kade",
+        "language": "Twi"
+      }
+    ],
+    "relatedIds": [
+      "gam-ahyehyeaba",
+      "gam-karikokoo",
+      "wri-asare-aboagye-akan-folk-games"
+    ],
+    "sources": [
+      {
+        "title": "Cultural performance practices of Akan folk games across three Ghanaian communities",
+        "institution": "Isaac Asare-Aboagye, Dickson Adom and Steve Kquofi, Journal of African Arts and Culture 9(2), University of Education, Winneba",
+        "url": "https://journals.uew.edu.gh/index.php/jaac/article/download/968/513/2014",
+        "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
+        "year": "2026"
+      },
+      {
+        "title": "Physical Education and Health (Core) teacher manual, year two",
+        "institution": "Ministry of Education and the National Council for Curriculum and Assessment (NaCCA), Ghana",
+        "url": "https://curriculumresources.edu.gh/wp-content/uploads/2026/06/PEH-CORE-Teacher-manual.pdf",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2025"
+      },
+      {
+        "title": "The aesthetic and socio-cultural values of selected Akan traditional games (MPhil thesis)",
+        "institution": "Charles Kwame Mariwah, Kwame Nkrumah University of Science and Technology",
+        "url": "https://ir.knust.edu.gh/server/api/core/bitstreams/1a8bd34d-8473-493c-b2be-55f902f626f2/content",
+        "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
+        "year": "2017"
+      }
+    ]
+  },
+  {
+    "id": "gam-adenkum",
+    "catalogCode": "GH-GAM-027",
+    "name": "Adenkum",
+    "kind": "Game",
+    "era": "20th century to today",
+    "regionIds": [
+      "reg-bono"
+    ],
+    "peopleIds": [
+      "ppl-akan",
+      "ppl-bono"
+    ],
+    "summary": "Adenkum is a women's game played on a small gourd with a long pierced neck. The player covers the hole in the neck with one palm and strikes the flat bottom of the gourd with the other hand, then knocks it against her chest, arms and lap while she sings. An old woman at Drobo in the Bono Region told Charles Mariwah that the name comes from 'adeɛ bi gu mu', something is inside, after the sound the gourd makes.",
+    "body": [
+      "Adenkum is played alone or in a group after the house chores, in the evening and in the moonlight. In the past it was used to prepare young women for marriage, and its songs give advice on winning a husband's heart, making the bed and helping him. Mariwah, who took part to learn it, counts adenkum among the games, and James Koetting recorded the Akropong Adenkum Group singing with the gourd at the University of Ghana, Legon, in December 1974."
+    ],
+    "steps": [
+      "The player holds the gourd by its neck, closing the hole with the palm.",
+      "She strikes the flat bottom of the gourd with the other hand in the rhythm of the song.",
+      "She knocks the gourd against her chest, arms and lap, changing the rhythm as the song goes on.",
+      "In a group, the women sing together while one or more play."
+    ],
+    "words": [
+      {
+        "term": "adeɛ bi gu mu",
+        "meaning": "something is inside",
+        "language": "Twi"
+      }
+    ],
+    "relatedIds": [
+      "cus-akan-adenkum",
+      "wri-mariwah-akan-games",
+      "rec-koetting-146348",
+      "rec-koetting-146339"
+    ],
+    "sources": [
+      {
+        "title": "The aesthetic and socio-cultural values of selected Akan traditional games (MPhil thesis)",
+        "institution": "Charles Kwame Mariwah, Kwame Nkrumah University of Science and Technology",
+        "url": "https://ir.knust.edu.gh/server/api/core/bitstreams/1a8bd34d-8473-493c-b2be-55f902f626f2/content",
+        "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
+        "year": "2017"
+      }
+    ]
+  },
+  {
+    "id": "gam-kye-kye-kule",
+    "catalogCode": "GH-GAM-028",
+    "name": "Kye kye kule",
+    "otherNames": [
+      "Kyekyekule",
+      "Che che kule"
+    ],
+    "kind": "Game",
+    "era": "20th century to today",
+    "peopleIds": [
+      "ppl-akan"
+    ],
+    "summary": "Kye kye kule is a singing and clapping game played mainly by children, which the Ministry of Education's manual says was played most in the period after the harvest when children had more free time. A collection of Ghanaian and Zimbabwean songs published by World Music Press in 1986 gives it as an Akan exercise game. Its name was taken for Kyekyekule, a children's programme on GTV in the early 1990s directed and produced by George Liang, known to viewers as Uncle George.",
+    "people": [
+      {
+        "name": "George Liang",
+        "role": "'Uncle George', director and producer of the GTV children's programme Kyekyekule"
+      }
+    ],
+    "relatedIds": [
+      "wri-let-your-voice-be-heard",
+      "gam-ya-ye-ye",
+      "gam-amesi-wodzi-dzoda"
+    ],
+    "sources": [
+      {
+        "title": "Physical Education and Health (Core) teacher manual, year two",
+        "institution": "Ministry of Education and the National Council for Curriculum and Assessment (NaCCA), Ghana",
+        "url": "https://curriculumresources.edu.gh/wp-content/uploads/2026/06/PEH-CORE-Teacher-manual.pdf",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2025"
+      },
+      {
+        "title": "Let your voice be heard! Songs from Ghana and Zimbabwe: call-and-response, multipart, and game songs (catalogue record)",
+        "institution": "World Music Press; Internet Archive",
+        "url": "https://archive.org/details/letyourvoicebehe0000unse",
+        "year": "1986"
+      },
+      {
+        "title": "Kyekyekule",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kyekyekule",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "gam-ya-ye-ye",
+    "catalogCode": "GH-GAM-029",
+    "name": "Ya ye ye",
+    "kind": "Game",
+    "era": "Recorded 2001",
+    "place": "Saviefe Agorkpo and Ashaiman",
+    "regionIds": [
+      "reg-volta",
+      "reg-greater-accra"
+    ],
+    "peopleIds": [
+      "ppl-ewe"
+    ],
+    "summary": "Ya ye ye is the opening of a family of Ewe clapping songs that Mary Dzansi recorded on school playgrounds in 2001. At Ganyo Primary School in Saviefe Agorkpo in the Volta Region, children played a complicated clapping pattern to a song in which a woman wishes she were a chewing stick tree by the roadside, so that her lover could break off a piece and chew as he passed. Another song to the same opening mocks a fool who was sent to market for yam and came back with cassava.",
+    "body": [
+      "Dzansi heard the chewing stick song again at the Emmanuel Villa neighbourhood in Ashaiman, where the children sang that whoever passes by may break a piece and chew. The opening 'ya ye ye ye' has no meaning of its own and sets the rhythm for the clapping."
+    ],
+    "steps": [
+      "The children sing 'ya ye ye ye ye, ya ye' and the verse that follows.",
+      "In time with the song they clap the pattern that goes with it."
+    ],
+    "words": [
+      {
+        "term": "atidudu",
+        "meaning": "chewing stick",
+        "language": "Ewe"
+      },
+      {
+        "term": "Wome dɔa me dudɔe da sime o",
+        "meaning": "a fool is not sent to the market",
+        "language": "Ewe"
+      }
+    ],
+    "relatedIds": [
+      "wri-dzansi-singing-games",
+      "gam-amesi-wodzi-dzoda",
+      "gam-mpeewa"
+    ],
+    "sources": [
+      {
+        "title": "Some manifestations of Ghanaian indigenous culture in children's singing games",
+        "institution": "Mary Priscilla Dzansi, International Journal of Education and the Arts 3(7)",
+        "url": "https://www.ijea.org/v3n7/index.html",
+        "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
+        "year": "2002"
+      }
+    ]
+  },
+  {
+    "id": "gam-ka-asi-ati-asimake",
+    "catalogCode": "GH-GAM-030",
+    "name": "Ka asi ati asimakɛ",
+    "otherNames": [
+      "Touch the untouchable tree"
+    ],
+    "kind": "Game",
+    "era": "20th century to today",
+    "regionIds": [
+      "reg-volta"
+    ],
+    "peopleIds": [
+      "ppl-ewe"
+    ],
+    "summary": "Ka asi ati asimakɛ, 'touch the untouchable tree', is an Ewe moonlight game for eight to fifteen boys and girls aged six and over. A tree on the playground is named the untouchable tree and one player guards it, and the rest try to creep or dash in and touch it without being caught. Martin Amlor describes it as a test of agility, quick feet and judgement.",
+    "body": [
+      "The game opens with a song between the guard, the atiŋudzɔla, and the rest of the group, the etɔwo. The guard asks whose hand can touch the untouchable tree and the group answers that theirs can. When the guard sings 'to-to-to', get ready, the group answers 'ya-ya-ya', yes, and the game begins.",
+      "The guard may not beat or mistreat anyone, and a guard who does is put out of the game, as is a guard the group thinks is not trying. A player who lets himself be caught too easily is also sent off."
+    ],
+    "steps": [
+      "The players pick a tree on the playground and name it the untouchable tree.",
+      "One player volunteers as guard and stands near the tree.",
+      "The guard and the group sing the opening song in call and response, ending with 'to-to-to' and 'ya-ya-ya'.",
+      "The players tiptoe or run in from the guard's blind side to touch the tree.",
+      "Anyone the guard catches is out.",
+      "Play goes on until the players tire, and those who touched the tree without being caught are the winners."
+    ],
+    "words": [
+      {
+        "term": "atiŋudzɔla",
+        "meaning": "the guard of the tree",
+        "language": "Ewe"
+      },
+      {
+        "term": "etɔwo",
+        "meaning": "the group members",
+        "language": "Ewe"
+      },
+      {
+        "term": "Meka f'asi akɛ?",
+        "meaning": "whose hand can touch the untouchable tree?",
+        "language": "Ewe"
+      },
+      {
+        "term": "to-to-to",
+        "meaning": "get ready",
+        "language": "Ewe"
+      },
+      {
+        "term": "ya-ya-ya",
+        "meaning": "yes, yes, yes",
+        "language": "Ewe"
+      }
+    ],
+    "relatedIds": [
+      "cus-ewe-ka-asi-atiasimake",
+      "wri-amlor-ewe-play-games",
+      "gam-sibesibe"
+    ],
+    "sources": [
+      {
+        "title": "Imparting indigenous knowledge through traditional forms of entertainment: the role of Ewe play games",
+        "institution": "Martin Q. Amlor, World Journal of Social Science 3(2), Sciedu Press",
+        "url": "https://www.sciedupress.com/journal/index.php/wjss/article/download/9934/6055",
+        "license": "Open access. No licence stated in the article text; cited as a source and restated in our own words.",
+        "year": "2016"
+      }
+    ]
+  },
+  {
+    "id": "gam-amesi-wodzi-dzoda",
+    "catalogCode": "GH-GAM-031",
+    "name": "Amesi wodzi Dzoɖa",
+    "otherNames": [
+      "Whoever is born on Monday",
+      "Obiara a wɔwoo no Dwoada"
+    ],
+    "kind": "Game",
+    "era": "20th century to today",
+    "regionIds": [
+      "reg-volta",
+      "reg-greater-accra"
+    ],
+    "peopleIds": [
+      "ppl-ewe",
+      "ppl-akan"
+    ],
+    "summary": "Amesi wodzi Dzoɖa, 'whoever is born on Monday', is a circle singing game that teaches Ewe children of about four to seven the names of the days of the week and the day names that go with them. The children stand in a ring, and as the song names each day, everyone born on that day steps into the middle to dance and wriggle their hips, then jumps, claps and goes back. Mary Dzansi recorded it in 2001 at schools in Tema, Ashaiman and Saviefe, sung in Ewe and in an Akan version.",
+    "body": [
+      "In the version Martin Amlor gives, the leader sings 'Amesi wodzi Dzoɖa, Kwadzo kple Adzoa', whoever is born on Monday, Kwadzo and Adzoa, and the song tells them to come into the circle, bend down and dance, and be happy. In Dzansi's version the Monday-born bend down on 'bɔbɔ' and get up on 'tsi tre'. A child who has already danced may not go back in with the next day's group.",
+      "Dzansi gives the Ewe day names the game teaches, among them Adzo and Kodzo for Monday, Abla and Komla for Tuesday, Aku and Koku for Wednesday, Yawa and Yawo for Thursday, Afi and Kofi for Friday, Ama and Kwami for Saturday, and Esi and Kosi for Sunday. She notes that a person who rises to dance at an important occasion is cheered with their day name, as 'Adzo' or 'Afi'."
+    ],
+    "steps": [
+      "The children stand in a ring in an open space, with a leader in the middle.",
+      "The leader starts the song with the first line, naming Monday and its day names, and the others join in.",
+      "Everyone born on Monday steps into the ring and dances, holding and wriggling their hips.",
+      "On the last line, 'akpɔ dzidzɔ hee', they jump, clap and return to their places.",
+      "The song goes through the other days in turn until every child has danced."
+    ],
+    "words": [
+      {
+        "term": "Dzoɖa",
+        "meaning": "Monday",
+        "language": "Ewe"
+      },
+      {
+        "term": "bɔbɔ",
+        "meaning": "bend down",
+        "language": "Ewe"
+      },
+      {
+        "term": "tsi tre",
+        "meaning": "get up",
+        "language": "Ewe"
+      },
+      {
+        "term": "akpɔ dzidzɔ",
+        "meaning": "to be happy",
+        "language": "Ewe"
+      }
+    ],
+    "relatedIds": [
+      "cus-ewe-amesi-wodzi-dzoda",
+      "wri-amlor-ewe-play-games",
+      "wri-dzansi-singing-games",
+      "gam-ya-ye-ye"
+    ],
+    "sources": [
+      {
+        "title": "Imparting indigenous knowledge through traditional forms of entertainment: the role of Ewe play games",
+        "institution": "Martin Q. Amlor, World Journal of Social Science 3(2), Sciedu Press",
+        "url": "https://www.sciedupress.com/journal/index.php/wjss/article/download/9934/6055",
+        "license": "Open access. No licence stated in the article text; cited as a source and restated in our own words.",
+        "year": "2016"
+      },
+      {
+        "title": "Some manifestations of Ghanaian indigenous culture in children's singing games",
+        "institution": "Mary Priscilla Dzansi, International Journal of Education and the Arts 3(7)",
+        "url": "https://www.ijea.org/v3n7/index.html",
+        "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
+        "year": "2002"
+      }
+    ]
+  },
+  {
+    "id": "gam-devi-metsitsiwo",
+    "catalogCode": "GH-GAM-032",
+    "name": "Ðevi-metsitsiwo",
+    "otherNames": [
+      "Devi metsitsiwo",
+      "Children as adults",
+      "Papa kple dada"
+    ],
+    "kind": "Game",
+    "era": "20th century to today",
+    "regionIds": [
+      "reg-volta"
+    ],
+    "peopleIds": [
+      "ppl-ewe"
+    ],
+    "summary": "Ðevi-metsitsiwo, 'children as adults', is the Ewe game of make-believe in which children of about five to fourteen copy the grown-ups around them. Girls cook in pieces of broken pot and tins, and bath, feed and cuddle dolls or pieces of wood as babies, while boys play husbands, elders and chiefs and act out farming and hunting. In the Avenor Ewe villages of the Ziope area the same game is called papa kple dada, father and mother.",
+    "body": [
+      "There are few fixed rules, but a child may not refuse the role the others give, and a player who is shy or timid in it is laughed at until they play it properly. In papa kple dada the children also punish wayward 'children' in the pretend household and set up market scenes to buy and sell, and the props are whatever can be found: empty cans, broken plates, old headgear, torn sandals and sticks."
+    ],
+    "steps": [
+      "The children set up a pretend home or village on the playground with broken pots, cans and sticks.",
+      "They share out the roles of mother, father, baby, elder, chief or trader.",
+      "Each acts out the daily work of the role: cooking, bathing the baby, farming, hunting, judging or selling.",
+      "Nobody may refuse a role, and the play runs on until the children tire of it."
+    ],
+    "words": [
+      {
+        "term": "papa kple dada",
+        "meaning": "father and mother",
+        "language": "Ewe"
+      }
+    ],
+    "relatedIds": [
+      "cus-ewe-devi-metsitsiwo",
+      "wri-amlor-ewe-play-games",
+      "wri-yekple-ewe-play-games"
+    ],
+    "sources": [
+      {
+        "title": "Imparting indigenous knowledge through traditional forms of entertainment: the role of Ewe play games",
+        "institution": "Martin Q. Amlor, World Journal of Social Science 3(2), Sciedu Press",
+        "url": "https://www.sciedupress.com/journal/index.php/wjss/article/download/9934/6055",
+        "license": "Open access. No licence stated in the article text; cited as a source and restated in our own words.",
+        "year": "2016"
+      },
+      {
+        "title": "Developing literacy and numeracy in early childhood education in Ghana: the role of traditional Ewe play games",
+        "institution": "Sampson L. K. Yekple, Innocent Yao Vinyo and Maxwell Seyram Kumah, International Journal of Progressive Sciences and Technologies 25(1)",
+        "url": "https://ijpsat.org/index.php/ijpsat/article/view/2786",
+        "license": "CC BY 4.0",
+        "year": "2021"
+      }
+    ]
+  },
+  {
+    "id": "gam-sibesibe",
+    "catalogCode": "GH-GAM-033",
+    "name": "Sibesibe",
+    "otherNames": [
+      "Run and hide"
+    ],
+    "kind": "Game",
+    "era": "20th century to today",
+    "regionIds": [
+      "reg-volta"
+    ],
+    "peopleIds": [
+      "ppl-ewe"
+    ],
+    "summary": "Sibesibe, 'run and hide', is the Ewe hide and seek played between two teams on moonlit nights, often boys against girls, while elders watch from the edge after the day's farm work. A coin toss decides which team hides first. If any hider is found the whole team loses, and if a hider gets back to the starting point without being caught the hiding team wins.",
+    "body": [
+      "Martin Amlor was told that the game once taught the Ewe to take cover, a skill their forebears used to ambush enemies in war, and to hide family treasures from thieves. He also counts it as a lesson in teamwork, since one hider caught loses the game for the whole side."
+    ],
+    "steps": [
+      "The players split into two teams, often boys and girls, and toss a coin to decide who hides first.",
+      "The searchers close their eyes while the hiders run off.",
+      "After a while the searchers call 'evɔa?', finished?, and a hider still looking for a place answers 'mevɔ o!', not yet.",
+      "When no one answers, the searchers spread out under their leader's direction to look.",
+      "If a searcher catches a hider, the searchers win; if a hider reaches the starting point unseen, the hiders win.",
+      "The teams change roles for the next round."
+    ],
+    "words": [
+      {
+        "term": "evɔa?",
+        "meaning": "finished?",
+        "language": "Ewe"
+      },
+      {
+        "term": "mevɔ o",
+        "meaning": "not finished",
+        "language": "Ewe"
+      }
+    ],
+    "relatedIds": [
+      "cus-ewe-sibesibe",
+      "wri-amlor-ewe-play-games",
+      "gam-ka-asi-ati-asimake",
+      "gam-pilolo"
+    ],
+    "sources": [
+      {
+        "title": "Imparting indigenous knowledge through traditional forms of entertainment: the role of Ewe play games",
+        "institution": "Martin Q. Amlor, World Journal of Social Science 3(2), Sciedu Press",
+        "url": "https://www.sciedupress.com/journal/index.php/wjss/article/download/9934/6055",
+        "license": "Open access. No licence stated in the article text; cited as a source and restated in our own words.",
+        "year": "2016"
+      }
+    ]
+  },
+  {
+    "id": "gam-dae-de-megbe",
+    "catalogCode": "GH-GAM-034",
+    "name": "Dae ɖe megbe",
+    "otherNames": [
+      "Dae de megbe",
+      "Deposit it behind"
+    ],
+    "kind": "Game",
+    "era": "20th century to today",
+    "regionIds": [
+      "reg-volta"
+    ],
+    "peopleIds": [
+      "ppl-ewe"
+    ],
+    "summary": "Dae ɖe megbe, 'deposit it behind', is the Ewe version of the circle game in which a runner drops a cloth behind an unsuspecting player. Boys and girls of about five to fourteen squat in a ring and sing in call and response while the cantor runs round them with a cloth, handkerchief or other object. It is close to the Akan antoakyire, with the difference that a player who spots the cloth chases the runner and tries to hit them.",
+    "steps": [
+      "The players squat in a circle and sing in call and response.",
+      "The cantor runs round outside the ring and quietly lays the object behind one player.",
+      "Nobody may turn round to watch the runner or warn a neighbour, but each player may check now and then behind their own back.",
+      "A player who finds the object snatches it up and chases the cantor to hit them.",
+      "If the cantor gets round to the empty place first, the chaser becomes the new cantor; if the cantor is hit, they carry on as cantor.",
+      "If the cantor comes all the way round and the object is still lying there, the player is tapped gently on the back to wake them up.",
+      "The game goes on until the players tire."
+    ],
+    "relatedIds": [
+      "cus-ewe-dae-de-megbe",
+      "wri-amlor-ewe-play-games",
+      "gam-antoakyire"
+    ],
+    "sources": [
+      {
+        "title": "Imparting indigenous knowledge through traditional forms of entertainment: the role of Ewe play games",
+        "institution": "Martin Q. Amlor, World Journal of Social Science 3(2), Sciedu Press",
+        "url": "https://www.sciedupress.com/journal/index.php/wjss/article/download/9934/6055",
+        "license": "Open access. No licence stated in the article text; cited as a source and restated in our own words.",
+        "year": "2016"
+      }
+    ]
+  },
+  {
+    "id": "gam-adifofo",
+    "catalogCode": "GH-GAM-035",
+    "name": "Aɖifɔfɔ",
+    "otherNames": [
+      "Adifofo",
+      "Pebble picking"
+    ],
+    "kind": "Game",
+    "era": "20th century to today",
+    "place": "Ziope traditional area",
+    "regionIds": [
+      "reg-volta"
+    ],
+    "peopleIds": [
+      "ppl-ewe",
+      "ppl-avenor"
+    ],
+    "summary": "Aɖifɔfɔ, pebble picking, is the Ewe game of five stones, played with five palm kernels of which the largest is the 'head'. A player tosses the head into the air, snatches kernels from the ground and catches the head again in the same hand, first one at a time, then in pairs, then three and one, and finally all four at once. Sampson Yekple, Innocent Vinyo and Maxwell Kumah recorded it among the Avenor Ewe of the Ziope area in the Volta Region, where boys and girls play it.",
+    "body": [
+      "Any seed the size of a palm kernel, or a pebble, will do. The four stages are counted aloud in Ewe as oɖenke, one, ovee, two, otɔe, three, and onee, four. Some players add the rule of touch, under which a finger that brushes a kernel the player is not picking ends the turn."
+    ],
+    "steps": [
+      "The first player says 'oɖenke' and throws the five kernels on the ground, then picks up the head.",
+      "The player tosses the head up, picks one kernel from the ground and catches the head in the same hand, and does this until all four are picked up.",
+      "The player says 'ovee', throws the kernels so they fall as two pairs, and picks them up a pair at a time while tossing the head.",
+      "At 'otɔe' the kernels must be picked up as three and then one.",
+      "At 'onee' all four are swept up at once before the head comes down.",
+      "A player who misses is 'ku', dead, and the next player takes the turn; the first to finish all four stages wins."
+    ],
+    "words": [
+      {
+        "term": "neƒi",
+        "meaning": "palm kernel",
+        "language": "Ewe"
+      },
+      {
+        "term": "oɖenke",
+        "meaning": "one",
+        "language": "Ewe"
+      },
+      {
+        "term": "ovee",
+        "meaning": "two",
+        "language": "Ewe"
+      },
+      {
+        "term": "otɔe",
+        "meaning": "three",
+        "language": "Ewe"
+      },
+      {
+        "term": "onee",
+        "meaning": "four",
+        "language": "Ewe"
+      },
+      {
+        "term": "ku",
+        "meaning": "dead, out of the turn",
+        "language": "Ewe"
+      }
+    ],
+    "relatedIds": [
+      "wri-yekple-ewe-play-games",
+      "gam-tolovi"
+    ],
+    "sources": [
+      {
+        "title": "Developing literacy and numeracy in early childhood education in Ghana: the role of traditional Ewe play games",
+        "institution": "Sampson L. K. Yekple, Innocent Yao Vinyo and Maxwell Seyram Kumah, International Journal of Progressive Sciences and Technologies 25(1)",
+        "url": "https://ijpsat.org/index.php/ijpsat/article/view/2786",
+        "license": "CC BY 4.0",
+        "year": "2021"
+      }
+    ]
+  },
+  {
+    "id": "gam-tolovi",
+    "catalogCode": "GH-GAM-036",
+    "name": "Tolovi",
+    "otherNames": [
+      "Push and measure"
+    ],
+    "kind": "Game",
+    "era": "20th century to today",
+    "place": "Ziope traditional area",
+    "regionIds": [
+      "reg-volta"
+    ],
+    "peopleIds": [
+      "ppl-ewe",
+      "ppl-avenor"
+    ],
+    "summary": "Tolovi, push and measure, is an Ewe game for two to five players of either sex, played with a single tovi seed on sandy ground. Each player in turn flicks the seed out of a drawn circle with a curled finger and measures how far it went in hand-spans, ruling a line in the sand from the circle to where it stopped. Sampson Yekple, Innocent Vinyo and Maxwell Kumah recorded it among the Avenor Ewe of the Ziope area.",
+    "steps": [
+      "The players draw a circle in the sand, sit round it and place the seed in the middle.",
+      "A toss decides who goes first.",
+      "The player curls the first finger and flicks the seed forward until it rolls to a stop.",
+      "The distance is measured in spans, and a line is drawn with two or three fingers from the edge of the circle to the seed.",
+      "Each player takes a turn, and on later turns extends their own line from where it ended.",
+      "After an agreed number of pushes a referee measures every line, and the longest wins."
+    ],
+    "words": [
+      {
+        "term": "toviku",
+        "meaning": "the tovi seed used as the playing piece",
+        "language": "Ewe"
+      }
+    ],
+    "relatedIds": [
+      "wri-yekple-ewe-play-games",
+      "gam-adifofo",
+      "gam-krodom"
+    ],
+    "sources": [
+      {
+        "title": "Developing literacy and numeracy in early childhood education in Ghana: the role of traditional Ewe play games",
+        "institution": "Sampson L. K. Yekple, Innocent Yao Vinyo and Maxwell Seyram Kumah, International Journal of Progressive Sciences and Technologies 25(1)",
+        "url": "https://ijpsat.org/index.php/ijpsat/article/view/2786",
+        "license": "CC BY 4.0",
+        "year": "2021"
+      }
+    ]
+  },
+  {
+    "id": "gam-achi",
+    "catalogCode": "GH-GAM-037",
+    "name": "Achi",
+    "kind": "Game",
+    "summary": "Achi is a two-player game of getting three in a row, which Wikipedia describes as coming from Ghana. The board is easily drawn on the ground or on paper: three rows and three columns crossed by the two diagonals, with pieces placed where the lines meet. Each player has four pieces, and once all eight are down the pieces move along the lines until one player makes a line of three.",
+    "body": [
+      "It is related to three men's morris, tic-tac-toe and the Nigerian dara. In one version each player has only three pieces, which makes it the same as three men's morris, and some players do not count a diagonal line of three as a win."
+    ],
+    "steps": [
+      "Draw a square with three lines across, three lines down and both diagonals, giving nine points.",
+      "Each player takes four pieces, stones of one colour against stones of another.",
+      "The players take turns to place a piece on an empty point.",
+      "When all eight pieces are placed, they take turns to move one piece along a line to the empty point next to it.",
+      "The first to make three in a row across, down or diagonally wins, and a player who cannot move loses."
+    ],
+    "relatedIds": [
+      "gam-oware",
+      "gam-dame"
+    ],
+    "sources": [
+      {
+        "title": "Achi (game)",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Achi_(game)",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "gam-cloth-parachute",
+    "catalogCode": "GH-GAM-038",
+    "name": "Cloth parachute",
+    "otherNames": [
+      "Cloth sail",
+      "African cloth parachute"
+    ],
+    "kind": "Game",
+    "era": "20th century to today",
+    "summary": "In the cloth parachute game children tie one end of a cloth round the waist, hold the free end high over their heads and run into the wind so that the cloth fills like a sail. The Ministry of Education's manual says it is most popular in coastal and fishing communities, where it copies the sails of the fishing canoes. It is now taught as a Physical Education lesson in senior high schools, in pairs and groups that run in lines and circles together.",
+    "steps": [
+      "Each player takes a light, strong cloth, such as a wax print or a cotton sheet.",
+      "One end is tied round the waist, neither too tight nor too loose.",
+      "The player grips the free end with both hands and raises it above the head.",
+      "Facing the wind, the player runs upright with a slight lean so the cloth puffs out like a sail.",
+      "Players turn, weave and run in lines or circles, keeping the sail full and avoiding each other."
+    ],
+    "relatedIds": [
+      "gam-tug-of-war"
+    ],
+    "sources": [
+      {
+        "title": "Physical Education and Health (Core) teacher manual, year two",
+        "institution": "Ministry of Education and the National Council for Curriculum and Assessment (NaCCA), Ghana",
+        "url": "https://curriculumresources.edu.gh/wp-content/uploads/2026/06/PEH-CORE-Teacher-manual.pdf",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2025"
+      },
+      {
+        "title": "Here are some classic local games from back in the day",
+        "institution": "Bernice Borkor Borketey, Graphic Showbiz (Graphic Online)",
+        "url": "https://www.graphic.com.gh/entertainment/showbiz-news/here-are-some-classic-local-games-from-back-in-the-day.html",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2024"
+      }
+    ]
+  },
+  {
+    "id": "gam-counters",
+    "catalogCode": "GH-GAM-039",
+    "name": "Counters",
+    "otherNames": [
+      "Bottle-top football"
+    ],
+    "kind": "Game",
+    "era": "20th century to today",
+    "summary": "Counters is table football played on the ground with bottle tops. Each bottle top is a footballer, a small round object is the ball, and players flick their tops at the ball to drive it into the other side's goal, which is marked out on the ground. Graphic Showbiz listed it in 2024 among the games Ghanaians remember from childhood.",
+    "steps": [
+      "The players mark out a pitch and two goals on the ground.",
+      "Each player sets out a team of bottle tops as footballers.",
+      "A small round object is put down as the ball.",
+      "Players take turns to flick a bottle top at the ball, trying to knock it into the other goal.",
+      "The player who scores more goals wins."
+    ],
+    "relatedIds": [
+      "gam-chaskele"
+    ],
+    "sources": [
+      {
+        "title": "Here are some classic local games from back in the day",
+        "institution": "Bernice Borkor Borketey, Graphic Showbiz (Graphic Online)",
+        "url": "https://www.graphic.com.gh/entertainment/showbiz-news/here-are-some-classic-local-games-from-back-in-the-day.html",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2024"
+      }
+    ]
+  },
+  {
+    "id": "gam-kpitinge",
+    "catalogCode": "GH-GAM-040",
+    "name": "Kpitinge",
+    "kind": "Game",
+    "era": "20th century to today",
+    "summary": "Kpitinge is a throwing game in which players try to make a pointed object stick upright in a heap of sand, throwing from one position after another. A player who fails is struck on the hand with the object by those who succeeded. Graphic Showbiz listed it among the games Ghanaians remember from childhood.",
+    "steps": [
+      "The players heap up sand and take a pointed object to throw.",
+      "Each in turn throws the object so that it sticks upright in the heap.",
+      "The throws are made from a series of positions, each harder than the last.",
+      "A player who fails to make the object stand is struck on the hand with it by the players who succeeded."
+    ],
+    "relatedIds": [
+      "gam-alikoto"
+    ],
+    "sources": [
+      {
+        "title": "Here are some classic local games from back in the day",
+        "institution": "Bernice Borkor Borketey, Graphic Showbiz (Graphic Online)",
+        "url": "https://www.graphic.com.gh/entertainment/showbiz-news/here-are-some-classic-local-games-from-back-in-the-day.html",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2024"
+      }
+    ]
+  },
+  {
+    "id": "gam-abongo",
+    "catalogCode": "GH-GAM-041",
+    "name": "Abongo",
+    "kind": "Game",
+    "regionIds": [
+      "reg-northern"
+    ],
+    "peopleIds": [
+      "ppl-dagomba",
+      "ppl-mole-dagbani"
+    ],
+    "summary": "Abongo is the traditional wrestling of the Dagomba, held during the festivals of the dry season when there is little work on the farms. The Ministry of Education's manual describes it as a test of strength, endurance and tactics. It also notes that some communities in the north of Ghana still wrestle at their festivals, and that the bouts there are not treated as competitive sport.",
+    "relatedIds": [
+      "sto-konkomba-the-monitor-lizard-and-the-hyena",
+      "gam-dambe",
+      "gam-tug-of-war"
+    ],
+    "sources": [
+      {
+        "title": "Physical Education and Health (Core) teacher manual, year two",
+        "institution": "Ministry of Education and the National Council for Curriculum and Assessment (NaCCA), Ghana",
+        "url": "https://curriculumresources.edu.gh/wp-content/uploads/2026/06/PEH-CORE-Teacher-manual.pdf",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2025"
+      }
+    ]
+  },
+  {
+    "id": "gam-dambe",
+    "catalogCode": "GH-GAM-042",
+    "name": "Dambe",
+    "kind": "Game",
+    "peopleIds": [
+      "ppl-hausa-zongo"
+    ],
+    "summary": "Dambe is the boxing of the Hausa, fought with one fist bound in cloth and cord, which the Ministry of Education's manual counts among the traditional games of Ghana's Hausa community. Wikipedia describes it in its homelands of northern Nigeria, southern Niger and south-western Chad, where companies of boxers travel to perform at festivals with drumming. A bout runs to three rounds, and knocking the opponent to the ground is called killing him.",
+    "body": [
+      "The bound striking hand is the 'spear' and the open guarding hand the 'shield', and the leading leg is often wrapped in chain. The name comes from the Hausa word for boxer. The sport grew out of the butchers' guilds, whose men travelled to farming villages at harvest to slaughter animals and challenged the local men to fight."
+    ],
+    "steps": [
+      "Two fighters of about the same size meet in a cleared ring, with drumming and chants before the bout.",
+      "Each binds the striking fist in cloth and cord and holds the other hand open as a guard.",
+      "They fight with the bound fist and with kicks of the legs.",
+      "A round ends when there is no action, when a fighter or the official calls a halt, or when a fighter's hand, knee or body touches the ground.",
+      "A bout runs to three rounds, and the aim is to put the other man on the ground."
+    ],
+    "words": [
+      {
+        "term": "dambe",
+        "meaning": "boxer, the Hausa word that names the sport",
+        "language": "Hausa"
+      }
+    ],
+    "relatedIds": [
+      "gam-abongo"
+    ],
+    "sources": [
+      {
+        "title": "Dambe",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dambe",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "Physical Education and Health (Core) teacher manual, year two",
+        "institution": "Ministry of Education and the National Council for Curriculum and Assessment (NaCCA), Ghana",
+        "url": "https://curriculumresources.edu.gh/wp-content/uploads/2026/06/PEH-CORE-Teacher-manual.pdf",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2025"
+      }
+    ]
+  }
+]
