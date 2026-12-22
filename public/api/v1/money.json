@@ -1,0 +1,4073 @@
+{
+  "project": "Ghana Commons",
+  "homepage": "https://ghanacommons.org",
+  "license": "CC BY-SA 4.0 / CC0 (see individual record sources)",
+  "version": "v1",
+  "collection": "money",
+  "count": 96,
+  "generatedAt": "2026-12-22T16:13:47.044Z",
+  "data": [
+    {
+      "id": "mny-gold-dust",
+      "catalogCode": "GH-MNY-001",
+      "name": "Gold dust as money",
+      "otherNames": [
+        "Sika",
+        "Gold-dust currency"
+      ],
+      "kind": "Currency",
+      "era": "about 1400 to the early 20th century",
+      "place": "Asante and the other Akan states, and the trading towns of the coast",
+      "regionIds": [
+        "reg-ashanti",
+        "reg-central",
+        "reg-eastern",
+        "reg-western",
+        "reg-bono"
+      ],
+      "peopleIds": [
+        "ppl-akan",
+        "ppl-asante",
+        "ppl-fante"
+      ],
+      "summary": "For about five hundred years the Akan states paid for goods in gold dust, weighed out on small hand scales against brass weights. R. S. Rattray noted in 1916 that the Twi word sika first meant gold or gold dust and had come to mean money of any kind, gold, silver or copper. Coins and paper money replaced gold dust in the late 19th and early 20th centuries, and the weights fell out of use in the 1890s. The Bank of Ghana took the name pesewa, the smallest unit of the old gold-dust system, for the coin of the cedi in 1965.",
+      "body": [
+        "Rattray described the light balances the Asante used for gold dust and the cast brass weights, each made in the form of some object, a man, a woman, an animal, a hunting belt or a pumpkin, by the lost-wax process. He listed the names of the weights with their value in English money and found three bases to the reckoning, the pesewa, the taku and the ackie, roughly a penny, sixpence and four shillings and sixpence. Proverbs he collected turn on the same scale: a clever man takes a pesewa's worth of gold dust from a fool's hand and receives a pereguan, which Rattray put at about eight pounds.",
+        "Gold could not be broken down into very small sums, and on the coast cowries served for small purchases alongside it. Emmanuel Yiridoe, citing Paul Einzig, notes that the importation of cowries into the Asante empire was held back so that they would not compete with gold dust."
+      ],
+      "words": [
+        {
+          "term": "sika",
+          "meaning": "gold, gold dust, and now money of any kind",
+          "language": "Twi"
+        },
+        {
+          "term": "nsenia",
+          "meaning": "the light scales used to weigh gold dust, as Rattray spelled it",
+          "language": "Twi"
+        },
+        {
+          "term": "pesewa",
+          "meaning": "the smallest gold weight in common use, about a penny's worth of gold dust",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "mny-akan-gold-weights",
+        "mny-pesewa",
+        "mny-cowries",
+        "art-goldweight-sankofa",
+        "crf-akan-goldweights",
+        "wri-garrard-akan-weights",
+        "dir-goldweights-metrology",
+        "prv-twi-pesewa-pereguan",
+        "prv-twi-nyansa-nye-sika",
+        "plc-obuasi-gold-mine",
+        "wri-wiebel-gold-elmina",
+        "wri-dumett-el-dorado"
+      ],
+      "sources": [
+        {
+          "title": "Ashanti Proverbs, by R. S. Rattray, notes to proverbs 591 and 597 on Ashanti weights",
+          "institution": "Clarendon Press, Oxford, 1916; scan at the Internet Archive",
+          "url": "https://archive.org/details/ashantiproverbst00rattuoft",
+          "year": "1916",
+          "license": "Public domain"
+        },
+        {
+          "title": "Akan goldweights",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Akan_goldweights",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Evolution of currency in Ghana",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/evolution-of-currency-in-ghana/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Economic and sociocultural aspects of cowrie currency of the Dagaaba of northwestern Ghana, by Emmanuel Yiridoe",
+          "institution": "Nordic Journal of African Studies 4(2), 1995",
+          "url": "https://www.njas.fi/njas/article/view/672",
+          "year": "1995",
+          "license": "CC BY-NC 4.0"
+        }
+      ]
+    },
+    {
+      "id": "mny-akan-gold-weights",
+      "catalogCode": "GH-MNY-002",
+      "name": "The Akan gold-weight system",
+      "otherNames": [
+        "Abrammuo",
+        "Mrammuo",
+        "Ashanti weights"
+      ],
+      "kind": "Currency",
+      "era": "about 1400 to the 1890s",
+      "place": "Akan markets from the coast to Bono",
+      "regionIds": [
+        "reg-ashanti",
+        "reg-central",
+        "reg-eastern",
+        "reg-western",
+        "reg-bono"
+      ],
+      "peopleIds": [
+        "ppl-akan",
+        "ppl-asante"
+      ],
+      "summary": "The brass weights the Akan cast for weighing gold dust made up a system of more than sixty named values. Tim Garrard found twelve lists of weight names from Ghana and Côte d'Ivoire, and the oldest weights, which are geometric, date from about 1400, while figures of people, animals and objects appear from about 1600. Rattray recorded names such as powa, pesewa, damma, taku, ackie, suru, asua, benda and pereguan, and noted that many of them are also the names of plants and their seeds. That led him to suggest that seeds were the first weights and that brass copies took their place.",
+      "body": [
+        "In Rattray's table of 1916 the powa is the smallest weight in use, the pesewa is named after a small seed, damma is another seed and the name of a tree, and there are half weights such as takuya, half a taku. Larger weights were reckoned in ackies, each worth about four shillings and sixpence in his day, and the pereguan, at 36 ackies, came to about eight pounds two shillings. Still larger sums were counted as ntanu and ntasa, two and three of the unit tá, which Rattray linked to a tree with long seed pods.",
+        "Goldsmiths filed limbs or horns off a figure that came out heavy and tied lead rings or glass beads to one that was light, and most weights are within 3 percent of their value. A full set was given to a newly married man so that he could trade. The British ackey coin of 1796 to 1818 took its name from the same ackee seed, about 20 troy grains in weight."
+      ],
+      "words": [
+        {
+          "term": "abrammuo",
+          "meaning": "gold weights",
+          "language": "Twi"
+        },
+        {
+          "term": "pereguan",
+          "meaning": "a large gold weight of 36 ackies, about eight pounds in Rattray's time",
+          "language": "Twi"
+        },
+        {
+          "term": "taku",
+          "meaning": "a gold weight of about sixpence, also the name of a seed",
+          "language": "Twi"
+        },
+        {
+          "term": "damma",
+          "meaning": "a small gold weight, also the name of a tree whose seed may first have been used",
+          "language": "Twi"
+        }
+      ],
+      "people": [
+        {
+          "name": "Timothy F. Garrard",
+          "role": "historian of Akan weights and the gold trade, 1943 to 2007"
+        },
+        {
+          "name": "R. S. Rattray",
+          "role": "recorded the weight names and values in Ashanti Proverbs, 1916"
+        }
+      ],
+      "relatedIds": [
+        "mny-gold-dust",
+        "mny-gold-coast-ackey",
+        "art-goldweight-sankofa",
+        "crf-akan-goldweights",
+        "crf-lost-wax-brass-casting",
+        "wri-garrard-akan-weights",
+        "dir-goldweights-metrology",
+        "dir-yale-art-gallery",
+        "prv-twi-pesewa-pereguan",
+        "wri-rattray-ashanti-proverbs"
+      ],
+      "sources": [
+        {
+          "title": "Ashanti Proverbs, by R. S. Rattray, notes to proverbs 591 and 597 on Ashanti weights",
+          "institution": "Clarendon Press, Oxford, 1916; scan at the Internet Archive",
+          "url": "https://archive.org/details/ashantiproverbst00rattuoft",
+          "year": "1916",
+          "license": "Public domain"
+        },
+        {
+          "title": "Akan goldweights",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Akan_goldweights",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Gold Coast ackey",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gold_Coast_ackey",
+          "license": "CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "mny-cowries",
+      "catalogCode": "GH-MNY-003",
+      "name": "Cowrie shell money",
+      "otherNames": [
+        "Sedie",
+        "Money cowry",
+        "Monetaria moneta"
+      ],
+      "kind": "Currency",
+      "era": "from at least the 14th century until 1901 on the coast, longer in the north",
+      "place": "The coast and the northern markets",
+      "regionIds": [
+        "reg-central",
+        "reg-greater-accra",
+        "reg-upper-west",
+        "reg-northern"
+      ],
+      "peopleIds": [
+        "ppl-akan",
+        "ppl-dagaaba"
+      ],
+      "summary": "Cowries, the small shells of the money cowry of the Indian Ocean, were used as currency in what is now Ghana for centuries and gave the cedi its name. The shells reached West Africa from the 14th century through trade across the Sahara, and later in great quantities on European ships, mostly from the Maldives. On the Gold Coast they were used beside gold and coins until 1901, and in parts of British West Africa they were accepted for tax until the early 20th century. The Bank of Ghana says the word cedi comes from sedie, an Akan word for the cowrie.",
+      "body": [
+        "Gold dust could not be divided into very small sums, so cowries served for small purchases. Marion Johnson, writing in 1970, found that the shells used for trade in the region were Cypraea moneta and Cypraea annulus brought from the Maldives by way of Morocco and, to a lesser extent, from the East African coast, rather than shells from the Gulf of Guinea.",
+        "Cowries appear on the money of independent Ghana. The 1 cedi coin of 1979 and 1984, a brass coin, carries a single cowrie shell with the words GHANA and FREEDOM AND JUSTICE, and the 20 cedis and 200 cedis coins of the 1990s show one too."
+      ],
+      "words": [
+        {
+          "term": "sedie",
+          "meaning": "cowrie shell, the word the cedi is named after",
+          "language": "Akan"
+        },
+        {
+          "term": "libipilaa",
+          "meaning": "cowrie money",
+          "language": "Dagaare"
+        }
+      ],
+      "relatedIds": [
+        "mny-dagaaba-cowries",
+        "mny-gold-dust",
+        "mny-first-cedi",
+        "mny-cedi-coins-1979-1984",
+        "mny-cedi-coins-1991-1997"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Cowrie",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Cowrie",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Evolution of currency in Ghana",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/evolution-of-currency-in-ghana/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Economic and sociocultural aspects of cowrie currency of the Dagaaba of northwestern Ghana, by Emmanuel Yiridoe",
+          "institution": "Nordic Journal of African Studies 4(2), 1995",
+          "url": "https://www.njas.fi/njas/article/view/672",
+          "year": "1995",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "title": "1 Cedi, Ghana, 1984",
+          "institution": "National Museum of American History, Smithsonian Institution",
+          "url": "https://collections.si.edu/search/detail/edanmdm:nmah_1121723",
+          "license": "CC0"
+        }
+      ]
+    },
+    {
+      "id": "mny-dagaaba-cowries",
+      "catalogCode": "GH-MNY-004",
+      "name": "Cowrie currency of the Dagaaba",
+      "otherNames": [
+        "Libipilaa"
+      ],
+      "kind": "Currency",
+      "era": "as far back as Dagaaba history goes, still in use in the 1990s",
+      "place": "Dagaaba country in the Upper West Region, across the Black Volta into Burkina Faso and Côte d'Ivoire",
+      "regionIds": [
+        "reg-upper-west"
+      ],
+      "peopleIds": [
+        "ppl-dagaaba",
+        "ppl-dagaaba-sissala"
+      ],
+      "summary": "Among the Dagaaba of the Upper West, cowries stayed in use as money beside the cedi long after they had gone out of use elsewhere in Ghana. Emmanuel Yiridoe, a Dagao economist, described in 1995 how cowries are counted in fives (anuu), twenties (lezare), hundreds (kɔɔ) and thousands (ture), how they are saved in pots, and how they change hands at marriages, funerals and divinations. Ten cowries bought one pesewa's worth in the 1960s and between 20 and 40 cedis' worth in the 1990s, so people who held cowries kept their savings while the cedi fell.",
+      "body": [
+        "The cowrie part of a Dagaaba marriage gift is a fixed number agreed between the two lineages, and it does not change with prices. If a marriage fails and the woman remarries, the new husband returns the first husband's gift through his in-laws, cowries included. Yiridoe says the presentation of the kɔɔ and a hen is the centre of the ceremony and sets the Dagaaba custom apart from others in Ghana.",
+        "At funerals cowries are given to the xylophone players, the drummers and the owners of the instruments, and cast before the corpse. The widow's lineage gives twenty cowries, a lezare, to the woman who performs her purification. A client opens a divination by casting five cowries, an anuu, before the diviner, and takes them back if the diviner has not seen the problem.",
+        "Because the same cowries pass among Dagaare speakers in Ghana, Burkina Faso and Côte d'Ivoire, traders crossing the Black Volta sometimes used them in place of the cedi or the CFA franc. Yiridoe also records bicycles being sold for cowries, paid in instalments, and some occasional sellers taking only cowries when they needed them for a marriage gift."
+      ],
+      "words": [
+        {
+          "term": "libipilaa",
+          "meaning": "cowrie money",
+          "language": "Dagaare"
+        },
+        {
+          "term": "anuu",
+          "meaning": "five cowries, the smallest unit of count",
+          "language": "Dagaare"
+        },
+        {
+          "term": "lezare",
+          "meaning": "twenty cowries, four anuu",
+          "language": "Dagaare"
+        },
+        {
+          "term": "kɔɔ",
+          "meaning": "one hundred cowries, five lezare",
+          "language": "Dagaare"
+        },
+        {
+          "term": "ture",
+          "meaning": "one thousand cowries, ten kɔɔ",
+          "language": "Dagaare"
+        },
+        {
+          "term": "dapare",
+          "meaning": "the land of the dead behind the river, whose ferryman the LoDagaaba say is paid in cowries",
+          "language": "Dagaare"
+        }
+      ],
+      "people": [
+        {
+          "name": "Emmanuel Yiridoe",
+          "role": "economist at the University of Guelph who wrote the 1995 study"
+        },
+        {
+          "name": "Marion Johnson",
+          "role": "historian whose 1965 field note on cowries in northwestern Ghana Yiridoe cites"
+        }
+      ],
+      "relatedIds": [
+        "mny-cowries",
+        "mny-1982-fifty-cedi-demonetisation"
+      ],
+      "sources": [
+        {
+          "title": "Economic and sociocultural aspects of cowrie currency of the Dagaaba of northwestern Ghana, by Emmanuel Yiridoe",
+          "institution": "Nordic Journal of African Studies 4(2), 1995",
+          "url": "https://www.njas.fi/njas/article/view/672",
+          "year": "1995",
+          "license": "CC BY-NC 4.0"
+        }
+      ]
+    },
+    {
+      "id": "mny-manillas",
+      "catalogCode": "GH-MNY-005",
+      "name": "Manillas",
+      "otherNames": [
+        "Manilha",
+        "Mina manilla"
+      ],
+      "kind": "Currency",
+      "era": "about 1500 to the late 1940s",
+      "place": "Elmina and the trading forts of the coast",
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-edina",
+        "ppl-fante"
+      ],
+      "summary": "Manillas are horseshoe-shaped bracelets of copper, brass or bronze that served as money in West Africa from the time of the first Portuguese traders. Between 1504 and 1507 Portuguese ships brought 287,813 of them to Guinea through São Jorge da Mina at Elmina, and from 1519 to 1522 about 150,000 a year were sent to Elmina. An order of 1548 placed with the Fugger family for 1.4 million specified two weights, a Guinea type of about 250 grams and a heavier Mina type of 312 grams. They stayed in use as money and ornament until the late 1940s.",
+      "body": [
+        "The earliest Portuguese manillas were made in Antwerp. They were later made of brass, which was cheaper and easier to cast, and by about 1630 of bronze. The National Museum of African American History and Culture in Washington holds manillas used in Ghana and Nigeria, from the family collection of William and Mattye Reed, which it shows in its gallery on slavery and freedom."
+      ],
+      "words": [
+        {
+          "term": "manilha",
+          "meaning": "hand-ring, the Portuguese word the name may come from",
+          "language": "Portuguese"
+        }
+      ],
+      "relatedIds": [
+        "plc-elmina",
+        "wri-adjaye-elmina",
+        "wri-daaku-trade-politics",
+        "mny-cowries",
+        "mny-gold-dust"
+      ],
+      "sources": [
+        {
+          "title": "Manilla (money)",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Manilla_(money)",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Contemporary manilla, object 2014.182.58.2",
+          "institution": "National Museum of African American History and Culture, Smithsonian Institution",
+          "url": "https://nmaahc.si.edu/object/nmaahc_2014.182.58.2",
+          "license": "CC0"
+        }
+      ]
+    },
+    {
+      "id": "mny-gold-coast-ackey",
+      "catalogCode": "GH-MNY-006",
+      "name": "Gold Coast ackey",
+      "otherNames": [
+        "Ackey",
+        "Takoe"
+      ],
+      "kind": "Currency",
+      "era": "1796 to 1818",
+      "place": "The British forts of the Gold Coast",
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-fante",
+        "ppl-oguaa"
+      ],
+      "summary": "The ackey was a silver coinage struck for the British on the Gold Coast between 1796 and 1818, the first coins made only for use there. One ackey was divided into 8 takoe and was worth a half-crown, so 8 ackeys made a pound. The coins came in 1 takoe and quarter, half and whole ackey, and all but the takoe carry the words FREE TRADE TO AFRICA BY ACT OF PARLIAMENT 1750, after the act that dissolved the Royal African Company. The name comes from the ackee seed used to weigh gold dust, about 20 troy grains.",
+      "body": [
+        "A one ackey of 1818 in the National Numismatic Collection in Washington has a portrait of George III facing right, with the words 1 ACKEY TRADE, and on the back a coat of arms between figures standing for America and Africa. It is 33 millimetres across. Rattray, a century later, still found the ackie used as the standard unit among Asante gold weights."
+      ],
+      "words": [
+        {
+          "term": "takoe",
+          "meaning": "an eighth of an ackey, from the taku gold weight",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "mny-akan-gold-weights",
+        "mny-gold-dust",
+        "plc-cape-coast",
+        "wri-martin-english-establishments"
+      ],
+      "sources": [
+        {
+          "title": "Gold Coast ackey",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gold_Coast_ackey",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "1 Ackey, Gold Coast, 1818",
+          "institution": "National Museum of American History, Smithsonian Institution",
+          "url": "https://collections.si.edu/search/detail/edanmdm:nmah_1911383",
+          "license": "CC0"
+        },
+        {
+          "title": "Ashanti Proverbs, by R. S. Rattray, notes to proverbs 591 and 597 on Ashanti weights",
+          "institution": "Clarendon Press, Oxford, 1916; scan at the Internet Archive",
+          "url": "https://archive.org/details/ashantiproverbst00rattuoft",
+          "year": "1916",
+          "license": "Public domain"
+        }
+      ]
+    },
+    {
+      "id": "mny-british-west-african-pound",
+      "catalogCode": "GH-MNY-007",
+      "name": "British West African pound",
+      "otherNames": [
+        "West African pound",
+        "£WA"
+      ],
+      "kind": "Currency",
+      "era": "1912 to 1958 in the Gold Coast and Ghana",
+      "place": "The Gold Coast, Nigeria, Sierra Leone and the Gambia",
+      "summary": "From 1913 the Gold Coast used the coins and notes of the West African Currency Board, a board set up in London in 1912 to issue a pound for the four British colonies of West Africa at par with sterling. British coins sent to the colonies kept flowing back to Britain, and a separate coinage that British shops would not take stayed where it was needed. Ghana kept using the West African pound, shilling and penny after independence until the Bank of Ghana issued its own pound in July 1958.",
+      "body": [
+        "Holed coins of a tenth of a penny and a penny came first, in 1907, then a holed halfpenny in 1911 and silver threepence, sixpence, shilling and two shillings in 1913. Brass replaced silver in 1920. The board's first notes, of 1916, were for 2, 10 and 20 shillings, and a 100 shilling or £5 note was added in 1953. The Bank of Ghana's account lists the farthing among the coins and notes of 10 shillings, 20 shillings and £5 in use at independence.",
+        "The board held sterling reserves for all of its issue and passed its profits to the colonies. From 1912 to 1950 these came to 8.7 million pounds, and the Gold Coast received 3.3 million of them. Ghana's first finance minister, Komla Agbeli Gbedemah, called a currency board the financial hallmark of colonialism."
+      ],
+      "people": [
+        {
+          "name": "Komla Agbeli Gbedemah",
+          "role": "finance minister who ended the currency board's role in Ghana"
+        }
+      ],
+      "relatedIds": [
+        "mny-ghana-pound",
+        "mny-bank-of-ghana-founded",
+        "lif-komla-gbedemah"
+      ],
+      "sources": [
+        {
+          "title": "British West African pound",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/British_West_African_pound",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "West African Currency Board",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/West_African_Currency_Board",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-ghana-pound",
+      "catalogCode": "GH-MNY-008",
+      "name": "Ghana pound",
+      "otherNames": [
+        "£G",
+        "Ghanaian pound"
+      ],
+      "kind": "Currency",
+      "era": "14 July 1958 to 1965",
+      "place": "Ghana",
+      "summary": "The Ghana pound was the first money issued by independent Ghana. The Bank of Ghana put its own pounds, shillings and pence into circulation in July 1958, the Bank's account says on 14 July, at par with the West African pound it replaced. The coins carried Kwame Nkrumah's head and the notes the new Bank of Ghana building. In July 1965 the pound gave way to the decimal cedi at 2.4 cedis to the pound.",
+      "body": [
+        "The coins were the bronze halfpenny and penny and the cupronickel threepence, sixpence, shilling and two shillings, all dated 1958. The notes were 10 shillings, £1 and £5, with a £1,000 note used only between banks. The Bank of Ghana's account says the West African pound was seen as a remnant of colonial rule that had to go."
+      ],
+      "people": [
+        {
+          "name": "Kwame Nkrumah",
+          "role": "prime minister whose portrait was on the coins"
+        }
+      ],
+      "relatedIds": [
+        "mny-british-west-african-pound",
+        "mny-nkrumah-coins-1958",
+        "mny-ghana-pound-notes-1958",
+        "mny-first-cedi",
+        "lif-kwame-nkrumah"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian pound",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_pound",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Evolution of currency in Ghana",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/evolution-of-currency-in-ghana/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Economic and sociocultural aspects of cowrie currency of the Dagaaba of northwestern Ghana, by Emmanuel Yiridoe",
+          "institution": "Nordic Journal of African Studies 4(2), 1995",
+          "url": "https://www.njas.fi/njas/article/view/672",
+          "year": "1995",
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-first-cedi",
+      "catalogCode": "GH-MNY-009",
+      "name": "The first cedi",
+      "otherNames": [
+        "Cedi of 1965",
+        "₵"
+      ],
+      "kind": "Currency",
+      "era": "19 July 1965 to 23 May 1967",
+      "place": "Ghana",
+      "summary": "On 19 July 1965 Ghana moved to decimal money and replaced its pounds, shillings and pence with the cedi of 100 pesewas. The Kessels Committee drew up the road map, and the notes and coins in general use bore the portrait of President Kwame Nkrumah. The cedi was worth 8 shillings and 4 pence, so a pesewa equalled a penny and 2.40 cedis made a pound. It lasted less than two years: after the coup of February 1966 the military government replaced it with the new cedi in 1967.",
+      "body": [
+        "The notes were 1, 5, 10, 50, 100 and 1,000 cedis, the last used only between banks, and the coins 5, 10, 25 and 50 pesewas. The old penny was allowed to circulate for a while beside the pesewa. The Bank of Ghana gives the name's origin as sedie, an Akan word for the cowrie, and says the pesewa took the name of the smallest unit of the gold-dust system."
+      ],
+      "people": [
+        {
+          "name": "Kwame Nkrumah",
+          "role": "president whose portrait was on every note and coin"
+        }
+      ],
+      "relatedIds": [
+        "mny-ghana-pound",
+        "mny-new-cedi",
+        "mny-pesewa",
+        "mny-cowries",
+        "mny-first-cedi-notes-1965",
+        "mny-first-cedi-coins-1965",
+        "mny-1967-change-of-notes",
+        "lif-kwame-nkrumah"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Evolution of currency in Ghana",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/evolution-of-currency-in-ghana/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Economic and sociocultural aspects of cowrie currency of the Dagaaba of northwestern Ghana, by Emmanuel Yiridoe",
+          "institution": "Nordic Journal of African Studies 4(2), 1995",
+          "url": "https://www.njas.fi/njas/article/view/672",
+          "year": "1995",
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-new-cedi",
+      "catalogCode": "GH-MNY-010",
+      "name": "The new cedi",
+      "otherNames": [
+        "N₵",
+        "Second cedi",
+        "Cedi (1967 to 2007)"
+      ],
+      "kind": "Currency",
+      "era": "February 1967 to 2007",
+      "place": "Ghana",
+      "summary": "The new cedi was issued in February 1967 by the National Liberation Council, which had overthrown Nkrumah, to take his portrait off the money. One new cedi was worth 1.20 old cedis, which made it half a pound sterling. The word new was dropped on 19 February 1972 and the currency was then simply the cedi. Decades of inflation followed, and by 2007 the largest note, 20,000 cedis, was worth about two US dollars, when the Ghana cedi replaced it at 10,000 to one.",
+      "body": [
+        "The new cedi was soon devalued to 2.45 to the pound, less than the first cedi had been worth. It was pegged to the dollar several times in the 1970s, floated in 1978 and re-pegged at 2.80 to the dollar, while on the black market a dollar fetched about 120 cedis by 1983. Gradual devaluation from 1983 ended with a free float in 1990.",
+        "The government changed the notes in 1979 and withdrew the 50 cedi note in 1982, and Emmanuel Yiridoe, writing in 1995, linked those confiscations and the falling cedi to the low regard many Ghanaians had for it and to the use of dollars, pounds and, in the Upper West, cowries for saving."
+      ],
+      "relatedIds": [
+        "mny-first-cedi",
+        "mny-1967-change-of-notes",
+        "mny-1972-cedi-renamed",
+        "mny-1979-currency-exchange",
+        "mny-1982-fifty-cedi-demonetisation",
+        "mny-2007-redenomination",
+        "mny-dagaaba-cowries"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Evolution of currency in Ghana",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/evolution-of-currency-in-ghana/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Economic and sociocultural aspects of cowrie currency of the Dagaaba of northwestern Ghana, by Emmanuel Yiridoe",
+          "institution": "Nordic Journal of African Studies 4(2), 1995",
+          "url": "https://www.njas.fi/njas/article/view/672",
+          "year": "1995",
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-ghana-cedi",
+      "catalogCode": "GH-MNY-011",
+      "name": "The Ghana cedi",
+      "otherNames": [
+        "GH₵",
+        "GHS",
+        "Third cedi"
+      ],
+      "kind": "Currency",
+      "era": "July 2007 to today",
+      "place": "Ghana",
+      "summary": "The Ghana cedi, GH₵, is the currency of Ghana today. It was introduced in July 2007, when the Bank of Ghana took four zeros off the old cedi so that 10,000 old cedis became one Ghana cedi of 100 Ghana pesewas. The first notes, of 1, 5, 10, 20 and 50 cedis, all show the Big Six on the front, and 2 cedi, 100 cedi and 200 cedi notes followed in 2010 and 2019. A new set of notes, the Heritage Series, went into circulation from 1 December 2026.",
+      "body": [
+        "Old and new money circulated together for six months and the old notes stopped being legal tender at the end of 2007. The cedi lost most of its value in the years after, falling to around 16.4 to the US dollar in November 2024, and then rose by about 32 percent in 2025. From September 2021 the Bank of Ghana began withdrawing the 1 and 2 cedi notes to make way for coins."
+      ],
+      "relatedIds": [
+        "mny-2007-redenomination",
+        "mny-new-cedi",
+        "mny-pesewa",
+        "mny-ghana-cedi-notes-2007",
+        "mny-ghana-cedi-coins-2007",
+        "mny-heritage-series",
+        "mny-ecedi"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Heritage Series: upgraded cedi banknotes",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/upgraded-series-2026/",
+          "year": "2026",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-pesewa",
+      "catalogCode": "GH-MNY-012",
+      "name": "Pesewa",
+      "otherNames": [
+        "Gp",
+        "Ghana pesewa",
+        "P"
+      ],
+      "kind": "Currency",
+      "era": "1965 to today",
+      "place": "Ghana",
+      "summary": "The pesewa is the hundredth part of the cedi. It was named in 1965 after the pesewa of the Akan gold weights, a small seed and the smallest unit of the gold-dust system, worth about a penny in Rattray's time, and the first pesewa was set equal to the penny it replaced. Pesewa coins have carried Nkrumah's head (1965), adowa drums and cocoa pods (1967), and since 2007 the Adomi Bridge, a cocoa pod and other scenes. The 1 pesewa coin now buys so little that it is rarely seen.",
+      "body": [
+        "A proverb Rattray printed in 1916 sets the pesewa against the pereguan, the largest common weight: the clever man takes a pesewa's worth of gold dust and gets back a pereguan from the fool. In 2007 the coins of the Ghana cedi were renamed Ghana pesewas, Gp."
+      ],
+      "words": [
+        {
+          "term": "pesewa",
+          "meaning": "a small seed, and the smallest Akan gold weight",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "mny-akan-gold-weights",
+        "mny-gold-dust",
+        "mny-first-cedi",
+        "mny-first-cedi-coins-1965",
+        "mny-new-cedi-coins-1967",
+        "mny-ghana-cedi-coins-2007",
+        "prv-twi-pesewa-pereguan"
+      ],
+      "sources": [
+        {
+          "title": "Evolution of currency in Ghana",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/evolution-of-currency-in-ghana/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Ashanti Proverbs, by R. S. Rattray, notes to proverbs 591 and 597 on Ashanti weights",
+          "institution": "Clarendon Press, Oxford, 1916; scan at the Internet Archive",
+          "url": "https://archive.org/details/ashantiproverbst00rattuoft",
+          "year": "1916",
+          "license": "Public domain"
+        },
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-ecedi",
+      "catalogCode": "GH-MNY-013",
+      "name": "eCedi",
+      "otherNames": [
+        "E-Cedi",
+        "Digital cedi"
+      ],
+      "kind": "Currency",
+      "era": "announced 2021",
+      "place": "Ghana",
+      "summary": "The eCedi is a digital form of the cedi that the Bank of Ghana has been designing since 2021, which the Bank called the first general-purpose central bank digital currency planned in Africa. It is meant to work like cash passed from hand to hand, held either in wallets run by banks or on hardware wallets that work offline. The Bank worked with the fintech firm Emtech and began a pilot in September 2021. Only the Bank of Ghana would be able to create or destroy eCedis.",
+      "body": [
+        "The Bank's account of 2023 says the eCedi is to be joined to the interbank and mobile money systems run by the Ghana Interbank Payment and Settlement Systems, to bring people without bank accounts into the financial system and to make trade across borders under the African Continental Free Trade Area easier. It followed the Payment Systems and Services Act of 2019 (Act 987)."
+      ],
+      "relatedIds": [
+        "mny-ghana-cedi"
+      ],
+      "sources": [
+        {
+          "title": "E-Cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/E-Cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-bank-of-ghana-founded",
+      "catalogCode": "GH-MNY-014",
+      "name": "The Bank of Ghana is founded",
+      "otherNames": [
+        "Bank of Ghana Ordinance 1957"
+      ],
+      "kind": "Event",
+      "era": "4 March 1957",
+      "place": "High Street, Accra",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "summary": "The Bank of Ghana was set up on 4 March 1957, two days before independence, under the Bank of Ghana Ordinance (No. 34) of 1957, to issue and redeem the country's notes and coins. It grew out of the Bank of the Gold Coast, and politicians had called for a national bank since 1947, arguing that a central bank would give political independence its true meaning. Its first governor was Alfred Eggleston, a Scottish banker, with Douglas F. Stone of the Bank of England as deputy, and the new five-storey head office on High Street, Accra, opened by mid-July 1957.",
+      "body": [
+        "The first board was Eggleston, Stone, R. S. Blay, N. T. Clerk, C. E. Osei and R. C. Parkin. When it opened, the banks in Ghana were the British Bank of West Africa, Barclays and the new Ghana Commercial Bank, which shared the High Street building, along with the Post Office Savings Bank. The 1957 ordinance was replaced by the Bank of Ghana Act of 1963 and later by the Bank of Ghana Law of 1992 (PNDCL 291). The Bank of Ghana appears on the back of the 1 cedi note of 1965 and the 10 cedi note of 2007."
+      ],
+      "people": [
+        {
+          "name": "Alfred Eggleston",
+          "role": "first governor"
+        },
+        {
+          "name": "Douglas F. Stone",
+          "role": "first deputy governor"
+        }
+      ],
+      "relatedIds": [
+        "mny-ghana-pound",
+        "mny-british-west-african-pound",
+        "mny-ten-cedis-2007",
+        "mny-first-cedi-notes-1965"
+      ],
+      "sources": [
+        {
+          "title": "Bank of Ghana",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bank_of_Ghana",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-1967-change-of-notes",
+      "catalogCode": "GH-MNY-015",
+      "name": "The change of notes after the 1966 coup",
+      "otherNames": [
+        "Introduction of the new cedi"
+      ],
+      "kind": "Event",
+      "era": "February to May 1967",
+      "place": "Ghana",
+      "summary": "After the coup of February 1966 that overthrew Kwame Nkrumah, the National Liberation Council decided to replace the money that bore his face. In February 1967 the Bank of Ghana issued the new cedi, with notes of 1, 5 and 10 cedis showing cocoa, carvings and statuettes, and coins showing drums and cocoa pods. Old and new money circulated together for three months, and the old cedi stopped being legal tender on 23 May 1967.",
+      "body": [
+        "One new cedi exchanged for 1.20 old cedis, which made it equal to ten shillings sterling. The Bank of Ghana's own account says the change was made ostensibly to do away with Nkrumah's portrait, and Wikipedia notes that it also gave a decimal link with the pound, at two new cedis to one pound."
+      ],
+      "relatedIds": [
+        "mny-first-cedi",
+        "mny-new-cedi",
+        "mny-new-cedi-notes-1967",
+        "mny-new-cedi-coins-1967",
+        "lif-kwame-nkrumah",
+        "rec-1966-pathe-nkrumah-deposed"
+      ],
+      "sources": [
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Evolution of currency in Ghana",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/evolution-of-currency-in-ghana/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Economic and sociocultural aspects of cowrie currency of the Dagaaba of northwestern Ghana, by Emmanuel Yiridoe",
+          "institution": "Nordic Journal of African Studies 4(2), 1995",
+          "url": "https://www.njas.fi/njas/article/view/672",
+          "year": "1995",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-1972-cedi-renamed",
+      "catalogCode": "GH-MNY-016",
+      "name": "The new cedi becomes the cedi",
+      "otherNames": [
+        "Currency reform of 1972"
+      ],
+      "kind": "Event",
+      "era": "February 1972",
+      "place": "Ghana",
+      "summary": "After the military coup that removed the government of Prime Minister Kofi Abrefa Busia and President Edward Akufo-Addo, the word new was dropped from the currency, officially on 19 February 1972. A committee chaired by Frimpong-Ansah, then Governor of the Bank of Ghana, oversaw notes of 1, 2, 5 and 10 cedis without the N₵ sign. The new notes showed working Ghanaians on the front, a young girl, a farmer, a woman in a wide hat and a pipe smoker, and on the back scenes such as the Larabanga Mosque and the Akosombo Dam.",
+      "body": [
+        "The Bank of Ghana counts this as the fourth reform of the currency since independence. Higher notes with different portraits followed between 1973 and February 1979."
+      ],
+      "people": [
+        {
+          "name": "Frimpong-Ansah",
+          "role": "Governor of the Bank of Ghana who chaired the committee"
+        }
+      ],
+      "relatedIds": [
+        "mny-new-cedi",
+        "mny-cedi-notes-1972",
+        "lif-ka-busia",
+        "lif-edward-akufo-addo"
+      ],
+      "sources": [
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Economic and sociocultural aspects of cowrie currency of the Dagaaba of northwestern Ghana, by Emmanuel Yiridoe",
+          "institution": "Nordic Journal of African Studies 4(2), 1995",
+          "url": "https://www.njas.fi/njas/article/view/672",
+          "year": "1995",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-1979-currency-exchange",
+      "catalogCode": "GH-MNY-017",
+      "name": "The currency exchange of 1979",
+      "otherNames": [
+        "Demonetisation of 1979"
+      ],
+      "kind": "Event",
+      "era": "9 March 1979",
+      "place": "Ghana",
+      "summary": "On 9 March 1979 the government announced new cedi notes to replace all the old ones, at a discount. People exchanging up to 5,000 cedis lost 30 percent and those exchanging more lost half, so in practice ten old notes bought seven new. Money already in bank accounts and coins were not touched. The new notes were 1, 2, 5, 10, 20 and 50 cedis, with portraits of a young man, a schoolgirl, an old man, a young woman and a miner and scenes of work on the back.",
+      "body": [
+        "The Bank of Ghana describes the exchange as a way of controlling the amount of money in circulation, and says some citizens lost money through the discount. Emmanuel Yiridoe adds that some people in rural areas were cheated with fake notes during these exchanges and others could not change their savings within the dates set."
+      ],
+      "relatedIds": [
+        "mny-new-cedi",
+        "mny-cedi-notes-1979",
+        "mny-1982-fifty-cedi-demonetisation"
+      ],
+      "sources": [
+        {
+          "title": "Evolution of currency in Ghana",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/evolution-of-currency-in-ghana/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Economic and sociocultural aspects of cowrie currency of the Dagaaba of northwestern Ghana, by Emmanuel Yiridoe",
+          "institution": "Nordic Journal of African Studies 4(2), 1995",
+          "url": "https://www.njas.fi/njas/article/view/672",
+          "year": "1995",
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-1982-fifty-cedi-demonetisation",
+      "catalogCode": "GH-MNY-018",
+      "name": "The withdrawal of the 50 cedi note",
+      "otherNames": [
+        "Confiscation of 1982"
+      ],
+      "kind": "Event",
+      "era": "1982",
+      "place": "Ghana",
+      "summary": "In 1982 the Provisional National Defence Council of Jerry Rawlings withdrew the 50 cedi note, then the highest, from circulation. The economist Eboe Hutchful described the notes being confiscated and turned into forced loans to the state, repayable over five to ten years, with bank balances of 50,000 cedis or more frozen while their owners were investigated. Foreigners could not exchange the notes at all, and many Ghanaians who held large sums burned them rather than face questions.",
+      "body": [
+        "After the withdrawal the 20 cedi note was the largest, worth about 35 US cents on the street, and fear that the 20 and 10 cedi notes would go the same way pushed people towards foreign money and barter. The Bank of Ghana's account notes that the 50 cedi denomination came back with the new notes of 1982, alongside new designs, colours and security features."
+      ],
+      "people": [
+        {
+          "name": "Jerry John Rawlings",
+          "role": "chairman of the PNDC"
+        }
+      ],
+      "relatedIds": [
+        "mny-1979-currency-exchange",
+        "mny-new-cedi",
+        "mny-cedi-notes-1983-2003",
+        "lif-jerry-rawlings",
+        "mny-dagaaba-cowries"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Economic and sociocultural aspects of cowrie currency of the Dagaaba of northwestern Ghana, by Emmanuel Yiridoe",
+          "institution": "Nordic Journal of African Studies 4(2), 1995",
+          "url": "https://www.njas.fi/njas/article/view/672",
+          "year": "1995",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-2007-redenomination",
+      "catalogCode": "GH-MNY-019",
+      "name": "The redenomination of 2007",
+      "otherNames": [
+        "Value of money"
+      ],
+      "kind": "Event",
+      "era": "July 2007 to the end of 2007",
+      "place": "Ghana",
+      "summary": "In July 2007 the Bank of Ghana took four zeros off the cedi, so that 10,000 old cedis became one Ghana cedi. Inflation had pushed prices and accounts into millions and trillions of cedis, which made bookkeeping, computer systems, price tags and the counting of cash slow and unreliable. The new notes and the Ghana pesewa coins circulated beside the old money for six months, and by the end of 2007 all money issued before the change had been withdrawn. From January 2008 old notes could only be exchanged at banks.",
+      "body": [
+        "The Bank of Ghana stresses that, unlike the earlier reforms, the redenomination was not a measure to stabilise a failing currency but a sign of stability, carried out with a national education campaign. At the end of December 2007 more than 90 percent of the old notes and coins had come in. The 20,000 cedi note, the largest old note, was then worth about two US dollars."
+      ],
+      "relatedIds": [
+        "mny-new-cedi",
+        "mny-ghana-cedi",
+        "mny-ghana-cedi-notes-2007",
+        "mny-ghana-cedi-coins-2007",
+        "lif-john-kufuor"
+      ],
+      "sources": [
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-heritage-series",
+      "catalogCode": "GH-MNY-020",
+      "name": "The Heritage Series of 2026",
+      "otherNames": [
+        "Upgraded cedi banknotes",
+        "Heritage Series notes"
+      ],
+      "kind": "Event",
+      "era": "unveiled 12 November 2026, issued from 1 December 2026",
+      "place": "Ghana",
+      "summary": "The Heritage Series is the set of cedi notes the Bank of Ghana unveiled on 12 November 2026 and began to issue on 1 December 2026. Each of the eight notes pairs a portrait on the front with a building on the back and an adinkra symbol, on a theme: commerce, religion, education, women in the judiciary, arts and culture, nationalism, peace and sovereignty. The Big Six, who had filled the front of every Ghana cedi note since 2007, gave way to Agnes Oforiwa Tagoe-Quarcoopome, Cardinal Peter Porekuu Dery, Kwegyir Aggrey, Annie Jiagge, Ephraim Amu, Theodosia Okoh, Kofi Annan and Kwame Nkrumah.",
+      "body": [
+        "The Bank stressed that the change touches only design and security, and is not a redenomination or a revaluation. The notes come in more convenient sizes and share security features: a numeral that turns from gold to green, a moving stripe of cocoa pods and Gye Nyame symbols, a gold stripe, a watermark of cocoa pods on a branch, and raised print so that blind people can tell the notes apart. The Governor whose signature they carry is Johnson Pandit Asiama.",
+        "The 5 cedi note was printed with Kwegyir spelt Kwekyir. The printer, Giesecke+Devrient, apologised to the Bank of Ghana, which said the error would be put right in later print runs."
+      ],
+      "people": [
+        {
+          "name": "Johnson Pandit Asiama",
+          "role": "Governor of the Bank of Ghana"
+        }
+      ],
+      "relatedIds": [
+        "mny-heritage-one-cedi",
+        "mny-heritage-two-cedis",
+        "mny-heritage-five-cedis",
+        "mny-heritage-ten-cedis",
+        "mny-heritage-twenty-cedis",
+        "mny-heritage-fifty-cedis",
+        "mny-heritage-hundred-cedis",
+        "mny-heritage-two-hundred-cedis",
+        "mny-ghana-cedi",
+        "art-adinkra-gye-nyame"
+      ],
+      "sources": [
+        {
+          "title": "Heritage Series: upgraded cedi banknotes",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/upgraded-series-2026/",
+          "year": "2026",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-ghana-pound-notes-1958",
+      "catalogCode": "GH-MNY-021",
+      "name": "Ghana pound notes of 1958",
+      "otherNames": [
+        "10 shillings, £1, £5 and £1,000 notes"
+      ],
+      "kind": "Banknote",
+      "era": "1958 to 1965",
+      "summary": "The first notes of the Bank of Ghana, issued from July 1958, were for 10 shillings, £1 and £5, with a £1,000 note kept for transactions between banks. All four carry the Bank of Ghana's new building in Accra on the front. On the back the 10 shilling note has a star, the £1 note cocoa pods and the £5 note cargo ships loading logs, while the £1,000 note has an ornamental pattern. The £1 and £5 notes were printed until 1962 and the 10 shilling note until 1963.",
+      "body": [
+        "The notes replaced those of the West African Currency Board, which had served the Gold Coast, Nigeria, Sierra Leone and the Gambia. The Ghana pound notes stayed legal tender until 1967, two years after the cedi replaced the pound."
+      ],
+      "relatedIds": [
+        "mny-ghana-pound",
+        "mny-bank-of-ghana-founded",
+        "mny-british-west-african-pound",
+        "nat-cocoa-tree"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian pound",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_pound",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "World Paper Money: Ghana, by Ron Wise",
+          "institution": "Banknotes.com",
+          "url": "https://www.banknotes.com/gh.htm",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Bank notes of Ghana",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/bank-notes-of-ghana/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-first-cedi-notes-1965",
+      "catalogCode": "GH-MNY-022",
+      "name": "Nkrumah cedi notes of 1965",
+      "otherNames": [
+        "First cedi notes"
+      ],
+      "kind": "Banknote",
+      "era": "19 July 1965 to May 1967",
+      "summary": "The notes of the first cedi, issued on 19 July 1965, carried Kwame Nkrumah's portrait in a round frame on the front and a building or view of Ghana on the back. The 1 cedi note shows the Bank of Ghana, the 10 cedis the Independence Square arch, the 50 cedis a seashore with palm trees, and the 100 cedis a hospital, which Wikipedia names as Kumasi Central Hospital, now Komfo Anokye Teaching Hospital. A 1,000 cedi note, with a black star in place of the portrait, was used only between banks. All were withdrawn after the 1966 coup.",
+      "body": [
+        "Sources disagree on the 5 cedi note. The Bank of Ghana's list of its notes and the Banknotes.com catalogue describe the back as Parliament House, while Wikipedia gives the Supreme Court."
+      ],
+      "people": [
+        {
+          "name": "Kwame Nkrumah",
+          "role": "president shown on the front"
+        }
+      ],
+      "relatedIds": [
+        "mny-first-cedi",
+        "mny-1967-change-of-notes",
+        "plc-black-star-square",
+        "mny-bank-of-ghana-founded",
+        "lif-kwame-nkrumah"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Bank notes of Ghana",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/bank-notes-of-ghana/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "World Paper Money: Ghana, by Ron Wise",
+          "institution": "Banknotes.com",
+          "url": "https://www.banknotes.com/gh.htm",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-new-cedi-notes-1967",
+      "catalogCode": "GH-MNY-023",
+      "name": "New cedi notes of 1967",
+      "otherNames": [
+        "NLC notes"
+      ],
+      "kind": "Banknote",
+      "era": "1967 to 1979",
+      "summary": "The first notes issued after Nkrumah's fall, in February 1967, had no portrait at all. The 1 cedi note shows cocoa on the front and a shield and sword on the back, the 5 cedi note carvings of animals on both sides, and the 10 cedi note works of art and carved statuettes. Later printings of the 5 and 10 cedi notes are dated 8 January 1969.",
+      "body": [
+        "Wikipedia's table dates the 1 cedi note 1967 to 1971, the 5 cedis 1967 to 1969 and the 10 cedis 1967 to 1970."
+      ],
+      "relatedIds": [
+        "mny-new-cedi",
+        "mny-1967-change-of-notes",
+        "nat-cocoa-tree",
+        "mny-new-cedi-coins-1967"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Bank notes of Ghana",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/bank-notes-of-ghana/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "World Paper Money: Ghana, by Ron Wise",
+          "institution": "Banknotes.com",
+          "url": "https://www.banknotes.com/gh.htm",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-cedi-notes-1972",
+      "catalogCode": "GH-MNY-024",
+      "name": "Cedi notes of 1972 to 1978",
+      "otherNames": [
+        "Working people series"
+      ],
+      "kind": "Banknote",
+      "era": "1972 to 1979",
+      "summary": "When the word new was dropped from the cedi in 1972, the notes were redesigned around ordinary Ghanaians. The 1 cedi note shows a young girl on the front and a cocoa farmer cutting pods on the back, the 2 cedis a farmer and fishermen, the 5 cedis a woman in a wide hat and the Larabanga Mosque, and the 10 cedis a pipe smoker and the Akosombo Dam. The notes were issued between 1972 and 1978 and replaced in the exchange of March 1979.",
+      "body": [
+        "The Banknotes.com catalogue describes the 1 cedi note as a slingshotter with a cacao cutter and dates its issue 2 January 1976, and the 5 cedi note with the mosque 4 July 1977."
+      ],
+      "relatedIds": [
+        "mny-1972-cedi-renamed",
+        "mny-new-cedi",
+        "plc-larabanga",
+        "plc-akosombo-dam",
+        "nat-cocoa-tree",
+        "mny-1979-currency-exchange"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "World Paper Money: Ghana, by Ron Wise",
+          "institution": "Banknotes.com",
+          "url": "https://www.banknotes.com/gh.htm",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Bank notes of Ghana",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/bank-notes-of-ghana/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-cedi-notes-1979",
+      "catalogCode": "GH-MNY-025",
+      "name": "Cedi notes of 1979",
+      "otherNames": [
+        "Exchange notes of 1979"
+      ],
+      "kind": "Banknote",
+      "era": "March 1979 to the 1980s",
+      "summary": "The notes issued in the currency exchange of March 1979 each pair a portrait of a working Ghanaian with a large black star on the front and a scene of work on the back. The 1 cedi shows a young man and a basket weaver, the 2 cedis a schoolgirl and field workers, the 5 cedis an old man and men cutting logs, the 10 cedis a young woman and fishermen, the 20 cedis a miner in a helmet and a kente weaver at his loom, and the 50 cedis an old man and cocoa farmers. The 50 cedi note was withdrawn in 1982.",
+      "body": [
+        "The Banknotes.com catalogue lists several of them with the date 6 March 1982. The Bank of Ghana says that in 1982 it replaced the 1979 issue with notes of the same values in new designs and colours, and brought back the 50 cedi note."
+      ],
+      "relatedIds": [
+        "mny-1979-currency-exchange",
+        "mny-1982-fifty-cedi-demonetisation",
+        "crf-asante-kente-weaving",
+        "nat-cocoa-tree"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "World Paper Money: Ghana, by Ron Wise",
+          "institution": "Banknotes.com",
+          "url": "https://www.banknotes.com/gh.htm",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Bank notes of Ghana",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/bank-notes-of-ghana/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-cedi-notes-1983-2003",
+      "catalogCode": "GH-MNY-026",
+      "name": "Cedi notes of 1983 to 2003",
+      "otherNames": [
+        "Fourth series of the second cedi"
+      ],
+      "kind": "Banknote",
+      "era": "1983 to 2007",
+      "summary": "As inflation rose, the Bank of Ghana issued ever larger notes, each with a Ghanaian figure on the front. The series ran from 10 cedis in 1984 to 20,000 cedis in 2003 and included the first notes to show named Ghanaians since Nkrumah, among them Yaa Asantewaa, Docia Kisseih, the Big Six and Ephraim Amu. The unnamed portraits were a young man with workers drying grain on the 50 cedis and an old man with a teacher and pupils on the 200 cedis. Smaller notes were turned into coins as the series grew, and the whole series was withdrawn in 2007.",
+      "body": [
+        "The Bank of Ghana gives the stages: 100 and 200 cedi notes in 1984, 500 cedis in 1986 when the 1, 5, 10 and 20 cedi notes were replaced by coins, 1,000 cedis in 1991 when the 50 and 100 cedi notes became coins, 2,000 and 5,000 cedis in 1994 when the 200 and 500 cedi notes became coins, and 10,000 and 20,000 cedis in August 2003."
+      ],
+      "relatedIds": [
+        "mny-ten-cedis-1984",
+        "mny-twenty-cedis-1986",
+        "mny-hundred-cedis-kisseih",
+        "mny-five-hundred-cedis-1986",
+        "mny-thousand-cedis-1991",
+        "mny-two-thousand-cedis-1994",
+        "mny-five-thousand-cedis-1994",
+        "mny-ten-thousand-cedis-2002",
+        "mny-twenty-thousand-cedis-2002",
+        "mny-2007-redenomination"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "World Paper Money: Ghana, by Ron Wise",
+          "institution": "Banknotes.com",
+          "url": "https://www.banknotes.com/gh.htm",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-ten-cedis-1984",
+      "catalogCode": "GH-MNY-027",
+      "name": "10 cedis note of 1984",
+      "otherNames": [
+        "Rural banking note"
+      ],
+      "kind": "Banknote",
+      "era": "15 May 1984 to 2007",
+      "summary": "The purple 10 cedi note issued on 15 May 1984 carries portraits of three men, W. O. II Larbi, Fred Otoo and E. Kwasi Nukpor, with the date 31.12.1981, the day Jerry Rawlings and the PNDC took power. Beside them is a black star holding a raised fist, with the words JUSTICE AND EQUALITY and GYE NYAME. The back shows people walking to a rural bank. It was printed by Thomas De La Rue in London and signed by Governor John Saka Addo.",
+      "body": [
+        "The note measures 138 by 63 millimetres. The catalogue sources describe who is shown but not why, and we have not found a source that says who the three men were."
+      ],
+      "people": [
+        {
+          "name": "W. O. II Larbi",
+          "role": "shown on the front"
+        },
+        {
+          "name": "Fred Otoo",
+          "role": "shown on the front"
+        },
+        {
+          "name": "E. Kwasi Nukpor",
+          "role": "shown on the front"
+        },
+        {
+          "name": "John Saka Addo",
+          "role": "Governor of the Bank of Ghana, 1983 to 1987"
+        }
+      ],
+      "relatedIds": [
+        "mny-cedi-notes-1983-2003",
+        "art-adinkra-gye-nyame",
+        "lif-jerry-rawlings"
+      ],
+      "sources": [
+        {
+          "title": "Ghana 10 cedis 1984 (GH-23)",
+          "institution": "Banknotes.com",
+          "url": "https://www.banknotes.com/gh23.htm",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-twenty-cedis-1986",
+      "catalogCode": "GH-MNY-028",
+      "name": "20 cedis note with Yaa Asantewaa",
+      "otherNames": [
+        "Yaa Asantewaa note"
+      ],
+      "kind": "Banknote",
+      "era": "1986 to 2007",
+      "summary": "The 20 cedi note of 1986 put the Asante queen mother Yaa Asantewaa on Ghana's money. On the back are a miner, an army officer, a student and demonstrators. The Banknotes.com catalogue dates the note 15 July 1986, and it stayed legal tender until the redenomination of 2007.",
+      "people": [
+        {
+          "name": "Yaa Asantewaa",
+          "role": "queen mother of Ejisu shown on the front"
+        }
+      ],
+      "relatedIds": [
+        "lif-yaa-asantewaa",
+        "kng-yaa-asantewaa-war",
+        "plc-yaa-asantewaa-museum",
+        "fest-yaa-asantewaa",
+        "mny-cedi-notes-1983-2003",
+        "ppl-ejisu"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "World Paper Money: Ghana, by Ron Wise",
+          "institution": "Banknotes.com",
+          "url": "https://www.banknotes.com/gh.htm",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-hundred-cedis-kisseih",
+      "catalogCode": "GH-MNY-029",
+      "name": "100 cedis note with Docia Kisseih",
+      "kind": "Banknote",
+      "era": "1980s to 2007",
+      "summary": "The 100 cedi note of the late 1980s shows Docia Kisseih, who in 1961 became the first Ghanaian Chief Nursing Officer, and on the back people loading produce onto a truck. Kisseih, born at Krobo Odumase in 1919, trained as a nurse and midwife at Korle Bu and in her fifties became the first nurse in Ghana to earn a doctorate. Her biography gives 1986 as the year her portrait went on the note, and the Banknotes.com catalogue lists a printing dated 19 July 1990.",
+      "body": [
+        "The Bank of Ghana says a 100 cedi note was first issued in 1984 and was turned into a coin in 1991, so the note may have run in more than one design."
+      ],
+      "people": [
+        {
+          "name": "Docia Kisseih",
+          "role": "nurse and educator shown on the front, 1919 to 2008"
+        }
+      ],
+      "relatedIds": [
+        "mny-cedi-notes-1983-2003",
+        "ppl-manya-krobo"
+      ],
+      "sources": [
+        {
+          "title": "Docia Kisseih",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Docia_Kisseih",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "World Paper Money: Ghana, by Ron Wise",
+          "institution": "Banknotes.com",
+          "url": "https://www.banknotes.com/gh.htm",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-five-hundred-cedis-1986",
+      "catalogCode": "GH-MNY-030",
+      "name": "500 cedis note of 1986",
+      "kind": "Banknote",
+      "era": "1986 to 2007",
+      "summary": "The 500 cedi note, first issued in 1986, carries a black star with a raised fist and the words GYE NYAME on the front, and cocoa trees and a miner on the back. It was the highest note when it appeared, and the Bank of Ghana says it was turned into a coin in 1994, although the Banknotes.com catalogue lists a printing of the note dated 10 June 1994.",
+      "relatedIds": [
+        "mny-cedi-notes-1983-2003",
+        "art-adinkra-gye-nyame",
+        "nat-cocoa-tree",
+        "plc-obuasi-gold-mine"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "World Paper Money: Ghana, by Ron Wise",
+          "institution": "Banknotes.com",
+          "url": "https://www.banknotes.com/gh.htm",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-thousand-cedis-1991",
+      "catalogCode": "GH-MNY-031",
+      "name": "1,000 cedis note of 1991",
+      "kind": "Banknote",
+      "era": "1991 to 2003",
+      "summary": "The 1,000 cedi note, introduced in 1991, shows diamonds on the front and the cocoa harvest on the back. The Banknotes.com catalogue lists a printing of 5 December 1996, and the note stayed in use until 2003.",
+      "relatedIds": [
+        "mny-cedi-notes-1983-2003",
+        "nat-cocoa-tree"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "World Paper Money: Ghana, by Ron Wise",
+          "institution": "Banknotes.com",
+          "url": "https://www.banknotes.com/gh.htm",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-two-thousand-cedis-1994",
+      "catalogCode": "GH-MNY-032",
+      "name": "2,000 cedis note with the Adomi Bridge",
+      "kind": "Banknote",
+      "era": "1994 to 2007",
+      "summary": "The 2,000 cedi note, first issued in 1994, shows the Adomi Bridge on the front and fishermen on the back. The Banknotes.com catalogue describes later printings, such as that of 2 May 1998, as showing a suspension bridge. The same bridge came back on the 1 pesewa coin of 2007.",
+      "relatedIds": [
+        "plc-adomi-bridge",
+        "nat-volta-river",
+        "mny-ghana-cedi-coins-2007",
+        "mny-cedi-notes-1983-2003"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "World Paper Money: Ghana, by Ron Wise",
+          "institution": "Banknotes.com",
+          "url": "https://www.banknotes.com/gh.htm",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-five-thousand-cedis-1994",
+      "catalogCode": "GH-MNY-033",
+      "name": "5,000 cedis note of 1994",
+      "kind": "Banknote",
+      "era": "1994 to 2007",
+      "summary": "The 5,000 cedi note of 1994 carries the coat of arms of Ghana on the front and, on the back, cargo ships and logs at a harbour. The Banknotes.com catalogue lists a printing of 2 May 1998 with a map, a harbour and ships. The coat of arms was designed by Nii Amon Kotei and introduced on 4 March 1957; it shows Osu Castle, a cocoa tree, a gold mine and a chief's sword and linguist's staff, held by two eagles.",
+      "people": [
+        {
+          "name": "Nii Amon Kotei",
+          "role": "artist who designed the coat of arms"
+        }
+      ],
+      "relatedIds": [
+        "mny-cedi-notes-1983-2003",
+        "plc-takoradi-harbour",
+        "plc-osu-castle"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "World Paper Money: Ghana, by Ron Wise",
+          "institution": "Banknotes.com",
+          "url": "https://www.banknotes.com/gh.htm",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Coat of arms of Ghana",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Ghana",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-ten-thousand-cedis-2002",
+      "catalogCode": "GH-MNY-034",
+      "name": "10,000 cedis note with the Big Six",
+      "kind": "Banknote",
+      "era": "2002 to 2007",
+      "summary": "The 10,000 cedi note, dated 2 September 2002 and put into circulation in August 2003, was the first to show the Big Six, the six leaders of the United Gold Coast Convention detained by the colonial government in 1948: Kwame Nkrumah, J. B. Danquah, Edward Akufo-Addo, Ako Adjei, Emmanuel Obetsebi-Lamptey and William Ofori Atta. The back shows the Black Star Gate on Independence Square. The same six faces were carried over to every note of the Ghana cedi in 2007.",
+      "people": [
+        {
+          "name": "The Big Six",
+          "role": "shown on the front"
+        }
+      ],
+      "relatedIds": [
+        "lif-kwame-nkrumah",
+        "lif-jb-danquah",
+        "lif-edward-akufo-addo",
+        "lif-ako-adjei",
+        "lif-obetsebi-lamptey",
+        "lif-william-ofori-atta",
+        "plc-black-star-square",
+        "mny-ghana-cedi-notes-2007",
+        "mny-cedi-notes-1983-2003"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Bank notes of Ghana",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/bank-notes-of-ghana/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "World Paper Money: Ghana, by Ron Wise",
+          "institution": "Banknotes.com",
+          "url": "https://www.banknotes.com/gh.htm",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Big Six (Ghana)",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Big_Six_(Ghana)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-twenty-thousand-cedis-2002",
+      "catalogCode": "GH-MNY-035",
+      "name": "20,000 cedis note with Ephraim Amu",
+      "kind": "Banknote",
+      "era": "2002 to 2007",
+      "summary": "The 20,000 cedi note, dated 2 September 2002 and issued in August 2003, shows the composer Ephraim Amu on the front and the National Theatre in Accra on the back. It was the largest note of the old cedi, and by July 2007 it was worth about two US dollars. Amu and the National Theatre came back together on the 20 cedi note of the Heritage Series in 2026.",
+      "people": [
+        {
+          "name": "Ephraim Amu",
+          "role": "composer shown on the front"
+        }
+      ],
+      "relatedIds": [
+        "lif-ephraim-amu",
+        "mus-ephraim-amu",
+        "plc-national-theatre",
+        "mny-heritage-twenty-cedis",
+        "mny-cedi-notes-1983-2003",
+        "mny-2007-redenomination"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Bank notes of Ghana",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/bank-notes-of-ghana/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "World Paper Money: Ghana, by Ron Wise",
+          "institution": "Banknotes.com",
+          "url": "https://www.banknotes.com/gh.htm",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-ghana-cedi-notes-2007",
+      "catalogCode": "GH-MNY-036",
+      "name": "Ghana cedi notes of 2007",
+      "otherNames": [
+        "Big Six notes"
+      ],
+      "kind": "Banknote",
+      "era": "3 July 2007 to 2026",
+      "summary": "The five notes of the redenominated Ghana cedi, issued on 3 July 2007, all show the Big Six and the Black Star Gate on the front, each in its own colour. The backs show the Akosombo Dam (1 cedi, red), the University of Ghana and the Balme Library (5 cedis, blue), the Bank of Ghana (10 cedis, yellow-green), the Supreme Court (20 cedis, purple) and Christiansborg Castle (50 cedis, brown). They grow in size from 137 by 65 to 153 by 77 millimetres.",
+      "body": [
+        "In 2012 the 50 cedi note was given stronger security features because it was often forged, and in May 2019 every Ghana cedi note except the commemorative 2 and 5 cedi notes was upgraded with the same colours, sizes and pictures."
+      ],
+      "people": [
+        {
+          "name": "The Big Six",
+          "role": "shown on the front of every note"
+        }
+      ],
+      "relatedIds": [
+        "mny-ghana-cedi",
+        "mny-2007-redenomination",
+        "mny-ten-thousand-cedis-2002",
+        "mny-one-cedi-2007",
+        "mny-five-cedis-2007",
+        "mny-ten-cedis-2007",
+        "mny-twenty-cedis-2007",
+        "mny-fifty-cedis-2007"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Bank notes of Ghana",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/bank-notes-of-ghana/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Big Six (Ghana)",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Big_Six_(Ghana)",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-one-cedi-2007",
+      "catalogCode": "GH-MNY-037",
+      "name": "1 cedi note with the Akosombo Dam",
+      "kind": "Banknote",
+      "era": "2007 to the 2020s",
+      "summary": "The red 1 cedi note of 2007 shows the Big Six on the front and the Akosombo Dam on the back. The note was reprinted, with a printing dated 4 March 2019, and from September 2021 the Bank of Ghana began withdrawing it in favour of the 1 cedi coin.",
+      "relatedIds": [
+        "plc-akosombo-dam",
+        "nat-volta-river",
+        "mny-ghana-cedi-notes-2007",
+        "mny-volta-river-project-stamps"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "World Paper Money: Ghana, by Ron Wise",
+          "institution": "Banknotes.com",
+          "url": "https://www.banknotes.com/gh.htm",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Bank notes of Ghana",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/bank-notes-of-ghana/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-five-cedis-2007",
+      "catalogCode": "GH-MNY-038",
+      "name": "5 cedis note with the University of Ghana",
+      "kind": "Banknote",
+      "era": "2007 to 2026",
+      "summary": "The blue 5 cedi note of 2007 shows the Big Six on the front and the University of Ghana on the back, with the Balme Library. The Bank of Ghana's list describes the back as a University of Ghana statue. It measures 141 by 68 millimetres.",
+      "relatedIds": [
+        "mny-ghana-cedi-notes-2007",
+        "mny-five-cedis-2017",
+        "mny-heritage-five-cedis"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Bank notes of Ghana",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/bank-notes-of-ghana/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "World Paper Money: Ghana, by Ron Wise",
+          "institution": "Banknotes.com",
+          "url": "https://www.banknotes.com/gh.htm",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-ten-cedis-2007",
+      "catalogCode": "GH-MNY-039",
+      "name": "10 cedis note with the Bank of Ghana",
+      "kind": "Banknote",
+      "era": "2007 to 2026",
+      "summary": "The yellow-green 10 cedi note of 2007 shows the Big Six on the front and the Bank of Ghana building in Accra on the back. It measures 145 by 71 millimetres. The Bank of Ghana had also put its own building on the back of the Nkrumah 1 cedi note of 1965 and on the Ghana pound notes of 1958.",
+      "relatedIds": [
+        "mny-ghana-cedi-notes-2007",
+        "mny-bank-of-ghana-founded",
+        "mny-first-cedi-notes-1965",
+        "mny-ghana-pound-notes-1958"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Bank notes of Ghana",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/bank-notes-of-ghana/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "World Paper Money: Ghana, by Ron Wise",
+          "institution": "Banknotes.com",
+          "url": "https://www.banknotes.com/gh.htm",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-twenty-cedis-2007",
+      "catalogCode": "GH-MNY-040",
+      "name": "20 cedis note with the Supreme Court",
+      "kind": "Banknote",
+      "era": "2007 to 2026",
+      "summary": "The purple 20 cedi note of 2007 shows the Big Six on the front and the Supreme Court of Ghana in Accra on the back. It measures 149 by 74 millimetres. In the Heritage Series of 2026 the Supreme Court moved to the 10 cedi note, beside Annie Jiagge.",
+      "relatedIds": [
+        "mny-ghana-cedi-notes-2007",
+        "mny-heritage-ten-cedis"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Bank notes of Ghana",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/bank-notes-of-ghana/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-fifty-cedis-2007",
+      "catalogCode": "GH-MNY-041",
+      "name": "50 cedis note with Christiansborg Castle",
+      "otherNames": [
+        "Osu Castle note"
+      ],
+      "kind": "Banknote",
+      "era": "2007 to 2026",
+      "summary": "The brown 50 cedi note of 2007 shows the Big Six on the front and Christiansborg Castle at Osu, long the seat of Ghana's government, on the back. It was the highest note of the Ghana cedi until 2019. Because it was often forged, the Bank of Ghana upgraded it in 2012, changing its hologram to a shining cocoa pod.",
+      "relatedIds": [
+        "plc-osu-castle",
+        "kng-akwamu-seizes-christiansborg",
+        "mny-ghana-cedi-notes-2007",
+        "wri-rask-two-views-christiansborg"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Bank notes of Ghana",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/bank-notes-of-ghana/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-two-cedis-2010",
+      "catalogCode": "GH-MNY-042",
+      "name": "2 cedis note for the Nkrumah centenary",
+      "kind": "Banknote",
+      "era": "14 May 2010 to the 2020s",
+      "summary": "The 2 cedi note issued on 14 May 2010 brought Kwame Nkrumah back to Ghana's money for the first time since 1967. It marked the end of the year of celebrations of his birth in 1909 and carries the words Centenary of the Birth of Dr. Kwame Nkrumah. The back shows Parliament House in Accra. The Bank of Ghana also wanted a note between 1 and 5 cedis, to print fewer 1 cedi notes.",
+      "body": [
+        "The Bank of Ghana's account dates the introduction of the note to March 2010. From 2021 the Bank began to replace the 2 cedi note with a coin."
+      ],
+      "people": [
+        {
+          "name": "Kwame Nkrumah",
+          "role": "first president, shown on the front"
+        }
+      ],
+      "relatedIds": [
+        "lif-kwame-nkrumah",
+        "mny-two-cedi-coin-2019",
+        "mny-nkrumah-centenary-stamps",
+        "plc-nkrumah-memorial-park"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "World Paper Money: Ghana, by Ron Wise",
+          "institution": "Banknotes.com",
+          "url": "https://www.banknotes.com/gh.htm",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Bank notes of Ghana",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/bank-notes-of-ghana/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-five-cedis-2017",
+      "catalogCode": "GH-MNY-043",
+      "name": "5 cedis note for sixty years of the Bank of Ghana",
+      "otherNames": [
+        "Aggrey note"
+      ],
+      "kind": "Banknote",
+      "era": "4 March 2017 to 2026",
+      "summary": "The blue 5 cedi note of 2017 marked sixty years of central banking in Ghana. The front shows the educator James Emman Kwegyir Aggrey with Jubilee House, and the back the oil production vessel Kwame Nkrumah and a drill ship at the Tweneboa, Enyenra and Ntomme oil fields, with a cocoa pod, gold bars and cowrie shells. It was issued as a commemorative note on 7 March 2017 and as an ordinary note on 4 August 2017.",
+      "body": [
+        "The watermark is Aggrey's portrait. The note was signed by Ernest Addison, who became Governor on 3 April 2017. It measures 147 by 68 millimetres in Wikipedia's table and 131 by 68 in the Banknotes.com catalogue."
+      ],
+      "people": [
+        {
+          "name": "James Emman Kwegyir Aggrey",
+          "role": "educator shown on the front, 1875 to 1927"
+        },
+        {
+          "name": "Ernest Addison",
+          "role": "Governor of the Bank of Ghana"
+        }
+      ],
+      "relatedIds": [
+        "lif-kwegyir-aggrey",
+        "wri-smith-aggrey-of-africa",
+        "mny-heritage-five-cedis",
+        "mny-five-cedis-2007"
+      ],
+      "sources": [
+        {
+          "title": "Ghana 5 cedis 2017 (GH-44)",
+          "institution": "Banknotes.com",
+          "url": "https://www.banknotes.com/gh44.htm",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-hundred-and-two-hundred-cedis-2019",
+      "catalogCode": "GH-MNY-044",
+      "name": "100 and 200 cedis notes of 2019",
+      "kind": "Banknote",
+      "era": "2 December 2019 to 2026",
+      "summary": "On 29 November 2019 the Bank of Ghana announced its first notes above 50 cedis, a cyan 100 cedi note and an orange 200 cedi note, which entered circulation on 2 December 2019. Both show the Big Six on the front. The 100 cedi note has the chamber of Parliament on the back and the 200 cedi note Jubilee House, the seat of government. The Bank gave sustained inflation and the falling value of the cedi as its reasons.",
+      "body": [
+        "At the same time the Bank announced a 2 cedi coin. The 200 cedi note measures 161 by 83 millimetres and the 100 cedi note 157 by 80."
+      ],
+      "people": [
+        {
+          "name": "The Big Six",
+          "role": "shown on the front"
+        }
+      ],
+      "relatedIds": [
+        "mny-ghana-cedi-notes-2007",
+        "mny-two-cedi-coin-2019",
+        "mny-heritage-fifty-cedis",
+        "lif-kwame-nkrumah",
+        "lif-jb-danquah"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Bank notes of Ghana",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/bank-notes-of-ghana/",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-heritage-one-cedi",
+      "catalogCode": "GH-MNY-045",
+      "name": "1 cedi note with Auntie Oforiwa and Makola Market",
+      "otherNames": [
+        "Heritage Series 1 cedi"
+      ],
+      "kind": "Banknote",
+      "era": "unveiled 12 November 2026",
+      "summary": "The 1 cedi note of the Heritage Series honours Ghana's market women. The front shows Agnes Oforiwa Tagoe-Quarcoopome, called Auntie Oforiwa (1913 to 1997), a textile trader with shops at Makola and Okaishie who was the first Makola woman to open a bank account and who raised money among the market women for Nkrumah's campaign. The back shows Makola Market, built in 1924 and demolished in 1979, and the adinkra symbol is Bese Saka, a sack of cola nuts, for plenty and togetherness.",
+      "body": [
+        "Wikipedia lists the note as not yet issued when the other seven went into circulation on 1 December 2026."
+      ],
+      "people": [
+        {
+          "name": "Agnes Oforiwa Tagoe-Quarcoopome",
+          "role": "market woman shown on the front"
+        }
+      ],
+      "relatedIds": [
+        "mny-heritage-series",
+        "plc-makola-market",
+        "wri-hendriks-makola-market-queens",
+        "art-adinkra-bese-saka",
+        "nat-kola-tree"
+      ],
+      "sources": [
+        {
+          "title": "Heritage Series: one cedi",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/upgraded-series-2026/one-cedi/",
+          "year": "2026",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Agnes Oforiwa Tagoe-Quarcoopome",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Agnes_Oforiwa_Tagoe-Quarcoopome",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-heritage-two-cedis",
+      "catalogCode": "GH-MNY-046",
+      "name": "2 cedis note with Cardinal Dery and the Larabanga Mosque",
+      "otherNames": [
+        "Heritage Series 2 cedis"
+      ],
+      "kind": "Banknote",
+      "era": "from 1 December 2026",
+      "summary": "The 2 cedi note of the Heritage Series is given to religion. The front shows Cardinal Peter Porekuu Dery (1918 to 2008), Bishop of Wa from 1960 to 1974 and Archbishop of Tamale from 1977 to 1994, who was made a cardinal in 2006. The back shows the Larabanga Mosque, traditionally dated to 1421, and the Nyame Dua symbol, for God's presence and protection, stands for indigenous belief. The Bank of Ghana chose the three to stand for Christianity, Islam and traditional religion living side by side.",
+      "people": [
+        {
+          "name": "Peter Porekuu Dery",
+          "role": "cardinal shown on the front"
+        }
+      ],
+      "relatedIds": [
+        "mny-heritage-series",
+        "plc-larabanga",
+        "art-adinkra-nyame-dua",
+        "mny-cedi-notes-1972"
+      ],
+      "sources": [
+        {
+          "title": "Heritage Series: two cedis",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/upgraded-series-2026/two-cedis/",
+          "year": "2026",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-heritage-five-cedis",
+      "catalogCode": "GH-MNY-047",
+      "name": "5 cedis note with Kwegyir Aggrey and Achimota School",
+      "otherNames": [
+        "Heritage Series 5 cedis"
+      ],
+      "kind": "Banknote",
+      "era": "from 1 December 2026",
+      "summary": "The 5 cedi note of the Heritage Series is about education. The front shows James Emman Kwegyir Aggrey (1875 to 1927), Aggrey of Africa, first vice-principal of Achimota, and the back Achimota School, which he founded with Governor Gordon Guggisberg and the Reverend Alec Fraser. The adinkra symbol is Nea Onnim No Sua A, Ohu: he who does not know can come to know by learning. The first print run spelt his name Kwekyir, an error the printer Giesecke+Devrient apologised for.",
+      "people": [
+        {
+          "name": "James Emman Kwegyir Aggrey",
+          "role": "educator shown on the front"
+        }
+      ],
+      "relatedIds": [
+        "mny-heritage-series",
+        "lif-kwegyir-aggrey",
+        "plc-achimota-school",
+        "art-adinkra-nea-onnim",
+        "wri-guggisberg-founder-of-achimota-1945",
+        "wri-ward-fraser-of-trinity-and-achimota",
+        "mny-five-cedis-2017"
+      ],
+      "sources": [
+        {
+          "title": "Heritage Series: five cedis",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/upgraded-series-2026/five-cedis/",
+          "year": "2026",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-heritage-ten-cedis",
+      "catalogCode": "GH-MNY-048",
+      "name": "10 cedis note with Annie Jiagge and the Supreme Court",
+      "otherNames": [
+        "Heritage Series 10 cedis"
+      ],
+      "kind": "Banknote",
+      "era": "from 1 December 2026",
+      "summary": "The 10 cedi note of the Heritage Series honours women in Ghana's judiciary. The front shows Annie Jiagge (1918 to 1996), Ghana's first woman judge, president of the Court of Appeal from 1980 to 1983 and one of the drafters of the United Nations declaration of 1967 on discrimination against women. The back shows the Supreme Court in Accra, and the adinkra symbol is Epa, the handcuffs, for law and justice.",
+      "people": [
+        {
+          "name": "Annie Jiagge",
+          "role": "judge shown on the front"
+        }
+      ],
+      "relatedIds": [
+        "mny-heritage-series",
+        "lif-annie-jiagge",
+        "art-adinkra-epa",
+        "mny-twenty-cedis-2007"
+      ],
+      "sources": [
+        {
+          "title": "Heritage Series: ten cedis",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/upgraded-series-2026/ten-cedis/",
+          "year": "2026",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-heritage-twenty-cedis",
+      "catalogCode": "GH-MNY-049",
+      "name": "20 cedis note with Ephraim Amu and the National Theatre",
+      "otherNames": [
+        "Heritage Series 20 cedis"
+      ],
+      "kind": "Banknote",
+      "era": "from 1 December 2026",
+      "summary": "The 20 cedi note of the Heritage Series is about arts and culture. The front shows the composer and teacher Ephraim Amu (1899 to 1995), who joined African rhythm and melody to Western technique and wrote the song regarded as Ghana's unofficial national anthem, and the back the National Theatre in Accra. The adinkra symbol is Dono, the drum, for praise and rhythm. Amu and the theatre had appeared together before, on the 20,000 cedi note of 2002.",
+      "people": [
+        {
+          "name": "Ephraim Amu",
+          "role": "composer shown on the front"
+        }
+      ],
+      "relatedIds": [
+        "mny-heritage-series",
+        "lif-ephraim-amu",
+        "mus-ephraim-amu",
+        "plc-national-theatre",
+        "art-adinkra-dono",
+        "mny-twenty-thousand-cedis-2002"
+      ],
+      "sources": [
+        {
+          "title": "Heritage Series: twenty cedis",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/upgraded-series-2026/twenty-cedis/",
+          "year": "2026",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-heritage-fifty-cedis",
+      "catalogCode": "GH-MNY-050",
+      "name": "50 cedis note with Theodosia Okoh and Jubilee House",
+      "otherNames": [
+        "Heritage Series 50 cedis"
+      ],
+      "kind": "Banknote",
+      "era": "from 1 December 2026",
+      "summary": "The 50 cedi note of the Heritage Series is given to nationalism. The front shows Theodosia Salome Okoh (1922 to 2015), who designed the national flag in 1957 and later led the Ghana Hockey Federation, and the back Jubilee House, the President's office and home in Accra, first named Golden Jubilee House for the fiftieth year of independence and completed in 2008. The adinkra symbol is Fawohodie, independence.",
+      "people": [
+        {
+          "name": "Theodosia Okoh",
+          "role": "designer of the flag, shown on the front"
+        }
+      ],
+      "relatedIds": [
+        "mny-heritage-series",
+        "lif-theodosia-okoh",
+        "art-adinkra-fawohodie",
+        "mny-hundred-and-two-hundred-cedis-2019"
+      ],
+      "sources": [
+        {
+          "title": "Heritage Series: fifty cedis",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/upgraded-series-2026/fifty-cedis/",
+          "year": "2026",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-heritage-hundred-cedis",
+      "catalogCode": "GH-MNY-051",
+      "name": "100 cedis note with Kofi Annan",
+      "otherNames": [
+        "Heritage Series 100 cedis"
+      ],
+      "kind": "Banknote",
+      "era": "from 1 December 2026",
+      "summary": "The 100 cedi note of the Heritage Series takes progress through peace as its theme. The front shows Kofi Annan (1938 to 2018), Secretary-General of the United Nations, and the back the Kofi Annan International Peacekeeping Training Centre in Accra, a place of training, education and research in peacekeeping and the settling of conflicts. The adinkra symbol is Bi Nka Bi, no one should bite another.",
+      "people": [
+        {
+          "name": "Kofi Annan",
+          "role": "diplomat shown on the front"
+        }
+      ],
+      "relatedIds": [
+        "mny-heritage-series",
+        "lif-kofi-annan",
+        "art-adinkra-bi-nka-bi"
+      ],
+      "sources": [
+        {
+          "title": "Heritage Series: one hundred cedis",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/upgraded-series-2026/one-hundred-cedis/",
+          "year": "2026",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Kofi Annan International Peacekeeping Training Centre",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kofi_Annan_International_Peacekeeping_Training_Centre",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-heritage-two-hundred-cedis",
+      "catalogCode": "GH-MNY-052",
+      "name": "200 cedis note with Nkrumah and his mausoleum",
+      "otherNames": [
+        "Heritage Series 200 cedis"
+      ],
+      "kind": "Banknote",
+      "era": "from 1 December 2026",
+      "summary": "The 200 cedi note, the highest of the Heritage Series, is about sovereignty. The front shows Kwame Nkrumah (1909 to 1972) and the back the Kwame Nkrumah Mausoleum in Accra, designed by Don Arthur and completed in 1992, whose shape the Bank of Ghana compares to an upturned state sword, a sign of peace, or an upturned tree. The adinkra symbol is Adinkrahene, the king of the adinkra symbols.",
+      "people": [
+        {
+          "name": "Kwame Nkrumah",
+          "role": "first president, shown on the front"
+        },
+        {
+          "name": "Don Arthur",
+          "role": "architect of the mausoleum"
+        }
+      ],
+      "relatedIds": [
+        "mny-heritage-series",
+        "lif-kwame-nkrumah",
+        "plc-nkrumah-memorial-park",
+        "art-adinkra-adinkrahene",
+        "mny-first-cedi-notes-1965",
+        "mny-two-cedis-2010"
+      ],
+      "sources": [
+        {
+          "title": "Heritage Series: two hundred cedis",
+          "institution": "Bank of Ghana",
+          "url": "https://www.bog.gov.gh/bank-notes-coins/upgraded-series-2026/two-hundred-cedis/",
+          "year": "2026",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-nkrumah-coins-1958",
+      "catalogCode": "GH-MNY-053",
+      "name": "Nkrumah coins of 1958",
+      "otherNames": [
+        "Ghana pound coins"
+      ],
+      "kind": "Coin",
+      "era": "1958 to 1965",
+      "summary": "The first coins of independent Ghana, dated 1958, carry the head of Prime Minister Kwame Nkrumah with the Latin words CIVITATIS GHANIENSIS CONDITOR, founder of the Ghanaian state, and on the other side a five-pointed star with GHANA 1958 and the value. They were the bronze halfpenny and penny and the cupronickel threepence, sixpence, shilling and two shillings, and the threepence was scalloped. Putting the head of the country's own leader where the British monarch had been was the point of the coins.",
+      "body": [
+        "The Smithsonian's examples of the threepence and shilling show the initials P.V. below the portrait. The penny weighs 5.7 grams and is 25.5 millimetres across, and the two shillings 8.9 grams and 26.5 millimetres. The Bank of Ghana says the penny was allowed to circulate for a while alongside the pesewa after the cedi replaced the pound in 1965."
+      ],
+      "people": [
+        {
+          "name": "Kwame Nkrumah",
+          "role": "prime minister shown on the coins"
+        }
+      ],
+      "relatedIds": [
+        "mny-ghana-pound",
+        "mny-ten-shillings-1958",
+        "mny-first-cedi-coins-1965",
+        "lif-kwame-nkrumah"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian pound",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_pound",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "3 Pence, Ghana, 1958",
+          "institution": "National Museum of American History, Smithsonian Institution",
+          "url": "https://collections.si.edu/search/detail/edanmdm:nmah_1915828",
+          "license": "CC0"
+        },
+        {
+          "title": "1 Shilling, Ghana, 1958",
+          "institution": "National Museum of American History, Smithsonian Institution",
+          "url": "https://collections.si.edu/search/detail/edanmdm:nmah_1915829",
+          "license": "CC0"
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-ten-shillings-1958",
+      "catalogCode": "GH-MNY-054",
+      "name": "Independence ten shillings of 1958",
+      "kind": "Coin",
+      "era": "1958",
+      "summary": "A silver ten shilling coin was struck in 1958 to mark Ghana's independence. Like the circulating coins it shows Nkrumah's head facing right with CIVITATIS GHANIENSIS CONDITOR and the initials P.V., and a star on the back with GHANA 1958 TEN SHILLINGS, but its edge is lettered INDEPENDENCE OF GHANA 6 MARCH 1957. It is 38.6 millimetres across. Wikipedia counts it among the commemorative shilling issues of 1958 rather than the coins in daily use.",
+      "body": [
+        "A proof of the coin is in the National Numismatic Collection of the Smithsonian Institution."
+      ],
+      "people": [
+        {
+          "name": "Kwame Nkrumah",
+          "role": "shown on the coin"
+        }
+      ],
+      "relatedIds": [
+        "mny-nkrumah-coins-1958",
+        "mny-independence-stamps-1957",
+        "lif-kwame-nkrumah",
+        "plc-black-star-square"
+      ],
+      "sources": [
+        {
+          "title": "10 Shillings, Proof, Ghana, 1958",
+          "institution": "National Museum of American History, Smithsonian Institution",
+          "url": "https://collections.si.edu/search/detail/edanmdm:nmah_1911196",
+          "license": "CC0"
+        },
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-republic-day-coin-1960",
+      "catalogCode": "GH-MNY-055",
+      "name": "Republic Day two pounds of 1960",
+      "kind": "Coin",
+      "era": "1960",
+      "summary": "When Ghana became a republic on 1 July 1960, a gold two pound coin was struck in London for the day. The front shows Nkrumah's head with the words KWAME NKRUMAH FIRST PRESIDENT OF GHANA and the initials CT. The back shows two eagles on either side of an orb with a cross, a star above it, and the words 1ST JULY 1960 REPUBLIC DAY. It is 28.3 millimetres across.",
+      "body": [
+        "The Smithsonian's example came from Mark B. Aaku. Wikipedia says the Bank of Ghana issued commemorative pounds from 1958 to 1977 and that it is unclear whether they were treated as legal tender or as medallions."
+      ],
+      "people": [
+        {
+          "name": "Kwame Nkrumah",
+          "role": "first president, shown on the front"
+        }
+      ],
+      "relatedIds": [
+        "mny-republic-stamps-1960",
+        "lif-kwame-nkrumah",
+        "mny-ghana-pound"
+      ],
+      "sources": [
+        {
+          "title": "2 Pounds, Ghana, 1960",
+          "institution": "National Museum of American History, Smithsonian Institution",
+          "url": "https://collections.si.edu/search/detail/edanmdm:nmah_1911260",
+          "license": "CC0"
+        },
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-first-cedi-coins-1965",
+      "catalogCode": "GH-MNY-056",
+      "name": "Nkrumah pesewa coins of 1965",
+      "otherNames": [
+        "First cedi coins"
+      ],
+      "kind": "Coin",
+      "era": "19 July 1965 to 1967",
+      "summary": "The first pesewa coins, issued on 19 July 1965 with the decimal cedi, were 5, 10, 25 and 50 pesewas in cupronickel. Nkrumah, now president, is shown in a robe with CIVITATIS GHANIENSIS CONDITOR KWAME NKRUMAH around him, and the other side has a star with the value and 1965. The 5 pesewas was scalloped, as the Bank of Ghana's pictures show, and the Smithsonian's 50 pesewas carries the initials C. T. The coins were withdrawn with the notes after the coup of 1966.",
+      "body": [
+        "The 50 pesewas weighs 13.9 grams and is 32 millimetres across, the size of a large British coin. The Smithsonian's set was given by the Bank of Ghana."
+      ],
+      "people": [
+        {
+          "name": "Kwame Nkrumah",
+          "role": "president shown on the coins"
+        }
+      ],
+      "relatedIds": [
+        "mny-first-cedi",
+        "mny-pesewa",
+        "mny-nkrumah-coins-1958",
+        "mny-new-cedi-coins-1967",
+        "lif-kwame-nkrumah"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "50 Pesewas, Ghana, 1965",
+          "institution": "National Museum of American History, Smithsonian Institution",
+          "url": "https://collections.si.edu/search/detail/edanmdm:nmah_1915887",
+          "license": "CC0"
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-new-cedi-coins-1967",
+      "catalogCode": "GH-MNY-057",
+      "name": "Pesewa coins of 1967 with drums and cocoa",
+      "otherNames": [
+        "New cedi coins"
+      ],
+      "kind": "Coin",
+      "era": "1967 to 1979",
+      "summary": "The coins issued with the new cedi in 1967 replaced Nkrumah's head with symbols of Ghana. The bronze half pesewa and 1 pesewa show a pair of adowa drums, and the cupronickel 2½, 5, 10 and 20 pesewas show cocoa pods, with GHANA and the motto FREEDOM AND JUSTICE. The other side carries a star on the bronze coins and the shield from the coat of arms on the others. Wikipedia gives 1967 to 1979 as the years of issue of the 1, 10 and 20 pesewas.",
+      "body": [
+        "The Smithsonian's 5 pesewas of 1975 shows four cocoa pods. The 20 pesewas weighs 11.2 grams and is 28 millimetres across."
+      ],
+      "relatedIds": [
+        "mny-new-cedi",
+        "mny-1967-change-of-notes",
+        "mny-pesewa",
+        "nat-cocoa-tree",
+        "rhy-adowa",
+        "mny-cedi-coins-1979-1984"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "5 Pesewas, Ghana, 1975",
+          "institution": "National Museum of American History, Smithsonian Institution",
+          "url": "https://collections.si.edu/search/detail/edanmdm:nmah_1937413",
+          "license": "CC0"
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-cedi-coins-1979-1984",
+      "catalogCode": "GH-MNY-058",
+      "name": "Cowrie and drum coins of 1979 and 1984",
+      "otherNames": [
+        "1 cedi cowrie coin"
+      ],
+      "kind": "Coin",
+      "era": "1979 to 2007",
+      "summary": "In 1979 the cedi became a coin for the first time, a seven-sided brass piece showing a single cowrie shell, the money the cedi is named after, with GHANA FREEDOM AND JUSTICE, and the shield of the coat of arms on the back. A 50 pesewa coin with cocoa pods came out at the same time. A brass 5 cedi coin with two adowa drums followed in 1984. The Bank of Ghana's account says that by 1986 the 1, 5, 10 and 20 cedi notes had all been replaced by coins.",
+      "body": [
+        "The 1979 coin weighed 11.9 grams and was 30 millimetres across, while the Smithsonian's round 1 cedi of 1984 is 20 millimetres across and its 5 cedis 22.5 millimetres. The museum's label notes that the cowrie on the coin was a form of money used in the region before colonial rule."
+      ],
+      "relatedIds": [
+        "mny-cowries",
+        "mny-new-cedi",
+        "mny-new-cedi-coins-1967",
+        "mny-cedi-coins-1991-1997",
+        "rhy-adowa"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "1 Cedi, Ghana, 1984",
+          "institution": "National Museum of American History, Smithsonian Institution",
+          "url": "https://collections.si.edu/search/detail/edanmdm:nmah_1121723",
+          "license": "CC0"
+        },
+        {
+          "title": "5 Cedis, Ghana, 1984",
+          "institution": "National Museum of American History, Smithsonian Institution",
+          "url": "https://collections.si.edu/search/detail/edanmdm:nmah_1121722",
+          "license": "CC0"
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-cedi-coins-1991-1997",
+      "catalogCode": "GH-MNY-059",
+      "name": "Cedi coins of the 1990s",
+      "kind": "Coin",
+      "era": "1991 to 2007",
+      "summary": "As the cedi lost value, notes of 10 to 500 cedis were replaced by coins. The Bank of Ghana turned its 50 and 100 cedi notes into coins in 1991 and its 200 and 500 cedi notes in 1994, while Wikipedia gives 1991 for the 10 to 100 cedi coins and 1996 for the 200 and 500. The coins pictured by the Bank repeat the old designs, cocoa pods on the 10 and 100 cedis, a cowrie on the 20 and 200, and a pair of drums on the 50 and 500, with the shield of the coat of arms on the back; the 100 cedis is made of two metals. All six were in use until 2007, though the 10 and 20 cedi coins, worth a tenth or a fifth of a US cent, were seldom seen.",
+      "relatedIds": [
+        "mny-cedi-coins-1979-1984",
+        "mny-cowries",
+        "mny-2007-redenomination"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-ghana-cedi-coins-2007",
+      "catalogCode": "GH-MNY-060",
+      "name": "Ghana pesewa coins of 2007",
+      "otherNames": [
+        "Ghana cedi coins"
+      ],
+      "kind": "Coin",
+      "era": "July 2007 to today",
+      "summary": "The coins of the redenominated cedi, issued from July 2007, are 1, 5, 10, 20 and 50 pesewas and 1 cedi, each with the full coat of arms and GHANA 2007 on one side. The 1 pesewa, in copper-plated steel, shows the Adomi Bridge, the 10 pesewas an open book, the 20 pesewas cocoa pods with one split to show the beans, the 50 pesewas a woman, and the two-metal 1 cedi the scales of justice. One new pesewa was worth 100 old cedis.",
+      "body": [
+        "The Bank of Ghana upgraded the 1 cedi coin in December 2022 with new features but kept the scales. Because the 1 pesewa now buys almost nothing it is rarely seen."
+      ],
+      "relatedIds": [
+        "mny-ghana-cedi",
+        "mny-pesewa",
+        "mny-2007-redenomination",
+        "plc-adomi-bridge",
+        "nat-cocoa-tree",
+        "mny-two-thousand-cedis-1994",
+        "mny-two-cedi-coin-2019"
+      ],
+      "sources": [
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Ghana 1 pesewa 2007, Adomi Bridge",
+          "institution": "CGB Numismatique Paris",
+          "url": "https://www.cgbfr.com/ghana-1-pesewa-embleme-pont-dadomi-2007-spl,fwo_291337,a.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "20 pesewas 2007 (NGC MS 66), in the set 60 Years of Ghana's Coinage",
+          "institution": "NGC Collectors Society",
+          "url": "https://coins.www.collectors-society.com/WCM/CoinView.aspx?sc=602078",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-two-cedi-coin-2019",
+      "catalogCode": "GH-MNY-061",
+      "name": "2 cedi coin of 2019",
+      "kind": "Coin",
+      "era": "2019 to today",
+      "summary": "The Bank of Ghana announced a 2 cedi coin on 29 November 2019, with the 100 and 200 cedi notes, and began to replace the 2 cedi note with it in 2021. The Bank of Ghana's pictures show a many-sided coin of two metals, with the coat of arms and the date on one side and a building on the other. Wikipedia says the 1 and 2 cedi notes were to be replaced by coins to reduce costs, and the Bank speaks of convenience and of saving on printing cash.",
+      "body": [
+        "In December 2022 the Bank also issued an upgraded 1 cedi coin dated 2022, keeping the scales of justice of the 2007 design. From September 2021 the Bank began withdrawing the 1 and 2 cedi notes."
+      ],
+      "relatedIds": [
+        "mny-ghana-cedi-coins-2007",
+        "mny-two-cedis-2010",
+        "mny-hundred-and-two-hundred-cedis-2019"
+      ],
+      "sources": [
+        {
+          "title": "Evolution of the local currency: sixty-six years after independence",
+          "institution": "Bank of Ghana, published by the Daily Graphic",
+          "url": "https://www.graphic.com.gh/images/2023/mar/03/Evolution_of_the_Local_Currency_Sixty-Six_Years_after_Independence.pdf",
+          "year": "2023",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Ghanaian cedi",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghanaian_cedi",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-gold-coast-post-1853",
+      "catalogCode": "GH-MNY-062",
+      "name": "Gold Coast post office to Ghana Post",
+      "otherNames": [
+        "Ghana Post Company Limited",
+        "Ghana Posts and Telecommunications"
+      ],
+      "kind": "Event",
+      "era": "1853 to today",
+      "summary": "A British postal service began at Cape Coast Castle in 1853, while the Gold Coast was still run from Sierra Leone and its mail went by way of Freetown. Wikipedia's history of Ghana Post dates the colonial Post and Telecommunications Department to 1854. In 1974 the department became a corporation, Ghana Posts and Telecommunications, and in 1993 the telephone side was split off, leaving Ghana Post, which became a company under Act 505 of 1995.",
+      "body": [
+        "Ghana Post still holds the legal monopoly on letters under 100 grams, issues the country's stamps and sells them to collectors through its philatelic bureau at the General Post Office in Accra."
+      ],
+      "relatedIds": [
+        "plc-cape-coast",
+        "plc-accra-general-post-office",
+        "mny-gold-coast-victoria-stamps-1875",
+        "mny-nkrumah-centenary-stamps"
+      ],
+      "sources": [
+        {
+          "title": "Postage stamps and postal history of Ghana",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Postage_stamps_and_postal_history_of_Ghana",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Ghana Post",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghana_Post",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "VRA launches stamps to honour Nkrumah",
+          "institution": "MyJoyOnline",
+          "url": "https://www.myjoyonline.com/vra-launches-stamps-to-honour-nkrumah/",
+          "year": "2010",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-gold-coast-victoria-stamps-1875",
+      "catalogCode": "GH-MNY-063",
+      "name": "First Gold Coast stamps, 1875",
+      "otherNames": [
+        "Queen Victoria keyplates"
+      ],
+      "kind": "Stamp",
+      "era": "1 July 1875 to 1902",
+      "summary": "The Gold Coast's first postage stamps came out on 1 July 1875, a year after it became a Crown Colony. They and the issues that followed until 1902 all show the profile of Queen Victoria facing left, framed by the words GOLD COAST and POSTAGE. The colony joined the Universal Postal Union in January 1879.",
+      "body": [
+        "Wilburn reproduces a 2½ penny of 1883 in blue and orange. He notes that Victorian rarities of the Gold Coast are worth far more to collectors than the stamps of the Nkrumah years."
+      ],
+      "people": [
+        {
+          "name": "Queen Victoria",
+          "role": "shown on the stamps"
+        }
+      ],
+      "relatedIds": [
+        "mny-gold-coast-post-1853",
+        "mny-judicial-revenue-stamps-1899",
+        "plc-cape-coast"
+      ],
+      "sources": [
+        {
+          "title": "Postage stamps and postal history of Ghana",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Postage_stamps_and_postal_history_of_Ghana",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Africa to the World! Nkrumah-era Philatelic Images of Emerging Ghana and Pan-Africanism, 1957-1966, by Kenneth Wilburn",
+          "institution": "African Studies Quarterly 13 (1-2), Center for African Studies, University of Florida",
+          "url": "https://journals.flvc.org/ASQ/article/download/136216/140757/262568",
+          "year": "2012",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-judicial-revenue-stamps-1899",
+      "catalogCode": "GH-MNY-064",
+      "name": "JUDICIAL revenue stamps of the Gold Coast",
+      "kind": "Stamp",
+      "era": "1899 to the early 1900s",
+      "summary": "Most fees in the colony were paid with stamps valid for both postage and revenue, so the Gold Coast issued only one kind of revenue-only stamp. These were postage designs printed in new colours and overprinted JUDICIAL, used to pay court fees. A Queen Victoria set came out in 1899 and an Edward VII set in 1903, and in 1907 some values from both sets were reprinted on white paper in place of yellow.",
+      "body": [
+        "High values such as the £2 stamp of 1921 were sold mainly for fiscal use rather than for letters."
+      ],
+      "relatedIds": [
+        "mny-gold-coast-victoria-stamps-1875"
+      ],
+      "sources": [
+        {
+          "title": "Revenue stamps of the Gold Coast",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Revenue_stamps_of_the_Gold_Coast",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-togo-occupation-overprints",
+      "catalogCode": "GH-MNY-065",
+      "name": "Gold Coast stamps overprinted for Togo",
+      "kind": "Stamp",
+      "era": "1914 to 1920",
+      "summary": "In August 1914 British troops from the Gold Coast and French troops from Dahomey invaded German Togo and held it until 1919. In the British zone, stamps of the Gold Coast were overprinted and used for the post. From 1922 the British zone was run as part of the Gold Coast.",
+      "relatedIds": [
+        "mny-gold-coast-victoria-stamps-1875",
+        "mny-gold-coast-post-1853"
+      ],
+      "sources": [
+        {
+          "title": "Postage stamps and postal history of Ghana",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Postage_stamps_and_postal_history_of_Ghana",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-war-savings-stamps-1943",
+      "catalogCode": "GH-MNY-066",
+      "name": "War savings stamps of the Gold Coast",
+      "kind": "Stamp",
+      "era": "Second World War",
+      "summary": "During the Second World War the Gold Coast issued war savings stamps of 1 penny and 6 pence. The stamps were registered in 1943, and examples survive in the Crown Agents archive in the British Library's philatelic collections.",
+      "relatedIds": [
+        "mny-british-west-african-pound"
+      ],
+      "sources": [
+        {
+          "title": "Postage stamps and postal history of Ghana",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Postage_stamps_and_postal_history_of_Ghana",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-gold-coast-pictorials-1948",
+      "catalogCode": "GH-MNY-067",
+      "name": "Gold Coast pictorial stamps of 1948",
+      "kind": "Stamp",
+      "era": "1 July 1948 to 1957",
+      "summary": "The definitive set of 1 July 1948 was the first to put Gold Coast scenes on the colony's stamps, among them talking drums, Lake Bosomtwe, surf boats and a cocoa farmer, alongside Christiansborg Castle, the mounted police and a manganese mine. Every stamp also carries the head of King George VI. Wilburn notes the set appeared seven months after Nkrumah came home and soon after he was jailed for anti-colonial protest.",
+      "body": [
+        "Ghana Place Names identifies the 4 penny as Lake Bosomtwe and the 3 penny as the Nsuta manganese mine near Tarkwa, whose picture was reused under Queen Elizabeth II and then overprinted for independence in 1957."
+      ],
+      "relatedIds": [
+        "plc-lake-bosomtwe",
+        "plc-osu-castle",
+        "ppl-nsuta",
+        "nat-cocoa-tree",
+        "mny-independence-overprints-1957"
+      ],
+      "sources": [
+        {
+          "title": "Africa to the World! Nkrumah-era Philatelic Images of Emerging Ghana and Pan-Africanism, 1957-1966, by Kenneth Wilburn",
+          "institution": "African Studies Quarterly 13 (1-2), Center for African Studies, University of Florida",
+          "url": "https://journals.flvc.org/ASQ/article/download/136216/140757/262568",
+          "year": "2012",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Places in perspective: postage stamps",
+          "institution": "Ghana Place Names",
+          "url": "https://sites.google.com/site/ghanaplacenames/places-in-perspective/postage-stamps",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-independence-stamps-1957",
+      "catalogCode": "GH-MNY-068",
+      "name": "Independence stamps of 6 March 1957",
+      "otherNames": [
+        "Nkrumah set of four"
+      ],
+      "kind": "Stamp",
+      "era": "6 March 1957",
+      "summary": "Ghana's first stamps, issued on Independence Day, put Kwame Nkrumah's head where the British monarch's had been, beside a map of Africa with Ghana marked and a large bird in flight, with the words GHANA INDEPENDENCE COMMEMORATION 6th MARCH 1957. They were designed by the Ghanaian artist Kofi Antubam. Nkrumah said that people who could not read would see an African like themselves on the stamps and know they were free.",
+      "body": [
+        "The Scott catalogue calls the bird a palm-nut vulture, while Agbenyega Adedze, a historian of Ghanaian stamps, identifies it as an eagle. The set of four sold so well to collectors abroad that it helped launch the American agency that went on to market Ghana's stamps."
+      ],
+      "people": [
+        {
+          "name": "Kofi Antubam",
+          "role": "designer"
+        },
+        {
+          "name": "Kwame Nkrumah",
+          "role": "shown on the stamps"
+        }
+      ],
+      "relatedIds": [
+        "lif-kofi-antubam",
+        "lif-kwame-nkrumah",
+        "mny-independence-overprints-1957",
+        "mny-stamp-agency-1957",
+        "mny-ten-shillings-1958"
+      ],
+      "sources": [
+        {
+          "title": "Africa to the World! Nkrumah-era Philatelic Images of Emerging Ghana and Pan-Africanism, 1957-1966, by Kenneth Wilburn",
+          "institution": "African Studies Quarterly 13 (1-2), Center for African Studies, University of Florida",
+          "url": "https://journals.flvc.org/ASQ/article/download/136216/140757/262568",
+          "year": "2012",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Postage stamps and postal history of Ghana",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Postage_stamps_and_postal_history_of_Ghana",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-independence-overprints-1957",
+      "catalogCode": "GH-MNY-069",
+      "name": "GHANA INDEPENDENCE overprints of 1957",
+      "kind": "Stamp",
+      "era": "March 1957",
+      "summary": "Alongside the new set, twelve Gold Coast definitives bearing Queen Elizabeth II were overprinted GHANA INDEPENDENCE 6th MARCH 1957 so that the old stock could carry the new name. One shows a map titled POSITION OF GOLD COAST with the Queen's head beside it. Collectors bought them expecting the overprints to be scarce.",
+      "relatedIds": [
+        "mny-independence-stamps-1957",
+        "mny-gold-coast-pictorials-1948",
+        "ppl-nsuta"
+      ],
+      "sources": [
+        {
+          "title": "Postage stamps and postal history of Ghana",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Postage_stamps_and_postal_history_of_Ghana",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Africa to the World! Nkrumah-era Philatelic Images of Emerging Ghana and Pan-Africanism, 1957-1966, by Kenneth Wilburn",
+          "institution": "African Studies Quarterly 13 (1-2), Center for African Studies, University of Florida",
+          "url": "https://journals.flvc.org/ASQ/article/download/136216/140757/262568",
+          "year": "2012",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Places in perspective: postage stamps",
+          "institution": "Ghana Place Names",
+          "url": "https://sites.google.com/site/ghanaplacenames/places-in-perspective/postage-stamps",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-stamp-agency-1957",
+      "catalogCode": "GH-MNY-070",
+      "name": "Ghana's stamp agency contract",
+      "otherNames": [
+        "Ghana Philatelic Agency",
+        "Inter-Governmental Philatelic Corporation"
+      ],
+      "kind": "Event",
+      "era": "1957 to the 1960s",
+      "summary": "At independence Ghana stopped using the Crown Agents in London for its stamps and gave the work to the Ghana Philatelic Agency of New York, founded by Manfred Lehmann. The contract, signed with the minister Krobo Edusei, covered planning, design, printing and sales to collectors. Ghana was the agency's first client; Togo followed in 1958, and by 1969 the country agencies had been joined into the Inter-Governmental Philatelic Corporation.",
+      "body": [
+        "Under the arrangement Nkrumah's government supplied the ideas and the agency passed them to its designers, about twenty-two of them between 1957 and 1966, who produced some 250 stamps. Wikipedia notes that the handling of the early issues hurt Ghana's standing with collectors."
+      ],
+      "people": [
+        {
+          "name": "Manfred Lehmann",
+          "role": "founder of the agency"
+        },
+        {
+          "name": "Krobo Edusei",
+          "role": "minister who signed the contract"
+        }
+      ],
+      "relatedIds": [
+        "mny-independence-stamps-1957",
+        "mny-pop-stamps-1989"
+      ],
+      "sources": [
+        {
+          "title": "Africa to the World! Nkrumah-era Philatelic Images of Emerging Ghana and Pan-Africanism, 1957-1966, by Kenneth Wilburn",
+          "institution": "African Studies Quarterly 13 (1-2), Center for African Studies, University of Florida",
+          "url": "https://journals.flvc.org/ASQ/article/download/136216/140757/262568",
+          "year": "2012",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Inter-Governmental Philatelic Corporation",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Inter-Governmental_Philatelic_Corporation",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Postage stamps and postal history of Ghana",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Postage_stamps_and_postal_history_of_Ghana",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-black-star-line-stamps-1957",
+      "catalogCode": "GH-MNY-071",
+      "name": "Black Star Line stamps of 1957",
+      "kind": "Stamp",
+      "era": "27 December 1957",
+      "summary": "Stamps issued on 27 December 1957 marked the start of the Black Star Line, Ghana's national shipping company, named after Marcus Garvey's earlier line. The design shows a cargo ship under a black star, with a flying fish beside it. Israel helped set up the line, as it did Ghana Airways.",
+      "relatedIds": [
+        "mny-ghana-airways-stamps-1958",
+        "lif-kwame-nkrumah"
+      ],
+      "sources": [
+        {
+          "title": "Africa to the World! Nkrumah-era Philatelic Images of Emerging Ghana and Pan-Africanism, 1957-1966, by Kenneth Wilburn",
+          "institution": "African Studies Quarterly 13 (1-2), Center for African Studies, University of Florida",
+          "url": "https://journals.flvc.org/ASQ/article/download/136216/140757/262568",
+          "year": "2012",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-ghana-airways-stamps-1958",
+      "catalogCode": "GH-MNY-072",
+      "name": "Ghana Airways stamps of 1958",
+      "kind": "Stamp",
+      "era": "15 July 1958",
+      "summary": "A set of 15 July 1958 marked the first flights of Ghana Airways. The 1s 3d stamp shows a four-engined airliner in a blue sky with the national flag at the corner. Wilburn reads it as Ghana flying out of colonial rule to meet other nations as an equal.",
+      "relatedIds": [
+        "mny-black-star-line-stamps-1957"
+      ],
+      "sources": [
+        {
+          "title": "Africa to the World! Nkrumah-era Philatelic Images of Emerging Ghana and Pan-Africanism, 1957-1966, by Kenneth Wilburn",
+          "institution": "African Studies Quarterly 13 (1-2), Center for African Studies, University of Florida",
+          "url": "https://journals.flvc.org/ASQ/article/download/136216/140757/262568",
+          "year": "2012",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-african-states-conference-stamps-1958",
+      "catalogCode": "GH-MNY-073",
+      "name": "Conference of Independent African States stamps",
+      "kind": "Stamp",
+      "era": "15 April 1958",
+      "summary": "When the independent African states met in Accra in April 1958, Ghana issued stamps showing a map of Africa wrapped in a ribbon reading CONFERENCE OF INDEPENDENT AFRICAN STATES, with ACCRA 1958 and a black star. From 1959 to 1963 Ghana followed it every 15 April with Africa Freedom Day stamps, which it was the only country to issue in 1960 and 1963.",
+      "body": [
+        "The 1960 Africa Freedom Day stamp shows the letter A of AFRICA made from the flags of independent states."
+      ],
+      "relatedIds": [
+        "mny-oau-stamps-1964-1965",
+        "lif-kwame-nkrumah"
+      ],
+      "sources": [
+        {
+          "title": "Africa to the World! Nkrumah-era Philatelic Images of Emerging Ghana and Pan-Africanism, 1957-1966, by Kenneth Wilburn",
+          "institution": "African Studies Quarterly 13 (1-2), Center for African Studies, University of Florida",
+          "url": "https://journals.flvc.org/ASQ/article/download/136216/140757/262568",
+          "year": "2012",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-nkrumah-visit-overprints-1958",
+      "catalogCode": "GH-MNY-074",
+      "name": "Prime Minister's visit overprints of 1958",
+      "kind": "Stamp",
+      "era": "18 July 1958",
+      "summary": "For Nkrumah's state visit to the United States and Canada in July 1958, where he met President Eisenhower and sought support for the Volta River Project, the first Nkrumah stamps were overprinted PRIME MINISTER'S VISIT U.S.A. AND CANADA. A postcard of Nkrumah in kente and a cover pairing him with Eisenhower were made for the trip.",
+      "relatedIds": [
+        "mny-independence-stamps-1957",
+        "mny-volta-river-project-stamps",
+        "lif-kwame-nkrumah"
+      ],
+      "sources": [
+        {
+          "title": "Africa to the World! Nkrumah-era Philatelic Images of Emerging Ghana and Pan-Africanism, 1957-1966, by Kenneth Wilburn",
+          "institution": "African Studies Quarterly 13 (1-2), Center for African Studies, University of Florida",
+          "url": "https://journals.flvc.org/ASQ/article/download/136216/140757/262568",
+          "year": "2012",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-un-day-stamps-1958",
+      "catalogCode": "GH-MNY-075",
+      "name": "United Nations Day stamps of 1958",
+      "kind": "Stamp",
+      "era": "24 October 1958",
+      "summary": "Ghana's United Nations Day stamps of 24 October 1958 show a black hand and a white hand clasped, with the UN emblem and a black star. Wilburn writes that Ghana was one of very few African states to mark the day on stamps that year. Guinea later issued its own version of the handshake.",
+      "relatedIds": [
+        "lif-kwame-nkrumah"
+      ],
+      "sources": [
+        {
+          "title": "Africa to the World! Nkrumah-era Philatelic Images of Emerging Ghana and Pan-Africanism, 1957-1966, by Kenneth Wilburn",
+          "institution": "African Studies Quarterly 13 (1-2), Center for African Studies, University of Florida",
+          "url": "https://journals.flvc.org/ASQ/article/download/136216/140757/262568",
+          "year": "2012",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-lincoln-stamps-1959",
+      "catalogCode": "GH-MNY-076",
+      "name": "Abraham Lincoln stamps of 1959",
+      "kind": "Stamp",
+      "era": "12 February 1959",
+      "summary": "For the 150th anniversary of Abraham Lincoln's birth, Ghana issued the first African stamps to honour him, on 12 February 1959. The 2s 6d shows Nkrumah in a Western suit in front of the Lincoln Memorial, and there was also a souvenir sheet. They were Ghana's first stamps to show a foreigner. Wilburn links them to Nkrumah's years at Lincoln University and to his search for American money for the Volta dam.",
+      "body": [
+        "A second Lincoln set followed in April 1965 for the centenary of his death."
+      ],
+      "relatedIds": [
+        "lif-kwame-nkrumah",
+        "mny-volta-river-project-stamps"
+      ],
+      "sources": [
+        {
+          "title": "Africa to the World! Nkrumah-era Philatelic Images of Emerging Ghana and Pan-Africanism, 1957-1966, by Kenneth Wilburn",
+          "institution": "African Studies Quarterly 13 (1-2), Center for African Studies, University of Florida",
+          "url": "https://journals.flvc.org/ASQ/article/download/136216/140757/262568",
+          "year": "2012",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-second-anniversary-stamps-1959",
+      "catalogCode": "GH-MNY-077",
+      "name": "Second anniversary of independence stamps",
+      "kind": "Stamp",
+      "era": "6 March 1959",
+      "summary": "The stamps for the second anniversary of independence include a ½d design of four adinkra symbols separated by strips of kente, under the words TRADITIONAL SYMBOLS, and a 2s stamp showing Ghana's position on a map of Africa with the flag and a palm tree. Wilburn thinks the symbols are versions of fofoo, mmomudwan and duafe.",
+      "relatedIds": [
+        "crf-asante-kente-weaving",
+        "mny-gye-nyame-stamps-1961"
+      ],
+      "sources": [
+        {
+          "title": "Africa to the World! Nkrumah-era Philatelic Images of Emerging Ghana and Pan-Africanism, 1957-1966, by Kenneth Wilburn",
+          "institution": "African Studies Quarterly 13 (1-2), Center for African Studies, University of Florida",
+          "url": "https://journals.flvc.org/ASQ/article/download/136216/140757/262568",
+          "year": "2012",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-gye-nyame-stamps-1961",
+      "catalogCode": "GH-MNY-078",
+      "name": "Gye Nyame stamps",
+      "kind": "Stamp",
+      "era": "1959 to 1961",
+      "summary": "Two designs from the general issue of 5 October 1959 were reissued on 29 April 1961 with the Akan words GYE NYAME, except God. The 3d shows the black adinkra symbol on green inside a kente border. Wilburn suggests the minister Krobo Edusei pressed for Asante symbols, and that the stamps helped make Gye Nyame a sign for all Ghanaians.",
+      "relatedIds": [
+        "art-adinkra-gye-nyame",
+        "mny-second-anniversary-stamps-1959",
+        "mny-five-hundred-cedis-1986"
+      ],
+      "sources": [
+        {
+          "title": "Africa to the World! Nkrumah-era Philatelic Images of Emerging Ghana and Pan-Africanism, 1957-1966, by Kenneth Wilburn",
+          "institution": "African Studies Quarterly 13 (1-2), Center for African Studies, University of Florida",
+          "url": "https://journals.flvc.org/ASQ/article/download/136216/140757/262568",
+          "year": "2012",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-republic-stamps-1960",
+      "catalogCode": "GH-MNY-079",
+      "name": "Republic Day and Founder's Day stamps",
+      "kind": "Stamp",
+      "era": "1960 to 1964",
+      "summary": "After Ghana became a republic on 1 July 1960, it issued stamps every Republic Day, 1 July, and every Founder's Day, 21 September, Nkrumah's birthday, from 1960 to 1964. They combine his portrait with the flag, the national seal, the black star and kente. The 1s 3d of Founder's Day 1963 shows him beside the word GHANA in bright letters above a row of dancers. No such issues were made in 1965, and the new government stopped them after the coup.",
+      "body": [
+        "Nkrumah appears on thirty-four of about 250 stamps of his time in office."
+      ],
+      "relatedIds": [
+        "lif-kwame-nkrumah",
+        "mny-republic-day-coin-1960",
+        "crf-asante-kente-weaving"
+      ],
+      "sources": [
+        {
+          "title": "Africa to the World! Nkrumah-era Philatelic Images of Emerging Ghana and Pan-Africanism, 1957-1966, by Kenneth Wilburn",
+          "institution": "African Studies Quarterly 13 (1-2), Center for African Studies, University of Florida",
+          "url": "https://journals.flvc.org/ASQ/article/download/136216/140757/262568",
+          "year": "2012",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-royal-visit-stamps",
+      "catalogCode": "GH-MNY-080",
+      "name": "Royal visit stamps of 1959 and 1961",
+      "kind": "Stamp",
+      "era": "1959 to 1961",
+      "summary": "Ghana marked the Duke of Edinburgh's visit with a stamp of 24 November 1959 and Queen Elizabeth II's visit with stamps and a souvenir sheet in November 1961. The Queen was only the second foreigner, after Lincoln, to get a souvenir sheet. Wilburn ties both to Nkrumah's efforts to win British money for the Volta River Project, which the United States joined in December 1961.",
+      "relatedIds": [
+        "rec-1961-movietone-queen-west-africa",
+        "rec-1959-pathe-duke-in-ghana-tema",
+        "mny-volta-river-project-stamps"
+      ],
+      "sources": [
+        {
+          "title": "Africa to the World! Nkrumah-era Philatelic Images of Emerging Ghana and Pan-Africanism, 1957-1966, by Kenneth Wilburn",
+          "institution": "African Studies Quarterly 13 (1-2), Center for African Studies, University of Florida",
+          "url": "https://journals.flvc.org/ASQ/article/download/136216/140757/262568",
+          "year": "2012",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-world-without-bomb-stamps-1962",
+      "catalogCode": "GH-MNY-081",
+      "name": "World Without the Bomb stamps",
+      "otherNames": [
+        "Accra Assembly stamps"
+      ],
+      "kind": "Stamp",
+      "era": "21 June 1962",
+      "summary": "Ghana issued these stamps for the Accra Assembly on a world without the bomb, held from 21 to 28 June 1962, after France had tested atomic bombs in the Sahara. On one, by Maxim Shamir, the mushroom cloud of an explosion takes the shape of a skull; on another, by M. Goaman, five continents surround a black star in a wreath. No other African country issued such a set.",
+      "body": [
+        "In 1960 Nkrumah had recalled Ghana's ambassador to France and called on African states to demand an end to tests on the continent."
+      ],
+      "people": [
+        {
+          "name": "Maxim Shamir",
+          "role": "designer"
+        },
+        {
+          "name": "M. Goaman",
+          "role": "designer"
+        }
+      ],
+      "relatedIds": [
+        "lif-kwame-nkrumah"
+      ],
+      "sources": [
+        {
+          "title": "Africa to the World! Nkrumah-era Philatelic Images of Emerging Ghana and Pan-Africanism, 1957-1966, by Kenneth Wilburn",
+          "institution": "African Studies Quarterly 13 (1-2), Center for African Studies, University of Florida",
+          "url": "https://journals.flvc.org/ASQ/article/download/136216/140757/262568",
+          "year": "2012",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-lumumba-stamps-1962",
+      "catalogCode": "GH-MNY-082",
+      "name": "Patrice Lumumba stamps of 1962",
+      "kind": "Stamp",
+      "era": "30 June 1962",
+      "summary": "Ghana issued a set on 30 June 1962 for the first anniversary of the death of Patrice Lumumba, the Congolese prime minister, who had been killed in February 1961. The 1s 3d shows his portrait in a circle. Lumumba had twice visited Accra, for the All-African People's Conference of December 1958 and for talks in August 1960.",
+      "relatedIds": [
+        "lif-kwame-nkrumah",
+        "mny-african-states-conference-stamps-1958"
+      ],
+      "sources": [
+        {
+          "title": "Africa to the World! Nkrumah-era Philatelic Images of Emerging Ghana and Pan-Africanism, 1957-1966, by Kenneth Wilburn",
+          "institution": "African Studies Quarterly 13 (1-2), Center for African Studies, University of Florida",
+          "url": "https://journals.flvc.org/ASQ/article/download/136216/140757/262568",
+          "year": "2012",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-tema-harbour-stamps-1962",
+      "catalogCode": "GH-MNY-083",
+      "name": "Tema harbour stamps of 1962",
+      "kind": "Stamp",
+      "era": "1962",
+      "summary": "A set of 1962 marked the opening of the port of Tema, built as part of Nkrumah's plan for industry and the Volta River Project. Ghana Place Names notes that only the 3d stamp draws the harbour with north at the top. The port later handled most of Ghana's sea trade, the rest going through Takoradi.",
+      "relatedIds": [
+        "ppl-tema",
+        "plc-takoradi-harbour",
+        "mny-volta-river-project-stamps"
+      ],
+      "sources": [
+        {
+          "title": "Places in perspective: postage stamps",
+          "institution": "Ghana Place Names",
+          "url": "https://sites.google.com/site/ghanaplacenames/places-in-perspective/postage-stamps",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Africa to the World! Nkrumah-era Philatelic Images of Emerging Ghana and Pan-Africanism, 1957-1966, by Kenneth Wilburn",
+          "institution": "African Studies Quarterly 13 (1-2), Center for African Studies, University of Florida",
+          "url": "https://journals.flvc.org/ASQ/article/download/136216/140757/262568",
+          "year": "2012",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-roosevelt-stamps-1963",
+      "catalogCode": "GH-MNY-084",
+      "name": "Eleanor Roosevelt stamps of 1963",
+      "kind": "Stamp",
+      "era": "10 December 1963",
+      "summary": "For the fifteenth anniversary of the Universal Declaration of Human Rights, Ghana issued four stamps on 10 December 1963 showing Eleanor Roosevelt, under the words THE RIGHTS OF MAN and DEFENDER OF HUMAN RIGHTS. Most African countries used the UN emblem or the scales of justice instead; only Ethiopia, Sudan, Guinea and Ghana chose her portrait.",
+      "relatedIds": [
+        "lif-kwame-nkrumah"
+      ],
+      "sources": [
+        {
+          "title": "Africa to the World! Nkrumah-era Philatelic Images of Emerging Ghana and Pan-Africanism, 1957-1966, by Kenneth Wilburn",
+          "institution": "African Studies Quarterly 13 (1-2), Center for African Studies, University of Florida",
+          "url": "https://journals.flvc.org/ASQ/article/download/136216/140757/262568",
+          "year": "2012",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-oau-stamps-1964-1965",
+      "catalogCode": "GH-MNY-085",
+      "name": "Organisation of African Unity stamps",
+      "kind": "Stamp",
+      "era": "1962 to 1965",
+      "summary": "Ghana marked each step towards African unity on stamps. An airmail stamp of March 1962 recalls the Casablanca conference, a set of 6 July 1964 shows the signing of the OAU charter with a quill and a map of Africa, and a set of 21 October 1965 marked the OAU summit in Accra, where Nkrumah became the organisation's chairman. The 1965 stamps are priced in pesewas, as the cedi had come in that July.",
+      "body": [
+        "The Accra summit was held about four months before Nkrumah was overthrown."
+      ],
+      "relatedIds": [
+        "rec-1965-ap-oau-conference-accra",
+        "rec-1963-movietone-addis-conference",
+        "rec-1961-movietone-casablanca-foreign-ministers",
+        "mny-first-cedi",
+        "lif-kwame-nkrumah"
+      ],
+      "sources": [
+        {
+          "title": "Africa to the World! Nkrumah-era Philatelic Images of Emerging Ghana and Pan-Africanism, 1957-1966, by Kenneth Wilburn",
+          "institution": "African Studies Quarterly 13 (1-2), Center for African Studies, University of Florida",
+          "url": "https://journals.flvc.org/ASQ/article/download/136216/140757/262568",
+          "year": "2012",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Places in perspective: postage stamps",
+          "institution": "Ghana Place Names",
+          "url": "https://sites.google.com/site/ghanaplacenames/places-in-perspective/postage-stamps",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-football-stamps-1959-1966",
+      "catalogCode": "GH-MNY-086",
+      "name": "Football stamps of the Nkrumah years",
+      "kind": "Stamp",
+      "era": "1959 to 1966",
+      "summary": "Ghana issued stamps for the West African football competitions on 15 October 1959 and for the African football competition on 15 November 1965. When the Black Stars kept the Africa Cup in November 1965, the stamps were overprinted BLACK STARS RETAIN AFRICA CUP 21st NOV. 1965 and put on sale on 7 February 1966. Wilburn sees them as an early use of sport to bind a nation together.",
+      "relatedIds": [
+        "spt-black-stars",
+        "spt-afcon-1965",
+        "spt-afcon-1963"
+      ],
+      "sources": [
+        {
+          "title": "Africa to the World! Nkrumah-era Philatelic Images of Emerging Ghana and Pan-Africanism, 1957-1966, by Kenneth Wilburn",
+          "institution": "African Studies Quarterly 13 (1-2), Center for African Studies, University of Florida",
+          "url": "https://journals.flvc.org/ASQ/article/download/136216/140757/262568",
+          "year": "2012",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-volta-river-project-stamps",
+      "catalogCode": "GH-MNY-087",
+      "name": "Volta River Project stamps of 1966",
+      "otherNames": [
+        "Akosombo stamps"
+      ],
+      "kind": "Stamp",
+      "era": "22 January 1966",
+      "summary": "The set issued on 22 January 1966, the day the Akosombo Dam and power station were opened, was printed by Enschedé. The 24p shows water pouring through giant white letters spelling GHANA, as if over a spillway, and two other values show a worker before the dam, one facing east and one west. A month later Nkrumah was overthrown.",
+      "body": [
+        "The dam was the centre of the Volta River Project, which also built the harbour at Tema and moved about 80,000 people from the land the lake would cover. Ghana Place Names describes a later set of 1967 on Akosombo and the Adomi Bridge."
+      ],
+      "relatedIds": [
+        "plc-akosombo-dam",
+        "nat-volta-river",
+        "plc-adomi-bridge",
+        "mny-one-cedi-2007",
+        "mny-nkrumah-centenary-stamps"
+      ],
+      "sources": [
+        {
+          "title": "Africa to the World! Nkrumah-era Philatelic Images of Emerging Ghana and Pan-Africanism, 1957-1966, by Kenneth Wilburn",
+          "institution": "African Studies Quarterly 13 (1-2), Center for African Studies, University of Florida",
+          "url": "https://journals.flvc.org/ASQ/article/download/136216/140757/262568",
+          "year": "2012",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Places in perspective: postage stamps",
+          "institution": "Ghana Place Names",
+          "url": "https://sites.google.com/site/ghanaplacenames/places-in-perspective/postage-stamps",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-revolution-stamps-1967",
+      "catalogCode": "GH-MNY-088",
+      "name": "Stamps of the National Liberation Council",
+      "kind": "Stamp",
+      "era": "1967 to 1970",
+      "summary": "The soldiers and police who overthrew Nkrumah used stamps to justify their rule. They marked the first and second anniversaries of the 24 February revolution in 1967 and 1968, mourned Lieutenant-General Emmanuel Kotoka, killed in a failed coup in April 1967, with a portrait set in 1968, paired J. B. Danquah with Martin Luther King for Human Rights Year in 1969, and opened Kotoka Airport on stamps in 1970.",
+      "body": [
+        "Ghana Place Names adds a set for the first Ghana International Trade Fair, delayed by the coup and opened in 1967 by General J. A. Ankrah, priced in new pesewas."
+      ],
+      "people": [
+        {
+          "name": "Emmanuel Kotoka",
+          "role": "shown on the 1968 set"
+        }
+      ],
+      "relatedIds": [
+        "rec-1967-ap-death-of-kotoka",
+        "rec-1969-pathe-kotoka-statue",
+        "lif-jb-danquah",
+        "mny-1967-change-of-notes"
+      ],
+      "sources": [
+        {
+          "title": "Africa to the World! Nkrumah-era Philatelic Images of Emerging Ghana and Pan-Africanism, 1957-1966, by Kenneth Wilburn",
+          "institution": "African Studies Quarterly 13 (1-2), Center for African Studies, University of Florida",
+          "url": "https://journals.flvc.org/ASQ/article/download/136216/140757/262568",
+          "year": "2012",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Places in perspective: postage stamps",
+          "institution": "Ghana Place Names",
+          "url": "https://sites.google.com/site/ghanaplacenames/places-in-perspective/postage-stamps",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-pop-stamps-1989",
+      "catalogCode": "GH-MNY-089",
+      "name": "Ghana's popular culture stamps",
+      "kind": "Stamp",
+      "era": "1989 onwards",
+      "summary": "From 1989 Ghana's stamp programme turned to subjects that sell to collectors abroad, a practice associated with its agency, the Inter-Governmental Philatelic Corporation. Japanese paintings, Shakespeare, the Beatles, Sylvester Stallone and Mickey Mouse appeared on Ghanaian stamps between 1989 and 1998. Wilburn counts only three later appearances by Nkrumah: in a set of national leaders in 1980, for a Non-Aligned ministers' conference in Accra in 1991, and by name only for the fiftieth year of the Kwame Nkrumah University of Science and Technology in 2001.",
+      "relatedIds": [
+        "mny-stamp-agency-1957",
+        "lif-kwame-nkrumah"
+      ],
+      "sources": [
+        {
+          "title": "Africa to the World! Nkrumah-era Philatelic Images of Emerging Ghana and Pan-Africanism, 1957-1966, by Kenneth Wilburn",
+          "institution": "African Studies Quarterly 13 (1-2), Center for African Studies, University of Florida",
+          "url": "https://journals.flvc.org/ASQ/article/download/136216/140757/262568",
+          "year": "2012",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Inter-Governmental Philatelic Corporation",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Inter-Governmental_Philatelic_Corporation",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-festival-stamps-2006",
+      "catalogCode": "GH-MNY-090",
+      "name": "Festival stamps of 2006",
+      "kind": "Stamp",
+      "era": "2006",
+      "summary": "A set of festival stamps in 2006 includes the Akwantukese of New Juaben, held each November at Koforidua. The festival recalls the move of the Juaben people from Asante to the Eastern Region in the 1870s, after civil wars.",
+      "relatedIds": [
+        "fest-akwantukese",
+        "ppl-new-juaben",
+        "ppl-juaben"
+      ],
+      "sources": [
+        {
+          "title": "Places in perspective: postage stamps",
+          "institution": "Ghana Place Names",
+          "url": "https://sites.google.com/site/ghanaplacenames/places-in-perspective/postage-stamps",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-jubilee-stamps-2007",
+      "catalogCode": "GH-MNY-091",
+      "name": "Golden jubilee stamps of 2007",
+      "kind": "Stamp",
+      "era": "2007",
+      "summary": "For fifty years of independence in 2007, Ghana issued commemorative stamps on Ghanaian places and subjects. One shows the Aburi Botanical Gardens in Akuapem, begun in 1889, whose first curator, William Crowther, came from Kew in 1890. A stamp of 2008 priced at GH₵1 marks the Ahmadiyya centenary with a hospital at Daboase in the Western Region.",
+      "relatedIds": [
+        "plc-aburi-botanical-gardens",
+        "wri-evans-aburi-gardens-catalogue",
+        "mny-2007-redenomination"
+      ],
+      "sources": [
+        {
+          "title": "Places in perspective: postage stamps",
+          "institution": "Ghana Place Names",
+          "url": "https://sites.google.com/site/ghanaplacenames/places-in-perspective/postage-stamps",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-nkrumah-centenary-stamps",
+      "catalogCode": "GH-MNY-092",
+      "name": "VRA stamps for the Nkrumah centenary",
+      "kind": "Stamp",
+      "era": "March 2010",
+      "summary": "In March 2010 the Volta River Authority launched four stamps for the centenary of Nkrumah's birth and for its own founding. They show the Akosombo Dam, the refitted Akosombo generating station, the Kpong Dam, and the thermal plants at Tema and Takoradi. Ghana Post printed them, and they were sold at post offices and at the philatelic bureau at the General Post Office in Accra.",
+      "body": [
+        "Professor Akilagpa Sawyerr, chairman of the VRA board and of the centenary committee, spoke at the launch with the VRA chief executive Kwaku Andoh Awortwi and Nicholas Dery of Ghana Post."
+      ],
+      "people": [
+        {
+          "name": "Akilagpa Sawyerr",
+          "role": "chairman of the VRA board"
+        }
+      ],
+      "relatedIds": [
+        "plc-akosombo-dam",
+        "mny-volta-river-project-stamps",
+        "mny-two-cedis-2010",
+        "plc-accra-general-post-office",
+        "lif-kwame-nkrumah"
+      ],
+      "sources": [
+        {
+          "title": "VRA launches stamps to honour Nkrumah",
+          "institution": "MyJoyOnline",
+          "url": "https://www.myjoyonline.com/vra-launches-stamps-to-honour-nkrumah/",
+          "year": "2010",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-mills-stamps-2013",
+      "catalogCode": "GH-MNY-093",
+      "name": "John Atta Mills stamps of 2013",
+      "kind": "Stamp",
+      "era": "9 October 2013",
+      "summary": "On World Post Day, 9 October 2013, the Postal and Courier Services Regulatory Commission launched stamps in memory of President John Evans Atta Mills, who had died in office in 2012. They tell his life from his birth through his academic career to the presidency. His brother, Dr Cadman Mills, unveiled them with the communications minister, Edward Omane-Boamah.",
+      "relatedIds": [
+        "lif-john-atta-mills",
+        "rec-2012-ap-death-of-mills",
+        "rec-2012-ap-mills-state-funeral"
+      ],
+      "sources": [
+        {
+          "title": "Mills commemorative stamps launched",
+          "institution": "Graphic Online",
+          "url": "https://www.graphic.com.gh/news/general-news/mills-commemorative-stamps-launched.html",
+          "year": "2013",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-otumfuo-jubilee-stamps-2024",
+      "catalogCode": "GH-MNY-094",
+      "name": "Asantehene silver jubilee stamps",
+      "otherNames": [
+        "Crypto stamps"
+      ],
+      "kind": "Stamp",
+      "era": "May 2024",
+      "summary": "For the twenty-fifth year of Otumfuo Osei Tutu II on the Golden Stool, Ghana Post issued ordinary, definitive and commemorative stamps in May 2024, with an album, framed gold stamps and postcards. It also issued crypto stamps, digital pictures of the Asantehene that can be traded as tokens, which Ghana Post's managing director, Bice Osei Kuffour, called the first in Africa. The Mamponghene, Osei Bonsu II, spoke for the king at the launch, and some framed gold stamps were auctioned.",
+      "people": [
+        {
+          "name": "Otumfuo Osei Tutu II",
+          "role": "Asantehene shown on the stamps"
+        }
+      ],
+      "relatedIds": [
+        "lif-osei-tutu-ii",
+        "mny-gold-coast-post-1853"
+      ],
+      "sources": [
+        {
+          "title": "Ghana Post unveils crypto stamp as event marks Asantehene's 25th anniversary",
+          "institution": "Graphic Online",
+          "url": "https://graphic.com.gh/news/general-news/ghana-news-ghana-post-unveils-crypto-stamp-event-marks-asantehenes-25th-anniversary.html",
+          "year": "2024",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-bank-of-british-west-africa",
+      "catalogCode": "GH-MNY-095",
+      "name": "Bank of British West Africa in the Gold Coast",
+      "otherNames": [
+        "BBWA",
+        "Bank of West Africa",
+        "Standard Chartered Bank Ghana"
+      ],
+      "kind": "Event",
+      "era": "1896 to 1985",
+      "summary": "The Bank of British West Africa, formed in 1893 with the help of the Elder Dempster shipping line, opened a branch in Accra in 1896. At first its main business was bringing in silver coin, which it alone supplied, and as the only bank in the colony it acted as a central bank. It opened at Sekondi in 1902, Obuasi in 1905 and Kumasi in 1906, and lost its central banking role in 1953, when the government set up the Bank of the Gold Coast.",
+      "body": [
+        "The bank became the Bank of West Africa in 1957, passed to Standard Bank in 1965 and became Standard Chartered Bank Ghana on 1 January 1985. Agnes Oforiwa Tagoe-Quarcoopome, the trader on the Heritage Series 1 cedi note, was the first Makola market woman to open an account with the bank, by then called Standard Bank of West Africa."
+      ],
+      "relatedIds": [
+        "mny-british-west-african-pound",
+        "mny-bank-of-ghana-founded",
+        "mny-heritage-one-cedi",
+        "plc-obuasi-gold-mine"
+      ],
+      "sources": [
+        {
+          "title": "Bank of British West Africa",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bank_of_British_West_Africa",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Agnes Oforiwa Tagoe-Quarcoopome",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Agnes_Oforiwa_Tagoe-Quarcoopome",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    },
+    {
+      "id": "mny-goldbod-2025",
+      "catalogCode": "GH-MNY-096",
+      "name": "Ghana Gold Board",
+      "otherNames": [
+        "GoldBod"
+      ],
+      "kind": "Event",
+      "era": "28 March 2025 to today",
+      "summary": "Parliament passed the act creating the Ghana Gold Board, known as GoldBod, on 28 March 2025, and President John Dramani Mahama signed it into law. The board is empowered to buy, assay, sell and export gold from licensed small-scale miners, with the aim of cutting smuggling and building up the country's gold reserves to steady the cedi. The 2025 budget gave it a revolving fund of 279 million US dollars to buy and export up to three tonnes of gold a week.",
+      "body": [
+        "Its board, inaugurated in May 2025, includes the Governor of the Bank of Ghana and representatives of the Minerals Commission, the Chamber of Mines and the small-scale miners."
+      ],
+      "relatedIds": [
+        "mny-gold-dust",
+        "mny-bank-of-ghana-founded",
+        "plc-obuasi-gold-mine",
+        "mny-heritage-series"
+      ],
+      "sources": [
+        {
+          "title": "Ghana Gold Board",
+          "institution": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghana_Gold_Board",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "regionIds": [],
+      "peopleIds": []
+    }
+  ]
+}
