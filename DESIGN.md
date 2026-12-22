@@ -127,7 +127,7 @@ The page is quiet so that the records are loud. There are no cards, panels or ti
 Light is the first theme and dark is a full second one behind the toggle. Four looks are ruled out by the owner: cream paper with serif headings, tourist-board Ghana (kente borders, flag colours, adinkra as wallpaper), the hushed dark museum, and the startup landing page. Dots were tried for the diagrams and rejected.
 
 **Key Characteristics:**
-- One typeface, Onest, at weight 400 for everything except the wordmark.
+- One typeface, Onest, at weight 400 for everything except the wordmark. The footer is the one exception: its group headings, the lit collection's name and the words in its drawings are hand-lettered in Shantell Sans.
 - Strokes on a line are the drawing vocabulary for every diagram.
 - Hairlines and space divide the page, and nothing sits in a box.
 - One hue per collection, and ink for the Symbols collection.
