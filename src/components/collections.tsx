@@ -1007,6 +1007,8 @@ const TOPIC_INTRO: Record<TopicKey, string> = {
   nature: "Many forests, rivers and animals in Ghana are protected by the people who live beside them, because a god lives there or an ancestor was saved by them. Here are the groves, animals, plants and parks, and what people believe about them.",
 };
 const TOPIC_PLURAL: Record<string, string> = { Genre: "Genres", Musician: "Musicians", Band: "Bands", Record: "Records", Venue: "Venues", Film: "Films", Filmmaker: "Filmmakers", Studio: "Studios", Station: "Stations", Programme: "Programmes", Theatre: "Theatres", Kingdom: "Kingdoms", Office: "Offices", Event: "Events", Craft: "Crafts", Town: "Towns", Maker: "Makers", Animal: "Animals", Plant: "Plants", Park: "Parks", Water: "Rivers, lakes and coast", Grove: "Groves" };
+/** Records whose photographs open a collection, when the first ones in order would show a building or a lawn instead of the subject. */
+const TOPIC_LEAD: Partial<Record<TopicKey, string[]>> = { lives: ["lif-kwame-nkrumah", "lif-osei-tutu-ii", "lif-kofi-annan"] };
 const yearOf = (era?: string) => Number(era?.match(/\b(1[0-9]{3}|20[0-9]{2})\b/)?.[1] ?? NaN);
 function topicGroup(k: TopicKey, t: Topic): string {
   if (k === "lives") {
@@ -1019,7 +1021,8 @@ function topicGroup(k: TopicKey, t: Topic): string {
 
 function TopicIndex({ k }: { k: TopicKey }) {
   const list = k === "lives" ? [...topics[k]].sort((a, b) => (yearOf(a.era) || 9999) - (yearOf(b.era) || 9999)) : topics[k];
-  const lead = list.flatMap((t) => {
+  const pinned = TOPIC_LEAD[k] ?? [];
+  const lead = [...pinned.flatMap((id) => list.filter((t) => t.id === id)), ...list.filter((t) => !pinned.includes(t.id))].flatMap((t) => {
     const pic = photosOf(t.id)[0];
     return pic ? [{ t, pic }] : [];
   });
