@@ -2,13 +2,13 @@
 // status/data.json, which media.ghanacommons.org serves to the site and to anyone else. For each record it notes
 // whether the download link still answers and, where the source has an API, when the source last changed and the
 // address to query it live. Runs on Node 22 with no dependencies; the bucket's address and keys come from the
-// service's variables, as for the media proxy.
+// service's variables, as for the media proxy. The list of records is read from the site's own API.
 import { createHash, createHmac } from "node:crypto";
-import { readFileSync } from "node:fs";
 
 const env = (k) => process.env[k] ?? "";
 const UA = "GhanaCommonsBot/1.0 (open heritage library)";
-const records = JSON.parse(readFileSync(new URL("./data.json", import.meta.url), "utf8"));
+// The records come from the live site's API, so the check always covers what the site shows today.
+const DATA_URL = env("DATA_URL") || "https://ghanacommons.org/api/v1/data.json";
 
 async function get(url, json = false) {
   const res = await fetch(url, { headers: { "user-agent": UA, accept: json ? "application/json" : "text/html,application/xhtml+xml,*/*;q=0.8" }, redirect: "follow", signal: AbortSignal.timeout(30000) });
@@ -60,7 +60,8 @@ async function check(rec) {
   if (!url) return null;
   const out = { url };
   try {
-    const r = await get(url);
+    // A slow site gets a second try before it counts as not answering.
+    const r = await get(url).catch(() => get(url));
     out.ok = r.ok;
     out.status = r.status;
   } catch (e) {
@@ -119,6 +120,7 @@ async function put(key, body) {
 
 /* ---------------------------------------------------------------- run */
 
+const records = (await (await fetch(DATA_URL, { headers: { "user-agent": UA } })).json()).data;
 const started = new Date();
 const results = {};
 // Five at a time, so no one source is hit hard.
