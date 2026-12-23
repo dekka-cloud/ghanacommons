@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "proverbs",
   "count": 1180,
-  "generatedAt": "2026-12-23T23:26:31.064Z",
+  "generatedAt": "2026-12-23T23:28:35.493Z",
   "data": [
     {
       "id": "prv-twi-woforo-dua",
@@ -39737,7 +39737,14 @@
         "prv-twi-afotuo-nsohwe",
         "ppl-akan"
       ],
-      "sources": [],
+      "sources": [
+        {
+          "title": "Contributed proverb, with the contributor's explanation",
+          "institution": "Ghana Commons contributors / GitHub",
+          "url": "https://github.com/dekka-cloud/ghanacommons/pull/14",
+          "year": "2026"
+        }
+      ],
       "url": "https://ghanacommons.org/proverbs/twi-akola-sika-opanyin/"
     }
   ]
