@@ -4,8 +4,8 @@
   "license": "CC BY-SA 4.0 / CC0 (see individual record sources)",
   "version": "v1",
   "collection": "proverbs",
-  "count": 1178,
-  "generatedAt": "2026-12-23T19:23:51.748Z",
+  "count": 1180,
+  "generatedAt": "2026-12-23T23:28:35.493Z",
   "data": [
     {
       "id": "prv-twi-woforo-dua",
@@ -39674,6 +39674,78 @@
         }
       ],
       "url": "https://ghanacommons.org/proverbs/ewe-ame-hoho-nko/"
+    },
+    {
+      "id": "prv-twi-afotuo-nsohwe",
+      "catalogCode": "GH-PRV-1179",
+      "language": "Twi (Akan)",
+      "original": "Afotuo nsakra onipa gye sɛ nsɔhwɛ.",
+      "literalGloss": "Advice does not change a person but rather suffering.",
+      "meaning": "Some people ignore advice until trouble forces them to listen.",
+      "context": "Kofi Agyekum, whose translation this is, gives the example of a drunkard who ignores advice to stop until he falls gravely ill from drink. It is also written Afutuo nsakra nipa gye sɛ nsohwɛ, and some speakers say Afutuo nsakyira nipa, na mmom agye nsɔhwɛ.",
+      "themes": [
+        "Advice",
+        "Experience",
+        "Hardship"
+      ],
+      "peopleIds": [
+        "ppl-asante",
+        "ppl-akan"
+      ],
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "relatedIds": [
+        "ppl-akan"
+      ],
+      "sources": [
+        {
+          "title": "The ethnopragmatics of Akan advice, Pragmatics 29(3), pp. 309-331",
+          "institution": "Kofi Agyekum / University of Ghana",
+          "url": "https://doi.org/10.1075/prag.17002.agy",
+          "year": "2019"
+        },
+        {
+          "title": "Advice or the Gospel? The limits of human counsel and the transforming Gospel",
+          "institution": "Clifford Owusu-Gyamfi",
+          "url": "https://www.cliffordowusugyamfi.com/advice-or-the-gospel-the-limits-of-human-counsel-and-the-transforming-gospel/",
+          "year": "2025"
+        }
+      ],
+      "url": "https://ghanacommons.org/proverbs/twi-afotuo-nsohwe/"
+    },
+    {
+      "id": "prv-twi-akola-sika-opanyin",
+      "catalogCode": "GH-PRV-1180",
+      "language": "Twi (Akan)",
+      "original": "Sɛbi, akɔla kɔ nya sika a, ɔpanyin tu fo, ɔpusa ne ntohwɛ.",
+      "literalGloss": "Excuse me to say, when a child gets money and an elder gives advice, he rubs his scrotum.",
+      "meaning": "Money can make a young person disrespect the advice of elders.",
+      "context": "The speaker begins with sɛbi, which asks pardon for the coarse image of someone fidgeting with himself while an elder talks. A contributor to Ghana Commons gave the proverb and its explanation in 2026. No printed version has been found, and the spelling follows the contributor's.",
+      "themes": [
+        "Money",
+        "Respect",
+        "Advice"
+      ],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "relatedIds": [
+        "prv-twi-afotuo-nsohwe",
+        "ppl-akan"
+      ],
+      "sources": [
+        {
+          "title": "Contributed proverb, with the contributor's explanation",
+          "institution": "Ghana Commons contributors / GitHub",
+          "url": "https://github.com/dekka-cloud/ghanacommons/pull/14",
+          "year": "2026"
+        }
+      ],
+      "url": "https://ghanacommons.org/proverbs/twi-akola-sika-opanyin/"
     }
   ]
 }
