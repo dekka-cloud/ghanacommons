@@ -717,9 +717,15 @@ export function PlacesMap({
       return [] as PgPlace[];
     });
     const zoom = zoomFor(to.lat, far, el);
+    // Listen before moving: a jump ends at once, and its end would otherwise be missed.
+    const landed = new Promise<void>((r) => m.once("moveend", () => r()));
     if (still) m.jumpTo({ center: [to.lng, to.lat], zoom });
-    else m.flyTo({ center: [to.lng, to.lat], zoom, curve: 1.42, speed: 1.35, maxDuration: 2600, essential: true });
-    const landed = still ? Promise.resolve() : new Promise<void>((r) => m.once("moveend", () => r()));
+    else {
+      // A set length, longer for a longer way, since MapLibre's own reckoning runs to five seconds from the whole country to one street.
+      const from = m.getCenter();
+      const span = Math.abs(zoom - m.getZoom()) + Math.log2(1 + metres({ lat: from.lat, lng: from.lng }, to) / 2000);
+      m.flyTo({ center: [to.lng, to.lat], zoom, curve: 1.42, duration: Math.round(Math.max(1100, Math.min(2400, 700 + span * 150))), essential: true });
+    }
     const ours: Near[] = places
       .filter((p) => !(found.type === "ours" && p.id === found.key))
       .map((p) => ({ key: p.id, name: p.name, kind: p.kind, line: `${PLACE_KINDS[p.kind].one}, ${p.town}`, lat: p.lat, lng: p.lng, d: metres(to, p), layer: "ours" as const, ours: p }))
