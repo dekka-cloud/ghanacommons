@@ -4,8 +4,8 @@
   "license": "CC BY-SA 4.0 / CC0 (see individual record sources)",
   "version": "v1",
   "collection": "proverbs",
-  "count": 1178,
-  "generatedAt": "2026-12-22T17:30:15.249Z",
+  "count": 1179,
+  "generatedAt": "2026-12-23T21:48:04.797Z",
   "data": [
     {
       "id": "prv-twi-woforo-dua",
@@ -39674,6 +39674,45 @@
         }
       ],
       "url": "https://ghanacommons.org/proverbs/ewe-ame-hoho-nko/"
+    },
+    {
+      "id": "prv-twi-afotuo-nsohwe",
+      "catalogCode": "GH-PRV-1179",
+      "language": "Twi (Akan)",
+      "original": "Afotuo nsakra onipa gye sɛ nsɔhwɛ.",
+      "literalGloss": "Advice does not change a person, except trial.",
+      "meaning": "Some people ignore advice until hardship teaches them.",
+      "context": "Said of someone who would not listen and has now learned the hard way. It is also written Afutuo nsakra nipa gye sɛ nsohwɛ, and some speakers say Afutuo nsakyira nipa, na mmom agye nsɔhwɛ.",
+      "themes": [
+        "Advice",
+        "Experience",
+        "Hardship"
+      ],
+      "peopleIds": [
+        "ppl-asante",
+        "ppl-akan"
+      ],
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "relatedIds": [
+        "ppl-akan"
+      ],
+      "sources": [
+        {
+          "title": "The ethnopragmatics of Akan advice, Pragmatics 29(3), pp. 309-331",
+          "institution": "Kofi Agyekum / University of Ghana",
+          "url": "https://doi.org/10.1075/prag.17002.agy",
+          "year": "2019"
+        },
+        {
+          "title": "Advice or the Gospel? The limits of human counsel and the transforming Gospel",
+          "institution": "Clifford Owusu-Gyamfi",
+          "url": "https://www.cliffordowusugyamfi.com/advice-or-the-gospel-the-limits-of-human-counsel-and-the-transforming-gospel/",
+          "year": "2025"
+        }
+      ],
+      "url": "https://ghanacommons.org/proverbs/twi-afotuo-nsohwe/"
     }
   ]
 }
