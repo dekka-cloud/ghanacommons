@@ -4,8 +4,8 @@
   "license": "CC BY-SA 4.0 / CC0 (see individual record sources)",
   "version": "v1",
   "collection": "customs",
-  "count": 192,
-  "generatedAt": "2026-12-23T19:23:52.062Z",
+  "count": 194,
+  "generatedAt": "2026-12-23T23:26:31.114Z",
   "data": [
     {
       "id": "cus-akan-abadinto",
@@ -31,6 +31,7 @@
         "The family gathers before sunrise on the eighth day at the father's house",
         "An elder pours libation and calls on Nyame, Asaase Yaa, the abosom and the ancestors (nananom nsamanfo)",
         "The father or his representative gives the child its name",
+        "The elder advises the child, although it cannot answer. At a naming in Accra in 2015 that Kofi Agyekum recorded, the elder held the baby on his lap and told her to stay and not go back, to behave so that nobody would insult her family, to follow her parents and to study hard",
         "A finger dipped in water and then in drink is touched to the child's tongue three times, with the words that when it says water it should mean water",
         "On the nineteenth-century coast, the father sat with friends in a circle outside the mother's house, gave the second name and sprayed a little rum from his mouth onto the child's face, then rum was poured for the ancestors",
         "Gifts for the child and mother, and a meal"
@@ -50,6 +51,18 @@
         {
           "term": "se we se nsuo a nsuo",
           "meaning": "if you say it is water, it should be water"
+        },
+        {
+          "term": "Woaba a, tena ase",
+          "meaning": "now that you have come, stay; said because some babies died within days"
+        },
+        {
+          "term": "Yɛka sɛ nsa a, ka sɛ nsa",
+          "meaning": "when we say alcohol, let it be alcohol"
+        },
+        {
+          "term": "Ma wo aane, nyɛ aane! Na wo daabi, nyɛ daabi!",
+          "meaning": "let your yes be yes, and your no be no"
         }
       ],
       "relatedIds": [
@@ -78,6 +91,12 @@
           "url": "https://en.wikipedia.org/wiki/Outdooring",
           "license": "CC BY-SA 4.0",
           "year": "2026"
+        },
+        {
+          "title": "The ethnopragmatics of Akan advice, Pragmatics 29(3), pp. 309-331, excerpt 4",
+          "institution": "Kofi Agyekum / University of Ghana",
+          "url": "https://doi.org/10.1075/prag.17002.agy",
+          "year": "2019"
         }
       ],
       "url": "https://ghanacommons.org/customs/akan-abadinto/"
@@ -7222,7 +7241,8 @@
         "wri-kyei-asante-marriage",
         "wri-rattray-law-constitution",
         "sto-asante-every-girl-should-marry-him-to-whom-she-is-given",
-        "kng-asante"
+        "kng-asante",
+        "cus-akan-advice-to-couple"
       ],
       "sources": [
         {
@@ -10260,6 +10280,124 @@
         }
       ],
       "url": "https://ghanacommons.org/customs/iskcon-kirtan-medie/"
+    },
+    {
+      "id": "cus-akan-advice-to-couple",
+      "catalogCode": "GH-CUS-193",
+      "name": "Advice to a new couple",
+      "otherNames": [],
+      "stage": "marriage",
+      "peopleIds": [
+        "ppl-akan",
+        "ppl-asante"
+      ],
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "summary": "At an Akan marriage ceremony, elders from the bride's and the groom's families advise the couple on how to start a home and keep it. Kofi Agyekum recorded one such speech at Asisiriwa in the Ashanti Region in 2014, given by the bride's father before both families, church members and friends.",
+      "rites": [
+        "The father reminds the couple that they are only now beginning, and that marriage is a long road that cannot be tasted and then dropped.",
+        "He compares a new marriage to a young cocoa farm. The start is gloomy, but it does not stay so, and the couple must work together to provide for their children.",
+        "He repeats what the elders say about a broom, whose single stick breaks easily while the whole bundle does not, and asks the couple to live together in love and cooperation.",
+        "He ends by asking God to bless them."
+      ],
+      "objects": [],
+      "words": [
+        {
+          "term": "Awareɛ nso ne kwan ware",
+          "meaning": "marriage's journey is long"
+        },
+        {
+          "term": "Ɛnyɛ nsafufuo na moakɔka ahwɛ",
+          "meaning": "it is not like palm wine, to be tasted and spewed out"
+        },
+        {
+          "term": "Awarefoforɔ te sɛ kooko nsiwa",
+          "meaning": "a new marriage is like a young cocoa farm"
+        },
+        {
+          "term": "Praeɛ wɔ hɔ yi, woyi baako a, na ɛbuo, woka bom a, ɛmmu",
+          "meaning": "take out one broom stick and it breaks; put the sticks together and they do not"
+        },
+        {
+          "term": "Onyame nhyira mo",
+          "meaning": "may God bless you"
+        }
+      ],
+      "relatedIds": [
+        "cus-asante-tiri-nsa",
+        "prv-twi-aware-foforo",
+        "prv-twi-abotere-awaree",
+        "prv-fan-pardze",
+        "kng-asante"
+      ],
+      "sources": [
+        {
+          "title": "The ethnopragmatics of Akan advice, Pragmatics 29(3), pp. 309-331, excerpt 5",
+          "institution": "Kofi Agyekum / University of Ghana",
+          "url": "https://doi.org/10.1075/prag.17002.agy",
+          "year": "2019"
+        }
+      ],
+      "url": "https://ghanacommons.org/customs/akan-advice-to-couple/"
+    },
+    {
+      "id": "cus-akan-nsiesie",
+      "catalogCode": "GH-CUS-194",
+      "name": "Nsiesie, settling a quarrel",
+      "otherNames": [
+        "amicable settlement"
+      ],
+      "stage": "everyday",
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "summary": "Akan people in a dispute may choose nsiesie, an amicable settlement, over arbitration. Neither side argues its case and nobody gives a ruling. The elders advise both to live in peace, and the aim is nkabom, reconciliation. It is common in family and marital quarrels.",
+      "rites": [
+        "The elders advise and caution both sides without hearing the case argued.",
+        "They tell the two to go and live quietly as siblings, and not to raise the matter again.",
+        "They warn that anyone who reopens it will answer to the elders.",
+        "If the talks reach a stalemate, the elders seek the advice of the old lady, who stands for wisdom, experience and fair judgment."
+      ],
+      "objects": [],
+      "words": [
+        {
+          "term": "nsiesie",
+          "meaning": "amicable settlement"
+        },
+        {
+          "term": "nkabom",
+          "meaning": "reconciliation"
+        },
+        {
+          "term": "mpanimfo atu wɔn nan asi asɛm no so",
+          "meaning": "the elders have stamped their feet on the case"
+        },
+        {
+          "term": "yɛreka asɛm no abom",
+          "meaning": "we are joining the cases together"
+        },
+        {
+          "term": "Monkɔtena ase komm sɛ anuanom",
+          "meaning": "go and stay peacefully like siblings"
+        }
+      ],
+      "relatedIds": [
+        "ppl-akan",
+        "cus-akan-advice-to-couple"
+      ],
+      "sources": [
+        {
+          "title": "The ethnopragmatics of Akan advice, Pragmatics 29(3), pp. 309-331, excerpt 6",
+          "institution": "Kofi Agyekum / University of Ghana",
+          "url": "https://doi.org/10.1075/prag.17002.agy",
+          "year": "2019"
+        }
+      ],
+      "url": "https://ghanacommons.org/customs/akan-nsiesie/"
     }
   ]
 }
