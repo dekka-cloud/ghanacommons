@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useId, useMemo, useRef, useState, type ReactNode } from "react";
-import type { Map as MlMap, Marker, StyleSpecification } from "maplibre-gl";
+import type { GeoJSONSource, Map as MlMap, Marker, StyleSpecification } from "maplibre-gl";
 import { GEO } from "@/lib/geo";
 import { srcSet, thumb } from "@/lib/photo";
 import { onestGlyphs } from "@/lib/map-glyphs";
@@ -171,7 +171,7 @@ const x = <T,>(e: unknown) => e as T;
 const fadeIn = (from: number, to: number, top = 1) => x<number>(["interpolate", ["linear"], ["zoom"], from, 0, to, top]);
 const hovered = ["boolean", ["feature-state", "hover"], false];
 
-function styleFor(p: Palette, geo: Outlines, ours: GeoJSON.FeatureCollection): StyleSpecification {
+function styleFor(p: Palette, geo: Outlines, ours: GeoJSON.FeatureCollection, near: GeoJSON.FeatureCollection, chosen: GeoJSON.FeatureCollection): StyleSpecification {
   const road = (t: number) => mix(p.ink, p.bg, t);
   const name = x<string>(["coalesce", ["get", "name:latin"], ["get", "name"]]);
   return {
@@ -182,6 +182,8 @@ function styleFor(p: Palette, geo: Outlines, ours: GeoJSON.FeatureCollection): S
       regions: { type: "geojson", data: geo.regions, promoteId: "id" },
       labels: { type: "geojson", data: geo.labels, promoteId: "id" },
       ours: { type: "geojson", data: ours },
+      near: { type: "geojson", data: near },
+      chosen: { type: "geojson", data: chosen },
     },
     layers: [
       // Ghana is white on a pale ground at the scale of the country, so it stands out from its neighbours; closer in, the whole page turns to paper.
@@ -312,6 +314,28 @@ function styleFor(p: Palette, geo: Outlines, ours: GeoJSON.FeatureCollection): S
           "text-opacity": x<number>(["step", ["zoom"], 0, 8, ["match", ["get", "class"], "city", 1, 0], 9.5, ["match", ["get", "class"], ["city", "town"], 1, 0], 12, ["match", ["get", "class"], ["neighbourhood"], 0, 1], 14, 1]),
         },
       },
+      // The places PlacesGH lists around the one that was found. A mark that would cover another gives way, nearest first.
+      {
+        id: "near",
+        type: "symbol",
+        source: "near",
+        minzoom: 9,
+        layout: {
+          "icon-image": x<string>(["concat", "m-", ["get", "kind"]]),
+          "icon-anchor": "bottom",
+          "icon-size": x<number>(["interpolate", ["linear"], ["zoom"], 10, 0.66, 15, 0.84]),
+          "icon-padding": 3,
+          "symbol-sort-key": x<number>(["get", "d"]),
+          "text-field": x<string>(["step", ["zoom"], "", 15.5, ["get", "name"]]),
+          "text-font": ["Onest Regular"],
+          "text-size": 12,
+          "text-anchor": "left",
+          "text-offset": [0.9, -0.8],
+          "text-optional": true,
+          "text-max-width": 9,
+        },
+        paint: { "text-color": rgb(p.mute), "text-halo-color": rgb(p.bg), "text-halo-width": 2 },
+      },
       {
         id: "ours",
         type: "symbol",
@@ -344,19 +368,59 @@ function styleFor(p: Palette, geo: Outlines, ours: GeoJSON.FeatureCollection): S
           "icon-allow-overlap": true,
         },
       },
+      {
+        id: "near-on",
+        type: "symbol",
+        source: "near",
+        filter: ["==", ["get", "key"], ""],
+        layout: {
+          "icon-image": x<string>(["concat", "a-", ["get", "kind"]]),
+          "icon-anchor": "bottom",
+          "icon-size": 1.15,
+          "icon-allow-overlap": true,
+          "text-allow-overlap": true,
+          "text-field": ["get", "name"],
+          "text-font": ["Onest Medium"],
+          "text-size": 13.5,
+          "text-anchor": "left",
+          "text-offset": [1.25, -0.95],
+          "text-max-width": 12,
+        },
+        paint: { "text-color": rgb(p.ink), "text-halo-color": rgb(p.bg), "text-halo-width": 2.4 },
+      },
+      // The name of the place that was found. Its drawing is an HTML mark that springs up; this layer holds its room so nothing else is set over it.
+      {
+        id: "chosen",
+        type: "symbol",
+        source: "chosen",
+        layout: {
+          "icon-image": x<string>(["concat", "a-", ["get", "kind"]]),
+          "icon-anchor": "bottom",
+          "icon-size": 1.55,
+          "icon-allow-overlap": true,
+          "text-allow-overlap": true,
+          "text-field": ["get", "name"],
+          "text-font": ["Onest Medium"],
+          "text-size": 16,
+          "text-anchor": "left",
+          "text-offset": [1.45, -1.2],
+          "text-max-width": 14,
+        },
+        paint: { "icon-opacity": 0, "text-color": rgb(p.ink), "text-halo-color": rgb(p.bg), "text-halo-width": 2.6 },
+      },
     ],
   };
 }
 
-/** Draws every place mark twice, in ink and in the accent, as images the map can stamp. */
+/** Draws every place mark in ink, in the accent, and in a quieter grey for the places around, as images the map can stamp. */
 async function stamp(map: MlMap, p: Palette) {
   const kinds = Object.keys(PLACE_KINDS) as PlaceKind[];
   await Promise.all(
     kinds.flatMap((k) =>
-      (["k", "a"] as const).map(async (tone) => {
+      (["k", "a", "m"] as const).map(async (tone) => {
         const { d, hi } = PLACE_KINDS[k];
-        const body = tone === "k" ? rgb(p.ink) : rgb(p.accent);
-        const pick = tone === "k" ? rgb(p.accent) : rgb(p.ink);
+        const body = tone === "k" ? rgb(p.ink) : tone === "a" ? rgb(p.accent) : rgb(p.mute);
+        const pick = tone === "k" ? rgb(p.accent) : tone === "a" ? rgb(p.ink) : rgb(p.mute);
         const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.5 -1.5 27 24" width="54" height="48"><g stroke="${rgb(p.bg)}" stroke-width="1.7" stroke-linejoin="round" paint-order="stroke"><path d="${d}" fill="${body}" fill-rule="evenodd"/>${hi ? `<path d="${hi}" fill="${pick}"/>` : ""}</g></svg>`;
         const img = new Image(54, 48);
         img.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
@@ -408,7 +472,6 @@ export function PlacesMap({
   const box = useRef<HTMLDivElement>(null);
   const map = useRef<MlMap | null>(null);
   const lib = useRef<typeof import("maplibre-gl") | null>(null);
-  const markers = useRef<Map<string, Marker>>(new Map());
   const chosen = useRef<Marker | null>(null);
   const rings = useRef<SVGSVGElement | null>(null);
   const ringAt = useRef<{ lat: number; lng: number } | null>(null);
@@ -419,6 +482,13 @@ export function PlacesMap({
   const flight = useRef(0);
   /** The zoom the map landed at; well below it, the marks around the place would pile on top of it. */
   const landZoom = useRef<number | null>(null);
+  const nearData = useRef<GeoJSON.FeatureCollection>({ type: "FeatureCollection", features: [] });
+  const chosenData = useRef<GeoJSON.FeatureCollection>({ type: "FeatureCollection", features: [] });
+  const nearBy = useRef(new Map<string, Near>());
+  const setData = useCallback((id: "near" | "chosen", fc: GeoJSON.FeatureCollection) => {
+    (id === "near" ? nearData : chosenData).current = fc;
+    (map.current?.getSource(id) as GeoJSONSource | undefined)?.setData(fc);
+  }, []);
   const geo = useMemo(() => outlines(regions), [regions]);
   const byId = useMemo(() => new Map(places.map((p) => [p.id, p])), [places]);
   const ours = useMemo<GeoJSON.FeatureCollection>(
@@ -430,8 +500,6 @@ export function PlacesMap({
   );
   const [ready, setReady] = useState(false);
   const [shown, setShown] = useState<LayerKey[]>(LAYERS.map((l) => l.key));
-  const shownRef = useRef(shown);
-  shownRef.current = shown;
   const [near, setNear] = useState<Near[]>([]);
   const [loading, setLoading] = useState(false);
   const [failed, setFailed] = useState(false);
@@ -487,7 +555,7 @@ export function PlacesMap({
       const coarse = window.matchMedia("(pointer: coarse)").matches;
       const m = new ml.Map({
         container: el,
-        style: styleFor(palette, geo, ours),
+        style: styleFor(palette, geo, ours, nearData.current, chosenData.current),
         bounds: GHANA,
         fitBoundsOptions: { padding: 28 },
         attributionControl: false,
@@ -539,30 +607,40 @@ export function PlacesMap({
         }
         region = id;
       };
-      const hitAt = (pt: { x: number; y: number }) =>
-        m.queryRenderedFeatures(
+      /** Our place under the pointer, or else a PlacesGH place. */
+      const hitAt = (pt: { x: number; y: number }) => {
+        const f = m.queryRenderedFeatures(
           [
             [pt.x - 7, pt.y - 7],
             [pt.x + 7, pt.y + 7],
           ],
-          { layers: ["ours"] },
-        )[0]?.properties?.id as string | undefined;
+          { layers: ["ours", "near"].filter((l) => m.getLayer(l)) },
+        );
+        const o = f.find((x) => x.layer.id === "ours");
+        if (o) return { ours: o.properties?.id as string };
+        const n = f.find((x) => x.layer.id === "near");
+        return n ? { near: n.properties?.key as string } : {};
+      };
       const regionAt = (pt: { x: number; y: number }) => (m.getZoom() < 9 ? (m.queryRenderedFeatures([pt.x, pt.y], { layers: ["region-fill"] })[0]?.properties?.id as string | undefined) : undefined);
       m.on("mousemove", (e) => {
-        const id = hitAt(e.point);
-        const r = id ? undefined : regionAt(e.point);
-        setLit(id ?? null);
+        const hit = hitAt(e.point);
+        const r = hit.ours || hit.near ? undefined : regionAt(e.point);
+        setLit(hit.ours ?? null);
+        setLitNear(hit.near ?? null);
         lightRegion(r ?? null);
-        m.getCanvas().style.cursor = id || r ? "pointer" : "";
+        m.getCanvas().style.cursor = hit.ours || hit.near || r ? "pointer" : "";
       });
       m.on("mouseout", () => {
         setLit(null);
+        setLitNear(null);
         lightRegion(null);
       });
       m.on("click", (e) => {
-        const id = hitAt(e.point);
-        const p = id ? byId.get(id) : undefined;
+        const hit = hitAt(e.point);
+        const p = hit.ours ? byId.get(hit.ours) : undefined;
         if (p) return pick.current({ type: "ours", key: p.id, place: p, lat: p.lat, lng: p.lng });
+        const n = hit.near ? nearBy.current.get(hit.near) : undefined;
+        if (n?.pg) return pick.current({ type: "pg", key: n.key, place: n.pg, lat: n.lat, lng: n.lng });
         const shape = geo.shapes.find((s) => s.id === regionAt(e.point));
         if (shape) m.fitBounds(shape.bounds, { padding: 44, duration: calm() ? 0 : 1300, essential: true });
       });
@@ -578,7 +656,7 @@ export function PlacesMap({
         if (now === dark) return;
         dark = now;
         const next = readPalette(el);
-        m.setStyle(styleFor(next, geo, ours), { diff: true });
+        m.setStyle(styleFor(next, geo, ours, nearData.current, chosenData.current), { diff: true });
         await stamp(m, next);
         m.setPaintProperty("ours", "icon-opacity", 1);
         setTheme((t) => t + 1);
@@ -603,9 +681,11 @@ export function PlacesMap({
     m.setFilter("ours", ["all", kind ? ["==", ["get", "kind"], kind] : true, ["!=", ["get", "id"], hide]]);
     const on = hover ?? (litNear && byId.has(litNear) ? litNear : lit);
     m.setFilter("ours-on", ["==", ["get", "id"], on && on !== hide ? on : ""]);
+    m.setFilter("near", ["in", ["get", "layer"], ["literal", shown]]);
+    m.setFilter("near-on", ["==", ["get", "key"], litNear && !byId.has(litNear) ? litNear : ""]);
     // The street map's own label for a town would sit on top of the name of the town that was found.
     m.setFilter("town", ["all", ["in", ["get", "class"], ["literal", ["city", "town", "village", "suburb", "neighbourhood"]]], ["!=", ["coalesce", ["get", "name:latin"], ["get", "name"]], found?.type === "town" ? found.name : ""]]);
-  }, [ready, kind, hover, lit, litNear, found, theme, byId]);
+  }, [ready, kind, hover, lit, litNear, found, theme, byId, shown]);
 
   /* The card over the mark that is pointed at, whether on the map or in the list. */
   const peekId = hover ?? lit ?? (litNear && byId.has(litNear) ? litNear : null);
@@ -623,34 +703,28 @@ export function PlacesMap({
     if (r.top < -r.height * 0.4 || r.top > window.innerHeight * 0.6) el.scrollIntoView({ behavior: calm() ? "auto" : "smooth", block: "start" });
   }, [found]);
 
-  /* Show or hide the marks of a layer, without asking PlacesGH again. */
-  useEffect(() => {
-    markers.current.forEach((mk) => mk.getElement().classList.toggle("off", !shown.includes(mk.getElement().dataset.layer as LayerKey)));
-  }, [shown]);
-
-  /** Sets a mark for each neighbour, timed to stand up as the sweeping ring passes it. */
-  const place = useCallback((list: Near[], top: number, since: number) => {
-    const ml = lib.current;
-    const m = map.current;
-    if (!ml || !m) return;
-    const late = performance.now() - since;
-    for (const n of list) {
-      // Our own places stay in the symbol layer, which sets their names clear of one another.
-      if (n.layer === "ours" || markers.current.has(n.key)) continue;
-      const el = document.createElement("button");
-      el.type = "button";
-      el.className = `near-mark${shownRef.current.includes(n.layer) ? "" : " off"}`;
-      el.dataset.layer = n.layer;
-      el.style.setProperty("--delay", `${Math.max(0, Math.round(reachedAt(n.d, top) - late))}ms`);
-      el.setAttribute("aria-label", `${n.name}, ${lower(n.line)}, ${distanceWords(n.d)} away`);
-      const k = PLACE_KINDS[n.kind];
-      el.innerHTML = `<svg viewBox="0 -0.5 24 22.5" aria-hidden="true"><path d="${k.d}" fill-rule="evenodd"/>${k.hi ? `<path class="hi" d="${k.hi}"/>` : ""}</svg><span>${n.name.replace(/[<&>]/g, "")}</span>`;
-      el.addEventListener("click", () => n.pg && pick.current({ type: "pg", key: n.key, place: n.pg, lat: n.lat, lng: n.lng }));
-      el.addEventListener("pointerenter", () => setLitNear(n.key));
-      el.addEventListener("pointerleave", () => setLitNear(null));
-      markers.current.set(n.key, new ml.Marker({ element: el, anchor: "bottom" }).setLngLat([n.lng, n.lat]).addTo(m));
-    }
-  }, []);
+  /** Puts the places around on the map in bands, each as the sweeping ring passes it, so they rise from the centre outwards. */
+  const place = useCallback(
+    (list: Near[], top: number, since: number, id: number) => {
+      const theirs = list.filter((n) => n.layer !== "ours");
+      nearBy.current = new Map(theirs.map((n) => [n.key, n]));
+      const fc = (upTo: number): GeoJSON.FeatureCollection => ({
+        type: "FeatureCollection",
+        features: theirs
+          .filter((n) => reachedAt(n.d, top) <= upTo)
+          .map((n) => ({ type: "Feature", properties: { key: n.key, kind: n.kind, name: n.name, layer: n.layer, d: Math.round(n.d) }, geometry: { type: "Point", coordinates: [n.lng, n.lat] } })),
+      });
+      if (!top) return setData("near", fc(Infinity));
+      const step = () => {
+        if (id !== flight.current) return;
+        const t = performance.now() - since;
+        setData("near", fc(t >= SWEEP_MS ? Infinity : t));
+        if (t < SWEEP_MS) setTimeout(step, 110);
+      };
+      step();
+    },
+    [setData],
+  );
 
   /** Three rings at round distances, and one more that sweeps out past them once. */
   const ring = useCallback(
@@ -693,13 +767,14 @@ export function PlacesMap({
     if (!m || !el || !ready) return;
     const id = ++flight.current;
     const ctrl = new AbortController();
-    markers.current.forEach((mk) => mk.remove());
-    markers.current.clear();
     chosen.current?.remove();
     chosen.current = null;
     rings.current?.replaceChildren();
     ringAt.current = null;
     landZoom.current = null;
+    setData("near", { type: "FeatureCollection", features: [] });
+    setData("chosen", { type: "FeatureCollection", features: [] });
+    nearBy.current = new Map();
     box.current?.parentElement?.classList.remove("far");
     setNear([]);
     setFailed(false);
@@ -762,9 +837,11 @@ export function PlacesMap({
         const k = PLACE_KINDS[found.type === "ours" ? found.place.kind : found.type === "pg" ? kindOf(found.place) : "village"];
         const pin = document.createElement("div");
         pin.className = "chosen-mark";
-        pin.innerHTML = `<svg viewBox="0 -0.5 24 22.5" aria-hidden="true"><path d="${k.d}" fill-rule="evenodd"/>${k.hi ? `<path class="hi" d="${k.hi}"/>` : ""}</svg><span>${nameOf(found).replace(/[<&>]/g, "")}</span>`;
+        pin.innerHTML = `<svg viewBox="0 -0.5 24 22.5" aria-hidden="true"><path d="${k.d}" fill-rule="evenodd"/>${k.hi ? `<path class="hi" d="${k.hi}"/>` : ""}</svg>`;
         chosen.current = new ml.Marker({ element: pin, anchor: "bottom" }).setLngLat([to.lng, to.lat]).addTo(m);
       }
+      const kind = found.type === "ours" ? found.place.kind : found.type === "pg" ? kindOf(found.place) : "village";
+      setData("chosen", { type: "FeatureCollection", features: [{ type: "Feature", properties: { kind, name: nameOf(found) }, geometry: { type: "Point", coordinates: [to.lng, to.lat] } }] });
       const radii = ringsFor(far);
       const since = performance.now();
       ring(to, radii, still);
@@ -772,16 +849,11 @@ export function PlacesMap({
       if (id !== flight.current) return;
       setNear(all);
       setLoading(false);
-      place(all, still ? 0 : radii[radii.length - 1] * 1.06, still ? -Infinity : since);
+      place(all, still ? 0 : radii[radii.length - 1] * 1.06, since, id);
     })();
     return () => ctrl.abort();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [found, ready]);
-
-  /* Light the map mark for a row the pointer is on, and the row for a mark. */
-  useEffect(() => {
-    markers.current.forEach((mk, key) => mk.getElement().classList.toggle("on", key === litNear));
-  }, [litNear]);
 
   const zoom = (by: number) => map.current?.easeTo({ zoom: (map.current?.getZoom() ?? 7) + by, duration: calm() ? 0 : 300 });
 
