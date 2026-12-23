@@ -48,7 +48,13 @@ export type PlaceKind =
   | "market"
   | "craft"
   | "night"
-  | "gallery";
+  | "gallery"
+  | "school"
+  | "clinic"
+  | "bank"
+  | "beach"
+  | "hotel"
+  | "office";
 
 /** Each kind of place drawn after the buildings themselves, on a 24 by 24 grid and standing on the line y = 21. `d` is the body, and `hi` is the one detail picked out in colour. */
 export const PLACE_KINDS: Record<
@@ -137,6 +143,48 @@ export const PLACE_KINDS: Record<
     one: "Gallery",
     d: "M12 2.500 6.500 8h1.700L12 4.200 15.800 8h1.700zM3 8.500h18V21H3zM5 10.500v8.500h14v-8.500z",
     hi: "M7 17.500l3.500-4.500 2.500 3 1.800-2 2.700 3.500z",
+  },
+  // A classroom block under a pitched roof, with its windows and an open door.
+  school: {
+    label: "Schools",
+    one: "School",
+    d: "M1.5 11.200 12 4.500l10.500 6.700v1.300h-21zM3 13.500h18V21h-7.200v-4.300H10.200V21H3zM4.800 15v2.300h2.600V15zM16.600 15v2.300h2.600V15z",
+    hi: "M11.400 1h1.200v3.600h-1.200z",
+  },
+  // A low health post with the cross raised above its roof.
+  clinic: {
+    label: "Hospitals and clinics",
+    one: "Health facility",
+    d: "M3 10.500h18V21h-7v-3.500h-4V21H3zM5 12.500V15h2.500v-2.500zM16.500 12.500V15H19v-2.500z",
+    hi: "M10.800 1.800h2.400v2.600h2.600v2.400h-2.600v2.600h-2.400V6.800H8.200V4.400h2.600z",
+  },
+  // A banking hall: a pediment on four columns.
+  bank: {
+    label: "Banks",
+    one: "Bank",
+    d: "M12 2 22 7.500v1.400H2V7.500zM3.500 10h17v1.300h-17zM4.500 12h2.300v6.200H4.500zM9 12h2.300v6.200H9zM12.700 12H15v6.200h-2.300zM17.200 12h2.300v6.200h-2.300z",
+    hi: "M2.500 19h19v2h-19z",
+  },
+  // A coconut palm leaning over the water.
+  beach: {
+    label: "Beaches",
+    one: "Beach",
+    d: "M10.800 19.500c.2-3.800.9-7.600 2.400-11.200l1.400.4c-1.300 3.500-1.900 7.100-2.100 10.800zM14 8.400C11.600 5.900 8 5.400 5.300 6.800c2.800-.1 5.500.8 7.800 2.500zM14 8.400c.8-3.200 3.600-5.300 6.800-5.500-2.500 1-4.300 3.200-5.200 5.900zM14.300 8.300c3-.8 6.200.3 7.800 2.700-2.300-1.200-5-1.500-7.500-.8zM13.800 8.700c-2.600.4-4.700 2.300-5.400 4.800 1.400-1.900 3.400-3.200 5.700-3.600z",
+    hi: "M1.500 19.300c1.700-1 3.300-1 5 0s3.300 1 5 0 3.300-1 5 0 3.300 1 5 0.400V21h-20z",
+  },
+  // A hotel block of four floors, its windows in rows.
+  hotel: {
+    label: "Places to stay",
+    one: "Hotel",
+    d: "M5 3.500h14V21h-5v-3.500h-4V21H5zM7.300 5.800v2h2v-2zM11 5.800v2h2v-2zM14.700 5.800v2h2v-2zM7.300 9.700v2h2v-2zM11 9.700v2h2v-2zM14.700 9.700v2h2v-2zM7.300 13.600v2h2v-2zM14.700 13.600v2h2v-2z",
+    hi: "M3.500 1.500h17v1.300h-17z",
+  },
+  // A public office with the flag over its door.
+  office: {
+    label: "Public services",
+    one: "Public office",
+    d: "M3 9h18v12h-7v-3.500h-4V21H3zM5 11v2.500h2.500V11zM16.500 11v2.500H19V11zM10.700 11v2.500h2.600V11z",
+    hi: "M11.400 1h1.200v8h-1.200zM12.600 1.300l4.200 1.500-4.200 1.500z",
   },
   // A memorial stone on its steps.
   site: {

@@ -3,7 +3,8 @@
 import { srcSet, thumb } from "@/lib/photo";
 import { Cap } from "./Cap";
 import Link from "next/link";
-import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
+import { foundFromAddress, PlacesMap, PlacesSearch, writeAddress, type Found, type MapPlace, type MapTown } from "./PlacesMap";
 import { stop } from "@/lib/player";
 import type { DayRow } from "@/lib/view";
 import { BirthCalendar, Cover, GhanaMap, MapCredit, Picto, PLACE_KINDS, Score, SHELVES, Stepper, YearWheel, type GridRhythm, type MapPin, type MapRegion, type PlaceKind, type Spine } from "./instruments";
@@ -464,7 +465,20 @@ export interface PlaceView {
 }
 
 /** Places on the map or in photographs. A search box and the key narrow both, and a long list opens with its first twenty. */
-export function PlacesAtlas({ places, pins, regions, c = "places" }: { places: PlaceView[]; pins: MapPin[]; regions: MapRegion[]; c?: string }) {
+export function PlacesAtlas({
+  places,
+  pins,
+  regions,
+  c = "places",
+  explore,
+}: {
+  places: PlaceView[];
+  pins: MapPin[];
+  regions: MapRegion[];
+  c?: string;
+  /** Turns the map into a street map with search, and the places around whatever is found. */
+  explore?: { places: MapPlace[]; towns: MapTown[] };
+}) {
   const [on, setOn] = useState<string | null>(null);
   const [kind, setKind] = useState<PlaceKind | null>(null);
   const [query, setQuery] = useState("");
@@ -485,6 +499,41 @@ export function PlacesAtlas({ places, pins, regions, c = "places" }: { places: P
   const rowsShown = whole || tiles.length <= 15 ? rows : rows.filter((row) => (hung += row.tiles.length) - row.tiles.length < 12);
   const tilesShown = rowsShown.reduce((n, row) => n + row.tiles.length, 0);
   const historic = places.some((p) => p.photos.some((x) => x.era === "historic"));
+  const [found, setFound] = useState<Found | null>(null);
+  const choose = useCallback((f: Found | null) => {
+    setFound(f);
+    writeAddress(f);
+  }, []);
+  useEffect(() => {
+    if (!explore) return;
+    foundFromAddress(new Map(explore.places.map((p) => [p.id, p])), explore.towns).then((f) => f && setFound(f));
+    // Read the address once, when the page opens.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+  const exploring = Boolean(explore) && view === "map";
+  const list = (
+    <>
+      <Cap cap={8} more="Show more places" className="rows" onPointerLeave={() => setOn(null)}>
+        {shown.map((p) =>
+          exploring ? (
+            <button key={p.id} type="button" className="row place-row" onClick={() => { const m = explore!.places.find((x) => x.id === p.id); if (m) choose({ type: "ours", key: m.id, place: m, lat: m.lat, lng: m.lng }); }} onPointerEnter={() => setOn(p.id)} onFocus={() => setOn(p.id)} onBlur={() => setOn(null)} style={on === p.id ? { borderTopColor: "var(--ink)" } : undefined}>
+              <PlaceRowBody p={p} on={on === p.id} />
+            </button>
+          ) : (
+            <Link key={p.id} href={p.href} className="row place-row" onPointerEnter={() => setOn(p.id)} onFocus={() => setOn(p.id)} style={on === p.id ? { borderTopColor: "var(--ink)" } : undefined}>
+              <PlaceRowBody p={p} on={on === p.id} />
+            </Link>
+          ),
+        )}
+        {matched.length === 0 ? <p className="t-mute" style={{ paddingBlock: 28 }}>No place on record matches that.</p> : null}
+      </Cap>
+      {shown.length < matched.length ? (
+        <button type="button" className="btn ghost" style={{ marginTop: 28 }} onClick={() => setWhole(true)}>
+          Show all {matched.length} places
+        </button>
+      ) : null}
+    </>
+  );
   return (
     <div data-c={c}>
       <div className="finder">
@@ -496,6 +545,9 @@ export function PlacesAtlas({ places, pins, regions, c = "places" }: { places: P
             In photographs
           </button>
         </div>
+        {exploring ? (
+          <PlacesSearch places={explore!.places} towns={explore!.towns} onFound={choose} />
+        ) : (
         <label className="seek">
           <span className="sr-only">Find a place by its name, town or region</span>
           <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
@@ -504,6 +556,7 @@ export function PlacesAtlas({ places, pins, regions, c = "places" }: { places: P
           </svg>
           <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Find a place, town or region" />
         </label>
+        )}
       </div>
       <div className="legend" role="group" aria-label="Kind of place">
         {kinds.map((k) => (
@@ -513,7 +566,11 @@ export function PlacesAtlas({ places, pins, regions, c = "places" }: { places: P
           </button>
         ))}
       </div>
-      {view === "map" ? (
+      {exploring ? (
+        <PlacesMap places={explore!.places} towns={explore!.towns} regions={regions} kind={kind} hover={on} found={found} onFound={choose}>
+          {list}
+        </PlacesMap>
+      ) : view === "map" ? (
         <div className="split">
           <div className="a5 sticky" style={{ display: "grid", gap: 16 }}>
             <GhanaMap regions={regions} linked={false} pins={pins} pinOn={on} pinScale={1.15} kind={kind} only={narrowed ? ids : undefined} onPin={setOn} className="quiet" label="Map of the places in this collection" style={{ width: "100%", maxHeight: "74vh" }} />
@@ -530,33 +587,7 @@ export function PlacesAtlas({ places, pins, regions, c = "places" }: { places: P
             </p>
             <MapCredit />
           </div>
-          <div className="a7">
-            <Cap cap={8} more="Show more places" className="rows" onPointerLeave={() => setOn(null)}>
-              {shown.map((p) => (
-                <Link key={p.id} href={p.href} className="row place-row" onPointerEnter={() => setOn(p.id)} onFocus={() => setOn(p.id)} style={on === p.id ? { borderTopColor: "var(--ink)" } : undefined}>
-                  <span className="row-title with-picto">
-                    <Picto kind={p.kind} size={24} className={on === p.id ? "on" : ""} />
-                    <span>
-                      {p.name}
-                      <small>
-                        {p.town}, {p.era.charAt(0).toLowerCase() + p.era.slice(1)}
-                      </small>
-                    </span>
-                  </span>
-                  {p.photos[0] ? (
-                    // eslint-disable-next-line @next/next/no-img-element
-                    <img src={thumb(p.photos[0].src)} width={p.photos[0].width} height={p.photos[0].height} alt="" loading="lazy" decoding="async" />
-                  ) : null}
-                </Link>
-              ))}
-              {matched.length === 0 ? <p className="t-mute" style={{ paddingBlock: 28 }}>No place on record matches that.</p> : null}
-            </Cap>
-            {shown.length < matched.length ? (
-              <button type="button" className="btn ghost" style={{ marginTop: 28 }} onClick={() => setWhole(true)}>
-                Show all {matched.length} places
-              </button>
-            ) : null}
-          </div>
+          <div className="a7">{list}</div>
         </div>
       ) : (
         <>
@@ -602,6 +633,26 @@ export function PlacesAtlas({ places, pins, regions, c = "places" }: { places: P
         </>
       )}
     </div>
+  );
+}
+
+function PlaceRowBody({ p, on }: { p: PlaceView; on: boolean }) {
+  return (
+    <>
+      <span className="row-title with-picto">
+        <Picto kind={p.kind} size={24} className={on ? "on" : ""} />
+        <span>
+          {p.name}
+          <small>
+            {p.town}, {p.era.charAt(0).toLowerCase() + p.era.slice(1)}
+          </small>
+        </span>
+      </span>
+      {p.photos[0] ? (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={thumb(p.photos[0].src)} width={p.photos[0].width} height={p.photos[0].height} alt="" loading="lazy" decoding="async" />
+      ) : null}
+    </>
   );
 }
 

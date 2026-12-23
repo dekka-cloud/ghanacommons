@@ -6,7 +6,7 @@ import type { Topic, TopicKey } from "@/lib/schema";
 import { CUSTOM_STAGES } from "@/lib/schema";
 import { branchFor, countedOrder, dateWords, decadeOf, mediumWord, minutes, playsHere, recordingsByDate, sharedOpening, shelvedStories, storyKind, tellers } from "@/lib/tales";
 import { objectPictures, photosOf, pictureFor } from "@/lib/media";
-import { historicPlaces, views, hrefFor, langCode, madeObjects, markets, MONTHS, peopleName, plainCase, regionName, symbols, type CollectionKey } from "@/lib/site";
+import { historicPlaces, views, hrefFor, parseCoordinates, langCode, madeObjects, markets, MONTHS, peopleName, plainCase, regionName, symbols, type CollectionKey } from "@/lib/site";
 import { bellName, BRANCHES, branchOf, dayNames, glossOf, isoDate, gridRhythm, mapRegions, marketPins, pinsFor, monthFestivals, orderedRhythms, placeKind, placePins, sentenceList, shortTown, spines } from "@/lib/view";
 import { LifeLine } from "./customs";
 import { MarketWeek } from "./markets";
@@ -484,24 +484,30 @@ function Food() {
 }
 
 function Places() {
+  const cards = historicPlaces.map((p) => ({
+    id: p.id,
+    name: bare(p.name),
+    href: hrefFor(p.id),
+    town: shortTown(p.town),
+    region: p.regionIds.map(regionName).join(" "),
+    era: p.era,
+    kind: placeKind(p),
+    photos: photosOf(p.id).map((x) => ({ src: x.src, width: x.width, height: x.height, alt: x.alt, title: x.title || undefined, year: x.year, era: x.era, credit: x.credit, license: x.license })),
+  }));
+  const onMap = cards.flatMap((v, i) => {
+    const at = parseCoordinates(historicPlaces[i].coordinates);
+    return at ? [{ ...v, lat: at.lat, lng: at.lon, summary: firstSentence(historicPlaces[i].summary) }] : [];
+  });
+  // Towns whose names the Place names collection explains, so a search for Kumasi can lead to how it got its name.
+  const towns = topics["place-names"].flatMap((t) => {
+    const at = t.coordinates ? parseCoordinates(t.coordinates) : null;
+    return at ? [{ id: t.id, name: bare(t.name), also: t.otherNames.join(" "), kind: plainCase(t.kind), lat: at.lat, lng: at.lon, href: hrefFor(t.id) }] : [];
+  });
   return (
     <>
       <PageHead k="places" />
       <div className="wrap" data-c="places">
-        <PlacesAtlas
-          regions={mapRegions}
-          pins={placePins}
-          places={historicPlaces.map((p) => ({
-            id: p.id,
-            name: bare(p.name),
-            href: hrefFor(p.id),
-            town: shortTown(p.town),
-            region: p.regionIds.map(regionName).join(" "),
-            era: p.era,
-            kind: placeKind(p),
-            photos: photosOf(p.id).map((x) => ({ src: x.src, width: x.width, height: x.height, alt: x.alt, title: x.title || undefined, year: x.year, era: x.era, credit: x.credit, license: x.license })),
-          }))}
-        />
+        <PlacesAtlas regions={mapRegions} pins={placePins} places={cards} explore={{ places: onMap, towns }} />
       </div>
     </>
   );
