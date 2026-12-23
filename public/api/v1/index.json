@@ -5,7 +5,7 @@
   "graph": "/api/v1/graph.json",
   "license": "CC BY-SA 4.0 / CC0",
   "version": "v1",
-  "generatedAt": "2026-12-23T21:58:04.468Z",
+  "generatedAt": "2026-12-23T22:01:27.700Z",
   "endpoints": [
     {
       "collection": "regions",
@@ -39,7 +39,7 @@
     },
     {
       "collection": "proverbs",
-      "count": 1184,
+      "count": 1180,
       "endpoint": "/api/v1/proverbs.json"
     },
     {
@@ -74,7 +74,7 @@
     },
     {
       "collection": "customs",
-      "count": 192,
+      "count": 194,
       "endpoint": "/api/v1/customs.json"
     },
     {
