@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "peoples",
   "count": 206,
-  "generatedAt": "2026-12-22T17:30:15.221Z",
+  "generatedAt": "2026-12-23T13:20:11.241Z",
   "data": [
     {
       "id": "ppl-akan",
@@ -3329,13 +3329,24 @@
           "phrase": "Ina kwana",
           "phonetic": "",
           "meaning": "Good morning (literally, how did you sleep?)",
-          "response": "Lafiya"
+          "response": "Lafiya / Lafiya lau"
+        },
+        {
+          "phrase": "Ko lafiya",
+          "phonetic": "",
+          "meaning": "Good morning (literally, is all well?)",
+          "response": "Lafiya lau"
         },
         {
           "phrase": "Sannu da zuwa",
           "phonetic": "",
           "meaning": "Welcome",
           "response": "Sannu kadai"
+        },
+        {
+          "phrase": "Maraba",
+          "phonetic": "",
+          "meaning": "Welcome"
         }
       ],
       "relatedIds": [
@@ -3375,6 +3386,18 @@
           "title": "Useful phrases in Hausa",
           "institution": "Omniglot",
           "url": "https://www.omniglot.com/language/phrases/hausa.php"
+        },
+        {
+          "title": "Dialog Texts of Zongo Hausa in Ghana, by Shuya Matsuoka",
+          "institution": "University of Osaka",
+          "url": "https://doi.org/10.18910/100839",
+          "year": "2025"
+        },
+        {
+          "title": "maraba",
+          "institution": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/maraba#Hausa",
+          "license": "CC BY-SA 4.0"
         }
       ],
       "url": "https://ghanacommons.org/peoples/hausa-zongo/"
