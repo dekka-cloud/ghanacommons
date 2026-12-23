@@ -2,17 +2,18 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useId, useMemo, useRef, useState, type ReactNode } from "react";
-import type { GeoJSONSource, Map as MlMap, Marker, StyleSpecification } from "maplibre-gl";
+import type { Map as MlMap, Marker, StyleSpecification } from "maplibre-gl";
 import { GEO } from "@/lib/geo";
 import { srcSet, thumb } from "@/lib/photo";
 import { onestGlyphs } from "@/lib/map-glyphs";
 import {
   categoryWord,
   distanceWords,
+  around,
   kindOf,
   LAYERS,
+  layerOf,
   metres,
-  nearby,
   placeById,
   searchPlaces,
   searchTowns,
@@ -78,40 +79,49 @@ const GHANA: [[number, number], [number, number]] = [
 
 /* ------------------------------------------------------------- geometry */
 
-/** Turns the drawn region outlines back into longitude and latitude, so the street map can carry the same drawing. */
-function outlines() {
+function unproject(x: number, y: number): [number, number] {
   const { lonMin, latMax, cosLat, scale } = GEO.projection;
-  const ring = (d: string) =>
+  return [Math.round((x / (cosLat * scale) + lonMin) * 1e5) / 1e5, Math.round((latMax - y / scale) * 1e5) / 1e5];
+}
+
+/** The drawn region outlines turned back into longitude and latitude, so the street map carries the same drawing. */
+function outlines(named: MapRegion[]) {
+  const names = new Map(named.map((r) => [r.id, r.name.replace(/ Region$/, "")]));
+  const rings = (d: string) =>
     d
       .split("Z")
-      .map((part) =>
-        Array.from(part.matchAll(/[ML]\s*(-?[\d.]+)[ ,](-?[\d.]+)/g)).map((m) => [
-          Math.round((Number(m[1]) / (cosLat * scale) + lonMin) * 1e5) / 1e5,
-          Math.round((latMax - Number(m[2]) / scale) * 1e5) / 1e5,
-        ]),
-      )
+      .map((part) => Array.from(part.matchAll(/[ML]\s*(-?[\d.]+)[ ,](-?[\d.]+)/g)).map((m) => unproject(Number(m[1]), Number(m[2]))))
       .filter((r) => r.length > 2)
       .map((r) => [...r, r[0]]);
+  const shapes = Object.entries(GEO.regions).map(([id, r]) => {
+    const parts = rings(r.d);
+    const all = parts.flat();
+    const xs = all.map((p) => p[0]);
+    const ys = all.map((p) => p[1]);
+    return {
+      id,
+      name: names.get(id) ?? id,
+      parts,
+      bounds: [
+        [Math.min(...xs), Math.min(...ys)],
+        [Math.max(...xs), Math.max(...ys)],
+      ] as [[number, number], [number, number]],
+      center: unproject(r.center[0], r.center[1]),
+    };
+  });
   return {
+    shapes,
     regions: {
       type: "FeatureCollection" as const,
-      features: Object.entries(GEO.regions).map(([id, r]) => ({ type: "Feature" as const, properties: { id }, geometry: { type: "MultiLineString" as const, coordinates: ring(r.d) } })),
+      features: shapes.map((s) => ({ type: "Feature" as const, properties: { id: s.id }, geometry: { type: "MultiPolygon" as const, coordinates: s.parts.map((r) => [r]) } })),
     },
-    lake: {
+    labels: {
       type: "FeatureCollection" as const,
-      features: [{ type: "Feature" as const, properties: {}, geometry: { type: "Polygon" as const, coordinates: ring(GEO.lake.d) } }],
+      features: shapes.map((s) => ({ type: "Feature" as const, properties: { id: s.id, name: s.name }, geometry: { type: "Point" as const, coordinates: s.center } })),
     },
   };
 }
-
-function circle(lat: number, lng: number, r: number, steps = 120): number[][] {
-  const out: number[][] = [];
-  for (let i = 0; i <= steps; i++) {
-    const t = (i / steps) * Math.PI * 2;
-    out.push([lng + (r / (111320 * Math.cos((lat * Math.PI) / 180))) * Math.cos(t), lat + (r / 110574) * Math.sin(t)]);
-  }
-  return out;
-}
+type Outlines = ReturnType<typeof outlines>;
 
 const STEPS = [100, 200, 500, 1000, 2000, 5000, 10000, 20000, 50000];
 /** Three round distances that fit inside the view, such as 500 m, 1 km and 2 km. */
@@ -120,11 +130,13 @@ function ringsFor(reach: number): number[] {
   return STEPS.slice(Math.max(0, i - 2), i + 1);
 }
 
+/** Metres in one pixel, for MapLibre's 512-pixel tiles. */
+const perPixel = (lat: number, zoom: number) => (78271.517 * Math.cos((lat * Math.PI) / 180)) / 2 ** zoom;
+
 /** The zoom at which `reach` metres from the centre fill most of the shorter side of the map. */
 function zoomFor(lat: number, reach: number, el: HTMLElement): number {
-  const px = Math.min(el.clientWidth, el.clientHeight) * 0.43;
-  const z = Math.log2((156543.03 * Math.cos((lat * Math.PI) / 180) * px) / reach);
-  return Math.max(9.5, Math.min(16.2, z));
+  const px = Math.min(el.clientWidth, el.clientHeight) * 0.44;
+  return Math.max(10, Math.min(16.5, Math.log2((78271.517 * Math.cos((lat * Math.PI) / 180) * px) / reach)));
 }
 
 /* --------------------------------------------------------------- colour */
@@ -153,40 +165,40 @@ const rgb = (c: [number, number, number]) => `rgb(${c.join(",")})`;
 /** `t` of a over b. */
 const mix = (a: [number, number, number], b: [number, number, number], t: number) => rgb(a.map((v, i) => Math.round(v * t + b[i] * (1 - t))) as [number, number, number]);
 
-const fadeIn = (from: number, to: number, top = 1) => ["interpolate", ["linear"], ["zoom"], from, 0, to, top] as unknown as number;
+// The style is typed loosely where MapLibre's expression types cannot follow a nested expression.
+const x = <T,>(e: unknown) => e as T;
+const fadeIn = (from: number, to: number, top = 1) => x<number>(["interpolate", ["linear"], ["zoom"], from, 0, to, top]);
+const hovered = ["boolean", ["feature-state", "hover"], false];
 
-function styleFor(p: Palette, geo: ReturnType<typeof outlines>, data: { ours: GeoJSON.FeatureCollection; pen: GeoJSON.FeatureCollection; rings: GeoJSON.FeatureCollection; sweep: GeoJSON.FeatureCollection }): StyleSpecification {
+function styleFor(p: Palette, geo: Outlines, ours: GeoJSON.FeatureCollection): StyleSpecification {
   const road = (t: number) => mix(p.ink, p.bg, t);
-  const name = ["coalesce", ["get", "name:latin"], ["get", "name"]] as unknown as string;
+  const name = x<string>(["coalesce", ["get", "name:latin"], ["get", "name"]]);
   return {
     version: 8,
     glyphs: "onest://{fontstack}/{range}.pbf",
     sources: {
       omt: { type: "vector", url: "https://tiles.openfreemap.org/planet" },
-      regions: { type: "geojson", data: geo.regions },
-      lake: { type: "geojson", data: geo.lake },
-      ours: { type: "geojson", data: data.ours },
-      pen: { type: "geojson", data: data.pen, lineMetrics: true },
-      rings: { type: "geojson", data: data.rings },
-      sweep: { type: "geojson", data: data.sweep },
+      regions: { type: "geojson", data: geo.regions, promoteId: "id" },
+      labels: { type: "geojson", data: geo.labels, promoteId: "id" },
+      ours: { type: "geojson", data: ours },
     },
     layers: [
-      { id: "paper", type: "background", paint: { "background-color": rgb(p.bg) } },
+      // Ghana is white on a pale ground at the scale of the country, so it stands out from its neighbours; closer in, the whole page turns to paper.
+      { id: "paper", type: "background", paint: { "background-color": x<string>(["interpolate", ["linear"], ["zoom"], 7.5, rgb(p.wash), 9.5, rgb(p.bg)]) } },
+      { id: "region-fill", type: "fill", source: "regions", maxzoom: 10, paint: { "fill-color": rgb(p.bg), "fill-opacity": x<number>(["interpolate", ["linear"], ["zoom"], 7.5, 1, 9.5, 0]) } },
+      {
+        id: "region-hover",
+        type: "fill",
+        source: "regions",
+        maxzoom: 9.5,
+        paint: { "fill-color": mix(p.accent, p.bg, 0.13), "fill-opacity": x<number>(["case", hovered, 1, 0]), "fill-opacity-transition": { duration: 180, delay: 0 } },
+      },
       { id: "wood", type: "fill", source: "omt", "source-layer": "landcover", minzoom: 7.5, filter: ["in", ["get", "class"], ["literal", ["wood", "grass", "farmland"]]], paint: { "fill-color": rgb(p.wash), "fill-opacity": fadeIn(7.5, 10, 0.7) } },
       { id: "park", type: "fill", source: "omt", "source-layer": "park", minzoom: 7.5, paint: { "fill-color": rgb(p.wash), "fill-opacity": fadeIn(7.5, 10) } },
-      { id: "water", type: "fill", source: "omt", "source-layer": "water", minzoom: 7.5, paint: { "fill-color": mix(p.faint, p.bg, 0.62), "fill-opacity": fadeIn(7.5, 9.5) } },
-      { id: "river", type: "line", source: "omt", "source-layer": "waterway", minzoom: 9, paint: { "line-color": mix(p.faint, p.bg, 0.8), "line-width": ["interpolate", ["linear"], ["zoom"], 9, 0.5, 15, 2] as unknown as number, "line-opacity": fadeIn(9, 10.5) } },
-      { id: "lake", type: "fill", source: "lake", maxzoom: 10, paint: { "fill-color": mix(p.faint, p.bg, 0.62), "fill-opacity": ["interpolate", ["linear"], ["zoom"], 7.5, 1, 9.5, 0] as unknown as number } },
+      { id: "water", type: "fill", source: "omt", "source-layer": "water", paint: { "fill-color": mix(p.faint, p.bg, 0.55) } },
+      { id: "river", type: "line", source: "omt", "source-layer": "waterway", minzoom: 9, paint: { "line-color": mix(p.faint, p.bg, 0.8), "line-width": x<number>(["interpolate", ["linear"], ["zoom"], 9, 0.5, 15, 2]), "line-opacity": fadeIn(9, 10.5) } },
       { id: "building", type: "fill", source: "omt", "source-layer": "building", minzoom: 14, paint: { "fill-color": mix(p.ink, p.bg, 0.06), "fill-opacity": fadeIn(14, 15.5) } },
-      {
-        id: "rail",
-        type: "line",
-        source: "omt",
-        "source-layer": "transportation",
-        minzoom: 10,
-        filter: ["==", ["get", "class"], "rail"],
-        paint: { "line-color": road(0.3), "line-width": 0.8, "line-dasharray": [3, 3], "line-opacity": fadeIn(10, 11.5) },
-      },
+      { id: "rail", type: "line", source: "omt", "source-layer": "transportation", minzoom: 10, filter: ["==", ["get", "class"], "rail"], paint: { "line-color": road(0.3), "line-width": 0.8, "line-dasharray": [3, 3], "line-opacity": fadeIn(10, 11.5) } },
       {
         id: "street",
         type: "line",
@@ -195,7 +207,7 @@ function styleFor(p: Palette, geo: ReturnType<typeof outlines>, data: { ours: Ge
         minzoom: 11.5,
         filter: ["in", ["get", "class"], ["literal", ["minor", "service", "track"]]],
         layout: { "line-cap": "round", "line-join": "round" },
-        paint: { "line-color": road(0.13), "line-width": ["interpolate", ["exponential", 1.6], ["zoom"], 12, 0.4, 17, 5] as unknown as number, "line-opacity": fadeIn(11.5, 13) },
+        paint: { "line-color": road(0.13), "line-width": x<number>(["interpolate", ["exponential", 1.6], ["zoom"], 12, 0.4, 17, 5]), "line-opacity": fadeIn(11.5, 13) },
       },
       {
         id: "road",
@@ -205,7 +217,7 @@ function styleFor(p: Palette, geo: ReturnType<typeof outlines>, data: { ours: Ge
         minzoom: 7.5,
         filter: ["in", ["get", "class"], ["literal", ["primary", "secondary", "tertiary"]]],
         layout: { "line-cap": "round", "line-join": "round" },
-        paint: { "line-color": road(0.24), "line-width": ["interpolate", ["exponential", 1.5], ["zoom"], 8, 0.4, 17, 7] as unknown as number, "line-opacity": fadeIn(7.5, 9.5) },
+        paint: { "line-color": road(0.24), "line-width": x<number>(["interpolate", ["exponential", 1.5], ["zoom"], 8, 0.4, 17, 7]), "line-opacity": fadeIn(7.5, 9.5) },
       },
       {
         id: "highway",
@@ -215,36 +227,20 @@ function styleFor(p: Palette, geo: ReturnType<typeof outlines>, data: { ours: Ge
         minzoom: 7.5,
         filter: ["in", ["get", "class"], ["literal", ["motorway", "trunk"]]],
         layout: { "line-cap": "round", "line-join": "round" },
-        paint: { "line-color": road(0.36), "line-width": ["interpolate", ["exponential", 1.5], ["zoom"], 7.5, 0.6, 17, 9] as unknown as number, "line-opacity": fadeIn(7.5, 9) },
+        paint: { "line-color": road(0.36), "line-width": x<number>(["interpolate", ["exponential", 1.5], ["zoom"], 7.5, 0.6, 17, 9]), "line-opacity": fadeIn(7.5, 9) },
       },
-      {
-        id: "border",
-        type: "line",
-        source: "omt",
-        "source-layer": "boundary",
-        minzoom: 8,
-        filter: ["==", ["get", "admin_level"], 2],
-        paint: { "line-color": road(0.45), "line-width": 1, "line-dasharray": [4, 3], "line-opacity": fadeIn(8, 9.5) },
-      },
+      { id: "border", type: "line", source: "omt", "source-layer": "boundary", filter: ["==", ["get", "admin_level"], 2], paint: { "line-color": road(0.34), "line-width": 0.9, "line-dasharray": [3, 2.5] } },
       {
         id: "region",
         type: "line",
         source: "regions",
         maxzoom: 12,
         layout: { "line-join": "round" },
-        paint: { "line-color": mix(p.ink, p.bg, 0.3), "line-width": 1, "line-opacity": ["interpolate", ["linear"], ["zoom"], 8, 1, 11, 0] as unknown as number },
-      },
-      {
-        id: "rings",
-        type: "line",
-        source: "rings",
-        paint: { "line-color": mix(p.ink, p.bg, 0.22), "line-width": 1, "line-opacity": ["coalesce", ["get", "o"], 1] as unknown as number },
-      },
-      {
-        id: "sweep",
-        type: "line",
-        source: "sweep",
-        paint: { "line-color": rgb(p.accent), "line-width": 1.2, "line-opacity": ["coalesce", ["get", "o"], 1] as unknown as number },
+        paint: {
+          "line-color": x<string>(["case", hovered, rgb(p.ink), road(0.3)]),
+          "line-width": x<number>(["case", hovered, 1.4, 1]),
+          "line-opacity": x<number>(["interpolate", ["linear"], ["zoom"], 8, 1, 11, 0]),
+        },
       },
       {
         id: "road-name",
@@ -252,16 +248,46 @@ function styleFor(p: Palette, geo: ReturnType<typeof outlines>, data: { ours: Ge
         source: "omt",
         "source-layer": "transportation_name",
         minzoom: 14.5,
-        layout: { "symbol-placement": "line", "text-field": name, "text-font": ["Onest Regular"], "text-size": 11.5, "text-letter-spacing": 0.01 },
+        layout: { "symbol-placement": "line", "text-field": name, "text-font": ["Onest Regular"], "text-size": 11.5 },
         paint: { "text-color": rgb(p.dim), "text-halo-color": rgb(p.bg), "text-halo-width": 1.6 },
       },
       {
-        id: "ring-label",
+        id: "country",
         type: "symbol",
-        source: "rings",
-        filter: ["has", "label"],
-        layout: { "text-field": ["get", "label"] as unknown as string, "text-font": ["Onest Regular"], "text-size": 12, "text-anchor": "bottom", "text-offset": [0, -0.2], "text-allow-overlap": false },
-        paint: { "text-color": rgb(p.mute), "text-halo-color": rgb(p.bg), "text-halo-width": 2, "text-opacity": ["coalesce", ["get", "o"], 1] as unknown as number },
+        source: "omt",
+        "source-layer": "place",
+        maxzoom: 8.5,
+        filter: ["all", ["==", ["get", "class"], "country"], ["!=", ["get", "iso_a2"], "GH"]],
+        layout: { "text-field": x<string>(["coalesce", ["get", "name:en"], ["get", "name:latin"], ["get", "name"]]), "text-font": ["Onest Regular"], "text-size": 13, "text-letter-spacing": 0.02 },
+        paint: { "text-color": rgb(p.dim), "text-halo-color": rgb(p.wash), "text-halo-width": 1.5 },
+      },
+      {
+        id: "water-name",
+        type: "symbol",
+        source: "omt",
+        "source-layer": "water_name",
+        maxzoom: 11,
+        layout: { "text-field": x<string>(["coalesce", ["get", "name:en"], ["get", "name:latin"], ["get", "name"]]), "text-font": ["Onest Regular"], "text-size": 12.5, "text-max-width": 7 },
+        paint: { "text-color": rgb(p.dim), "text-halo-color": mix(p.faint, p.bg, 0.55), "text-halo-width": 1.2 },
+      },
+      {
+        id: "region-name",
+        type: "symbol",
+        source: "labels",
+        maxzoom: 9,
+        layout: {
+          "text-field": ["get", "name"],
+          "text-font": ["Onest Regular"],
+          "text-size": x<number>(["interpolate", ["linear"], ["zoom"], 5.5, 10.5, 8, 14]),
+          "text-max-width": 6,
+          "text-padding": 1,
+        },
+        paint: {
+          "text-color": x<string>(["case", hovered, rgb(p.ink), rgb(p.dim)]),
+          "text-halo-color": rgb(p.bg),
+          "text-halo-width": 1.8,
+          "text-opacity": x<number>(["interpolate", ["linear"], ["zoom"], 8, 1, 9, 0]),
+        },
       },
       {
         id: "town",
@@ -273,36 +299,29 @@ function styleFor(p: Palette, geo: ReturnType<typeof outlines>, data: { ours: Ge
         layout: {
           "text-field": name,
           "text-font": ["Onest Regular"],
-          "text-size": ["interpolate", ["linear"], ["zoom"], 8, ["match", ["get", "class"], "city", 13, 12], 14, ["match", ["get", "class"], "city", 18, "town", 16, 12.5]] as unknown as number,
-          "symbol-sort-key": ["match", ["get", "class"], "city", 0, "town", 1, "village", 2, 3] as unknown as number,
+          "text-size": x<number>(["interpolate", ["linear"], ["zoom"], 8, ["match", ["get", "class"], "city", 13, 12], 14, ["match", ["get", "class"], "city", 18, "town", 16, 12.5]]),
+          "symbol-sort-key": x<number>(["match", ["get", "class"], "city", 0, "town", 1, "village", 2, 3]),
           "text-max-width": 8,
           "text-padding": 6,
         },
         paint: {
-          "text-color": ["match", ["get", "class"], ["city", "town"], rgb(p.mute), rgb(p.dim)] as unknown as string,
+          "text-color": x<string>(["match", ["get", "class"], ["city", "town"], rgb(p.mute), rgb(p.dim)]),
           "text-halo-color": rgb(p.bg),
           "text-halo-width": 2,
-          "text-opacity": ["step", ["zoom"], 0, 8, ["match", ["get", "class"], "city", 1, 0], 9.5, ["match", ["get", "class"], ["city", "town"], 1, 0], 12, ["match", ["get", "class"], ["neighbourhood"], 0, 1], 14, 1] as unknown as number,
+          "text-opacity": x<number>(["step", ["zoom"], 0, 8, ["match", ["get", "class"], "city", 1, 0], 9.5, ["match", ["get", "class"], ["city", "town"], 1, 0], 12, ["match", ["get", "class"], ["neighbourhood"], 0, 1], 14, 1]),
         },
-      },
-      {
-        id: "pen",
-        type: "line",
-        source: "pen",
-        layout: { "line-cap": "round", "line-join": "round" },
-        paint: { "line-color": rgb(p.ink), "line-width": 1.6, "line-opacity": 1, "line-opacity-transition": { duration: 900, delay: 0 } },
       },
       {
         id: "ours",
         type: "symbol",
         source: "ours",
         layout: {
-          "icon-image": ["concat", "k-", ["get", "kind"]] as unknown as string,
+          "icon-image": x<string>(["concat", "k-", ["get", "kind"]]),
           "icon-anchor": "bottom",
-          "icon-size": ["interpolate", ["linear"], ["zoom"], 6, 0.74, 9, 0.86, 14, 1] as unknown as number,
+          "icon-size": x<number>(["interpolate", ["linear"], ["zoom"], 6, 0.78, 9, 0.88, 14, 1]),
           "icon-padding": 1,
-          "symbol-sort-key": ["get", "rank"] as unknown as number,
-          "text-field": ["step", ["zoom"], "", 12.5, ["get", "name"]] as unknown as string,
+          "symbol-sort-key": x<number>(["get", "rank"]),
+          "text-field": x<string>(["step", ["zoom"], "", 12.5, ["get", "name"]]),
           "text-font": ["Onest Medium"],
           "text-size": 13,
           "text-anchor": "left",
@@ -310,7 +329,7 @@ function styleFor(p: Palette, geo: ReturnType<typeof outlines>, data: { ours: Ge
           "text-optional": true,
           "text-max-width": 10,
         },
-        paint: { "text-color": rgb(p.ink), "text-halo-color": rgb(p.bg), "text-halo-width": 2 },
+        paint: { "text-color": rgb(p.ink), "text-halo-color": rgb(p.bg), "text-halo-width": 2, "icon-opacity": 0, "icon-opacity-transition": { duration: 900, delay: 150 } },
       },
       {
         id: "ours-on",
@@ -318,18 +337,11 @@ function styleFor(p: Palette, geo: ReturnType<typeof outlines>, data: { ours: Ge
         source: "ours",
         filter: ["==", ["get", "id"], ""],
         layout: {
-          "icon-image": ["concat", "a-", ["get", "kind"]] as unknown as string,
+          "icon-image": x<string>(["concat", "a-", ["get", "kind"]]),
           "icon-anchor": "bottom",
-          "icon-size": ["interpolate", ["linear"], ["zoom"], 6, 1.05, 14, 1.4] as unknown as number,
+          "icon-size": x<number>(["interpolate", ["linear"], ["zoom"], 6, 1.15, 14, 1.4]),
           "icon-allow-overlap": true,
-          "text-allow-overlap": true,
-          "text-field": ["get", "name"] as unknown as string,
-          "text-font": ["Onest Medium"],
-          "text-size": 15,
-          "text-anchor": "left",
-          "text-offset": [1.3, -1.1],
         },
-        paint: { "text-color": rgb(p.ink), "text-halo-color": rgb(p.bg), "text-halo-width": 2.4 },
       },
     ],
   };
@@ -362,11 +374,11 @@ async function stamp(map: MlMap, p: Palette) {
   );
 }
 
-const EMPTY: GeoJSON.FeatureCollection = { type: "FeatureCollection", features: [] };
-const SWEEP_MS = 1500;
-const easeOut = (t: number) => 1 - Math.pow(1 - t, 3);
-const easeInOut = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+const SWEEP_MS = 1400;
+const SVG = "http://www.w3.org/2000/svg";
 const calm = () => typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+/** When the sweeping ring, easing out over SWEEP_MS, reaches `d` metres of `top`. */
+const reachedAt = (d: number, top: number) => (d >= top ? SWEEP_MS : (1 - Math.cbrt(1 - d / top)) * SWEEP_MS);
 
 /* ------------------------------------------------------------- the map */
 
@@ -396,32 +408,61 @@ export function PlacesMap({
   const map = useRef<MlMap | null>(null);
   const lib = useRef<typeof import("maplibre-gl") | null>(null);
   const markers = useRef<Map<string, Marker>>(new Map());
-  const data = useRef({ ours: EMPTY, pen: EMPTY, rings: EMPTY, sweep: EMPTY });
-  const geo = useMemo(outlines, []);
-  const [ready, setReady] = useState(false);
-  const [layers, setLayers] = useState<LayerKey[]>(["sights"]);
-  const [near, setNear] = useState<Near[]>([]);
-  const [loading, setLoading] = useState(false);
-  const [failed, setFailed] = useState(false);
-  const [lit, setLit] = useState<string | null>(null);
-  const [reach, setReach] = useState(0);
-  const [theme, setTheme] = useState(0);
-  const [litNear, setLitNear] = useState<string | null>(null);
   const chosen = useRef<Marker | null>(null);
+  const rings = useRef<SVGSVGElement | null>(null);
+  const ringAt = useRef<{ lat: number; lng: number } | null>(null);
+  const peek = useRef<HTMLDivElement>(null);
+  const peekAt = useRef<{ lat: number; lng: number } | null>(null);
+  const pick = useRef(onFound);
+  pick.current = onFound;
   const flight = useRef(0);
+  const geo = useMemo(() => outlines(regions), [regions]);
   const byId = useMemo(() => new Map(places.map((p) => [p.id, p])), [places]);
-
-  data.current.ours = useMemo(
+  const ours = useMemo<GeoJSON.FeatureCollection>(
     () => ({
       type: "FeatureCollection",
       features: places.map((p, i) => ({ type: "Feature", properties: { id: p.id, kind: p.kind, name: p.name, rank: p.photos.length ? i : 1000 + i }, geometry: { type: "Point", coordinates: [p.lng, p.lat] } })),
     }),
     [places],
   );
+  const [ready, setReady] = useState(false);
+  const [shown, setShown] = useState<LayerKey[]>(LAYERS.map((l) => l.key));
+  const shownRef = useRef(shown);
+  shownRef.current = shown;
+  const [near, setNear] = useState<Near[]>([]);
+  const [loading, setLoading] = useState(false);
+  const [failed, setFailed] = useState(false);
+  const [lit, setLit] = useState<string | null>(null);
+  const [litNear, setLitNear] = useState<string | null>(null);
+  const [reach, setReach] = useState(0);
+  const [theme, setTheme] = useState(0);
 
-  const setSource = useCallback((id: "pen" | "rings" | "sweep", fc: GeoJSON.FeatureCollection) => {
-    data.current[id] = fc;
-    (map.current?.getSource(id) as GeoJSONSource | undefined)?.setData(fc);
+  /** Keeps the rings centred on the place and sized to the map's zoom as it moves. */
+  const drawRings = useCallback(() => {
+    const svg = rings.current;
+    const m = map.current;
+    const at = ringAt.current;
+    if (!svg || !m || !at) return;
+    const c = m.project([at.lng, at.lat]);
+    const mpp = perPixel(at.lat, m.getZoom());
+    const g = svg.firstElementChild;
+    if (!g) return;
+    g.setAttribute("transform", `translate(${c.x.toFixed(1)} ${c.y.toFixed(1)})`);
+    g.querySelectorAll<SVGCircleElement>("circle").forEach((el) => el.setAttribute("r", (Number(el.dataset.m) / mpp).toFixed(1)));
+    g.querySelectorAll<SVGTextElement>("text").forEach((el) => el.setAttribute("y", (-Number(el.dataset.m) / mpp - 7).toFixed(1)));
+  }, []);
+
+  /** Places the small card with a photograph above the mark the pointer or a list row is on. */
+  const placePeek = useCallback(() => {
+    const el = peek.current;
+    const m = map.current;
+    const at = peekAt.current;
+    if (!el || !m || !at) return;
+    const c = m.project([at.lng, at.lat]);
+    const w = m.getContainer().clientWidth;
+    const below = c.y < 210;
+    el.classList.toggle("below", below);
+    el.style.transform = `translate(${Math.max(112, Math.min(w - 112, c.x)).toFixed(1)}px, ${c.y.toFixed(1)}px)`;
   }, []);
 
   /* Start the map once, and draw it again in the other palette when the theme changes. */
@@ -443,7 +484,7 @@ export function PlacesMap({
       const coarse = window.matchMedia("(pointer: coarse)").matches;
       const m = new ml.Map({
         container: el,
-        style: styleFor(palette, geo, data.current),
+        style: styleFor(palette, geo, ours),
         bounds: GHANA,
         fitBoundsOptions: { padding: 28 },
         attributionControl: false,
@@ -459,27 +500,66 @@ export function PlacesMap({
         ],
         minZoom: 5.2,
         maxZoom: 17.5,
-        fadeDuration: 180,
+        fadeDuration: 160,
         locale: { "CooperativeGesturesHandler.MobileHelpText": "Use two fingers to move the map", "CooperativeGesturesHandler.WindowsHelpText": "Hold Ctrl and scroll to zoom the map", "CooperativeGesturesHandler.MacHelpText": "Hold ⌘ and scroll to zoom the map" },
       });
       m.touchZoomRotate.disableRotation();
       map.current = m;
-      m.on("styleimagemissing", () => undefined);
+      // The rings live in the map's own layer of HTML, under the marks, and are moved with the map rather than redrawn as data.
+      const svg = document.createElementNS(SVG, "svg");
+      svg.classList.add("atlas-rings");
+      svg.setAttribute("aria-hidden", "true");
+      m.getCanvasContainer().appendChild(svg);
+      rings.current = svg;
       await stamp(m, palette);
-      m.on("load", () => !dead && setReady(true));
-      m.on("mousemove", "ours", (e) => {
-        const id = e.features?.[0]?.properties?.id as string | undefined;
-        m.getCanvas().style.cursor = id ? "pointer" : "";
+      m.on("load", () => {
+        if (dead) return;
+        setReady(true);
+        m.setPaintProperty("ours", "icon-opacity", 1);
+        // Make the label sheets while the map is idle, so none has to be made in the middle of a flight.
+        const warm = () => ["Onest Regular/0-255", "Onest Medium/0-255", "Onest Regular/256-511", "Onest Regular/512-767", "Onest Medium/256-511"].forEach((r) => onestGlyphs(`onest://${r}.pbf`));
+        if ("requestIdleCallback" in window) window.requestIdleCallback(warm);
+        else setTimeout(warm, 600);
+      });
+      m.on("move", () => {
+        drawRings();
+        placePeek();
+      });
+      let region: string | null = null;
+      const lightRegion = (id: string | null) => {
+        if (region === id) return;
+        for (const source of ["regions", "labels"]) {
+          if (region) m.setFeatureState({ source, id: region }, { hover: false });
+          if (id) m.setFeatureState({ source, id }, { hover: true });
+        }
+        region = id;
+      };
+      const hitAt = (pt: { x: number; y: number }) =>
+        m.queryRenderedFeatures(
+          [
+            [pt.x - 7, pt.y - 7],
+            [pt.x + 7, pt.y + 7],
+          ],
+          { layers: ["ours"] },
+        )[0]?.properties?.id as string | undefined;
+      const regionAt = (pt: { x: number; y: number }) => (m.getZoom() < 9 ? (m.queryRenderedFeatures([pt.x, pt.y], { layers: ["region-fill"] })[0]?.properties?.id as string | undefined) : undefined);
+      m.on("mousemove", (e) => {
+        const id = hitAt(e.point);
+        const r = id ? undefined : regionAt(e.point);
         setLit(id ?? null);
+        lightRegion(r ?? null);
+        m.getCanvas().style.cursor = id || r ? "pointer" : "";
       });
-      m.on("mouseleave", "ours", () => {
-        m.getCanvas().style.cursor = "";
+      m.on("mouseout", () => {
         setLit(null);
+        lightRegion(null);
       });
-      m.on("click", "ours", (e) => {
-        const id = e.features?.[0]?.properties?.id as string | undefined;
+      m.on("click", (e) => {
+        const id = hitAt(e.point);
         const p = id ? byId.get(id) : undefined;
-        if (p) onFound({ type: "ours", key: p.id, place: p, lat: p.lat, lng: p.lng });
+        if (p) return pick.current({ type: "ours", key: p.id, place: p, lat: p.lat, lng: p.lng });
+        const shape = geo.shapes.find((s) => s.id === regionAt(e.point));
+        if (shape) m.fitBounds(shape.bounds, { padding: 44, duration: calm() ? 0 : 1300, essential: true });
       });
       // The wheel zooms only once the visitor has chosen the map, so scrolling the page never gets caught in it.
       if (!coarse) {
@@ -493,9 +573,9 @@ export function PlacesMap({
         if (now === dark) return;
         dark = now;
         const next = readPalette(el);
-        m.setStyle(styleFor(next, geo, data.current), { diff: true });
+        m.setStyle(styleFor(next, geo, ours), { diff: true });
         await stamp(m, next);
-        m.setPaintProperty("pen", "line-opacity", 0);
+        m.setPaintProperty("ours", "icon-opacity", 1);
         setTheme((t) => t + 1);
       });
       watch.observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
@@ -506,7 +586,7 @@ export function PlacesMap({
       map.current?.remove();
       map.current = null;
     };
-    // The map is made once; its handlers read the latest values through refs and stable callbacks.
+    // The map is made once; its handlers read the latest values through refs.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -522,6 +602,14 @@ export function PlacesMap({
     m.setFilter("town", ["all", ["in", ["get", "class"], ["literal", ["city", "town", "village", "suburb", "neighbourhood"]]], ["!=", ["coalesce", ["get", "name:latin"], ["get", "name"]], found?.type === "town" ? found.name : ""]]);
   }, [ready, kind, hover, lit, litNear, found, theme, byId]);
 
+  /* The card over the mark that is pointed at, whether on the map or in the list. */
+  const peekId = hover ?? lit ?? (litNear && byId.has(litNear) ? litNear : null);
+  const peeked = peekId && !(found?.type === "ours" && found.key === peekId) ? byId.get(peekId) : undefined;
+  useEffect(() => {
+    peekAt.current = peeked ? { lat: peeked.lat, lng: peeked.lng } : null;
+    placePeek();
+  }, [peeked, placePeek]);
+
   /* On a phone the map sits above the list, so bring it into view when something is chosen. */
   useEffect(() => {
     const el = box.current?.parentElement;
@@ -530,7 +618,70 @@ export function PlacesMap({
     if (r.top < -r.height * 0.4 || r.top > window.innerHeight * 0.6) el.scrollIntoView({ behavior: calm() ? "auto" : "smooth", block: "start" });
   }, [found]);
 
-  /* Flying to whatever was found, with the pen line and the rings. */
+  /* Show or hide the marks of a layer, without asking PlacesGH again. */
+  useEffect(() => {
+    markers.current.forEach((mk) => mk.getElement().classList.toggle("off", !shown.includes(mk.getElement().dataset.layer as LayerKey)));
+  }, [shown]);
+
+  /** Sets a mark for each neighbour, timed to stand up as the sweeping ring passes it. */
+  const place = useCallback((list: Near[], top: number, since: number) => {
+    const ml = lib.current;
+    const m = map.current;
+    if (!ml || !m) return;
+    const late = performance.now() - since;
+    for (const n of list) {
+      // Our own places stay in the symbol layer, which sets their names clear of one another.
+      if (n.layer === "ours" || markers.current.has(n.key)) continue;
+      const el = document.createElement("button");
+      el.type = "button";
+      el.className = `near-mark${shownRef.current.includes(n.layer) ? "" : " off"}`;
+      el.dataset.layer = n.layer;
+      el.style.setProperty("--delay", `${Math.max(0, Math.round(reachedAt(n.d, top) - late))}ms`);
+      el.setAttribute("aria-label", `${n.name}, ${lower(n.line)}, ${distanceWords(n.d)} away`);
+      const k = PLACE_KINDS[n.kind];
+      el.innerHTML = `<svg viewBox="0 -0.5 24 22.5" aria-hidden="true"><path d="${k.d}" fill-rule="evenodd"/>${k.hi ? `<path class="hi" d="${k.hi}"/>` : ""}</svg><span>${n.name.replace(/[<&>]/g, "")}</span>`;
+      el.addEventListener("click", () => n.pg && pick.current({ type: "pg", key: n.key, place: n.pg, lat: n.lat, lng: n.lng }));
+      el.addEventListener("pointerenter", () => setLitNear(n.key));
+      el.addEventListener("pointerleave", () => setLitNear(null));
+      markers.current.set(n.key, new ml.Marker({ element: el, anchor: "bottom" }).setLngLat([n.lng, n.lat]).addTo(m));
+    }
+  }, []);
+
+  /** Three rings at round distances, and one more that sweeps out past them once. */
+  const ring = useCallback(
+    (to: { lat: number; lng: number }, radii: number[], still: boolean) => {
+      const svg = rings.current;
+      if (!svg) return;
+      const top = radii[radii.length - 1] * 1.06;
+      const g = document.createElementNS(SVG, "g");
+      for (const r of radii) {
+        const delay = still ? 0 : Math.round(reachedAt(r, top));
+        const c = document.createElementNS(SVG, "circle");
+        c.dataset.m = String(r);
+        c.setAttribute("class", "ring");
+        c.style.animationDelay = `${delay}ms`;
+        const t = document.createElementNS(SVG, "text");
+        t.dataset.m = String(r);
+        t.setAttribute("class", "ring-label");
+        t.setAttribute("text-anchor", "middle");
+        t.style.animationDelay = `${delay}ms`;
+        t.textContent = distanceWords(r);
+        g.append(c, t);
+      }
+      if (!still) {
+        const s = document.createElementNS(SVG, "circle");
+        s.dataset.m = String(top);
+        s.setAttribute("class", "sweep");
+        g.append(s);
+      }
+      svg.replaceChildren(g);
+      ringAt.current = to;
+      drawRings();
+    },
+    [drawRings],
+  );
+
+  /* Flying to whatever was found, then the rings and the places around it. */
   useEffect(() => {
     const m = map.current;
     const el = box.current;
@@ -541,78 +692,57 @@ export function PlacesMap({
     markers.current.clear();
     chosen.current?.remove();
     chosen.current = null;
-    setSource("rings", EMPTY);
-    setSource("sweep", EMPTY);
+    rings.current?.replaceChildren();
+    ringAt.current = null;
     setNear([]);
     setFailed(false);
+    const still = calm();
     if (!found) {
-      setSource("pen", EMPTY);
-      m.fitBounds(GHANA, { padding: 28, duration: calm() ? 0 : 1800, essential: true });
+      setLoading(false);
+      m.fitBounds(GHANA, { padding: 28, duration: still ? 0 : 1600, essential: true });
       return () => ctrl.abort();
     }
     const to = { lat: found.lat, lng: found.lng };
+    const wide = found.type === "town";
+    // A town is seen with its streets around it; a single building closer in.
+    const far = wide ? 3200 : 1100;
+    setReach(far);
+    setLoading(true);
+    // Ask PlacesGH straight away, so its answer is usually back before the map lands.
+    const theirs = around(to.lat, to.lng, wide, ctrl.signal).catch((e) => {
+      if (!ctrl.signal.aborted) {
+        setFailed(true);
+        console.warn(e);
+      }
+      return [] as PgPlace[];
+    });
+    const zoom = zoomFor(to.lat, far, el);
+    if (still) m.jumpTo({ center: [to.lng, to.lat], zoom });
+    else m.flyTo({ center: [to.lng, to.lat], zoom, curve: 1.42, speed: 1.35, maxDuration: 2600, essential: true });
+    const landed = still ? Promise.resolve() : new Promise<void>((r) => m.once("moveend", () => r()));
     const ours: Near[] = places
       .filter((p) => !(found.type === "ours" && p.id === found.key))
       .map((p) => ({ key: p.id, name: p.name, kind: p.kind, line: `${PLACE_KINDS[p.kind].one}, ${p.town}`, lat: p.lat, lng: p.lng, d: metres(to, p), layer: "ours" as const, ours: p }))
-      .filter((n) => n.d < 30000)
-      .sort((a, b) => a.d - b.d);
-    setLoading(true);
-    const theirs = Promise.all(layers.map((l) => nearby(l, to.lat, to.lng, ctrl.signal).then((list) => list.map((p) => ({ p, l })))))
-      .then((lists) => lists.flat())
-      .catch((e) => {
-        if (!ctrl.signal.aborted) setFailed(true);
-        if (!ctrl.signal.aborted) console.warn(e);
-        return [] as Array<{ p: PgPlace; l: LayerKey }>;
-      });
-    const merge = (got: Array<{ p: PgPlace; l: LayerKey }>): Near[] => {
-      const seen: Near[] = [...ours];
+      .filter((n) => n.d < 30000);
+    const merge = (got: PgPlace[]): Near[] => {
+      const seen: Array<{ lat: number; lng: number; name: string }> = [...ours, ...(found.type === "town" ? [] : [{ ...to, name: nameOf(found) }])];
       const out: Near[] = [];
-      for (const { p, l } of got) {
+      for (const p of got) {
         if (found.type === "pg" && p.id === found.key) continue;
         const at = { lat: p.location.lat, lng: p.location.lng };
         const words = fold(p.name).split(/\W+/).filter((w) => w.length > 3);
         // The same building listed twice, once by us and once by PlacesGH, or twice by PlacesGH.
-        const twin = (n: { lat: number; lng: number; name: string }) => metres(n, at) < 350 && (fold(n.name) === fold(p.name) || words.some((w) => fold(n.name).includes(w)));
-        if (seen.some(twin) || (found.type !== "town" && twin({ ...to, name: nameOf(found) }))) continue;
-        const n: Near = { key: p.id, name: p.name, kind: kindOf(p), line: categoryWord(p.category), lat: at.lat, lng: at.lng, d: p.distance_m ?? metres(to, at), layer: l, pg: p };
+        const twin = (n: { lat: number; lng: number; name: string }) => metres(n, at) < 250 && (fold(n.name) === fold(p.name) || words.some((w) => fold(n.name).includes(w)));
+        if (seen.some(twin)) continue;
+        const n: Near = { key: p.id, name: p.name, kind: kindOf(p), line: categoryWord(p.category), lat: at.lat, lng: at.lng, d: p.distance_m ?? metres(to, at), layer: layerOf(p.category), pg: p };
         seen.push(n);
         out.push(n);
       }
       return [...ours, ...out].sort((a, b) => a.d - b.d);
     };
     (async () => {
-      // Wait a moment for the neighbours, since how far they spread decides how close the map comes in.
-      const early = await Promise.race([theirs, new Promise<null>((r) => setTimeout(() => r(null), 900))]);
+      await landed;
       if (id !== flight.current) return;
-      const first = merge(early ?? []);
-      const sights = first.filter((n) => n.layer === "ours" || n.layer === "sights");
-      const span = (sights[Math.min(7, sights.length - 1)]?.d ?? 2500) * 1.12;
-      // A town is seen with its surroundings, so the view opens wider than it does for a single building.
-      const far = Math.max(found.type === "town" ? 2600 : 650, Math.min(14000, span));
-      setReach(far);
-      const zoom = zoomFor(to.lat, far, el);
-      const from = m.getCenter();
-      const still = calm();
-      const dist = metres({ lat: from.lat, lng: from.lng }, to);
-      const duration = still ? 0 : Math.max(1700, Math.min(3600, 1500 + Math.log2(1 + dist / 800) * 230));
-      // The pen draws a line from where the map was to the place while the map travels.
-      if (!still && dist > 1500) {
-        m.setPaintProperty("pen", "line-opacity", 1);
-        const start = performance.now();
-        const draw = (now: number) => {
-          if (id !== flight.current) return;
-          const t = Math.min(1, (now - start) / (duration * 0.72));
-          const e = easeInOut(t);
-          setSource("pen", { type: "FeatureCollection", features: [{ type: "Feature", properties: {}, geometry: { type: "LineString", coordinates: [[from.lng, from.lat], [from.lng + (to.lng - from.lng) * e, from.lat + (to.lat - from.lat) * e]] } }] });
-          if (t < 1) requestAnimationFrame(draw);
-        };
-        requestAnimationFrame(draw);
-      } else setSource("pen", EMPTY);
-      m.flyTo({ center: [to.lng, to.lat], zoom, duration, curve: 1.55, essential: true, easing: easeInOut, padding: { top: 0, bottom: 0, left: 0, right: 0 } });
-      await new Promise<void>((r) => (duration ? m.once("moveend", () => r()) : r()));
-      if (id !== flight.current) return;
-      m.setPaintProperty("pen", "line-opacity", 0);
-      setTimeout(() => id === flight.current && setSource("pen", EMPTY), 1000);
       const ml = lib.current;
       if (ml) {
         const k = PLACE_KINDS[found.type === "ours" ? found.place.kind : found.type === "pg" ? kindOf(found.place) : "village"];
@@ -621,122 +751,18 @@ export function PlacesMap({
         pin.innerHTML = `<svg viewBox="0 -0.5 24 22.5" aria-hidden="true"><path d="${k.d}" fill-rule="evenodd"/>${k.hi ? `<path class="hi" d="${k.hi}"/>` : ""}</svg><span>${nameOf(found).replace(/[<&>]/g, "")}</span>`;
         chosen.current = new ml.Marker({ element: pin, anchor: "bottom" }).setLngLat([to.lng, to.lat]).addTo(m);
       }
-      const all = merge(early ?? (await theirs));
+      const radii = ringsFor(far);
+      const since = performance.now();
+      ring(to, radii, still);
+      const all = merge(await theirs);
       if (id !== flight.current) return;
       setNear(all);
       setLoading(false);
-      sweep(id, to, far, all, still);
-      if (!early) return;
-      const late = merge(await theirs);
-      if (id !== flight.current || late.length === all.length) return;
-      setNear(late);
-      place(late.filter((n) => !all.some((a) => a.key === n.key)), far, true);
+      place(all, still ? 0 : radii[radii.length - 1] * 1.06, still ? -Infinity : since);
     })();
     return () => ctrl.abort();
-    // `layers` changes are handled by the effect below, so a new layer adds marks without a second flight.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [found, ready]);
-
-  /* Switching a layer on or off around the same place. */
-  const firstLayers = useRef(true);
-  useEffect(() => {
-    if (firstLayers.current) {
-      firstLayers.current = false;
-      return;
-    }
-    if (!found || !ready) return;
-    const ctrl = new AbortController();
-    const to = { lat: found.lat, lng: found.lng };
-    const have = new Set(near.map((n) => n.layer));
-    const add = layers.filter((l) => !have.has(l));
-    const keep = near.filter((n) => n.layer === "ours" || layers.includes(n.layer as LayerKey));
-    for (const n of near) {
-      if (keep.includes(n)) continue;
-      markers.current.get(n.key)?.remove();
-      markers.current.delete(n.key);
-    }
-    setNear(keep);
-    if (!add.length) return () => ctrl.abort();
-    setLoading(true);
-    Promise.all(add.map((l) => nearby(l, to.lat, to.lng, ctrl.signal).then((list) => list.map((p) => ({ p, l })))))
-      .then((lists) => {
-        const fresh: Near[] = lists
-          .flat()
-          .filter(({ p }) => !keep.some((n) => n.key === p.id))
-          .map(({ p, l }) => ({ key: p.id, name: p.name, kind: kindOf(p), line: categoryWord(p.category), lat: p.location.lat, lng: p.location.lng, d: p.distance_m ?? metres(to, { lat: p.location.lat, lng: p.location.lng }), layer: l, pg: p }));
-        setNear([...keep, ...fresh].sort((a, b) => a.d - b.d));
-        place(fresh, reach || 3000, true);
-      })
-      .catch(() => !ctrl.signal.aborted && setFailed(true))
-      .finally(() => !ctrl.signal.aborted && setLoading(false));
-    return () => ctrl.abort();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [layers]);
-
-  /** Sets a mark on the map for each neighbour, timed to appear as the sweeping ring passes it. */
-  const place = useCallback(
-    (list: Near[], far: number, now = false) => {
-      const ml = lib.current;
-      const m = map.current;
-      if (!ml || !m) return;
-      for (const n of list) {
-        // Our own places stay in the symbol layer, which sets their names clear of one another.
-        if (n.layer === "ours" || markers.current.has(n.key)) continue;
-        const el = document.createElement("button");
-        el.type = "button";
-        el.className = "near-mark";
-        el.dataset.key = n.key;
-        const t = now ? 0 : n.d >= far ? 1 : 1 - Math.cbrt(1 - n.d / far);
-        el.style.setProperty("--delay", `${Math.round(t * SWEEP_MS)}ms`);
-        el.setAttribute("aria-label", `${n.name}, ${lower(n.line)}, ${distanceWords(n.d)} away`);
-        const k = PLACE_KINDS[n.kind];
-        el.innerHTML = `<svg viewBox="0 -0.5 24 22.5" aria-hidden="true"><path d="${k.d}" fill-rule="evenodd"/>${k.hi ? `<path class="hi" d="${k.hi}"/>` : ""}</svg><span>${n.name.replace(/[<&>]/g, "")}</span>`;
-        el.addEventListener("click", () => {
-          if (n.ours) onFound({ type: "ours", key: n.key, place: n.ours, lat: n.lat, lng: n.lng });
-          else if (n.pg) onFound({ type: "pg", key: n.key, place: n.pg, lat: n.lat, lng: n.lng });
-        });
-        el.addEventListener("pointerenter", () => setLitNear(n.key));
-        el.addEventListener("pointerleave", () => setLitNear(null));
-        markers.current.set(n.key, new ml.Marker({ element: el, anchor: "bottom" }).setLngLat([n.lng, n.lat]).addTo(m));
-      }
-    },
-    [onFound],
-  );
-
-  /** A ring that sweeps out from the place, leaving three rings marked with their distance behind it. */
-  const sweep = useCallback(
-    (id: number, to: { lat: number; lng: number }, far: number, list: Near[], still: boolean) => {
-      const radii = ringsFor(far);
-      const ring = (r: number, o: number, label = true) => ({
-        type: "Feature" as const,
-        properties: label ? { o, label: distanceWords(r) } : { o },
-        geometry: { type: "LineString" as const, coordinates: circle(to.lat, to.lng, r) },
-      });
-      const labelAt = (r: number, o: number) => ({ type: "Feature" as const, properties: { o, label: distanceWords(r) }, geometry: { type: "Point" as const, coordinates: [to.lng, to.lat + r / 110574] } });
-      const draw = (reached: number, fade: number) =>
-        setSource("rings", {
-          type: "FeatureCollection",
-          features: radii.filter((r) => r <= reached).flatMap((r) => [{ ...ring(r, fade, false) }, labelAt(r, fade)]),
-        });
-      place(list, far, still);
-      if (still) {
-        draw(far, 1);
-        return;
-      }
-      const start = performance.now();
-      const top = radii[radii.length - 1] * 1.04;
-      const frame = (now: number) => {
-        if (id !== flight.current) return;
-        const t = Math.min(1, (now - start) / SWEEP_MS);
-        const r = top * easeOut(t);
-        draw(r, 1);
-        setSource("sweep", t < 1 ? { type: "FeatureCollection", features: [ring(r, 1 - t * 0.85, false)] } : EMPTY);
-        if (t < 1) requestAnimationFrame(frame);
-      };
-      requestAnimationFrame(frame);
-    },
-    [place, setSource],
-  );
 
   /* Light the map mark for a row the pointer is on, and the row for a mark. */
   useEffect(() => {
@@ -754,6 +780,20 @@ export function PlacesMap({
           <div className="atlas-drawn" aria-hidden="true">
             <GhanaMap regions={regions} linked={false} className="quiet" style={{ height: "100%", width: "auto", maxWidth: "100%" }} />
           </div>
+          <div ref={peek} className={`atlas-peek${peeked ? " on" : ""}`} aria-hidden="true">
+            {peeked ? (
+              <div className="atlas-peek-in" key={peeked.id}>
+                {peeked.photos[0] ? (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={thumb(peeked.photos[0].src)} width={peeked.photos[0].width} height={peeked.photos[0].height} alt="" decoding="async" />
+                ) : null}
+                <b>{peeked.name}</b>
+                <small>
+                  {PLACE_KINDS[peeked.kind].one} at {peeked.town}
+                </small>
+              </div>
+            ) : null}
+          </div>
           <div className="atlas-zoom">
             <button type="button" className="round" onClick={() => zoom(1)} aria-label="Zoom in">
               <svg viewBox="0 0 12 12" aria-hidden="true">
@@ -768,6 +808,7 @@ export function PlacesMap({
           </div>
         </div>
         <p className="t-small t-mute atlas-credit">
+          {found ? null : <span className="atlas-hint">Choose a drawing to go to that place, or a region to go closer. </span>}
           Streets from{" "}
           <a className="link" href="https://www.openstreetmap.org/copyright" rel="noreferrer">
             OpenStreetMap contributors
@@ -775,8 +816,8 @@ export function PlacesMap({
           by way of{" "}
           <a className="link" href="https://openfreemap.org" rel="noreferrer">
             OpenFreeMap
-          </a>{" "}
-          and OpenMapTiles. Places nearby from{" "}
+          </a>
+          . Places nearby from{" "}
           <a className="link" href="https://placesgh.dev" rel="noreferrer">
             PlacesGH
           </a>
@@ -785,19 +826,7 @@ export function PlacesMap({
       </div>
       <div className="a5">
         {found ? (
-          <FoundPanel
-            key={found.key}
-            found={found}
-            near={near}
-            reach={reach}
-            loading={loading}
-            failed={failed}
-            layers={layers}
-            setLayers={setLayers}
-            lit={litNear}
-            setLit={setLitNear}
-            onFound={onFound}
-          />
+          <FoundPanel key={found.key} found={found} near={near} reach={reach} loading={loading} failed={failed} shown={shown} setShown={setShown} lit={litNear} setLit={setLitNear} onFound={onFound} />
         ) : (
           children
         )}
@@ -814,8 +843,8 @@ function FoundPanel({
   reach,
   loading,
   failed,
-  layers,
-  setLayers,
+  shown,
+  setShown,
   lit,
   setLit,
   onFound,
@@ -825,16 +854,18 @@ function FoundPanel({
   reach: number;
   loading: boolean;
   failed: boolean;
-  layers: LayerKey[];
-  setLayers: (l: LayerKey[]) => void;
+  shown: LayerKey[];
+  setShown: (l: LayerKey[]) => void;
   lit: string | null;
   setLit: (k: string | null) => void;
   onFound: (f: Found | null) => void;
 }) {
   const [all, setAll] = useState(false);
-  const ours = near.filter((n) => n.layer === "ours" && n.d <= Math.max(reach * 1.6, 4000));
+  const ours = near.filter((n) => n.layer === "ours" && n.d <= Math.max(reach * 2, 4000));
   const theirs = near.filter((n) => n.layer !== "ours");
-  const shown = all ? theirs : theirs.slice(0, 14);
+  const present = LAYERS.filter((l) => theirs.some((n) => n.layer === l.key));
+  const listed = theirs.filter((n) => shown.includes(n.layer as LayerKey));
+  const visible = all ? listed : listed.slice(0, 16);
   const photo = found.type === "ours" ? found.place.photos[0] : undefined;
   const name = nameOf(found);
   return (
@@ -874,13 +905,13 @@ function FoundPanel({
             {categoryWord(found.place.category)}
             {whereOf(found.place) ? ` in ${whereOf(found.place)}` : ""}.
           </p>
-          <p className="t-small t-mute">Listed by PlacesGH from OpenStreetMap and other open sources.</p>
+          <p className="t-small t-mute found-says">Listed by PlacesGH from OpenStreetMap and other open sources.</p>
         </>
       ) : (
         <>
           <p className="t-mute found-line">{found.line}.</p>
           {found.href ? (
-            <p>
+            <p className="found-says">
               <Link href={found.href} className="link">
                 How {name} got its name
               </Link>
@@ -922,23 +953,25 @@ function FoundPanel({
 
       <section className="found-near" aria-label={`Other places near ${name}`}>
         <h3 className="t-title">Around {found.type === "town" ? name : "it"}</h3>
-        <div className="legend" role="group" aria-label="What to show around it">
-          {LAYERS.map((l) => (
-            <button key={l.key} type="button" aria-pressed={layers.includes(l.key)} onClick={() => setLayers(layers.includes(l.key) ? layers.filter((x) => x !== l.key) : [...layers, l.key])}>
-              <Picto kind={l.kind} size={20} />
-              {l.label}
-            </button>
-          ))}
-        </div>
-        {loading && !theirs.length ? (
+        {present.length > 1 ? (
+          <div className="legend" role="group" aria-label="What to show around it">
+            {present.map((l) => (
+              <button key={l.key} type="button" aria-pressed={shown.includes(l.key)} onClick={() => setShown(shown.includes(l.key) ? shown.filter((k) => k !== l.key) : [...shown, l.key])}>
+                <Picto kind={l.kind} size={20} />
+                {l.label}
+              </button>
+            ))}
+          </div>
+        ) : null}
+        {loading ? (
           <div className="rows" aria-hidden="true">
-            {[0, 1, 2, 3].map((i) => (
+            {[0, 1, 2, 3, 4].map((i) => (
               <div key={i} className="row near-row skeleton" />
             ))}
           </div>
         ) : (
           <div className="rows" aria-live="polite">
-            {shown.map((n) => (
+            {visible.map((n) => (
               <button
                 key={n.key}
                 type="button"
@@ -963,16 +996,16 @@ function FoundPanel({
               <p className="t-small t-mute" style={{ paddingBlock: 20 }}>
                 PlacesGH did not answer, so only places from Ghana Commons are shown. Try again in a minute.
               </p>
-            ) : !loading && !theirs.length ? (
+            ) : !listed.length ? (
               <p className="t-small t-mute" style={{ paddingBlock: 20 }}>
-                Nothing of these kinds is listed within {distanceWords(LAYERS.find((l) => layers.includes(l.key))?.radius ?? 25000)}. Switch on another kind above.
+                {theirs.length ? "Switch on a kind of place above to list it here." : `Nothing else is listed within ${found.type === "town" ? "8" : "5"} km.`}
               </p>
             ) : null}
           </div>
         )}
-        {shown.length < theirs.length ? (
+        {visible.length < listed.length ? (
           <button type="button" className="btn ghost" style={{ marginTop: 24 }} onClick={() => setAll(true)}>
-            Show all {theirs.length}
+            Show all {listed.length}
           </button>
         ) : null}
       </section>

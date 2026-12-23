@@ -30,18 +30,21 @@ export interface PgLocality {
   region?: { name: string } | null;
 }
 
-/** The layers a visitor can switch on around a place. The first is on from the start. */
+/** Hotels, guest houses and resorts, which have a layer of their own. */
+const LODGING = /^tourism\.(hotel|guest_house|resort)$/;
+
+/** The kinds of place a visitor can show or hide around what they found. All are shown from the start. */
 export const LAYERS = [
-  { key: "sights", label: "Sights and markets", kind: "site" as PlaceKind, categories: ["tourism", "shopping.market"], radius: 25000 },
-  { key: "schools", label: "Schools", kind: "school" as PlaceKind, categories: ["education"], radius: 6000 },
-  { key: "faith", label: "Churches and mosques", kind: "church" as PlaceKind, categories: ["religion"], radius: 6000 },
-  { key: "health", label: "Health", kind: "clinic" as PlaceKind, categories: ["health"], radius: 8000 },
-  { key: "banks", label: "Banks", kind: "bank" as PlaceKind, categories: ["finance.bank"], radius: 8000 },
+  { key: "sights", label: "Sights and markets", kind: "site" as PlaceKind, test: (c: string) => (c.startsWith("tourism.") && !LODGING.test(c)) || c.startsWith("shopping") },
+  { key: "faith", label: "Churches and mosques", kind: "church" as PlaceKind, test: (c: string) => c.startsWith("religion") },
+  { key: "schools", label: "Schools", kind: "school" as PlaceKind, test: (c: string) => c.startsWith("education") },
+  { key: "health", label: "Health", kind: "clinic" as PlaceKind, test: (c: string) => c.startsWith("health") },
+  { key: "money", label: "Banks", kind: "bank" as PlaceKind, test: (c: string) => c.startsWith("finance") },
+  { key: "stay", label: "Places to stay", kind: "hotel" as PlaceKind, test: (c: string) => LODGING.test(c) },
+  { key: "services", label: "Public services", kind: "office" as PlaceKind, test: () => true },
 ] as const;
 export type LayerKey = (typeof LAYERS)[number]["key"];
-
-/** Hotels, guest houses and resorts are places to sleep, not sights, so the sights layer leaves them out. */
-const LODGING = /^tourism\.(hotel|guest_house|resort)$/;
+export const layerOf = (category: string): LayerKey => LAYERS.find((l) => l.test(category))!.key;
 
 async function get<T>(path: string, signal?: AbortSignal): Promise<T> {
   const r = await fetch(`${PLACESGH}${path}`, { signal });
@@ -49,16 +52,18 @@ async function get<T>(path: string, signal?: AbortSignal): Promise<T> {
   return r.json() as Promise<T>;
 }
 
-export async function nearby(layer: LayerKey, lat: number, lng: number, signal?: AbortSignal): Promise<PgPlace[]> {
-  const spec = LAYERS.find((l) => l.key === layer)!;
-  const lists = await Promise.all(
-    spec.categories.map((c) =>
-      get<{ data: PgPlace[] }>(`/places?category=${c}&near=${lat.toFixed(5)},${lng.toFixed(5)}&radius=${spec.radius}&limit=${layer === "sights" ? 100 : 60}`, signal).then(
-        (r) => r.data,
-      ),
-    ),
-  );
-  return lists.flat().filter((p) => !LODGING.test(p.category));
+/**
+ * Everything near a point, in two requests made together: the nearest hundred places of every kind, and the sights
+ * for thirty kilometres around, since a castle or a waterfall is worth showing from further away than a pharmacy.
+ */
+export async function around(lat: number, lng: number, wide: boolean, signal?: AbortSignal): Promise<PgPlace[]> {
+  const at = `near=${lat.toFixed(5)},${lng.toFixed(5)}`;
+  const [all, sights] = await Promise.all([
+    get<{ data: PgPlace[] }>(`/places?${at}&radius=${wide ? 8000 : 5000}&limit=100`, signal),
+    get<{ data: PgPlace[] }>(`/places?category=tourism&${at}&radius=30000&limit=100`, signal).catch(() => ({ data: [] as PgPlace[] })),
+  ]);
+  const seen = new Set<string>();
+  return [...all.data, ...sights.data.filter((p) => !LODGING.test(p.category))].filter((p) => !seen.has(p.id) && seen.add(p.id));
 }
 
 export async function searchPlaces(q: string, signal?: AbortSignal): Promise<PgPlace[]> {
@@ -90,6 +95,7 @@ export function kindOf(p: { name: string; category: string }): PlaceKind {
   if (c === "tourism.museum") return "gallery";
   if (c === "tourism.park") return "grove";
   if (c === "tourism.beach") return "beach";
+  if (LODGING.test(c)) return "hotel";
   if (c.startsWith("shopping")) return "market";
   if (c === "religion.mosque") return "mosque";
   if (c === "religion.church") return "church";
@@ -97,7 +103,8 @@ export function kindOf(p: { name: string; category: string }): PlaceKind {
   if (c.startsWith("education")) return "school";
   if (c.startsWith("health")) return "clinic";
   if (c.startsWith("finance")) return "bank";
-  return "site";
+  if (c.startsWith("tourism")) return "site";
+  return "office";
 }
 
 const WORDS: Record<string, string> = {
@@ -135,6 +142,22 @@ const WORDS: Record<string, string> = {
   "health.laboratory": "Laboratory",
   "finance.bank": "Bank",
   "finance.atm": "Cash machine",
+  "finance.forex_bureau": "Forex bureau",
+  "finance.mobile_money": "Mobile money",
+  "tourism.hotel": "Hotel",
+  "tourism.guest_house": "Guest house",
+  "tourism.resort": "Resort",
+  "government.assembly": "District assembly",
+  "government.ministry": "Ministry",
+  "government.office": "Government office",
+  "government.post_office": "Post office",
+  "emergency.police": "Police station",
+  "emergency.fire_station": "Fire station",
+  "emergency.ambulance": "Ambulance station",
+  "justice.court": "Court",
+  "transport.lorry_station": "Lorry station",
+  "transport.fuel_station": "Fuel station",
+  "telecom.service_centre": "Phone network office",
 };
 
 /** "Heritage site", "Senior high school" and so on, in sentence case. */

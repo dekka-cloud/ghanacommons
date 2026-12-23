@@ -832,6 +832,26 @@ html[data-month="0"] .v[data-month="0"], html[data-month="1"] .v[data-month="1"]
 .near-mark.on span, .near-mark:focus-visible span { opacity: 1; transform: none; }
 @media (hover: hover) { .near-mark:hover { z-index: 3; } .near-mark:hover svg { transform: scale(1.35); color: var(--accent); } .near-mark:hover span { opacity: 1; transform: none; } }
 @keyframes near-in { from { transform: scale(0); opacity: 0; } }
+.near-mark.off { display: none; }
+
+/* The distance rings, drawn over the map in its own coordinates and moved with it rather than redrawn as data. */
+.atlas-rings { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.atlas-rings .ring { fill: none; stroke: color-mix(in oklab, var(--ink) 20%, transparent); stroke-width: 1px; animation: ring-in 0.5s var(--out) backwards; }
+.atlas-rings .ring-label { font-size: 12px; fill: var(--mute); paint-order: stroke; stroke: var(--bg); stroke-width: 4px; stroke-linejoin: round; animation: ring-in 0.5s var(--out) backwards; }
+.atlas-rings .sweep { fill: none; stroke: var(--accent); stroke-width: 1.4px; transform-box: fill-box; transform-origin: center; animation: sweep 1.4s cubic-bezier(0.22, 0.61, 0.36, 1) forwards; }
+@keyframes ring-in { from { opacity: 0; } }
+@keyframes sweep { from { transform: scale(0.02); opacity: 1; } 70% { opacity: 0.8; } to { transform: scale(1); opacity: 0; } }
+
+/* The small print that rises over a mark the pointer or a list row is on. */
+.atlas-peek { position: absolute; left: 0; top: 0; z-index: 4; pointer-events: none; will-change: transform; }
+.atlas-peek-in { position: absolute; left: -104px; bottom: 34px; width: 208px; padding: 8px 8px 10px; background: var(--bg); box-shadow: var(--shadow); animation: peek-in 0.28s var(--out); }
+.atlas-peek.below .atlas-peek-in { bottom: auto; top: 12px; }
+.atlas-peek-in img { display: block; width: 100%; height: 118px; object-fit: cover; margin-bottom: 8px; }
+.atlas-peek-in b { display: block; font-weight: 400; font-size: 14px; line-height: 1.25; color: var(--ink); }
+.atlas-peek-in small { display: block; margin-top: 2px; font-size: 12.5px; line-height: 1.3; color: var(--mute); }
+.atlas-peek:not(.on) { display: none; }
+@keyframes peek-in { from { opacity: 0; transform: translateY(6px) rotate(-0.8deg); } }
+.atlas-hint { color: var(--ink); }
 
 /* The place that was found stands taller, in the accent, with its name always shown. */
 .chosen-mark { position: relative; width: 40px; height: 37px; pointer-events: none; }
@@ -864,9 +884,8 @@ html[data-month="0"] .v[data-month="0"], html[data-month="1"] .v[data-month="1"]
 .print img { display: block; width: 100%; height: auto; max-height: 54vh; object-fit: cover; box-shadow: var(--shadow); transform-origin: 50% 0; animation: print-in 1.15s var(--out) 0.1s backwards; }
 .print figcaption { margin-top: 12px; animation: found-in 0.6s var(--out) 0.75s backwards; }
 @keyframes print-in {
-  0% { clip-path: inset(0 0 100% 0); transform: translateY(-10px) rotate(-1.4deg); filter: brightness(1.35) contrast(0.7) saturate(0.3); box-shadow: 0 0 0 rgba(0, 0, 0, 0); }
-  55% { clip-path: inset(0 0 0 0); }
-  100% { filter: none; }
+  0% { clip-path: inset(0 0 100% 0); transform: translateY(-10px) rotate(-1.4deg); }
+  60% { clip-path: inset(0 0 0 0); }
 }
 .found-name { margin: 0 0 8px; font-size: clamp(28px, 3vw, 44px); line-height: 1.04; letter-spacing: -0.036em; animation: found-in 0.6s var(--out) 0.3s backwards; }
 .found-line { animation: found-in 0.6s var(--out) 0.4s backwards; }
@@ -905,7 +924,7 @@ button.place-row { width: 100%; text-align: left; }
   .found-prints { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .near-mark svg, .chosen-mark svg, .chosen-mark span, .print img, .print figcaption, .found-name, .found-line, .found-says, .found-says + p, .found section, .seek-list, .near-row.skeleton::before { animation: none; }
+  .atlas-rings .ring, .atlas-rings .ring-label, .atlas-peek-in, .near-mark svg, .chosen-mark svg, .chosen-mark span, .print img, .print figcaption, .found-name, .found-line, .found-says, .found-says + p, .found section, .seek-list, .near-row.skeleton::before { animation: none; }
   .seek-wrap.busy .seek::after { animation: none; width: 100%; opacity: 0.5; }
 }
 

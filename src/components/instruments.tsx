@@ -52,7 +52,9 @@ export type PlaceKind =
   | "school"
   | "clinic"
   | "bank"
-  | "beach";
+  | "beach"
+  | "hotel"
+  | "office";
 
 /** Each kind of place drawn after the buildings themselves, on a 24 by 24 grid and standing on the line y = 21. `d` is the body, and `hi` is the one detail picked out in colour. */
 export const PLACE_KINDS: Record<
@@ -169,6 +171,20 @@ export const PLACE_KINDS: Record<
     one: "Beach",
     d: "M10.800 19.500c.2-3.800.9-7.600 2.400-11.200l1.400.4c-1.300 3.500-1.900 7.100-2.100 10.800zM14 8.400C11.600 5.900 8 5.400 5.300 6.800c2.800-.1 5.500.8 7.800 2.500zM14 8.400c.8-3.200 3.600-5.300 6.800-5.500-2.500 1-4.300 3.200-5.200 5.900zM14.300 8.300c3-.8 6.200.3 7.800 2.700-2.300-1.200-5-1.500-7.500-.8zM13.800 8.700c-2.600.4-4.700 2.300-5.400 4.800 1.400-1.900 3.400-3.200 5.700-3.600z",
     hi: "M1.500 19.300c1.700-1 3.300-1 5 0s3.300 1 5 0 3.300-1 5 0 3.300 1 5 0.400V21h-20z",
+  },
+  // A hotel block of four floors, its windows in rows.
+  hotel: {
+    label: "Places to stay",
+    one: "Hotel",
+    d: "M5 3.500h14V21h-5v-3.500h-4V21H5zM7.300 5.800v2h2v-2zM11 5.800v2h2v-2zM14.700 5.800v2h2v-2zM7.300 9.700v2h2v-2zM11 9.700v2h2v-2zM14.700 9.700v2h2v-2zM7.300 13.600v2h2v-2zM14.700 13.600v2h2v-2z",
+    hi: "M3.500 1.500h17v1.300h-17z",
+  },
+  // A public office with the flag over its door.
+  office: {
+    label: "Public services",
+    one: "Public office",
+    d: "M3 9h18v12h-7v-3.500h-4V21H3zM5 11v2.500h2.500V11zM16.500 11v2.500H19V11zM10.700 11v2.500h2.600V11z",
+    hi: "M11.400 1h1.200v8h-1.200zM12.600 1.300l4.200 1.500-4.200 1.500z",
   },
   // A memorial stone on its steps.
   site: {
