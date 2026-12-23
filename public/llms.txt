@@ -1,6 +1,6 @@
 # Ghana Commons
 
-> Ghana Commons is an open library of Ghanaian culture, heritage and history. It holds 10,105 records in 35 collections, from the sixteen regions and 206 peoples, and each record names its sources and links to the records it mentions.
+> Ghana Commons is an open library of Ghanaian culture, heritage and history. It holds 10,106 records in 35 collections, from the sixteen regions and 206 peoples, and each record names its sources and links to the records it mentions.
 
 Every record page has a Markdown copy at the same address with .md in place of the closing slash, so https://ghanacommons.org/lives/kwame-nkrumah/ is also https://ghanacommons.org/lives/kwame-nkrumah.md, and a request for a page that sends `Accept: text/markdown` gets the copy. The copy lists the record's facts and sources, every record it links to and every record that links to it, so you can follow a person to their town, their language, the events they took part in and the recordings of them.
 
@@ -23,7 +23,7 @@ The text and data are under CC BY-SA 4.0. Photographs and recordings each carry 
 - [Names](https://ghanacommons.org/names/): How a child is named by day of birth, birth order and circumstance among the Akan, Ga, Ewe, Dagomba, Nzema and others. 752 records. JSON at https://ghanacommons.org/api/v1/naming.json
 - [Rhythms](https://ghanacommons.org/rhythms/): Bell patterns and drum parts you can play in the browser, with the dances and occasions they belong to. 38 records. JSON at https://ghanacommons.org/api/v1/rhythms.json
 - [Festivals](https://ghanacommons.org/festivals/): Festivals around the year, with their towns, rites and the months they fall in. 308 records. JSON at https://ghanacommons.org/api/v1/festivals.json
-- [Proverbs](https://ghanacommons.org/proverbs/): Proverbs in nineteen languages, from Twi and Ga to Dagbani, Buli and Nzema, each with its literal wording and the sense people take from it. 1179 records. JSON at https://ghanacommons.org/api/v1/proverbs.json
+- [Proverbs](https://ghanacommons.org/proverbs/): Proverbs in nineteen languages, from Twi and Ga to Dagbani, Buli and Nzema, each with its literal wording and the sense people take from it. 1180 records. JSON at https://ghanacommons.org/api/v1/proverbs.json
 - [Stories](https://ghanacommons.org/stories/): Ananse tales, origin stories and legends as they were told and written down. The ones printed long enough ago to be out of copyright are here in full. 258 records. JSON at https://ghanacommons.org/api/v1/stories.json
 - [Objects](https://ghanacommons.org/objects/): Goldweights, cloth, stools and regalia photographed by the museums that hold them, with what each kind of object is for. 38 records. JSON at https://ghanacommons.org/api/v1/artifacts.json
 - [Food](https://ghanacommons.org/food/): Dishes and ingredients, with the regions and festivals they belong to. 303 records. JSON at https://ghanacommons.org/api/v1/food.json
