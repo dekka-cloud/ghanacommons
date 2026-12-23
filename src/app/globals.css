@@ -833,6 +833,9 @@ html[data-month="0"] .v[data-month="0"], html[data-month="1"] .v[data-month="1"]
 @media (hover: hover) { .near-mark:hover { z-index: 3; } .near-mark:hover svg { transform: scale(1.35); color: var(--accent); } .near-mark:hover span { opacity: 1; transform: none; } }
 @keyframes near-in { from { transform: scale(0); opacity: 0; } }
 .near-mark.off { display: none; }
+/* Zoomed well out from a place, the marks around it would all sit on one spot, so they and the rings step aside until the map comes closer again. */
+.atlas .maplibregl-marker.near-mark, .atlas-rings { transition: opacity 0.3s var(--out), visibility 0s linear 0s; }
+.atlas-map.far .maplibregl-marker.near-mark, .atlas-map.far .atlas-rings { opacity: 0; visibility: hidden; transition: opacity 0.3s var(--out), visibility 0s linear 0.3s; }
 
 /* The distance rings, drawn over the map in its own coordinates and moved with it rather than redrawn as data. */
 .atlas-rings { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }

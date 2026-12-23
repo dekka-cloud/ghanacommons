@@ -416,6 +416,8 @@ export function PlacesMap({
   const pick = useRef(onFound);
   pick.current = onFound;
   const flight = useRef(0);
+  /** The zoom the map landed at; well below it, the marks around the place would pile on top of it. */
+  const landZoom = useRef<number | null>(null);
   const geo = useMemo(() => outlines(regions), [regions]);
   const byId = useMemo(() => new Map(places.map((p) => [p.id, p])), [places]);
   const ours = useMemo<GeoJSON.FeatureCollection>(
@@ -525,6 +527,8 @@ export function PlacesMap({
         drawRings();
         placePeek();
       });
+      const far = () => el.parentElement?.classList.toggle("far", landZoom.current !== null && m.getZoom() < landZoom.current - 1.6);
+      m.on("zoom", far);
       let region: string | null = null;
       const lightRegion = (id: string | null) => {
         if (region === id) return;
@@ -694,6 +698,8 @@ export function PlacesMap({
     chosen.current = null;
     rings.current?.replaceChildren();
     ringAt.current = null;
+    landZoom.current = null;
+    box.current?.parentElement?.classList.remove("far");
     setNear([]);
     setFailed(false);
     const still = calm();
@@ -717,6 +723,7 @@ export function PlacesMap({
       return [] as PgPlace[];
     });
     const zoom = zoomFor(to.lat, far, el);
+    landZoom.current = zoom;
     // Listen before moving: a jump ends at once, and its end would otherwise be missed.
     const landed = new Promise<void>((r) => m.once("moveend", () => r()));
     if (still) m.jumpTo({ center: [to.lng, to.lat], zoom });
