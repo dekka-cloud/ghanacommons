@@ -18,6 +18,8 @@ export interface PgPlace {
     locality?: { name: string } | null;
     neighbourhood?: { name: string } | null;
   };
+  /** What OpenStreetMap holds about the place, such as opening_hours, phone, website, operator or wikidata. */
+  attributes?: Record<string, string> | null;
   distance_m?: number | null;
 }
 

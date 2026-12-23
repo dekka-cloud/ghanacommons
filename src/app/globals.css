@@ -896,6 +896,19 @@ html[data-month="0"] .v[data-month="0"], html[data-month="1"] .v[data-month="1"]
 .found-says + p { margin-top: 14px; animation: found-in 0.6s var(--out) 0.55s backwards; }
 @keyframes found-in { from { opacity: 0; transform: translateY(8px); } }
 .found section { margin-top: 48px; animation: found-in 0.7s var(--out) 0.7s backwards; }
+.found-shots { display: flex; gap: 8px; margin: -8px 0 28px; overflow-x: auto; scrollbar-width: none; }
+.found-shots button { flex: 0 0 auto; width: 64px; height: 48px; padding: 0; opacity: 0.55; transition: opacity 0.2s ease-out; }
+.found-shots button[aria-pressed="true"], .found-shots button:hover { opacity: 1; }
+.found-shots button[aria-pressed="true"] { box-shadow: 0 2px 0 var(--accent); }
+.found-shots img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.found-wait { display: grid; gap: 10px; margin-top: 18px; max-width: 46ch; }
+.found-wait span { height: 14px; background: var(--wash); animation: skeleton 1.2s ease-in-out infinite alternate; }
+.found-wait span:last-child { width: 62%; }
+.found-facts { display: grid; gap: 8px; margin: 22px 0 0; max-width: 46ch; animation: found-in 0.6s var(--out) 0.2s backwards; }
+.found-facts div { display: grid; grid-template-columns: 7.5em 1fr; gap: 12px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.found-facts dt { color: var(--mute); }
+.found-facts dd { margin: 0; overflow-wrap: anywhere; }
+.found-from { margin-top: 18px; }
 .found h3 { margin-bottom: 18px; font-size: clamp(20px, 1.9vw, 28px); line-height: 1.12; letter-spacing: -0.03em; }
 .found .legend { margin-bottom: 14px; }
 .found-prints { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px 16px; }
@@ -927,7 +940,7 @@ button.place-row { width: 100%; text-align: left; }
   .found-prints { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .atlas-rings .ring, .atlas-rings .ring-label, .atlas-peek-in, .near-mark svg, .chosen-mark svg, .chosen-mark span, .print img, .print figcaption, .found-name, .found-line, .found-says, .found-says + p, .found section, .seek-list, .near-row.skeleton::before { animation: none; }
+  .found-wait span, .found-facts, .atlas-rings .ring, .atlas-rings .ring-label, .atlas-peek-in, .near-mark svg, .chosen-mark svg, .chosen-mark span, .print img, .print figcaption, .found-name, .found-line, .found-says, .found-says + p, .found section, .seek-list, .near-row.skeleton::before { animation: none; }
   .seek-wrap.busy .seek::after { animation: none; width: 100%; opacity: 0.5; }
 }
 

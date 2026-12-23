@@ -6,6 +6,7 @@ import type { Map as MlMap, Marker, StyleSpecification } from "maplibre-gl";
 import { GEO } from "@/lib/geo";
 import { srcSet, thumb } from "@/lib/photo";
 import { onestGlyphs } from "@/lib/map-glyphs";
+import { publicInfo, type PublicInfo } from "@/lib/public-info";
 import {
   categoryWord,
   distanceWords,
@@ -850,6 +851,33 @@ export function PlacesMap({
 
 /* ------------------------------------------------------------ the panel */
 
+const known = new Map<string, PublicInfo>();
+
+/** What Wikipedia, Wikidata and Commons have on a PlacesGH place, kept for the visit so going back to it costs nothing. */
+function usePublic(p: PgPlace | null): { info: PublicInfo | null; waiting: boolean } {
+  const [info, setInfo] = useState<PublicInfo | null>(p ? (known.get(p.id) ?? null) : null);
+  const [waiting, setWaiting] = useState(!!p && !known.has(p.id));
+  useEffect(() => {
+    if (!p) return;
+    if (known.has(p.id)) {
+      setInfo(known.get(p.id)!);
+      setWaiting(false);
+      return;
+    }
+    const ctrl = new AbortController();
+    setWaiting(true);
+    publicInfo(p, ctrl.signal)
+      .then((i) => {
+        known.set(p.id, i);
+        setInfo(i);
+      })
+      .catch(() => !ctrl.signal.aborted && setInfo({ photos: [], facts: [] }))
+      .finally(() => !ctrl.signal.aborted && setWaiting(false));
+    return () => ctrl.abort();
+  }, [p]);
+  return { info, waiting };
+}
+
 function FoundPanel({
   found,
   near,
@@ -881,6 +909,9 @@ function FoundPanel({
   const visible = all ? listed : listed.slice(0, 16);
   const photo = found.type === "ours" ? found.place.photos[0] : undefined;
   const name = nameOf(found);
+  const { info, waiting } = usePublic(found.type === "pg" ? found.place : null);
+  const [shot, setShot] = useState(0);
+  const pic = info?.photos[shot];
   return (
     <div className="found">
       <button type="button" className="found-back" onClick={() => onFound(null)}>
@@ -898,6 +929,28 @@ function FoundPanel({
             {photo.credit}, {photo.license}.
           </figcaption>
         </figure>
+      ) : pic ? (
+        <figure className="print" key={pic.src}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={pic.src} width={pic.width} height={pic.height} alt={pic.title} decoding="async" />
+          <figcaption className="t-small t-mute">
+            {pic.title.replace(/\.$/, "")}. {pic.credit}, {pic.license}, from{" "}
+            <a className="link" href={pic.page} rel="noreferrer">
+              Wikimedia Commons
+            </a>
+            .
+          </figcaption>
+        </figure>
+      ) : null}
+      {info && info.photos.length > 1 ? (
+        <div className="found-shots" role="group" aria-label={`Photographs of ${name}`}>
+          {info.photos.slice(0, 8).map((p, i) => (
+            <button key={p.src} type="button" aria-pressed={i === shot} aria-label={p.title} onClick={() => setShot(i)}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={p.src} width={p.width} height={p.height} alt="" loading="lazy" decoding="async" />
+            </button>
+          ))}
+        </div>
       ) : null}
       <h2 className="t-title found-name">{name}</h2>
       {found.type === "ours" ? (
@@ -918,7 +971,43 @@ function FoundPanel({
             {categoryWord(found.place.category)}
             {whereOf(found.place) ? ` in ${whereOf(found.place)}` : ""}.
           </p>
-          <p className="t-small t-mute found-says">Listed by PlacesGH from OpenStreetMap and other open sources.</p>
+          {waiting ? (
+            <div className="found-wait" aria-hidden="true">
+              <span />
+              <span />
+              <span />
+            </div>
+          ) : info?.summary ? (
+            <>
+              <p className="found-says">{info.summary.text}</p>
+              <p className="t-small t-mute">
+                From{" "}
+                <a className="link" href={info.summary.url} rel="noreferrer">
+                  Wikipedia
+                </a>
+                , CC BY-SA 4.0.
+              </p>
+            </>
+          ) : null}
+          {info?.facts.length ? (
+            <dl className="found-facts">
+              {info.facts.map((f) => (
+                <div key={f.label}>
+                  <dt>{f.label}</dt>
+                  <dd>
+                    {f.href ? (
+                      <a className="link" href={f.href} rel="noreferrer">
+                        {f.value}
+                      </a>
+                    ) : (
+                      f.value
+                    )}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          ) : null}
+          <p className="t-small t-mute found-from">Listed by PlacesGH from OpenStreetMap and other open sources.</p>
         </>
       ) : (
         <>
