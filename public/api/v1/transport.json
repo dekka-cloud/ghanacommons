@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "transport",
   "count": 160,
-  "generatedAt": "2026-12-24T18:37:07.396Z",
+  "generatedAt": "2026-12-24T18:38:18.563Z",
   "data": [
     {
       "id": "trn-kejetia-station",
@@ -2780,7 +2780,8 @@
       "linkedFrom": {
         "related": [
           "trn-slogan-wo-sikae-sua",
-          "lif-nana-ampadu"
+          "lif-nana-ampadu",
+          "wrd-because-of-money"
         ]
       }
     },
@@ -2813,7 +2814,12 @@
           "year": "2009"
         }
       ],
-      "url": "https://ghanacommons.org/transport/slogan-onyame-nnae/"
+      "url": "https://ghanacommons.org/transport/slogan-onyame-nnae/",
+      "linkedFrom": {
+        "related": [
+          "wrd-fa-ndase-ma-nyame"
+        ]
+      }
     },
     {
       "id": "trn-slogan-obi-mmodenbo",
@@ -3194,7 +3200,8 @@
       "url": "https://ghanacommons.org/transport/slogan-nhyira-nka-boafo/",
       "linkedFrom": {
         "related": [
-          "trn-slogan-oboafo-ye-na"
+          "trn-slogan-oboafo-ye-na",
+          "wrd-nhyira-nka-dee-odidi-na-okae-ne-nua"
         ]
       }
     },
@@ -3348,7 +3355,13 @@
           "year": "2007"
         }
       ],
-      "url": "https://ghanacommons.org/transport/slogan-fear-not/"
+      "url": "https://ghanacommons.org/transport/slogan-fear-not/",
+      "linkedFrom": {
+        "related": [
+          "wrd-holyghosteus-fast-food",
+          "wrd-great-is-jehovah"
+        ]
+      }
     },
     {
       "id": "trn-slogan-naagode-allah",
@@ -3384,7 +3397,12 @@
         }
       ],
       "year": "2018",
-      "url": "https://ghanacommons.org/transport/slogan-naagode-allah/"
+      "url": "https://ghanacommons.org/transport/slogan-naagode-allah/",
+      "linkedFrom": {
+        "related": [
+          "wrd-allah-is-great"
+        ]
+      }
     },
     {
       "id": "trn-slogan-zaman-lafiya",
@@ -5515,7 +5533,8 @@
       "url": "https://ghanacommons.org/transport/slogan-obra-ye-ko/",
       "linkedFrom": {
         "related": [
-          "trn-slogan-nothing-late"
+          "trn-slogan-nothing-late",
+          "wrd-obra-safoa-ne-ahweyie"
         ]
       }
     },

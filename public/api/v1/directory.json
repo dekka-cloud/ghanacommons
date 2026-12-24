@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "directory",
   "count": 299,
-  "generatedAt": "2026-12-24T18:37:07.321Z",
+  "generatedAt": "2026-12-24T18:38:18.486Z",
   "data": [
     {
       "id": "dir-ghanaiansymbols",
@@ -7185,7 +7185,15 @@
         "Records with photographs",
         "Some on display in Vienna"
       ],
-      "location": "Vienna / Online"
+      "location": "Vienna / Online",
+      "linkedFrom": {
+        "related": [
+          "crf-nana-elvis-king-of-kings-art-works",
+          "crf-tony-best-arts",
+          "wrd-tdk-barbering-studios",
+          "wrd-because-of-money"
+        ]
+      }
     },
     {
       "id": "dir-princeton-kente",

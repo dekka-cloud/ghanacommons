@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "diaspora",
   "count": 101,
-  "generatedAt": "2026-12-24T18:37:07.541Z",
+  "generatedAt": "2026-12-24T18:38:18.700Z",
   "data": [
     {
       "id": "dia-web-du-bois",
@@ -3582,7 +3582,12 @@
           "license": "Public domain (work of the United States government)"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/obama-visit-2009/"
+      "url": "https://ghanacommons.org/diaspora/obama-visit-2009/",
+      "linkedFrom": {
+        "related": [
+          "wrd-obama-coiffure"
+        ]
+      }
     },
     {
       "id": "dia-pan-african-heritage-museum",
@@ -3932,7 +3937,13 @@
           "license": "CC BY 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/rastafari-in-ghana/"
+      "url": "https://ghanacommons.org/diaspora/rastafari-in-ghana/",
+      "linkedFrom": {
+        "related": [
+          "wrd-great-jah-barberi-shop",
+          "wrd-classic-rasta-hair-do"
+        ]
+      }
     },
     {
       "id": "dia-sankofa-film",
@@ -4981,6 +4992,7 @@
           "sch-ofori-panin-senior-high-school",
           "sch-bueman-senior-high-school",
           "his-asante-civil-war-1883",
+          "wrd-which-one",
           "pln-jachie",
           "pln-kibi",
           "pln-kukuom",
