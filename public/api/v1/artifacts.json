@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "artifacts",
   "count": 38,
-  "generatedAt": "2026-12-23T23:28:35.474Z",
+  "generatedAt": "2026-12-24T01:31:50.063Z",
   "data": [
     {
       "id": "art-kente-adwenasa",
@@ -54,7 +54,41 @@
           "url": "https://smarthistory.org/"
         }
       ],
-      "url": "https://ghanacommons.org/objects/kente-adwenasa/"
+      "url": "https://ghanacommons.org/objects/kente-adwenasa/",
+      "linkedFrom": {
+        "related": [
+          "ppl-akan",
+          "ppl-asante",
+          "art-kente-fathia-fata-nkrumah",
+          "art-kente-obi-nkye-obi-kwan-mu-si",
+          "art-kente-emaa-da",
+          "art-kente-oyokoman",
+          "art-kente-sika-fre-mogya",
+          "art-kente-awia-repue",
+          "art-kente-nsoromma",
+          "art-kente-achimota-nsafoa",
+          "art-kente-akokobaatan",
+          "art-kente-apremo",
+          "art-kente-babadua",
+          "art-kente-akyem",
+          "art-kente-fa-hia-kotwere-agyeman",
+          "art-kente-nanka-tire",
+          "fest-akwasidae",
+          "rhy-adowa",
+          "plc-bonwire",
+          "plc-adanwomase",
+          "crf-asante-kente-weaving",
+          "clo-ahwepan",
+          "clo-topreko",
+          "clo-faprenu",
+          "clo-adwini-si-adwini-so",
+          "clo-obi-te-obi-so",
+          "clo-mmaa-ma",
+          "clo-nkyimkyim-adwenasa",
+          "wri-ross-wrapped-in-pride",
+          "wri-lamb-west-african-weaving"
+        ]
+      }
     },
     {
       "id": "art-ewe-adanudo",
@@ -97,7 +131,61 @@
           "url": "https://library.cornell.edu/"
         }
       ],
-      "url": "https://ghanacommons.org/objects/ewe-adanudo/"
+      "url": "https://ghanacommons.org/objects/ewe-adanudo/",
+      "linkedFrom": {
+        "related": [
+          "ppl-ewe",
+          "art-dzesi-adoglo",
+          "art-dzesi-adzoya",
+          "art-dzesi-afokpa",
+          "art-dzesi-agba",
+          "art-dzesi-akpakpaxe",
+          "art-dzesi-amakpa",
+          "art-dzesi-asi",
+          "art-dzesi-atikla",
+          "art-dzesi-atitsoga",
+          "art-dzesi-atrakpi",
+          "art-dzesi-ayida",
+          "art-dzesi-bombu",
+          "art-dzesi-da",
+          "art-dzesi-dondo",
+          "art-dzesi-dzinudzedzi",
+          "art-dzesi-edzi",
+          "art-dzesi-elo",
+          "art-dzesi-fiayi",
+          "art-dzesi-fiazikpui",
+          "art-dzesi-gaflo",
+          "art-dzesi-gatsi",
+          "art-dzesi-gbo",
+          "art-dzesi-hedzedze",
+          "art-dzesi-koganku",
+          "art-dzesi-kogavi",
+          "art-dzesi-kpakpa",
+          "art-dzesi-kpakpaluvui",
+          "art-dzesi-kpo",
+          "art-dzesi-kuku",
+          "art-dzesi-paddle",
+          "art-dzesi-papa",
+          "art-dzesi-safui",
+          "art-dzesi-sefofo",
+          "art-dzesi-suklikpe",
+          "art-dzesi-xevi",
+          "art-dzesi-xexi",
+          "art-dzesi-xletivi",
+          "art-dzesi-yamewu",
+          "art-dzesi-ze",
+          "fest-hogbetsotso",
+          "rhy-agbadza",
+          "prv-ewe-nunyala",
+          "plc-kpetoe",
+          "plc-agbozume",
+          "plc-volta-regional-museum",
+          "crf-ewe-kente-weaving",
+          "clo-vumedo",
+          "wri-ross-wrapped-in-pride",
+          "wri-lamb-west-african-weaving"
+        ]
+      }
     },
     {
       "id": "art-fugu-smock",
@@ -146,7 +234,51 @@
           "url": "https://africa.si.edu/"
         }
       ],
-      "url": "https://ghanacommons.org/objects/fugu-smock/"
+      "url": "https://ghanacommons.org/objects/fugu-smock/",
+      "linkedFrom": {
+        "related": [
+          "ppl-mole-dagbani",
+          "ppl-dagomba",
+          "fest-damba",
+          "fest-batakari-festival",
+          "rhy-bamaya",
+          "rhy-takai",
+          "plc-daboya",
+          "rec-2020-king-ayisoba-explains-batakari-festival",
+          "rec-2020-wiyaala-batakari-festival",
+          "rec-1977-ap-prince-charles-bolgatanga-chiefs",
+          "rec-2024-smock-weaving-and-stitching",
+          "lif-kwame-nkrumah",
+          "crf-smock-weaving",
+          "clo-yensichi",
+          "clo-bingmaa",
+          "clo-kpakoto",
+          "clo-yebili",
+          "clo-balmaasu",
+          "clo-gbagno",
+          "clo-nam-kpargu",
+          "clo-sandan-yibu",
+          "clo-zalabiya",
+          "clo-zaba",
+          "clo-kurugu",
+          "clo-ginjamlani",
+          "clo-tobalagi",
+          "clo-zupligu",
+          "clo-molfe",
+          "clo-kpankobga",
+          "clo-independence-smock",
+          "clo-singbinwura",
+          "clo-angelina-fugu",
+          "clo-ketalampe",
+          "clo-bu-wulonso",
+          "clo-kanyiti-wale",
+          "clo-molisien",
+          "clo-boolonso",
+          "wri-essel-amissah-smock-fashion",
+          "wri-acquaah-smock-aesthetics",
+          "wri-abaah-fugu-weaving"
+        ]
+      }
     },
     {
       "id": "art-goldweight-sankofa",
@@ -193,7 +325,21 @@
           "url": "https://www.si.edu/openaccess"
         }
       ],
-      "url": "https://ghanacommons.org/objects/goldweight-sankofa/"
+      "url": "https://ghanacommons.org/objects/goldweight-sankofa/",
+      "linkedFrom": {
+        "related": [
+          "ppl-akan",
+          "ppl-asante",
+          "art-okyeame-poma",
+          "prv-twi-funtunfunefu",
+          "prv-kas-vala-gurim",
+          "crf-akan-goldweights",
+          "mny-gold-dust",
+          "mny-akan-gold-weights",
+          "wri-rattray-ashanti",
+          "wri-cole-ross-arts-of-ghana"
+        ]
+      }
     },
     {
       "id": "art-asafo-flag",
@@ -242,7 +388,35 @@
           "url": "https://smarthistory.org/"
         }
       ],
-      "url": "https://ghanacommons.org/objects/asafo-flag/"
+      "url": "https://ghanacommons.org/objects/asafo-flag/",
+      "linkedFrom": {
+        "related": [
+          "ppl-fante",
+          "art-asafo-lion",
+          "art-asafo-crocodile-and-fish",
+          "art-asafo-aeroplane",
+          "art-asafo-double-headed-eagle",
+          "art-asafo-clock",
+          "art-asafo-tree",
+          "fest-aboakyir",
+          "fest-bakatue",
+          "fest-fetu",
+          "prv-fante-aboter",
+          "plc-cape-coast",
+          "plc-fort-william-anomabu",
+          "plc-elmina-posuban",
+          "plc-mankessim-posuban",
+          "rec-2021-hearst-asafo-flags",
+          "rec-korye-asafo-flag-dance",
+          "rec-2021-baba-issaka-asafo-flags",
+          "dnc-asafo",
+          "kng-asafo",
+          "crf-asafo-flag-making",
+          "arc-posuban",
+          "wri-casely-hayford-institutions",
+          "wri-cole-ross-arts-of-ghana"
+        ]
+      }
     },
     {
       "id": "art-okyeame-poma",
@@ -285,7 +459,27 @@
           "url": "https://www.metmuseum.org/art/collection"
         }
       ],
-      "url": "https://ghanacommons.org/objects/okyeame-poma/"
+      "url": "https://ghanacommons.org/objects/okyeame-poma/",
+      "linkedFrom": {
+        "related": [
+          "ppl-asante",
+          "art-goldweight-sankofa",
+          "fest-akwasidae",
+          "prv-twi-woforo-dua",
+          "prv-twi-ti-koro",
+          "rec-2026-manhyia-okyeame-kofi-nti-destooled",
+          "cus-asante-enstoolment",
+          "cus-akyem-kotoku-installation",
+          "lif-osei-bonsu-carver",
+          "lif-kwesi-yankah",
+          "kng-okyeame",
+          "crf-asante-goldsmithing",
+          "wri-casely-hayford-institutions",
+          "wri-kyerematen-panoply",
+          "wri-cole-ross-arts-of-ghana",
+          "wri-yankah-speaking-for-the-chief"
+        ]
+      }
     },
     {
       "id": "art-sirigu-mural",
@@ -328,7 +522,29 @@
           "url": "https://whc.unesco.org/"
         }
       ],
-      "url": "https://ghanacommons.org/objects/sirigu-mural/"
+      "url": "https://ghanacommons.org/objects/sirigu-mural/",
+      "linkedFrom": {
+        "related": [
+          "ppl-frafra",
+          "art-sirigu-wanzagsi",
+          "art-sirigu-zaalinga",
+          "art-sirigu-yoka",
+          "art-sirigu-akun-nyana-nii",
+          "art-sirigu-waafo",
+          "art-sirigu-doore",
+          "art-sirigu-egba",
+          "art-sirigu-niila",
+          "art-sirigu-ligipelga",
+          "art-sirigu-saaba",
+          "prv-gur-naba",
+          "food-dawadawa",
+          "plc-sirigu",
+          "plc-navrongo-cathedral",
+          "crf-sirigu-wall-painting",
+          "nat-dawadawa-tree",
+          "arc-gurunsi-compound"
+        ]
+      }
     },
     {
       "id": "art-krobo-beads",
@@ -371,7 +587,26 @@
           "url": "https://africa.si.edu/"
         }
       ],
-      "url": "https://ghanacommons.org/objects/krobo-beads/"
+      "url": "https://ghanacommons.org/objects/krobo-beads/",
+      "linkedFrom": {
+        "related": [
+          "ppl-ga-adangbe",
+          "ppl-krobo",
+          "fest-ngmayem",
+          "plc-krobo-mountain",
+          "plc-odumase-krobo-beads",
+          "plc-agomanya-market",
+          "rec-2025-traditional-bead-making-ghana",
+          "rec-2025-piercing-powder-glass-beads",
+          "rec-2025-bead-colour-pigments",
+          "rec-2024-bead-maker-arts-centre-accra",
+          "crf-krobo-powder-glass-beads",
+          "wri-huber-krobo",
+          "wri-affum-beads-krobo-culture",
+          "wri-francis-where-beads-are-loved",
+          "wri-lawer-beadmaking-pedagogical-site"
+        ]
+      }
     },
     {
       "id": "art-kente-fathia-fata-nkrumah",
@@ -419,7 +654,14 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/objects/kente-fathia-fata-nkrumah/"
+      "url": "https://ghanacommons.org/objects/kente-fathia-fata-nkrumah/",
+      "linkedFrom": {
+        "related": [
+          "lif-kwame-nkrumah",
+          "crf-asante-kente-weaving",
+          "clo-tikoro-nko-agyina"
+        ]
+      }
     },
     {
       "id": "art-kente-obi-nkye-obi-kwan-mu-si",
@@ -488,7 +730,12 @@
           "year": "2000"
         }
       ],
-      "url": "https://ghanacommons.org/objects/kente-emaa-da/"
+      "url": "https://ghanacommons.org/objects/kente-emaa-da/",
+      "linkedFrom": {
+        "related": [
+          "clo-mmeeda"
+        ]
+      }
     },
     {
       "id": "art-kente-oyokoman",
@@ -523,7 +770,16 @@
           "year": "2000"
         }
       ],
-      "url": "https://ghanacommons.org/objects/kente-oyokoman/"
+      "url": "https://ghanacommons.org/objects/kente-oyokoman/",
+      "linkedFrom": {
+        "related": [
+          "lif-osei-tutu",
+          "lif-opoku-ware",
+          "crf-asante-kente-weaving",
+          "clo-sika-futuro",
+          "clo-mmaa-ma"
+        ]
+      }
     },
     {
       "id": "art-kente-sika-fre-mogya",
@@ -557,7 +813,12 @@
           "year": "2000"
         }
       ],
-      "url": "https://ghanacommons.org/objects/kente-sika-fre-mogya/"
+      "url": "https://ghanacommons.org/objects/kente-sika-fre-mogya/",
+      "linkedFrom": {
+        "related": [
+          "pln-sikafrebogya"
+        ]
+      }
     },
     {
       "id": "art-kente-awia-repue",
@@ -590,7 +851,12 @@
           "year": "2000"
         }
       ],
-      "url": "https://ghanacommons.org/objects/kente-awia-repue/"
+      "url": "https://ghanacommons.org/objects/kente-awia-repue/",
+      "linkedFrom": {
+        "related": [
+          "lif-ka-busia"
+        ]
+      }
     },
     {
       "id": "art-kente-nsoromma",
@@ -625,7 +891,12 @@
           "year": "2000"
         }
       ],
-      "url": "https://ghanacommons.org/objects/kente-nsoromma/"
+      "url": "https://ghanacommons.org/objects/kente-nsoromma/",
+      "linkedFrom": {
+        "related": [
+          "clo-kente-colour-classes"
+        ]
+      }
     },
     {
       "id": "art-kente-achimota-nsafoa",
@@ -660,7 +931,13 @@
           "year": "2000"
         }
       ],
-      "url": "https://ghanacommons.org/objects/kente-achimota-nsafoa/"
+      "url": "https://ghanacommons.org/objects/kente-achimota-nsafoa/",
+      "linkedFrom": {
+        "related": [
+          "lif-kwegyir-aggrey",
+          "clo-achimota-print"
+        ]
+      }
     },
     {
       "id": "art-kente-akokobaatan",
@@ -696,7 +973,13 @@
           "year": "2000"
         }
       ],
-      "url": "https://ghanacommons.org/objects/kente-akokobaatan/"
+      "url": "https://ghanacommons.org/objects/kente-akokobaatan/",
+      "linkedFrom": {
+        "related": [
+          "clo-akoko-baatan-ne-ne-mma",
+          "clo-obaatan-na-onim"
+        ]
+      }
     },
     {
       "id": "art-kente-apremo",
@@ -764,7 +1047,12 @@
           "year": "2000"
         }
       ],
-      "url": "https://ghanacommons.org/objects/kente-babadua/"
+      "url": "https://ghanacommons.org/objects/kente-babadua/",
+      "linkedFrom": {
+        "related": [
+          "clo-topreko"
+        ]
+      }
     },
     {
       "id": "art-kente-akyem",
@@ -798,7 +1086,12 @@
           "year": "2000"
         }
       ],
-      "url": "https://ghanacommons.org/objects/kente-akyem/"
+      "url": "https://ghanacommons.org/objects/kente-akyem/",
+      "linkedFrom": {
+        "related": [
+          "clo-akyempem"
+        ]
+      }
     },
     {
       "id": "art-kente-fa-hia-kotwere-agyeman",
@@ -832,7 +1125,12 @@
           "year": "2000"
         }
       ],
-      "url": "https://ghanacommons.org/objects/kente-fa-hia-kotwere-agyeman/"
+      "url": "https://ghanacommons.org/objects/kente-fa-hia-kotwere-agyeman/",
+      "linkedFrom": {
+        "related": [
+          "clo-wonya-wo-ho-a-wonnye-dehyee"
+        ]
+      }
     },
     {
       "id": "art-kente-nanka-tire",
@@ -866,7 +1164,13 @@
           "year": "2000"
         }
       ],
-      "url": "https://ghanacommons.org/objects/kente-nanka-tire/"
+      "url": "https://ghanacommons.org/objects/kente-nanka-tire/",
+      "linkedFrom": {
+        "related": [
+          "nat-royal-python",
+          "clo-sanga-do"
+        ]
+      }
     },
     {
       "id": "art-sirigu-wanzagsi",
@@ -905,7 +1209,12 @@
           "year": "2013"
         }
       ],
-      "url": "https://ghanacommons.org/objects/sirigu-wanzagsi/"
+      "url": "https://ghanacommons.org/objects/sirigu-wanzagsi/",
+      "linkedFrom": {
+        "related": [
+          "crf-sirigu-wall-painting"
+        ]
+      }
     },
     {
       "id": "art-sirigu-zaalinga",
@@ -944,7 +1253,12 @@
           "year": "1996"
         }
       ],
-      "url": "https://ghanacommons.org/objects/sirigu-zaalinga/"
+      "url": "https://ghanacommons.org/objects/sirigu-zaalinga/",
+      "linkedFrom": {
+        "related": [
+          "crf-sirigu-wall-painting"
+        ]
+      }
     },
     {
       "id": "art-sirigu-yoka",
@@ -1016,7 +1330,12 @@
           "year": "1996"
         }
       ],
-      "url": "https://ghanacommons.org/objects/sirigu-akun-nyana-nii/"
+      "url": "https://ghanacommons.org/objects/sirigu-akun-nyana-nii/",
+      "linkedFrom": {
+        "related": [
+          "nat-cattle"
+        ]
+      }
     },
     {
       "id": "art-sirigu-waafo",
@@ -1054,7 +1373,12 @@
           "year": "1996"
         }
       ],
-      "url": "https://ghanacommons.org/objects/sirigu-waafo/"
+      "url": "https://ghanacommons.org/objects/sirigu-waafo/",
+      "linkedFrom": {
+        "related": [
+          "nat-royal-python"
+        ]
+      }
     },
     {
       "id": "art-sirigu-doore",
@@ -1087,7 +1411,12 @@
           "year": "1996"
         }
       ],
-      "url": "https://ghanacommons.org/objects/sirigu-doore/"
+      "url": "https://ghanacommons.org/objects/sirigu-doore/",
+      "linkedFrom": {
+        "related": [
+          "crf-sirigu-wall-painting"
+        ]
+      }
     },
     {
       "id": "art-sirigu-egba",
@@ -1120,7 +1449,13 @@
           "year": "1996"
         }
       ],
-      "url": "https://ghanacommons.org/objects/sirigu-egba/"
+      "url": "https://ghanacommons.org/objects/sirigu-egba/",
+      "linkedFrom": {
+        "related": [
+          "crf-sirigu-wall-painting",
+          "nat-west-african-crocodile"
+        ]
+      }
     },
     {
       "id": "art-sirigu-niila",
@@ -1216,7 +1551,12 @@
           "year": "2013"
         }
       ],
-      "url": "https://ghanacommons.org/objects/sirigu-saaba/"
+      "url": "https://ghanacommons.org/objects/sirigu-saaba/",
+      "linkedFrom": {
+        "related": [
+          "crf-sirigu-wall-painting"
+        ]
+      }
     },
     {
       "id": "art-asafo-lion",
@@ -1249,7 +1589,15 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/objects/asafo-lion/"
+      "url": "https://ghanacommons.org/objects/asafo-lion/",
+      "linkedFrom": {
+        "related": [
+          "kng-asafo",
+          "crf-asafo-flag-making",
+          "nat-leopard",
+          "nat-lion"
+        ]
+      }
     },
     {
       "id": "art-asafo-crocodile-and-fish",
@@ -1284,7 +1632,13 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/objects/asafo-crocodile-and-fish/"
+      "url": "https://ghanacommons.org/objects/asafo-crocodile-and-fish/",
+      "linkedFrom": {
+        "related": [
+          "crf-asafo-flag-making",
+          "nat-west-african-crocodile"
+        ]
+      }
     },
     {
       "id": "art-asafo-aeroplane",
@@ -1318,7 +1672,12 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/objects/asafo-aeroplane/"
+      "url": "https://ghanacommons.org/objects/asafo-aeroplane/",
+      "linkedFrom": {
+        "related": [
+          "crf-asafo-flag-making"
+        ]
+      }
     },
     {
       "id": "art-asafo-double-headed-eagle",
@@ -1351,7 +1710,12 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/objects/asafo-double-headed-eagle/"
+      "url": "https://ghanacommons.org/objects/asafo-double-headed-eagle/",
+      "linkedFrom": {
+        "related": [
+          "crf-asafo-flag-making"
+        ]
+      }
     },
     {
       "id": "art-asafo-clock",
@@ -1387,7 +1751,12 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/objects/asafo-clock/"
+      "url": "https://ghanacommons.org/objects/asafo-clock/",
+      "linkedFrom": {
+        "related": [
+          "crf-asafo-flag-making"
+        ]
+      }
     },
     {
       "id": "art-asafo-tree",
@@ -1422,7 +1791,12 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/objects/asafo-tree/"
+      "url": "https://ghanacommons.org/objects/asafo-tree/",
+      "linkedFrom": {
+        "related": [
+          "crf-asafo-flag-making"
+        ]
+      }
     }
   ]
 }

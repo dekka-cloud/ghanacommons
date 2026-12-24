@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "data",
   "count": 107,
-  "generatedAt": "2026-12-23T23:28:35.585Z",
+  "generatedAt": "2026-12-24T01:31:50.270Z",
   "data": [
     {
       "id": "dat-census-gold-coast-1891-1931",
@@ -71,7 +71,13 @@
           "url": "https://census2021.statsghana.gov.gh/gssmain/fileUpload/reportthemelist/2021%20PHC%20General%20Report%20Vol%203C_Background%20Characteristics_181121.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/data/census-gold-coast-1891-1931/"
+      "url": "https://ghanacommons.org/data/census-gold-coast-1891-1931/",
+      "linkedFrom": {
+        "related": [
+          "dat-census-1960",
+          "wri-kuczynski-demographic-survey-west-africa"
+        ]
+      }
     },
     {
       "id": "dat-census-1960",
@@ -148,7 +154,16 @@
           "url": "https://census2021.statsghana.gov.gh/gssmain/fileUpload/reportthemelist/Volume%203%20Highlights.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/data/census-1960/"
+      "url": "https://ghanacommons.org/data/census-1960/",
+      "linkedFrom": {
+        "related": [
+          "dat-census-gold-coast-1891-1931",
+          "dat-census-1970",
+          "wri-gss-2000-census-analysis-vol-1",
+          "wri-census-office-1960-census-volume-3",
+          "wri-us-census-bureau-ghana-demographic-profile"
+        ]
+      }
     },
     {
       "id": "dat-census-1970",
@@ -205,7 +220,15 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/35"
         }
       ],
-      "url": "https://ghanacommons.org/data/census-1970/"
+      "url": "https://ghanacommons.org/data/census-1970/",
+      "linkedFrom": {
+        "related": [
+          "dat-census-1960",
+          "dat-census-1984",
+          "wri-gss-2000-census-analysis-vol-1",
+          "wri-us-census-bureau-ghana-demographic-profile"
+        ]
+      }
     },
     {
       "id": "dat-census-1984",
@@ -271,7 +294,14 @@
           "url": "https://census2021.statsghana.gov.gh/gssmain/fileUpload/reportthemelist/2021%20PHC%20General%20Report%20Vol%203C_Background%20Characteristics_181121.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/data/census-1984/"
+      "url": "https://ghanacommons.org/data/census-1984/",
+      "linkedFrom": {
+        "related": [
+          "dat-census-1970",
+          "dat-census-2000",
+          "dat-ipums-ghana"
+        ]
+      }
     },
     {
       "id": "dat-census-2000",
@@ -351,7 +381,18 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/51/download/132"
         }
       ],
-      "url": "https://ghanacommons.org/data/census-2000/"
+      "url": "https://ghanacommons.org/data/census-2000/",
+      "linkedFrom": {
+        "related": [
+          "dat-census-1984",
+          "dat-census-2010",
+          "dat-child-labour-survey-2001",
+          "dat-gss-district-shapefiles",
+          "dat-ipums-ghana",
+          "wri-gss-2000-census-analysis-vol-1",
+          "wri-gss-2000-census-analysis-vol-2"
+        ]
+      }
     },
     {
       "id": "dat-census-2010",
@@ -418,7 +459,18 @@
           "url": "https://international.ipums.org/international/sample_designs/sample_designs_gh.shtml"
         }
       ],
-      "url": "https://ghanacommons.org/data/census-2010/"
+      "url": "https://ghanacommons.org/data/census-2010/",
+      "linkedFrom": {
+        "related": [
+          "dat-census-2000",
+          "dat-census-2021",
+          "dat-population-projections",
+          "dat-worldpop",
+          "dat-gss-district-shapefiles",
+          "dat-ipums-ghana",
+          "wri-gss-2010-census-summary-report"
+        ]
+      }
     },
     {
       "id": "dat-census-2021",
@@ -515,7 +567,24 @@
           "url": "https://census2021.statsghana.gov.gh/gssmain/fileUpload/reportthemesub/Volume%203K_Housing%20Characteristics_240222.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/data/census-2021/"
+      "url": "https://ghanacommons.org/data/census-2021/",
+      "linkedFrom": {
+        "related": [
+          "dat-census-2010",
+          "dat-dhs-2022",
+          "dat-ahies",
+          "dat-ibes-2024",
+          "dat-un-population-prospects",
+          "dat-population-projections",
+          "dat-worldpop",
+          "dat-kontur-population",
+          "dat-gss-statsbank",
+          "dat-gss-nada",
+          "wri-gss-2021-census-vol-3b",
+          "wri-gss-2021-census-vol-3d",
+          "wri-gss-2021-census-vol-3k"
+        ]
+      }
     },
     {
       "id": "dat-census-agriculture-2017",
@@ -591,7 +660,14 @@
           "url": "https://statsghana.gov.gh/census-surveys/agricultural-census"
         }
       ],
-      "url": "https://ghanacommons.org/data/census-agriculture-2017/"
+      "url": "https://ghanacommons.org/data/census-agriculture-2017/",
+      "linkedFrom": {
+        "related": [
+          "dat-agricultural-production-survey-2013",
+          "dat-gss-statsbank",
+          "wri-gss-census-of-agriculture-2017-18"
+        ]
+      }
     },
     {
       "id": "dat-national-industrial-census-2003",
@@ -663,7 +739,13 @@
           "url": "https://statsghana.gov.gh/census-surveys/economic-census"
         }
       ],
-      "url": "https://ghanacommons.org/data/national-industrial-census-2003/"
+      "url": "https://ghanacommons.org/data/national-industrial-census-2003/",
+      "linkedFrom": {
+        "related": [
+          "dat-ibes",
+          "wri-gss-national-industrial-census-2003-report"
+        ]
+      }
     },
     {
       "id": "dat-ghana-fertility-survey-1979",
@@ -730,7 +812,13 @@
           "url": "https://wfs.dhsprogram.com/WFS-Reports/GHA_1979-1980_WFS_Volume-I-Background,%20Methodology%20and%20Findings.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/data/ghana-fertility-survey-1979/"
+      "url": "https://ghanacommons.org/data/ghana-fertility-survey-1979/",
+      "linkedFrom": {
+        "related": [
+          "dat-dhs-1988",
+          "wri-cbs-ghana-fertility-survey-1983"
+        ]
+      }
     },
     {
       "id": "dat-dhs-1988",
@@ -801,7 +889,15 @@
           "url": "https://dhsprogram.com/pubs/pdf/FR59/FR59.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/data/dhs-1988/"
+      "url": "https://ghanacommons.org/data/dhs-1988/",
+      "linkedFrom": {
+        "related": [
+          "dat-ghana-fertility-survey-1979",
+          "dat-dhs-1993",
+          "dat-dhs-program",
+          "wri-gss-gdhs-1988-report"
+        ]
+      }
     },
     {
       "id": "dat-dhs-1993",
@@ -867,7 +963,13 @@
           "url": "https://dhsprogram.com/pubs/pdf/FR59/FR59.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/data/dhs-1993/"
+      "url": "https://ghanacommons.org/data/dhs-1993/",
+      "linkedFrom": {
+        "related": [
+          "dat-dhs-1988",
+          "dat-dhs-1998"
+        ]
+      }
     },
     {
       "id": "dat-dhs-1998",
@@ -929,7 +1031,13 @@
           "url": "https://dhsprogram.com/pubs/pdf/FR106/FR106.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/data/dhs-1998/"
+      "url": "https://ghanacommons.org/data/dhs-1998/",
+      "linkedFrom": {
+        "related": [
+          "dat-dhs-1993",
+          "dat-dhs-2003"
+        ]
+      }
     },
     {
       "id": "dat-dhs-2003",
@@ -1004,7 +1112,13 @@
           "url": "https://dhsprogram.com/pubs/pdf/FR221/FR221%5B13Aug2012%5D.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/data/dhs-2003/"
+      "url": "https://ghanacommons.org/data/dhs-2003/",
+      "linkedFrom": {
+        "related": [
+          "dat-dhs-1998",
+          "dat-dhs-2008"
+        ]
+      }
     },
     {
       "id": "dat-dhs-2008",
@@ -1072,7 +1186,16 @@
           "url": "https://dhsprogram.com/pubs/pdf/FR221/FR221%5B13Aug2012%5D.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/data/dhs-2008/"
+      "url": "https://ghanacommons.org/data/dhs-2008/",
+      "linkedFrom": {
+        "related": [
+          "dat-dhs-2003",
+          "dat-dhs-2014",
+          "dat-maternal-health-survey-2007",
+          "dat-time-use-survey-2009",
+          "wri-gss-gdhs-2008-report"
+        ]
+      }
     },
     {
       "id": "dat-dhs-2014",
@@ -1140,7 +1263,18 @@
           "url": "https://dhsprogram.com/pubs/pdf/FR307/FR307.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/data/dhs-2014/"
+      "url": "https://ghanacommons.org/data/dhs-2014/",
+      "linkedFrom": {
+        "related": [
+          "dat-dhs-2008",
+          "dat-dhs-2022",
+          "dat-maternal-health-survey-2017",
+          "dat-malaria-indicator-survey",
+          "dat-relative-wealth-index",
+          "dat-dhs-program",
+          "wri-gss-gdhs-2014-report"
+        ]
+      }
     },
     {
       "id": "dat-dhs-2022",
@@ -1212,7 +1346,18 @@
           "url": "https://dhsprogram.com/pubs/pdf/FR387/FR387.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/data/dhs-2022/"
+      "url": "https://ghanacommons.org/data/dhs-2022/",
+      "linkedFrom": {
+        "related": [
+          "dat-dhs-2014",
+          "dat-malaria-indicator-survey",
+          "dat-mics-2017",
+          "dat-tobacco-surveys",
+          "dat-gss-nada",
+          "dat-dhs-program",
+          "wri-gss-gdhs-2022-report"
+        ]
+      }
     },
     {
       "id": "dat-maternal-health-survey-2007",
@@ -1275,7 +1420,13 @@
           "url": "https://dhsprogram.com/pubs/pdf/FR227/FR227.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/data/maternal-health-survey-2007/"
+      "url": "https://ghanacommons.org/data/maternal-health-survey-2007/",
+      "linkedFrom": {
+        "related": [
+          "dat-maternal-health-survey-2017",
+          "wri-gss-gmhs-2007-report"
+        ]
+      }
     },
     {
       "id": "dat-maternal-health-survey-2017",
@@ -1341,7 +1492,14 @@
           "url": "https://dhsprogram.com/pubs/pdf/FR340/FR340.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/data/maternal-health-survey-2017/"
+      "url": "https://ghanacommons.org/data/maternal-health-survey-2017/",
+      "linkedFrom": {
+        "related": [
+          "dat-maternal-health-survey-2007",
+          "dat-dhs-program",
+          "wri-gss-gmhs-2017-report"
+        ]
+      }
     },
     {
       "id": "dat-malaria-indicator-survey",
@@ -1423,7 +1581,15 @@
           "url": "https://dhsprogram.com/data/dataset/Ghana_MIS_2016.cfm?flag=0"
         }
       ],
-      "url": "https://ghanacommons.org/data/malaria-indicator-survey/"
+      "url": "https://ghanacommons.org/data/malaria-indicator-survey/",
+      "linkedFrom": {
+        "related": [
+          "dat-dhs-2014",
+          "dat-dhs-2022",
+          "dat-dhs-program",
+          "wri-gss-gmis-2019-report"
+        ]
+      }
     },
     {
       "id": "dat-mics-2006",
@@ -1483,7 +1649,12 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/15"
         }
       ],
-      "url": "https://ghanacommons.org/data/mics-2006/"
+      "url": "https://ghanacommons.org/data/mics-2006/",
+      "linkedFrom": {
+        "related": [
+          "dat-mics-2011"
+        ]
+      }
     },
     {
       "id": "dat-mics-2011",
@@ -1553,7 +1724,15 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/88"
         }
       ],
-      "url": "https://ghanacommons.org/data/mics-2011/"
+      "url": "https://ghanacommons.org/data/mics-2011/",
+      "linkedFrom": {
+        "related": [
+          "dat-mics-2006",
+          "dat-mics-accra-2010",
+          "dat-mics-2017",
+          "dat-health-demographic-surveillance"
+        ]
+      }
     },
     {
       "id": "dat-mics-accra-2010",
@@ -1613,7 +1792,12 @@
           "url": "https://mics.ipums.org/mics/resources/enum_materials_pdf/report_gh2010b_eng.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/data/mics-accra-2010/"
+      "url": "https://ghanacommons.org/data/mics-accra-2010/",
+      "linkedFrom": {
+        "related": [
+          "dat-mics-2011"
+        ]
+      }
     },
     {
       "id": "dat-mics-2017",
@@ -1669,7 +1853,13 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/111"
         }
       ],
-      "url": "https://ghanacommons.org/data/mics-2017/"
+      "url": "https://ghanacommons.org/data/mics-2017/",
+      "linkedFrom": {
+        "related": [
+          "dat-mics-2011",
+          "wri-gss-mics-2017-report"
+        ]
+      }
     },
     {
       "id": "dat-tobacco-surveys",
@@ -1735,7 +1925,12 @@
           "url": "https://dhsprogram.com/pubs/pdf/FR387/FR387.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/data/tobacco-surveys/"
+      "url": "https://ghanacommons.org/data/tobacco-surveys/",
+      "linkedFrom": {
+        "related": [
+          "dat-global-school-health-survey"
+        ]
+      }
     },
     {
       "id": "dat-global-school-health-survey",
@@ -1786,7 +1981,12 @@
           "url": "https://extranet.who.int/ncdsmicrodata/index.php/catalog/981/download/7009"
         }
       ],
-      "url": "https://ghanacommons.org/data/global-school-health-survey/"
+      "url": "https://ghanacommons.org/data/global-school-health-survey/",
+      "linkedFrom": {
+        "related": [
+          "dat-tobacco-surveys"
+        ]
+      }
     },
     {
       "id": "dat-sage-ghana",
@@ -1849,7 +2049,12 @@
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3681208"
         }
       ],
-      "url": "https://ghanacommons.org/data/sage-ghana/"
+      "url": "https://ghanacommons.org/data/sage-ghana/",
+      "linkedFrom": {
+        "related": [
+          "dat-health-demographic-surveillance"
+        ]
+      }
     },
     {
       "id": "dat-health-demographic-surveillance",
@@ -1938,7 +2143,12 @@
           "url": "https://doi.org/10.1093/ije/dys111"
         }
       ],
-      "url": "https://ghanacommons.org/data/health-demographic-surveillance/"
+      "url": "https://ghanacommons.org/data/health-demographic-surveillance/",
+      "linkedFrom": {
+        "related": [
+          "dat-sage-ghana"
+        ]
+      }
     },
     {
       "id": "dat-glss-1",
@@ -1989,7 +2199,13 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/7"
         }
       ],
-      "url": "https://ghanacommons.org/data/glss-1/"
+      "url": "https://ghanacommons.org/data/glss-1/",
+      "linkedFrom": {
+        "related": [
+          "dat-glss-2",
+          "dat-world-bank-microdata"
+        ]
+      }
     },
     {
       "id": "dat-glss-2",
@@ -2040,7 +2256,13 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/4"
         }
       ],
-      "url": "https://ghanacommons.org/data/glss-2/"
+      "url": "https://ghanacommons.org/data/glss-2/",
+      "linkedFrom": {
+        "related": [
+          "dat-glss-1",
+          "dat-glss-3"
+        ]
+      }
     },
     {
       "id": "dat-glss-3",
@@ -2109,7 +2331,16 @@
           "url": "https://www.cocoainitiative.org/sites/default/files/resources/The%20Ghana%20Poverty%20and%20Inequality%20Report.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/data/glss-3/"
+      "url": "https://ghanacommons.org/data/glss-3/",
+      "linkedFrom": {
+        "related": [
+          "dat-glss-1",
+          "dat-glss-2",
+          "dat-glss-4",
+          "wri-gss-glss3-report",
+          "wri-cooke-ghana-poverty-inequality-report"
+        ]
+      }
     },
     {
       "id": "dat-glss-4",
@@ -2177,7 +2408,17 @@
           "url": "https://www.cocoainitiative.org/sites/default/files/resources/The%20Ghana%20Poverty%20and%20Inequality%20Report.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/data/glss-4/"
+      "url": "https://ghanacommons.org/data/glss-4/",
+      "linkedFrom": {
+        "related": [
+          "dat-glss-3",
+          "dat-glss-5",
+          "dat-cwiq",
+          "dat-child-labour-survey-2001",
+          "wri-gss-glss4-report",
+          "wri-cooke-ghana-poverty-inequality-report"
+        ]
+      }
     },
     {
       "id": "dat-glss-5",
@@ -2248,7 +2489,17 @@
           "url": "https://microdata.worldbank.org/index.php/catalog/2281"
         }
       ],
-      "url": "https://ghanacommons.org/data/glss-5/"
+      "url": "https://ghanacommons.org/data/glss-5/",
+      "linkedFrom": {
+        "related": [
+          "dat-glss-4",
+          "dat-glss-6",
+          "dat-cwiq",
+          "wri-gss-glss5-report",
+          "wri-gss-glss6-poverty-profile",
+          "wri-cooke-ghana-poverty-inequality-report"
+        ]
+      }
     },
     {
       "id": "dat-glss-6",
@@ -2321,7 +2572,20 @@
           "url": "https://www.cocoainitiative.org/sites/default/files/resources/The%20Ghana%20Poverty%20and%20Inequality%20Report.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/data/glss-6/"
+      "url": "https://ghanacommons.org/data/glss-6/",
+      "linkedFrom": {
+        "related": [
+          "dat-glss-3",
+          "dat-glss-5",
+          "dat-glss-7",
+          "dat-quarterly-labour-force-survey",
+          "dat-gsps",
+          "dat-governance-series-2025",
+          "wri-gss-glss6-poverty-profile",
+          "wri-gss-glss7-poverty-profile",
+          "wri-cooke-ghana-poverty-inequality-report"
+        ]
+      }
     },
     {
       "id": "dat-glss-7",
@@ -2391,7 +2655,18 @@
           "url": "https://databankfiles.worldbank.org/public/ddpext_download/poverty/987B9C90-CB9F-4D93-AE8C-750588BF00QA/current/Global_POVEQ_GHA.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/data/glss-7/"
+      "url": "https://ghanacommons.org/data/glss-7/",
+      "linkedFrom": {
+        "related": [
+          "dat-glss-6",
+          "dat-ahies",
+          "dat-relative-wealth-index",
+          "dat-gss-nada",
+          "dat-ghana-sdg-platform",
+          "wri-gss-glss7-main-report",
+          "wri-gss-glss7-poverty-profile"
+        ]
+      }
     },
     {
       "id": "dat-ahies",
@@ -2458,7 +2733,15 @@
           "url": "https://web.archive.org/web/20260205152127/https://statsghana.gov.gh/gssmain/fileUpload/pressrelease/AHIES_Q4_Labour_force_Report_10_11_2023.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/data/ahies/"
+      "url": "https://ghanacommons.org/data/ahies/",
+      "linkedFrom": {
+        "related": [
+          "dat-glss-7",
+          "dat-quarterly-labour-force-survey",
+          "dat-gss-statsbank",
+          "wri-gss-ahies-2022-q4-labour-report"
+        ]
+      }
     },
     {
       "id": "dat-cwiq",
@@ -2577,7 +2860,15 @@
           "url": "https://statsghana.gov.gh/publications/survey-reports"
         }
       ],
-      "url": "https://ghanacommons.org/data/quarterly-labour-force-survey/"
+      "url": "https://ghanacommons.org/data/quarterly-labour-force-survey/",
+      "linkedFrom": {
+        "related": [
+          "dat-ahies",
+          "dat-step-skills-2013",
+          "dat-gss-nada",
+          "dat-gss-website"
+        ]
+      }
     },
     {
       "id": "dat-ibes",
@@ -2649,7 +2940,16 @@
           "url": "https://web.archive.org/web/20240526151938/https://www2.statsghana.gov.gh/docfiles/publications/IBES/IBESII/IBES%20II%20Summary%20%20Report.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/data/ibes/"
+      "url": "https://ghanacommons.org/data/ibes/",
+      "linkedFrom": {
+        "related": [
+          "dat-national-industrial-census-2003",
+          "dat-ibes-2024",
+          "dat-enterprise-surveys",
+          "dat-business-registration",
+          "wri-gss-ibes-ii-summary-report"
+        ]
+      }
     },
     {
       "id": "dat-ibes-2024",
@@ -2717,7 +3017,14 @@
           "url": "https://www.myjoyonline.com/women-and-urban-hubs-drive-ghanas-2-6-million-business-landscape/"
         }
       ],
-      "url": "https://ghanacommons.org/data/ibes-2024/"
+      "url": "https://ghanacommons.org/data/ibes-2024/",
+      "linkedFrom": {
+        "related": [
+          "dat-national-industrial-census-2003",
+          "dat-ibes",
+          "dat-gss-nada"
+        ]
+      }
     },
     {
       "id": "dat-enterprise-surveys",
@@ -2775,7 +3082,13 @@
           "url": "https://microdata.worldbank.org/index.php/catalog/6444"
         }
       ],
-      "url": "https://ghanacommons.org/data/enterprise-surveys/"
+      "url": "https://ghanacommons.org/data/enterprise-surveys/",
+      "linkedFrom": {
+        "related": [
+          "dat-ibes",
+          "dat-world-bank-microdata"
+        ]
+      }
     },
     {
       "id": "dat-gsps",
@@ -2848,7 +3161,12 @@
           "url": "https://microdata.worldbank.org/index.php/catalog/2534"
         }
       ],
-      "url": "https://ghanacommons.org/data/gsps/"
+      "url": "https://ghanacommons.org/data/gsps/",
+      "linkedFrom": {
+        "related": [
+          "dat-world-bank-microdata"
+        ]
+      }
     },
     {
       "id": "dat-afrobarometer",
@@ -2913,7 +3231,14 @@
           "url": "https://www.afrobarometer.org/data/"
         }
       ],
-      "url": "https://ghanacommons.org/data/afrobarometer/"
+      "url": "https://ghanacommons.org/data/afrobarometer/",
+      "linkedFrom": {
+        "related": [
+          "dat-world-values-survey",
+          "dat-governance-series-2025",
+          "dat-election-results-ec"
+        ]
+      }
     },
     {
       "id": "dat-world-values-survey",
@@ -2969,7 +3294,12 @@
           "url": "https://worlddatabaseofhappiness.eur.nl/studies/World%20Values%20Survey%20(2012):%20study%20GH%202012-11651"
         }
       ],
-      "url": "https://ghanacommons.org/data/world-values-survey/"
+      "url": "https://ghanacommons.org/data/world-values-survey/",
+      "linkedFrom": {
+        "related": [
+          "dat-afrobarometer"
+        ]
+      }
     },
     {
       "id": "dat-time-use-survey-2009",
@@ -3029,7 +3359,12 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/53/download/165"
         }
       ],
-      "url": "https://ghanacommons.org/data/time-use-survey-2009/"
+      "url": "https://ghanacommons.org/data/time-use-survey-2009/",
+      "linkedFrom": {
+        "related": [
+          "wri-gss-time-use-survey-2009"
+        ]
+      }
     },
     {
       "id": "dat-child-labour-survey-2001",
@@ -3160,7 +3495,13 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/82/download/320"
         }
       ],
-      "url": "https://ghanacommons.org/data/transport-surveys/"
+      "url": "https://ghanacommons.org/data/transport-surveys/",
+      "linkedFrom": {
+        "related": [
+          "wri-gss-national-transport-household-survey-2007",
+          "wri-gss-transport-household-survey-2012"
+        ]
+      }
     },
     {
       "id": "dat-global-findex",
@@ -3275,7 +3616,12 @@
           "url": "https://microdata.worldbank.org/index.php/catalog/2015"
         }
       ],
-      "url": "https://ghanacommons.org/data/step-skills-2013/"
+      "url": "https://ghanacommons.org/data/step-skills-2013/",
+      "linkedFrom": {
+        "related": [
+          "dat-world-bank-microdata"
+        ]
+      }
     },
     {
       "id": "dat-agricultural-production-survey-2013",
@@ -3325,7 +3671,12 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/87"
         }
       ],
-      "url": "https://ghanacommons.org/data/agricultural-production-survey-2013/"
+      "url": "https://ghanacommons.org/data/agricultural-production-survey-2013/",
+      "linkedFrom": {
+        "related": [
+          "dat-census-agriculture-2017"
+        ]
+      }
     },
     {
       "id": "dat-tourism-surveys",
@@ -3407,7 +3758,14 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/130/download/516"
         }
       ],
-      "url": "https://ghanacommons.org/data/tourism-surveys/"
+      "url": "https://ghanacommons.org/data/tourism-surveys/",
+      "linkedFrom": {
+        "related": [
+          "dat-immigration-arrivals",
+          "dat-licensed-hotels",
+          "wri-gss-inbound-overnight-visitors-2023"
+        ]
+      }
     },
     {
       "id": "dat-governance-series-2025",
@@ -3476,7 +3834,12 @@
           "url": "https://www.graphic.com.gh/news/general-news/one-in-six-ghanaians-paid-bribes-in-2024-ghana-statistical-service-report-reveals-alarming-trends.html"
         }
       ],
-      "url": "https://ghanacommons.org/data/governance-series-2025/"
+      "url": "https://ghanacommons.org/data/governance-series-2025/",
+      "linkedFrom": {
+        "related": [
+          "dat-afrobarometer"
+        ]
+      }
     },
     {
       "id": "dat-election-results-ec",
@@ -3538,7 +3901,16 @@
           "url": "https://data.gov.gh/dataset/election-data-1996-presidential-result"
         }
       ],
-      "url": "https://ghanacommons.org/data/election-results-ec/"
+      "url": "https://ghanacommons.org/data/election-results-ec/",
+      "linkedFrom": {
+        "related": [
+          "his-election-1992",
+          "his-election-2012",
+          "his-election-2016",
+          "his-election-2020",
+          "his-election-2024"
+        ]
+      }
     },
     {
       "id": "dat-bog-statistics",
@@ -3599,7 +3971,21 @@
           "url": "https://www.bog.gov.gh/economic-data/time-series/"
         }
       ],
-      "url": "https://ghanacommons.org/data/bog-statistics/"
+      "url": "https://ghanacommons.org/data/bog-statistics/",
+      "linkedFrom": {
+        "related": [
+          "lif-amon-nikoi",
+          "lif-albert-adomakoh",
+          "lif-mahamudu-bawumia",
+          "dat-global-findex",
+          "dat-bog-exchange-rates",
+          "dat-fiscal-data",
+          "dat-cpi-inflation",
+          "dat-gdp-national-accounts",
+          "dat-energy-statistics",
+          "dat-trade-data-2022"
+        ]
+      }
     },
     {
       "id": "dat-bog-exchange-rates",
@@ -3651,7 +4037,12 @@
           "url": "https://www.bog.gov.gh/wp-content/uploads/2026/11/Summary-of-Economic-and-Financial-Data-November-2026-1.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/data/bog-exchange-rates/"
+      "url": "https://ghanacommons.org/data/bog-exchange-rates/",
+      "linkedFrom": {
+        "related": [
+          "dat-bog-statistics"
+        ]
+      }
     },
     {
       "id": "dat-budget-statements",
@@ -3707,7 +4098,16 @@
           "url": "https://mofep.gov.gh/sites/default/files/budget-statements/2026-Budget-Statement-and-Economic-Policy.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/data/budget-statements/"
+      "url": "https://ghanacommons.org/data/budget-statements/",
+      "linkedFrom": {
+        "related": [
+          "dat-fiscal-data",
+          "dat-mmda-composite-budgets",
+          "dat-public-procurement",
+          "dat-ghana-eiti",
+          "wri-budget-statement-2026"
+        ]
+      }
     },
     {
       "id": "dat-fiscal-data",
@@ -3759,7 +4159,15 @@
           "url": "https://data.gov.gh/dataset/2017-economic-financial-budget"
         }
       ],
-      "url": "https://ghanacommons.org/data/fiscal-data/"
+      "url": "https://ghanacommons.org/data/fiscal-data/",
+      "linkedFrom": {
+        "related": [
+          "dat-budget-statements",
+          "dat-mmda-composite-budgets",
+          "dat-data-gov-gh",
+          "wri-budget-statement-2026"
+        ]
+      }
     },
     {
       "id": "dat-mmda-composite-budgets",
@@ -3814,7 +4222,12 @@
           "url": "https://data.gov.gh/dataset/composite-budget-metropolitan-municipal-district-assembly-series-sector-specific"
         }
       ],
-      "url": "https://ghanacommons.org/data/mmda-composite-budgets/"
+      "url": "https://ghanacommons.org/data/mmda-composite-budgets/",
+      "linkedFrom": {
+        "related": [
+          "dat-budget-statements"
+        ]
+      }
     },
     {
       "id": "dat-cocoa-statistics",
@@ -3867,7 +4280,18 @@
           "url": "https://cocobod.gh/annual-purchases"
         }
       ],
-      "url": "https://ghanacommons.org/data/cocoa-statistics/"
+      "url": "https://ghanacommons.org/data/cocoa-statistics/",
+      "linkedFrom": {
+        "related": [
+          "dat-crop-production-estimates",
+          "dat-faostat-ghana",
+          "dat-global-forest-watch",
+          "his-cocoa-boom",
+          "his-cocoa-marketing-board-1947",
+          "arc-cocoa-house-accra",
+          "wri-cocobod-annual-report-2020-2021"
+        ]
+      }
     },
     {
       "id": "dat-crop-production-estimates",
@@ -3919,7 +4343,15 @@
           "url": "https://data.gov.gh/dataset/total-production-major-food-crops-ghana-metric-tonnes"
         }
       ],
-      "url": "https://ghanacommons.org/data/crop-production-estimates/"
+      "url": "https://ghanacommons.org/data/crop-production-estimates/",
+      "linkedFrom": {
+        "related": [
+          "dat-census-agriculture-2017",
+          "dat-agricultural-production-survey-2013",
+          "dat-cocoa-statistics",
+          "dat-faostat-ghana"
+        ]
+      }
     },
     {
       "id": "dat-faostat-ghana",
@@ -3974,7 +4406,15 @@
           "url": "https://ourworldindata.org/grapher/cocoa-bean-production?tab=table&country=~GHA"
         }
       ],
-      "url": "https://ghanacommons.org/data/faostat-ghana/"
+      "url": "https://ghanacommons.org/data/faostat-ghana/",
+      "linkedFrom": {
+        "related": [
+          "dat-census-agriculture-2017",
+          "dat-cocoa-statistics",
+          "dat-crop-production-estimates",
+          "dat-wdi-ghana"
+        ]
+      }
     },
     {
       "id": "dat-health-facilities-ghs",
@@ -4025,7 +4465,14 @@
           "url": "https://data.gov.gh/dataset/location-health-facilities-dissagregated-region-district-town-type-and-ownership"
         }
       ],
-      "url": "https://ghanacommons.org/data/health-facilities-ghs/"
+      "url": "https://ghanacommons.org/data/health-facilities-ghs/",
+      "linkedFrom": {
+        "related": [
+          "dat-healthsites",
+          "dat-health-facilities-ssa",
+          "dat-data-gov-gh"
+        ]
+      }
     },
     {
       "id": "dat-healthsites",
@@ -4077,7 +4524,14 @@
           "url": "https://healthsites.io/"
         }
       ],
-      "url": "https://ghanacommons.org/data/healthsites/"
+      "url": "https://ghanacommons.org/data/healthsites/",
+      "linkedFrom": {
+        "related": [
+          "dat-health-facilities-ghs",
+          "dat-health-facilities-ssa",
+          "dat-hotosm-exports"
+        ]
+      }
     },
     {
       "id": "dat-health-facilities-ssa",
@@ -4127,7 +4581,13 @@
           "url": "https://www.nature.com/articles/s41597-019-0142-2"
         }
       ],
-      "url": "https://ghanacommons.org/data/health-facilities-ssa/"
+      "url": "https://ghanacommons.org/data/health-facilities-ssa/",
+      "linkedFrom": {
+        "related": [
+          "dat-health-facilities-ghs",
+          "dat-hdx-ghana"
+        ]
+      }
     },
     {
       "id": "dat-emis-basic-education",
@@ -4187,7 +4647,14 @@
           "url": "https://data.gov.gh/dataset/national-basic-education-profiles-ghana"
         }
       ],
-      "url": "https://ghanacommons.org/data/emis-basic-education/"
+      "url": "https://ghanacommons.org/data/emis-basic-education/",
+      "linkedFrom": {
+        "related": [
+          "dat-annual-schools-census",
+          "dat-gtec-institutions",
+          "wri-emis-basic-statistics-2008-2009"
+        ]
+      }
     },
     {
       "id": "dat-annual-schools-census",
@@ -4257,7 +4724,14 @@
           "url": "https://www.cssps.gov.gh/2026-School-Selection-Guidlines.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/data/annual-schools-census/"
+      "url": "https://ghanacommons.org/data/annual-schools-census/",
+      "linkedFrom": {
+        "related": [
+          "dat-emis-basic-education",
+          "dat-gtec-institutions",
+          "wri-emis-basic-statistics-2008-2009"
+        ]
+      }
     },
     {
       "id": "dat-gtec-institutions",
@@ -4307,7 +4781,13 @@
           "url": "https://gtec.edu.gh/wp-content/uploads/2026/04/2025-GTEC-Annual-Report-Draft-130326.docx"
         }
       ],
-      "url": "https://ghanacommons.org/data/gtec-institutions/"
+      "url": "https://ghanacommons.org/data/gtec-institutions/",
+      "linkedFrom": {
+        "related": [
+          "dat-emis-basic-education",
+          "dat-annual-schools-census"
+        ]
+      }
     },
     {
       "id": "dat-gmet-climate",
@@ -4370,7 +4850,13 @@
           "url": "https://data.humdata.org/dataset/gha-rainfall-subnational"
         }
       ],
-      "url": "https://ghanacommons.org/data/gmet-climate/"
+      "url": "https://ghanacommons.org/data/gmet-climate/",
+      "linkedFrom": {
+        "related": [
+          "dat-ghcn-stations",
+          "wri-gmet-state-of-climate-2025"
+        ]
+      }
     },
     {
       "id": "dat-ghcn-stations",
@@ -4427,7 +4913,12 @@
           "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/"
         }
       ],
-      "url": "https://ghanacommons.org/data/ghcn-stations/"
+      "url": "https://ghanacommons.org/data/ghcn-stations/",
+      "linkedFrom": {
+        "related": [
+          "dat-gmet-climate"
+        ]
+      }
     },
     {
       "id": "dat-cpi-inflation",
@@ -4485,7 +4976,14 @@
           "url": "https://statsghana.gov.gh/"
         }
       ],
-      "url": "https://ghanacommons.org/data/cpi-inflation/"
+      "url": "https://ghanacommons.org/data/cpi-inflation/",
+      "linkedFrom": {
+        "related": [
+          "dat-bog-statistics",
+          "dat-gdp-national-accounts",
+          "dat-gss-website"
+        ]
+      }
     },
     {
       "id": "dat-gdp-national-accounts",
@@ -4534,7 +5032,14 @@
           "url": "https://www.bog.gov.gh/wp-content/uploads/2026/11/Summary-of-Economic-and-Financial-Data-November-2026-1.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/data/gdp-national-accounts/"
+      "url": "https://ghanacommons.org/data/gdp-national-accounts/",
+      "linkedFrom": {
+        "related": [
+          "dat-bog-statistics",
+          "dat-cpi-inflation",
+          "dat-gss-website"
+        ]
+      }
     },
     {
       "id": "dat-road-crashes",
@@ -4583,7 +5088,12 @@
           "url": "https://data.gov.gh/sites/default/files/Trends%20in%20Fatalities%201991-2011.csv"
         }
       ],
-      "url": "https://ghanacommons.org/data/road-crashes/"
+      "url": "https://ghanacommons.org/data/road-crashes/",
+      "linkedFrom": {
+        "related": [
+          "dat-data-gov-gh"
+        ]
+      }
     },
     {
       "id": "dat-immigration-arrivals",
@@ -4634,7 +5144,13 @@
           "url": "https://data.gov.gh/dataset/immigration-data-departure"
         }
       ],
-      "url": "https://ghanacommons.org/data/immigration-arrivals/"
+      "url": "https://ghanacommons.org/data/immigration-arrivals/",
+      "linkedFrom": {
+        "related": [
+          "dat-tourism-surveys",
+          "dat-licensed-hotels"
+        ]
+      }
     },
     {
       "id": "dat-licensed-hotels",
@@ -4680,7 +5196,12 @@
           "url": "https://data.gov.gh/dataset/licensed-hotels-ghana"
         }
       ],
-      "url": "https://ghanacommons.org/data/licensed-hotels/"
+      "url": "https://ghanacommons.org/data/licensed-hotels/",
+      "linkedFrom": {
+        "related": [
+          "dat-immigration-arrivals"
+        ]
+      }
     },
     {
       "id": "dat-energy-statistics",
@@ -4738,7 +5259,13 @@
           "url": "https://data.gov.gh/dataset/time-series-historical-data-grid-electricity-generation-updated-annually"
         }
       ],
-      "url": "https://ghanacommons.org/data/energy-statistics/"
+      "url": "https://ghanacommons.org/data/energy-statistics/",
+      "linkedFrom": {
+        "related": [
+          "dat-ghana-eiti",
+          "wri-energy-statistics-2026"
+        ]
+      }
     },
     {
       "id": "dat-public-procurement",
@@ -4901,7 +5428,13 @@
           "url": "https://eiti.org/countries/ghana"
         }
       ],
-      "url": "https://ghanacommons.org/data/ghana-eiti/"
+      "url": "https://ghanacommons.org/data/ghana-eiti/",
+      "linkedFrom": {
+        "related": [
+          "dat-energy-statistics",
+          "wri-gheiti-mining-report-2023"
+        ]
+      }
     },
     {
       "id": "dat-trade-data-2022",
@@ -4964,7 +5497,12 @@
           "url": "https://statsghana.gov.gh/news-and-events/press-releases/ghana's-merchandise-trade-statistics-2004-2025-two-decades-in-review-press-release"
         }
       ],
-      "url": "https://ghanacommons.org/data/trade-data-2022/"
+      "url": "https://ghanacommons.org/data/trade-data-2022/",
+      "linkedFrom": {
+        "related": [
+          "dat-bog-statistics"
+        ]
+      }
     },
     {
       "id": "dat-wdi-ghana",
@@ -5017,7 +5555,17 @@
           "url": "https://data.humdata.org/dataset/world-bank-combined-indicators-for-ghana"
         }
       ],
-      "url": "https://ghanacommons.org/data/wdi-ghana/"
+      "url": "https://ghanacommons.org/data/wdi-ghana/",
+      "linkedFrom": {
+        "related": [
+          "dat-global-findex",
+          "dat-faostat-ghana",
+          "dat-gdp-national-accounts",
+          "dat-energy-statistics",
+          "dat-un-population-prospects",
+          "dat-world-bank-data"
+        ]
+      }
     },
     {
       "id": "dat-un-population-prospects",
@@ -5064,7 +5612,14 @@
           "url": "https://ourworldindata.org/grapher/population-with-un-projections"
         }
       ],
-      "url": "https://ghanacommons.org/data/un-population-prospects/"
+      "url": "https://ghanacommons.org/data/un-population-prospects/",
+      "linkedFrom": {
+        "related": [
+          "dat-wdi-ghana",
+          "dat-population-projections",
+          "dat-world-bank-data"
+        ]
+      }
     },
     {
       "id": "dat-wpdx-water-points",
@@ -5107,7 +5662,12 @@
           "url": "https://www.waterpointdata.org/"
         }
       ],
-      "url": "https://ghanacommons.org/data/wpdx-water-points/"
+      "url": "https://ghanacommons.org/data/wpdx-water-points/",
+      "linkedFrom": {
+        "related": [
+          "dat-hdx-ghana"
+        ]
+      }
     },
     {
       "id": "dat-population-projections",
@@ -5165,7 +5725,14 @@
           "url": "https://data.gov.gh/dataset/projected-population-districts-ashanti-region-2011-2020-gender"
         }
       ],
-      "url": "https://ghanacommons.org/data/population-projections/"
+      "url": "https://ghanacommons.org/data/population-projections/",
+      "linkedFrom": {
+        "related": [
+          "dat-census-2021",
+          "dat-un-population-prospects",
+          "dat-kontur-population"
+        ]
+      }
     },
     {
       "id": "dat-osm-ghana",
@@ -5233,7 +5800,14 @@
           "url": "https://www.osmghana.org/"
         }
       ],
-      "url": "https://ghanacommons.org/data/osm-ghana/"
+      "url": "https://ghanacommons.org/data/osm-ghana/",
+      "linkedFrom": {
+        "related": [
+          "dat-healthsites",
+          "dat-hotosm-exports",
+          "dat-open-buildings"
+        ]
+      }
     },
     {
       "id": "dat-hotosm-exports",
@@ -5295,7 +5869,17 @@
           "url": "https://export.hotosm.org/"
         }
       ],
-      "url": "https://ghanacommons.org/data/hotosm-exports/"
+      "url": "https://ghanacommons.org/data/hotosm-exports/",
+      "linkedFrom": {
+        "related": [
+          "dat-health-facilities-ghs",
+          "dat-healthsites",
+          "dat-emis-basic-education",
+          "dat-gtec-institutions",
+          "dat-osm-ghana",
+          "dat-hdx-ghana"
+        ]
+      }
     },
     {
       "id": "dat-geoboundaries",
@@ -5358,7 +5942,15 @@
           "url": "https://en.wikipedia.org/wiki/Districts_of_Ghana"
         }
       ],
-      "url": "https://ghanacommons.org/data/geoboundaries/"
+      "url": "https://ghanacommons.org/data/geoboundaries/",
+      "linkedFrom": {
+        "related": [
+          "dat-gadm",
+          "dat-cod-ab-ghana",
+          "dat-gss-district-shapefiles",
+          "wri-runfola-geoboundaries"
+        ]
+      }
     },
     {
       "id": "dat-gadm",
@@ -5414,7 +6006,13 @@
           "url": "https://geodata.ucdavis.edu/gadm/gadm4.1/json/gadm41_GHA_2.json.zip"
         }
       ],
-      "url": "https://ghanacommons.org/data/gadm/"
+      "url": "https://ghanacommons.org/data/gadm/",
+      "linkedFrom": {
+        "related": [
+          "dat-geoboundaries",
+          "dat-cod-ab-ghana"
+        ]
+      }
     },
     {
       "id": "dat-cod-ab-ghana",
@@ -5475,7 +6073,14 @@
           "url": "https://data.humdata.org/api/3/action/package_show?id=cod-em-gha"
         }
       ],
-      "url": "https://ghanacommons.org/data/cod-ab-ghana/"
+      "url": "https://ghanacommons.org/data/cod-ab-ghana/",
+      "linkedFrom": {
+        "related": [
+          "dat-geoboundaries",
+          "dat-gadm",
+          "dat-hdx-ghana"
+        ]
+      }
     },
     {
       "id": "dat-worldpop",
@@ -5536,7 +6141,16 @@
           "url": "https://hub.worldpop.org/rest/data/pop/wpgp?iso3=GHA"
         }
       ],
-      "url": "https://ghanacommons.org/data/worldpop/"
+      "url": "https://ghanacommons.org/data/worldpop/",
+      "linkedFrom": {
+        "related": [
+          "dat-population-projections",
+          "dat-meta-population-density",
+          "dat-grid3-settlements",
+          "dat-kontur-population",
+          "wri-tatem-worldpop"
+        ]
+      }
     },
     {
       "id": "dat-meta-population-density",
@@ -5586,7 +6200,14 @@
           "url": "https://data.humdata.org/api/3/action/package_show?id=highresolutionpopulationdensitymaps-gha"
         }
       ],
-      "url": "https://ghanacommons.org/data/meta-population-density/"
+      "url": "https://ghanacommons.org/data/meta-population-density/",
+      "linkedFrom": {
+        "related": [
+          "dat-worldpop",
+          "dat-kontur-population",
+          "dat-relative-wealth-index"
+        ]
+      }
     },
     {
       "id": "dat-gss-district-shapefiles",
@@ -5648,7 +6269,17 @@
           "url": "https://en.wikipedia.org/wiki/Districts_of_Ghana"
         }
       ],
-      "url": "https://ghanacommons.org/data/gss-district-shapefiles/"
+      "url": "https://ghanacommons.org/data/gss-district-shapefiles/",
+      "linkedFrom": {
+        "related": [
+          "dat-census-2010",
+          "dat-population-projections",
+          "dat-geoboundaries",
+          "dat-gadm",
+          "dat-cod-ab-ghana",
+          "dat-data-gov-gh"
+        ]
+      }
     },
     {
       "id": "dat-grid3-settlements",
@@ -5698,7 +6329,12 @@
           "url": "https://grid3.org/"
         }
       ],
-      "url": "https://ghanacommons.org/data/grid3-settlements/"
+      "url": "https://ghanacommons.org/data/grid3-settlements/",
+      "linkedFrom": {
+        "related": [
+          "dat-open-buildings"
+        ]
+      }
     },
     {
       "id": "dat-open-buildings",
@@ -5754,7 +6390,14 @@
           "url": "https://arxiv.org/abs/2107.12283"
         }
       ],
-      "url": "https://ghanacommons.org/data/open-buildings/"
+      "url": "https://ghanacommons.org/data/open-buildings/",
+      "linkedFrom": {
+        "related": [
+          "dat-osm-ghana",
+          "dat-grid3-settlements",
+          "wri-sirko-open-buildings"
+        ]
+      }
     },
     {
       "id": "dat-kontur-population",
@@ -5805,7 +6448,14 @@
           "url": "https://www.statsghana.gov.gh/"
         }
       ],
-      "url": "https://ghanacommons.org/data/kontur-population/"
+      "url": "https://ghanacommons.org/data/kontur-population/",
+      "linkedFrom": {
+        "related": [
+          "dat-worldpop",
+          "dat-meta-population-density",
+          "dat-open-buildings"
+        ]
+      }
     },
     {
       "id": "dat-global-forest-watch",
@@ -5863,7 +6513,12 @@
           "url": "https://data.globalforestwatch.org/"
         }
       ],
-      "url": "https://ghanacommons.org/data/global-forest-watch/"
+      "url": "https://ghanacommons.org/data/global-forest-watch/",
+      "linkedFrom": {
+        "related": [
+          "dat-hydrosheds"
+        ]
+      }
     },
     {
       "id": "dat-hydrosheds",
@@ -5916,7 +6571,12 @@
           "url": "https://www.hydrosheds.org/about"
         }
       ],
-      "url": "https://ghanacommons.org/data/hydrosheds/"
+      "url": "https://ghanacommons.org/data/hydrosheds/",
+      "linkedFrom": {
+        "related": [
+          "dat-global-forest-watch"
+        ]
+      }
     },
     {
       "id": "dat-relative-wealth-index",
@@ -5965,7 +6625,12 @@
           "url": "https://data.humdata.org/dataset/76f2a2ea-ba50-40f5-b79c-db95d668b843/resource/4e783c8b-4c8c-463c-9a24-c51b32d71ae8/download/gha_relative_wealth_index.csv"
         }
       ],
-      "url": "https://ghanacommons.org/data/relative-wealth-index/"
+      "url": "https://ghanacommons.org/data/relative-wealth-index/",
+      "linkedFrom": {
+        "related": [
+          "dat-meta-population-density"
+        ]
+      }
     },
     {
       "id": "dat-data-gov-gh",
@@ -6033,7 +6698,29 @@
           "url": "https://data.gov.gh/api/3/action/current_package_list_with_resources?limit=400"
         }
       ],
-      "url": "https://ghanacommons.org/data/data-gov-gh/"
+      "externalIds": {
+        "wikidata": "Q16733583"
+      },
+      "url": "https://ghanacommons.org/data/data-gov-gh/",
+      "linkedFrom": {
+        "related": [
+          "dat-election-results-ec",
+          "dat-fiscal-data",
+          "dat-crop-production-estimates",
+          "dat-health-facilities-ghs",
+          "dat-gmet-climate",
+          "dat-road-crashes",
+          "dat-immigration-arrivals",
+          "dat-licensed-hotels",
+          "dat-energy-statistics",
+          "dat-public-procurement",
+          "dat-business-registration",
+          "dat-trade-data-2022",
+          "dat-population-projections",
+          "dat-gss-district-shapefiles",
+          "dat-ghana-sdg-platform"
+        ]
+      }
     },
     {
       "id": "dat-gss-statsbank",
@@ -6090,7 +6777,15 @@
           "url": "https://www.statsghana.gov.gh/releases/upcoming/statsbank-2-release"
         }
       ],
-      "url": "https://ghanacommons.org/data/gss-statsbank/"
+      "url": "https://ghanacommons.org/data/gss-statsbank/",
+      "linkedFrom": {
+        "related": [
+          "dat-census-2021",
+          "dat-cpi-inflation",
+          "dat-gdp-national-accounts",
+          "dat-gss-website"
+        ]
+      }
     },
     {
       "id": "dat-gss-nada",
@@ -6146,7 +6841,43 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/97/get-microdata"
         }
       ],
-      "url": "https://ghanacommons.org/data/gss-nada/"
+      "url": "https://ghanacommons.org/data/gss-nada/",
+      "linkedFrom": {
+        "related": [
+          "dat-census-1960",
+          "dat-census-1970",
+          "dat-census-2000",
+          "dat-census-2010",
+          "dat-census-2021",
+          "dat-national-industrial-census-2003",
+          "dat-mics-2006",
+          "dat-mics-2011",
+          "dat-mics-2017",
+          "dat-sage-ghana",
+          "dat-glss-1",
+          "dat-glss-2",
+          "dat-glss-3",
+          "dat-glss-4",
+          "dat-glss-5",
+          "dat-glss-6",
+          "dat-glss-7",
+          "dat-ahies",
+          "dat-cwiq",
+          "dat-quarterly-labour-force-survey",
+          "dat-ibes",
+          "dat-ibes-2024",
+          "dat-time-use-survey-2009",
+          "dat-child-labour-survey-2001",
+          "dat-transport-surveys",
+          "dat-agricultural-production-survey-2013",
+          "dat-tourism-surveys",
+          "dat-governance-series-2025",
+          "dat-annual-schools-census",
+          "dat-trade-data-2022",
+          "dat-world-bank-microdata",
+          "dat-gss-website"
+        ]
+      }
     },
     {
       "id": "dat-hdx-ghana",
@@ -6197,7 +6928,21 @@
           "url": "https://data.humdata.org/api/3/action/package_search?fq=groups:gha&rows=300"
         }
       ],
-      "url": "https://ghanacommons.org/data/hdx-ghana/"
+      "url": "https://ghanacommons.org/data/hdx-ghana/",
+      "linkedFrom": {
+        "related": [
+          "dat-healthsites",
+          "dat-health-facilities-ssa",
+          "dat-gmet-climate",
+          "dat-wdi-ghana",
+          "dat-wpdx-water-points",
+          "dat-hotosm-exports",
+          "dat-cod-ab-ghana",
+          "dat-meta-population-density",
+          "dat-grid3-settlements",
+          "dat-hydrosheds"
+        ]
+      }
     },
     {
       "id": "dat-world-bank-data",
@@ -6253,7 +6998,12 @@
           "url": "https://api.worldbank.org/v2/sources?format=json&per_page=100"
         }
       ],
-      "url": "https://ghanacommons.org/data/world-bank-data/"
+      "url": "https://ghanacommons.org/data/world-bank-data/",
+      "linkedFrom": {
+        "related": [
+          "dat-wdi-ghana"
+        ]
+      }
     },
     {
       "id": "dat-world-bank-microdata",
@@ -6306,7 +7056,19 @@
           "url": "https://microdata.worldbank.org/index.php/catalog?country[]=85"
         }
       ],
-      "url": "https://ghanacommons.org/data/world-bank-microdata/"
+      "url": "https://ghanacommons.org/data/world-bank-microdata/",
+      "linkedFrom": {
+        "related": [
+          "dat-census-1984",
+          "dat-mics-accra-2010",
+          "dat-enterprise-surveys",
+          "dat-gsps",
+          "dat-global-findex",
+          "dat-step-skills-2013",
+          "dat-gss-nada",
+          "dat-world-bank-data"
+        ]
+      }
     },
     {
       "id": "dat-ipums-ghana",
@@ -6360,7 +7122,15 @@
           "url": "https://international.ipums.org/international-action/samples"
         }
       ],
-      "url": "https://ghanacommons.org/data/ipums-ghana/"
+      "url": "https://ghanacommons.org/data/ipums-ghana/",
+      "linkedFrom": {
+        "related": [
+          "dat-census-1984",
+          "dat-census-2000",
+          "dat-census-2010",
+          "dat-dhs-program"
+        ]
+      }
     },
     {
       "id": "dat-dhs-program",
@@ -6422,7 +7192,23 @@
           "url": "https://api.dhsprogram.com/rest/dhs/surveys/GH?f=json"
         }
       ],
-      "url": "https://ghanacommons.org/data/dhs-program/"
+      "url": "https://ghanacommons.org/data/dhs-program/",
+      "linkedFrom": {
+        "related": [
+          "dat-ghana-fertility-survey-1979",
+          "dat-dhs-1988",
+          "dat-dhs-1993",
+          "dat-dhs-1998",
+          "dat-dhs-2003",
+          "dat-dhs-2008",
+          "dat-dhs-2014",
+          "dat-dhs-2022",
+          "dat-maternal-health-survey-2007",
+          "dat-maternal-health-survey-2017",
+          "dat-malaria-indicator-survey",
+          "dat-ipums-ghana"
+        ]
+      }
     },
     {
       "id": "dat-gss-website",
@@ -6473,7 +7259,15 @@
           "url": "https://ghin.statsghana.gov.gh/"
         }
       ],
-      "url": "https://ghanacommons.org/data/gss-website/"
+      "url": "https://ghanacommons.org/data/gss-website/",
+      "linkedFrom": {
+        "related": [
+          "dat-cpi-inflation",
+          "dat-gss-statsbank",
+          "dat-world-bank-data",
+          "dat-ghana-sdg-platform"
+        ]
+      }
     },
     {
       "id": "dat-ghana-sdg-platform",
@@ -6537,7 +7331,12 @@
           "url": "https://sdgs-ghana.github.io/production-data/en/data/1-2-1.csv"
         }
       ],
-      "url": "https://ghanacommons.org/data/ghana-sdg-platform/"
+      "url": "https://ghanacommons.org/data/ghana-sdg-platform/",
+      "linkedFrom": {
+        "related": [
+          "dat-gss-website"
+        ]
+      }
     }
   ]
 }

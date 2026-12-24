@@ -3,9 +3,14 @@
   "homepage": "https://ghanacommons.org",
   "description": "Every Ghana Commons record as static JSON: the culture, heritage and history of Ghana in cross-linked records. graph.json holds every link, and each record page has a Markdown copy at its address with .md in place of the closing slash.",
   "graph": "/api/v1/graph.json",
+  "linkedData": {
+    "context": "/api/v1/context.jsonld",
+    "triples": "/api/v1/graph.nt",
+    "note": "Every collection file has a JSON-LD copy at the same address ending in .jsonld."
+  },
   "license": "CC BY-SA 4.0 / CC0",
   "version": "v1",
-  "generatedAt": "2026-12-23T23:28:35.626Z",
+  "generatedAt": "2026-12-24T01:31:50.385Z",
   "endpoints": [
     {
       "collection": "regions",

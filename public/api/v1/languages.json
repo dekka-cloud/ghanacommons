@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "languages",
   "count": 105,
-  "generatedAt": "2026-12-23T23:28:35.591Z",
+  "generatedAt": "2026-12-24T01:31:50.283Z",
   "data": [
     {
       "id": "lng-akan",
@@ -149,7 +149,77 @@
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
       ],
-      "url": "https://ghanacommons.org/languages/akan/"
+      "externalIds": {
+        "wikidata": "Q28026",
+        "iso639_3": "aka",
+        "glottolog": "akan1250",
+        "aat": "300387794"
+      },
+      "url": "https://ghanacommons.org/languages/akan/",
+      "linkedFrom": {
+        "related": [
+          "mus-folk-music-of-ghana",
+          "mus-daughters-of-glorious-jesus",
+          "flm-sunrise-fm",
+          "flm-adom-fm",
+          "flm-efiewura",
+          "flm-agoro",
+          "flm-azonto-ghost",
+          "lif-florence-dolphyne",
+          "lif-samuel-gyasi-obeng",
+          "lng-asante-twi",
+          "lng-akuapem-twi",
+          "lng-fante",
+          "lng-bono",
+          "lng-akyem",
+          "lng-kwahu",
+          "lng-wasa",
+          "lng-akan-orthography",
+          "pln-otiso",
+          "pln-asuboe",
+          "pln-ahinkro",
+          "pln-tapa-amanya",
+          "pln-asukawkaw",
+          "pln-kuntunso",
+          "pln-nyomoase",
+          "pln-sienkyem",
+          "pln-sikafrebogya",
+          "pln-akokobenomnsu",
+          "pln-akrodie",
+          "pln-twabidi",
+          "pln-mehame",
+          "pln-mehame-nkwanta",
+          "pln-buokrukruwa",
+          "pln-asumura",
+          "pln-tweapease",
+          "pln-kwadwo-addaikrom",
+          "pln-mpamase",
+          "pln-baafikrom",
+          "pln-fahiakobo",
+          "pln-disueano",
+          "pln-botoku",
+          "pln-fantekope",
+          "pln-ahyiayem",
+          "pln-odumase-sunyani",
+          "pln-mesomagor",
+          "pln-gyahadze",
+          "pln-ekrawfo",
+          "pln-obidan",
+          "pln-kwamoso",
+          "pln-kotokuom",
+          "pln-adoagyiri",
+          "pln-sakyikrom",
+          "pln-mofram",
+          "pln-kankan",
+          "pln-ahinsan",
+          "pln-dunyankwanta",
+          "pln-bompata",
+          "pln-abuakwa",
+          "pln-nkawie",
+          "pln-asaman",
+          "pln-brodekwano"
+        ]
+      }
     },
     {
       "id": "lng-asante-twi",
@@ -277,7 +347,39 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/asante-twi/"
+      "url": "https://ghanacommons.org/languages/asante-twi/",
+      "linkedFrom": {
+        "related": [
+          "mus-reggie-rockstone",
+          "mus-piesie-esther",
+          "mus-obaapa-christy",
+          "flm-kumawood",
+          "flm-garden-city-radio",
+          "flm-nhyira-fm",
+          "flm-hello-fm",
+          "flm-lil-win",
+          "flm-joni-waka",
+          "flm-a-country-called-ghana",
+          "flm-mercy-asiedu",
+          "dnc-adowa",
+          "lif-florence-dolphyne",
+          "crf-smock-weaving",
+          "nat-brimstone-tree",
+          "nat-sausage-tree",
+          "nat-paullinia",
+          "nat-mango",
+          "lng-akan",
+          "lng-bono",
+          "lng-akyem",
+          "lng-ga",
+          "lng-akan-orthography",
+          "lng-ghanaian-language-orthographies",
+          "pln-juapong",
+          "prs-bureau-of-ghana-languages",
+          "prs-anowuo-educational-publications",
+          "wri-rattray-mole-grammar"
+        ]
+      }
     },
     {
       "id": "lng-akuapem-twi",
@@ -391,7 +493,23 @@
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
       ],
-      "url": "https://ghanacommons.org/languages/akuapem-twi/"
+      "url": "https://ghanacommons.org/languages/akuapem-twi/",
+      "linkedFrom": {
+        "related": [
+          "ppl-akuapem",
+          "ppl-larteh-okere",
+          "mus-ephraim-amu",
+          "lif-johann-gottlieb-christaller",
+          "lng-akan",
+          "lng-asante-twi",
+          "lng-larteh",
+          "lng-cherepon",
+          "lng-akan-orthography",
+          "lng-ghanaian-language-orthographies",
+          "prs-nkwantabisa",
+          "prs-bureau-of-ghana-languages"
+        ]
+      }
     },
     {
       "id": "lng-fante",
@@ -513,7 +631,31 @@
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
       ],
-      "url": "https://ghanacommons.org/languages/fante/"
+      "url": "https://ghanacommons.org/languages/fante/",
+      "linkedFrom": {
+        "related": [
+          "ppl-asebu",
+          "sto-akan-origin-of-the-names-ashanti-and-fanti",
+          "trn-takoradi-market-circle-station",
+          "mus-kwaa-mensah",
+          "mus-newlove-annan",
+          "mus-ohemaa-mercy",
+          "mus-abraham-adzenyah",
+          "flm-twin-city-radio",
+          "flm-radio-central",
+          "lif-mensah-sarbah",
+          "lif-francis-lodowic-bartels",
+          "lif-christian-jacob-protten",
+          "sch-mfantsipim-school",
+          "lng-akan",
+          "lng-akan-orthography",
+          "lng-ghanaian-language-orthographies",
+          "arc-fante-merchant-house",
+          "arc-russell-house-anomabo",
+          "wri-asafo-adjei-ahanta-vehicle-inscriptions",
+          "wri-asafo-adjei-sekondi-vehicle-landscape"
+        ]
+      }
     },
     {
       "id": "lng-bono",
@@ -594,7 +736,36 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/bono/"
+      "externalIds": {
+        "wikidata": "Q34831",
+        "iso639_3": "abr",
+        "glottolog": "abro1238",
+        "aat": "300387769"
+      },
+      "url": "https://ghanacommons.org/languages/bono/",
+      "linkedFrom": {
+        "related": [
+          "ppl-bono",
+          "food-cassava",
+          "plc-begho",
+          "flm-radio-bar",
+          "flm-sky-fm-sunyani",
+          "lif-lucy-anin",
+          "kng-akpini",
+          "kng-buem",
+          "dat-population-projections",
+          "sch-university-of-energy-and-natural-resources",
+          "sch-dormaa-senior-high-school",
+          "lng-akan",
+          "lng-wasa",
+          "lng-konkomba",
+          "his-asante-conquest-of-bono-1723",
+          "his-planting-for-food-and-jobs-2017",
+          "pln-atebubu",
+          "wri-tauxier-noir-de-bondoukou",
+          "wri-lobnibe-drinking-pito"
+        ]
+      }
     },
     {
       "id": "lng-akyem",
@@ -655,7 +826,86 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/akyem/"
+      "url": "https://ghanacommons.org/languages/akyem/",
+      "linkedFrom": {
+        "related": [
+          "ppl-akan",
+          "ppl-akuapem",
+          "ppl-adanse",
+          "ppl-akyem-abuakwa",
+          "ppl-akyem-kotoku",
+          "ppl-akyem-bosome",
+          "ppl-asante-akyem",
+          "fest-ohum",
+          "fest-odwira-akyem-kotoku",
+          "fest-ahumkan",
+          "fest-ahwie-begoro",
+          "plc-fort-good-hope",
+          "plc-jackson-park-koforidua",
+          "plc-madina-market",
+          "sto-ga-ayi-kushi-and-the-people-who-came-out-of-the-sea",
+          "rec-2018-gbc-birim-river-after-galamsey-ban",
+          "cus-akan-nana-tongo",
+          "mus-akosua-agyapong",
+          "gam-antoakyire",
+          "gam-tumatu",
+          "gam-kurope",
+          "gam-krodom",
+          "lif-osei-tutu",
+          "lif-opoku-ware",
+          "lif-osei-kwadwo",
+          "lif-kusi-obodom",
+          "lif-david-asante",
+          "lif-robert-addo-fening",
+          "lif-samuel-gyasi-obeng",
+          "kng-akwamu",
+          "kng-battle-of-katamanso",
+          "kng-akyem-abuakwa",
+          "kng-ga-state",
+          "kng-akuapem",
+          "kng-fall-of-akwamu",
+          "kng-adanse",
+          "kng-bekwai",
+          "kng-kokofu",
+          "kng-offinso",
+          "kng-agogo",
+          "kng-treaty-of-fomena",
+          "kng-dorfor",
+          "kng-yeji",
+          "kng-ahafo",
+          "kng-akyem-kotoku",
+          "kng-akyem-bosome",
+          "kng-poll-tax-1852",
+          "kng-krepi-war-1869",
+          "kng-akyem-akuapem-revolt-1811",
+          "kng-dokuwa-joins-alliance-1823",
+          "kng-kumase-dwaben-war-1832",
+          "kng-bame-expedition-1829",
+          "nat-cocoa-tree",
+          "nat-odum",
+          "nat-plantain",
+          "nat-birim-river",
+          "sch-presbyterian-university-ghana",
+          "sch-nurses-training-college-agogo",
+          "sch-methodist-college-of-education",
+          "lng-akan",
+          "lng-asante-twi",
+          "lng-akuapem-twi",
+          "lng-kwahu",
+          "his-asante-conquest-of-akyem-1742",
+          "pln-adukrom",
+          "pln-akim-oda",
+          "pln-kete-krachi",
+          "pln-shiare",
+          "pln-nkami",
+          "dia-ghanaians-in-the-bronx",
+          "dia-alfred-sam",
+          "wri-field-akim-kotoku",
+          "wri-christaller-locher-zimmermann-dictionary",
+          "wri-romer-nachrichten-guinea",
+          "wri-hanson-grammar-gha"
+        ]
+      }
     },
     {
       "id": "lng-kwahu",
@@ -712,7 +962,15 @@
           "license": "CC BY 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/kwahu/"
+      "url": "https://ghanacommons.org/languages/kwahu/",
+      "linkedFrom": {
+        "related": [
+          "mus-elder-mireku",
+          "mus-ja-adofo",
+          "lng-akan",
+          "pln-kwahu-plateau"
+        ]
+      }
     },
     {
       "id": "lng-wasa",
@@ -763,7 +1021,30 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/wasa/"
+      "externalIds": {
+        "wikidata": "Q36914",
+        "iso639_3": "wss",
+        "glottolog": "wasa1244",
+        "aat": "300389549"
+      },
+      "url": "https://ghanacommons.org/languages/wasa/",
+      "linkedFrom": {
+        "related": [
+          "ppl-wassa",
+          "fest-akwantu-kese-wassa-amenfi",
+          "mus-afro-moses",
+          "kng-wassa",
+          "kng-asebu",
+          "kng-sefwi-bekwai",
+          "lng-akan",
+          "pln-wassa-akropong",
+          "pln-aquai-allah",
+          "pln-adum-banso",
+          "pln-awolezo",
+          "pln-tamso",
+          "pln-awudua"
+        ]
+      }
     },
     {
       "id": "lng-ewe",
@@ -915,7 +1196,68 @@
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
       ],
-      "url": "https://ghanacommons.org/languages/ewe/"
+      "externalIds": {
+        "wikidata": "Q30005",
+        "iso639_3": "ewe",
+        "glottolog": "ewee1241",
+        "aat": "300388287"
+      },
+      "url": "https://ghanacommons.org/languages/ewe/",
+      "linkedFrom": {
+        "related": [
+          "mus-traditional-womens-music",
+          "mus-folk-music-of-ghana",
+          "mus-songs-of-war-slave-coast",
+          "mus-kwasi-dunyo",
+          "mus-godwin-agbeli",
+          "mus-walter-blege",
+          "mus-celestine-donkor",
+          "mus-francis-nuatro",
+          "mus-ageshe",
+          "flm-volta-star",
+          "lif-kodzo-ayeke",
+          "lif-gilbert-ansre",
+          "lif-felix-ameka",
+          "lif-padmore-enyonam-agbemabiese",
+          "lng-anlo-ewe",
+          "lng-ho-ewe",
+          "lng-agotime",
+          "lng-africa-alphabet",
+          "lng-ghanaian-language-orthographies",
+          "pln-bumbula",
+          "pln-agbelikame",
+          "pln-tainaboi",
+          "pln-agbegikrom",
+          "pln-goviefe-kowu",
+          "pln-goviefe-agordome",
+          "pln-ve-golokuati",
+          "pln-agbedrafor",
+          "pln-srogboe",
+          "pln-hodzoga",
+          "pln-matse-tsife",
+          "pln-alavanyo-dzogbedze",
+          "pln-anlo-afiadenyigba",
+          "pln-wheta",
+          "pln-adina",
+          "pln-hedzranawo",
+          "pln-sovie",
+          "pln-botoku",
+          "pln-toh-kpalime",
+          "pln-kpalime-duga",
+          "pln-tongor-kaira",
+          "pln-penyi",
+          "pln-dafor",
+          "pln-nogokpo",
+          "pln-mepe",
+          "pln-agave",
+          "pln-tokokoe-abudi",
+          "pln-avenorpedo",
+          "pln-ziope",
+          "pln-ahomansia",
+          "pln-mount-afadja",
+          "arc-ewe-compound"
+        ]
+      }
     },
     {
       "id": "lng-anlo-ewe",
@@ -983,7 +1325,17 @@
           "license": "CC BY 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/anlo-ewe/"
+      "url": "https://ghanacommons.org/languages/anlo-ewe/",
+      "linkedFrom": {
+        "related": [
+          "mus-ewe-music-of-ghana",
+          "mus-kobla-ladzekpo",
+          "mus-alfred-ladzekpo",
+          "mus-gideon-alorwoyie",
+          "mus-akpalu",
+          "lng-ewe"
+        ]
+      }
     },
     {
       "id": "lng-ho-ewe",
@@ -1044,7 +1396,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/ho-ewe/"
+      "url": "https://ghanacommons.org/languages/ho-ewe/",
+      "linkedFrom": {
+        "related": [
+          "ppl-ewedome",
+          "fest-hogbetsotso",
+          "flm-volta-star",
+          "lng-ewe"
+        ]
+      }
     },
     {
       "id": "lng-ga",
@@ -1192,7 +1552,31 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/ga/"
+      "externalIds": {
+        "wikidata": "Q33287",
+        "iso639_3": "gaa",
+        "glottolog": "gaaa1244",
+        "aat": "300443648"
+      },
+      "url": "https://ghanacommons.org/languages/ga/",
+      "linkedFrom": {
+        "related": [
+          "mus-folk-music-of-ghana",
+          "mus-tagoe-sisters",
+          "mus-woyaya",
+          "mus-obo-addy",
+          "mus-naa-amanua",
+          "mus-adane-best",
+          "flm-obonu-fm",
+          "flm-uniiq-fm",
+          "flm-tv-africa",
+          "flm-grace-nortey",
+          "lif-gottlieb-ababio-adom",
+          "lif-christian-jacob-protten",
+          "lng-dangme",
+          "lng-ghanaian-language-orthographies"
+        ]
+      }
     },
     {
       "id": "lng-dangme",
@@ -1302,7 +1686,111 @@
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
       ],
-      "url": "https://ghanacommons.org/languages/dangme/"
+      "externalIds": {
+        "wikidata": "Q35141",
+        "iso639_3": "ada",
+        "glottolog": "adan1247"
+      },
+      "url": "https://ghanacommons.org/languages/dangme/",
+      "linkedFrom": {
+        "related": [
+          "ppl-ga-adangbe",
+          "ppl-ga",
+          "ppl-krobo",
+          "ppl-ada",
+          "ppl-agotime",
+          "ppl-shai",
+          "ppl-ningo",
+          "ppl-prampram",
+          "ppl-osudoku",
+          "ppl-osu",
+          "ppl-manya-krobo",
+          "ppl-yilo-krobo",
+          "fest-asafotufiam",
+          "fest-agbamevoza",
+          "food-aprapransa",
+          "food-ngma",
+          "food-koko",
+          "plc-krobo-mountain",
+          "sto-ga-how-the-ga-mashi-got-their-name",
+          "sto-dangme-the-journey-from-same-to-the-krobo-mountain",
+          "cus-ewe-trokosi",
+          "flm-ghana-television",
+          "flm-obonu-fm",
+          "flm-radio-ada",
+          "dnc-kpatsa",
+          "dnc-tokoe",
+          "lif-felix-konotey-ahulu",
+          "lif-gottlieb-ababio-adom",
+          "kng-krobo",
+          "kng-ada",
+          "kng-osu",
+          "kng-ningo",
+          "kng-kpone",
+          "kng-prampram",
+          "kng-shai",
+          "kng-agotime",
+          "kng-mankralo",
+          "nat-plantain",
+          "nat-lake-volta",
+          "lng-ga",
+          "lng-klogbi",
+          "lng-ada-dangme",
+          "lng-agotime",
+          "lng-ghanaian-language-orthographies",
+          "clo-akyekyedee-akyi",
+          "clo-efie-mmosea",
+          "clo-ahwedepo",
+          "clo-bonsu",
+          "clo-gramophone",
+          "clo-se-wobeka-me-ho-asem",
+          "clo-akofena-print",
+          "clo-abofra-bo-nwa",
+          "clo-kwadusa",
+          "clo-okunu-pa",
+          "clo-yaw-donkor",
+          "clo-dua-koro",
+          "clo-ani-bere-print",
+          "clo-odehyee-nsu",
+          "clo-papaye-asa",
+          "clo-obaa-pa",
+          "clo-senchi-bridge",
+          "clo-wafa-me-nwa",
+          "clo-mede-me-se",
+          "clo-aboa-bi-beka-wo",
+          "clo-woko-awaree-bisa",
+          "clo-koforidua-flowers",
+          "clo-nutsumenyeaziwoklenao",
+          "clo-ginger",
+          "clo-felicia",
+          "clo-angelina",
+          "clo-abee-makola",
+          "clo-shito",
+          "clo-akpaki-ke-enaano",
+          "clo-mango-leaves",
+          "clo-ye-kasa-wu",
+          "clo-sanga-do",
+          "clo-koli",
+          "clo-ludu-dice",
+          "clo-lipstick",
+          "clo-akosombo-kanea",
+          "clo-oboo-fa-dadee-fa",
+          "clo-printex",
+          "pln-la",
+          "pln-osu",
+          "pln-nungua",
+          "pln-ningo",
+          "pln-kpone",
+          "pln-prampram",
+          "pln-katamanso",
+          "pln-kpong",
+          "prs-bureau-of-ghana-languages",
+          "wri-zimmermann-ga-grammar",
+          "wri-christaller-locher-zimmermann-dictionary",
+          "wri-manoukian-akan-ga-adangme",
+          "wri-daniell-ethnography-akkrah-adampe"
+        ]
+      }
     },
     {
       "id": "lng-klogbi",
@@ -1361,7 +1849,87 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/languages/klogbi/"
+      "url": "https://ghanacommons.org/languages/klogbi/",
+      "linkedFrom": {
+        "related": [
+          "ppl-ga-adangbe",
+          "ppl-avenor",
+          "ppl-teshie",
+          "ppl-manya-krobo",
+          "ppl-yilo-krobo",
+          "ppl-taviefe",
+          "art-krobo-beads",
+          "fest-ngmayem",
+          "fest-dipo",
+          "fest-kloyosikplem",
+          "fest-ngmayem-shai",
+          "fest-plau-kane",
+          "food-ngma",
+          "food-dipo-foods",
+          "food-water-yam",
+          "food-cowpea",
+          "plc-krobo-mountain",
+          "plc-koforidua-bead-market",
+          "plc-agomanya-market",
+          "plc-asesewa-market",
+          "sto-ga-how-the-ga-mashi-got-their-name",
+          "sto-dangme-the-journey-from-same-to-the-krobo-mountain",
+          "sto-ada-the-crocodile-bridge-and-kole-the-hunter",
+          "sto-krobo-nana-klowekis-dipo",
+          "rec-krobo-dipo-odumase-2014",
+          "rec-2025-traditional-bead-making-ghana",
+          "rec-2025-piercing-powder-glass-beads",
+          "rec-2025-bead-colour-pigments",
+          "rec-2016-krobo-girls-90th-launch",
+          "rec-klama-ngmayem-yokama-2024",
+          "rec-2020-krobo-powder-glass-beads",
+          "cus-krobo-dipo",
+          "cus-krobo-kodaa-kpami",
+          "cus-krobo-customary-marriage",
+          "cus-manya-krobo-queen-mothers",
+          "dnc-klama",
+          "dnc-otofo",
+          "lif-nii-kwabena-bonne",
+          "lif-carl-christian-reindorf",
+          "lif-felix-konotey-ahulu",
+          "lif-akwasi-afrifa",
+          "lif-osei-kwadwo",
+          "lif-amu-djoleto",
+          "lif-george-ekem-ferguson",
+          "lif-sakite-i",
+          "lif-emmanuel-mate-kole",
+          "lif-azzu-mate-kole-ii",
+          "lif-e-r-t-madjitey",
+          "kng-krobo",
+          "kng-shai",
+          "kng-dorfor",
+          "kng-konor",
+          "kng-shai-expulsion-1892",
+          "kng-poll-tax-1852",
+          "kng-krepi-war-1869",
+          "kng-morck-krobo-expedition",
+          "crf-krobo-powder-glass-beads",
+          "crf-odumase-krobo",
+          "nat-acheampong-weed",
+          "sch-university-of-environment-and-sustainable-development",
+          "sch-presbyterian-boys-senior-high-school",
+          "lng-dangme",
+          "lng-ada-dangme",
+          "his-native-jurisdiction-ordinance-1883",
+          "pln-ningo",
+          "pln-krobo-odumase",
+          "pln-srapukrom",
+          "pln-avenorpedo",
+          "wri-huber-krobo",
+          "wri-steegstra-resilient-rituals",
+          "wri-ncce-cultural-practices-women",
+          "wri-ossom-batsa-krobo-ritual",
+          "wri-afful-krobo-marriage-art",
+          "wri-affum-beads-krobo-culture",
+          "wri-francis-where-beads-are-loved",
+          "wri-lawer-beadmaking-pedagogical-site"
+        ]
+      }
     },
     {
       "id": "lng-ada-dangme",
@@ -1407,7 +1975,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/ada-dangme/"
+      "url": "https://ghanacommons.org/languages/ada-dangme/",
+      "linkedFrom": {
+        "related": [
+          "flm-radio-ada",
+          "lng-dangme"
+        ]
+      }
     },
     {
       "id": "lng-dagbani",
@@ -1558,7 +2132,236 @@
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
       ],
-      "url": "https://ghanacommons.org/languages/dagbani/"
+      "externalIds": {
+        "wikidata": "Q32238",
+        "iso639_3": "dag",
+        "glottolog": "dagb1246"
+      },
+      "url": "https://ghanacommons.org/languages/dagbani/",
+      "linkedFrom": {
+        "related": [
+          "ppl-dagomba",
+          "ppl-mamprusi",
+          "ppl-nanumba",
+          "ppl-wala",
+          "ppl-hanga",
+          "ppl-kamara",
+          "ppl-zabarma",
+          "art-dagbani-authority",
+          "art-dagbani-deception",
+          "fest-linujil",
+          "fest-kpini-chugu",
+          "rhy-bamaya",
+          "rhy-ayiko-tora",
+          "rhy-dikala",
+          "rhy-naani-goo",
+          "rhy-maze",
+          "rhy-nakohi-waa",
+          "food-kuli-kuli",
+          "food-koose",
+          "food-maasa",
+          "food-sakoro",
+          "food-hausa-koko",
+          "food-neri",
+          "food-bungu",
+          "food-cowpea",
+          "plc-naa-gbewaa-shrine",
+          "plc-agbogbloshie-market",
+          "plc-yendi-market",
+          "sto-mamprusi-yantaure-and-the-ruling-house-of-nalerigu",
+          "sto-dagomba-na-nyakse-and-the-earth-priests",
+          "sto-gonja-ndewura-jakpa",
+          "rec-koetting-146232",
+          "rec-dagomba-gonje-dance-2022",
+          "rec-baamaya-woman-2022",
+          "rec-dagbon-dance-styles-2019",
+          "rec-dagomba-gonje-audio-2021",
+          "rec-drumming-singing-dagbon-2021",
+          "rec-dagomba-man-dancing-2021",
+          "rec-takai-dagbon-2022",
+          "rec-kpaalongo-dagbon-2023",
+          "rec-dagbani-singer-2018",
+          "rec-kunmani-zilibu-2021",
+          "rec-warriors-dance-tune-dagomba-2020",
+          "rec-calambo-dagbani-2018",
+          "rec-simpa-dance-2021",
+          "rec-lunsi-funeral-opening-2021",
+          "rec-tora-night-2023",
+          "rec-ddd-jebo",
+          "rec-ddd-suligu",
+          "rec-ddd-nakohi-waa",
+          "rec-ddd-dikala",
+          "rec-ddd-naani-goo",
+          "rec-ddd-takai",
+          "rec-ddd-nyagboli-takai",
+          "rec-sherifa-gunu-salamatu-2017",
+          "rec-folkways-youth-gonje-group-praise",
+          "rec-gunu-music-sherifa-gunu-naa-gbewaa",
+          "rec-nagbiegu-boy-2020",
+          "rec-nakohi-waa-yaa-naa-funeral-2019",
+          "rec-nakohi-waa-ghana-68-2025",
+          "rec-2025-dagomba-blacksmith-door-hinges",
+          "cus-dagomba-pregnancy-rites",
+          "cus-dagomba-birth",
+          "cus-dagomba-naming",
+          "cus-dagomba-facial-marks",
+          "cus-dagomba-girl-fostering",
+          "cus-akan-sansankroma",
+          "cus-dagaaba-badere-senselma",
+          "cus-konkomba-gnani-tindang",
+          "cus-dagomba-kpatinga-sanctuary",
+          "cus-talensi-tonnaab",
+          "cus-dagomba-diviners",
+          "cus-mamprusi-marriage",
+          "cus-dagomba-gbong-lana-regency",
+          "trn-neoplan-station",
+          "mus-kologo",
+          "mus-gonje",
+          "mus-sherifa-gunu",
+          "mus-simpa",
+          "mus-maccasio",
+          "mus-nana-gazor",
+          "mus-yakubu-gowan",
+          "mus-dickson-gawani",
+          "mus-yaa-naara",
+          "mus-dj-ebony",
+          "mus-studio-simpa",
+          "mus-prince-mahama",
+          "mus-memunatu-laadi",
+          "mus-dagbani-indian-style",
+          "mus-northern-reggae",
+          "mus-sheriff-ghale",
+          "mus-abu-sadiq",
+          "mus-alhaji-ibrahim-abdulai",
+          "mus-abubakari-lunna",
+          "mus-master-drummers-of-dagbon",
+          "mus-music-of-the-dagomba",
+          "mus-bizung-school",
+          "mus-jinjeling",
+          "mus-traditional-womens-music",
+          "flm-azali",
+          "flm-gbc",
+          "flm-radio-savannah",
+          "flm-simli-radio",
+          "dnc-bamaya",
+          "dnc-takai",
+          "dnc-damba",
+          "dnc-tora",
+          "dnc-nakohi-waa",
+          "gam-oware",
+          "gam-abongo",
+          "lif-ndewura-jakpa",
+          "lif-afa-ajura",
+          "lif-aliu-mahama",
+          "lif-yakubu-andani-ii",
+          "lif-ibrahim-basha",
+          "lif-jh-allassani",
+          "lif-haruna-iddrisu",
+          "kng-dagbon",
+          "kng-skin",
+          "kng-tindana",
+          "kng-kpembe",
+          "kng-salaga-civil-war",
+          "kng-wasipe",
+          "kng-konkomba-nanumba-war",
+          "kng-aowin",
+          "crf-smock-weaving",
+          "crf-blacksmithing",
+          "crf-shea-butter-making",
+          "nat-fruit-bat",
+          "nat-baobab",
+          "nat-shea-tree",
+          "nat-porcupine",
+          "nat-grasscutter",
+          "nat-maxwells-duiker",
+          "nat-giant-african-snail",
+          "nat-spotted-hyena",
+          "nat-african-civet",
+          "nat-olive-baboon",
+          "nat-patas-monkey",
+          "nat-roan-antelope",
+          "nat-waterbuck",
+          "nat-warthog",
+          "nat-aardvark",
+          "nat-african-mahogany",
+          "nat-oti-river",
+          "nat-neem",
+          "nat-avocado",
+          "nat-mistletoe",
+          "nat-kulpawn-river",
+          "nat-sene-river",
+          "nat-guinea-fowl",
+          "nat-african-rock-python",
+          "nat-savannah-monitor",
+          "nat-nile-monitor",
+          "nat-puff-adder",
+          "nat-giant-pouched-rat",
+          "nat-kob",
+          "nat-horse",
+          "nat-cattle",
+          "nat-mo-river",
+          "nat-oribi",
+          "nat-rock-hyrax",
+          "nat-serval",
+          "nat-mango",
+          "nat-pawpaw",
+          "nat-banana",
+          "dat-afrobarometer",
+          "lng-nanuni",
+          "lng-mampruli",
+          "lng-moore",
+          "lng-hanga",
+          "lng-kamara",
+          "lng-africa-alphabet",
+          "lng-ajami",
+          "lng-ghanaian-language-orthographies",
+          "his-german-togoland",
+          "his-battle-of-adibo",
+          "his-konkomba-nanumba-clash-1981",
+          "his-asante-and-dagbon-1744",
+          "clo-yensichi",
+          "clo-bingmaa",
+          "clo-kpakoto",
+          "clo-yebili",
+          "clo-balmaasu",
+          "clo-nam-kpargu",
+          "clo-sandan-yibu",
+          "clo-molfe",
+          "pln-tamale",
+          "pln-yendi",
+          "pln-bimbilla",
+          "pln-zabzugu",
+          "pln-mankuma",
+          "pln-tunni",
+          "pln-daazio",
+          "pln-tintariga",
+          "pln-daffiama",
+          "pln-pusuga",
+          "pln-demonaayili",
+          "pln-duuni",
+          "pln-dalanyili",
+          "pln-bincheratanga",
+          "pln-kabonwule",
+          "pln-kuntumbiyili",
+          "pln-kulkpeni",
+          "pln-yemo-karaga",
+          "pln-duko",
+          "pln-kukpaligu",
+          "pln-buguya",
+          "arc-dagomba-round-compound",
+          "prs-nkwantabisa",
+          "prs-lahabali-tsunu",
+          "prs-bureau-of-ghana-languages",
+          "wri-rattray-hinterland",
+          "wri-binger-niger-golfe",
+          "wri-fisch-nord-togo",
+          "wri-cardinall-tales-togoland",
+          "wri-fisch-grammatik-dagomba",
+          "wri-ncce-cultural-practices-women",
+          "wri-owusu-mensah-dagbon-regency",
+          "wri-haas-afa-ajura-biography"
+        ]
+      }
     },
     {
       "id": "lng-nanuni",
@@ -1605,7 +2408,23 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/nanuni/"
+      "externalIds": {
+        "wikidata": "Q105465076",
+        "glottolog": "nanu1239"
+      },
+      "url": "https://ghanacommons.org/languages/nanuni/",
+      "linkedFrom": {
+        "related": [
+          "ppl-nanumba",
+          "lng-dagbani",
+          "pln-bolni",
+          "pln-pusuga",
+          "pln-demonaayili",
+          "pln-duuni",
+          "pln-dalanyili",
+          "pln-bincheratanga"
+        ]
+      }
     },
     {
       "id": "lng-dagaare",
@@ -1731,7 +2550,68 @@
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
       ],
-      "url": "https://ghanacommons.org/languages/dagaare/"
+      "externalIds": {
+        "wikidata": "Q35159",
+        "iso639_3": "dga",
+        "glottolog": "sout2789"
+      },
+      "url": "https://ghanacommons.org/languages/dagaare/",
+      "linkedFrom": {
+        "related": [
+          "ppl-dagaaba",
+          "ppl-wala",
+          "ppl-birifor-lobi",
+          "ppl-safaliba",
+          "fest-kusele-kapaala",
+          "food-benge-perekpabe",
+          "food-dagara-soups",
+          "food-dagara-vegetables",
+          "food-sese-forms",
+          "food-dagara-fruit-drinks",
+          "rec-smock-weavers-wa-2026",
+          "rec-aubeuf-dagara-gyil-funeral-hiineteng-2015",
+          "cus-dagaaba-badere-senselma",
+          "cus-dagaaba-tengan",
+          "cus-sissala-tebuo",
+          "mus-gyil",
+          "mus-bernard-woma",
+          "mus-aaron-bebe-sukura",
+          "mus-dagara-gyil-lawra",
+          "mus-saakumu-dance-troupe",
+          "mus-traditional-womens-music",
+          "flm-ura-radio",
+          "flm-radio-upper-west",
+          "crf-smock-weaving",
+          "dat-afrobarometer",
+          "lng-wali",
+          "lng-southern-birifor",
+          "lng-safaliba",
+          "lng-ghanaian-language-orthographies",
+          "pln-jirapa",
+          "pln-lambussie",
+          "pln-lucene",
+          "pln-yipala",
+          "pln-brifo",
+          "pln-yikpee",
+          "pln-zambo",
+          "pln-kokoligu",
+          "pln-tantuo",
+          "pln-mettoh",
+          "pln-taalipuo",
+          "pln-babile",
+          "pln-pina",
+          "pln-daffiama",
+          "pln-sankana",
+          "pln-baazu",
+          "pln-fielmuo",
+          "mny-dagaaba-cowries",
+          "prs-bureau-of-ghana-languages",
+          "wri-goody-bagre",
+          "wri-dagaare-dictionary",
+          "wri-lentz-ethnicity-northern-ghana",
+          "wri-dawson-shrines-in-africa"
+        ]
+      }
     },
     {
       "id": "lng-gonja",
@@ -1837,7 +2717,37 @@
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
       ],
-      "url": "https://ghanacommons.org/languages/gonja/"
+      "externalIds": {
+        "wikidata": "Q35267",
+        "iso639_3": "gjn",
+        "glottolog": "gonj1241"
+      },
+      "url": "https://ghanacommons.org/languages/gonja/",
+      "linkedFrom": {
+        "related": [
+          "ppl-gonja",
+          "flm-radio-savannah",
+          "kng-gonja",
+          "lng-dompo",
+          "lng-ntrapo",
+          "lng-ghanaian-language-orthographies",
+          "pln-dakrupe",
+          "pln-kanakulai",
+          "pln-abrumase",
+          "pln-mankuma",
+          "pln-tamankala",
+          "pln-butei",
+          "pln-masaka",
+          "pln-ntereso",
+          "pln-babator",
+          "pln-silimanchu",
+          "pln-sisipe",
+          "pln-talkpa",
+          "pln-kusawgu",
+          "pln-banda-nkwanta",
+          "pln-soalepe"
+        ]
+      }
     },
     {
       "id": "lng-kasem",
@@ -1940,7 +2850,135 @@
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
       ],
-      "url": "https://ghanacommons.org/languages/kasem/"
+      "externalIds": {
+        "wikidata": "Q35552",
+        "iso639_3": "xsm",
+        "glottolog": "kase1253"
+      },
+      "url": "https://ghanacommons.org/languages/kasem/",
+      "linkedFrom": {
+        "related": [
+          "ppl-builsa",
+          "ppl-kasena",
+          "ppl-nankani",
+          "ppl-zabarma",
+          "sto-builsa-akana-the-blacksmith-and-the-name-of-kanjaga",
+          "sto-sissala-savai-and-the-crocodile-of-bojan",
+          "rec-koetting-146541",
+          "rec-koetting-146410",
+          "rec-koetting-146460",
+          "rec-koetting-146582",
+          "rec-koetting-146645",
+          "rec-koetting-146248",
+          "rec-koetting-146342",
+          "rec-koetting-146840",
+          "rec-koetting-146374",
+          "rec-koetting-146846",
+          "rec-koetting-146809",
+          "rec-koetting-146647",
+          "rec-koetting-146799",
+          "rec-koetting-146642",
+          "rec-koetting-146850",
+          "rec-koetting-146873",
+          "rec-koetting-146528",
+          "rec-koetting-146563",
+          "rec-koetting-146558",
+          "rec-koetting-146617",
+          "rec-koetting-146699",
+          "rec-koetting-146668",
+          "rec-koetting-146343",
+          "rec-koetting-146404",
+          "rec-koetting-146847",
+          "rec-koetting-146599",
+          "rec-koetting-146773",
+          "rec-koetting-146748",
+          "rec-koetting-146646",
+          "rec-koetting-146546",
+          "rec-koetting-146652",
+          "rec-koetting-146644",
+          "rec-koetting-146872",
+          "rec-koetting-146871",
+          "rec-koetting-146399",
+          "rec-koetting-146240",
+          "rec-koetting-146467",
+          "rec-koetting-146649",
+          "rec-koetting-146702",
+          "rec-koetting-146775",
+          "rec-koetting-146386",
+          "rec-koetting-146588",
+          "rec-koetting-146903",
+          "rec-koetting-146875",
+          "rec-koetting-146868",
+          "rec-koetting-146823",
+          "rec-koetting-146858",
+          "rec-koetting-146885",
+          "rec-koetting-146756",
+          "rec-koetting-146738",
+          "rec-koetting-146293",
+          "rec-koetting-146292",
+          "rec-koetting-146719",
+          "rec-koetting-146684",
+          "rec-koetting-146440",
+          "rec-koetting-146446",
+          "rec-koetting-146447",
+          "rec-nagila-dance-2019",
+          "rec-koetting-146283",
+          "rec-koetting-146275",
+          "rec-jongo-kassena-ic-studios-2021",
+          "rec-jongo-kasena-2026",
+          "cus-kasena-ling-puga",
+          "cus-kasena-seem",
+          "cus-kasena-ting-daro",
+          "cus-kasena-nankana-chuchuru",
+          "cus-dagaaba-frafra-joking",
+          "cus-frafra-funeral",
+          "cus-kasena-lua",
+          "cus-kasena-paga-crocodiles",
+          "cus-kasena-duatu",
+          "cus-nankani-marriage",
+          "cus-kasena-gwonina",
+          "cus-kasena-fera-marriage",
+          "mus-kologo",
+          "mus-yongo",
+          "mus-guem",
+          "mus-kono",
+          "mus-kasena-flute-and-drum",
+          "flm-ura-radio",
+          "dnc-nagila",
+          "dnc-jongo",
+          "dnc-pe-zara",
+          "dnc-lilara",
+          "dnc-juntulla",
+          "dnc-linle",
+          "kng-navrongo",
+          "kng-chiana",
+          "kng-paga",
+          "kng-zabarma-raids",
+          "kng-wungu",
+          "crf-blacksmithing",
+          "nat-west-african-crocodile",
+          "nat-african-buffalo",
+          "nat-shea-tree",
+          "lng-farefare",
+          "lng-nankani",
+          "lng-buli",
+          "lng-ghanaian-language-orthographies",
+          "his-upper-region-1960",
+          "pln-pungu",
+          "pln-kanjarga",
+          "pln-gaani",
+          "pln-chiana",
+          "pln-gia",
+          "pln-kwapun",
+          "arc-gurunsi-compound",
+          "prs-nkwantabisa",
+          "prs-labaare",
+          "prs-bureau-of-ghana-languages",
+          "wri-rattray-hinterland",
+          "wri-cardinall-natives-northern-territories",
+          "wri-amonzem-kasena-marriage"
+        ]
+      }
     },
     {
       "id": "lng-nzema",
@@ -2042,7 +3080,76 @@
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
       ],
-      "url": "https://ghanacommons.org/languages/nzema/"
+      "externalIds": {
+        "wikidata": "Q36337",
+        "iso639_3": "nzi",
+        "glottolog": "nzim1238"
+      },
+      "url": "https://ghanacommons.org/languages/nzema/",
+      "linkedFrom": {
+        "related": [
+          "ppl-nzema-ahanta",
+          "ppl-ahanta",
+          "ppl-evalue",
+          "ppl-jwira-pepesa",
+          "fest-kundum",
+          "fest-egila-elue-avuyia",
+          "food-fonfom",
+          "food-plakali",
+          "plc-nzulezo",
+          "plc-fort-apollonia",
+          "plc-agbogbloshie-market",
+          "mus-kakaiku",
+          "mus-jewel-ackah",
+          "mus-lord-kenya",
+          "mus-f-kenya",
+          "mus-simigwa",
+          "flm-gbc",
+          "flm-twin-city-radio",
+          "dnc-kundum",
+          "dnc-ayabomo",
+          "lif-anton-wilhelm-amo",
+          "lif-florence-dolphyne",
+          "lif-kwame-nkrumah",
+          "lif-grace-tani",
+          "lif-paa-grant",
+          "lif-emmanuel-evans-anfom",
+          "lif-pak-aboagye",
+          "lif-rs-blay",
+          "lif-ivan-addae-mensah",
+          "kng-nzema",
+          "kng-sefwi-bekwai",
+          "nat-kola-tree",
+          "sch-nsein-senior-high-school",
+          "sch-axim-girls-senior-high-school",
+          "lng-ahanta",
+          "lng-jwira-pepesa",
+          "lng-anyin",
+          "lng-ghanaian-language-orthographies",
+          "his-atuabo-gas-2014",
+          "pln-axim",
+          "pln-nkroful",
+          "pln-beyin",
+          "pln-nzulezo",
+          "pln-elubo",
+          "pln-jakpa",
+          "pln-asanta",
+          "pln-kikam",
+          "pln-asemko",
+          "pln-sanwoma",
+          "pln-kengen",
+          "pln-apewosika",
+          "pln-anlomatuope",
+          "pln-akonu",
+          "pln-ajomoro-eshiem",
+          "arc-nzema-stilt-houses",
+          "prs-nkwantabisa",
+          "prs-bureau-of-ghana-languages",
+          "prs-anowuo-educational-publications",
+          "wri-welman-nzima-language",
+          "wri-signorini-nzema-agonwole-agyale"
+        ]
+      }
     },
     {
       "id": "lng-farefare",
@@ -2159,7 +3266,74 @@
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
       ],
-      "url": "https://ghanacommons.org/languages/farefare/"
+      "externalIds": {
+        "wikidata": "Q35331",
+        "iso639_3": "gur",
+        "glottolog": "fare1241"
+      },
+      "url": "https://ghanacommons.org/languages/farefare/",
+      "linkedFrom": {
+        "related": [
+          "ppl-nabdam",
+          "ppl-nankani",
+          "ppl-gurensi",
+          "fest-adaakoya",
+          "fest-kuure",
+          "fest-deaya",
+          "food-dawadawa",
+          "food-frafra-potato",
+          "food-dog-meat",
+          "food-neri",
+          "food-cowpea",
+          "rec-koetting-146881",
+          "rec-nagila-dance-2019",
+          "rec-wikitongues-daniel-farefare-2025",
+          "rec-freesound-frafra-song-1986",
+          "rec-1965-gfic-hamile",
+          "rec-2024-pogmolgo-sirigu-potters",
+          "cus-dagaaba-frafra-joking",
+          "cus-frafra-funeral",
+          "mus-kologo",
+          "mus-king-ayisoba",
+          "mus-guy-one",
+          "mus-ayuune-sule",
+          "mus-stevo-atambire",
+          "mus-alostmen-kologo",
+          "mus-amodo-akadumah",
+          "mus-1000-can-die",
+          "flm-hamile",
+          "flm-ura-radio",
+          "flm-radio-gurune",
+          "dnc-nagila",
+          "dnc-dia",
+          "lif-captain-yaba",
+          "kng-bolgatanga",
+          "kng-bongo",
+          "kng-zuarungu",
+          "nat-royal-python",
+          "nat-kogyae-strict-nature-reserve",
+          "nat-neem",
+          "nat-cattle",
+          "nat-mango",
+          "lng-kasem",
+          "lng-nankani",
+          "lng-talni",
+          "lng-nabit",
+          "lng-moore",
+          "his-upper-region-1960",
+          "wrd-azonto-word",
+          "pln-bolgatanga",
+          "pln-gowrie",
+          "pln-sakote",
+          "pln-pwalugu",
+          "pln-vea",
+          "pln-zandoya",
+          "pln-gaani",
+          "arc-bolgatanga-library",
+          "arc-gurunsi-compound",
+          "wri-wegru-dagaaba-frafra-joking"
+        ]
+      }
     },
     {
       "id": "lng-nankani",
@@ -2205,7 +3379,30 @@
           "license": "CC BY 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/nankani/"
+      "url": "https://ghanacommons.org/languages/nankani/",
+      "linkedFrom": {
+        "related": [
+          "ppl-zabarma",
+          "sto-kasena-the-crocodile-that-led-the-wife-to-water",
+          "sto-kasena-why-the-weakest-brother-is-made-chief",
+          "cus-kasena-seem",
+          "cus-kasena-ting-daro",
+          "cus-kasena-nankana-chuchuru",
+          "cus-nankani-christmas",
+          "cus-nankani-tingani",
+          "cus-nankani-bakologo",
+          "cus-talensi-marriage",
+          "cus-nankani-marriage",
+          "kng-navrongo",
+          "nat-baobab",
+          "lng-farefare",
+          "pln-sapeliga",
+          "pln-gaani",
+          "pln-gia",
+          "arc-gurunsi-compound",
+          "wri-rattray-hinterland"
+        ]
+      }
     },
     {
       "id": "lng-kusaal",
@@ -2309,7 +3506,34 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/kusaal/"
+      "externalIds": {
+        "wikidata": "Q35708",
+        "iso639_3": "kus",
+        "glottolog": "kusa1250"
+      },
+      "url": "https://ghanacommons.org/languages/kusaal/",
+      "linkedFrom": {
+        "related": [
+          "ppl-kusasi",
+          "flm-ura-radio",
+          "nat-african-buffalo",
+          "nat-fruit-bat",
+          "nat-neem",
+          "lng-mampruli",
+          "pln-bawku",
+          "pln-zebilla",
+          "pln-widnaba",
+          "pln-zawse",
+          "pln-kulungungu",
+          "pln-pulimakom",
+          "pln-terago",
+          "pln-tilli",
+          "pln-widana",
+          "pln-sapeliga",
+          "pln-kultamse",
+          "wri-eddyshaw-kusaal-grammar"
+        ]
+      }
     },
     {
       "id": "lng-mampruli",
@@ -2424,7 +3648,101 @@
           "license": "No licence stated. Credited to Baptist Medical Centre, Nalerigu and used as fair use."
         }
       ],
-      "url": "https://ghanacommons.org/languages/mampruli/"
+      "externalIds": {
+        "wikidata": "Q35804",
+        "iso639_3": "maw",
+        "glottolog": "mamp1244"
+      },
+      "url": "https://ghanacommons.org/languages/mampruli/",
+      "linkedFrom": {
+        "related": [
+          "ppl-mamprusi",
+          "ppl-nanumba",
+          "ppl-builsa",
+          "ppl-anufo",
+          "ppl-wala",
+          "ppl-koma",
+          "food-kola-nut",
+          "plc-naa-gbewaa-shrine",
+          "plc-nayiri-palace",
+          "plc-kpatiritinga-rock-art",
+          "plc-gambaga",
+          "sto-builsa-atuga-names-his-sons",
+          "sto-builsa-atugas-horse-leaps-to-the-gambaga-scarp",
+          "sto-frafra-the-founding-of-bongo",
+          "sto-dagomba-zirli-fogu-and-the-death-of-naa-gbewaa",
+          "sto-builsa-wurume-and-the-first-chiefs-of-sandema",
+          "rec-gunu-music-sherifa-gunu-naa-gbewaa",
+          "cus-mamprusi-gambaga-sanctuary",
+          "cus-mamprusi-marriage",
+          "cus-mamprusi-nayiri-enskinment",
+          "cus-wala-wa-na-gates",
+          "mus-gonje",
+          "dnc-jera",
+          "lif-naa-gbewaa",
+          "lif-mumuni-bawumia",
+          "lif-mahamudu-bawumia",
+          "kng-mamprugu",
+          "kng-wala",
+          "kng-skin",
+          "kng-bawku",
+          "kng-northern-territories-protectorate",
+          "kng-aowin",
+          "kng-wungu",
+          "kng-zuarungu",
+          "crf-smock-weaving",
+          "nat-royal-python",
+          "nat-kola-tree",
+          "nat-kogyae-strict-nature-reserve",
+          "nat-guinea-fowl",
+          "sch-gambaga-college-of-education",
+          "sch-walewale-senior-high-technical-school",
+          "sch-nalerigu-senior-high-school",
+          "lng-dagbani",
+          "lng-nanuni",
+          "lng-konni",
+          "lng-talni",
+          "lng-hanga",
+          "lng-kamara",
+          "lng-tampulma",
+          "his-meningitis-1997",
+          "clo-tobalagi",
+          "pln-gambaga",
+          "pln-langbinsi",
+          "pln-bawku",
+          "pln-zebilla",
+          "pln-mankarigu",
+          "pln-lingbinsi",
+          "pln-boaterigu",
+          "pln-karimenga",
+          "pln-guabuliga",
+          "pln-tunni",
+          "pln-kpasenkpe",
+          "pln-ziniya",
+          "pln-kolinvai",
+          "pln-adaaribia",
+          "pln-langbina",
+          "pln-tichirigitaba",
+          "pln-kpatiritinga",
+          "pln-chirifoyiri",
+          "pln-daazio",
+          "pln-sumniboma",
+          "pln-namiyili",
+          "pln-dagbiriboari",
+          "pln-tianoba",
+          "pln-tuzeaa",
+          "pln-tintariga",
+          "pln-sakote",
+          "pln-pwalugu",
+          "pln-widana",
+          "pln-sapeliga",
+          "pln-fumbisi",
+          "wri-rattray-hinterland",
+          "wri-binger-niger-golfe",
+          "wri-owusu-mensah-dagbon-regency",
+          "wri-bin-salih-waala-chieftaincy"
+        ]
+      }
     },
     {
       "id": "lng-buli",
@@ -2519,7 +3837,85 @@
           "license": "No licence stated. Credited to Buluk and used as fair use."
         }
       ],
-      "url": "https://ghanacommons.org/languages/buli/"
+      "externalIds": {
+        "wikidata": "Q35085",
+        "iso639_3": "bwu",
+        "glottolog": "buli1254"
+      },
+      "url": "https://ghanacommons.org/languages/buli/",
+      "linkedFrom": {
+        "related": [
+          "ppl-frafra",
+          "ppl-builsa",
+          "ppl-kantosi",
+          "ppl-zabarma",
+          "fest-feok",
+          "fest-faagu-chuchuliga",
+          "food-kaponta",
+          "food-kamsa",
+          "food-kaam",
+          "food-frafra-potato",
+          "food-voom",
+          "food-gumi",
+          "food-wiiga",
+          "food-chikpigla",
+          "food-pobla",
+          "food-bulsa-sacrificial-pito",
+          "food-kantibsa",
+          "food-peri",
+          "food-bokta",
+          "food-kpong-ji-nyiam",
+          "food-neri",
+          "plc-fumbisi-market",
+          "sto-builsa-atuga-names-his-sons",
+          "sto-builsa-atugas-horse-leaps-to-the-gambaga-scarp",
+          "sto-builsa-akana-the-blacksmith-and-the-name-of-kanjaga",
+          "sto-builsa-wurume-and-the-first-chiefs-of-sandema",
+          "cus-bulsa-pobsika",
+          "cus-bulsa-birth",
+          "cus-bulsa-segrika",
+          "cus-bulsa-twins",
+          "cus-bulsa-new-moon-child",
+          "cus-builsa-funeral",
+          "cus-talensi-tonnaab",
+          "cus-builsa-bogluta",
+          "cus-builsa-nansiung-lika",
+          "mus-choral-music",
+          "flm-ura-radio",
+          "flm-radio-builsa",
+          "dnc-gokta",
+          "lif-akantigsi-afoko",
+          "lif-lydia-lariba-bawa",
+          "lif-alfred-agyenta",
+          "kng-sandema",
+          "kng-magajia",
+          "kng-zabarma-raids",
+          "kng-wungu",
+          "crf-blacksmithing",
+          "nat-mona-monkey",
+          "nat-colobus-monkey",
+          "nat-hornbill",
+          "nat-lion",
+          "sch-st-charles-minor-seminary-senior-high-school",
+          "pln-sandema",
+          "pln-wiaga",
+          "pln-doninga",
+          "pln-tandem",
+          "pln-kalijiisa",
+          "pln-kanjarga",
+          "pln-bachongsa",
+          "pln-wiesi",
+          "pln-gbedembilisi",
+          "pln-siniensi",
+          "pln-fumbisi",
+          "pln-kadema",
+          "pln-kwapun",
+          "wri-rattray-hinterland",
+          "wri-cardinall-natives-northern-territories",
+          "wri-ankalibazuk-builsa-funerals",
+          "wri-kroger-bulsa-rites-of-passage"
+        ]
+      }
     },
     {
       "id": "lng-konni",
@@ -2578,7 +3974,25 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/konni/"
+      "externalIds": {
+        "wikidata": "Q35680",
+        "iso639_3": "kma",
+        "glottolog": "konn1242"
+      },
+      "url": "https://ghanacommons.org/languages/konni/",
+      "linkedFrom": {
+        "related": [
+          "ppl-koma",
+          "lng-buli",
+          "lng-hanga",
+          "pln-yikpabongu",
+          "pln-zangbiyiri",
+          "pln-senta",
+          "pln-nangruma",
+          "pln-tantuosi",
+          "pln-bayeba-tiging"
+        ]
+      }
     },
     {
       "id": "lng-konkomba",
@@ -2690,7 +4104,79 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/konkomba/"
+      "externalIds": {
+        "wikidata": "Q35674",
+        "iso639_3": "xon",
+        "glottolog": "konk1269"
+      },
+      "url": "https://ghanacommons.org/languages/konkomba/",
+      "linkedFrom": {
+        "related": [
+          "ppl-konkomba",
+          "ppl-bimoba",
+          "ppl-kabre",
+          "fest-ndipoandan",
+          "fest-linujil",
+          "fest-linujil-kpassa",
+          "fest-kparekpare-yam",
+          "fest-kaena",
+          "fest-guinea-corn-saboba",
+          "food-fonio",
+          "food-konkomba-leaves",
+          "plc-agbogbloshie-market",
+          "plc-yendi-market",
+          "sto-mamprusi-yantaure-and-the-ruling-house-of-nalerigu",
+          "cus-konkomba-birth-naming",
+          "cus-konkomba-coming-of-age",
+          "cus-konkomba-gnani-tindang",
+          "cus-dagomba-kpatinga-sanctuary",
+          "cus-konkomba-utindaan",
+          "cus-konkomba-exchange-marriage",
+          "mus-rocky-dawuni",
+          "dnc-kinachu",
+          "lif-dominic-nitiwul",
+          "kng-dagbon",
+          "kng-nanun",
+          "kng-tindana",
+          "kng-chereponi",
+          "kng-kpandai",
+          "kng-konkomba-nanumba-war",
+          "crf-smock-weaving",
+          "nat-kogyae-strict-nature-reserve",
+          "nat-chameleon",
+          "nat-spotted-hyena",
+          "lng-nanuni",
+          "lng-bimoba",
+          "his-konkomba-nanumba-clash-1981",
+          "his-nawuri-gonja-war-1991",
+          "pln-savelugu",
+          "pln-saboba",
+          "pln-demon",
+          "pln-chereponi",
+          "pln-nakpanduri",
+          "pln-pawa",
+          "pln-garinkuka",
+          "pln-boaterigu",
+          "pln-mozio",
+          "pln-temaa",
+          "pln-bolni",
+          "pln-chagbani",
+          "pln-sanguli",
+          "pln-sanguyili",
+          "pln-kuntumbiyili",
+          "pln-kulkpeni",
+          "pln-dinyogo",
+          "pln-nakundugu",
+          "pln-kukpaligu",
+          "wri-fisch-nord-togo",
+          "wri-tait-konkomba",
+          "wri-gehrts-camera-actress-togoland",
+          "wri-imoro-agbogbloshie-migrant-traders",
+          "wri-tasin-konkomba-medical-culture",
+          "wri-dawson-shrines-in-africa",
+          "wri-hanrahan-mon-konkomba"
+        ]
+      }
     },
     {
       "id": "lng-bimoba",
@@ -2762,7 +4248,26 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/bimoba/"
+      "externalIds": {
+        "wikidata": "Q36010",
+        "glottolog": "moba1243"
+      },
+      "url": "https://ghanacommons.org/languages/bimoba/",
+      "linkedFrom": {
+        "related": [
+          "fest-danjuar",
+          "fest-ti-taan-di",
+          "fest-sanpauk-puri",
+          "cus-bimoba-marriage",
+          "dnc-jera",
+          "kng-bunkpurugu",
+          "lng-konkomba",
+          "his-upper-region-1960",
+          "pln-kpatiritinga",
+          "pln-gbankoni",
+          "pln-sumniboma"
+        ]
+      }
     },
     {
       "id": "lng-ntcham",
@@ -2844,7 +4349,19 @@
           "license": "No licence stated. Credited to Peace Corps Togo and used as fair use."
         }
       ],
-      "url": "https://ghanacommons.org/languages/ntcham/"
+      "externalIds": {
+        "wikidata": "Q36266",
+        "iso639_3": "bud",
+        "glottolog": "ntch1242"
+      },
+      "url": "https://ghanacommons.org/languages/ntcham/",
+      "linkedFrom": {
+        "related": [
+          "ppl-bassari",
+          "lng-konkomba",
+          "lng-bimoba"
+        ]
+      }
     },
     {
       "id": "lng-tem",
@@ -2925,7 +4442,20 @@
           "license": "No licence stated. Credited to Peace Corps Togo and used as fair use."
         }
       ],
-      "url": "https://ghanacommons.org/languages/tem/"
+      "externalIds": {
+        "iso639_3": "kdh",
+        "glottolog": "temm1241"
+      },
+      "url": "https://ghanacommons.org/languages/tem/",
+      "linkedFrom": {
+        "related": [
+          "ppl-kabre",
+          "fest-kaena",
+          "mus-see-is-believing",
+          "mus-master-drummers-of-dagbon",
+          "pln-kue"
+        ]
+      }
     },
     {
       "id": "lng-kabiye",
@@ -2982,7 +4512,18 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/kabiye/"
+      "externalIds": {
+        "iso639_3": "kbp",
+        "glottolog": "kabi1261"
+      },
+      "url": "https://ghanacommons.org/languages/kabiye/",
+      "linkedFrom": {
+        "related": [
+          "ppl-kabre",
+          "fest-kaena",
+          "lng-chala"
+        ]
+      }
     },
     {
       "id": "lng-nawdm",
@@ -3032,7 +4573,17 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/nawdm/"
+      "externalIds": {
+        "wikidata": "Q36085",
+        "iso639_3": "nmz",
+        "glottolog": "nawd1238"
+      },
+      "url": "https://ghanacommons.org/languages/nawdm/",
+      "linkedFrom": {
+        "related": [
+          "ppl-nawdba"
+        ]
+      }
     },
     {
       "id": "lng-talni",
@@ -3086,7 +4637,21 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/talni/"
+      "url": "https://ghanacommons.org/languages/talni/",
+      "linkedFrom": {
+        "related": [
+          "plc-tongo-hills",
+          "mus-lolig-tuopang",
+          "lng-farefare",
+          "lng-mampruli",
+          "pln-pwalugu",
+          "pln-zandoya",
+          "wri-rattray-hinterland",
+          "wri-fortes-oedipus-job",
+          "wri-fortes-web-of-kinship",
+          "wri-dawson-shrines-in-africa"
+        ]
+      }
     },
     {
       "id": "lng-nabit",
@@ -3139,7 +4704,20 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/nabit/"
+      "externalIds": {
+        "wikidata": "Q20707795",
+        "glottolog": "nabi1240"
+      },
+      "url": "https://ghanacommons.org/languages/nabit/",
+      "linkedFrom": {
+        "related": [
+          "ppl-nabdam",
+          "nat-royal-python",
+          "lng-farefare",
+          "lng-mampruli",
+          "pln-sakote"
+        ]
+      }
     },
     {
       "id": "lng-moore",
@@ -3187,7 +4765,54 @@
           "license": "CC BY 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/moore/"
+      "externalIds": {
+        "wikidata": "Q36096",
+        "iso639_3": "mos",
+        "glottolog": "moss1236"
+      },
+      "url": "https://ghanacommons.org/languages/moore/",
+      "linkedFrom": {
+        "related": [
+          "ppl-hausa-zongo",
+          "ppl-bissa",
+          "ppl-mossi",
+          "ppl-nawdba",
+          "plc-wuriyanga-mosque",
+          "plc-zayaa",
+          "plc-gambaga",
+          "sto-mamprusi-yantaure-and-the-ruling-house-of-nalerigu",
+          "sto-dagomba-zirli-fogu-and-the-death-of-naa-gbewaa",
+          "rec-1925-pathe-gold-coasts-lady",
+          "rec-ddd-takai",
+          "rec-ddd-nyagboli-takai",
+          "rec-alberts-northern-territories-battle-song",
+          "cus-talensi-tonnaab",
+          "dnc-takai",
+          "lif-naa-gbewaa",
+          "lif-yennenga",
+          "lif-ouedraogo",
+          "kng-mamprugu",
+          "kng-akyode",
+          "crf-smock-weaving",
+          "lng-farefare",
+          "lng-bissa",
+          "lng-kantosi",
+          "lng-dyula",
+          "lng-gikyode",
+          "his-delegations-1934",
+          "clo-boolonso",
+          "pln-ashaley-botwe",
+          "pln-enyiresi",
+          "pln-bolgatanga",
+          "pln-bawku",
+          "pln-mognori",
+          "pln-yefri",
+          "dia-nanny-of-the-maroons",
+          "wri-moore-guggisberg-we-two",
+          "wri-rattray-mole-grammar",
+          "wri-alexander-birds-gold-coast"
+        ]
+      }
     },
     {
       "id": "lng-bissa",
@@ -3267,7 +4892,26 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/bissa/"
+      "externalIds": {
+        "wikidata": "Q32934",
+        "iso639_3": "bib",
+        "glottolog": "biss1248"
+      },
+      "url": "https://ghanacommons.org/languages/bissa/",
+      "linkedFrom": {
+        "related": [
+          "ppl-bissa",
+          "fest-zekula",
+          "plc-kulungugu",
+          "sto-mamprusi-poko-and-the-stallion",
+          "sto-frafra-the-founding-of-bongo",
+          "flm-ura-radio",
+          "kng-bongo",
+          "lng-dyula",
+          "his-upper-region-1960",
+          "pln-kulungungu"
+        ]
+      }
     },
     {
       "id": "lng-hanga",
@@ -3321,7 +4965,23 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/hanga/"
+      "externalIds": {
+        "wikidata": "Q35426",
+        "iso639_3": "hag",
+        "glottolog": "hang1258"
+      },
+      "url": "https://ghanacommons.org/languages/hanga/",
+      "linkedFrom": {
+        "related": [
+          "ppl-koma",
+          "ppl-kamara",
+          "lng-mampruli",
+          "lng-konni",
+          "lng-kamara",
+          "lng-tampulma",
+          "pln-mognori"
+        ]
+      }
     },
     {
       "id": "lng-kamara",
@@ -3377,7 +5037,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/kamara/"
+      "externalIds": {
+        "wikidata": "Q35561",
+        "iso639_3": "jmr",
+        "glottolog": "kama1357"
+      },
+      "url": "https://ghanacommons.org/languages/kamara/",
+      "linkedFrom": {
+        "related": [
+          "lng-mampruli",
+          "lng-hanga",
+          "lng-tampulma"
+        ]
+      }
     },
     {
       "id": "lng-kantosi",
@@ -3427,7 +5099,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/kantosi/"
+      "externalIds": {
+        "wikidata": "Q35651",
+        "iso639_3": "xkt",
+        "glottolog": "kant1249"
+      },
+      "url": "https://ghanacommons.org/languages/kantosi/",
+      "linkedFrom": {
+        "related": [
+          "ppl-kantosi",
+          "lng-moore",
+          "his-upper-region-1960"
+        ]
+      }
     },
     {
       "id": "lng-wali",
@@ -3501,7 +5185,24 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/wali/"
+      "externalIds": {
+        "wikidata": "Q36895",
+        "iso639_3": "wlx",
+        "glottolog": "wali1263"
+      },
+      "url": "https://ghanacommons.org/languages/wali/",
+      "linkedFrom": {
+        "related": [
+          "mus-wiyaala",
+          "flm-radio-upper-west",
+          "lng-dagaare",
+          "pln-yipala",
+          "pln-tokali",
+          "pln-gbaliwob",
+          "pln-kulkpong",
+          "pln-bulenga"
+        ]
+      }
     },
     {
       "id": "lng-southern-birifor",
@@ -3580,7 +5281,27 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/southern-birifor/"
+      "externalIds": {
+        "wikidata": "Q32859745",
+        "iso639_3": "biv",
+        "glottolog": "sout2790"
+      },
+      "url": "https://ghanacommons.org/languages/southern-birifor/",
+      "linkedFrom": {
+        "related": [
+          "ppl-birifor-lobi",
+          "ppl-vagla",
+          "food-beinsaah",
+          "cus-birifor-shrines",
+          "mus-gyil",
+          "kng-wechiau",
+          "nat-wechiau-hippo-sanctuary",
+          "lng-dagaare",
+          "lng-lobi",
+          "pln-bambalayuro",
+          "wri-saako-birifor-belief-system"
+        ]
+      }
     },
     {
       "id": "lng-tumulung-sisaala",
@@ -3664,7 +5385,25 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/tumulung-sisaala/"
+      "externalIds": {
+        "wikidata": "Q25383006",
+        "iso639_3": "sil",
+        "glottolog": "tumu1242"
+      },
+      "url": "https://ghanacommons.org/languages/tumulung-sisaala/",
+      "linkedFrom": {
+        "related": [
+          "ppl-sissala",
+          "ppl-pasaale",
+          "mus-sisaala-zensi",
+          "lng-western-sisaala",
+          "lng-paasaal",
+          "pln-dolibizon",
+          "pln-pina",
+          "pln-bugubelle",
+          "pln-challu"
+        ]
+      }
     },
     {
       "id": "lng-western-sisaala",
@@ -3713,7 +5452,53 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/western-sisaala/"
+      "externalIds": {
+        "wikidata": "Q11154776",
+        "iso639_3": "ssl",
+        "glottolog": "west2465"
+      },
+      "url": "https://ghanacommons.org/languages/western-sisaala/",
+      "linkedFrom": {
+        "related": [
+          "ppl-tampulma",
+          "ppl-pasaale",
+          "fest-paragbiele",
+          "fest-kukoro-nimoro",
+          "food-dawadawa",
+          "food-neri",
+          "cus-sissala-pregnancy-water",
+          "cus-sissala-roof-rite",
+          "cus-dagaaba-frafra-joking",
+          "cus-sisaala-funeral",
+          "cus-sissala-nyibivian-crocodiles",
+          "mus-gyil",
+          "mus-seperewa",
+          "mus-sisaala-zensi",
+          "flm-ura-radio",
+          "flm-radio-upper-west",
+          "nat-west-african-crocodile",
+          "nat-leopard",
+          "nat-african-buffalo",
+          "nat-pied-crow",
+          "lng-tumulung-sisaala",
+          "lng-paasaal",
+          "lng-tampulma",
+          "pln-bole",
+          "pln-sawla",
+          "pln-lambussie",
+          "pln-banda-nkwanta",
+          "pln-doninga",
+          "pln-kokoligu",
+          "pln-banwon",
+          "pln-dolibizon",
+          "pln-pina",
+          "pln-wotumu",
+          "pln-challu",
+          "pln-fielmuo",
+          "pln-sabule",
+          "wri-rattray-hinterland"
+        ]
+      }
     },
     {
       "id": "lng-paasaal",
@@ -3783,7 +5568,21 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/paasaal/"
+      "externalIds": {
+        "wikidata": "Q36426",
+        "iso639_3": "sig",
+        "glottolog": "paas1238"
+      },
+      "url": "https://ghanacommons.org/languages/paasaal/",
+      "linkedFrom": {
+        "related": [
+          "ppl-kantosi",
+          "ppl-pasaale",
+          "lng-kantosi",
+          "lng-tumulung-sisaala",
+          "lng-western-sisaala"
+        ]
+      }
     },
     {
       "id": "lng-chakali",
@@ -3831,7 +5630,21 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/chakali/"
+      "externalIds": {
+        "wikidata": "Q35206",
+        "iso639_3": "cli",
+        "glottolog": "chak1271"
+      },
+      "url": "https://ghanacommons.org/languages/chakali/",
+      "linkedFrom": {
+        "related": [
+          "ppl-tampulma",
+          "fest-chakali-maalibu",
+          "lng-vagla",
+          "lng-tampulma",
+          "pln-bulenga"
+        ]
+      }
     },
     {
       "id": "lng-vagla",
@@ -3887,7 +5700,38 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/vagla/"
+      "externalIds": {
+        "wikidata": "Q36637",
+        "iso639_3": "vag",
+        "glottolog": "vagl1239",
+        "aat": "300262540"
+      },
+      "url": "https://ghanacommons.org/languages/vagla/",
+      "linkedFrom": {
+        "related": [
+          "ppl-tampulma",
+          "ppl-mo-deg",
+          "fest-jintigi",
+          "fest-heukwaara",
+          "fest-deng",
+          "fest-kaafo",
+          "fest-beel-heu",
+          "fest-kachana",
+          "fest-sigma-jang",
+          "sto-vagla-the-dogs-head-and-the-coming-of-the-gonja",
+          "sto-gonja-ndewura-jakpa",
+          "lif-ndewura-jakpa",
+          "nat-dog",
+          "lng-chakali",
+          "lng-tampulma",
+          "lng-deg",
+          "lng-ghanaian-language-orthographies",
+          "pln-bole",
+          "pln-sawla",
+          "pln-grupe",
+          "pln-nakwabi"
+        ]
+      }
     },
     {
       "id": "lng-tampulma",
@@ -3947,7 +5791,27 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/tampulma/"
+      "externalIds": {
+        "wikidata": "Q36590",
+        "iso639_3": "tpm",
+        "glottolog": "tamp1252"
+      },
+      "url": "https://ghanacommons.org/languages/tampulma/",
+      "linkedFrom": {
+        "related": [
+          "ppl-tampulma",
+          "sto-sissala-the-crow-clan-of-tumu",
+          "sto-tampulma-the-quarrel-over-the-dogs-head",
+          "kng-wasipe",
+          "lng-hanga",
+          "lng-kamara",
+          "lng-chakali",
+          "lng-vagla",
+          "pln-langbinsi",
+          "pln-mankarigu",
+          "pln-lingbinsi"
+        ]
+      }
     },
     {
       "id": "lng-deg",
@@ -4028,7 +5892,22 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/deg/"
+      "externalIds": {
+        "wikidata": "Q35183",
+        "iso639_3": "mzw",
+        "glottolog": "degg1238",
+        "aat": "300264081"
+      },
+      "url": "https://ghanacommons.org/languages/deg/",
+      "linkedFrom": {
+        "related": [
+          "lng-vagla",
+          "pln-carpenter",
+          "pln-sabule",
+          "pln-new-longoro",
+          "pln-dokokyina"
+        ]
+      }
     },
     {
       "id": "lng-safaliba",
@@ -4085,7 +5964,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/safaliba/"
+      "externalIds": {
+        "wikidata": "Q36432",
+        "iso639_3": "saf",
+        "glottolog": "safa1243"
+      },
+      "url": "https://ghanacommons.org/languages/safaliba/",
+      "linkedFrom": {
+        "related": [
+          "ppl-kamara",
+          "lng-dagaare",
+          "lng-kamara"
+        ]
+      }
     },
     {
       "id": "lng-ligbi",
@@ -4151,7 +6042,22 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/ligbi/"
+      "externalIds": {
+        "wikidata": "Q33594",
+        "iso639_3": "lig",
+        "glottolog": "ligb1244"
+      },
+      "url": "https://ghanacommons.org/languages/ligbi/",
+      "linkedFrom": {
+        "related": [
+          "ppl-nafana",
+          "ppl-gyaman",
+          "kng-gyaman",
+          "lng-nafaanra",
+          "lng-dyula",
+          "pln-namasa"
+        ]
+      }
     },
     {
       "id": "lng-nafaanra",
@@ -4212,7 +6118,23 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/nafaanra/"
+      "externalIds": {
+        "wikidata": "Q13297",
+        "iso639_3": "nfr",
+        "glottolog": "nafa1258"
+      },
+      "url": "https://ghanacommons.org/languages/nafaanra/",
+      "linkedFrom": {
+        "related": [
+          "ppl-nafana",
+          "ppl-dompo",
+          "fest-finyjie-lie",
+          "lng-ligbi",
+          "lng-dompo",
+          "pln-sampa",
+          "pln-bui"
+        ]
+      }
     },
     {
       "id": "lng-kulango",
@@ -4261,7 +6183,20 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/kulango/"
+      "externalIds": {
+        "wikidata": "Q35731",
+        "glottolog": "kula1277"
+      },
+      "url": "https://ghanacommons.org/languages/kulango/",
+      "linkedFrom": {
+        "related": [
+          "ppl-gyaman",
+          "kng-gyaman",
+          "kng-sampa",
+          "pln-seikwa",
+          "wri-tauxier-noir-de-bondoukou"
+        ]
+      }
     },
     {
       "id": "lng-lobi",
@@ -4311,7 +6246,18 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/lobi/"
+      "externalIds": {
+        "iso639_3": "lob",
+        "glottolog": "lobi1245"
+      },
+      "url": "https://ghanacommons.org/languages/lobi/",
+      "linkedFrom": {
+        "related": [
+          "ppl-birifor-lobi",
+          "mus-sk-kakraba",
+          "lng-southern-birifor"
+        ]
+      }
     },
     {
       "id": "lng-dompo",
@@ -4360,7 +6306,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/dompo/"
+      "externalIds": {
+        "wikidata": "Q35270",
+        "iso639_3": "doy",
+        "glottolog": "domp1238"
+      },
+      "url": "https://ghanacommons.org/languages/dompo/",
+      "linkedFrom": {
+        "related": [
+          "lng-gonja",
+          "lng-nafaanra",
+          "lng-ntrapo"
+        ]
+      }
     },
     {
       "id": "lng-mpra",
@@ -4404,7 +6362,17 @@
           "license": "CC BY 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/mpra/"
+      "externalIds": {
+        "wikidata": "Q278041",
+        "glottolog": "mpra1235"
+      },
+      "url": "https://ghanacommons.org/languages/mpra/",
+      "linkedFrom": {
+        "related": [
+          "lng-mpur",
+          "pln-butei"
+        ]
+      }
     },
     {
       "id": "lng-mpur",
@@ -4446,7 +6414,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/mpur/"
+      "url": "https://ghanacommons.org/languages/mpur/",
+      "linkedFrom": {
+        "related": [
+          "lng-mpra"
+        ]
+      }
     },
     {
       "id": "lng-ntrapo",
@@ -4490,7 +6463,17 @@
           "license": "CC BY 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/ntrapo/"
+      "externalIds": {
+        "wikidata": "Q19757590",
+        "glottolog": "nter1234"
+      },
+      "url": "https://ghanacommons.org/languages/ntrapo/",
+      "linkedFrom": {
+        "related": [
+          "ppl-ntrapo",
+          "lng-gonja"
+        ]
+      }
     },
     {
       "id": "lng-hausa",
@@ -4595,7 +6578,89 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/hausa/"
+      "externalIds": {
+        "wikidata": "Q56475",
+        "iso639_3": "hau",
+        "glottolog": "haus1257",
+        "aat": "300388399"
+      },
+      "url": "https://ghanacommons.org/languages/hausa/",
+      "linkedFrom": {
+        "related": [
+          "ppl-hausa-zongo",
+          "ppl-mossi",
+          "food-kyinkyinga",
+          "food-maasa",
+          "food-lamugin",
+          "food-pinkaso",
+          "food-kuuka-soup",
+          "plc-kete-krachi",
+          "rec-aodl-tailors-imam-kumasi",
+          "cus-hausa-zongo-sallah",
+          "trn-neoplan-station",
+          "trn-slogan-naagode-allah",
+          "mus-gonje",
+          "mus-kakaiku",
+          "mus-fancy-gadam",
+          "mus-maccasio",
+          "mus-see-is-believing",
+          "mus-master-drummers-of-dagbon",
+          "mus-folk-music-of-ghana",
+          "flm-station-zoy",
+          "flm-gbc",
+          "gam-dambe",
+          "lif-osman-sharubutu",
+          "kng-yaa-asantewaa-war",
+          "kng-wechiau",
+          "kng-magajia",
+          "kng-sarkin-zongo",
+          "kng-glover-war-1874",
+          "crf-wax-print-making",
+          "nat-kola-tree",
+          "nat-aardvark",
+          "lng-anufo",
+          "lng-arabic",
+          "lng-ajami",
+          "wrd-wahala",
+          "wrd-koraa",
+          "wrd-aba",
+          "wrd-kalabule",
+          "wrd-sakawa",
+          "wrd-cedi",
+          "wrd-kayayei",
+          "wrd-zongo",
+          "wrd-wanzam",
+          "wrd-sakora",
+          "wrd-abokyi",
+          "clo-yensichi",
+          "clo-balmaasu",
+          "pln-adabraka",
+          "pln-sabon-zongo",
+          "pln-tudu",
+          "pln-nima",
+          "pln-biriwa",
+          "pln-kasoa",
+          "pln-sakasaka",
+          "pln-salaga",
+          "pln-daboya",
+          "pln-kafaba",
+          "pln-gambaga",
+          "pln-garu",
+          "pln-zongo-macheri",
+          "pln-butei",
+          "pln-masaka",
+          "pln-garinkuka",
+          "pln-zangbiyiri",
+          "pln-aquai-allah",
+          "pln-gulubi",
+          "wri-rattray-mole-grammar",
+          "wri-rattray-hausa-folklore",
+          "wri-alexander-birds-gold-coast",
+          "wri-clark-ghana-hip-hop",
+          "wri-dauncey-sabon-zongo",
+          "wri-brady-hooper-zongo-ministry"
+        ]
+      }
     },
     {
       "id": "lng-fulfulde",
@@ -4656,7 +6721,23 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/fulfulde/"
+      "url": "https://ghanacommons.org/languages/fulfulde/",
+      "linkedFrom": {
+        "related": [
+          "ppl-hausa-zongo",
+          "ppl-fulani",
+          "fest-linujil",
+          "food-wagashi",
+          "cus-hausa-zongo-sallah",
+          "lng-ajami",
+          "clo-balmaasu",
+          "clo-zaba",
+          "pln-nima",
+          "pln-kwapun",
+          "pln-nakundugu",
+          "wri-brady-hooper-zongo-ministry"
+        ]
+      }
     },
     {
       "id": "lng-dyula",
@@ -4715,7 +6796,27 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/dyula/"
+      "url": "https://ghanacommons.org/languages/dyula/",
+      "linkedFrom": {
+        "related": [
+          "ppl-ligbi",
+          "ppl-wangara",
+          "fest-kurubi",
+          "rec-aodl-fanyinama-wangara",
+          "cus-hausa-zongo-sallah",
+          "kng-mamprugu",
+          "kng-bole",
+          "lng-dagaare",
+          "lng-bissa",
+          "lng-ligbi",
+          "lng-ajami",
+          "his-northern-gold-trade",
+          "arc-sudano-sahelian-mosques",
+          "wri-tauxier-noir-de-bondoukou",
+          "wri-pontzen-islam-in-a-zongo",
+          "wri-brady-hooper-zongo-ministry"
+        ]
+      }
     },
     {
       "id": "lng-anufo",
@@ -4786,7 +6887,26 @@
           "license": "No licence stated. Credited to Peace Corps Togo and used as fair use."
         }
       ],
-      "url": "https://ghanacommons.org/languages/anufo/"
+      "externalIds": {
+        "wikidata": "Q34845",
+        "iso639_3": "cko",
+        "glottolog": "anuf1239"
+      },
+      "url": "https://ghanacommons.org/languages/anufo/",
+      "linkedFrom": {
+        "related": [
+          "ppl-anufo",
+          "fest-linujil",
+          "fest-awasa",
+          "fest-kurubi-bambati",
+          "food-fonio",
+          "kng-nanun",
+          "kng-chereponi",
+          "pln-chereponi",
+          "pln-lingbinsi",
+          "pln-jakpa"
+        ]
+      }
     },
     {
       "id": "lng-chala",
@@ -4837,7 +6957,22 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/chala/"
+      "externalIds": {
+        "wikidata": "Q35190",
+        "iso639_3": "cll",
+        "glottolog": "chal1269"
+      },
+      "url": "https://ghanacommons.org/languages/chala/",
+      "linkedFrom": {
+        "related": [
+          "ppl-akyode",
+          "ppl-ntrubo",
+          "ppl-chala",
+          "lng-tem",
+          "lng-delo",
+          "lng-gikyode"
+        ]
+      }
     },
     {
       "id": "lng-delo",
@@ -4893,7 +7028,22 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/delo/"
+      "externalIds": {
+        "wikidata": "Q35195",
+        "iso639_3": "ntr",
+        "glottolog": "delo1240"
+      },
+      "url": "https://ghanacommons.org/languages/delo/",
+      "linkedFrom": {
+        "related": [
+          "ppl-ntrubo",
+          "fest-fia-kedi",
+          "fest-kidibom",
+          "lng-chala",
+          "pln-brewaniase",
+          "pln-odumase-adele"
+        ]
+      }
     },
     {
       "id": "lng-awutu",
@@ -4955,7 +7105,28 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/awutu/"
+      "externalIds": {
+        "wikidata": "Q34847",
+        "iso639_3": "afu",
+        "glottolog": "awut1241"
+      },
+      "url": "https://ghanacommons.org/languages/awutu/",
+      "linkedFrom": {
+        "related": [
+          "ppl-awutu",
+          "lif-mavis-hawa-koomson",
+          "kng-awutu",
+          "nat-sea-turtles",
+          "lng-larteh",
+          "lng-cherepon",
+          "pln-senya-beraku",
+          "pln-gomoa-fetteh",
+          "pln-awutu-bereku",
+          "pln-ateitu",
+          "pln-gyangyanadze",
+          "arc-gizella-tetteh-agbotui"
+        ]
+      }
     },
     {
       "id": "lng-larteh",
@@ -5008,7 +7179,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/larteh/"
+      "externalIds": {
+        "wikidata": "Q35639",
+        "iso639_3": "lar",
+        "glottolog": "lart1238"
+      },
+      "url": "https://ghanacommons.org/languages/larteh/",
+      "linkedFrom": {
+        "related": [
+          "lng-akuapem-twi",
+          "lng-awutu",
+          "lng-cherepon"
+        ]
+      }
     },
     {
       "id": "lng-cherepon",
@@ -5056,7 +7239,27 @@
           "license": "CC BY 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/cherepon/"
+      "externalIds": {
+        "wikidata": "Q35181",
+        "iso639_3": "cpn",
+        "glottolog": "cher1271"
+      },
+      "url": "https://ghanacommons.org/languages/cherepon/",
+      "linkedFrom": {
+        "related": [
+          "ppl-gonja-guan",
+          "ppl-larteh-okere",
+          "ppl-anum-boso",
+          "ppl-awutu",
+          "kng-akuapem",
+          "lng-akuapem-twi",
+          "lng-awutu",
+          "lng-larteh",
+          "pln-apirede",
+          "pln-adukrom",
+          "pln-chiripo"
+        ]
+      }
     },
     {
       "id": "lng-gua",
@@ -5118,6 +7321,11 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
+      "externalIds": {
+        "wikidata": "Q35422",
+        "iso639_3": "gwx",
+        "glottolog": "guaa1238"
+      },
       "url": "https://ghanacommons.org/languages/gua/"
     },
     {
@@ -5165,7 +7373,17 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/nkonya/"
+      "externalIds": {
+        "wikidata": "Q35867"
+      },
+      "url": "https://ghanacommons.org/languages/nkonya/",
+      "linkedFrom": {
+        "related": [
+          "lif-kwabena-adjei",
+          "lif-gabriel-akwasi-ababio-mante",
+          "lif-yaw-asare"
+        ]
+      }
     },
     {
       "id": "lng-nkami",
@@ -5203,6 +7421,11 @@
           "license": "CC BY 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q7042522",
+        "iso639_3": "nkq",
+        "glottolog": "nkam1239"
+      },
       "url": "https://ghanacommons.org/languages/nkami/"
     },
     {
@@ -5263,7 +7486,19 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/krache/"
+      "externalIds": {
+        "wikidata": "Q35658",
+        "iso639_3": "kye",
+        "glottolog": "krac1238"
+      },
+      "url": "https://ghanacommons.org/languages/krache/",
+      "linkedFrom": {
+        "related": [
+          "ppl-krachi",
+          "lng-chumburung",
+          "pln-ehiamankyene"
+        ]
+      }
     },
     {
       "id": "lng-chumburung",
@@ -5352,7 +7587,29 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/chumburung/"
+      "externalIds": {
+        "wikidata": "Q35198",
+        "iso639_3": "ncu",
+        "glottolog": "chum1261"
+      },
+      "url": "https://ghanacommons.org/languages/chumburung/",
+      "linkedFrom": {
+        "related": [
+          "ppl-nchumburu",
+          "ppl-dwang",
+          "ppl-prang",
+          "ppl-yeji",
+          "mus-abele",
+          "lng-krache",
+          "lng-nchumbulu",
+          "lng-dwang",
+          "lng-kplang",
+          "pln-dentemanso",
+          "pln-zongo-macheri",
+          "pln-chiripo",
+          "pln-kojo-boffour"
+        ]
+      }
     },
     {
       "id": "lng-nchumbulu",
@@ -5397,7 +7654,18 @@
           "license": "CC BY 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/nchumbulu/"
+      "externalIds": {
+        "wikidata": "Q36143",
+        "iso639_3": "nlu",
+        "glottolog": "nchu1238"
+      },
+      "url": "https://ghanacommons.org/languages/nchumbulu/",
+      "linkedFrom": {
+        "related": [
+          "lng-chumburung",
+          "lng-dwang"
+        ]
+      }
     },
     {
       "id": "lng-dwang",
@@ -5441,7 +7709,20 @@
           "license": "CC BY 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/dwang/"
+      "externalIds": {
+        "wikidata": "Q35258",
+        "iso639_3": "nnu",
+        "glottolog": "dwan1238"
+      },
+      "url": "https://ghanacommons.org/languages/dwang/",
+      "linkedFrom": {
+        "related": [
+          "ppl-dwang",
+          "lng-chumburung",
+          "lng-nchumbulu",
+          "pln-dwankrom"
+        ]
+      }
     },
     {
       "id": "lng-kplang",
@@ -5490,7 +7771,17 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/kplang/"
+      "externalIds": {
+        "wikidata": "Q35628",
+        "iso639_3": "kph",
+        "glottolog": "kpla1238"
+      },
+      "url": "https://ghanacommons.org/languages/kplang/",
+      "linkedFrom": {
+        "related": [
+          "lng-chumburung"
+        ]
+      }
     },
     {
       "id": "lng-nawuri",
@@ -5549,7 +7840,27 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/nawuri/"
+      "externalIds": {
+        "wikidata": "Q35906",
+        "iso639_3": "naw",
+        "glottolog": "nawu1242"
+      },
+      "url": "https://ghanacommons.org/languages/nawuri/",
+      "linkedFrom": {
+        "related": [
+          "fest-kewukiba",
+          "fest-odakpa",
+          "kng-nanun",
+          "kng-kpandai",
+          "kng-adele",
+          "lng-gikyode",
+          "his-nawuri-gonja-war-1991",
+          "pln-kanakulai",
+          "pln-balai",
+          "pln-kabonwule",
+          "pln-kitare"
+        ]
+      }
     },
     {
       "id": "lng-gikyode",
@@ -5605,7 +7916,25 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/gikyode/"
+      "externalIds": {
+        "wikidata": "Q35256",
+        "iso639_3": "acd",
+        "glottolog": "giky1238"
+      },
+      "url": "https://ghanacommons.org/languages/gikyode/",
+      "linkedFrom": {
+        "related": [
+          "ppl-nawuri",
+          "lng-chala",
+          "lng-nawuri",
+          "pln-abrewankor",
+          "pln-nyambong",
+          "pln-keri",
+          "pln-kromase",
+          "pln-pawa",
+          "pln-gekrong"
+        ]
+      }
     },
     {
       "id": "lng-avatime",
@@ -5670,7 +7999,21 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/avatime/"
+      "externalIds": {
+        "wikidata": "Q34796",
+        "iso639_3": "avn",
+        "glottolog": "avat1244",
+        "aat": "300387896"
+      },
+      "url": "https://ghanacommons.org/languages/avatime/",
+      "linkedFrom": {
+        "related": [
+          "flm-akofa-edjeani-asiedu",
+          "lng-nyangbo-tafi",
+          "lng-logba",
+          "pln-biakpa"
+        ]
+      }
     },
     {
       "id": "lng-nyangbo-tafi",
@@ -5739,7 +8082,20 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/nyangbo-tafi/"
+      "externalIds": {
+        "wikidata": "Q7070884"
+      },
+      "url": "https://ghanacommons.org/languages/nyangbo-tafi/",
+      "linkedFrom": {
+        "related": [
+          "ppl-nyagbo",
+          "ppl-tafi",
+          "lif-gilbert-ansre",
+          "lng-avatime",
+          "lng-logba",
+          "pln-sovie"
+        ]
+      }
     },
     {
       "id": "lng-logba",
@@ -5812,7 +8168,31 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/logba/"
+      "externalIds": {
+        "wikidata": "Q35813",
+        "iso639_3": "lgq",
+        "glottolog": "logb1245",
+        "aat": "300388726"
+      },
+      "url": "https://ghanacommons.org/languages/logba/",
+      "linkedFrom": {
+        "related": [
+          "ppl-logba",
+          "ppl-nyagbo",
+          "sto-anlo-menyanuwufia-i-know-more-than-the-king",
+          "cus-logba-puberty-rite",
+          "dnc-gabada",
+          "dnc-adewu",
+          "dnc-obrim",
+          "dnc-akpi",
+          "dnc-zibo",
+          "dnc-vuga",
+          "lif-senyo-antor",
+          "lif-gilbert-ansre",
+          "lng-avatime",
+          "lng-nyangbo-tafi"
+        ]
+      }
     },
     {
       "id": "lng-sekpele",
@@ -5873,7 +8253,22 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/sekpele/"
+      "externalIds": {
+        "wikidata": "Q36257",
+        "iso639_3": "lip",
+        "glottolog": "sekp1241"
+      },
+      "url": "https://ghanacommons.org/languages/sekpele/",
+      "linkedFrom": {
+        "related": [
+          "lif-franklyn-atese-nubuasah",
+          "lng-selee",
+          "lng-siwu",
+          "lng-tuwuli",
+          "pln-likpe-mate",
+          "pln-likpe-todome"
+        ]
+      }
     },
     {
       "id": "lng-selee",
@@ -5926,7 +8321,26 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/selee/"
+      "externalIds": {
+        "wikidata": "Q36272",
+        "iso639_3": "snw",
+        "glottolog": "sele1249"
+      },
+      "url": "https://ghanacommons.org/languages/selee/",
+      "linkedFrom": {
+        "related": [
+          "ppl-lolobi",
+          "ppl-santrokofi",
+          "fest-okyonsa-santrokofi",
+          "lng-sekpele",
+          "lng-siwu",
+          "lng-tuwuli",
+          "lng-ghanaian-language-orthographies",
+          "pln-akpafu-mempeasem",
+          "pln-santrokofi-gbodome",
+          "pln-akpafu-todzi"
+        ]
+      }
     },
     {
       "id": "lng-siwu",
@@ -5982,7 +8396,21 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/siwu/"
+      "externalIds": {
+        "wikidata": "Q36470",
+        "iso639_3": "akp",
+        "glottolog": "siwu1238"
+      },
+      "url": "https://ghanacommons.org/languages/siwu/",
+      "linkedFrom": {
+        "related": [
+          "lng-sekpele",
+          "lng-selee",
+          "lng-tuwuli",
+          "pln-akpafu-odomi",
+          "pln-akpafu-todzi"
+        ]
+      }
     },
     {
       "id": "lng-lelemi",
@@ -6056,7 +8484,21 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/lelemi/"
+      "externalIds": {
+        "wikidata": "Q35585",
+        "iso639_3": "lef",
+        "glottolog": "lele1264"
+      },
+      "url": "https://ghanacommons.org/languages/lelemi/",
+      "linkedFrom": {
+        "related": [
+          "ppl-buem",
+          "pln-okadjakrom",
+          "pln-dzolu",
+          "pln-bodada",
+          "pln-old-ayoma"
+        ]
+      }
     },
     {
       "id": "lng-tuwuli",
@@ -6111,7 +8553,29 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/tuwuli/"
+      "externalIds": {
+        "wikidata": "Q36974",
+        "iso639_3": "bov",
+        "glottolog": "tuwu1238"
+      },
+      "url": "https://ghanacommons.org/languages/tuwuli/",
+      "linkedFrom": {
+        "related": [
+          "ppl-bowiri",
+          "ppl-tapa",
+          "fest-hyirebo",
+          "fest-fussikur",
+          "fest-frikooso",
+          "fest-lissi",
+          "lif-theodore-obo-asare",
+          "lng-sekpele",
+          "lng-selee",
+          "lng-siwu",
+          "pln-jasikan",
+          "pln-bowiri-kyirahin",
+          "pln-abohire"
+        ]
+      }
     },
     {
       "id": "lng-adele",
@@ -6164,7 +8628,20 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/adele/"
+      "externalIds": {
+        "wikidata": "Q27740",
+        "iso639_3": "ade",
+        "glottolog": "adel1244"
+      },
+      "url": "https://ghanacommons.org/languages/adele/",
+      "linkedFrom": {
+        "related": [
+          "ppl-adele",
+          "lng-ikposo",
+          "lng-animere",
+          "pln-odumase-adele"
+        ]
+      }
     },
     {
       "id": "lng-ikposo",
@@ -6226,7 +8703,19 @@
           "license": "No licence stated. Credited to Peace Corps Togo and used as fair use."
         }
       ],
-      "url": "https://ghanacommons.org/languages/ikposo/"
+      "externalIds": {
+        "wikidata": "Q35029",
+        "iso639_3": "kpo",
+        "glottolog": "ikpo1238"
+      },
+      "url": "https://ghanacommons.org/languages/ikposo/",
+      "linkedFrom": {
+        "related": [
+          "ppl-akposo",
+          "lng-adele",
+          "lng-akebu"
+        ]
+      }
     },
     {
       "id": "lng-agotime",
@@ -6273,7 +8762,21 @@
           "license": "CC BY 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/agotime/"
+      "externalIds": {
+        "wikidata": "Q34730",
+        "iso639_3": "adq",
+        "glottolog": "adan1248"
+      },
+      "url": "https://ghanacommons.org/languages/agotime/",
+      "linkedFrom": {
+        "related": [
+          "ppl-ga-adangbe",
+          "kng-battle-of-katamanso",
+          "kng-ga-state",
+          "lng-ewe",
+          "lng-dangme"
+        ]
+      }
     },
     {
       "id": "lng-akebu",
@@ -6312,7 +8815,13 @@
           "license": "CC BY 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/akebu/"
+      "url": "https://ghanacommons.org/languages/akebu/",
+      "linkedFrom": {
+        "related": [
+          "lng-ikposo",
+          "lng-animere"
+        ]
+      }
     },
     {
       "id": "lng-animere",
@@ -6358,7 +8867,19 @@
           "license": "CC BY 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/animere/"
+      "externalIds": {
+        "wikidata": "Q34783",
+        "iso639_3": "anf",
+        "glottolog": "anim1239"
+      },
+      "url": "https://ghanacommons.org/languages/animere/",
+      "linkedFrom": {
+        "related": [
+          "ppl-animere",
+          "lng-adele",
+          "lng-akebu"
+        ]
+      }
     },
     {
       "id": "lng-sehwi",
@@ -6417,7 +8938,59 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/sehwi/"
+      "externalIds": {
+        "wikidata": "Q36593",
+        "iso639_3": "sfw",
+        "glottolog": "sehw1238",
+        "aat": "300389228"
+      },
+      "url": "https://ghanacommons.org/languages/sehwi/",
+      "linkedFrom": {
+        "related": [
+          "ppl-bono-sefwi",
+          "ppl-sefwi",
+          "ppl-aowin",
+          "fest-alluolue",
+          "fest-adae-tuntum",
+          "fest-alie-sefwi",
+          "fest-bomtro-kessekrom",
+          "food-bat-meat",
+          "plc-house-of-israel-synagogue",
+          "plc-okomfo-anokye-akoma-amafie",
+          "plc-sefwi-boako-tortoise-forest",
+          "plc-madina-market",
+          "dnc-siti",
+          "kng-denkyira",
+          "kng-sefwi-wiawso",
+          "kng-bekwai",
+          "kng-aowin",
+          "kng-sefwi-anhwiaso",
+          "kng-sefwi-bekwai",
+          "sch-bia-lamplighter-college-of-education",
+          "sch-sefwi-wiawso-senior-high-school",
+          "lng-jwira-pepesa",
+          "lng-anyin",
+          "his-sefwi-wiawso-riot-1935",
+          "pln-sefwi-wiawso",
+          "pln-anhwiaso",
+          "pln-elluokrom",
+          "pln-kojina",
+          "pln-adupri",
+          "pln-humjibre",
+          "pln-bokaso",
+          "pln-karlo",
+          "pln-adjoafua",
+          "pln-nyamennae",
+          "pln-debiso",
+          "pln-mesrenyame",
+          "pln-boinzan",
+          "pln-ohiayeanisa",
+          "pln-topman",
+          "pln-kwamebikrom",
+          "pln-benomsuo",
+          "pln-fahiakobo"
+        ]
+      }
     },
     {
       "id": "lng-ahanta",
@@ -6470,7 +9043,21 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/ahanta/"
+      "externalIds": {
+        "wikidata": "Q34729",
+        "iso639_3": "aha",
+        "glottolog": "ahan1243",
+        "aat": "300387786"
+      },
+      "url": "https://ghanacommons.org/languages/ahanta/",
+      "linkedFrom": {
+        "related": [
+          "lng-nzema",
+          "lng-jwira-pepesa",
+          "lng-ghanaian-language-orthographies",
+          "pln-akatakyi"
+        ]
+      }
     },
     {
       "id": "lng-jwira-pepesa",
@@ -6519,7 +9106,25 @@
           "license": "CC BY 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/jwira-pepesa/"
+      "externalIds": {
+        "wikidata": "Q35467",
+        "iso639_3": "jwi",
+        "glottolog": "jwir1241",
+        "aat": "300388515"
+      },
+      "url": "https://ghanacommons.org/languages/jwira-pepesa/",
+      "linkedFrom": {
+        "related": [
+          "ppl-jwira-pepesa",
+          "fest-egila-elue-avuyia",
+          "lif-willem-essuman-pietersen",
+          "nat-ankobra-river",
+          "sch-bompeh-senior-high-technical-school",
+          "lng-nzema",
+          "lng-ahanta",
+          "pln-awolezo"
+        ]
+      }
     },
     {
       "id": "lng-anyin",
@@ -6579,7 +9184,28 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/anyin/"
+      "externalIds": {
+        "wikidata": "Q28395",
+        "iso639_3": "any",
+        "glottolog": "anyi1245"
+      },
+      "url": "https://ghanacommons.org/languages/anyin/",
+      "linkedFrom": {
+        "related": [
+          "ppl-sefwi",
+          "ppl-aowin",
+          "lng-nzema",
+          "lng-sehwi",
+          "lng-jwira-pepesa",
+          "pln-kramokrom",
+          "pln-abokyia",
+          "pln-bokaso",
+          "pln-aquai-allah",
+          "pln-disueano",
+          "pln-yakasi",
+          "pln-nkrankwanta"
+        ]
+      }
     },
     {
       "id": "lng-ghanaian-english",
@@ -6627,7 +9253,543 @@
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
       ],
-      "url": "https://ghanacommons.org/languages/ghanaian-english/"
+      "externalIds": {
+        "wikidata": "Q25105912",
+        "glottolog": "ghan1247"
+      },
+      "url": "https://ghanacommons.org/languages/ghanaian-english/",
+      "linkedFrom": {
+        "related": [
+          "ppl-safaliba",
+          "ppl-santrokofi",
+          "ppl-offinso",
+          "art-kente-obi-nkye-obi-kwan-mu-si",
+          "art-kente-oyokoman",
+          "fest-black-star-film-festival",
+          "prv-ga-kole-nya-nson",
+          "food-kontomire-stew",
+          "food-efom-wisa",
+          "food-konkomba-leaves",
+          "plc-fort-amsterdam",
+          "plc-fort-william-anomabu",
+          "plc-fort-san-sebastian",
+          "plc-fort-orange",
+          "plc-fort-metal-cross",
+          "plc-fort-apollonia",
+          "plc-fort-komenda",
+          "plc-fort-vredenburgh",
+          "plc-fort-tantumquery",
+          "plc-fort-vernon",
+          "plc-elmina-posuban",
+          "plc-osu-ebenezer-church",
+          "plc-fort-sekondi",
+          "plc-castle-brew",
+          "plc-wesley-cathedral-cape-coast",
+          "plc-abankeseso",
+          "plc-akropong-christ-church",
+          "rec-1957-movietone-stanley-matthews-ghana",
+          "rec-koetting-146684",
+          "rec-history-of-wa-2026",
+          "rec-tutu-ayowa-brass-bowl",
+          "rec-tutu-dwuma",
+          "rec-tutu-nana-tepire",
+          "rec-tutu-krobon-tree",
+          "rec-tutu-mawerehene",
+          "rec-tutu-nana-boafo-asiedu",
+          "rec-tutu-mmabaahemea",
+          "rec-tutu-queen-mother-palace",
+          "rec-tutu-gyaasehene-palace",
+          "rec-tutu-ankobeahene-palace",
+          "rec-tutu-chiefs-palace",
+          "rec-tutu-afirim-bone-healing",
+          "rec-tutu-ampofo-herbal-centre",
+          "rec-gold-coast-police-band-high-life",
+          "rec-kumasi-life-41",
+          "rec-kumasi-life-1",
+          "rec-kumasi-life-2",
+          "rec-kumasi-life-19",
+          "rec-kumasi-life-36",
+          "rec-kumasi-life-52",
+          "rec-kumasi-life-68",
+          "rec-kumasi-life-69",
+          "rec-kumasi-life-70",
+          "rec-kumasi-life-71",
+          "rec-kumasi-life-72",
+          "rec-kumasi-life-73",
+          "rec-kumasi-life-74",
+          "rec-kumasi-life-75",
+          "rec-kumasi-life-76",
+          "rec-kumasi-life-78",
+          "rec-kumasi-life-77",
+          "rec-kumasi-life-3",
+          "rec-kumasi-life-4",
+          "rec-kumasi-life-5",
+          "rec-kumasi-life-6",
+          "rec-kumasi-life-7",
+          "rec-kumasi-life-8",
+          "rec-kumasi-life-10",
+          "rec-kumasi-life-11",
+          "rec-kumasi-life-45",
+          "rec-kumasi-life-12",
+          "rec-kumasi-life-13",
+          "rec-kumasi-life-14",
+          "rec-kumasi-life-15",
+          "rec-kumasi-life-16",
+          "rec-kumasi-life-17",
+          "rec-kumasi-life-18",
+          "rec-kumasi-life-20",
+          "rec-kumasi-life-47",
+          "rec-kumasi-life-21",
+          "rec-kumasi-life-30",
+          "rec-kumasi-life-48",
+          "rec-kumasi-life-22",
+          "rec-kumasi-life-23",
+          "rec-kumasi-life-24",
+          "rec-kumasi-life-49",
+          "rec-kumasi-life-25",
+          "rec-kumasi-life-26",
+          "rec-kumasi-life-27",
+          "rec-kumasi-life-28",
+          "rec-kumasi-life-29",
+          "rec-kumasi-life-31",
+          "rec-kumasi-life-32",
+          "rec-kumasi-life-33",
+          "rec-kumasi-life-35",
+          "rec-kumasi-life-37",
+          "rec-kumasi-life-38",
+          "rec-kumasi-life-40",
+          "rec-kumasi-life-42",
+          "rec-kumasi-life-39",
+          "rec-kumasi-life-43",
+          "rec-kumasi-life-44",
+          "rec-kumasi-life-9",
+          "rec-ourmedia-bukiani-interview",
+          "rec-aodl-tailors-imam-kumasi",
+          "rec-aodl-ramadan-class-bantama-2009",
+          "rec-1990-gbc-morning-sign-on",
+          "rec-voa-et-mensah-english-to-africa-1981",
+          "rec-globaltimoto-ampe-short-and-tight",
+          "rec-1985-uw-awoonor-hunter-and-gazelle-english",
+          "rec-2026-gsl-universities-in-ghana",
+          "rec-2021-ananse-why-the-vulture-is-on-the-middens",
+          "rec-2021-ananse-when-the-vulture-speaks-with-the-hyena",
+          "cus-fante-tsir-nsa",
+          "trn-takoradi-market-circle-station",
+          "trn-slogan-observers-are-worried",
+          "mus-highlife",
+          "mus-concert-party",
+          "mus-choral-music",
+          "mus-gospel",
+          "mus-afrobeats",
+          "mus-sarkodie",
+          "mus-king-promise",
+          "mus-black-sherif",
+          "mus-king-ayisoba",
+          "mus-wiyaala",
+          "mus-all-for-you",
+          "mus-akoo-te-brofo",
+          "mus-ek-nyame",
+          "mus-kakaiku",
+          "mus-medikal",
+          "mus-edem",
+          "mus-guru",
+          "mus-epixode",
+          "mus-efya",
+          "mus-maccasio",
+          "mus-stevo-atambire",
+          "mus-daughters-of-glorious-jesus",
+          "mus-selina-boateng",
+          "flm-gold-coast-film-unit",
+          "flm-ghana-film-industry-corporation",
+          "flm-mark-anthony",
+          "flm-mr-mensah-builds-a-house",
+          "flm-no-tears-for-ananse",
+          "flm-i-told-you-so",
+          "flm-ama",
+          "flm-the-burial-of-kojo",
+          "flm-sam-aryeetey",
+          "flm-socrate-safo",
+          "flm-concert-party",
+          "flm-axim-trio",
+          "flm-gbc",
+          "flm-joy-fm",
+          "flm-taxi-driver",
+          "flm-radio-savannah",
+          "flm-ura-radio",
+          "flm-volta-star",
+          "flm-twin-city-radio",
+          "flm-garden-city-radio",
+          "flm-radio-central",
+          "flm-sunrise-fm",
+          "flm-radio-bar",
+          "flm-obonu-fm",
+          "flm-uniiq-fm",
+          "flm-radio-gurune",
+          "flm-nhyira-fm",
+          "flm-adom-fm",
+          "flm-citi-fm",
+          "flm-hello-fm",
+          "flm-okay-fm",
+          "flm-sky-fm-sunyani",
+          "flm-ankobra-fm",
+          "flm-tv-africa",
+          "flm-lydia-forson",
+          "flm-emmanuel-apea",
+          "flm-heart-of-men",
+          "flm-perfect-picture",
+          "flm-a-sting-in-a-tale",
+          "flm-i-sing-of-a-well",
+          "flm-diabolo",
+          "flm-matters-of-the-heart",
+          "flm-no-time-to-die",
+          "flm-a-country-called-ghana",
+          "lif-john-konny",
+          "lif-prempeh-i",
+          "lif-anton-wilhelm-amo",
+          "lif-carl-christian-reindorf",
+          "lif-mensah-sarbah",
+          "lif-casely-hayford",
+          "lif-ama-ata-aidoo",
+          "lif-ayi-kwei-armah",
+          "lif-kofi-awoonor",
+          "lif-florence-dolphyne",
+          "lif-osei-bonsu",
+          "lif-thomas-birch-freeman",
+          "lif-isaac-kobina-abban",
+          "lif-joyce-bamford-addo",
+          "lif-kwame-anthony-appiah",
+          "lif-raphael-armattoe",
+          "lif-nana-araba-apt",
+          "lif-david-asante",
+          "lif-kwame-bediako",
+          "lif-peggy-appiah",
+          "lif-joe-de-graft",
+          "lif-kojo-laing",
+          "lif-amu-djoleto",
+          "lif-kofi-anyidoho",
+          "lif-pak-aboagye",
+          "lif-abena-busia",
+          "lif-gladys-casely-hayford",
+          "lif-margaret-busby",
+          "lif-elizabeth-sey",
+          "lif-ghartey-iv",
+          "lif-fa-jantuah",
+          "lif-kayper-mensah",
+          "lif-jane-opoku-agyemang",
+          "lif-lydia-lariba-bawa",
+          "lif-kwadzo-senanu",
+          "lif-margaret-safo",
+          "lif-william-ansah-sessarakoo",
+          "lif-george-emil-eminsang",
+          "lif-j-k-okine",
+          "lif-padmore-enyonam-agbemabiese",
+          "kng-denkyira",
+          "kng-nzema",
+          "kng-okyeame",
+          "kng-komenda-wars",
+          "kng-prampram",
+          "kng-eguafo",
+          "kng-mankessim",
+          "kng-shama",
+          "kng-battle-of-anomabo-1806",
+          "kng-anomabo",
+          "kng-manowota-war-1782",
+          "kng-morck-krobo-expedition",
+          "nat-royal-antelope",
+          "nat-maxwells-duiker",
+          "nat-potto",
+          "nat-senna-alata",
+          "nat-papao",
+          "nat-accra-copal",
+          "nat-red-silk-cotton-tree",
+          "nat-mango",
+          "dat-afrobarometer",
+          "sch-university-of-cape-coast",
+          "sch-akrokerri-college-of-education",
+          "sch-al-faruq-college-of-education",
+          "sch-anglican-senior-high-school-kumasi",
+          "sch-tamale-senior-high-school",
+          "lng-akuapem-twi",
+          "lng-fante",
+          "lng-ghanaian-pidgin",
+          "lng-arabic",
+          "lng-french",
+          "lng-africa-alphabet",
+          "his-dutch-gold-coast",
+          "his-swedish-gold-coast",
+          "his-royal-african-company",
+          "his-holmes-expedition-1664",
+          "his-native-jurisdiction-ordinance-1883",
+          "his-asante-conquest-of-akyem-1742",
+          "wrd-chale",
+          "wrd-julie",
+          "wrd-charley-wote",
+          "wrd-akwaaba",
+          "wrd-you-are-welcome",
+          "wrd-im-coming",
+          "wrd-ei",
+          "wrd-abi",
+          "wrd-abrokyire",
+          "wrd-obroni",
+          "wrd-obibini",
+          "wrd-broni-wawu",
+          "wrd-kwasi-broni",
+          "wrd-dumsor",
+          "wrd-light",
+          "wrd-trotro",
+          "wrd-mate",
+          "wrd-chop",
+          "wrd-chop-bar",
+          "wrd-chop-money",
+          "wrd-chop-box",
+          "wrd-small-chops",
+          "wrd-chop-chop",
+          "wrd-wahala",
+          "wrd-palaver",
+          "wrd-dash",
+          "wrd-sabi",
+          "wrd-pikin",
+          "wrd-comot",
+          "wrd-abeg",
+          "wrd-sef",
+          "wrd-plas",
+          "wrd-dey",
+          "wrd-go-pidgin",
+          "wrd-fit",
+          "wrd-paa",
+          "wrd-koraa",
+          "wrd-aba",
+          "wrd-galamsey",
+          "wrd-galamseyer",
+          "wrd-burger",
+          "wrd-been-to",
+          "wrd-boss",
+          "wrd-aunty",
+          "wrd-uncle",
+          "wrd-maame",
+          "wrd-old-lady",
+          "wrd-master",
+          "wrd-senior",
+          "wrd-brother",
+          "wrd-big-man",
+          "wrd-osofo",
+          "wrd-please",
+          "wrd-greet",
+          "wrd-ete-sen",
+          "wrd-beg-for-the-road",
+          "wrd-see-ourselves",
+          "wrd-take-time",
+          "wrd-knocking",
+          "wrd-outdooring",
+          "wrd-day-name",
+          "wrd-function",
+          "wrd-funeral",
+          "wrd-stranger",
+          "wrd-joking-relations",
+          "wrd-borrow",
+          "wrd-branch",
+          "wrd-curve",
+          "wrd-climb",
+          "wrd-dropping",
+          "wrd-pick",
+          "wrd-perch",
+          "wrd-stay",
+          "wrd-reach",
+          "wrd-off",
+          "wrd-small-small",
+          "wrd-sharp-sharp",
+          "wrd-one-time",
+          "wrd-big-big",
+          "wrd-as-for",
+          "wrd-vex",
+          "wrd-humbug",
+          "wrd-bluff",
+          "wrd-chew",
+          "wrd-booklong",
+          "wrd-condemn",
+          "wrd-vulcaniser",
+          "wrd-chemical-seller",
+          "wrd-comm-centre",
+          "wrd-pass-out",
+          "wrd-sand-winning",
+          "wrd-lorry",
+          "wrd-bookman",
+          "wrd-mammy-wagon",
+          "wrd-one-man-one-seat",
+          "wrd-articulator",
+          "wrd-means",
+          "wrd-balance",
+          "wrd-reduce",
+          "wrd-husband",
+          "wrd-cedi",
+          "wrd-lampo",
+          "wrd-control-price",
+          "wrd-moon-die",
+          "wrd-susu",
+          "wrd-chamber-and-hall",
+          "wrd-compound-house",
+          "wrd-boys-quarters",
+          "wrd-coalpot",
+          "wrd-kvip",
+          "wrd-louvre-blades",
+          "wrd-pomade",
+          "wrd-maggi",
+          "wrd-head-pad",
+          "wrd-cutlass",
+          "wrd-star-screwdriver",
+          "wrd-mineral",
+          "wrd-swallow",
+          "wrd-soup",
+          "wrd-face-the-wall",
+          "wrd-chop-time",
+          "wrd-akpeteshie",
+          "wrd-olonka",
+          "wrd-mobisquad",
+          "wrd-churile",
+          "wrd-kayayei",
+          "wrd-zongo",
+          "wrd-ayekoo",
+          "wrd-kakra",
+          "wrd-konkonsa",
+          "wrd-basabasa",
+          "wrd-nkyenkyema",
+          "wrd-koliko",
+          "wrd-tupaya",
+          "wrd-wanzam",
+          "wrd-sakora",
+          "wrd-juju",
+          "wrd-oga",
+          "wrd-kai",
+          "wrd-kabako",
+          "wrd-how",
+          "wrd-you-will-see",
+          "wrd-unless-god",
+          "wrd-onyame",
+          "wrd-sorry",
+          "wrd-wonderful",
+          "wrd-yoo",
+          "wrd-ibi-so",
+          "wrd-adjei",
+          "wrd-sssst",
+          "wrd-look-ooo",
+          "wrd-modin-sane",
+          "wrd-cho-boi",
+          "wrd-papaapa",
+          "wrd-hmmm",
+          "wrd-enstool",
+          "wrd-enskin",
+          "wrd-ghana-must-go",
+          "wrd-veronica-bucket",
+          "wrd-spirit-child",
+          "wrd-four-eyes",
+          "wrd-cine",
+          "wrd-rastah",
+          "wrd-up-and-down",
+          "wrd-kaba",
+          "wrd-skirt-and-blouse",
+          "wrd-akuffo",
+          "wrd-simpa",
+          "wrd-make-cheers",
+          "wrd-excuse-me-to-say",
+          "wrd-how-be",
+          "wrd-fos",
+          "wrd-chock",
+          "wrd-bele",
+          "wrd-belle",
+          "wrd-dab",
+          "wrd-wikit",
+          "wrd-kru-brofo",
+          "wrd-fufu-word",
+          "wrd-kenkey-word",
+          "wrd-banku-word",
+          "wrd-ampesi-word",
+          "wrd-light-soup-word",
+          "wrd-kente-word",
+          "wrd-adowa-word",
+          "wrd-kpanlogo-word",
+          "wrd-azonto-word",
+          "wrd-hiplife-word",
+          "clo-kyeretwie",
+          "clo-sitea-bekum-droba",
+          "clo-krakas",
+          "clo-ses-botlos",
+          "clo-salad",
+          "clo-odo-blade",
+          "clo-senchi-bridge",
+          "clo-koforidua-flowers",
+          "clo-ludu-dice",
+          "clo-lipstick",
+          "pln-accra",
+          "pln-la",
+          "pln-jamestown",
+          "pln-ada-foah",
+          "pln-enyiresi",
+          "pln-cape-coast",
+          "pln-saltpond",
+          "pln-sekondi",
+          "pln-takoradi",
+          "pln-bawku",
+          "pln-zebilla",
+          "pln-pawa",
+          "pln-bumbula",
+          "pln-carpenter",
+          "pln-senta",
+          "pln-chopbaase",
+          "pln-bredi",
+          "pln-topman",
+          "arc-theodore-clerk",
+          "arc-maxwell-fry",
+          "arc-jane-drew",
+          "arc-kenneth-scott",
+          "arc-drake-and-lasdun",
+          "arc-russell-house-anomabo",
+          "arc-posuban",
+          "mny-gold-dust",
+          "dia-five-men-of-shama-1555",
+          "dia-coromantee",
+          "dia-arthur-wharton",
+          "dia-ghanaians-in-nigeria",
+          "prs-gold-coast-chronicle-1890",
+          "prs-gold-coast-weekly-review",
+          "prs-christian-messenger",
+          "prs-methodist-book-depot",
+          "prs-sub-saharan-publishers",
+          "prs-elizabeth-ohene",
+          "prs-audrey-gadzekpo",
+          "wri-goody-bagre",
+          "wri-appiah-bu-me-be",
+          "wri-bosman-guinea",
+          "wri-ramseyer-four-years",
+          "wri-casely-hayford-ethiopia-unbound",
+          "wri-rattray-folk-tales",
+          "wri-dagaare-dictionary",
+          "wri-beecham-ashantee",
+          "wri-sarbah-fanti-national-constitution",
+          "wri-sekyi-blinkards",
+          "wri-rask-two-views-christiansborg",
+          "wri-christaller-locher-zimmermann-dictionary",
+          "wri-basel-english-tshi-dictionary",
+          "wri-cardinall-gold-coast-library",
+          "wri-snape-ashantee-war",
+          "wri-swanzy-trade-gold-coast",
+          "wri-villault-relation-guinee",
+          "wri-zook-royal-adventurers",
+          "wri-laing-search-sweet-country",
+          "wri-gyasi-homegoing",
+          "wri-lang-land-golden-trade",
+          "wri-kenin-ghanaian-values-in-motion",
+          "wri-asafo-adjei-ahanta-vehicle-inscriptions",
+          "wri-asafo-adjei-sekondi-vehicle-landscape",
+          "wri-kpeiku-inscriptions-gares-accra",
+          "wri-quarcoo-codeswitching-hiplife",
+          "wri-bame-come-to-laugh",
+          "wri-ghana-film-unit-catalogue-1958",
+          "wri-let-your-voice-be-heard",
+          "wri-awoonor-messages",
+          "wri-haas-afa-ajura-biography",
+          "wri-wiafe-colonial-education-1919-1927"
+        ]
+      }
     },
     {
       "id": "lng-ghanaian-pidgin",
@@ -6695,7 +9857,20 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/ghanaian-pidgin/"
+      "externalIds": {
+        "wikidata": "Q5555465",
+        "iso639_3": "gpe",
+        "glottolog": "ghan1244"
+      },
+      "url": "https://ghanacommons.org/languages/ghanaian-pidgin/",
+      "linkedFrom": {
+        "related": [
+          "lng-ghanaian-english",
+          "wrd-kru-brofo",
+          "wri-yakpo-indigenization-ghanaian-pidgin",
+          "wri-amoako-ghanaian-pidgin-english-1992"
+        ]
+      }
     },
     {
       "id": "lng-arabic",
@@ -6741,7 +9916,32 @@
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
       ],
-      "url": "https://ghanacommons.org/languages/arabic/"
+      "url": "https://ghanacommons.org/languages/arabic/",
+      "linkedFrom": {
+        "related": [
+          "rec-aodl-husan-zakaria-umar",
+          "flm-gbc",
+          "lif-afa-ajura",
+          "lif-osman-sharubutu",
+          "lif-osei-bonsu",
+          "lif-abdul-wahab-adam",
+          "sch-al-faruq-college-of-education",
+          "sch-ghana-lebanon-islamic-school",
+          "lng-dagbani",
+          "lng-tem",
+          "lng-hausa",
+          "lng-fulfulde",
+          "lng-dyula",
+          "lng-ajami",
+          "wrd-wahala",
+          "clo-gbagno",
+          "pln-nima",
+          "pln-nsawkaw",
+          "wri-wilks-asante",
+          "wri-dupuis-journal",
+          "wri-rattray-hausa-folklore"
+        ]
+      }
     },
     {
       "id": "lng-french",
@@ -6783,7 +9983,97 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/french/"
+      "url": "https://ghanacommons.org/languages/french/",
+      "linkedFrom": {
+        "related": [
+          "ppl-gyaman",
+          "ppl-agotime",
+          "prv-ga-dse-na",
+          "food-plantain-kinds",
+          "plc-fort-william-anomabu",
+          "plc-fort-vredenburgh",
+          "rec-1952-movietone-famechon-ankrah",
+          "rec-1957-ina-ghana-independence",
+          "rec-1958-ina-guinea-ghana-union",
+          "rec-1994-ina-coffins-to-order",
+          "rec-1995-ina-the-golden-stool",
+          "rec-2008-ina-ghana-love-of-football",
+          "spt-marcel-desailly",
+          "mus-michael-amissah",
+          "mus-alliance-francaise-accra",
+          "mus-selina-boateng",
+          "flm-sean-graham",
+          "flm-gbc",
+          "flm-ura-radio",
+          "flm-volta-star",
+          "flm-twin-city-radio",
+          "flm-radio-bar",
+          "flm-ankobra-fm",
+          "flm-potomanto",
+          "dnc-adzogbo",
+          "lif-annie-jiagge",
+          "lif-hilla-limann",
+          "lif-thomas-mensah",
+          "lif-senyo-antor",
+          "lif-aba-andam",
+          "lif-raphael-armattoe",
+          "lif-vida-yeboah",
+          "lif-kwame-bediako",
+          "lif-chapman-nyaho",
+          "lif-fathia-nkrumah",
+          "lif-appiah-menka",
+          "lif-jane-opoku-agyemang",
+          "lif-margaret-ivy-amoakohene",
+          "lif-joseph-kofi-adda",
+          "lif-essi-matilda-forster",
+          "lif-nana-aba-appiah-amfo",
+          "lif-william-ansah-sessarakoo",
+          "kng-gyaman",
+          "kng-komenda-wars",
+          "kng-northern-territories-protectorate",
+          "kng-togoland-plebiscite-1956",
+          "kng-zabarma-raids",
+          "nat-asantemanso",
+          "sch-mount-mary-college-of-education",
+          "sch-accra-technical-training-center",
+          "sch-bishop-herman-college",
+          "lng-anufo",
+          "lng-adele",
+          "lng-ghanaian-english",
+          "lng-arabic",
+          "his-brandenburger-gold-coast",
+          "his-danish-forts-sold-1850",
+          "his-german-togoland",
+          "his-cocoa-boom",
+          "his-samori-at-wa-1897",
+          "his-togoland-campaign-1914",
+          "his-british-togoland",
+          "his-ewe-unification-movement",
+          "his-togoland-congress",
+          "his-ghana-guinea-union-1958",
+          "his-milner-simon-declaration-1919",
+          "wrd-lampo",
+          "wrd-juju",
+          "pln-pina",
+          "mny-togo-occupation-overprints",
+          "dia-george-padmore",
+          "dia-bill-sutherland",
+          "dia-sahara-protest-team",
+          "dia-yaa-gyasi",
+          "prs-mia-holo",
+          "wri-bonnat-achantis",
+          "wri-binger-niger-golfe",
+          "wri-cardinall-gold-coast-library",
+          "wri-calvert-togoland",
+          "wri-villault-relation-guinee",
+          "wri-tauxier-noir-de-bondoukou",
+          "wri-moberly-military-operations-togoland",
+          "wri-martin-togo-et-cameroun",
+          "wri-kpeiku-inscriptions-gares-accra",
+          "wri-de-surgy-ewe-widowhood",
+          "wri-cogneau-moradi-borders-that-divide"
+        ]
+      }
     },
     {
       "id": "lng-ghanaian-sign-language",
@@ -6842,7 +10132,23 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/ghanaian-sign-language/"
+      "externalIds": {
+        "wikidata": "Q35289",
+        "iso639_3": "gse",
+        "glottolog": "ghan1235"
+      },
+      "url": "https://ghanacommons.org/languages/ghanaian-sign-language/",
+      "linkedFrom": {
+        "related": [
+          "rec-gsl-alphabet-2024",
+          "rec-gsl-greetings-2021",
+          "rec-gsl-festivals-2026",
+          "rec-2026-gsl-universities-in-ghana",
+          "sch-demonstration-school-for-the-deaf",
+          "lng-adamorobe-sign-language",
+          "lng-nanabin-sign-language"
+        ]
+      }
     },
     {
       "id": "lng-adamorobe-sign-language",
@@ -6902,7 +10208,18 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/adamorobe-sign-language/"
+      "externalIds": {
+        "wikidata": "Q27709",
+        "iso639_3": "ads",
+        "glottolog": "adam1238"
+      },
+      "url": "https://ghanacommons.org/languages/adamorobe-sign-language/",
+      "linkedFrom": {
+        "related": [
+          "lng-ghanaian-sign-language",
+          "lng-nanabin-sign-language"
+        ]
+      }
     },
     {
       "id": "lng-nanabin-sign-language",
@@ -6945,7 +10262,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/nanabin-sign-language/"
+      "externalIds": {
+        "wikidata": "Q6962330",
+        "glottolog": "nana1261"
+      },
+      "url": "https://ghanacommons.org/languages/nanabin-sign-language/",
+      "linkedFrom": {
+        "related": [
+          "lng-ghanaian-sign-language",
+          "lng-adamorobe-sign-language"
+        ]
+      }
     },
     {
       "id": "lng-africa-alphabet",
@@ -7007,7 +10334,14 @@
           "license": "Public domain in the United States (published before 1931)"
         }
       ],
-      "url": "https://ghanacommons.org/languages/africa-alphabet/"
+      "url": "https://ghanacommons.org/languages/africa-alphabet/",
+      "linkedFrom": {
+        "related": [
+          "lng-ewe",
+          "lng-dagbani",
+          "lng-ghanaian-language-orthographies"
+        ]
+      }
     },
     {
       "id": "lng-ajami",
@@ -7069,7 +10403,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/ajami/"
+      "url": "https://ghanacommons.org/languages/ajami/",
+      "linkedFrom": {
+        "related": [
+          "lng-dagbani",
+          "lng-hausa",
+          "lng-fulfulde",
+          "lng-dyula",
+          "lng-arabic"
+        ]
+      }
     },
     {
       "id": "lng-akan-orthography",
@@ -7117,7 +10460,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/languages/akan-orthography/"
+      "url": "https://ghanacommons.org/languages/akan-orthography/",
+      "linkedFrom": {
+        "related": [
+          "lng-akan",
+          "lng-asante-twi",
+          "lng-akuapem-twi",
+          "lng-fante",
+          "lng-ghanaian-language-orthographies"
+        ]
+      }
     },
     {
       "id": "lng-ghanaian-language-orthographies",
@@ -7189,7 +10541,25 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/languages/ghanaian-language-orthographies/"
+      "url": "https://ghanacommons.org/languages/ghanaian-language-orthographies/",
+      "linkedFrom": {
+        "related": [
+          "lng-asante-twi",
+          "lng-akuapem-twi",
+          "lng-fante",
+          "lng-ewe",
+          "lng-ga",
+          "lng-dangme",
+          "lng-dagbani",
+          "lng-dagaare",
+          "lng-gonja",
+          "lng-kasem",
+          "lng-nzema",
+          "lng-ahanta",
+          "lng-africa-alphabet",
+          "lng-akan-orthography"
+        ]
+      }
     }
   ]
 }

@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "writings",
   "count": 614,
-  "generatedAt": "2026-12-23T23:28:35.515Z",
+  "generatedAt": "2026-12-24T01:31:50.128Z",
   "data": [
     {
       "id": "wri-bowdich-mission",
@@ -38,7 +38,14 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/missionfromcapec00bowd"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "clo-bowdich-adinkra-cloth",
+          "pln-boinzan",
+          "wri-bowdich-essay-superstitions"
+        ]
+      }
     },
     {
       "id": "wri-reindorf-history",
@@ -77,7 +84,18 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/historyofgoldcoa00rein"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-carl-christian-reindorf",
+          "lif-christian-jacob-protten",
+          "pln-accra",
+          "pln-nungua",
+          "pln-ada-foah",
+          "pln-asokore-mampong",
+          "pln-adukrom"
+        ]
+      }
     },
     {
       "id": "wri-sarbah-fanti-laws",
@@ -108,7 +126,17 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/fanticustomaryla00sarb"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-fante-tsir-nsa",
+          "lif-mensah-sarbah",
+          "his-arps-founded",
+          "prs-gold-coast-people",
+          "wri-sarbah-fanti-law-report",
+          "wri-entsie-fante-marriage"
+        ]
+      }
     },
     {
       "id": "wri-casely-hayford-institutions",
@@ -141,7 +169,19 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/goldcoastnativei00hayfiala"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-fante-tsir-nsa",
+          "lif-casely-hayford",
+          "kng-bond-of-1844",
+          "kng-fante-confederacy",
+          "his-arps-founded",
+          "his-native-jurisdiction-ordinance-1883",
+          "prs-gold-coast-leader",
+          "wri-casely-hayford-land-question"
+        ]
+      }
     },
     {
       "id": "wri-spieth-ewe-stamme",
@@ -170,7 +210,21 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/dieewestmmemater00spie"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-anlo-mawu-trowo",
+          "cus-asogli-ho-marriage",
+          "cus-asogli-ho-king-installation",
+          "lng-ewe",
+          "lng-ho-ewe",
+          "his-german-togoland",
+          "pln-ho",
+          "wri-spieth-die-eweer",
+          "wri-spieth-rechtsanschauungen",
+          "wri-spieth-krankenbehandlung"
+        ]
+      }
     },
     {
       "id": "wri-rattray-ashanti",
@@ -207,7 +261,32 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/ashanti0000ratt"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "prv-ewe-abobogo",
+          "prv-twi-wo-ni-di-hia",
+          "prv-twi-odehyee-akoa",
+          "prv-twi-ohiani-dabere",
+          "prv-ga-gbobilo",
+          "prv-twi-onankanini",
+          "prv-twi-owo-nka",
+          "prv-twi-owo-hama",
+          "rec-1921-pitt-rivers-rattray-adae",
+          "cus-akan-oware",
+          "cus-asante-onyame",
+          "cus-asante-abosom",
+          "cus-asante-ntoro",
+          "cus-asante-abusua-inheritance",
+          "cus-asante-asase-yaa-thursday",
+          "gam-oware",
+          "kng-asante",
+          "nat-abusua-animals",
+          "nat-royal-python",
+          "nat-pra-river",
+          "nat-tano-river"
+        ]
+      }
     },
     {
       "id": "wri-rattray-hinterland",
@@ -256,7 +335,22 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/in.ernet.dli.2015.118693"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-talensi-marriage",
+          "cus-nankani-marriage",
+          "cus-kusasi-sul",
+          "cus-dagaaba-po-kyerebo",
+          "cus-wala-sandano",
+          "cus-mamprusi-marriage",
+          "cus-sissala-marriage",
+          "cus-kasena-fera-marriage",
+          "cus-birifor-lobi-cross-cousin-marriage",
+          "cus-mamprusi-nayiri-enskinment",
+          "nat-west-african-crocodile"
+        ]
+      }
     },
     {
       "id": "wri-field-ga-religion",
@@ -293,7 +387,12 @@
           "institution": "Cambridge Core",
           "url": "https://www.cambridge.org/core/journals/africa/article/religion-and-medicine-of-the-ga-people-by-m-j-field-london-oxford-university-press-1937-pp-xii-214-17s-6d/86EA9D37899972D0BBB1ABFA54144C6C"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-ga-wulomo-jemawoji"
+        ]
+      }
     },
     {
       "id": "wri-nketia-drumming",
@@ -328,7 +427,13 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/drumminginakanco0000jhnk"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dnc-adowa",
+          "lif-kwabena-nketia"
+        ]
+      }
     },
     {
       "id": "wri-antubam-heritage",
@@ -355,7 +460,13 @@
           "institution": "Open Library",
           "url": "https://openlibrary.org/works/OL7380172W"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-kofi-antubam",
+          "wri-hagan-akan-colour-symbolism"
+        ]
+      }
     },
     {
       "id": "wri-kyerematen-panoply",
@@ -387,7 +498,13 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/bwb_KS-300-191"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "flm-sam-aryeetey",
+          "lif-aay-kyerematen"
+        ]
+      }
     },
     {
       "id": "wri-goody-bagre",
@@ -419,7 +536,12 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/mythofbagre0000good"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-dagaare"
+        ]
+      }
     },
     {
       "id": "wri-awoonor-guardians",
@@ -450,7 +572,17 @@
           "institution": "Open Library",
           "url": "https://openlibrary.org/works/OL16740643W"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "rec-1978-uw-awoonor-songs-of-the-village",
+          "rec-1978-uw-awoonor-poetry-and-comments",
+          "cus-anlo-funeral",
+          "lif-kofi-awoonor",
+          "lng-ewe",
+          "wri-awoonor-night-of-my-blood"
+        ]
+      }
     },
     {
       "id": "wri-wilks-asante",
@@ -486,7 +618,12 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/asanteinnineteen0000wilk"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "kng-asante"
+        ]
+      }
     },
     {
       "id": "wri-sutherland-anansewa",
@@ -515,7 +652,18 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/marriageofananse0000efua"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "rec-2012-abibigromma-marriage-of-anansewa",
+          "cus-akan-anansesem",
+          "flm-drama-studio",
+          "flm-kodzidan",
+          "flm-abibigromma",
+          "lif-efua-sutherland",
+          "wri-sutherland-edufa"
+        ]
+      }
     },
     {
       "id": "wri-chernoff-rhythm",
@@ -555,7 +703,14 @@
           "institution": "Cambridge Core",
           "url": "https://www.cambridge.org/core/journals/asa-review-of-books/article/john-miller-chernoff-african-rhythm-and-african-sensibility-aesthetics-and-social-action-in-african-musical-idioms-chicago-and-london-the-university-of-chicago-press-1979-xvii-261-pp-plates-appendix-notes-bibliography-index-2000/C65CAE97F6463B496EE3096D6833C8CC"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-alhaji-ibrahim-abdulai",
+          "mus-master-drummers-of-dagbon",
+          "mus-gideon-alorwoyie"
+        ]
+      }
     },
     {
       "id": "wri-buah-history",
@@ -616,7 +771,13 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/wrappedinpridegh00ross"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "crf-asante-kente-weaving",
+          "dia-kente-stoles"
+        ]
+      }
     },
     {
       "id": "wri-appiah-bu-me-be",
@@ -656,7 +817,13 @@
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Peggy_Appiah"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "prv-twi-ohiani-gyaaseni",
+          "lng-akan"
+        ]
+      }
     },
     {
       "id": "wri-osseo-asare-ghana-cookbook",
@@ -724,7 +891,12 @@
           "url": "https://en.wikipedia.org/wiki/Willem_Bosman",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "nat-royal-antelope"
+        ]
+      }
     },
     {
       "id": "wri-barbot-guinea",
@@ -783,7 +955,12 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/anaccountgoldco01meregoog"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "his-african-company-of-merchants"
+        ]
+      }
     },
     {
       "id": "wri-hutton-voyage",
@@ -855,7 +1032,12 @@
           "url": "https://en.wikipedia.org/wiki/Joseph_Dupuis",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "pln-assin-praso"
+        ]
+      }
     },
     {
       "id": "wri-ricketts-ashantee-war",
@@ -922,7 +1104,12 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/eighteenyearson00cruigoog"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "his-maclean-years"
+        ]
+      }
     },
     {
       "id": "wri-zimmermann-ga-grammar",
@@ -954,7 +1141,90 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/agrammaticalske01zimmgoog"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "prv-ga-alomte-miau",
+          "prv-ga-ka-foo-loflo",
+          "prv-ga-kole-nya-nson",
+          "prv-ga-nme-kome",
+          "prv-ga-tsofatse",
+          "prv-ga-tutsofa-la",
+          "prv-ga-sikpon-gbonyo",
+          "prv-ga-blomo",
+          "prv-ga-wiemo-kpakpa",
+          "prv-ga-dse-na",
+          "prv-ga-okpongo",
+          "prv-ga-kronkron",
+          "prv-ga-okplom-ohwam",
+          "prv-ga-lilei-akpe",
+          "prv-ga-komi",
+          "prv-ga-humi-gbemo",
+          "prv-ga-dare-kome",
+          "prv-ga-adudon",
+          "prv-ga-nu-hie",
+          "prv-ga-ona-mliwo",
+          "prv-ga-olilei-osa",
+          "prv-ga-kokonte",
+          "prv-ga-akpokplonto-ela",
+          "prv-ga-taoomi-nakai",
+          "prv-ga-akpokplonto-tso",
+          "prv-ga-mo-enyee-mo",
+          "prv-ga-nanyo-kpakpa",
+          "prv-ga-enadsi-ntiblii",
+          "prv-ga-kedsi-tso-tei",
+          "prv-ga-hatso-nokotso",
+          "prv-ga-kedshomo",
+          "prv-ga-ohiafo-ebuu-man",
+          "prv-ga-nudso-gon",
+          "prv-ga-mokome-man",
+          "prv-ga-ohiafo-ble",
+          "prv-ga-adeda-kuku",
+          "prv-ga-to-gbonyo",
+          "prv-ga-bai-enyo",
+          "prv-ga-sasabonsam",
+          "prv-ga-mantsebii",
+          "prv-ga-alomte-nyon",
+          "prv-ga-kploto-klan",
+          "prv-ga-afi-mitsere",
+          "prv-ga-enadsi-fa",
+          "prv-ga-sisa-ode",
+          "prv-ga-alanmali",
+          "prv-ga-ofoi-yitson",
+          "prv-ga-floto-wei",
+          "prv-ga-la-lilei",
+          "prv-ga-sadso-abono",
+          "prv-ga-oda-musunko",
+          "prv-ga-tui",
+          "prv-ga-bonso",
+          "prv-ga-anyiee-flo",
+          "prv-ga-gbekebii-mititi",
+          "prv-ga-tsile",
+          "prv-ga-nine-se-koko",
+          "prv-ga-toii-enyo",
+          "prv-ga-gbeke-nyonmo",
+          "prv-ga-gbo-hinmeii",
+          "prv-ga-abrotsiri",
+          "prv-ga-yitso-nakutso",
+          "prv-ga-tonye",
+          "prv-ga-dun-yo",
+          "prv-ga-blo-momo",
+          "prv-ga-sio-tamii",
+          "prv-ga-dsu-kome",
+          "prv-ga-fa-tsio-fa",
+          "prv-ga-tso-wo-bu",
+          "prv-ga-atere",
+          "prv-ga-ho-lei",
+          "prv-ga-nine-lakaa",
+          "prv-ga-gbomo-fon",
+          "lng-ga",
+          "pln-tema",
+          "pln-teshie",
+          "pln-kpong",
+          "wri-ga-bible-1907",
+          "wri-burton-wit-and-wisdom"
+        ]
+      }
     },
     {
       "id": "wri-horton-west-african-countries",
@@ -996,7 +1266,12 @@
           "institution": "HathiTrust Digital Library",
           "url": "https://catalog.hathitrust.org/Record/100732043"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "wri-horton-physical-medical-climate"
+        ]
+      }
     },
     {
       "id": "wri-reade-ashantee-campaign",
@@ -1029,7 +1304,12 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/cu31924090934690"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "kng-sagrenti-war"
+        ]
+      }
     },
     {
       "id": "wri-boyle-fanteeland",
@@ -1095,7 +1375,12 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/coomassiemagdala00stan"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "kng-sagrenti-war"
+        ]
+      }
     },
     {
       "id": "wri-ramseyer-four-years",
@@ -1135,7 +1420,12 @@
           "url": "https://en.wikipedia.org/wiki/Fritz_Ramseyer",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "kng-kwahu"
+        ]
+      }
     },
     {
       "id": "wri-christaller-grammar",
@@ -1175,7 +1465,14 @@
           "url": "https://en.wikipedia.org/wiki/Johann_Gottlieb_Christaller",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-akan",
+          "lng-akuapem-twi",
+          "wri-bellon-tshi-lessons"
+        ]
+      }
     },
     {
       "id": "wri-christaller-dictionary",
@@ -1210,7 +1507,16 @@
           "url": "https://en.wikipedia.org/wiki/Johann_Gottlieb_Christaller",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-akan-bronya",
+          "cus-akan-awoda",
+          "nat-colobus-monkey",
+          "lng-akan",
+          "wri-basel-english-tshi-dictionary"
+        ]
+      }
     },
     {
       "id": "wri-ellis-land-of-fetish",
@@ -1344,7 +1650,14 @@
           "url": "https://en.wikipedia.org/wiki/Alfred_Burdon_Ellis",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-asante-onyame",
+          "pln-kokofu",
+          "pln-kormantse"
+        ]
+      }
     },
     {
       "id": "wri-ellis-ewe-speaking",
@@ -1493,7 +1806,16 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/downfallofprempe00baderich"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-prempeh-i",
+          "lif-kweku-andoh",
+          "kng-exile-of-prempeh",
+          "wri-musgrave-to-kumassi-with-scott",
+          "wri-burleigh-two-campaigns"
+        ]
+      }
     },
     {
       "id": "wri-freeman-ashanti-jaman",
@@ -1561,7 +1883,13 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/goldcoastpastpre00macduoft"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "pln-accra",
+          "pln-abokobi"
+        ]
+      }
     },
     {
       "id": "wri-kemp-nine-years",
@@ -1662,7 +1990,12 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/northern-territories-gold-coast-1899"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "kng-northern-territories-protectorate"
+        ]
+      }
     },
     {
       "id": "wri-armitage-ashanti-campaign",
@@ -1702,7 +2035,13 @@
           "url": "https://en.wikipedia.org/wiki/War_of_the_Golden_Stool",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-yaa-asantewaa",
+          "kng-yaa-asantewaa-war"
+        ]
+      }
     },
     {
       "id": "wri-hodgson-siege-of-kumassi",
@@ -1741,7 +2080,13 @@
           "url": "https://en.wikipedia.org/wiki/War_of_the_Golden_Stool",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-yaa-asantewaa",
+          "wri-correspondence-ashanti-war-1900"
+        ]
+      }
     },
     {
       "id": "wri-biss-relief-of-kumasi",
@@ -1779,7 +2124,14 @@
           "url": "https://en.wikipedia.org/wiki/War_of_the_Golden_Stool",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-yaa-asantewaa",
+          "pln-dompoase-adansi",
+          "wri-willcocks-kabul-to-kumassi"
+        ]
+      }
     },
     {
       "id": "wri-westermann-ewe-grammatik",
@@ -1814,7 +2166,14 @@
           "url": "https://en.wikipedia.org/wiki/Diedrich_Hermann_Westermann",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-ewe",
+          "wri-westermann-worterbuch-ewe",
+          "wri-westermann-gbesela-yeye"
+        ]
+      }
     },
     {
       "id": "wri-casely-hayford-ethiopia-unbound",
@@ -1847,7 +2206,13 @@
           "url": "https://en.wikipedia.org/wiki/Ethiopia_Unbound",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-casely-hayford",
+          "wri-casely-hayford-united-west-africa"
+        ]
+      }
     },
     {
       "id": "wri-fisch-nord-togo",
@@ -1882,7 +2247,12 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/nordtogoundseine00fisc"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "wri-fisch-grammatik-dagomba"
+        ]
+      }
     },
     {
       "id": "wri-claridge-history",
@@ -1909,7 +2279,12 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/cu31924088422948"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "his-british-gold-coast"
+        ]
+      }
     },
     {
       "id": "wri-rattray-ashanti-proverbs",
@@ -1947,7 +2322,111 @@
           "url": "https://en.wikipedia.org/wiki/Robert_Sutherland_Rattray",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "prv-twi-to-nkyene-di",
+          "prv-twi-obi-nnim-obi-kyere",
+          "prv-twi-adekyee-mu-asem",
+          "prv-twi-obi-mpe-obi-yiye",
+          "prv-twi-firaw",
+          "prv-twi-obesoa-wo",
+          "prv-twi-wobeforo-dua",
+          "prv-twi-afuw-mu",
+          "prv-twi-ahina-bo",
+          "prv-twi-kahiri",
+          "prv-twi-ahoofe-ntua-kaw",
+          "prv-twi-wohye-afiri",
+          "prv-twi-okotow-agua",
+          "prv-twi-yekum-bi",
+          "prv-twi-okwan-wunsuro",
+          "prv-twi-wadi-fo",
+          "prv-twi-wompe-no",
+          "prv-twi-osew-kete",
+          "prv-twi-ani-tra-nton",
+          "prv-twi-wunnim-asaw",
+          "prv-twi-asem-serew-su",
+          "prv-twi-asem-wobesan",
+          "prv-twi-asem-pa",
+          "prv-twi-adaka",
+          "prv-twi-orefwefwe-yere",
+          "prv-twi-aware-foforo",
+          "prv-twi-ba-bone",
+          "prv-twi-tamfo",
+          "prv-twi-tafoni",
+          "prv-twi-mawo-wo-mabere",
+          "prv-twi-nwoo-panyin",
+          "prv-twi-kwasida-dwoda",
+          "prv-twi-ohoho-akyi",
+          "prv-twi-ohoho-sika-kaw",
+          "prv-twi-ohoho-ani",
+          "prv-twi-ohoho-funu",
+          "prv-twi-ohoho-kaw",
+          "prv-twi-ohoho-abofra",
+          "prv-twi-ohoho-sunsuansu",
+          "prv-twi-ohoho-mmara",
+          "prv-twi-ahohoduan",
+          "prv-twi-aburokyiri-po",
+          "prv-twi-mpoano",
+          "prv-twi-oburoni-abantenten",
+          "prv-twi-brofo-nyansa",
+          "prv-twi-obrofotefo",
+          "prv-twi-buroni-ade",
+          "prv-twi-abibirim",
+          "prv-twi-okom-aberewa",
+          "prv-twi-okom-hoho-oda",
+          "prv-twi-okom-hoho-kurom",
+          "prv-twi-okom-akoa-hene",
+          "prv-twi-okom-ede-wo-nko",
+          "prv-twi-okom-nsa-abien",
+          "prv-twi-okom-ne-ka",
+          "prv-twi-ayaresade",
+          "prv-twi-anomdew",
+          "prv-twi-oduruyefo",
+          "prv-twi-opayare",
+          "prv-twi-ayamka",
+          "prv-twi-nnua-aduru",
+          "prv-twi-suro-nea-oben",
+          "prv-twi-kon-tia",
+          "prv-twi-dom-anim",
+          "prv-twi-nnimmo",
+          "prv-twi-guamsem",
+          "prv-twi-ahenware",
+          "prv-twi-awusin",
+          "prv-twi-wotan-nipa",
+          "prv-twi-mparunwoma",
+          "prv-twi-enworanwora",
+          "prv-twi-atamfo-abiesa",
+          "prv-twi-nkyene-mako",
+          "prv-twi-tamfo-sua-asaw",
+          "prv-twi-otan-aduru",
+          "prv-twi-wotan-wo-ni",
+          "prv-twi-yonko-amim",
+          "prv-twi-oyonko-mu",
+          "prv-twi-yonko-yonko",
+          "prv-twi-ade-to-wo-ani",
+          "prv-twi-yonko-nkyen-agoru",
+          "prv-twi-ani-bere",
+          "prv-twi-okwasea-be",
+          "prv-twi-okwasea-guan",
+          "prv-twi-okwasea-agoru",
+          "prv-twi-okwasea-fufu",
+          "prv-twi-wuresisi-kwasea",
+          "prv-twi-ntorowa",
+          "prv-twi-nyansa-nye-sika",
+          "prv-twi-pesewa-pereguan",
+          "prv-twi-anyansafo-banu-goru",
+          "prv-twi-anyansafo-mensa",
+          "prv-twi-nyansa-kotoku",
+          "prv-twi-nokware-abra",
+          "prv-twi-nkontompo-kumase",
+          "lng-akan",
+          "pln-kumasi",
+          "pln-ejura",
+          "pln-dentemanso",
+          "mny-akan-gold-weights"
+        ]
+      }
     },
     {
       "id": "wri-barker-west-african-folk-tales",
@@ -1976,7 +2455,46 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/westafricanfolkt00barkrich"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "rec-librivox-barker-01-how-we-got-the-name-spider-tales",
+          "rec-librivox-barker-02-how-wisdom-became-the-property-of-the-hu",
+          "rec-librivox-barker-03-anansi-and-nothing",
+          "rec-librivox-barker-04-thunder-and-anansi",
+          "rec-librivox-barker-06-tit-for-tat",
+          "rec-librivox-barker-11-anansi-and-the-blind-fisherman",
+          "rec-librivox-barker-17-honourable-minu",
+          "rec-librivox-barker-20-how-the-tortoise-got-its-shell",
+          "rec-librivox-barker-24-maku-mawu-and-maku-fia",
+          "rec-librivox-barker-05-why-the-lizard-continually-moves-his",
+          "rec-librivox-barker-07-why-white-ants-always-harm-man-s",
+          "rec-librivox-barker-08-the-squirrel-and-the-spider",
+          "rec-librivox-barker-09-why-we-see-ants-carrying-bundles-as-big",
+          "rec-librivox-barker-10-why-spiders-are-always-found-in-the",
+          "rec-librivox-barker-12-adzanumee-and-her-mother",
+          "rec-librivox-barker-13-the-grinding-stone-that-ground-flour-by",
+          "rec-librivox-barker-14-morning-sunrise",
+          "rec-librivox-barker-15-why-the-sea-turtle-when-caught-beats",
+          "rec-librivox-barker-16-how-beasts-and-serpents-first-came-into",
+          "rec-librivox-barker-18-why-the-moon-and-the-stars-receive",
+          "rec-librivox-barker-19-ohia-and-the-thieving-deer",
+          "rec-librivox-barker-21-the-hunter-and-the-tortoise",
+          "rec-librivox-barker-22-kwofi-and-the-gods",
+          "rec-librivox-barker-23-the-lion-and-the-wolf",
+          "rec-librivox-barker-25-the-robber-and-the-old-man",
+          "rec-librivox-barker-26-the-leopard-and-the-ram",
+          "rec-librivox-barker-27-why-the-leopard-can-only-catch-prey-on",
+          "rec-librivox-barker-28-quarcoo-bah-boni-the-bad-boy",
+          "rec-librivox-barker-29-king-chameleon-and-the-animals",
+          "rec-librivox-barker-30-to-lose-an-elephant-for-the-sake-of-a",
+          "rec-librivox-barker-31-the-ungrateful-man",
+          "rec-librivox-barker-32-why-tigers-never-attack-men-unless-they",
+          "rec-librivox-barker-33-the-omanhene-who-liked-riddles",
+          "rec-librivox-barker-34-how-mushrooms-first-grew",
+          "rec-librivox-barker-35-farmer-mybrow-and-the-fairies"
+        ]
+      }
     },
     {
       "id": "wri-cardinall-natives-northern-territories",
@@ -2018,7 +2536,22 @@
           "url": "https://en.wikipedia.org/wiki/Allan_Wolsey_Cardinall",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-konkomba-gnani-tindang",
+          "cus-kasena-paga-crocodiles",
+          "cus-nankani-tingani",
+          "cus-nankani-bakologo",
+          "cus-kasena-duatu",
+          "cus-nankani-marriage",
+          "cus-kasena-fera-marriage",
+          "kng-northern-territories-protectorate",
+          "nat-west-african-crocodile",
+          "nat-hippopotamus",
+          "pln-navrongo"
+        ]
+      }
     },
     {
       "id": "wri-fuller-vanished-dynasty",
@@ -2051,7 +2584,12 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/avanisheddynast00fullgoog"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-osei-tutu"
+        ]
+      }
     },
     {
       "id": "wri-rattray-law-constitution",
@@ -2089,7 +2627,25 @@
           "url": "https://en.wikipedia.org/wiki/Robert_Sutherland_Rattray",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-asante-tiri-nsa",
+          "cus-asante-kuna-awadie",
+          "cus-asante-abusua-inheritance",
+          "cus-asante-enstoolment",
+          "cus-asante-ntam-oath",
+          "cus-asante-destoolment",
+          "kng-asante",
+          "kng-akan-divisional-chiefs",
+          "nat-abusua-animals",
+          "his-native-administration-ordinance-1927",
+          "pln-kumasi",
+          "pln-kumawu",
+          "pln-juaben",
+          "pln-asumegya"
+        ]
+      }
     },
     {
       "id": "wri-rattray-folk-tales",
@@ -2128,7 +2684,15 @@
           "url": "https://en.wikipedia.org/wiki/Robert_Sutherland_Rattray",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-akan-anansesem",
+          "nat-colobus-monkey",
+          "lng-asante-twi",
+          "wri-mireku-gyimah-akan-folktale"
+        ]
+      }
     },
     {
       "id": "wri-field-akim-kotoku",
@@ -2165,7 +2729,13 @@
           "institution": "Royal Anthropological Institute",
           "url": "https://fagg.therai.org.uk/catalogue.php?action=downloadpublication&mimetype=application%2Fpdf&publication_id=569"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-akyem-kotoku-installation",
+          "pln-kotokuom"
+        ]
+      }
     },
     {
       "id": "wri-drummers-testament",
@@ -2207,7 +2777,19 @@
           "institution": "A Drummer's Testament",
           "url": "https://www.adrummerstestament.com/Co-authors.html"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-dagomba-salinli",
+          "cus-dagomba-funeral",
+          "cus-dagomba-ya-na-enskinment",
+          "mus-gonje",
+          "mus-alhaji-ibrahim-abdulai",
+          "mus-master-drummers-of-dagbon",
+          "kng-dagbon",
+          "lng-dagbani"
+        ]
+      }
     },
     {
       "id": "wri-ampene-engaging-modernity",
@@ -2283,7 +2865,13 @@
           "url": "https://en.wikipedia.org/wiki/J._H._Kwabena_Nketia",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-choral-music",
+          "lif-kwabena-nketia"
+        ]
+      }
     },
     {
       "id": "wri-kallinen-divine-rulers",
@@ -2315,7 +2903,12 @@
           "institution": "OAPEN Library",
           "url": "https://library.oapen.org/handle/20.500.12657/32127"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "wri-kallinen-independence-day-libation"
+        ]
+      }
     },
     {
       "id": "wri-ghanaian-linguistics-nexus",
@@ -2378,7 +2971,12 @@
           "institution": "Zenodo",
           "url": "https://zenodo.org/records/23072105"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-kusaal"
+        ]
+      }
     },
     {
       "id": "wri-dagaare-dictionary",
@@ -2411,7 +3009,13 @@
           "institution": "Zenodo",
           "url": "https://zenodo.org/records/5154710"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-dagaaba-badere-senselma",
+          "lng-dagaare"
+        ]
+      }
     },
     {
       "id": "wri-beecham-ashantee",
@@ -2451,7 +3055,12 @@
           "url": "https://en.wikipedia.org/wiki/John_Beecham",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "his-maclean-years"
+        ]
+      }
     },
     {
       "id": "wri-freeman-journal",
@@ -2494,7 +3103,13 @@
           "institution": "University of Notre Dame Library",
           "url": "https://findit.library.nd.edu/Record/000148046"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "wri-milum-thomas-birch-freeman",
+          "wri-freeman-missions-western-africa"
+        ]
+      }
     },
     {
       "id": "wri-sarbah-fanti-national-constitution",
@@ -2539,7 +3154,15 @@
           "institution": "African Union Commission Library",
           "url": "https://library.au.int/fanti-national-constitution-short-treatise-constitution-and-government-fanti-asanti-and-other-akan-4"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-fante-tsir-nsa",
+          "lif-mensah-sarbah",
+          "kng-bond-of-1844",
+          "kng-fante-confederacy"
+        ]
+      }
     },
     {
       "id": "wri-rattray-religion-art",
@@ -2577,7 +3200,12 @@
           "url": "https://en.wikipedia.org/wiki/Robert_Sutherland_Rattray",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-asante-abosom"
+        ]
+      }
     },
     {
       "id": "wri-ward-history-gold-coast",
@@ -2602,7 +3230,12 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/historyofgoldcoa0000wefw"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "his-british-gold-coast"
+        ]
+      }
     },
     {
       "id": "wri-bourret-gold-coast",
@@ -2629,7 +3262,12 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/goldcoastsurveyo0000fmbo"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-census-gold-coast-1891-1931"
+        ]
+      }
     },
     {
       "id": "wri-apter-gold-coast-transition",
@@ -2706,7 +3344,15 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/ghanaautobiograp0000nkru"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "rec-1957-nkrumah-midnight-speech-park",
+          "lif-kwame-nkrumah",
+          "his-independence-speech-1957",
+          "prs-accra-evening-news"
+        ]
+      }
     },
     {
       "id": "wri-meyerowitz-akan-of-ghana",
@@ -2797,7 +3443,12 @@
           "url": "https://en.wikipedia.org/wiki/Meyer_Fortes",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-talensi-tonnaab"
+        ]
+      }
     },
     {
       "id": "wri-field-search-for-security",
@@ -2822,7 +3473,13 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/searchforsecurit0000fiel"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-akan-nana-tongo",
+          "cus-akan-bayie"
+        ]
+      }
     },
     {
       "id": "wri-debrunner-witchcraft",
@@ -2851,7 +3508,14 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/witchcraftinghan0000hans"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-mamprusi-gambaga-sanctuary",
+          "cus-akan-bayie",
+          "wri-onyinah-akan-witchcraft"
+        ]
+      }
     },
     {
       "id": "wri-nketia-african-music-ghana",
@@ -2882,7 +3546,13 @@
           "url": "https://en.wikipedia.org/wiki/J._H._Kwabena_Nketia",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-choral-music",
+          "lif-kwabena-nketia"
+        ]
+      }
     },
     {
       "id": "wri-nkrumah-africa-must-unite",
@@ -2907,7 +3577,12 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/africamustunite00nkru"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-kwame-nkrumah"
+        ]
+      }
     },
     {
       "id": "wri-kimble-political-history",
@@ -2932,7 +3607,12 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/politicalhistory0000kimb"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "his-ncbwa-1920"
+        ]
+      }
     },
     {
       "id": "wri-huber-krobo",
@@ -2966,7 +3646,17 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/krobotraditional0000hube"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-krobo-kodaa-kpami",
+          "cus-krobo-customary-marriage",
+          "cus-manya-krobo-queen-mothers",
+          "wri-ossom-batsa-krobo-ritual",
+          "wri-brown-manya-krobo-queen-mothers",
+          "wri-afful-krobo-marriage-art"
+        ]
+      }
     },
     {
       "id": "wri-hill-migrant-cocoa-farmers",
@@ -2997,7 +3687,17 @@
           "url": "https://doi.org/10.5287/ora-e9m772kk8",
           "year": "1998"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "nat-cocoa-tree",
+          "his-cocoa-boom",
+          "his-cocoa-hold-up-1937",
+          "his-cocoa-hold-up-1930",
+          "wri-hill-gold-coast-cocoa-farmer",
+          "wri-hill-market-periodicity"
+        ]
+      }
     },
     {
       "id": "wri-lawrence-trade-castles",
@@ -3038,7 +3738,12 @@
           "url": "https://en.wikipedia.org/wiki/A._W._Lawrence",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "arc-coastal-forts-design"
+        ]
+      }
     },
     {
       "id": "wri-aidoo-dilemma-of-a-ghost",
@@ -3075,7 +3780,18 @@
           "url": "https://en.wikipedia.org/wiki/The_Dilemma_of_a_Ghost",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "externalIds": {
+        "wikidata": "Q111017277"
+      },
+      "linkedFrom": {
+        "related": [
+          "rec-2018-abibigromma-dilemma-of-a-ghost",
+          "rec-2021-abibigromma-bird-of-the-wayside",
+          "flm-abibigromma",
+          "lif-ama-ata-aidoo"
+        ]
+      }
     },
     {
       "id": "wri-bartels-ghana-methodism",
@@ -3100,7 +3816,13 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/rootsofghanameth0000bart"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "wri-west-life-journals-daniel-west",
+          "wri-fox-wesleyan-missions-west-africa"
+        ]
+      }
     },
     {
       "id": "wri-tordoff-ashanti-prempehs",
@@ -3139,7 +3861,16 @@
           "url": "https://academic.oup.com/ia/article-abstract/42/3/537/2668075?redirectedFrom=fulltext",
           "year": "1966"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "rec-2024-opemsuo-prempeh-return-centenary",
+          "lif-prempeh-i",
+          "kng-asante",
+          "kng-exile-of-prempeh",
+          "kng-asante-confederacy-restored"
+        ]
+      }
     },
     {
       "id": "wri-selormey-narrow-path",
@@ -3175,7 +3906,12 @@
           "url": "https://en.wikipedia.org/wiki/Francis_Selormey",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-francis-selormey"
+        ]
+      }
     },
     {
       "id": "wri-appiah-ananse-the-spider",
@@ -3214,7 +3950,15 @@
           "url": "https://en.wikipedia.org/wiki/Peggy_Appiah",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-akan-anansesem",
+          "flm-by-the-fireside",
+          "lif-peggy-appiah",
+          "lng-asante-twi"
+        ]
+      }
     },
     {
       "id": "wri-konadu-woman-in-her-prime",
@@ -3290,7 +4034,17 @@
           "url": "https://en.wikipedia.org/wiki/Jack_Goody",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-dagaaba-tengan",
+          "cus-birifor-shrines",
+          "cus-dagaaba-po-kyerebo",
+          "cus-dagaaba-dual-inheritance",
+          "cus-birifor-lobi-cross-cousin-marriage",
+          "wri-forkuor-bride-price-north-west"
+        ]
+      }
     },
     {
       "id": "wri-armah-beautyful-ones",
@@ -3321,7 +4075,17 @@
           "url": "https://en.wikipedia.org/wiki/The_Beautyful_Ones_Are_Not_Yet_Born",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "externalIds": {
+        "wikidata": "Q7716212"
+      },
+      "linkedFrom": {
+        "related": [
+          "lif-ayi-kwei-armah",
+          "wri-armah-fragments",
+          "wri-armah-two-thousand-seasons"
+        ]
+      }
     },
     {
       "id": "wri-levtzion-muslims-chiefs",
@@ -3351,7 +4115,13 @@
           "institution": "African Affairs, Oxford Academic",
           "url": "https://academic.oup.com/afraf/article-abstract/68/273/363/14803"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-dagomba-diviners",
+          "kng-gonja"
+        ]
+      }
     },
     {
       "id": "wri-nukunya-anlo-kinship",
@@ -3381,7 +4151,16 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/kinshipmarriagea0000nuku"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-anlo-mawu-trowo",
+          "cus-anlo-afa",
+          "cus-anlo-marriage",
+          "kng-anlo",
+          "wri-gbadagba-anlo-marriage-artifacts"
+        ]
+      }
     },
     {
       "id": "wri-dickson-historical-geography",
@@ -3466,7 +4245,13 @@
           "institution": "Fulcrum",
           "url": "https://www.fulcrum.org/concern/monographs/v118rd75g"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-john-konny",
+          "mny-manillas"
+        ]
+      }
     },
     {
       "id": "wri-aidoo-anowa",
@@ -3501,7 +4286,15 @@
           "url": "https://en.wikipedia.org/wiki/Anowa",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "externalIds": {
+        "wikidata": "Q16733351"
+      },
+      "linkedFrom": {
+        "related": [
+          "lif-ama-ata-aidoo"
+        ]
+      }
     },
     {
       "id": "wri-aidoo-no-sweetness-here",
@@ -3531,7 +4324,13 @@
           "institution": "Postcolonial Web",
           "url": "https://www.postcolonialweb.org/africa/ghana/aidoo/nosweetness1.html"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-ama-ata-aidoo",
+          "wri-aidoo-our-sister-killjoy"
+        ]
+      }
     },
     {
       "id": "wri-awoonor-this-earth",
@@ -3566,7 +4365,12 @@
           "url": "https://en.wikipedia.org/wiki/Kofi_Awoonor",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-kofi-awoonor"
+        ]
+      }
     },
     {
       "id": "wri-goody-contexts-of-kinship",
@@ -3598,7 +4402,13 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/isbn_0521085837"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-gonja-yagbonwura-rotation",
+          "kng-gonja"
+        ]
+      }
     },
     {
       "id": "wri-nketia-music-of-africa",
@@ -3629,7 +4439,13 @@
           "url": "https://en.wikipedia.org/wiki/J._H._Kwabena_Nketia",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-choral-music",
+          "lif-kwabena-nketia"
+        ]
+      }
     },
     {
       "id": "wri-sarpong-ghana-in-retrospect",
@@ -3669,7 +4485,13 @@
           "institution": "Stanford Libraries",
           "url": "https://searchworks.stanford.edu/view/161295"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "rec-aodl-archbishop-sarpong",
+          "lif-peter-sarpong"
+        ]
+      }
     },
     {
       "id": "wri-sekyi-blinkards",
@@ -3713,7 +4535,13 @@
           "institution": "Erostrate",
           "url": "https://www.erostrate.org/en/oeuvres/ghana-11.html"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-kobina-sekyi",
+          "lng-fante"
+        ]
+      }
     },
     {
       "id": "wri-awoonor-breast-of-the-earth",
@@ -3746,7 +4574,12 @@
           "url": "https://en.wikipedia.org/wiki/Kofi_Awoonor",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-kofi-awoonor"
+        ]
+      }
     },
     {
       "id": "wri-staniland-lions-of-dagbon",
@@ -3778,7 +4611,15 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/isbn_9780521206822"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-dagomba-ya-na-enskinment",
+          "cus-dagomba-gbong-lana-regency",
+          "kng-dagbon",
+          "wri-owusu-mensah-dagbon-kingmakers"
+        ]
+      }
     },
     {
       "id": "wri-lamb-west-african-weaving",
@@ -3819,7 +4660,12 @@
           "institution": "De Textielbibliotheek",
           "url": "https://textielbibliotheek.nl/bibliotheek/boek/16474"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "crf-asante-kente-weaving"
+        ]
+      }
     },
     {
       "id": "wri-cole-ross-arts-of-ghana",
@@ -3890,7 +4736,22 @@
           "institution": "eHRAF World Cultures, Yale University",
           "url": "https://ehrafworldcultures.yale.edu/cultures/fe12/documents/039"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "ppl-asante",
+          "plc-lake-bosomtwe",
+          "rec-2020-gold-and-silver-forging-kumasi",
+          "cus-asante-abusua-inheritance",
+          "kng-asante",
+          "kng-nsuta",
+          "kng-berekum",
+          "nat-royal-python",
+          "nat-hooded-vulture",
+          "his-nlm-founded-1954",
+          "clo-odehyee-nsu"
+        ]
+      }
     },
     {
       "id": "wri-anyidoho-earthchild",
@@ -3994,7 +4855,17 @@
           "url": "https://en.wikipedia.org/wiki/John_Collins_(musician/researcher)",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-palm-wine",
+          "mus-highlife",
+          "flm-concert-party",
+          "wri-collins-entertainment-venues",
+          "wri-plageman-highlife-saturday-night",
+          "wri-collins-burger-highlife-history"
+        ]
+      }
     },
     {
       "id": "wri-appiah-in-my-fathers-house",
@@ -4063,7 +4934,13 @@
           "url": "https://en.wikipedia.org/wiki/Kwesi_Yankah",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "rec-2026-manhyia-okyeame-kofi-nti-destooled",
+          "kng-okyeame"
+        ]
+      }
     },
     {
       "id": "wri-agawu-african-rhythm",
@@ -4100,7 +4977,14 @@
           "url": "https://en.wikipedia.org/wiki/Kofi_Agawu",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-ewedome-glitoto",
+          "cus-ewe-amanie",
+          "wri-agawu-communal-ethos"
+        ]
+      }
     },
     {
       "id": "wri-greene-upper-slave-coast",
@@ -4136,7 +5020,13 @@
           "url": "https://en.wikipedia.org/wiki/Sandra_E._Greene",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "kng-anlo",
+          "wri-greene-sacred-sites"
+        ]
+      }
     },
     {
       "id": "wri-akyeampong-drink-power",
@@ -4171,7 +5061,15 @@
           "url": "https://en.wikipedia.org/wiki/Emmanuel_Akyeampong",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-dagaaba-pito-drinking",
+          "cus-gold-coast-palm-wine-sharing",
+          "wrd-akpeteshie",
+          "wri-akyeampong-ntewusu-rum-gin-maize"
+        ]
+      }
     },
     {
       "id": "wri-allman-i-will-not-eat-stone",
@@ -4240,7 +5138,12 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/makingtowngastat0000park"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "kng-ga-state"
+        ]
+      }
     },
     {
       "id": "wri-perbi-indigenous-slavery",
@@ -4278,7 +5181,14 @@
           "institution": "African Books Collective",
           "url": "https://africanbookscollective.com/books/a-history-of-indigenous-slavery-in-ghana/"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "his-atlantic-slave-trade",
+          "his-slavery-proclamation-1874",
+          "wri-abolition-slavery-gold-coast-1875"
+        ]
+      }
     },
     {
       "id": "wri-cardinall-tales-togoland",
@@ -4354,7 +5264,13 @@
           "url": "https://en.wikipedia.org/wiki/Meyer_Fortes",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-talensi-tonnaab",
+          "cus-talensi-marriage"
+        ]
+      }
     },
     {
       "id": "wri-busia-position-of-the-chief",
@@ -4392,7 +5308,14 @@
           "url": "https://en.wikipedia.org/wiki/Kofi_Abrefa_Busia",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-ka-busia",
+          "kng-asante-confederacy-restored",
+          "kng-akan-divisional-chiefs"
+        ]
+      }
     },
     {
       "id": "wri-tait-konkomba",
@@ -4423,7 +5346,16 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/konkombaofnorthe0000tait"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-konkomba-gnani-tindang",
+          "cus-konkomba-utindaan",
+          "cus-konkomba-exchange-marriage",
+          "pln-chagbani",
+          "wri-hanrahan-mon-konkomba"
+        ]
+      }
     },
     {
       "id": "wri-kilson-kpele-lala",
@@ -4453,7 +5385,13 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/kpelelalagarelig00kils"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-ga-wulomo-jemawoji",
+          "wri-kilson-african-urban-kinsmen"
+        ]
+      }
     },
     {
       "id": "wri-stahl-making-history-in-banda",
@@ -4484,7 +5422,12 @@
           "url": "https://en.wikipedia.org/wiki/Ann_B._Stahl",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "kng-banda"
+        ]
+      }
     },
     {
       "id": "wri-macgaffey-chiefs-priests",
@@ -4578,7 +5521,13 @@
           "institution": "African Books Collective",
           "url": "https://africanbookscollective.com/books/kings-priests-and-kinsmen/"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-ga-wulomo-jemawoji",
+          "kng-ga-state"
+        ]
+      }
     },
     {
       "id": "wri-rask-two-views-christiansborg",
@@ -4610,7 +5559,12 @@
           "institution": "African Books Collective",
           "url": "https://africanbookscollective.com/books/two-views-from-christiansborg-castle-vol-i/"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mny-fifty-cedis-2007"
+        ]
+      }
     },
     {
       "id": "wri-adjaye-elmina",
@@ -4644,7 +5598,13 @@
           "institution": "African Books Collective",
           "url": "https://africanbookscollective.com/books/elmina-the-little-europe/"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "his-battle-of-elmina-1781",
+          "mny-manillas"
+        ]
+      }
     },
     {
       "id": "wri-anquandah-archaeology-of-ghana",
@@ -4742,7 +5702,12 @@
           "url": "https://archive.org/details/adictonaryengli00lochgoog",
           "license": "Public domain"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-ga"
+        ]
+      }
     },
     {
       "id": "wri-christaller-twi-bible-1871",
@@ -4775,7 +5740,14 @@
           "url": "https://archive.org/details/anyamesemanaseky00chri",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-akan",
+          "lng-akuapem-twi",
+          "prs-christian-messenger"
+        ]
+      }
     },
     {
       "id": "wri-hay-ashanti-gold-coast",
@@ -5042,7 +6014,12 @@
           "url": "https://archive.org/details/cu31924024981411",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-mensah-sarbah"
+        ]
+      }
     },
     {
       "id": "wri-chipp-forest-officers-handbook",
@@ -5178,7 +6155,12 @@
           "url": "https://archive.org/details/lehrbuchderephes00henr",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-anlo-ewe"
+        ]
+      }
     },
     {
       "id": "wri-marie-louise-letters-gold-coast",
@@ -5240,7 +6222,12 @@
           "url": "https://archive.org/details/historyofakanpeo00balm",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "sch-mfantsipim-school"
+        ]
+      }
     },
     {
       "id": "wri-cardinall-gold-coast-library",
@@ -5406,7 +6393,13 @@
           "license": "Public domain in the United States (published before 1931)",
           "year": "1874"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "kng-sagrenti-war",
+          "wri-maurice-ashantee-war"
+        ]
+      }
     },
     {
       "id": "wri-west-life-journals-daniel-west",
@@ -5501,7 +6494,14 @@
           "url": "https://archive.org/details/keystoneeducatio00gugg",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "sch-achimota-school",
+          "wri-wraith-guggisberg",
+          "wri-wiafe-colonial-education-1919-1927"
+        ]
+      }
     },
     {
       "id": "wri-migeod-languages-west-africa",
@@ -5618,7 +6618,12 @@
           "url": "https://archive.org/details/anelementarymle00unkngoog",
           "license": "Public domain"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-moore"
+        ]
+      }
     },
     {
       "id": "wri-schott-basel-mission-gold-coast",
@@ -5652,7 +6657,12 @@
           "url": "https://archive.org/details/baselmissionongo00scho",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-church-harvest"
+        ]
+      }
     },
     {
       "id": "wri-atkins-voyage-guinea",
@@ -5751,7 +6761,12 @@
           "url": "https://archive.org/details/b28069705",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mny-jubilee-stamps-2007"
+        ]
+      }
     },
     {
       "id": "wri-schosser-akpafu",
@@ -5781,7 +6796,13 @@
           "url": "https://archive.org/details/akpasueinstudkul00scho",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-siwu",
+          "pln-akpafu-odomi"
+        ]
+      }
     },
     {
       "id": "wri-salkowski-anloga",
@@ -5814,7 +6835,12 @@
           "url": "https://archive.org/details/anlogaeinehochsb00salk",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "pln-anloga"
+        ]
+      }
     },
     {
       "id": "wri-beaton-ashantees",
@@ -6002,7 +7028,13 @@
           "url": "https://archive.org/details/fiftyyearsmissio00ossw",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "nat-keta-lagoon",
+          "pln-keta"
+        ]
+      }
     },
     {
       "id": "wri-willcocks-kabul-to-kumassi",
@@ -6037,7 +7069,13 @@
           "url": "https://archive.org/details/fromkabultokumas00will",
           "license": "Public domain"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-yaa-asantewaa",
+          "kng-yaa-asantewaa-war"
+        ]
+      }
     },
     {
       "id": "wri-hadeler-hollandische-colonien",
@@ -6068,7 +7106,12 @@
           "url": "https://archive.org/details/geschichtederhol00hade",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "his-dutch-gold-coast"
+        ]
+      }
     },
     {
       "id": "wri-clifford-gold-coast-blackwoods",
@@ -6094,7 +7137,28 @@
           "url": "https://archive.org/details/goldcoastbysirhu00clif",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "plc-st-joseph-basilica-elmina",
+          "rec-1951-pathe-ankrah-beats-clayton",
+          "spt-1952-gold-coast-olympic-debut",
+          "lif-attoh-ahuma",
+          "nat-kogyae-strict-nature-reserve",
+          "sch-offinso-college-of-education",
+          "lng-africa-alphabet",
+          "his-gold-coast-regiment-first-world-war",
+          "his-manchester-congress-1945",
+          "his-legislative-council-1916",
+          "his-delegations-1934",
+          "dia-george-padmore",
+          "prs-gold-coast-echo",
+          "prs-gold-coast-people",
+          "prs-gold-coast-express",
+          "prs-gold-coast-nation",
+          "wri-prince-of-wales-african-book"
+        ]
+      }
     },
     {
       "id": "wri-maxwell-gold-coast-handbook-1928",
@@ -6149,7 +7213,12 @@
           "url": "https://archive.org/details/blue-book-gold-coast-1922",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-census-gold-coast-1891-1931"
+        ]
+      }
     },
     {
       "id": "wri-correspondence-ashanti-war-1900",
@@ -6213,7 +7282,12 @@
           "url": "https://archive.org/details/military-operations-togoland-1915",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "wri-moberly-military-operations-togoland"
+        ]
+      }
     },
     {
       "id": "wri-report-british-togoland-1925",
@@ -6245,7 +7319,12 @@
           "url": "https://archive.org/details/report-togoland-1925",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "his-milner-simon-declaration-1919"
+        ]
+      }
     },
     {
       "id": "wri-baeta-sedode-reste-heidnischer",
@@ -6411,7 +7490,14 @@
           "url": "https://archive.org/details/the-new-script-and-its-relation-with-the-languages-of-the-gold-coast",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-africa-alphabet",
+          "lng-akan-orthography",
+          "lng-ghanaian-language-orthographies"
+        ]
+      }
     },
     {
       "id": "wri-casely-hayford-united-west-africa",
@@ -6440,7 +7526,13 @@
           "url": "https://archive.org/details/unitedwestafrica00hayf",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-casely-hayford",
+          "wri-casely-hayford-land-question"
+        ]
+      }
     },
     {
       "id": "wri-musgrave-to-kumassi-with-scott",
@@ -6474,7 +7566,13 @@
           "url": "https://archive.org/details/KumassiwithScot00Musg",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-prempeh-i",
+          "kng-exile-of-prempeh"
+        ]
+      }
     },
     {
       "id": "wri-burleigh-two-campaigns",
@@ -6507,7 +7605,12 @@
           "url": "https://archive.org/details/twocampaignsmad01burlgoog",
           "license": "Public domain"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-prempeh-i"
+        ]
+      }
     },
     {
       "id": "wri-maurice-ashantee-war",
@@ -6575,7 +7678,13 @@
           "url": "https://archive.org/details/englishestablish00mart",
           "license": "Public domain"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "his-african-company-of-merchants",
+          "mny-gold-coast-ackey"
+        ]
+      }
     },
     {
       "id": "wri-clifford-gold-coast-regiment",
@@ -6601,7 +7710,13 @@
           "url": "https://archive.org/details/goldcoastregimen00clifuoft",
           "license": "Public domain"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-gold-coast-regiment-band",
+          "his-gold-coast-regiment-first-world-war"
+        ]
+      }
     },
     {
       "id": "wri-ga-bible-1907",
@@ -6633,7 +7748,12 @@
           "url": "https://archive.org/details/holybibletransl00unkngoog",
           "license": "Public domain"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-ga"
+        ]
+      }
     },
     {
       "id": "wri-freeman-missions-western-africa",
@@ -6696,7 +7816,12 @@
           "url": "https://archive.org/details/ordinancesgoldc00grifgoog",
           "license": "Public domain"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "his-native-jurisdiction-ordinance-1883"
+        ]
+      }
     },
     {
       "id": "wri-clarke-topography-diseases",
@@ -6757,7 +7882,12 @@
           "url": "https://archive.org/details/reportonplaguein00simpuoft",
           "license": "Public domain"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "his-plague-1908"
+        ]
+      }
     },
     {
       "id": "wri-selwyn-clarke-plague-kumasi",
@@ -6789,7 +7919,13 @@
           "url": "https://archive.org/details/4160804.med.yale.edu",
           "license": "Public domain"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "his-plague-1908",
+          "his-kumasi-plague-1924"
+        ]
+      }
     },
     {
       "id": "wri-calvert-togoland",
@@ -6986,7 +8122,12 @@
           "url": "https://archive.org/details/bub_gb_cFhXAAAAMAAJ",
           "license": "Public domain"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-ewe"
+        ]
+      }
     },
     {
       "id": "wri-fox-wesleyan-missions-west-africa",
@@ -7183,7 +8324,84 @@
           "url": "https://archive.org/details/in.ernet.dli.2015.82799",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "prv-ga-alomte-miau",
+          "prv-ga-ka-foo-loflo",
+          "prv-ga-kole-nya-nson",
+          "prv-ga-nme-kome",
+          "prv-ga-tsofatse",
+          "prv-ga-tutsofa-la",
+          "prv-ga-sikpon-gbonyo",
+          "prv-ga-blomo",
+          "prv-ga-wiemo-kpakpa",
+          "prv-ga-dse-na",
+          "prv-ga-okpongo",
+          "prv-ga-kronkron",
+          "prv-ga-okplom-ohwam",
+          "prv-ga-lilei-akpe",
+          "prv-ga-komi",
+          "prv-ga-humi-gbemo",
+          "prv-ga-dare-kome",
+          "prv-ga-adudon",
+          "prv-ga-nu-hie",
+          "prv-ga-ona-mliwo",
+          "prv-ga-olilei-osa",
+          "prv-ga-kokonte",
+          "prv-ga-akpokplonto-ela",
+          "prv-ga-taoomi-nakai",
+          "prv-ga-akpokplonto-tso",
+          "prv-ga-mo-enyee-mo",
+          "prv-ga-nanyo-kpakpa",
+          "prv-ga-enadsi-ntiblii",
+          "prv-ga-kedsi-tso-tei",
+          "prv-ga-hatso-nokotso",
+          "prv-ga-kedshomo",
+          "prv-ga-ohiafo-ebuu-man",
+          "prv-ga-nudso-gon",
+          "prv-ga-mokome-man",
+          "prv-ga-ohiafo-ble",
+          "prv-ga-adeda-kuku",
+          "prv-ga-to-gbonyo",
+          "prv-ga-bai-enyo",
+          "prv-ga-sasabonsam",
+          "prv-ga-mantsebii",
+          "prv-ga-alomte-nyon",
+          "prv-ga-kploto-klan",
+          "prv-ga-afi-mitsere",
+          "prv-ga-enadsi-fa",
+          "prv-ga-sisa-ode",
+          "prv-ga-alanmali",
+          "prv-ga-ofoi-yitson",
+          "prv-ga-floto-wei",
+          "prv-ga-la-lilei",
+          "prv-ga-sadso-abono",
+          "prv-ga-oda-musunko",
+          "prv-ga-tui",
+          "prv-ga-bonso",
+          "prv-ga-anyiee-flo",
+          "prv-ga-gbekebii-mititi",
+          "prv-ga-tsile",
+          "prv-ga-nine-se-koko",
+          "prv-ga-toii-enyo",
+          "prv-ga-gbeke-nyonmo",
+          "prv-ga-gbo-hinmeii",
+          "prv-ga-abrotsiri",
+          "prv-ga-yitso-nakutso",
+          "prv-ga-tonye",
+          "prv-ga-dun-yo",
+          "prv-ga-blo-momo",
+          "prv-ga-sio-tamii",
+          "prv-ga-dsu-kome",
+          "prv-ga-fa-tsio-fa",
+          "prv-ga-tso-wo-bu",
+          "prv-ga-atere",
+          "prv-ga-ho-lei",
+          "prv-ga-nine-lakaa",
+          "prv-ga-gbomo-fon"
+        ]
+      }
     },
     {
       "id": "wri-schlegel-schlussel-ewe",
@@ -7214,7 +8432,12 @@
           "url": "https://archive.org/details/10589261bsb",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-ewe"
+        ]
+      }
     },
     {
       "id": "wri-westermann-gbesela-yeye",
@@ -7246,7 +8469,12 @@
           "url": "https://archive.org/details/gbeselayeyeengli0000dwes",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-ewe"
+        ]
+      }
     },
     {
       "id": "wri-ga-gospel-john-1843",
@@ -7276,7 +8504,12 @@
           "url": "https://archive.org/details/GAABSG_DBS_HS",
           "license": "The Digital Bible Society is unaware of any copyright restrictions for this item."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-ga"
+        ]
+      }
     },
     {
       "id": "wri-abolition-slavery-gold-coast-1875",
@@ -7306,7 +8539,12 @@
           "url": "https://archive.org/details/india.history.resource.73367",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "his-slavery-proclamation-1874"
+        ]
+      }
     },
     {
       "id": "wri-further-papers-ashantee-invasion-1874",
@@ -7340,7 +8578,12 @@
           "url": "https://archive.org/details/furtherpapersrelatingtotheashanteeinvasionno11874",
           "license": "Public domain"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "kng-sagrenti-war"
+        ]
+      }
     },
     {
       "id": "wri-peace-handbook-gold-coast",
@@ -7397,7 +8640,12 @@
           "url": "https://archive.org/details/peace-handb-v18-german-african-poss",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "his-milner-simon-declaration-1919"
+        ]
+      }
     },
     {
       "id": "wri-ankermann-fetische-togo",
@@ -7698,7 +8946,12 @@
           "license": "Public domain",
           "year": "1913"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-hausa"
+        ]
+      }
     },
     {
       "id": "wri-schachter-fromkin-phonology-akan",
@@ -7733,7 +8986,12 @@
           "url": "https://archive.org/details/ERIC_ED022189",
           "license": "No rights statement on the Internet Archive item. Distributed by ERIC, the education archive of the United States government."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-akan"
+        ]
+      }
     },
     {
       "id": "wri-warburton-ewe-basic-course",
@@ -7763,7 +9021,12 @@
           "url": "https://archive.org/details/ERIC_ED028444",
           "license": "No rights statement on the Internet Archive item. Distributed by ERIC, the education archive of the United States government."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-ewe"
+        ]
+      }
     },
     {
       "id": "wri-kaplan-area-handbook-ghana",
@@ -7843,7 +9106,14 @@
           "url": "https://archive.org/details/1960populationce02ghan",
           "license": "No rights statement on the Internet Archive item."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-en-omaboe",
+          "dat-census-1960",
+          "wri-census-office-1960-census-volume-3"
+        ]
+      }
     },
     {
       "id": "wri-danquah-ghana-one-year-old",
@@ -7869,7 +9139,12 @@
           "url": "https://archive.org/details/richard_2552",
           "license": "No rights statement on the Internet Archive item."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-independence-day-parade"
+        ]
+      }
     },
     {
       "id": "wri-twente-visit-togoland",
@@ -7901,7 +9176,12 @@
           "url": "https://archive.org/details/myvisittotogolan00twen",
           "license": "No rights statement on the Internet Archive item."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "his-british-togoland"
+        ]
+      }
     },
     {
       "id": "wri-moberly-military-operations-togoland",
@@ -7962,7 +9242,13 @@
           "url": "https://archive.org/details/inaugurationofghanatelevisionservice_20200416",
           "license": "No rights statement on the Internet Archive item."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "flm-ghana-television",
+          "lif-kwame-nkrumah"
+        ]
+      }
     },
     {
       "id": "wri-gbc-wired-broadcasting",
@@ -7990,7 +9276,12 @@
           "url": "https://archive.org/details/wired_20200416",
           "license": "No rights statement on the Internet Archive item."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "flm-station-zoy"
+        ]
+      }
     },
     {
       "id": "wri-aidoo-studies-on-kenkey",
@@ -8050,7 +9341,12 @@
           "url": "https://archive.org/details/b32186319",
           "license": "Public Domain Mark (Wellcome Collection)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "his-burns-constitution-1946"
+        ]
+      }
     },
     {
       "id": "wri-gaunt-alone-in-west-africa",
@@ -8243,7 +9539,16 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "1965"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-kwame-nkrumah",
+          "lif-ako-adjei",
+          "lif-komla-gbedemah",
+          "lif-ka-busia",
+          "lif-sd-dombo"
+        ]
+      }
     },
     {
       "id": "wri-hill-gold-coast-cocoa-farmer",
@@ -8284,7 +9589,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2018"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "nat-cocoa-tree",
+          "dat-cocoa-statistics",
+          "his-cocoa-boom",
+          "his-cocoa-hold-up-1930"
+        ]
+      }
     },
     {
       "id": "wri-manoukian-akan-ga-adangme",
@@ -8406,7 +9719,12 @@
           "url": "https://soas-repository.worktribe.com/output/389281/trade-and-economic-change-on-the-gold-coast-1807-1874",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "nat-oil-palm"
+        ]
+      }
     },
     {
       "id": "wri-prussin-architecture-northern-ghana",
@@ -8447,7 +9765,12 @@
           "url": "https://www.ucpress.edu/books/architecture-in-northern-ghana/epub-pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "arc-labelle-prussin"
+        ]
+      }
     },
     {
       "id": "wri-abraham-mind-of-africa",
@@ -8573,7 +9896,14 @@
           "url": "https://press.uchicago.edu/ucp/books/book/chicago/O/bo3629805.html",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "plc-kejetia-market",
+          "wri-clark-african-market-women",
+          "wri-clark-gender-fictions"
+        ]
+      }
     },
     {
       "id": "wri-kilson-african-urban-kinsmen",
@@ -8682,7 +10012,12 @@
           "url": "https://archive.org/details/chiefspolitician0000lado",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-sd-dombo"
+        ]
+      }
     },
     {
       "id": "wri-rathbone-murder-politics",
@@ -8716,7 +10051,13 @@
           "url": "https://www.cambridge.org/core/journals/journal-of-african-history/article/murder-in-the-colonial-gold-coast-law-and-politics-in-the-1940s/754B81A96C821CAFCD1618D08D733331",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-ofori-atta-i",
+          "lif-jb-danquah"
+        ]
+      }
     },
     {
       "id": "wri-davidson-black-star",
@@ -8744,7 +10085,12 @@
           "url": "https://www.taylorfrancis.com/books/mono/10.4324/9780429033445/black-star-basil-davidson",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-kwame-nkrumah"
+        ]
+      }
     },
     {
       "id": "wri-james-nkrumah-ghana-revolution",
@@ -8779,7 +10125,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2022"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-kwame-nkrumah"
+        ]
+      }
     },
     {
       "id": "wri-padmore-gold-coast-revolution",
@@ -8805,7 +10156,14 @@
           "url": "https://archive.org/details/goldcoastrevolut0000geor",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-kwame-nkrumah",
+          "his-manchester-congress-1945",
+          "dia-george-padmore"
+        ]
+      }
     },
     {
       "id": "wri-nkrumah-consciencism",
@@ -8831,7 +10189,15 @@
           "url": "https://archive.org/details/consciencism0000kwam",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-kwame-nkrumah",
+          "his-first-republic",
+          "his-winneba-ideological-institute",
+          "prs-the-spark"
+        ]
+      }
     },
     {
       "id": "wri-nkrumah-i-speak-of-freedom",
@@ -8863,7 +10229,12 @@
           "url": "https://sourcebooks.web.fordham.edu/mod/1961nkrumah.asp",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-kwame-nkrumah"
+        ]
+      }
     },
     {
       "id": "wri-angelou-traveling-shoes",
@@ -8893,7 +10264,13 @@
           "url": "https://en.wikipedia.org/wiki/All_God%27s_Children_Need_Traveling_Shoes",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-kwame-nkrumah",
+          "dia-maya-angelou"
+        ]
+      }
     },
     {
       "id": "wri-hartman-lose-your-mother",
@@ -8922,7 +10299,12 @@
           "url": "https://catdir.loc.gov/catdir/enhancements/fy0727/2006029407-s.html",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "his-atlantic-slave-trade"
+        ]
+      }
     },
     {
       "id": "wri-armah-fragments",
@@ -8956,7 +10338,12 @@
           "url": "https://journals.lib.unb.ca/IFR/en/article/download/14023/15105",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-ayi-kwei-armah"
+        ]
+      }
     },
     {
       "id": "wri-armah-two-thousand-seasons",
@@ -8984,7 +10371,12 @@
           "url": "https://www.britannica.com/topic/Two-Thousand-Seasons",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-ayi-kwei-armah"
+        ]
+      }
     },
     {
       "id": "wri-awoonor-night-of-my-blood",
@@ -9018,7 +10410,15 @@
           "url": "https://archive.org/details/nightofmyblood0000awoo",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "rec-1978-uw-awoonor-poetry-and-comments",
+          "lif-kofi-awoonor",
+          "wri-awoonor-ride-me-memory",
+          "wri-awoonor-until-the-morning-after"
+        ]
+      }
     },
     {
       "id": "wri-obeng-eighteenpence",
@@ -9052,7 +10452,12 @@
           "url": "https://journals.sagepub.com/doi/10.1177/002193479402400308",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "sch-presbyterian-college-of-education-akropong"
+        ]
+      }
     },
     {
       "id": "wri-laing-search-sweet-country",
@@ -9090,7 +10495,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2019"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-kojo-laing"
+        ]
+      }
     },
     {
       "id": "wri-gyasi-homegoing",
@@ -9125,7 +10535,12 @@
           "url": "https://www.arts.gov/initiatives/nea-big-read/homegoing",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dia-yaa-gyasi"
+        ]
+      }
     },
     {
       "id": "wri-sutherland-edufa",
@@ -9164,7 +10579,13 @@
           "url": "https://akroterion.journals.ac.za/pub/article/download/187/258",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "flm-drama-studio",
+          "lif-efua-sutherland"
+        ]
+      }
     },
     {
       "id": "wri-dunn-robertson-ahafo",
@@ -9197,7 +10618,14 @@
           "url": "https://archive.org/details/dependenceopport00dunn",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "kng-ahafo",
+          "pln-sienkyem",
+          "pln-akrodie"
+        ]
+      }
     },
     {
       "id": "wri-dumett-el-dorado",
@@ -9234,7 +10662,13 @@
           "url": "https://www.ohioswallow.com/9780821411988/el-dorado-in-west-africa",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "his-ashanti-goldfields-1897",
+          "mny-gold-dust"
+        ]
+      }
     },
     {
       "id": "wri-greene-sacred-sites",
@@ -9293,7 +10727,12 @@
           "url": "https://archive.org/details/ghanaroadtoindep0000fmbo",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-kwame-nkrumah"
+        ]
+      }
     },
     {
       "id": "wri-arthur-cloth-as-metaphor",
@@ -9326,7 +10765,12 @@
           "url": "https://archive.org/details/clothasmetaphorr0000arth",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "crf-adinkra-printing"
+        ]
+      }
     },
     {
       "id": "wri-willis-adinkra-dictionary",
@@ -9356,7 +10800,21 @@
           "url": "https://archive.org/details/adinkradictionar0000will",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "crf-adinkra-printing",
+          "lng-akan-orthography",
+          "clo-adinkra-funeral-colours",
+          "clo-kwasiada-adinkra",
+          "clo-ohene-ko-hia",
+          "clo-makoma-mu-tofe",
+          "clo-kontonkrowi-adinkra",
+          "clo-bowdich-adinkra-cloth",
+          "clo-leiden-adinkra-cloth",
+          "clo-ntiamu-ntoma"
+        ]
+      }
     },
     {
       "id": "wri-aidoo-our-sister-killjoy",
@@ -9384,7 +10842,12 @@
           "url": "https://oulitnet.co.za/africanlib/06sissy.asp",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-ama-ata-aidoo"
+        ]
+      }
     },
     {
       "id": "wri-darko-beyond-the-horizon",
@@ -9410,7 +10873,12 @@
           "url": "https://www.bloomsbury.com/uk/beyond-the-horizon-9781035900664",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-amma-darko"
+        ]
+      }
     },
     {
       "id": "wri-duodu-gab-boys",
@@ -9442,7 +10910,12 @@
           "url": "https://en.wikipedia.org/wiki/Cameron_Duodu",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "prs-cameron-duodu"
+        ]
+      }
     },
     {
       "id": "wri-sutherland-bell-roadmakers",
@@ -9470,7 +10943,13 @@
           "url": "https://africainthephotobook.com/2017/08/29/the-roadmakers-1961/",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-efua-sutherland",
+          "wri-sutherland-playtime-in-africa"
+        ]
+      }
     },
     {
       "id": "wri-danquah-akan-doctrine-of-god",
@@ -9498,7 +10977,13 @@
           "url": "https://www.taylorfrancis.com/books/mono/10.4324/9781315033068/akan-doctrine-god-danquah",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-asante-onyame",
+          "lif-jb-danquah"
+        ]
+      }
     },
     {
       "id": "wri-meyer-translating-the-devil",
@@ -9528,7 +11013,14 @@
           "url": "https://www.jstor.org/stable/10.3366/j.ctvxcrhvm",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-anlo-mawu-trowo",
+          "wri-de-surgy-ewe-widowhood",
+          "wri-meyer-sensational-movies"
+        ]
+      }
     },
     {
       "id": "wri-sarpong-girls-nubility-rites",
@@ -9560,7 +11052,12 @@
           "url": "https://ehrafworldcultures.yale.edu/cultures/fe12/documents/042",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-peter-sarpong"
+        ]
+      }
     },
     {
       "id": "wri-opoku-west-african-traditional-religion",
@@ -9614,7 +11111,19 @@
           "url": "https://muse.jhu.edu/book/3953",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "rec-kwame-braun-stageshakers-old-time-show",
+          "mus-guitar-band-highlife",
+          "mus-concert-party",
+          "mus-kwame-asare",
+          "flm-concert-party",
+          "flm-key-soap-concert-party",
+          "wri-barber-west-african-popular-theatre",
+          "wri-bame-come-to-laugh"
+        ]
+      }
     },
     {
       "id": "wri-austin-labour-land-capital",
@@ -9646,7 +11155,12 @@
           "url": "https://www.cambridge.org/core/books/labour-land-and-capital-in-ghana/68FF54272C07947F5C04EE3F97B6A974",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "his-slavery-proclamation-1874"
+        ]
+      }
     },
     {
       "id": "wri-lentz-ethnicity-northern-ghana",
@@ -9711,7 +11225,12 @@
           "url": "https://thedreamvariation.blogspot.com/2024/01/asante-and-its-neighbors.html",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-osei-tutu"
+        ]
+      }
     },
     {
       "id": "wri-metcalfe-great-britain-ghana",
@@ -9767,7 +11286,14 @@
           "url": "https://www.si.edu/object/siris_sil_124501",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "crf-akan-goldweights",
+          "mny-gold-dust",
+          "mny-akan-gold-weights"
+        ]
+      }
     },
     {
       "id": "wri-marees-guinea-latin-1604",
@@ -9797,7 +11323,13 @@
           "url": "https://archive.org/details/indiaeorientalis00mare_1",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-gold-coast-palm-wine-sharing",
+          "wri-akyeampong-ntewusu-rum-gin-maize"
+        ]
+      }
     },
     {
       "id": "wri-thompson-memoirs-missionary-guinea",
@@ -9832,7 +11364,12 @@
           "url": "https://archive.org/details/bim_eighteenth-century_memoirs-of-an-english-mi_thompson-thomas_1788",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-philip-quaque"
+        ]
+      }
     },
     {
       "id": "wri-daniell-ethnography-akkrah-adampe",
@@ -9903,7 +11440,12 @@
           "url": "https://archive.org/details/jstor-3014097",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-ga"
+        ]
+      }
     },
     {
       "id": "wri-dolben-bloodhound-volta",
@@ -9966,7 +11508,12 @@
           "url": "https://archive.org/details/abhandlungen-aus-dem-gebiete-der-naturwissenschaften-hamburg-2-2-087-108",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mny-gold-dust"
+        ]
+      }
     },
     {
       "id": "wri-alexander-birds-gold-coast",
@@ -10138,7 +11685,12 @@
           "url": "https://archive.org/details/rosettaproject_nzi_detail-1",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-nzema"
+        ]
+      }
     },
     {
       "id": "wri-fisch-grammatik-dagomba",
@@ -10174,7 +11726,12 @@
           "url": "https://archive.org/details/rosettaproject_dag_morsyn-2",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-dagbani"
+        ]
+      }
     },
     {
       "id": "wri-riis-elemente-akwapim",
@@ -10207,7 +11764,12 @@
           "url": "https://archive.org/details/elementedesakwa01riisgoog",
           "license": "Public domain"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-akuapem-twi"
+        ]
+      }
     },
     {
       "id": "wri-barth-bible-stories-ga-1854",
@@ -10237,7 +11799,12 @@
           "url": "https://archive.org/details/BHBPOR_DBS_HS",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-ga"
+        ]
+      }
     },
     {
       "id": "wri-henty-by-sheer-pluck",
@@ -10273,7 +11840,12 @@
           "url": "https://archive.org/details/bysheerplucktale1883hent",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "kng-sagrenti-war"
+        ]
+      }
     },
     {
       "id": "wri-prince-of-wales-african-book",
@@ -10305,7 +11877,12 @@
           "url": "https://archive.org/details/theprinceofwales0000unkn_p5s6",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "his-prince-of-wales-visit-1925"
+        ]
+      }
     },
     {
       "id": "wri-lang-land-golden-trade",
@@ -10440,7 +12017,15 @@
           "license": "CC BY-NC 4.0",
           "year": "2025"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "trn-neoplan-station",
+          "trn-kaneshie-station",
+          "trn-tudu-station",
+          "trn-1929-first-lorry-parks"
+        ]
+      }
     },
     {
       "id": "wri-van-der-geest-lorry-inscriptions",
@@ -10482,7 +12067,42 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "trn-nkawkaw-station",
+          "trn-techiman-station",
+          "trn-truck-and-wheelbarrow",
+          "trn-1960-field-lorry-slogans",
+          "trn-slogan-onyame-bekyere",
+          "trn-slogan-otan-nni-aduru",
+          "trn-slogan-aho-ya",
+          "trn-slogan-odo-ye-owu",
+          "trn-slogan-sea-never-dry",
+          "trn-slogan-abele",
+          "trn-slogan-wano-pe-asem",
+          "trn-slogan-ofie-mmosia",
+          "trn-slogan-abusua-ye-dom",
+          "trn-slogan-abuburo-nkosua",
+          "trn-slogan-enye-sei-ara",
+          "trn-slogan-sika-nti",
+          "trn-slogan-onyame-nnae",
+          "trn-slogan-obi-mmodenbo",
+          "trn-slogan-anyway",
+          "trn-slogan-observers-are-worried",
+          "trn-slogan-i-shall-return",
+          "trn-slogan-aboa-a-onni-dua",
+          "trn-slogan-kakra-yebedi-nti",
+          "trn-slogan-allah-sarakyi",
+          "trn-slogan-jar-bless",
+          "trn-slogan-envy-no-man",
+          "lif-nana-ampadu",
+          "lng-ghanaian-english",
+          "pln-nyamennae",
+          "pln-mesrenyame",
+          "pln-aquai-allah"
+        ]
+      }
     },
     {
       "id": "wri-hart-ghana-on-the-go",
@@ -10551,7 +12171,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2018"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "trn-mammy-wagon",
+          "trn-la-drivers-union-por-por",
+          "trn-slogan-wages-of-sin-is-death"
+        ]
+      }
     },
     {
       "id": "wri-hart-automobility-technopolitics",
@@ -10585,7 +12212,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2015"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "trn-trotro",
+          "trn-1940-pirate-lorries-labadi",
+          "trn-1990s-second-hand-vans"
+        ]
+      }
     },
     {
       "id": "wri-hart-motor-transport-trade-unionism",
@@ -10653,7 +12287,24 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2021"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "trn-koforidua-station",
+          "trn-nkawkaw-station",
+          "trn-tamale-main-station",
+          "trn-gprtu",
+          "trn-gcta-cooperative",
+          "trn-mtua",
+          "trn-gold-coast-motor-union",
+          "trn-1902-first-motor-car",
+          "trn-1927-municipal-omnibus",
+          "trn-1929-first-lorry-parks",
+          "trn-1934-motor-traffic-ordinance",
+          "trn-1937-drivers-strike",
+          "trn-1967-gprtu-founded"
+        ]
+      }
     },
     {
       "id": "wri-kenin-ghanaian-values-in-motion",
@@ -10688,7 +12339,20 @@
           "license": "CC BY-NC-ND 4.0",
           "year": "2024"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "trn-kaneshie-station",
+          "trn-circle-odawna-station",
+          "trn-madina-station",
+          "trn-slogan-vote-for-god",
+          "trn-slogan-god-dey",
+          "trn-slogan-accra-stay-by-plan",
+          "trn-slogan-no-food-for-lazy-man",
+          "trn-slogan-envy-no-man",
+          "trn-slogan-alhamdu-lillah"
+        ]
+      }
     },
     {
       "id": "wri-asafo-adjei-ahanta-vehicle-inscriptions",
@@ -10724,7 +12388,12 @@
           "license": "CC BY 4.0",
           "year": "2024"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "trn-takoradi-market-circle-station"
+        ]
+      }
     },
     {
       "id": "wri-asafo-adjei-sekondi-vehicle-landscape",
@@ -10760,7 +12429,19 @@
           "license": "CC BY-NC-ND 4.0",
           "year": "2025"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "trn-takoradi-market-circle-station",
+          "trn-slogan-bisa-awurade",
+          "trn-slogan-megyefo-te-ase",
+          "trn-slogan-nhyira-nka-boafo",
+          "trn-slogan-dwen-adwen-pa",
+          "trn-slogan-wo-ye-wo-ho-se-adofo",
+          "trn-slogan-life-is-not-a-race",
+          "trn-slogan-fear-not"
+        ]
+      }
     },
     {
       "id": "wri-ntiamoah-themes-in-motion-kumasi",
@@ -10824,7 +12505,20 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2018"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-wano-pe-asem",
+          "trn-slogan-bisa-awurade",
+          "trn-slogan-fear-not",
+          "trn-slogan-naagode-allah",
+          "trn-slogan-zaman-lafiya",
+          "trn-slogan-allah-baka-lada",
+          "trn-slogan-yesu-mo",
+          "trn-slogan-if-7-plus-2-is-11",
+          "trn-slogan-alhamdu-lillah"
+        ]
+      }
     },
     {
       "id": "wri-kpeiku-inscriptions-gares-accra",
@@ -10891,7 +12585,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2012"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "trn-tema-station-accra",
+          "trn-trotro"
+        ]
+      }
     },
     {
       "id": "wri-date-bah-vehicle-inscriptions",
@@ -10925,7 +12625,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "trn-1960-field-lorry-slogans"
+        ]
+      }
     },
     {
       "id": "wri-lewis-mammy-wagon-mottos",
@@ -10959,7 +12664,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2014"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "trn-mammy-wagon",
+          "wrd-mammy-wagon"
+        ]
+      }
     },
     {
       "id": "wri-kyei-no-time-to-die",
@@ -11000,7 +12711,13 @@
           "url": "https://ilab.org/assets/catalogues/catalogs_files_1985_catalogue_20104.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "rec-2006-no-time-to-die-segment",
+          "flm-king-ampaw"
+        ]
+      }
     },
     {
       "id": "wri-feld-por-por-liner-notes",
@@ -11036,7 +12753,16 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2007"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "trn-mammy-wagon",
+          "trn-la-drivers-union-por-por",
+          "trn-slogan-mv-labadi",
+          "trn-slogan-modin-sane",
+          "trn-slogan-no-condition-is-permanent"
+        ]
+      }
     },
     {
       "id": "wri-fouracre-union-power",
@@ -11072,7 +12798,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "1994"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "trn-gprtu"
+        ]
+      }
     },
     {
       "id": "wri-gli-informal-transport-workers-accra",
@@ -11103,7 +12834,20 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2023"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "trn-tudu-station",
+          "trn-madina-station",
+          "trn-ashaiman-station",
+          "trn-aayalolo-bus",
+          "trn-okada",
+          "trn-gprtu",
+          "trn-protoa",
+          "trn-gtpcwu",
+          "trn-okada-riders-associations"
+        ]
+      }
     },
     {
       "id": "wri-gumap-trotro-mapping-report",
@@ -11208,7 +12952,21 @@
           "year": "2026",
           "license": "CC BY-NC 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-highlife",
+          "mus-dance-band-highlife",
+          "mus-et-mensah",
+          "mus-tempos",
+          "mus-ramblers",
+          "mus-yaa-amponsah",
+          "mus-all-for-you",
+          "mus-lido",
+          "mus-tip-toe-gardens",
+          "dnc-highlife-dancing"
+        ]
+      }
     },
     {
       "id": "wri-collins-entertainment-venues",
@@ -11255,7 +13013,40 @@
           "year": "2006",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-palm-wine",
+          "mus-highlife",
+          "mus-dance-band-highlife",
+          "mus-concert-party",
+          "mus-afro-rock",
+          "mus-ephraim-amu",
+          "mus-kwame-asare",
+          "mus-et-mensah",
+          "mus-guy-warren",
+          "mus-king-bruce",
+          "mus-nana-ampadu",
+          "mus-george-darko",
+          "mus-tempos",
+          "mus-ramblers",
+          "mus-african-brothers",
+          "mus-wulomei",
+          "mus-yaa-amponsah",
+          "mus-all-for-you",
+          "mus-lido",
+          "mus-star-hotel",
+          "mus-ringway-hotel",
+          "mus-tip-toe-gardens",
+          "mus-ambassador-studio",
+          "mus-ek-nyame",
+          "mus-black-beats",
+          "flm-concert-party",
+          "flm-jaguar-jokers",
+          "dnc-highlife-dancing",
+          "wri-collins-burger-highlife-history"
+        ]
+      }
     },
     {
       "id": "wri-plageman-highlife-saturday-night",
@@ -11295,7 +13086,16 @@
           "year": "2020",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-highlife",
+          "mus-dance-band-highlife",
+          "mus-adaha",
+          "mus-et-mensah",
+          "mus-tempos"
+        ]
+      }
     },
     {
       "id": "wri-shipley-living-the-hiplife",
@@ -11336,7 +13136,15 @@
           "year": "2013",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-hiplife",
+          "mus-reggie-rockstone",
+          "mus-makaa-maka",
+          "wri-amissah-arthur-hiplife-women"
+        ]
+      }
     },
     {
       "id": "wri-osumare-hiplife-in-ghana",
@@ -11372,7 +13180,14 @@
           "year": "2012",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-hiplife",
+          "mus-reggie-rockstone",
+          "mus-makaa-maka"
+        ]
+      }
     },
     {
       "id": "wri-barber-west-african-popular-theatre",
@@ -11403,7 +13218,15 @@
           "year": "1997",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-guitar-band-highlife",
+          "mus-concert-party",
+          "flm-concert-party",
+          "flm-jaguar-jokers"
+        ]
+      }
     },
     {
       "id": "wri-clark-ghana-hip-hop",
@@ -11439,7 +13262,16 @@
           "year": "2022",
           "license": "CC BY-NC 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-hiplife",
+          "mus-azonto",
+          "mus-afrobeats",
+          "mus-asakaa",
+          "mus-reggie-rockstone"
+        ]
+      }
     },
     {
       "id": "wri-phyfferoen-dagbon-hiplife",
@@ -11473,7 +13305,12 @@
           "year": "2019",
           "license": "CC BY 3.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-hiplife"
+        ]
+      }
     },
     {
       "id": "wri-quarcoo-codeswitching-hiplife",
@@ -11506,7 +13343,14 @@
           "year": "2014",
           "license": "Open access"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-hiplife",
+          "lng-ghanaian-english",
+          "wri-nkansah-hiplife-narrative"
+        ]
+      }
     },
     {
       "id": "wri-amissah-arthur-hiplife-women",
@@ -11535,7 +13379,12 @@
           "year": "2026",
           "license": "Open access"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-hiplife"
+        ]
+      }
     },
     {
       "id": "wri-nkansah-hiplife-narrative",
@@ -11565,7 +13414,12 @@
           "year": "2024",
           "license": "Open access"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-hiplife"
+        ]
+      }
     },
     {
       "id": "wri-gartner-shiny-shabomen",
@@ -11597,7 +13451,13 @@
           "year": "2020",
           "license": "Open access"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-gospel",
+          "mus-azonto"
+        ]
+      }
     },
     {
       "id": "wri-owusu-poku-kwakye-highlife-1970s",
@@ -11628,7 +13488,17 @@
           "year": "2021",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-highlife",
+          "mus-guitar-band-highlife",
+          "mus-afro-rock",
+          "mus-ambassador-studio",
+          "mus-sikyi-highlife",
+          "flm-ghana-film-industry-corporation"
+        ]
+      }
     },
     {
       "id": "wri-salm-bukom-boys",
@@ -11662,7 +13532,12 @@
           "year": "2003",
           "license": "Open access"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-azonto"
+        ]
+      }
     },
     {
       "id": "wri-ga-mashie-boxing-heritage",
@@ -11730,7 +13605,15 @@
           "year": "2012",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "rec-guy-warren-africa-speaks-america-answers-1957",
+          "mus-dance-band-highlife",
+          "mus-guy-warren",
+          "lif-kofi-ghanaba"
+        ]
+      }
     },
     {
       "id": "wri-de-witte-long-live-the-dead",
@@ -11782,7 +13665,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-akan-ayie",
+          "wri-de-witte-spirit-media"
+        ]
+      }
     },
     {
       "id": "wri-de-witte-money-and-death",
@@ -11848,7 +13737,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2000"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-kwahu-funeral"
+        ]
+      }
     },
     {
       "id": "wri-van-der-geest-dying-peacefully",
@@ -11879,7 +13773,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2004"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-kwahu-funeral"
+        ]
+      }
     },
     {
       "id": "wri-van-der-geest-mortuaries",
@@ -11912,7 +13811,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2006"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-kwahu-funeral"
+        ]
+      }
     },
     {
       "id": "wri-akutsu-politics-of-funerals",
@@ -12043,7 +13947,12 @@
           "license": "© The Author(s); open access",
           "year": "2026"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-akan-ayie"
+        ]
+      }
     },
     {
       "id": "wri-faleke-one-week-funeral",
@@ -12077,7 +13986,12 @@
           "license": "CC BY-NC",
           "year": "2024"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-akan-ayie"
+        ]
+      }
     },
     {
       "id": "wri-adjah-funeral-brochures",
@@ -12170,7 +14084,21 @@
           "license": "Protected by copyright; may be linked to without permission",
           "year": "1994"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-akan-ayie",
+          "crf-adinkra-printing",
+          "clo-adinkra-funeral-colours",
+          "clo-kwasiada-adinkra",
+          "clo-ohene-ko-hia",
+          "clo-makoma-mu-tofe",
+          "clo-kontonkrowi-adinkra",
+          "clo-bowdich-adinkra-cloth",
+          "clo-leiden-adinkra-cloth",
+          "clo-ntiamu-ntoma"
+        ]
+      }
     },
     {
       "id": "wri-hagan-akan-colour-symbolism",
@@ -12201,7 +14129,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "1970"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-akan-ayie",
+          "clo-kente-colour-classes",
+          "clo-kente-colours",
+          "clo-adinkra-funeral-colours"
+        ]
+      }
     },
     {
       "id": "wri-tschumi-concealed-art",
@@ -12242,7 +14178,15 @@
           "url": "https://regulatschumi.ch/regula/wp-content/uploads/2017/06/Dissertation.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-ga-yala",
+          "lif-seth-kane-kwei",
+          "crf-figurative-coffins",
+          "crf-ataa-oko"
+        ]
+      }
     },
     {
       "id": "wri-bonetti-abebu-adekai",
@@ -12279,7 +14223,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2016"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-ga-yala",
+          "lif-seth-kane-kwei",
+          "crf-figurative-coffins"
+        ]
+      }
     },
     {
       "id": "wri-salakpi-anlo-burial",
@@ -12313,7 +14264,12 @@
           "url": "https://www.pharosjot.com/uploads/7/1/6/3/7163688/article_16_106_4__regular_issue_august.pdf",
           "license": "Open access"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-anlo-funeral"
+        ]
+      }
     },
     {
       "id": "wri-de-surgy-ewe-widowhood",
@@ -12349,7 +14305,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "1989"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-anlo-ahowowo"
+        ]
+      }
     },
     {
       "id": "wri-kuwabong-dagaaba-dirge",
@@ -12380,7 +14341,15 @@
           "license": "© Delimwini Kuwabong",
           "year": "2024"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "rec-aubeuf-dagara-gyil-funeral-hiineteng-2015",
+          "cus-dagaaba-funeral",
+          "mus-gyil",
+          "mus-kakraba-lobi"
+        ]
+      }
     },
     {
       "id": "wri-ankalibazuk-builsa-funerals",
@@ -12413,7 +14382,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2022"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-builsa-funeral"
+        ]
+      }
     },
     {
       "id": "wri-kyei-asante-marriage",
@@ -12446,7 +14420,13 @@
           "license": "© African Studies Centre 1992",
           "year": "1992"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-asante-kuna",
+          "cus-asante-tiri-nsa"
+        ]
+      }
     },
     {
       "id": "wri-dordzro-brass-band",
@@ -12480,7 +14460,12 @@
           "license": "Open access",
           "year": "2020"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-adaha"
+        ]
+      }
     },
     {
       "id": "wri-maclean-winneba-brass-band",
@@ -12514,7 +14499,12 @@
           "license": "Open access",
           "year": "2018"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-adaha"
+        ]
+      }
     },
     {
       "id": "wri-agordoh-church-music",
@@ -12543,7 +14533,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2000"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-fante-ebibindwom",
+          "mus-choral-music",
+          "mus-gospel",
+          "mus-ephraim-amu"
+        ]
+      }
     },
     {
       "id": "wri-carl-gospel-ritualization",
@@ -12572,7 +14570,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2014"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-gospel",
+          "wri-carl-never-go-back"
+        ]
+      }
     },
     {
       "id": "wri-fiagbedzi-kekeli-nedo",
@@ -12599,7 +14603,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2017"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-choral-music",
+          "mus-gospel"
+        ]
+      }
     },
     {
       "id": "wri-pontzen-islam-in-a-zongo",
@@ -12675,7 +14685,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2016"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-hausa-zongo-sallah"
+        ]
+      }
     },
     {
       "id": "wri-brady-hooper-zongo-ministry",
@@ -12755,7 +14770,14 @@
           "license": "Free to download; no licence stated",
           "year": "2022"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-census-gold-coast-1891-1931",
+          "dat-census-2021",
+          "wri-gss-2021-census-vol-3b"
+        ]
+      }
     },
     {
       "id": "wri-clark-african-market-women",
@@ -12866,7 +14888,12 @@
           "year": "2017",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mny-heritage-one-cedi"
+        ]
+      }
     },
     {
       "id": "wri-scheiterle-myth-market-queens",
@@ -13045,7 +15072,13 @@
           "year": "2013",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "nat-lake-volta",
+          "pln-fantekope"
+        ]
+      }
     },
     {
       "id": "wri-hill-market-periodicity",
@@ -13119,7 +15152,12 @@
           "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
           "year": "2004"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-krobo-customary-marriage"
+        ]
+      }
     },
     {
       "id": "wri-ncce-cultural-practices-women",
@@ -13234,7 +15272,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2020"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-avatime"
+        ]
+      }
     },
     {
       "id": "wri-hevi-yiboe-tugbewowo",
@@ -13364,7 +15407,12 @@
           "license": "CC BY 4.0",
           "year": "2024"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "pln-klikor"
+        ]
+      }
     },
     {
       "id": "wri-nortey-ga-twins-yam-festival",
@@ -13534,7 +15582,13 @@
           "license": "CC BY 4.0",
           "year": "2026"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-kwame-nkrumah",
+          "lif-jerry-rawlings"
+        ]
+      }
     },
     {
       "id": "wri-lentz-performing-the-nation",
@@ -13566,7 +15620,12 @@
           "url": "https://gs.uwpress.org/content/25/1/3.full",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-jerry-rawlings"
+        ]
+      }
     },
     {
       "id": "wri-lentz-schmitz-ghana-at-60-upper-west",
@@ -13676,7 +15735,16 @@
           "license": "Open access. No licence stated in the article text; cited as a source and restated in our own words.",
           "year": "2016"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "gam-ka-asi-ati-asimake",
+          "gam-amesi-wodzi-dzoda",
+          "gam-devi-metsitsiwo",
+          "gam-sibesibe",
+          "gam-dae-de-megbe"
+        ]
+      }
     },
     {
       "id": "wri-agyeman-akan-musical-games",
@@ -13716,7 +15784,15 @@
           "license": "CC BY 4.0",
           "year": "2020"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "gam-antoakyire",
+          "gam-pempenaa",
+          "gam-bankye-ma-akrakuro",
+          "gam-dua-o-dua"
+        ]
+      }
     },
     {
       "id": "wri-mariwah-akan-games",
@@ -13757,7 +15833,24 @@
           "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
           "year": "2017"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "gam-oware",
+          "gam-ampe",
+          "gam-antoakyire",
+          "gam-dame",
+          "gam-pempenaa",
+          "gam-mpeewa",
+          "gam-teele",
+          "gam-sansankroma",
+          "gam-ahyehyeaba",
+          "gam-karikokoo",
+          "gam-mepe-kwan-masen",
+          "gam-hwehwe-mu-koyi-wo-dofo",
+          "gam-adenkum"
+        ]
+      }
     },
     {
       "id": "wri-owusu-alikoto",
@@ -13792,7 +15885,13 @@
           "license": "Open access. The licence line was not visible in the copy read; cited as a source and restated in our own words.",
           "year": "2023"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "gam-pilolo",
+          "gam-alikoto"
+        ]
+      }
     },
     {
       "id": "wri-mireku-gyimah-akan-folktale",
@@ -13961,7 +16060,12 @@
           "license": "CC BY 4.0",
           "year": "2026"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-dagaare"
+        ]
+      }
     },
     {
       "id": "wri-wegru-dagaaba-frafra-joking",
@@ -14063,7 +16167,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2018"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "pln-ahyiayem"
+        ]
+      }
     },
     {
       "id": "wri-shaibu-church-fundraising",
@@ -14134,7 +16243,12 @@
           "license": "Licence not stated in the copy read. Cited as a source; the facts are restated in our own words.",
           "year": "2014"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-larteh-akonnedi"
+        ]
+      }
     },
     {
       "id": "wri-riedel-sanctuaries-witch-hunt",
@@ -14400,7 +16514,13 @@
           "license": "CC BY-NC-ND 4.0",
           "year": "2025"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-charismatic-prayer-meetings",
+          "mus-gospel"
+        ]
+      }
     },
     {
       "id": "wri-onyinah-akan-witchcraft",
@@ -14437,7 +16557,16 @@
           "license": "All rights reserved.",
           "year": "2002"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "plc-pentecost-convention-centre",
+          "cus-pentecostal-deliverance",
+          "lif-michael-kwabena-ntumy",
+          "lif-opoku-onyinah",
+          "wri-onyinah-deliverance-ajps"
+        ]
+      }
     },
     {
       "id": "wri-ossom-batsa-krobo-ritual",
@@ -14579,7 +16708,13 @@
           "license": "All rights reserved.",
           "year": "2015"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-krache",
+          "his-german-togoland"
+        ]
+      }
     },
     {
       "id": "wri-gedzi-trokosi-culture-law",
@@ -14614,7 +16749,12 @@
           "license": "No licence stated.",
           "year": "2019"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-juliana-dogbadzi"
+        ]
+      }
     },
     {
       "id": "wri-asomah-trokosi-rights",
@@ -14650,7 +16790,12 @@
           "license": "CC BY 4.0",
           "year": "2015"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-juliana-dogbadzi"
+        ]
+      }
     },
     {
       "id": "wri-wright-ewe-religion-klikor",
@@ -14687,7 +16832,13 @@
           "license": "No licence stated.",
           "year": "1999"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "plc-nogokpo",
+          "pln-klikor"
+        ]
+      }
     },
     {
       "id": "wri-nrenzah-indigenous-priesthood",
@@ -14757,7 +16908,12 @@
           "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
           "year": "1991"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-wulomei"
+        ]
+      }
     },
     {
       "id": "wri-owusu-mensah-dagbon-kingmakers",
@@ -14795,7 +16951,14 @@
           "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
           "year": "2022"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "kng-dagbon",
+          "kng-yendi-crisis",
+          "kng-kingmakers"
+        ]
+      }
     },
     {
       "id": "wri-owusu-mensah-dagbon-regency",
@@ -14839,7 +17002,12 @@
           "license": "Copyright the author 2022. All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2022"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "kng-yendi-crisis"
+        ]
+      }
     },
     {
       "id": "wri-dawda-gonja-succession",
@@ -14874,7 +17042,13 @@
           "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-ndewura-jakpa",
+          "kng-gonja"
+        ]
+      }
     },
     {
       "id": "wri-bin-salih-waala-chieftaincy",
@@ -14908,7 +17082,12 @@
           "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
           "year": "2018"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "kng-wala"
+        ]
+      }
     },
     {
       "id": "wri-kroger-bulsa-rites-of-passage",
@@ -14978,7 +17157,12 @@
           "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
           "year": "2020"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-kasem"
+        ]
+      }
     },
     {
       "id": "wri-forkuor-bride-price-north-west",
@@ -15118,7 +17302,13 @@
           "license": "Creative Commons Attribution-NonCommercial-NoDerivatives licence (open access)",
           "year": "2011"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "kng-krobo",
+          "kng-ohemmaa"
+        ]
+      }
     },
     {
       "id": "wri-clarke-ekong-queen-mothers",
@@ -15149,7 +17339,12 @@
           "license": "The paper asks that it not be reproduced or quoted at length without consent. All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "1997"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "kng-ohemmaa"
+        ]
+      }
     },
     {
       "id": "wri-dodoo-bridewealth-flux",
@@ -15386,7 +17581,14 @@
           "year": "2021",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "flm-station-zoy",
+          "flm-gbc",
+          "prs-audrey-gadzekpo"
+        ]
+      }
     },
     {
       "id": "wri-karikari-independent-broadcasting-in-ghana",
@@ -15428,7 +17630,14 @@
           "url": "https://openlibrary.org/works/OL3140746W",
           "year": "1994"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "flm-station-zoy",
+          "flm-gbc",
+          "flm-radio-eye"
+        ]
+      }
     },
     {
       "id": "wri-selormey-radio-call-ins-accra",
@@ -15459,7 +17668,14 @@
           "year": "2012",
           "license": "Copyright the author. All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "flm-gbc",
+          "flm-joy-fm",
+          "flm-peace-fm"
+        ]
+      }
     },
     {
       "id": "wri-yakpo-indigenization-ghanaian-pidgin",
@@ -15494,7 +17710,12 @@
           "year": "2023",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-ghanaian-pidgin"
+        ]
+      }
     },
     {
       "id": "wri-yakpo-west-african-pidgin-world-language",
@@ -15521,7 +17742,12 @@
           "year": "2024",
           "license": "CC BY 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-ghanaian-pidgin"
+        ]
+      }
     },
     {
       "id": "wri-amoako-ghanaian-pidgin-english-1992",
@@ -15550,7 +17776,12 @@
           "year": "1992",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-ghanaian-pidgin"
+        ]
+      }
     },
     {
       "id": "wri-blaylock-audiovisual-artefacts",
@@ -15583,7 +17814,16 @@
           "year": "2024",
           "license": "CC BY-NC-ND 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "rec-1989-gbc-audiovisual-library-fire",
+          "flm-gold-coast-film-unit",
+          "flm-ghana-film-industry-corporation",
+          "flm-gbc",
+          "flm-osofo-dadzie"
+        ]
+      }
     },
     {
       "id": "wri-ohene-asah-confronting-nollywood",
@@ -15618,7 +17858,12 @@
           "year": "2022",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "flm-kumawood"
+        ]
+      }
     },
     {
       "id": "wri-oduro-frimpong-dis-no-be-art",
@@ -15689,7 +17934,18 @@
           "url": "https://archive.org/details/sensationalmovie0000meye",
           "year": "2015"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "flm-ghallywood",
+          "flm-kumawood",
+          "flm-venus-films",
+          "flm-zinabu",
+          "flm-william-akuffo",
+          "flm-socrate-safo",
+          "flm-video-theatres"
+        ]
+      }
     },
     {
       "id": "wri-garritano-african-video-movies",
@@ -15721,7 +17977,14 @@
           "year": "2013",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "flm-ghallywood",
+          "flm-zinabu",
+          "flm-william-akuffo"
+        ]
+      }
     },
     {
       "id": "wri-bame-come-to-laugh",
@@ -15753,7 +18016,14 @@
           "year": "1985",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "rec-kwame-braun-stageshakers-old-time-show",
+          "mus-concert-party",
+          "flm-concert-party"
+        ]
+      }
     },
     {
       "id": "wri-botchway-boxing-is-no-cakewalk",
@@ -15787,7 +18057,12 @@
           "year": "2019",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "spt-azumah-nelson"
+        ]
+      }
     },
     {
       "id": "wri-amparbin-modern-music",
@@ -15818,7 +18093,13 @@
           "license": "CC BY 4.0",
           "year": "2024"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-afrobeats",
+          "mus-asakaa"
+        ]
+      }
     },
     {
       "id": "wri-dzitrie-kasahare",
@@ -15847,7 +18128,13 @@
           "license": "CC BY-NC-ND 4.0",
           "year": "2021"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-hiplife",
+          "mus-pae-mu-ka"
+        ]
+      }
     },
     {
       "id": "wri-ofosu-afropop-dance",
@@ -15876,7 +18163,14 @@
           "license": "Open access; no licence stated",
           "year": "2026"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-azonto",
+          "mus-afrobeats",
+          "dnc-azonto"
+        ]
+      }
     },
     {
       "id": "wri-arthur-hiplife-lyrics",
@@ -15905,7 +18199,12 @@
           "license": "No licence stated",
           "year": "2014"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-hiplife"
+        ]
+      }
     },
     {
       "id": "wri-seidou-silent-ruptures",
@@ -16069,7 +18368,12 @@
           "url": "https://en.wikipedia.org/wiki/El_Anatsui",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-el-anatsui"
+        ]
+      }
     },
     {
       "id": "wri-anatsui-when-i-last-wrote",
@@ -16097,7 +18401,12 @@
           "url": "https://archive.org/details/elanatsuiwhenila0000anat",
           "year": "2010"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-el-anatsui"
+        ]
+      }
     },
     {
       "id": "wri-kwami-kumasi-realism",
@@ -16141,7 +18450,12 @@
           "url": "https://en.wikipedia.org/wiki/Atta_Kwami",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-atta-kwami"
+        ]
+      }
     },
     {
       "id": "wri-dzogbenuku-content-creators",
@@ -16204,7 +18518,13 @@
           "license": "CC BY-NC 4.0",
           "year": "2023"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "crf-wax-print-making",
+          "wri-smith-ayavoro-cross-cultural-textiles"
+        ]
+      }
     },
     {
       "id": "wri-grosfilley-global-trade-wax-fabric",
@@ -16238,7 +18558,12 @@
           "license": "CC BY-NC-ND",
           "year": "2023"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "crf-wax-print-making"
+        ]
+      }
     },
     {
       "id": "wri-gerlich-waxprints-ghana",
@@ -16269,7 +18594,12 @@
           "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
           "year": "2005"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "crf-wax-print-making"
+        ]
+      }
     },
     {
       "id": "wri-axelsson-making-borders",
@@ -16304,7 +18634,13 @@
           "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
           "year": "2012"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "crf-wax-print-making",
+          "wri-axelsson-wearing-ghanaian-border"
+        ]
+      }
     },
     {
       "id": "wri-axelsson-wearing-ghanaian-border",
@@ -16341,7 +18677,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2004"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "wri-axelsson-making-borders",
+          "wri-adadewa-fianu-friday-wear"
+        ]
+      }
     },
     {
       "id": "wri-adadewa-fianu-friday-wear",
@@ -16377,7 +18719,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2004"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "wri-axelsson-wearing-ghanaian-border"
+        ]
+      }
     },
     {
       "id": "wri-tordzro-decolonising-african-textiles",
@@ -16435,7 +18782,88 @@
           "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
           "year": "2018"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "clo-akyekyedee-akyi",
+          "clo-akonfem",
+          "clo-efie-mmosea",
+          "clo-ahwedepo",
+          "clo-highlife-print",
+          "clo-bonsu",
+          "clo-gramophone",
+          "clo-sika-wo-ntaban",
+          "clo-se-wobeka-me-ho-asem",
+          "clo-nsubura",
+          "clo-akofena-print",
+          "clo-sitea-bekum-droba",
+          "clo-akuffo",
+          "clo-kotoko",
+          "clo-abc-print",
+          "clo-konko-ahaban",
+          "clo-owuo-atwedee",
+          "clo-ahenfie",
+          "clo-okwan-a-yereko",
+          "clo-krakas",
+          "clo-nyame-bekyere",
+          "clo-abofra-bo-nwa",
+          "clo-afe-bi-ye-asane",
+          "clo-kwadusa",
+          "clo-aniwa",
+          "clo-okunu-pa",
+          "clo-yaw-donkor",
+          "clo-ses-botlos",
+          "clo-dua-koro",
+          "clo-wadoe-nti",
+          "clo-obaatampa-wode-yen-gyaa-hwan",
+          "clo-ani-bere-print",
+          "clo-obiara-ba-nye",
+          "clo-salad",
+          "clo-ama-serwaa",
+          "clo-yeade-kesee",
+          "clo-mako-nyinaa",
+          "clo-se-asa",
+          "clo-ananse-ntentan-print",
+          "clo-odehyee-nsu",
+          "clo-odo-blade",
+          "clo-akoko-baatan-ne-ne-mma",
+          "clo-papaye-asa",
+          "clo-ahwene-pa-nkasa",
+          "clo-dee-onyame-aye",
+          "clo-obaa-pa",
+          "clo-senchi-bridge",
+          "clo-wafa-me-nwa",
+          "clo-abankaba",
+          "clo-aben-wo-ha",
+          "clo-awaree-nni-taem",
+          "clo-awuo-ye",
+          "clo-kumkum-bhagya",
+          "clo-wosere-kyere-me-kwa",
+          "clo-mede-me-se",
+          "clo-konkonsani-bebre",
+          "clo-aboa-bi-beka-wo",
+          "clo-wo-nsa-akyi",
+          "clo-obaatan-na-onim",
+          "clo-ketepa",
+          "clo-nsasawa",
+          "clo-meho-yefe",
+          "clo-enka-me-nhye",
+          "clo-woko-awaree-bisa",
+          "clo-nkrumah-pencil",
+          "clo-koforidua-flowers",
+          "clo-adukuro-mu-nsuo",
+          "clo-odehyee-kyiniie",
+          "clo-blocks",
+          "clo-nipa-tire",
+          "clo-huhuuhu",
+          "clo-achimota-print",
+          "clo-ada-asafotufiam-print",
+          "clo-mecca-print",
+          "clo-naming-wax-prints",
+          "clo-classic-and-contemporary-prints",
+          "wri-boateng-print-fabric-names-akan"
+        ]
+      }
     },
     {
       "id": "wri-boateng-print-fabric-names-akan",
@@ -16473,7 +18901,89 @@
           "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
           "year": "2024"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "clo-akyekyedee-akyi",
+          "clo-akonfem",
+          "clo-efie-mmosea",
+          "clo-ahwedepo",
+          "clo-highlife-print",
+          "clo-bonsu",
+          "clo-gramophone",
+          "clo-sika-wo-ntaban",
+          "clo-se-wobeka-me-ho-asem",
+          "clo-nsubura",
+          "clo-akofena-print",
+          "clo-sitea-bekum-droba",
+          "clo-akuffo",
+          "clo-kotoko",
+          "clo-abc-print",
+          "clo-konko-ahaban",
+          "clo-owuo-atwedee",
+          "clo-ahenfie",
+          "clo-okwan-a-yereko",
+          "clo-krakas",
+          "clo-nyame-bekyere",
+          "clo-abofra-bo-nwa",
+          "clo-afe-bi-ye-asane",
+          "clo-kwadusa",
+          "clo-aniwa",
+          "clo-okunu-pa",
+          "clo-yaw-donkor",
+          "clo-ses-botlos",
+          "clo-dua-koro",
+          "clo-wadoe-nti",
+          "clo-obaatampa-wode-yen-gyaa-hwan",
+          "clo-ani-bere-print",
+          "clo-obiara-ba-nye",
+          "clo-salad",
+          "clo-ama-serwaa",
+          "clo-yeade-kesee",
+          "clo-mako-nyinaa",
+          "clo-se-asa",
+          "clo-ananse-ntentan-print",
+          "clo-odehyee-nsu",
+          "clo-odo-blade",
+          "clo-akoko-baatan-ne-ne-mma",
+          "clo-papaye-asa",
+          "clo-ahwene-pa-nkasa",
+          "clo-dee-onyame-aye",
+          "clo-obaa-pa",
+          "clo-senchi-bridge",
+          "clo-wafa-me-nwa",
+          "clo-abankaba",
+          "clo-aben-wo-ha",
+          "clo-awaree-nni-taem",
+          "clo-awuo-ye",
+          "clo-kumkum-bhagya",
+          "clo-wosere-kyere-me-kwa",
+          "clo-mede-me-se",
+          "clo-konkonsani-bebre",
+          "clo-aboa-bi-beka-wo",
+          "clo-wo-nsa-akyi",
+          "clo-obaatan-na-onim",
+          "clo-ketepa",
+          "clo-nsasawa",
+          "clo-meho-yefe",
+          "clo-enka-me-nhye",
+          "clo-woko-awaree-bisa",
+          "clo-nkrumah-pencil",
+          "clo-koforidua-flowers",
+          "clo-adukuro-mu-nsuo",
+          "clo-odehyee-kyiniie",
+          "clo-blocks",
+          "clo-nipa-tire",
+          "clo-huhuuhu",
+          "clo-achimota-print",
+          "clo-ada-asafotufiam-print",
+          "clo-mecca-print",
+          "clo-naming-wax-prints",
+          "clo-classic-and-contemporary-prints",
+          "wri-lartey-fabric-nameology",
+          "wri-ampa-korsah-fabric-names"
+        ]
+      }
     },
     {
       "id": "wri-ampa-korsah-fabric-names",
@@ -16508,7 +19018,88 @@
           "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
           "year": "2022"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "clo-akyekyedee-akyi",
+          "clo-akonfem",
+          "clo-efie-mmosea",
+          "clo-ahwedepo",
+          "clo-highlife-print",
+          "clo-bonsu",
+          "clo-gramophone",
+          "clo-sika-wo-ntaban",
+          "clo-se-wobeka-me-ho-asem",
+          "clo-nsubura",
+          "clo-akofena-print",
+          "clo-sitea-bekum-droba",
+          "clo-akuffo",
+          "clo-kotoko",
+          "clo-abc-print",
+          "clo-konko-ahaban",
+          "clo-owuo-atwedee",
+          "clo-ahenfie",
+          "clo-okwan-a-yereko",
+          "clo-krakas",
+          "clo-nyame-bekyere",
+          "clo-abofra-bo-nwa",
+          "clo-afe-bi-ye-asane",
+          "clo-kwadusa",
+          "clo-aniwa",
+          "clo-okunu-pa",
+          "clo-yaw-donkor",
+          "clo-ses-botlos",
+          "clo-dua-koro",
+          "clo-wadoe-nti",
+          "clo-obaatampa-wode-yen-gyaa-hwan",
+          "clo-ani-bere-print",
+          "clo-obiara-ba-nye",
+          "clo-salad",
+          "clo-ama-serwaa",
+          "clo-yeade-kesee",
+          "clo-mako-nyinaa",
+          "clo-se-asa",
+          "clo-ananse-ntentan-print",
+          "clo-odehyee-nsu",
+          "clo-odo-blade",
+          "clo-akoko-baatan-ne-ne-mma",
+          "clo-papaye-asa",
+          "clo-ahwene-pa-nkasa",
+          "clo-dee-onyame-aye",
+          "clo-obaa-pa",
+          "clo-senchi-bridge",
+          "clo-wafa-me-nwa",
+          "clo-abankaba",
+          "clo-aben-wo-ha",
+          "clo-awaree-nni-taem",
+          "clo-awuo-ye",
+          "clo-kumkum-bhagya",
+          "clo-wosere-kyere-me-kwa",
+          "clo-mede-me-se",
+          "clo-konkonsani-bebre",
+          "clo-aboa-bi-beka-wo",
+          "clo-wo-nsa-akyi",
+          "clo-obaatan-na-onim",
+          "clo-ketepa",
+          "clo-nsasawa",
+          "clo-meho-yefe",
+          "clo-enka-me-nhye",
+          "clo-woko-awaree-bisa",
+          "clo-nkrumah-pencil",
+          "clo-koforidua-flowers",
+          "clo-adukuro-mu-nsuo",
+          "clo-odehyee-kyiniie",
+          "clo-blocks",
+          "clo-nipa-tire",
+          "clo-huhuuhu",
+          "clo-achimota-print",
+          "clo-ada-asafotufiam-print",
+          "clo-mecca-print",
+          "clo-naming-wax-prints",
+          "clo-classic-and-contemporary-prints",
+          "wri-boateng-print-fabric-names-akan"
+        ]
+      }
     },
     {
       "id": "wri-smith-ayavoro-cross-cultural-textiles",
@@ -16584,7 +19175,12 @@
           "license": "CC BY 4.0",
           "year": "2023"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "clo-printex"
+        ]
+      }
     },
     {
       "id": "wri-korley-textile-industry-gtp-atl",
@@ -16649,7 +19245,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2016"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "wri-richards-cosmopolitanism-womens-fashion"
+        ]
+      }
     },
     {
       "id": "wri-richards-cosmopolitanism-womens-fashion",
@@ -16680,7 +19281,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2021"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "wri-richards-models-for-africa-chez-julie"
+        ]
+      }
     },
     {
       "id": "wri-gott-life-fashion-goes-on",
@@ -16714,7 +19320,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2023"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "wri-kuma-kpobee-slit-and-kaba"
+        ]
+      }
     },
     {
       "id": "wri-kuma-kpobee-slit-and-kaba",
@@ -16746,7 +19357,12 @@
           "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
           "year": "2013"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "wri-gott-life-fashion-goes-on"
+        ]
+      }
     },
     {
       "id": "wri-essel-amissah-smock-fashion",
@@ -16783,7 +19399,38 @@
           "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
           "year": "2015"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "crf-smock-weaving",
+          "clo-yensichi",
+          "clo-bingmaa",
+          "clo-kpakoto",
+          "clo-yebili",
+          "clo-balmaasu",
+          "clo-gbagno",
+          "clo-nam-kpargu",
+          "clo-sandan-yibu",
+          "clo-zalabiya",
+          "clo-zaba",
+          "clo-kurugu",
+          "clo-ginjamlani",
+          "clo-tobalagi",
+          "clo-zupligu",
+          "clo-molfe",
+          "clo-kpankobga",
+          "clo-independence-smock",
+          "clo-singbinwura",
+          "clo-angelina-fugu",
+          "clo-ketalampe",
+          "clo-bu-wulonso",
+          "clo-kanyiti-wale",
+          "clo-molisien",
+          "clo-boolonso",
+          "wri-acquaah-smock-aesthetics",
+          "wri-abaah-fugu-weaving"
+        ]
+      }
     },
     {
       "id": "wri-acquaah-smock-aesthetics",
@@ -16821,7 +19468,37 @@
           "license": "Creative Commons Attribution License",
           "year": "2017"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "crf-smock-weaving",
+          "clo-yensichi",
+          "clo-bingmaa",
+          "clo-kpakoto",
+          "clo-yebili",
+          "clo-balmaasu",
+          "clo-gbagno",
+          "clo-nam-kpargu",
+          "clo-sandan-yibu",
+          "clo-zalabiya",
+          "clo-zaba",
+          "clo-kurugu",
+          "clo-ginjamlani",
+          "clo-tobalagi",
+          "clo-zupligu",
+          "clo-molfe",
+          "clo-kpankobga",
+          "clo-independence-smock",
+          "clo-singbinwura",
+          "clo-angelina-fugu",
+          "clo-ketalampe",
+          "clo-bu-wulonso",
+          "clo-kanyiti-wale",
+          "clo-molisien",
+          "clo-boolonso",
+          "wri-essel-amissah-smock-fashion"
+        ]
+      }
     },
     {
       "id": "wri-abaah-fugu-weaving",
@@ -16856,7 +19533,21 @@
           "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
           "year": "2024"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "crf-smock-weaving",
+          "crf-daboya",
+          "clo-singbinwura",
+          "clo-angelina-fugu",
+          "clo-ketalampe",
+          "clo-bu-wulonso",
+          "clo-kanyiti-wale",
+          "clo-molisien",
+          "clo-boolonso",
+          "wri-essel-amissah-smock-fashion"
+        ]
+      }
     },
     {
       "id": "wri-affum-beads-krobo-culture",
@@ -16895,7 +19586,14 @@
           "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
           "year": "2009"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "kng-krobo",
+          "crf-krobo-powder-glass-beads",
+          "wri-francis-where-beads-are-loved"
+        ]
+      }
     },
     {
       "id": "wri-francis-where-beads-are-loved",
@@ -16937,7 +19635,13 @@
           "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
           "year": "1993"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "crf-krobo-powder-glass-beads",
+          "wri-affum-beads-krobo-culture"
+        ]
+      }
     },
     {
       "id": "wri-lawer-beadmaking-pedagogical-site",
@@ -16971,7 +19675,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "crf-krobo-powder-glass-beads"
+        ]
+      }
     },
     {
       "id": "wri-essah-fashioning-the-nation-hairdressing",
@@ -17072,7 +19781,12 @@
           "license": "CC BY-NC 4.0",
           "year": "2024"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "wri-quampah-asante-hairstyles"
+        ]
+      }
     },
     {
       "id": "wri-quampah-asante-hairstyles",
@@ -17107,7 +19821,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2023"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "wri-quampah-threaded-hairstyles"
+        ]
+      }
     },
     {
       "id": "wri-asenso-dansinkran-hairstyle",
@@ -17172,7 +19891,13 @@
           "license": "CC BY 4.0",
           "year": "2022"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-ghana-libation",
+          "lif-john-atta-mills"
+        ]
+      }
     },
     {
       "id": "wri-benyah-prayer-camps",
@@ -17205,7 +19930,13 @@
           "license": "CC BY 4.0",
           "year": "2023"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-prayer-camps",
+          "wri-hrw-like-a-death-sentence"
+        ]
+      }
     },
     {
       "id": "wri-onyinah-deliverance-ajps",
@@ -17239,7 +19970,12 @@
           "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
           "year": "2002"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-pentecostal-deliverance"
+        ]
+      }
     },
     {
       "id": "wri-firdaws-zakaria-tijaniyya",
@@ -17274,7 +20010,12 @@
           "license": "CC BY-NC 4.0",
           "year": "2026"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-tijaniyya-wazifa-hailala"
+        ]
+      }
     },
     {
       "id": "wri-essamuah-wesleyan-theology",
@@ -17307,7 +20048,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2003"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-fante-ebibindwom"
+        ]
+      }
     },
     {
       "id": "wri-amo-nyampong-hannah-barnes",
@@ -17340,7 +20086,13 @@
           "license": "CC BY-NC 4.0",
           "year": "2025"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-mdcc-peace-festival",
+          "mus-gospel"
+        ]
+      }
     },
     {
       "id": "wri-de-witte-spirit-media",
@@ -17374,7 +20126,12 @@
           "license": "Personal use only under UvA-DARE terms. Cited as a source; the facts are restated in our own words.",
           "year": "2008"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-afrikania-sunday-service"
+        ]
+      }
     },
     {
       "id": "wri-wuaku-krishna-rituals",
@@ -17406,7 +20163,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-iskcon-kirtan-medie"
+        ]
+      }
     },
     {
       "id": "wri-hrw-like-a-death-sentence",
@@ -17441,7 +20203,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2012"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-prayer-camps",
+          "wri-benyah-prayer-camps"
+        ]
+      }
     },
     {
       "id": "wri-wilson-ashanti-healing-drumming",
@@ -17504,7 +20272,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2005"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-j-kwabena-asamoah-gyadu"
+        ]
+      }
     },
     {
       "id": "wri-afua-kuma-jesus-deep-forest",
@@ -17569,7 +20342,13 @@
           "url": "https://archive.org/details/ghanafilms013",
           "license": "No licence stated; scanned and uploaded by Jennifer Blaylock"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "flm-gold-coast-film-unit",
+          "flm-amenus-child"
+        ]
+      }
     },
     {
       "id": "wri-gfic-films-we-have-produced",
@@ -17609,7 +20388,12 @@
           "institution": "Films for the Colonies, University of St Andrews",
           "url": "https://films-for-the-colonies.wp.st-andrews.ac.uk/chapter-five/"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "flm-ghana-film-industry-corporation"
+        ]
+      }
     },
     {
       "id": "wri-collins-burger-highlife-history",
@@ -17652,7 +20436,19 @@
           "year": "2009",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-highlife",
+          "mus-adaha",
+          "mus-afro-rock",
+          "mus-burger-highlife",
+          "mus-reggae-dancehall",
+          "mus-akoo-te-brofo",
+          "lif-kwesi-owusu",
+          "dia-ghanaians-in-germany"
+        ]
+      }
     },
     {
       "id": "wri-carl-never-go-back",
@@ -17686,7 +20482,13 @@
           "year": "2012",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-gospel",
+          "mus-cecilia-marfo"
+        ]
+      }
     },
     {
       "id": "wri-sarpong-highlife-music",
@@ -17729,7 +20531,15 @@
           "year": "2006",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-palm-wine",
+          "mus-highlife",
+          "mus-guitar-band-highlife",
+          "lif-kwesi-owusu"
+        ]
+      }
     },
     {
       "id": "wri-braddock-yaa-amponsah",
@@ -17770,7 +20580,15 @@
           "year": "2020",
           "license": "In Copyright (rightsstatements.org InC 1.0), © 2020 Nathaniel C. Braddock; free to read on the Tufts Digital Library."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-palm-wine",
+          "mus-kwame-asare",
+          "mus-koo-nimo",
+          "mus-yaa-amponsah"
+        ]
+      }
     },
     {
       "id": "wri-let-your-voice-be-heard",
@@ -17802,7 +20620,13 @@
           "url": "https://archive.org/details/letyourvoicebehe0000unse",
           "year": "1986"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "gam-sansankroma",
+          "gam-kye-kye-kule"
+        ]
+      }
     },
     {
       "id": "wri-dzansi-singing-games",
@@ -17838,7 +20662,13 @@
           "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
           "year": "2002"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "gam-ya-ye-ye",
+          "gam-amesi-wodzi-dzoda"
+        ]
+      }
     },
     {
       "id": "wri-yekple-ewe-play-games",
@@ -17875,7 +20705,14 @@
           "license": "CC BY 4.0",
           "year": "2021"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "gam-devi-metsitsiwo",
+          "gam-adifofo",
+          "gam-tolovi"
+        ]
+      }
     },
     {
       "id": "wri-asare-aboagye-akan-folk-games",
@@ -17921,7 +20758,23 @@
           "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
           "year": "2026"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "gam-ampe",
+          "gam-antoakyire",
+          "gam-kurope",
+          "gam-mpeewa",
+          "gam-teele",
+          "gam-bankye-ma-akrakuro",
+          "gam-karikokoo",
+          "gam-mepe-kwan-masen",
+          "gam-dua-o-dua",
+          "gam-krodom",
+          "gam-kyem-pe",
+          "gam-tug-of-war"
+        ]
+      }
     },
     {
       "id": "wri-amo-apatheia",
@@ -17960,7 +20813,12 @@
           "url": "https://en.wikipedia.org/wiki/Anton_Wilhelm_Amo",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-anton-wilhelm-amo"
+        ]
+      }
     },
     {
       "id": "wri-casely-hayford-land-question",
@@ -17998,7 +20856,12 @@
           "url": "https://en.wikipedia.org/wiki/J._E._Casely_Hayford",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-casely-hayford"
+        ]
+      }
     },
     {
       "id": "wri-sutherland-playtime-in-africa",
@@ -18034,7 +20897,12 @@
           "url": "https://en.wikipedia.org/wiki/Efua_Sutherland",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-efua-sutherland"
+        ]
+      }
     },
     {
       "id": "wri-awoonor-ride-me-memory",
@@ -18068,7 +20936,14 @@
           "url": "https://archive.org/details/ridemememory0000awoo",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "rec-1978-uw-awoonor-poetry-and-comments",
+          "lif-kofi-awoonor",
+          "wri-awoonor-until-the-morning-after"
+        ]
+      }
     },
     {
       "id": "wri-awoonor-until-the-morning-after",
@@ -18108,7 +20983,12 @@
           "url": "https://en.wikipedia.org/wiki/Kofi_Awoonor",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-kofi-awoonor"
+        ]
+      }
     },
     {
       "id": "wri-awoonor-messages",
@@ -18145,7 +21025,13 @@
           "url": "https://en.wikipedia.org/wiki/Kofi_Awoonor",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-kofi-awoonor",
+          "lif-adali-mortty"
+        ]
+      }
     },
     {
       "id": "wri-smith-aggrey-of-africa",
@@ -18181,7 +21067,14 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/aggreyofafricast0000edwi"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-kwegyir-aggrey",
+          "sch-achimota-school",
+          "mny-five-cedis-2017"
+        ]
+      }
     },
     {
       "id": "wri-williams-aggrey-remembrance-address",
@@ -18212,7 +21105,13 @@
           "institution": "Internet Archive, from Columbia University Libraries",
           "url": "https://archive.org/details/addressdelivered00will_4"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-kwegyir-aggrey",
+          "sch-achimota-school"
+        ]
+      }
     },
     {
       "id": "wri-schandorf-aggrey-memorial-address",
@@ -18239,7 +21138,12 @@
           "institution": "Internet Archive, from Columbia University Libraries",
           "url": "https://archive.org/details/addressdelivered00scha"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-kwegyir-aggrey"
+        ]
+      }
     },
     {
       "id": "wri-haas-afa-ajura-biography",
@@ -18277,7 +21181,13 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/khaasDLA_AfaAjuraBio"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-afa-ajura",
+          "lng-dagbani"
+        ]
+      }
     },
     {
       "id": "wri-gss-2021-census-vol-3b",
@@ -18306,7 +21216,12 @@
           "url": "https://census2021.statsghana.gov.gh/gssmain/fileUpload/reportthemesub/2021%20PHC%20General%20Report%20Vol%203B_Age%20and%20Sex%20Profile_181121b.pdf",
           "license": "Free to download; the Ghana Statistical Service website licenses its public statistical data CC BY 4.0 unless otherwise stated"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-census-2021"
+        ]
+      }
     },
     {
       "id": "wri-gss-2021-census-vol-3d",
@@ -18335,7 +21250,12 @@
           "url": "https://census2021.statsghana.gov.gh/gssmain/fileUpload/reportthemesub/2021%20PHC%20General%20Report%20Vol%203D_Literacy%20and%20Education.pdf",
           "license": "Free to download; the Ghana Statistical Service website licenses its public statistical data CC BY 4.0 unless otherwise stated"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-census-2021"
+        ]
+      }
     },
     {
       "id": "wri-gss-2021-census-vol-3k",
@@ -18363,7 +21283,12 @@
           "url": "https://census2021.statsghana.gov.gh/gssmain/fileUpload/reportthemesub/Volume%203K_Housing%20Characteristics_240222.pdf",
           "license": "Free to download; the Ghana Statistical Service website licenses its public statistical data CC BY 4.0 unless otherwise stated"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-census-2021"
+        ]
+      }
     },
     {
       "id": "wri-gss-2010-census-summary-report",
@@ -18391,7 +21316,12 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/51/download/132",
           "license": "Free to download; no licence stated in the report"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-census-2010"
+        ]
+      }
     },
     {
       "id": "wri-gss-2000-census-analysis-vol-1",
@@ -18421,7 +21351,12 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/3/download/39",
           "license": "Free to download; no licence stated in the report"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-census-2000"
+        ]
+      }
     },
     {
       "id": "wri-gss-2000-census-analysis-vol-2",
@@ -18449,7 +21384,12 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/3/download/40",
           "license": "Free to download; no licence stated in the report"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-census-2000"
+        ]
+      }
     },
     {
       "id": "wri-gss-national-industrial-census-2003-report",
@@ -18477,7 +21417,12 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/33/download/221",
           "license": "Free to download; no licence stated in the report"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-national-industrial-census-2003"
+        ]
+      }
     },
     {
       "id": "wri-census-office-1960-census-volume-3",
@@ -18506,7 +21451,12 @@
           "url": "https://archive.org/details/ghana-census-2",
           "license": "No rights statement on the Internet Archive item"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-census-1960"
+        ]
+      }
     },
     {
       "id": "wri-kuczynski-demographic-survey-west-africa",
@@ -18534,7 +21484,13 @@
           "url": "https://archive.org/details/in.ernet.dli.2015.81293",
           "license": "No rights statement on the Internet Archive item"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-census-gold-coast-1891-1931",
+          "his-influenza-1918"
+        ]
+      }
     },
     {
       "id": "wri-us-census-bureau-ghana-demographic-profile",
@@ -18563,7 +21519,12 @@
           "url": "https://archive.org/details/ERIC_ED155094",
           "license": "No rights statement on the Internet Archive item; a US government publication"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-census-1970"
+        ]
+      }
     },
     {
       "id": "wri-gss-census-of-agriculture-2017-18",
@@ -18591,7 +21552,12 @@
           "url": "https://openknowledge.fao.org/handle/20.500.14283/A01672EN",
           "license": "CC BY 4.0 (as given on the FAO record)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-census-agriculture-2017"
+        ]
+      }
     },
     {
       "id": "wri-cbs-ghana-fertility-survey-1983",
@@ -18620,7 +21586,12 @@
           "license": "Free to download; no licence stated",
           "year": "1983"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-ghana-fertility-survey-1979"
+        ]
+      }
     },
     {
       "id": "wri-gss-gdhs-1988-report",
@@ -18649,7 +21620,12 @@
           "license": "Free to download; no licence stated",
           "year": "1989"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-dhs-1988"
+        ]
+      }
     },
     {
       "id": "wri-gss-gdhs-2008-report",
@@ -18679,7 +21655,12 @@
           "license": "Free to download; no licence stated",
           "year": "2009"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-dhs-2008"
+        ]
+      }
     },
     {
       "id": "wri-gss-gdhs-2014-report",
@@ -18708,7 +21689,12 @@
           "license": "Free to download; no licence stated",
           "year": "2015"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-dhs-2014"
+        ]
+      }
     },
     {
       "id": "wri-gss-gdhs-2022-report",
@@ -18737,7 +21723,12 @@
           "license": "Free to download; no licence stated",
           "year": "2024"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-dhs-2022"
+        ]
+      }
     },
     {
       "id": "wri-gss-gmhs-2007-report",
@@ -18766,7 +21757,12 @@
           "license": "Free to download; no licence stated",
           "year": "2009"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-maternal-health-survey-2007"
+        ]
+      }
     },
     {
       "id": "wri-gss-gmhs-2017-report",
@@ -18795,7 +21791,12 @@
           "license": "Free to download; no licence stated",
           "year": "2018"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-maternal-health-survey-2017"
+        ]
+      }
     },
     {
       "id": "wri-gss-gmis-2019-report",
@@ -18824,7 +21825,12 @@
           "license": "Free to download; no licence stated",
           "year": "2020"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-malaria-indicator-survey"
+        ]
+      }
     },
     {
       "id": "wri-gss-mics-2017-report",
@@ -18853,7 +21859,12 @@
           "license": "Free to download; no licence stated",
           "year": "2018"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-mics-2017"
+        ]
+      }
     },
     {
       "id": "wri-gss-glss3-report",
@@ -18881,7 +21892,12 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/12/download/43",
           "license": "Free to download; no licence stated in the report"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-glss-3"
+        ]
+      }
     },
     {
       "id": "wri-gss-glss4-report",
@@ -18909,7 +21925,12 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/14/download/42",
           "license": "Free to download; no licence stated in the report"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-glss-4"
+        ]
+      }
     },
     {
       "id": "wri-gss-glss5-report",
@@ -18937,7 +21958,12 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/5/download/41",
           "license": "Free to download; no licence stated in the report"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-glss-5"
+        ]
+      }
     },
     {
       "id": "wri-gss-glss6-poverty-profile",
@@ -18966,7 +21992,13 @@
           "url": "https://web.archive.org/web/20250616020844/https://www2.statsghana.gov.gh/docfiles/glss6/GLSS6_Poverty%20Profile%20in%20Ghana.pdf",
           "license": "Free to download; no licence stated in the report"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-glss-5",
+          "dat-glss-6"
+        ]
+      }
     },
     {
       "id": "wri-gss-glss7-main-report",
@@ -18994,7 +22026,12 @@
           "url": "https://microdata.fao.org/index.php/catalog/1397",
           "license": "Free to download; no licence stated in the report"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-glss-7"
+        ]
+      }
     },
     {
       "id": "wri-gss-glss7-poverty-profile",
@@ -19023,7 +22060,12 @@
           "url": "https://web.archive.org/web/20240526151815/https://www2.statsghana.gov.gh/docfiles/publications/GLSS7/Poverty%20Profile%20Report_2005%20-%202017.pdf",
           "license": "Free to download; no licence stated in the report"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-glss-7"
+        ]
+      }
     },
     {
       "id": "wri-cooke-ghana-poverty-inequality-report",
@@ -19055,7 +22097,14 @@
           "url": "https://www.cocoainitiative.org/sites/default/files/resources/The%20Ghana%20Poverty%20and%20Inequality%20Report.pdf",
           "license": "Free to download; no licence stated in the report"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-glss-3",
+          "dat-glss-4",
+          "dat-glss-6"
+        ]
+      }
     },
     {
       "id": "wri-gss-time-use-survey-2009",
@@ -19083,7 +22132,12 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/53/download/165",
           "license": "Free to download; no licence stated in the report"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-time-use-survey-2009"
+        ]
+      }
     },
     {
       "id": "wri-gss-national-transport-household-survey-2007",
@@ -19112,7 +22166,12 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/28/download/224",
           "license": "Free to download; no licence stated in the report"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-transport-surveys"
+        ]
+      }
     },
     {
       "id": "wri-gss-transport-household-survey-2012",
@@ -19141,7 +22200,12 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/82/download/320",
           "license": "Free to download; no licence stated in the report"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-transport-surveys"
+        ]
+      }
     },
     {
       "id": "wri-gss-ibes-ii-summary-report",
@@ -19169,7 +22233,12 @@
           "url": "https://web.archive.org/web/20240526151938/https://www2.statsghana.gov.gh/docfiles/publications/IBES/IBESII/IBES%20II%20Summary%20%20Report.pdf",
           "license": "Free to download; no licence stated in the report"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-ibes"
+        ]
+      }
     },
     {
       "id": "wri-gss-ahies-2022-q4-labour-report",
@@ -19197,7 +22266,12 @@
           "url": "https://web.archive.org/web/20260205152127/https://statsghana.gov.gh/gssmain/fileUpload/pressrelease/AHIES_Q4_Labour_force_Report_10_11_2023.pdf",
           "license": "Free to download; no licence stated in the report"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-ahies"
+        ]
+      }
     },
     {
       "id": "wri-gss-inbound-overnight-visitors-2023",
@@ -19227,7 +22301,12 @@
           "url": "https://microdata.statsghana.gov.gh/index.php/catalog/130/download/516",
           "license": "Free to download; no licence stated in the report"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-tourism-surveys"
+        ]
+      }
     },
     {
       "id": "wri-budget-statement-2026",
@@ -19255,7 +22334,12 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "linkedFrom": {
+        "related": [
+          "dat-budget-statements"
+        ]
+      }
     },
     {
       "id": "wri-energy-statistics-2026",
@@ -19282,7 +22366,12 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "linkedFrom": {
+        "related": [
+          "dat-energy-statistics"
+        ]
+      }
     },
     {
       "id": "wri-gheiti-mining-report-2023",
@@ -19309,7 +22398,12 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "linkedFrom": {
+        "related": [
+          "dat-ghana-eiti"
+        ]
+      }
     },
     {
       "id": "wri-gmet-state-of-climate-2025",
@@ -19337,7 +22431,12 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "linkedFrom": {
+        "related": [
+          "dat-gmet-climate"
+        ]
+      }
     },
     {
       "id": "wri-emis-basic-statistics-2008-2009",
@@ -19365,7 +22464,12 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "linkedFrom": {
+        "related": [
+          "dat-emis-basic-education"
+        ]
+      }
     },
     {
       "id": "wri-cocobod-annual-report-2020-2021",
@@ -19393,7 +22497,12 @@
         }
       ],
       "regionIds": [],
-      "peopleIds": []
+      "peopleIds": [],
+      "linkedFrom": {
+        "related": [
+          "dat-cocoa-statistics"
+        ]
+      }
     },
     {
       "id": "wri-runfola-geoboundaries",
@@ -19422,7 +22531,12 @@
           "license": "CC BY 4.0",
           "year": "2020"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-geoboundaries"
+        ]
+      }
     },
     {
       "id": "wri-tatem-worldpop",
@@ -19451,7 +22565,12 @@
           "license": "CC BY 4.0",
           "year": "2017"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-worldpop"
+        ]
+      }
     },
     {
       "id": "wri-sirko-open-buildings",
@@ -19480,7 +22599,12 @@
           "license": "CC BY 4.0",
           "year": "2021"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "dat-open-buildings"
+        ]
+      }
     },
     {
       "id": "wri-graham-history-of-education-ghana",
@@ -19508,7 +22632,12 @@
       "regionIds": [],
       "relatedIds": [
         "prs-ghana-publishing-corporation"
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "his-education-act-1961"
+        ]
+      }
     },
     {
       "id": "wri-mcwilliam-development-of-education-ghana",
@@ -19533,7 +22662,12 @@
         }
       ],
       "regionIds": [],
-      "relatedIds": []
+      "relatedIds": [],
+      "linkedFrom": {
+        "related": [
+          "his-education-act-1961"
+        ]
+      }
     },
     {
       "id": "wri-foster-education-social-change-ghana",
@@ -19590,7 +22724,14 @@
           "institution": "Open Library",
           "url": "https://openlibrary.org/works/OL1015764W"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-francis-agbodeka",
+          "sch-achimota-school",
+          "arc-walter-hedges"
+        ]
+      }
     },
     {
       "id": "wri-boahen-mfantsipim-making-of-ghana",
@@ -19621,7 +22762,12 @@
           "url": "https://archive.org/details/mfantsipimmaking00boah_0",
           "year": "1996"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "sch-mfantsipim-school"
+        ]
+      }
     },
     {
       "id": "wri-bartels-roots-ghana-methodism",
@@ -19653,7 +22799,13 @@
           "url": "https://archive.org/details/rootsofghanameth0000bart",
           "year": "1965"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "sch-mfantsipim-school",
+          "sch-wesley-girls-senior-high-school"
+        ]
+      }
     },
     {
       "id": "wri-ward-fraser-of-trinity-and-achimota",
@@ -19684,7 +22836,13 @@
           "url": "https://archive.org/details/fraseroftrinitya0000wefw",
           "year": "1965"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "sch-achimota-school",
+          "mny-heritage-five-cedis"
+        ]
+      }
     },
     {
       "id": "wri-wraith-guggisberg",
@@ -19717,7 +22875,12 @@
           "year": "1967"
         }
       ],
-      "regionIds": []
+      "regionIds": [],
+      "linkedFrom": {
+        "related": [
+          "sch-achimota-school"
+        ]
+      }
     },
     {
       "id": "wri-guggisberg-founder-of-achimota-1945",
@@ -19749,7 +22912,13 @@
           "year": "1945"
         }
       ],
-      "publisher": "Publisher not stated"
+      "publisher": "Publisher not stated",
+      "linkedFrom": {
+        "related": [
+          "sch-achimota-school",
+          "mny-heritage-five-cedis"
+        ]
+      }
     },
     {
       "id": "wri-phelps-stokes-education-in-africa",
@@ -19809,7 +22978,12 @@
           "url": "https://archive.org/details/ldpd_13272247_000",
           "year": "1902"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "wri-basel-mission-middle-standard-1904"
+        ]
+      }
     },
     {
       "id": "wri-basel-mission-middle-standard-1904",
@@ -19841,7 +23015,12 @@
           "url": "https://archive.org/details/ldpd_13272261_000",
           "year": "1904"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "wri-basel-mission-primary-standard-1902"
+        ]
+      }
     },
     {
       "id": "wri-ward-five-ideas",
@@ -19871,7 +23050,12 @@
         }
       ],
       "publisher": "Publisher not stated",
-      "regionIds": []
+      "regionIds": [],
+      "linkedFrom": {
+        "related": [
+          "sch-achimota-school"
+        ]
+      }
     },
     {
       "id": "wri-ofosu-ame-zion-public-education",
@@ -19900,7 +23084,12 @@
           "year": "1996"
         }
       ],
-      "regionIds": []
+      "regionIds": [],
+      "linkedFrom": {
+        "related": [
+          "sch-aggrey-memorial-ame-zion-senior-high-school"
+        ]
+      }
     },
     {
       "id": "wri-osei-education-post-colonial-ghana",
@@ -19953,7 +23142,13 @@
           "url": "https://openlibrary.org/works/OL43665990W"
         }
       ],
-      "regionIds": []
+      "regionIds": [],
+      "linkedFrom": {
+        "related": [
+          "his-education-act-1961",
+          "his-education-act-2008"
+        ]
+      }
     },
     {
       "id": "wri-girdwood-tertiary-education-policy-ghana",
@@ -20005,7 +23200,13 @@
         }
       ],
       "regionIds": [],
-      "relatedIds": []
+      "relatedIds": [],
+      "linkedFrom": {
+        "related": [
+          "his-education-act-1961",
+          "his-education-act-2008"
+        ]
+      }
     },
     {
       "id": "wri-effah-higher-education-governance",
@@ -20034,7 +23235,13 @@
           "year": "2018"
         }
       ],
-      "regionIds": []
+      "regionIds": [],
+      "linkedFrom": {
+        "related": [
+          "sch-university-for-development-studies",
+          "sch-achimota-school"
+        ]
+      }
     },
     {
       "id": "wri-osei-jss-reform-thesis",
@@ -20267,7 +23474,12 @@
           "year": "2005",
           "license": "Open access"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "sch-achimota-school"
+        ]
+      }
     },
     {
       "id": "wri-cogneau-moradi-borders-that-divide",
@@ -20328,7 +23540,12 @@
           "license": "CC BY-SA"
         }
       ],
-      "regionIds": []
+      "regionIds": [],
+      "linkedFrom": {
+        "related": [
+          "his-free-shs-2017"
+        ]
+      }
     },
     {
       "id": "wri-casely-hayford-free-shs-effects",
@@ -20357,7 +23574,12 @@
           "license": "CC BY-NC-ND"
         }
       ],
-      "regionIds": []
+      "regionIds": [],
+      "linkedFrom": {
+        "related": [
+          "his-free-shs-2017"
+        ]
+      }
     },
     {
       "id": "wri-manful-building-classes",
@@ -20384,7 +23606,12 @@
         }
       ],
       "regionIds": [],
-      "relatedIds": []
+      "relatedIds": [],
+      "linkedFrom": {
+        "related": [
+          "arc-kuukuwa-manful"
+        ]
+      }
     }
   ]
 }

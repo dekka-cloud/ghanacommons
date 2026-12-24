@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "rhythms",
   "count": 38,
-  "generatedAt": "2026-12-23T23:28:35.479Z",
+  "generatedAt": "2026-12-24T01:31:50.075Z",
   "data": [
     {
       "id": "rhy-kpanlogo",
@@ -134,7 +134,29 @@
           "url": "https://www.lib.uidaho.edu/"
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/kpanlogo/"
+      "url": "https://ghanacommons.org/rhythms/kpanlogo/",
+      "linkedFrom": {
+        "related": [
+          "ppl-ga-adangbe",
+          "ppl-ga",
+          "fest-homowo",
+          "rhy-kpatsa",
+          "rec-koetting-146253",
+          "rec-koetting-146482",
+          "rec-koetting-146532",
+          "rec-koetting-146807",
+          "rec-wulomei-jalelele-live",
+          "rec-kpanlogo-ga-mashie-1984",
+          "rec-kpanlogo-ga-mashie-dance-group",
+          "rec-kpanlogo-ghana-dance-ensemble",
+          "mus-adaha",
+          "mus-azonto",
+          "mus-wulomei",
+          "dnc-kpanlogo",
+          "wrd-simpa",
+          "wrd-kpanlogo-word"
+        ]
+      }
     },
     {
       "id": "rhy-agbadza",
@@ -249,7 +271,58 @@
           "url": "https://library.brown.edu/cds/koetting"
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/agbadza/"
+      "url": "https://ghanacommons.org/rhythms/agbadza/",
+      "linkedFrom": {
+        "related": [
+          "ppl-ewe",
+          "ppl-anlo",
+          "art-ewe-adanudo",
+          "fest-hogbetsotso",
+          "rhy-gahu",
+          "rhy-afovu",
+          "rhy-atsiagbekor",
+          "rhy-afa",
+          "rhy-takada",
+          "rhy-kinka",
+          "rec-koetting-146340",
+          "rec-koetting-146311",
+          "rec-koetting-146235",
+          "rec-koetting-146604",
+          "rec-agbadza-funeral-volta-2018",
+          "rec-agbadza-anlo-funeral-2018",
+          "rec-agbadza-01",
+          "rec-agbadza-02",
+          "rec-agbadza-03",
+          "rec-agbadza-04",
+          "rec-agbadza-05",
+          "rec-agbadza-06",
+          "rec-agbadza-07",
+          "rec-agbadza-08",
+          "rec-agbadza-09",
+          "rec-agbadza-10",
+          "rec-agbadza-11",
+          "rec-agbadza-12",
+          "rec-agbadza-13",
+          "rec-agbadza-14",
+          "rec-agbadza-15",
+          "rec-agbadza-16",
+          "rec-agbadza-17",
+          "rec-agbadza-18",
+          "rec-agbadza-19",
+          "rec-agbadza-20",
+          "rec-agbadza-21",
+          "rec-agbadza-22",
+          "rec-agbadza-23",
+          "rec-agbadza-24",
+          "rec-agbadza-25",
+          "cus-anlo-funeral",
+          "mus-folk-music-of-ghana",
+          "mus-gideon-alorwoyie",
+          "mus-ageshe",
+          "dnc-agbadza",
+          "wri-chernoff-rhythm"
+        ]
+      }
     },
     {
       "id": "rhy-adowa",
@@ -365,7 +438,31 @@
           "url": "https://www.lib.uidaho.edu/"
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/adowa/"
+      "url": "https://ghanacommons.org/rhythms/adowa/",
+      "linkedFrom": {
+        "related": [
+          "ppl-akan",
+          "ppl-asante",
+          "art-kente-adwenasa",
+          "fest-akwasidae",
+          "rhy-sikyi",
+          "rec-koetting-146514",
+          "rec-koetting-146226",
+          "rec-koetting-146358",
+          "rec-koetting-146673",
+          "rec-adowa-independence-day-kumasi-2020",
+          "cus-akan-ayie",
+          "mus-koo-nimo",
+          "mus-makaa-maka",
+          "mus-music-of-the-ashanti",
+          "dnc-adowa",
+          "nat-royal-antelope",
+          "wrd-adowa-word",
+          "mny-new-cedi-coins-1967",
+          "mny-cedi-coins-1979-1984",
+          "wri-nketia-drumming"
+        ]
+      }
     },
     {
       "id": "rhy-bamaya",
@@ -496,7 +593,28 @@
           "url": "https://library.brown.edu/cds/koetting"
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/bamaya/"
+      "url": "https://ghanacommons.org/rhythms/bamaya/",
+      "linkedFrom": {
+        "related": [
+          "ppl-mole-dagbani",
+          "ppl-dagomba",
+          "art-fugu-smock",
+          "fest-damba",
+          "rhy-damba-mangli",
+          "rhy-ayiko-tora",
+          "rhy-maze",
+          "rhy-naa-daa",
+          "rec-koetting-146228",
+          "rec-baamaya-woman-2022",
+          "rec-baamaya-performance-2021",
+          "rec-ddd-naa-daa",
+          "rec-ddd-baamaaya",
+          "rec-ddd-maze",
+          "rec-ddd-nyagboli-baamaaya",
+          "dnc-bamaya",
+          "wri-drummers-testament"
+        ]
+      }
     },
     {
       "id": "rhy-borborbor",
@@ -626,7 +744,20 @@
           "url": "https://www.lib.uidaho.edu/"
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/borborbor/"
+      "url": "https://ghanacommons.org/rhythms/borborbor/",
+      "linkedFrom": {
+        "related": [
+          "ppl-ewe",
+          "rhy-gota",
+          "rec-koetting-146272",
+          "rec-borborbor-dagbe-troupe",
+          "rec-borborbor-experience-volta-2025",
+          "rec-borborbor-asorgli-unity",
+          "mus-francis-nuatro",
+          "dnc-borborbor",
+          "wri-agawu-african-rhythm"
+        ]
+      }
     },
     {
       "id": "rhy-fontomfrom",
@@ -742,7 +873,23 @@
           "url": "https://library.brown.edu/cds/koetting"
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/fontomfrom/"
+      "url": "https://ghanacommons.org/rhythms/fontomfrom/",
+      "linkedFrom": {
+        "related": [
+          "ppl-asante",
+          "fest-akwasidae",
+          "rhy-kuakuanisuo",
+          "plc-manhyia",
+          "rec-koetting-146299",
+          "rec-koetting-146519",
+          "rec-koetting-146231",
+          "rec-2019-manhyia-kete-fontomfrom",
+          "rec-folkways-asanteman-kuo-durbar-1997",
+          "dnc-fontomfrom",
+          "wri-nketia-drumming",
+          "wri-ampene-engaging-modernity"
+        ]
+      }
     },
     {
       "id": "rhy-takai",
@@ -872,7 +1019,30 @@
           "url": "https://library.brown.edu/cds/koetting"
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/takai/"
+      "url": "https://ghanacommons.org/rhythms/takai/",
+      "linkedFrom": {
+        "related": [
+          "ppl-mole-dagbani",
+          "ppl-dagomba",
+          "art-fugu-smock",
+          "fest-damba",
+          "rhy-damba-mangli",
+          "rhy-zambalantong",
+          "rhy-ayiko-tora",
+          "rhy-kondaliya",
+          "plc-gbewaa-palace",
+          "rec-takai-dagbon-2022",
+          "rec-ddd-takai",
+          "rec-ddd-nyagboli-takai",
+          "rec-ddd-tanchili-gong",
+          "rec-ddd-nunda-nyuli",
+          "rec-ddd-kondaliya",
+          "mus-alhaji-ibrahim-abdulai",
+          "dnc-takai",
+          "wri-chernoff-rhythm",
+          "wri-drummers-testament"
+        ]
+      }
     },
     {
       "id": "rhy-apatampa",
@@ -1001,7 +1171,17 @@
           "url": "https://folkways-media.si.edu/docs/folkways/artwork/SFW40463.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/apatampa/"
+      "url": "https://ghanacommons.org/rhythms/apatampa/",
+      "linkedFrom": {
+        "related": [
+          "ppl-akan",
+          "ppl-fante",
+          "fest-fetu",
+          "rec-koetting-146491",
+          "rec-koetting-146338",
+          "dnc-apatampa"
+        ]
+      }
     },
     {
       "id": "rhy-kete",
@@ -1116,7 +1296,30 @@
           "url": "https://ias.ug.edu.gh/content/jh-kwabena-nketia-archives"
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/kete/"
+      "url": "https://ghanacommons.org/rhythms/kete/",
+      "linkedFrom": {
+        "related": [
+          "ppl-akan",
+          "ppl-asante",
+          "fest-akwasidae",
+          "rhy-kuakuanisuo",
+          "rhy-abofoo",
+          "rhy-adampa",
+          "rhy-mpre",
+          "plc-manhyia",
+          "rec-koetting-146234",
+          "rec-koetting-146785",
+          "rec-koetting-146315",
+          "rec-2019-manhyia-kete-fontomfrom",
+          "rec-kete-nananom-asantehene-2023",
+          "rec-kete-cnc-koforidua-purc-2022",
+          "rec-kete-ghana-dance-ensemble-2024",
+          "mus-music-of-the-ashanti",
+          "dnc-kete",
+          "wri-nketia-drumming",
+          "wri-ampene-engaging-modernity"
+        ]
+      }
     },
     {
       "id": "rhy-gahu",
@@ -1282,7 +1485,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/gahu/"
+      "url": "https://ghanacommons.org/rhythms/gahu/",
+      "linkedFrom": {
+        "related": [
+          "rhy-kinka",
+          "rec-koetting-146230",
+          "rec-koetting-146675",
+          "rec-gahu-dagbe-elike-agbeli",
+          "rec-gahu-national-theatre",
+          "dnc-gahu"
+        ]
+      }
     },
     {
       "id": "rhy-sikyi",
@@ -1462,7 +1675,16 @@
           "year": "1995"
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/sikyi/"
+      "url": "https://ghanacommons.org/rhythms/sikyi/",
+      "linkedFrom": {
+        "related": [
+          "rec-koetting-146512",
+          "rec-koetting-146271",
+          "rec-sikyi-abibigromma2-2012",
+          "rec-sikyi-asumura-2026",
+          "dnc-sikyi"
+        ]
+      }
     },
     {
       "id": "rhy-husago",
@@ -1600,7 +1822,13 @@
           "year": "2010"
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/husago/"
+      "url": "https://ghanacommons.org/rhythms/husago/",
+      "linkedFrom": {
+        "related": [
+          "rhy-adavu",
+          "dnc-husago"
+        ]
+      }
     },
     {
       "id": "rhy-davu",
@@ -1759,7 +1987,14 @@
           "year": "2010"
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/davu/"
+      "url": "https://ghanacommons.org/rhythms/davu/",
+      "linkedFrom": {
+        "related": [
+          "rhy-sohu",
+          "dnc-husago",
+          "nat-royal-python"
+        ]
+      }
     },
     {
       "id": "rhy-sohu",
@@ -1918,7 +2153,13 @@
           "year": "2010"
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/sohu/"
+      "url": "https://ghanacommons.org/rhythms/sohu/",
+      "linkedFrom": {
+        "related": [
+          "rhy-davu",
+          "dnc-husago"
+        ]
+      }
     },
     {
       "id": "rhy-adavu",
@@ -2078,7 +2319,12 @@
           "year": "2010"
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/adavu/"
+      "url": "https://ghanacommons.org/rhythms/adavu/",
+      "linkedFrom": {
+        "related": [
+          "dnc-husago"
+        ]
+      }
     },
     {
       "id": "rhy-afovu",
@@ -2198,7 +2444,12 @@
           "year": "2010"
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/afovu/"
+      "url": "https://ghanacommons.org/rhythms/afovu/",
+      "linkedFrom": {
+        "related": [
+          "dnc-husago"
+        ]
+      }
     },
     {
       "id": "rhy-atsiagbekor",
@@ -2287,7 +2538,19 @@
           "url": "https://web.uvic.ca/~aschloss/course_mat/MU320/Global%20Rhtyhm%20and%20Human%20Consciousness/quiz1.html"
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/atsiagbekor/"
+      "url": "https://ghanacommons.org/rhythms/atsiagbekor/",
+      "linkedFrom": {
+        "related": [
+          "rhy-afa",
+          "rhy-takada",
+          "rec-koetting-146236",
+          "rec-atsiagbekor-akatsi-troupe-2024",
+          "rec-atsiagbekor-dagbe-kopeyia-2022",
+          "rec-agbekor-ghana-dance-ensemble-2025",
+          "mus-ewe-music-of-ghana",
+          "dnc-atsiagbekor"
+        ]
+      }
     },
     {
       "id": "rhy-damba-mangli",
@@ -2398,7 +2661,18 @@
           "url": "https://dl.tufts.edu/file_assets/tufts:MS122.002.020.00034"
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/damba-mangli/"
+      "url": "https://ghanacommons.org/rhythms/damba-mangli/",
+      "linkedFrom": {
+        "related": [
+          "rhy-zambalantong",
+          "rhy-dogu-tuli",
+          "rhy-kondaliya",
+          "rec-damba-tamale-2016-1",
+          "rec-damba-tamale-2016-2",
+          "rec-ddd-damba-mangli",
+          "dnc-damba"
+        ]
+      }
     },
     {
       "id": "rhy-zambalantong",
@@ -2507,7 +2781,15 @@
           "url": "https://dl.tufts.edu/file_assets/tufts:MS122.002.013.00017"
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/zambalantong/"
+      "url": "https://ghanacommons.org/rhythms/zambalantong/",
+      "linkedFrom": {
+        "related": [
+          "rhy-dogu-tuli",
+          "rhy-naani-goo",
+          "rhy-nantoo-nimdi",
+          "rec-ddd-zambalantong"
+        ]
+      }
     },
     {
       "id": "rhy-ayiko-tora",
@@ -2605,7 +2887,16 @@
           "url": "https://dl.tufts.edu/file_assets/tufts:MS122.002.002.00030"
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/ayiko-tora/"
+      "url": "https://ghanacommons.org/rhythms/ayiko-tora/",
+      "linkedFrom": {
+        "related": [
+          "rec-tora-night-2023",
+          "rec-ddd-ayiko",
+          "rec-ddd-tora",
+          "rec-ddd-nyagboli-tora",
+          "dnc-tora"
+        ]
+      }
     },
     {
       "id": "rhy-kpatsa",
@@ -2748,7 +3039,16 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/kpatsa/"
+      "url": "https://ghanacommons.org/rhythms/kpatsa/",
+      "linkedFrom": {
+        "related": [
+          "rhy-tokoe",
+          "rec-kpatsa-national-commission-on-culture",
+          "rec-kpatsa-legon-1997",
+          "rec-kpatsa-kokrobite-akrowa-2025",
+          "dnc-kpatsa"
+        ]
+      }
     },
     {
       "id": "rhy-gota",
@@ -2858,7 +3158,14 @@
           "url": "https://tsirkormpam.org/cultural-dance-and-their-meaning-the-gota-dance/"
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/gota/"
+      "url": "https://ghanacommons.org/rhythms/gota/",
+      "linkedFrom": {
+        "related": [
+          "rec-gota-national-commission-on-culture",
+          "rec-gota-uew-ajumako-2024",
+          "dnc-gota"
+        ]
+      }
     },
     {
       "id": "rhy-dogu-tuli",
@@ -2958,7 +3265,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/dogu-tuli/"
+      "url": "https://ghanacommons.org/rhythms/dogu-tuli/",
+      "linkedFrom": {
+        "related": [
+          "rec-ddd-dogu-tuli",
+          "rec-ddd-dogu-mangli"
+        ]
+      }
     },
     {
       "id": "rhy-dikala",
@@ -3040,7 +3353,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/dikala/"
+      "url": "https://ghanacommons.org/rhythms/dikala/",
+      "linkedFrom": {
+        "related": [
+          "rhy-nakohi-waa",
+          "rec-ddd-dikala"
+        ]
+      }
     },
     {
       "id": "rhy-kondaliya",
@@ -3154,7 +3473,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/kondaliya/"
+      "url": "https://ghanacommons.org/rhythms/kondaliya/",
+      "linkedFrom": {
+        "related": [
+          "rec-ddd-kondaliya",
+          "dnc-takai"
+        ]
+      }
     },
     {
       "id": "rhy-naani-goo",
@@ -3266,7 +3591,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/naani-goo/"
+      "url": "https://ghanacommons.org/rhythms/naani-goo/",
+      "linkedFrom": {
+        "related": [
+          "rhy-nantoo-nimdi",
+          "rec-ddd-naani-goo"
+        ]
+      }
     },
     {
       "id": "rhy-nantoo-nimdi",
@@ -3377,7 +3708,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/nantoo-nimdi/"
+      "url": "https://ghanacommons.org/rhythms/nantoo-nimdi/",
+      "linkedFrom": {
+        "related": [
+          "rhy-naani-goo",
+          "rec-ddd-nantoo-nimdi"
+        ]
+      }
     },
     {
       "id": "rhy-maze",
@@ -3468,7 +3805,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/maze/"
+      "url": "https://ghanacommons.org/rhythms/maze/",
+      "linkedFrom": {
+        "related": [
+          "rhy-naa-daa",
+          "rec-ddd-maze",
+          "dnc-bamaya"
+        ]
+      }
     },
     {
       "id": "rhy-naa-daa",
@@ -3558,7 +3902,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/naa-daa/"
+      "url": "https://ghanacommons.org/rhythms/naa-daa/",
+      "linkedFrom": {
+        "related": [
+          "rhy-maze",
+          "rec-ddd-naa-daa",
+          "dnc-bamaya"
+        ]
+      }
     },
     {
       "id": "rhy-nakohi-waa",
@@ -3638,7 +3989,16 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/nakohi-waa/"
+      "url": "https://ghanacommons.org/rhythms/nakohi-waa/",
+      "linkedFrom": {
+        "related": [
+          "rhy-dikala",
+          "rec-ddd-nakohi-waa",
+          "rec-nakohi-waa-yaa-naa-funeral-2019",
+          "rec-nakohi-waa-ghana-68-2025",
+          "dnc-nakohi-waa"
+        ]
+      }
     },
     {
       "id": "rhy-kuakuanisuo",
@@ -3815,7 +4175,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/kuakuanisuo/"
+      "url": "https://ghanacommons.org/rhythms/kuakuanisuo/",
+      "linkedFrom": {
+        "related": [
+          "rhy-abofoo"
+        ]
+      }
     },
     {
       "id": "rhy-abofoo",
@@ -3979,7 +4344,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/abofoo/"
+      "url": "https://ghanacommons.org/rhythms/abofoo/",
+      "linkedFrom": {
+        "related": [
+          "rhy-adampa",
+          "rhy-mpre"
+        ]
+      }
     },
     {
       "id": "rhy-adampa",
@@ -4135,7 +4506,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/adampa/"
+      "url": "https://ghanacommons.org/rhythms/adampa/",
+      "linkedFrom": {
+        "related": [
+          "rhy-mpre"
+        ]
+      }
     },
     {
       "id": "rhy-mpre",
@@ -4291,7 +4667,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/mpre/"
+      "url": "https://ghanacommons.org/rhythms/mpre/",
+      "linkedFrom": {
+        "related": [
+          "rhy-adampa",
+          "mus-music-of-the-ashanti"
+        ]
+      }
     },
     {
       "id": "rhy-afa",
@@ -4440,7 +4822,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/afa/"
+      "url": "https://ghanacommons.org/rhythms/afa/",
+      "linkedFrom": {
+        "related": [
+          "cus-anlo-afa",
+          "dnc-afa",
+          "wri-nukunya-afa-divination"
+        ]
+      }
     },
     {
       "id": "rhy-takada",
@@ -4532,7 +4921,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/takada/"
+      "url": "https://ghanacommons.org/rhythms/takada/",
+      "linkedFrom": {
+        "related": [
+          "dnc-takada",
+          "nat-keta-lagoon"
+        ]
+      }
     },
     {
       "id": "rhy-kinka",
@@ -4623,7 +5018,13 @@
           "license": "© Copyright 1995 C. K. Ladzekpo All Rights Reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/kinka/"
+      "url": "https://ghanacommons.org/rhythms/kinka/",
+      "linkedFrom": {
+        "related": [
+          "mus-kwasi-dunyo",
+          "dnc-kinka"
+        ]
+      }
     },
     {
       "id": "rhy-tokoe",
@@ -4682,7 +5083,12 @@
           "license": "© CK Ladzekpo 2005 All Rights Reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/rhythms/tokoe/"
+      "url": "https://ghanacommons.org/rhythms/tokoe/",
+      "linkedFrom": {
+        "related": [
+          "dnc-tokoe"
+        ]
+      }
     }
   ]
 }

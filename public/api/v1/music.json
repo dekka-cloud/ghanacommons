@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "music",
   "count": 305,
-  "generatedAt": "2026-12-23T23:28:35.552Z",
+  "generatedAt": "2026-12-24T01:31:50.205Z",
   "data": [
     {
       "id": "mus-palm-wine",
@@ -136,7 +136,28 @@
           "url": "https://en.wikipedia.org/wiki/Osibisa"
         }
       ],
-      "url": "https://ghanacommons.org/music/palm-wine/"
+      "url": "https://ghanacommons.org/music/palm-wine/",
+      "linkedFrom": {
+        "related": [
+          "rec-koo-nimo-african-gold-hertme-2007",
+          "rec-master-classics-kumasi-trio-amponash",
+          "rec-hertme-koo-nimo-palmwine-quartet-2007",
+          "rec-2021-legon-palmwine-band-dee-obre-na-odie",
+          "mus-highlife",
+          "mus-concert-party",
+          "mus-kwame-asare",
+          "mus-koo-nimo",
+          "mus-yaa-amponsah",
+          "mus-kwaa-mensah",
+          "mus-oscarmore-ofori",
+          "mus-seperewa",
+          "wri-sarpong-highlife-music",
+          "wri-braddock-yaa-amponsah"
+        ],
+        "derivedFrom": [
+          "mus-guitar-band-highlife"
+        ]
+      }
     },
     {
       "id": "mus-highlife",
@@ -230,6 +251,12 @@
         "kng-effutu",
         "lng-ghanaian-english"
       ],
+      "relations": [
+        {
+          "predicate": "derivedFrom",
+          "target": "mus-adaha"
+        }
+      ],
       "sources": [
         {
           "title": "Highlife music and dance",
@@ -252,7 +279,129 @@
           "url": "https://web.archive.org/web/20090226172935/http://www.goethe.de/INS/gh/prj/bhi/bhm/en1/enindex.htm"
         }
       ],
-      "url": "https://ghanacommons.org/music/highlife/"
+      "externalIds": {
+        "wikidata": "Q963061"
+      },
+      "url": "https://ghanacommons.org/music/highlife/",
+      "linkedFrom": {
+        "related": [
+          "rec-k-frimpong-kyenkyen-bi-adi-mawu",
+          "rec-daddy-lumba-aben-wo-ha-2021",
+          "rec-kojo-antwi-tom-and-jerry-2009",
+          "rec-ebo-taylor-love-and-death-story-2010",
+          "rec-ia-rhythm-aces-akpetesi",
+          "rec-master-classics-kumasi-trio-amponash",
+          "rec-arion-appiah-adjekum-owu-atwere",
+          "rec-arion-black-beats-menenam",
+          "rec-arion-gyaks-guitar-band-kumasi-ed",
+          "rec-retroafric-et-mensah-all-for-you",
+          "rec-mr-bongo-ck-mann-asafo-beesuon",
+          "rec-strut-ebo-taylor-appia-kwa-bridge-2012",
+          "rec-strut-pat-thomas-gyae-su-2015",
+          "rec-3voor12-pat-thomas-down-the-rabbit-hole-2016",
+          "rec-kexp-gyedu-blay-ambolley-2025",
+          "rec-africori-amakye-dede-iron-boy",
+          "mus-palm-wine",
+          "mus-concert-party",
+          "mus-adaha",
+          "mus-afro-rock",
+          "mus-gospel",
+          "mus-afrobeats",
+          "mus-reggae-dancehall",
+          "mus-kwame-asare",
+          "mus-et-mensah",
+          "mus-guy-warren",
+          "mus-king-bruce",
+          "mus-nana-ampadu",
+          "mus-koo-nimo",
+          "mus-k-frimpong",
+          "mus-ck-mann",
+          "mus-pat-thomas",
+          "mus-ebo-taylor",
+          "mus-gyedu-blay-ambolley",
+          "mus-george-darko",
+          "mus-amakye-dede",
+          "mus-daddy-lumba",
+          "mus-kojo-antwi",
+          "mus-king-promise",
+          "mus-black-sherif",
+          "mus-tempos",
+          "mus-ramblers",
+          "mus-african-brothers",
+          "mus-osibisa",
+          "mus-sweet-talks",
+          "mus-wulomei",
+          "mus-yaa-amponsah",
+          "mus-all-for-you",
+          "mus-ebi-te-yie",
+          "mus-osibisa-album",
+          "mus-love-and-death",
+          "mus-akoo-te-brofo",
+          "mus-aben-wo-ha",
+          "mus-ek-nyame",
+          "mus-kwaa-mensah",
+          "mus-broadway-dance-band",
+          "mus-jewel-ackah",
+          "mus-ab-crentsil",
+          "mus-joe-mensah",
+          "mus-nana-tuffour",
+          "mus-rex-omar",
+          "mus-ofori-amponsah",
+          "mus-kwabena-kwabena",
+          "mus-kidi",
+          "mus-kuami-eugene",
+          "mus-kwaisey-pee",
+          "mus-mpempem-do-me",
+          "mus-theresa",
+          "mus-ofon-na-edi-asem-fo",
+          "mus-16-years",
+          "mus-konkoma",
+          "mus-amandzeba",
+          "mus-akosua-agyapong",
+          "mus-alex-konadu",
+          "mus-bob-pinodo",
+          "mus-cape-coast-sugar-babies",
+          "mus-fameye",
+          "mus-hamilton-hall",
+          "mus-arkhurst-town-hall",
+          "mus-abrantie-spot",
+          "mus-alliance-francaise-accra",
+          "mus-paapa-yankson",
+          "mus-daasebre-dwamena",
+          "mus-yentie-obiaa",
+          "mus-akwasi-ampofo-adjei",
+          "mus-prince-mahama",
+          "mus-afro-moses",
+          "mus-paulina-oduro",
+          "mus-decca-west-africa",
+          "mus-apagya-show-band",
+          "mus-dr-k-gyasi",
+          "mus-obo-addy",
+          "mus-adane-best",
+          "mus-awurama-badu",
+          "mus-asabia-cropper",
+          "mus-rim-kwaku-obeng",
+          "mus-ben-brako",
+          "dnc-highlife-dancing",
+          "lif-et-mensah",
+          "lif-koo-nimo",
+          "lif-kwesi-owusu",
+          "sch-accra-high-school",
+          "wrd-simpa",
+          "wrd-hiplife-word",
+          "clo-highlife-print",
+          "wri-collins-burger-highlife-history",
+          "wri-sarpong-highlife-music"
+        ],
+        "broader": [
+          "mus-dance-band-highlife",
+          "mus-guitar-band-highlife",
+          "mus-burger-highlife"
+        ],
+        "influencedBy": [
+          "mus-hiplife"
+        ]
+      }
     },
     {
       "id": "mus-dance-band-highlife",
@@ -340,6 +489,12 @@
         "prs-uhuru-magazine",
         "kng-effutu"
       ],
+      "relations": [
+        {
+          "predicate": "broader",
+          "target": "mus-highlife"
+        }
+      ],
       "sources": [
         {
           "title": "A century of changing locations of Ghanaian commercial popular entertainment venues",
@@ -377,7 +532,49 @@
           "url": "https://web.archive.org/web/20090226172935/http://www.goethe.de/INS/gh/prj/bhi/bhm/ent/enindex.htm"
         }
       ],
-      "url": "https://ghanacommons.org/music/dance-band-highlife/"
+      "url": "https://ghanacommons.org/music/dance-band-highlife/",
+      "linkedFrom": {
+        "related": [
+          "rec-et-mensah-muntum",
+          "rec-ramblers-meni-nda-obiara-so",
+          "rec-sweet-talks-kusum-beat",
+          "rec-ia-rhythm-aces-akpetesi",
+          "rec-arion-black-beats-menenam",
+          "rec-retroafric-et-mensah-all-for-you",
+          "rec-voa-et-mensah-leo-sarkisian-1981",
+          "mus-highlife",
+          "mus-adaha",
+          "mus-afro-rock",
+          "mus-burger-highlife",
+          "mus-et-mensah",
+          "mus-king-bruce",
+          "mus-pat-thomas",
+          "mus-tempos",
+          "mus-ramblers",
+          "mus-sweet-talks",
+          "mus-yaa-amponsah",
+          "mus-all-for-you",
+          "mus-love-and-death",
+          "mus-lido",
+          "mus-star-hotel",
+          "mus-ringway-hotel",
+          "mus-tip-toe-gardens",
+          "mus-black-beats",
+          "mus-broadway-dance-band",
+          "mus-stargazers",
+          "mus-red-spots",
+          "mus-rhythm-aces",
+          "mus-elgrand-koffie",
+          "mus-joe-mensah",
+          "mus-bob-pinodo",
+          "mus-cape-coast-sugar-babies",
+          "mus-hamilton-hall",
+          "mus-temple-house",
+          "mus-weekend-in-havana",
+          "mus-hotel-de-kingsway",
+          "mus-jazz-kings"
+        ]
+      }
     },
     {
       "id": "mus-guitar-band-highlife",
@@ -464,6 +661,16 @@
         "kng-kwahu",
         "mus-kakaiku"
       ],
+      "relations": [
+        {
+          "predicate": "broader",
+          "target": "mus-highlife"
+        },
+        {
+          "predicate": "derivedFrom",
+          "target": "mus-palm-wine"
+        }
+      ],
       "sources": [
         {
           "title": "Highlife music (Kwame Sarpong)",
@@ -506,7 +713,53 @@
           "url": "https://archive.lib.msu.edu/DMC/African%20Journals/pdfs/glendora%20review/vol3no3-4/graa003003-4005.txt"
         }
       ],
-      "url": "https://ghanacommons.org/music/guitar-band-highlife/"
+      "url": "https://ghanacommons.org/music/guitar-band-highlife/",
+      "linkedFrom": {
+        "related": [
+          "rec-nana-ampadu-kofi-nkrabea",
+          "rec-african-brothers-1987-north-america-tour",
+          "rec-k-frimpong-kyenkyen-bi-adi-mawu",
+          "rec-ck-mann-osode-medley",
+          "rec-master-classics-kumasi-trio-amponash",
+          "rec-arion-appiah-adjekum-owu-atwere",
+          "rec-arion-gyaks-guitar-band-kumasi-ed",
+          "rec-voa-et-mensah-leo-sarkisian-1981",
+          "rec-nana-ampadu-ebi-te-yie",
+          "rec-strut-pat-thomas-gyae-su-2015",
+          "rec-kakaiku-ohia-ma-adwendwen",
+          "rec-2024-city-boys-band-abusua-bone-mu-ye-tena",
+          "rec-2022-ja-adofo-eka-pae-abusua",
+          "rec-2024-ashanti-brothers-abusua-do-funu",
+          "mus-palm-wine",
+          "mus-highlife",
+          "mus-concert-party",
+          "mus-adaha",
+          "mus-ephraim-amu",
+          "mus-kwame-asare",
+          "mus-nana-ampadu",
+          "mus-koo-nimo",
+          "mus-k-frimpong",
+          "mus-ck-mann",
+          "mus-amakye-dede",
+          "mus-african-brothers",
+          "mus-yaa-amponsah",
+          "mus-ebi-te-yie",
+          "mus-ambassador-studio",
+          "mus-ek-nyame",
+          "mus-kakaiku",
+          "mus-king-onyina",
+          "mus-eddie-donkor",
+          "mus-alex-konadu",
+          "mus-akwasi-ampofo-adjei",
+          "mus-f-kenya",
+          "mus-decca-west-africa",
+          "mus-bokoor-studio",
+          "mus-dr-k-gyasi",
+          "mus-ja-adofo",
+          "mus-akwaboah-snr",
+          "wri-sarpong-highlife-music"
+        ]
+      }
     },
     {
       "id": "mus-concert-party",
@@ -622,7 +875,22 @@
           "url": "https://en.wikipedia.org/wiki/Forms_of_Ghanaian_highlife"
         }
       ],
-      "url": "https://ghanacommons.org/music/concert-party/"
+      "url": "https://ghanacommons.org/music/concert-party/",
+      "linkedFrom": {
+        "related": [
+          "rec-kwame-braun-stageshakers-old-time-show",
+          "mus-palm-wine",
+          "mus-highlife",
+          "mus-guitar-band-highlife",
+          "mus-kwame-asare",
+          "mus-nana-ampadu",
+          "mus-african-brothers",
+          "mus-ek-nyame",
+          "mus-kakaiku",
+          "mus-kwaa-mensah",
+          "mus-eddie-donkor"
+        ]
+      }
     },
     {
       "id": "mus-adaha",
@@ -706,7 +974,21 @@
           "url": "https://www.fondation-langlois.org/html/e/page.php?NumPage=2263"
         }
       ],
-      "url": "https://ghanacommons.org/music/adaha/"
+      "url": "https://ghanacommons.org/music/adaha/",
+      "linkedFrom": {
+        "derivedFrom": [
+          "mus-highlife"
+        ],
+        "related": [
+          "mus-kwaa-mensah",
+          "mus-konkoma",
+          "mus-nyakrom-brass-band",
+          "mus-ghana-police-band",
+          "mus-gold-coast-regiment-band",
+          "mus-francis-nuatro",
+          "wri-collins-burger-highlife-history"
+        ]
+      }
     },
     {
       "id": "mus-choral-music",
@@ -810,7 +1092,30 @@
           "url": "https://en.wikipedia.org/wiki/J._H._Kwabena_Nketia"
         }
       ],
-      "url": "https://ghanacommons.org/music/choral-music/"
+      "url": "https://ghanacommons.org/music/choral-music/",
+      "linkedFrom": {
+        "related": [
+          "rec-ephraim-amu-yen-ara-asase-ni",
+          "rec-gallica-gold-coast-singers-obintin",
+          "rec-arion-akropong-singing-band-monyi-moho-adi",
+          "rec-harmonious-chorale-yen-ara-asaase-ni-2016",
+          "mus-gospel",
+          "mus-ephraim-amu",
+          "mus-nz-nayo",
+          "mus-kenneth-kafui",
+          "mus-gaddiel-acquaah",
+          "mus-gyimah-labi",
+          "mus-michael-amissah",
+          "mus-harmonious-chorale",
+          "mus-ato-turkson",
+          "mus-walter-blege",
+          "mus-national-symphony-orchestra",
+          "mus-newlove-annan",
+          "mus-george-mensah-essilfie",
+          "mus-winneba-youth-choir",
+          "mus-cwk-mereku"
+        ]
+      }
     },
     {
       "id": "mus-afro-rock",
@@ -901,7 +1206,28 @@
           "url": "https://afropop.org/articles/ebo-taylor-part-1-highlife-and-afro-funk"
         }
       ],
-      "url": "https://ghanacommons.org/music/afro-rock/"
+      "url": "https://ghanacommons.org/music/afro-rock/",
+      "linkedFrom": {
+        "related": [
+          "rec-osibisa-sunshine-day",
+          "rec-ebo-taylor-love-and-death-story-2010",
+          "rec-soundway-hedzoleh-soundz-hedzoleh",
+          "rec-strut-ebo-taylor-appia-kwa-bridge-2012",
+          "rec-bfi-osibisa-plymouth-1980",
+          "mus-highlife",
+          "mus-dance-band-highlife",
+          "mus-reggae-dancehall",
+          "mus-ebo-taylor",
+          "mus-gyedu-blay-ambolley",
+          "mus-osibisa",
+          "mus-osibisa-album",
+          "mus-love-and-death",
+          "mus-teddy-osei",
+          "mus-psychedelic-woman",
+          "mus-accra-arts-centre",
+          "wri-collins-burger-highlife-history"
+        ]
+      }
     },
     {
       "id": "mus-burger-highlife",
@@ -975,6 +1301,12 @@
         "wri-collins-burger-highlife-history",
         "mus-nana-acheampong"
       ],
+      "relations": [
+        {
+          "predicate": "broader",
+          "target": "mus-highlife"
+        }
+      ],
       "sources": [
         {
           "title": "Ham-Burger highlife: development of a new highlife style",
@@ -1007,7 +1339,28 @@
           "url": "https://ich.unesco.org/en/RL/highlife-music-and-dance-02141"
         }
       ],
-      "url": "https://ghanacommons.org/music/burger-highlife/"
+      "url": "https://ghanacommons.org/music/burger-highlife/",
+      "linkedFrom": {
+        "related": [
+          "rec-george-darko-high-life-time",
+          "rec-cdbaby-george-darko-akoo-tse-brofo",
+          "mus-highlife",
+          "mus-dance-band-highlife",
+          "mus-gospel",
+          "mus-george-darko",
+          "mus-daddy-lumba",
+          "mus-akoo-te-brofo",
+          "mus-aben-wo-ha",
+          "mus-nana-acheampong",
+          "mus-theresa",
+          "mus-felix-owusu",
+          "mus-makra-mo",
+          "wrd-burger",
+          "dia-ghanaians-in-germany",
+          "dia-ghanaians-in-hamburg",
+          "wri-collins-burger-highlife-history"
+        ]
+      }
     },
     {
       "id": "mus-gospel",
@@ -1106,7 +1459,42 @@
           "url": "https://bapmafafricanmusicinfo.page.tl/Changing-Locations-of-Ghana-Pop-.--Entertainment-Venues.htm"
         }
       ],
-      "url": "https://ghanacommons.org/music/gospel/"
+      "url": "https://ghanacommons.org/music/gospel/",
+      "linkedFrom": {
+        "related": [
+          "rec-cecilia-marfo-mammre-angu-2014",
+          "rec-cecilia-marfo-afunumu-ba-2009",
+          "rec-joe-mettle-onwanwani-2017",
+          "rec-diana-hamilton-adom-2020",
+          "rec-arion-akropong-singing-band-monyi-moho-adi",
+          "mus-highlife",
+          "mus-choral-music",
+          "mus-burger-highlife",
+          "mus-cecilia-marfo",
+          "mus-joe-mettle",
+          "mus-diana-hamilton",
+          "mus-jewel-ackah",
+          "mus-mary-ghansah",
+          "mus-celestine-donkor",
+          "mus-joe-beecham",
+          "mus-piesie-esther",
+          "mus-obaapa-christy",
+          "mus-tagoe-sisters",
+          "mus-daughters-of-glorious-jesus",
+          "mus-diana-hopeson",
+          "mus-ohemaa-mercy",
+          "mus-cindy-thompson",
+          "mus-elder-mireku",
+          "mus-selina-boateng",
+          "mus-danny-nettey",
+          "mus-bernice-offei",
+          "mus-nii-okai",
+          "mus-mog-music",
+          "mus-joyce-blessing",
+          "mus-efe-grace",
+          "wri-carl-never-go-back"
+        ]
+      }
     },
     {
       "id": "mus-hiplife",
@@ -1197,6 +1585,12 @@
         "mus-castro",
         "mus-tic"
       ],
+      "relations": [
+        {
+          "predicate": "influencedBy",
+          "target": "mus-highlife"
+        }
+      ],
       "sources": [
         {
           "title": "Hiplife",
@@ -1219,7 +1613,78 @@
           "url": "https://en.wikipedia.org/wiki/Afrobeats"
         }
       ],
-      "url": "https://ghanacommons.org/music/hiplife/"
+      "externalIds": {
+        "wikidata": "Q1619932"
+      },
+      "url": "https://ghanacommons.org/music/hiplife/",
+      "linkedFrom": {
+        "related": [
+          "rec-gyedu-blay-ambolley-simigwa-do-kexp-2025",
+          "rec-reggie-rockstone-tsoo-boi-1996",
+          "rec-obrafour-pae-mu-ka-1999",
+          "rec-obrafour-kwame-nkrumah-2017",
+          "rec-sarkodie-adonai-2014",
+          "rec-kexp-gyedu-blay-ambolley-2025",
+          "rec-obrafour-pae-mu-ka-twenty-years",
+          "rec-sarkodie-u-go-kill-me",
+          "mus-highlife",
+          "mus-burger-highlife",
+          "mus-azonto",
+          "mus-afrobeats",
+          "mus-asakaa",
+          "mus-reggae-dancehall",
+          "mus-gyedu-blay-ambolley",
+          "mus-reggie-rockstone",
+          "mus-obrafour",
+          "mus-sarkodie",
+          "mus-samini",
+          "mus-black-sherif",
+          "mus-sherifa-gunu",
+          "mus-makaa-maka",
+          "mus-pae-mu-ka",
+          "mus-lord-kenya",
+          "mus-tic",
+          "mus-kwaw-kese",
+          "mus-medikal",
+          "mus-edem",
+          "mus-manifest",
+          "mus-guru",
+          "mus-eno-barony",
+          "mus-r2bees",
+          "mus-buk-bak",
+          "mus-castro",
+          "mus-pappy-kojo",
+          "mus-amerado",
+          "mus-kweku-smoke",
+          "mus-gasmilla",
+          "mus-m3nsa",
+          "mus-wanlov",
+          "mus-okyeame-kwame",
+          "mus-ko-jo-cue",
+          "mus-16-years",
+          "mus-raglife",
+          "mus-kofi-kinaata",
+          "mus-kwesi-arthur",
+          "mus-joey-b",
+          "mus-strongman",
+          "mus-trigmatic",
+          "mus-maccasio",
+          "mus-fameye",
+          "mus-daasebre-dwamena",
+          "mus-darkovibes",
+          "mus-patapaa",
+          "mus-abrewa-nana",
+          "mus-obour",
+          "mus-kontihene",
+          "mus-prince-mahama",
+          "mus-no-pressure",
+          "mus-lynx-entertainment",
+          "mus-terry-bonchaka",
+          "lng-ghanaian-pidgin",
+          "wrd-hiplife-word",
+          "wri-phyfferoen-dagbon-hiplife"
+        ]
+      }
     },
     {
       "id": "mus-azonto",
@@ -1303,7 +1768,22 @@
           "url": "https://en.wikipedia.org/wiki/Afrobeats"
         }
       ],
-      "url": "https://ghanacommons.org/music/azonto/"
+      "externalIds": {
+        "wikidata": "Q4832826"
+      },
+      "url": "https://ghanacommons.org/music/azonto/",
+      "linkedFrom": {
+        "related": [
+          "rec-sarkodie-u-go-kill-me",
+          "rec-fuse-odg-antenna-2012",
+          "mus-hiplife",
+          "mus-afrobeats",
+          "mus-gasmilla",
+          "mus-fuse-odg",
+          "dnc-kpanlogo",
+          "wrd-azonto-word"
+        ]
+      }
     },
     {
       "id": "mus-afrobeats",
@@ -1392,7 +1872,51 @@
           "url": "https://en.wikipedia.org/wiki/Shatta_Wale"
         }
       ],
-      "url": "https://ghanacommons.org/music/afrobeats/"
+      "url": "https://ghanacommons.org/music/afrobeats/",
+      "linkedFrom": {
+        "related": [
+          "fest-detty-rave",
+          "fest-asa-baako",
+          "rec-king-promise-terminator-2023",
+          "rec-black-sherif-kwaku-the-traveller-2022",
+          "rec-black-sherif-one-colors-2025",
+          "rec-amaarae-sad-girlz-luv-money-2021",
+          "rec-amaarae-tiny-desk-2023",
+          "rec-fuse-odg-antenna-2012",
+          "mus-hiplife",
+          "mus-azonto",
+          "mus-asakaa",
+          "mus-reggae-dancehall",
+          "mus-sarkodie",
+          "mus-stonebwoy",
+          "mus-king-promise",
+          "mus-black-sherif",
+          "mus-amaarae",
+          "mus-the-villain-i-never-was",
+          "mus-the-angel-you-dont-know",
+          "mus-anloga-junction",
+          "mus-kidi",
+          "mus-kuami-eugene",
+          "mus-fuse-odg",
+          "mus-m3nsa",
+          "mus-gyakie",
+          "mus-forever",
+          "mus-efya",
+          "mus-kwaku-the-traveller",
+          "mus-terminator",
+          "mus-true-to-self",
+          "mus-touch-it",
+          "mus-camidoh",
+          "mus-sugarcane",
+          "mus-wendy-shay",
+          "mus-fancy-gadam",
+          "mus-fameye",
+          "mus-moliy",
+          "dnc-kakalika",
+          "dnc-akwaaba",
+          "wri-clark-ghana-hip-hop"
+        ]
+      }
     },
     {
       "id": "mus-asakaa",
@@ -1479,6 +2003,12 @@
         "mus-yaw-tog",
         "pln-abuakwa"
       ],
+      "relations": [
+        {
+          "predicate": "originatedIn",
+          "target": "pln-kumasi"
+        }
+      ],
       "sources": [
         {
           "title": "Asakaa: how drill music found a new home in Ghana (BBC report)",
@@ -1491,7 +2021,19 @@
           "url": "https://www.musicinafrica.net/node/141312"
         }
       ],
-      "url": "https://ghanacommons.org/music/asakaa/"
+      "url": "https://ghanacommons.org/music/asakaa/",
+      "linkedFrom": {
+        "related": [
+          "rec-yaw-tog-sore-2020",
+          "mus-hiplife",
+          "mus-afrobeats",
+          "mus-black-sherif",
+          "mus-the-villain-i-never-was",
+          "mus-yaw-tog",
+          "mus-kwaku-the-traveller",
+          "mus-okenneth"
+        ]
+      }
     },
     {
       "id": "mus-reggae-dancehall",
@@ -1605,7 +2147,37 @@
           "url": "https://en.wikipedia.org/wiki/Stonebwoy"
         }
       ],
-      "url": "https://ghanacommons.org/music/reggae-dancehall/"
+      "url": "https://ghanacommons.org/music/reggae-dancehall/",
+      "linkedFrom": {
+        "related": [
+          "rec-shatta-wale-dancehall-king-2013",
+          "rec-stonebwoy-le-gba-gbe-2020",
+          "rec-samini-linda-2014",
+          "rec-rocky-dawuni-beautiful-people-2021",
+          "rec-rocky-dawuni-in-ghana-1998",
+          "rec-aporee-tutu-street-sound-system-2025",
+          "mus-afro-rock",
+          "mus-hiplife",
+          "mus-afrobeats",
+          "mus-nana-ampadu",
+          "mus-kojo-antwi",
+          "mus-shatta-wale",
+          "mus-stonebwoy",
+          "mus-samini",
+          "mus-rocky-dawuni",
+          "mus-african-brothers",
+          "mus-anloga-junction",
+          "mus-shasha-marley",
+          "mus-epixode",
+          "mus-raglife",
+          "mus-trigmatic",
+          "mus-mzvee",
+          "mus-northern-reggae",
+          "mus-sheriff-ghale",
+          "mus-reign-shatta-wale",
+          "wri-collins-burger-highlife-history"
+        ]
+      }
     },
     {
       "id": "mus-kologo",
@@ -1769,7 +2341,28 @@
           "url": "https://en.wikipedia.org/wiki/Kologo_(instrument)"
         }
       ],
-      "url": "https://ghanacommons.org/music/kologo/"
+      "url": "https://ghanacommons.org/music/kologo/",
+      "linkedFrom": {
+        "related": [
+          "fest-yesiga",
+          "rec-king-ayisoba-mbhee-roskilde-2014",
+          "rec-glitterbeat-king-ayisoba-bossi-labome-2022",
+          "mus-gonje",
+          "mus-gyil",
+          "mus-king-ayisoba",
+          "mus-simpa",
+          "mus-kono",
+          "mus-guy-one",
+          "mus-ayuune-sule",
+          "mus-stevo-atambire",
+          "mus-alostmen-kologo",
+          "mus-amodo-akadumah",
+          "mus-lolig-tuopang",
+          "mus-1000-can-die",
+          "dnc-toko",
+          "dnc-dia"
+        ]
+      }
     },
     {
       "id": "mus-gonje",
@@ -1863,7 +2456,18 @@
           "url": "https://en.wikipedia.org/wiki/Music_of_Ghana"
         }
       ],
-      "url": "https://ghanacommons.org/music/gonje/"
+      "url": "https://ghanacommons.org/music/gonje/",
+      "linkedFrom": {
+        "related": [
+          "rec-folkways-youth-gonje-group-praise",
+          "rec-pfc-gonje-bizung-2021",
+          "mus-kologo",
+          "mus-gyil",
+          "mus-pan-african-orchestra",
+          "mus-music-of-the-dagomba",
+          "mus-lolig-tuopang"
+        ]
+      }
     },
     {
       "id": "mus-gyil",
@@ -2029,7 +2633,26 @@
           "url": "https://en.wikipedia.org/wiki/Gyil"
         }
       ],
-      "url": "https://ghanacommons.org/music/gyil/"
+      "url": "https://ghanacommons.org/music/gyil/",
+      "linkedFrom": {
+        "related": [
+          "rec-atfa-sk-kakraba-guun",
+          "rec-aubeuf-dagara-gyil-funeral-hiineteng-2015",
+          "mus-kologo",
+          "mus-gonje",
+          "mus-kakraba-lobi",
+          "mus-bernard-woma",
+          "mus-pan-african-orchestra",
+          "mus-dagara-music-arts-centre",
+          "mus-aaron-bebe-sukura",
+          "mus-dagara-gyil-lawra",
+          "mus-saakumu-dance-troupe",
+          "mus-sk-kakraba",
+          "mus-sisaala-zensi",
+          "pln-bambalayuro",
+          "pln-brifo"
+        ]
+      }
     },
     {
       "id": "mus-ephraim-amu",
@@ -2100,7 +2723,23 @@
           "url": "https://bapmafafricanmusicinfo.page.tl/Changing-Locations-of-Ghana-Pop-.--Entertainment-Venues.htm"
         }
       ],
-      "url": "https://ghanacommons.org/music/ephraim-amu/"
+      "externalIds": {
+        "wikidata": "Q3750301",
+        "musicbrainz": "artist/d04af95d-2c1d-492a-a549-a249e3a28909"
+      },
+      "url": "https://ghanacommons.org/music/ephraim-amu/",
+      "linkedFrom": {
+        "related": [
+          "rec-ephraim-amu-yen-ara-asase-ni",
+          "rec-harmonious-chorale-yen-ara-asaase-ni-2016",
+          "mus-choral-music",
+          "mus-nz-nayo",
+          "mus-michael-amissah",
+          "sch-presbyterian-college-of-education-akropong",
+          "mny-twenty-thousand-cedis-2002",
+          "mny-heritage-twenty-cedis"
+        ]
+      }
     },
     {
       "id": "mus-kwame-asare",
@@ -2183,7 +2822,21 @@
           "url": "https://archives.crem-cnrs.fr/archives/collections/CNRSMH_E_1952_009_002"
         }
       ],
-      "url": "https://ghanacommons.org/music/kwame-asare/"
+      "externalIds": {
+        "wikidata": "Q98429901"
+      },
+      "url": "https://ghanacommons.org/music/kwame-asare/",
+      "linkedFrom": {
+        "related": [
+          "rec-master-classics-kumasi-trio-amponash",
+          "mus-palm-wine",
+          "mus-guitar-band-highlife",
+          "mus-concert-party",
+          "mus-yaa-amponsah",
+          "mus-kwaa-mensah",
+          "wri-braddock-yaa-amponsah"
+        ]
+      }
     },
     {
       "id": "mus-et-mensah",
@@ -2273,7 +2926,33 @@
           "url": "https://bapmafafricanmusicinfo.page.tl/Changing-Locations-of-Ghana-Pop-.--Entertainment-Venues.htm"
         }
       ],
-      "url": "https://ghanacommons.org/music/et-mensah/"
+      "externalIds": {
+        "wikidata": "Q1811495",
+        "musicbrainz": "artist/23c8fdc8-e593-48df-87f4-df448a85ba43"
+      },
+      "url": "https://ghanacommons.org/music/et-mensah/",
+      "linkedFrom": {
+        "related": [
+          "rec-et-mensah-muntum",
+          "rec-retroafric-et-mensah-all-for-you",
+          "rec-voa-et-mensah-leo-sarkisian-1981",
+          "rec-voa-et-mensah-english-to-africa-1981",
+          "rec-trunk-guy-warren-africa-speaks",
+          "mus-highlife",
+          "mus-dance-band-highlife",
+          "mus-guy-warren",
+          "mus-king-bruce",
+          "mus-tempos",
+          "mus-all-for-you",
+          "mus-lido",
+          "mus-temple-house",
+          "mus-basshoun",
+          "mus-paramount-club",
+          "mus-decca-west-africa",
+          "mus-jerry-hansen",
+          "sch-accra-high-school"
+        ]
+      }
     },
     {
       "id": "mus-guy-warren",
@@ -2359,7 +3038,27 @@
           "url": "https://www.youtube.com/watch?v=7S7Onx98HMc"
         }
       ],
-      "url": "https://ghanacommons.org/music/guy-warren/"
+      "externalIds": {
+        "wikidata": "Q1431797",
+        "musicbrainz": "artist/f75edd37-b007-4a95-8916-0450d51c8f58"
+      },
+      "url": "https://ghanacommons.org/music/guy-warren/",
+      "linkedFrom": {
+        "related": [
+          "rec-guy-warren-ghanaba-drum-set-1987",
+          "rec-guy-warren-themes-for-african-drums",
+          "rec-trunk-guy-warren-africa-speaks",
+          "mus-dance-band-highlife",
+          "mus-afro-rock",
+          "mus-et-mensah",
+          "mus-tempos",
+          "mus-osibisa",
+          "mus-star-hotel",
+          "mus-basshoun",
+          "lif-kofi-ghanaba",
+          "dia-soul-to-soul"
+        ]
+      }
     },
     {
       "id": "mus-king-bruce",
@@ -2443,7 +3142,25 @@
           "url": "https://bapmafafricanmusicinfo.page.tl/Changing-Locations-of-Ghana-Pop-.--Entertainment-Venues.htm"
         }
       ],
-      "url": "https://ghanacommons.org/music/king-bruce/"
+      "externalIds": {
+        "wikidata": "Q6411305"
+      },
+      "url": "https://ghanacommons.org/music/king-bruce/",
+      "linkedFrom": {
+        "related": [
+          "rec-arion-black-beats-menenam",
+          "mus-dance-band-highlife",
+          "mus-et-mensah",
+          "mus-tempos",
+          "mus-ramblers",
+          "mus-wulomei",
+          "mus-black-beats",
+          "mus-decca-west-africa",
+          "mus-adane-best",
+          "mus-jerry-hansen",
+          "lif-saka-acquaye"
+        ]
+      }
     },
     {
       "id": "mus-nana-ampadu",
@@ -2553,7 +3270,30 @@
           "url": "https://bapmafafricanmusicinfo.page.tl/Changing-Locations-of-Ghana-Pop-.--Entertainment-Venues.htm"
         }
       ],
-      "url": "https://ghanacommons.org/music/nana-ampadu/"
+      "externalIds": {
+        "wikidata": "Q20088941"
+      },
+      "url": "https://ghanacommons.org/music/nana-ampadu/",
+      "linkedFrom": {
+        "related": [
+          "rec-nana-ampadu-kofi-nkrabea",
+          "rec-african-brothers-1987-north-america-tour",
+          "rec-nana-ampadu-animal-stories-2018",
+          "rec-nana-ampadu-ebi-te-yie",
+          "rec-2012-nana-ampadu-hunter-with-two-wives",
+          "rec-nana-ampadu-abusua-nnye-asafo",
+          "rec-2023-nana-ampadu-suro-nea-oben-wo",
+          "mus-highlife",
+          "mus-guitar-band-highlife",
+          "mus-concert-party",
+          "mus-ramblers",
+          "mus-african-brothers",
+          "mus-ebi-te-yie",
+          "mus-eddie-donkor",
+          "mus-akosua-agyapong",
+          "mus-ja-adofo"
+        ]
+      }
     },
     {
       "id": "mus-koo-nimo",
@@ -2633,7 +3373,23 @@
           "url": "https://bapmafafricanmusicinfo.page.tl/Changing-Locations-of-Ghana-Pop-.--Entertainment-Venues.htm"
         }
       ],
-      "url": "https://ghanacommons.org/music/koo-nimo/"
+      "externalIds": {
+        "wikidata": "Q6430491",
+        "musicbrainz": "artist/51a5e85c-85b7-4cfd-82b0-2d8f815f2efc"
+      },
+      "url": "https://ghanacommons.org/music/koo-nimo/",
+      "linkedFrom": {
+        "related": [
+          "rec-koo-nimo-african-gold-hertme-2007",
+          "rec-hertme-koo-nimo-palmwine-quartet-2007",
+          "mus-palm-wine",
+          "mus-yaa-amponsah",
+          "mus-okyeame-kwame",
+          "mus-seperewa",
+          "sch-adisadel-college",
+          "wri-braddock-yaa-amponsah"
+        ]
+      }
     },
     {
       "id": "mus-k-frimpong",
@@ -2688,7 +3444,18 @@
           "url": "https://www.youtube.com/watch?v=aHNvQ9r-rs0"
         }
       ],
-      "url": "https://ghanacommons.org/music/k-frimpong/"
+      "externalIds": {
+        "wikidata": "Q6323333",
+        "musicbrainz": "artist/0b11004f-3b38-45c1-9ccb-7a69666d2fd3"
+      },
+      "url": "https://ghanacommons.org/music/k-frimpong/",
+      "linkedFrom": {
+        "related": [
+          "rec-k-frimpong-kyenkyen-bi-adi-mawu",
+          "mus-guitar-band-highlife",
+          "mus-dr-k-gyasi"
+        ]
+      }
     },
     {
       "id": "mus-ck-mann",
@@ -2772,7 +3539,25 @@
           "url": "https://www.youtube.com/watch?v=GxiQfxWa8V4"
         }
       ],
-      "url": "https://ghanacommons.org/music/ck-mann/"
+      "externalIds": {
+        "wikidata": "Q20898401",
+        "musicbrainz": "artist/e22b2105-be91-4e6e-8a3a-9f7f9f229161"
+      },
+      "url": "https://ghanacommons.org/music/ck-mann/",
+      "linkedFrom": {
+        "related": [
+          "rec-ck-mann-osode-medley",
+          "rec-mr-bongo-ck-mann-asafo-beesuon",
+          "mus-reggae-dancehall",
+          "mus-ebo-taylor",
+          "mus-kakaiku",
+          "mus-jewel-ackah",
+          "mus-paapa-yankson",
+          "mus-essiebons",
+          "mus-akwaboah-snr",
+          "dnc-osoode"
+        ]
+      }
     },
     {
       "id": "mus-pat-thomas",
@@ -2840,7 +3625,23 @@
           "url": "https://www.youtube.com/watch?v=t9lEVKRuolQ"
         }
       ],
-      "url": "https://ghanacommons.org/music/pat-thomas/"
+      "externalIds": {
+        "wikidata": "Q28043525",
+        "musicbrainz": "artist/6dd5fc2d-980f-4f5c-8988-e3f83b1a5f27"
+      },
+      "url": "https://ghanacommons.org/music/pat-thomas/",
+      "linkedFrom": {
+        "related": [
+          "rec-pat-thomas-gyae-su-live-accra",
+          "rec-mr-bongo-ck-mann-asafo-beesuon",
+          "rec-strut-pat-thomas-gyae-su-2015",
+          "rec-3voor12-pat-thomas-down-the-rabbit-hole-2016",
+          "mus-afro-rock",
+          "mus-burger-highlife",
+          "mus-ebo-taylor",
+          "mus-king-onyina"
+        ]
+      }
     },
     {
       "id": "mus-ebo-taylor",
@@ -2938,7 +3739,34 @@
           "url": "https://www.youtube.com/watch?v=JpdyFTCDjuw"
         }
       ],
-      "url": "https://ghanacommons.org/music/ebo-taylor/"
+      "externalIds": {
+        "wikidata": "Q14903387",
+        "musicbrainz": "artist/8b034085-b06d-4c42-9be3-d709be169d79"
+      },
+      "url": "https://ghanacommons.org/music/ebo-taylor/",
+      "linkedFrom": {
+        "related": [
+          "rec-ck-mann-osode-medley",
+          "rec-ebo-taylor-on-the-road-in-ghana",
+          "rec-ebo-taylor-ayesama",
+          "rec-ebo-taylor-love-and-death-story-2010",
+          "rec-strut-ebo-taylor-appia-kwa-bridge-2012",
+          "rec-strut-pat-thomas-gyae-su-2015",
+          "mus-afro-rock",
+          "mus-ck-mann",
+          "mus-pat-thomas",
+          "mus-gyedu-blay-ambolley",
+          "mus-yaa-amponsah",
+          "mus-love-and-death",
+          "mus-tip-toe-gardens",
+          "mus-elgrand-koffie",
+          "mus-jewel-ackah",
+          "mus-essiebons",
+          "mus-apagya-show-band",
+          "sch-st-augustines-college",
+          "wri-braddock-yaa-amponsah"
+        ]
+      }
     },
     {
       "id": "mus-gyedu-blay-ambolley",
@@ -3003,7 +3831,28 @@
           "url": "https://www.youtube.com/watch?v=M2Me-yXCTkE"
         }
       ],
-      "url": "https://ghanacommons.org/music/gyedu-blay-ambolley/"
+      "externalIds": {
+        "wikidata": "Q25513862",
+        "musicbrainz": "artist/ad93763f-9bab-4a3f-a476-22fc9504bef3"
+      },
+      "url": "https://ghanacommons.org/music/gyedu-blay-ambolley/",
+      "linkedFrom": {
+        "related": [
+          "rec-gyedu-blay-ambolley-simigwa-do-kexp-2025",
+          "rec-kexp-gyedu-blay-ambolley-2025",
+          "rec-2011-ambolley-kwaku-ananse",
+          "mus-afro-rock",
+          "mus-hiplife",
+          "mus-ebo-taylor",
+          "mus-wanlov",
+          "mus-simigwa",
+          "mus-afro-moses",
+          "mus-essiebons",
+          "mus-apagya-show-band",
+          "mus-lynx-entertainment",
+          "flm-bob-cole"
+        ]
+      }
     },
     {
       "id": "mus-george-darko",
@@ -3060,7 +3909,19 @@
           "url": "https://www.youtube.com/watch?v=Jhguam_QvVg"
         }
       ],
-      "url": "https://ghanacommons.org/music/george-darko/"
+      "externalIds": {
+        "wikidata": "Q5538379",
+        "musicbrainz": "artist/d9562cdf-d3b8-4379-9124-916a665760ca"
+      },
+      "url": "https://ghanacommons.org/music/george-darko/",
+      "linkedFrom": {
+        "related": [
+          "rec-george-darko-high-life-time",
+          "rec-cdbaby-george-darko-akoo-tse-brofo",
+          "mus-burger-highlife",
+          "mus-akoo-te-brofo"
+        ]
+      }
     },
     {
       "id": "mus-amakye-dede",
@@ -3115,7 +3976,23 @@
           "url": "https://africori.com/pioneers-amakye-dede/"
         }
       ],
-      "url": "https://ghanacommons.org/music/amakye-dede/"
+      "externalIds": {
+        "wikidata": "Q4739178",
+        "musicbrainz": "artist/6a0fe872-528a-466f-9ac6-ce44c6854b54"
+      },
+      "url": "https://ghanacommons.org/music/amakye-dede/",
+      "linkedFrom": {
+        "related": [
+          "rec-amakye-dede-mmoma-me-nsu-me-ho",
+          "rec-black-sherif-one-colors-2025",
+          "rec-africori-amakye-dede-iron-boy",
+          "mus-guitar-band-highlife",
+          "mus-burger-highlife",
+          "mus-black-sherif",
+          "mus-sherifa-gunu",
+          "mus-abrantie-spot"
+        ]
+      }
     },
     {
       "id": "mus-kakraba-lobi",
@@ -3199,7 +4076,22 @@
           "url": "https://repository.library.brown.edu/studio/item/bdr:146607/"
         }
       ],
-      "url": "https://ghanacommons.org/music/kakraba-lobi/"
+      "externalIds": {
+        "wikidata": "Q142101953"
+      },
+      "url": "https://ghanacommons.org/music/kakraba-lobi/",
+      "linkedFrom": {
+        "related": [
+          "rec-koetting-146334",
+          "rec-koetting-146317",
+          "rec-koetting-146607",
+          "rec-atfa-sk-kakraba-guun",
+          "mus-gyil",
+          "mus-aaron-bebe-sukura",
+          "mus-sk-kakraba",
+          "sch-university-of-ghana"
+        ]
+      }
     },
     {
       "id": "mus-daddy-lumba",
@@ -3280,7 +4172,33 @@
           "url": "https://en.wikipedia.org/wiki/Ghana_Music_Awards"
         }
       ],
-      "url": "https://ghanacommons.org/music/daddy-lumba/"
+      "externalIds": {
+        "wikidata": "Q5208021",
+        "musicbrainz": "artist/ed741de3-b8f6-4e4a-9455-6397c09ed5c5"
+      },
+      "url": "https://ghanacommons.org/music/daddy-lumba/",
+      "linkedFrom": {
+        "related": [
+          "fest-ghana-music-awards",
+          "rec-daddy-lumba-aben-wo-ha-2021",
+          "mus-burger-highlife",
+          "mus-george-darko",
+          "mus-sarkodie",
+          "mus-king-promise",
+          "mus-sherifa-gunu",
+          "mus-aben-wo-ha",
+          "mus-ofori-amponsah",
+          "mus-nana-acheampong",
+          "mus-mpempem-do-me",
+          "mus-theresa",
+          "mus-ofon-na-edi-asem-fo",
+          "mus-felix-owusu",
+          "mus-makra-mo",
+          "mus-yentie-obiaa",
+          "sch-juaben-senior-high-school",
+          "clo-aben-wo-ha"
+        ]
+      }
     },
     {
       "id": "mus-kojo-antwi",
@@ -3344,7 +4262,23 @@
           "url": "https://en.wikipedia.org/wiki/Ghana_Music_Awards"
         }
       ],
-      "url": "https://ghanacommons.org/music/kojo-antwi/"
+      "externalIds": {
+        "wikidata": "Q16730967",
+        "musicbrainz": "artist/0f0dfa7b-3b0e-4d10-ba13-df0bdad5042d"
+      },
+      "url": "https://ghanacommons.org/music/kojo-antwi/",
+      "linkedFrom": {
+        "related": [
+          "fest-ghana-music-awards",
+          "rec-kojo-antwi-tom-and-jerry-2009",
+          "rec-stonebwoy-anloga-junction-2021",
+          "mus-reggae-dancehall",
+          "mus-stonebwoy",
+          "mus-king-promise",
+          "mus-sherifa-gunu",
+          "mus-anloga-junction"
+        ]
+      }
     },
     {
       "id": "mus-reggie-rockstone",
@@ -3407,7 +4341,27 @@
           "url": "https://www.youtube.com/watch?v=3SNDZnRUAzs"
         }
       ],
-      "url": "https://ghanacommons.org/music/reggie-rockstone/"
+      "externalIds": {
+        "wikidata": "Q737403",
+        "musicbrainz": "artist/1b54f3c7-ed24-4fd0-be86-bd2a669850a3"
+      },
+      "url": "https://ghanacommons.org/music/reggie-rockstone/",
+      "linkedFrom": {
+        "related": [
+          "rec-reggie-rockstone-tsoo-boi-1996",
+          "mus-hiplife",
+          "mus-obrafour",
+          "mus-sarkodie",
+          "mus-akoo-te-brofo",
+          "mus-makaa-maka",
+          "mus-m3nsa",
+          "mus-wanlov",
+          "mus-lynx-entertainment",
+          "sch-achimota-school",
+          "wri-shipley-living-the-hiplife",
+          "wri-clark-ghana-hip-hop"
+        ]
+      }
     },
     {
       "id": "mus-obrafour",
@@ -3468,7 +4422,25 @@
           "url": "https://www.youtube.com/watch?v=fqVbCbA6acg"
         }
       ],
-      "url": "https://ghanacommons.org/music/obrafour/"
+      "externalIds": {
+        "wikidata": "Q64211521",
+        "musicbrainz": "artist/b38b2987-f029-47b5-99c2-dd1a2ab8ed65"
+      },
+      "url": "https://ghanacommons.org/music/obrafour/",
+      "linkedFrom": {
+        "related": [
+          "rec-obrafour-pae-mu-ka-1999",
+          "rec-obrafour-kwame-nkrumah-2017",
+          "rec-obrafour-pae-mu-ka-twenty-years",
+          "mus-hiplife",
+          "mus-reggie-rockstone",
+          "mus-sarkodie",
+          "mus-pae-mu-ka",
+          "mus-guru",
+          "mus-ko-jo-cue",
+          "sch-st-peters-boys-senior-high-school"
+        ]
+      }
     },
     {
       "id": "mus-sarkodie",
@@ -3526,7 +4498,50 @@
           "url": "https://www.youtube.com/watch?v=ipZvlG-wwWk"
         }
       ],
-      "url": "https://ghanacommons.org/music/sarkodie/"
+      "externalIds": {
+        "wikidata": "Q7424230",
+        "musicbrainz": "artist/6f937dd2-1aa8-49ce-9052-8127714db3d2"
+      },
+      "url": "https://ghanacommons.org/music/sarkodie/",
+      "linkedFrom": {
+        "related": [
+          "fest-rapperholic",
+          "fest-zaama-disco",
+          "fest-ghana-music-awards",
+          "fest-black-art-street-festival",
+          "plc-antoa-nyamaa",
+          "rec-sarkodie-adonai-2014",
+          "rec-obrafour-pae-mu-ka-twenty-years",
+          "rec-sarkodie-u-go-kill-me",
+          "mus-hiplife",
+          "mus-azonto",
+          "mus-afrobeats",
+          "mus-daddy-lumba",
+          "mus-reggie-rockstone",
+          "mus-obrafour",
+          "mus-shatta-wale",
+          "mus-stonebwoy",
+          "mus-king-promise",
+          "mus-black-sherif",
+          "mus-sherifa-gunu",
+          "mus-joe-mettle",
+          "mus-diana-hamilton",
+          "mus-medikal",
+          "mus-guru",
+          "mus-r2bees",
+          "mus-castro",
+          "mus-amerado",
+          "mus-kweku-smoke",
+          "mus-true-to-self",
+          "mus-kwesi-arthur",
+          "mus-joey-b",
+          "mus-obaapa-christy",
+          "mus-no-pressure",
+          "mus-reign-shatta-wale",
+          "mus-mog-music",
+          "dnc-azonto"
+        ]
+      }
     },
     {
       "id": "mus-shatta-wale",
@@ -3575,7 +4590,26 @@
           "url": "https://www.youtube.com/watch?v=CYiCIyhq01o"
         }
       ],
-      "url": "https://ghanacommons.org/music/shatta-wale/"
+      "externalIds": {
+        "wikidata": "Q16885617",
+        "musicbrainz": "artist/387def2a-4309-4007-a51c-dfb1bc2c2962"
+      },
+      "url": "https://ghanacommons.org/music/shatta-wale/",
+      "linkedFrom": {
+        "related": [
+          "fest-ghana-music-awards",
+          "rec-shatta-wale-dancehall-king-2013",
+          "mus-afrobeats",
+          "mus-reggae-dancehall",
+          "mus-stonebwoy",
+          "mus-samini",
+          "mus-epixode",
+          "mus-dopenation",
+          "mus-reign-shatta-wale",
+          "flm-kejetia-vs-makola",
+          "his-e-levy-2022"
+        ]
+      }
     },
     {
       "id": "mus-stonebwoy",
@@ -3633,7 +4667,34 @@
           "url": "https://en.wikipedia.org/wiki/Ghana_Music_Awards"
         }
       ],
-      "url": "https://ghanacommons.org/music/stonebwoy/"
+      "externalIds": {
+        "wikidata": "Q16999837",
+        "musicbrainz": "artist/e5b5f58b-21d9-4fd4-8ed0-01e8eaf4b4ac"
+      },
+      "url": "https://ghanacommons.org/music/stonebwoy/",
+      "linkedFrom": {
+        "related": [
+          "fest-bhim-concert",
+          "fest-ghana-music-awards",
+          "rec-stonebwoy-le-gba-gbe-2020",
+          "rec-stonebwoy-anloga-junction-2021",
+          "mus-afrobeats",
+          "mus-reggae-dancehall",
+          "mus-kojo-antwi",
+          "mus-sarkodie",
+          "mus-shatta-wale",
+          "mus-samini",
+          "mus-rocky-dawuni",
+          "mus-joe-mettle",
+          "mus-anloga-junction",
+          "mus-kwabena-kwabena",
+          "mus-yaw-tog",
+          "mus-epixode",
+          "mus-raglife",
+          "sch-university-of-professional-studies",
+          "his-occupy-julorbi-house-2023"
+        ]
+      }
     },
     {
       "id": "mus-samini",
@@ -3689,7 +4750,26 @@
           "url": "https://en.wikipedia.org/wiki/Ghana_Music_Awards"
         }
       ],
-      "url": "https://ghanacommons.org/music/samini/"
+      "externalIds": {
+        "wikidata": "Q7409469",
+        "musicbrainz": "artist/36a6d6af-58c2-4dc0-9c62-beb4241f7d40"
+      },
+      "url": "https://ghanacommons.org/music/samini/",
+      "linkedFrom": {
+        "related": [
+          "rec-samini-linda-2014",
+          "mus-hiplife",
+          "mus-reggae-dancehall",
+          "mus-shatta-wale",
+          "mus-stonebwoy",
+          "mus-rocky-dawuni",
+          "mus-r2bees",
+          "mus-m3nsa",
+          "mus-raglife",
+          "mus-kofi-kinaata",
+          "mus-northern-reggae"
+        ]
+      }
     },
     {
       "id": "mus-rocky-dawuni",
@@ -3737,7 +4817,22 @@
           "url": "https://www.youtube.com/watch?v=rRPJPeC0V_Y"
         }
       ],
-      "url": "https://ghanacommons.org/music/rocky-dawuni/"
+      "externalIds": {
+        "wikidata": "Q1753911",
+        "musicbrainz": "artist/bb7754c8-0de2-4047-bdff-e325d6b044d1"
+      },
+      "url": "https://ghanacommons.org/music/rocky-dawuni/",
+      "linkedFrom": {
+        "related": [
+          "rec-2019-cnn-children-lake-volta-fishing",
+          "rec-rocky-dawuni-beautiful-people-2021",
+          "rec-rocky-dawuni-in-ghana-1998",
+          "mus-reggae-dancehall",
+          "mus-stonebwoy",
+          "mus-samini",
+          "mus-king-ayisoba"
+        ]
+      }
     },
     {
       "id": "mus-king-promise",
@@ -3806,7 +4901,23 @@
           "url": "https://en.wikipedia.org/wiki/Daddy_Lumba"
         }
       ],
-      "url": "https://ghanacommons.org/music/king-promise/"
+      "externalIds": {
+        "wikidata": "Q45349965",
+        "musicbrainz": "artist/ece0d907-4872-4404-a5b6-502067f23076"
+      },
+      "url": "https://ghanacommons.org/music/king-promise/",
+      "linkedFrom": {
+        "related": [
+          "rec-king-promise-terminator-2023",
+          "mus-afrobeats",
+          "mus-daddy-lumba",
+          "mus-kojo-antwi",
+          "mus-sarkodie",
+          "mus-terminator",
+          "mus-true-to-self",
+          "mus-sugarcane"
+        ]
+      }
     },
     {
       "id": "mus-black-sherif",
@@ -3862,7 +4973,27 @@
           "url": "https://www.myjoyonline.com/full-list-of-winners-at-the-27th-telecel-ghana-music-awards-tgma-27/"
         }
       ],
-      "url": "https://ghanacommons.org/music/black-sherif/"
+      "externalIds": {
+        "wikidata": "Q107740983",
+        "musicbrainz": "artist/d9fcecbd-49f7-4467-b70b-3e3267fca7ce"
+      },
+      "url": "https://ghanacommons.org/music/black-sherif/",
+      "linkedFrom": {
+        "related": [
+          "fest-zaama-disco",
+          "fest-ghana-music-awards",
+          "rec-black-sherif-second-sermon-2021",
+          "rec-black-sherif-kwaku-the-traveller-2022",
+          "rec-black-sherif-one-colors-2025",
+          "mus-afrobeats",
+          "mus-asakaa",
+          "mus-sarkodie",
+          "mus-the-villain-i-never-was",
+          "mus-yaw-tog",
+          "mus-kwaku-the-traveller",
+          "sch-kumasi-academy"
+        ]
+      }
     },
     {
       "id": "mus-amaarae",
@@ -3924,7 +5055,18 @@
           "url": "https://www.youtube.com/watch?v=4sqH6q-xtUM"
         }
       ],
-      "url": "https://ghanacommons.org/music/amaarae/"
+      "url": "https://ghanacommons.org/music/amaarae/",
+      "linkedFrom": {
+        "related": [
+          "rec-amaarae-sad-girlz-luv-money-2021",
+          "rec-amaarae-tiny-desk-2023",
+          "rec-amaarae-sad-girlz-luv-money-2020",
+          "mus-afrobeats",
+          "mus-the-angel-you-dont-know",
+          "mus-moliy",
+          "mus-fountain-baby"
+        ]
+      }
     },
     {
       "id": "mus-king-ayisoba",
@@ -3994,7 +5136,27 @@
           "url": "https://www.youtube.com/watch?v=jdLZY516BJE"
         }
       ],
-      "url": "https://ghanacommons.org/music/king-ayisoba/"
+      "externalIds": {
+        "wikidata": "Q26216278",
+        "musicbrainz": "artist/f2de09ba-32cc-4df1-ba34-123aa79f41f4"
+      },
+      "url": "https://ghanacommons.org/music/king-ayisoba/",
+      "linkedFrom": {
+        "related": [
+          "fest-batakari-festival",
+          "rec-king-ayisoba-batakari-2020",
+          "rec-2020-king-ayisoba-explains-batakari-festival",
+          "rec-king-ayisoba-mbhee-roskilde-2014",
+          "rec-glitterbeat-king-ayisoba-bossi-labome-2022",
+          "mus-kologo",
+          "mus-wiyaala",
+          "mus-sherifa-gunu",
+          "mus-guy-one",
+          "mus-ayuune-sule",
+          "mus-stevo-atambire",
+          "mus-1000-can-die"
+        ]
+      }
     },
     {
       "id": "mus-wiyaala",
@@ -4044,7 +5206,23 @@
           "url": "https://www.youtube.com/watch?v=Ret-jOLHf-4"
         }
       ],
-      "url": "https://ghanacommons.org/music/wiyaala/"
+      "externalIds": {
+        "wikidata": "Q16231624",
+        "musicbrainz": "artist/16ae2b79-5381-49ea-b5f2-ce827da8e869"
+      },
+      "url": "https://ghanacommons.org/music/wiyaala/",
+      "linkedFrom": {
+        "related": [
+          "fest-batakari-festival",
+          "rec-wiyaala-talking-drum-funsi-2021",
+          "rec-2020-wiyaala-batakari-festival",
+          "rec-wiyaala-africa-2015",
+          "mus-kologo",
+          "mus-king-ayisoba",
+          "mus-sherifa-gunu",
+          "mus-sisaala-zensi"
+        ]
+      }
     },
     {
       "id": "mus-sherifa-gunu",
@@ -4118,7 +5296,26 @@
           "url": "https://en.wikipedia.org/wiki/Wiyaala"
         }
       ],
-      "url": "https://ghanacommons.org/music/sherifa-gunu/"
+      "externalIds": {
+        "wikidata": "Q16734096",
+        "musicbrainz": "artist/e45f512d-175b-46ee-bdfe-69f9a8858aea"
+      },
+      "url": "https://ghanacommons.org/music/sherifa-gunu/",
+      "linkedFrom": {
+        "related": [
+          "rec-wiyaala-africa-2015",
+          "rec-sherifa-gunu-salamatu-2017",
+          "rec-gunu-music-sherifa-gunu-naa-gbewaa",
+          "mus-gonje",
+          "mus-daddy-lumba",
+          "mus-kojo-antwi",
+          "mus-sarkodie",
+          "mus-king-ayisoba",
+          "mus-wiyaala",
+          "mus-r2bees",
+          "mus-maccasio"
+        ]
+      }
     },
     {
       "id": "mus-cecilia-marfo",
@@ -4174,7 +5371,17 @@
           "url": "https://www.youtube.com/watch?v=jwEIjLIkRPw"
         }
       ],
-      "url": "https://ghanacommons.org/music/cecilia-marfo/"
+      "url": "https://ghanacommons.org/music/cecilia-marfo/",
+      "linkedFrom": {
+        "related": [
+          "rec-cecilia-marfo-mammre-angu-2014",
+          "rec-cecilia-marfo-afunumu-ba-2009",
+          "mus-gospel",
+          "mus-joe-mettle",
+          "mus-diana-hamilton",
+          "wri-carl-never-go-back"
+        ]
+      }
     },
     {
       "id": "mus-joe-mettle",
@@ -4231,7 +5438,22 @@
           "url": "https://www.graphic.com.gh/entertainment/showbiz-news/joe-proves-his-mettle.html"
         }
       ],
-      "url": "https://ghanacommons.org/music/joe-mettle/"
+      "externalIds": {
+        "wikidata": "Q21066979",
+        "musicbrainz": "artist/9365ad76-6e2b-4984-ba52-227245a1f951"
+      },
+      "url": "https://ghanacommons.org/music/joe-mettle/",
+      "linkedFrom": {
+        "related": [
+          "rec-joe-mettle-onwanwani-2017",
+          "mus-gospel",
+          "mus-cecilia-marfo",
+          "mus-diana-hamilton",
+          "mus-selina-boateng",
+          "mus-mog-music",
+          "sch-pentecost-university"
+        ]
+      }
     },
     {
       "id": "mus-diana-hamilton",
@@ -4285,7 +5507,20 @@
           "url": "https://www.youtube.com/watch?v=i0sF0bTgh7M"
         }
       ],
-      "url": "https://ghanacommons.org/music/diana-hamilton/"
+      "externalIds": {
+        "wikidata": "Q67167824"
+      },
+      "url": "https://ghanacommons.org/music/diana-hamilton/",
+      "linkedFrom": {
+        "related": [
+          "rec-diana-hamilton-adom-2020",
+          "mus-gospel",
+          "mus-cecilia-marfo",
+          "mus-joe-mettle",
+          "mus-celestine-donkor",
+          "sch-ghana-national-college"
+        ]
+      }
     },
     {
       "id": "mus-tempos",
@@ -4376,7 +5611,33 @@
           "url": "https://en.wikipedia.org/wiki/Wulomei"
         }
       ],
-      "url": "https://ghanacommons.org/music/tempos/"
+      "url": "https://ghanacommons.org/music/tempos/",
+      "linkedFrom": {
+        "related": [
+          "rec-et-mensah-muntum",
+          "rec-wulomei-jalelele-live",
+          "rec-retroafric-et-mensah-all-for-you",
+          "rec-voa-et-mensah-leo-sarkisian-1981",
+          "rec-voa-et-mensah-english-to-africa-1981",
+          "rec-trunk-guy-warren-africa-speaks",
+          "mus-highlife",
+          "mus-dance-band-highlife",
+          "mus-et-mensah",
+          "mus-guy-warren",
+          "mus-king-bruce",
+          "mus-ramblers",
+          "mus-wulomei",
+          "mus-all-for-you",
+          "mus-lido",
+          "mus-black-beats",
+          "mus-red-spots",
+          "mus-paramount-club",
+          "mus-jazz-kings",
+          "mus-decca-west-africa",
+          "dnc-highlife-dancing",
+          "lif-et-mensah"
+        ]
+      }
     },
     {
       "id": "mus-ramblers",
@@ -4465,7 +5726,20 @@
           "url": "https://www.youtube.com/watch?v=QJ5PhGOjwMA"
         }
       ],
-      "url": "https://ghanacommons.org/music/ramblers/"
+      "url": "https://ghanacommons.org/music/ramblers/",
+      "linkedFrom": {
+        "related": [
+          "rec-ramblers-meni-nda-obiara-so",
+          "mus-dance-band-highlife",
+          "mus-king-bruce",
+          "mus-nana-ampadu",
+          "mus-star-hotel",
+          "mus-black-beats",
+          "mus-jazz-kings",
+          "mus-decca-west-africa",
+          "mus-jerry-hansen"
+        ]
+      }
     },
     {
       "id": "mus-african-brothers",
@@ -4571,7 +5845,26 @@
           "url": "https://www.youtube.com/watch?v=GomIEmwnug0"
         }
       ],
-      "url": "https://ghanacommons.org/music/african-brothers/"
+      "url": "https://ghanacommons.org/music/african-brothers/",
+      "linkedFrom": {
+        "related": [
+          "rec-nana-ampadu-kofi-nkrabea",
+          "rec-african-brothers-1987-north-america-tour",
+          "rec-nana-ampadu-animal-stories-2018",
+          "rec-nana-ampadu-ebi-te-yie",
+          "rec-nana-ampadu-abusua-nnye-asafo",
+          "rec-2023-nana-ampadu-suro-nea-oben-wo",
+          "mus-guitar-band-highlife",
+          "mus-concert-party",
+          "mus-reggae-dancehall",
+          "mus-nana-ampadu",
+          "mus-ebi-te-yie",
+          "mus-ambassador-studio",
+          "mus-eddie-donkor",
+          "flm-osofo-dadzie",
+          "lif-nana-ampadu"
+        ]
+      }
     },
     {
       "id": "mus-osibisa",
@@ -4652,7 +5945,28 @@
           "url": "https://www.youtube.com/watch?v=pJ3rKjQpIVg"
         }
       ],
-      "url": "https://ghanacommons.org/music/osibisa/"
+      "url": "https://ghanacommons.org/music/osibisa/",
+      "linkedFrom": {
+        "related": [
+          "rec-osibisa-sunshine-day",
+          "rec-bfi-osibisa-plymouth-1980",
+          "rec-1971-osibisa-ayiko-bia",
+          "rec-2013-hideaway-osibisa-music-for-gong-gong",
+          "mus-afro-rock",
+          "mus-guy-warren",
+          "mus-sherifa-gunu",
+          "mus-osibisa-album",
+          "mus-tip-toe-gardens",
+          "mus-broadway-dance-band",
+          "mus-stargazers",
+          "mus-teddy-osei",
+          "mus-sol-amarfio",
+          "mus-m3nsa",
+          "mus-eddie-quansah",
+          "mus-woyaya",
+          "dia-ghanaians-in-london"
+        ]
+      }
     },
     {
       "id": "mus-sweet-talks",
@@ -4735,7 +6049,15 @@
           "url": "https://www.youtube.com/watch?v=CeCjfmACLbQ"
         }
       ],
-      "url": "https://ghanacommons.org/music/sweet-talks/"
+      "url": "https://ghanacommons.org/music/sweet-talks/",
+      "linkedFrom": {
+        "related": [
+          "rec-sweet-talks-kusum-beat",
+          "mus-jewel-ackah",
+          "mus-ab-crentsil",
+          "mus-asabia-cropper"
+        ]
+      }
     },
     {
       "id": "mus-wulomei",
@@ -4826,7 +6148,18 @@
           "url": "https://www.youtube.com/watch?v=iQsSWx6E5jQ"
         }
       ],
-      "url": "https://ghanacommons.org/music/wulomei/"
+      "url": "https://ghanacommons.org/music/wulomei/",
+      "linkedFrom": {
+        "related": [
+          "rec-wulomei-jalelele-live",
+          "mus-king-bruce",
+          "mus-tempos",
+          "mus-kwaa-mensah",
+          "mus-naa-amanua",
+          "lif-saka-acquaye",
+          "lif-beattie-casely-hayford"
+        ]
+      }
     },
     {
       "id": "mus-yaa-amponsah",
@@ -4935,7 +6268,20 @@
           "url": "https://musicbrainz.org/release/491e8ce4-0fab-4df1-94bb-f4dca5c1a736"
         }
       ],
-      "url": "https://ghanacommons.org/music/yaa-amponsah/"
+      "url": "https://ghanacommons.org/music/yaa-amponsah/",
+      "linkedFrom": {
+        "related": [
+          "rec-master-classics-kumasi-trio-amponash",
+          "mus-palm-wine",
+          "mus-highlife",
+          "mus-kwame-asare",
+          "lif-ohene-djan",
+          "lif-appiah-menka",
+          "pln-fiapre",
+          "wri-sarpong-highlife-music",
+          "wri-braddock-yaa-amponsah"
+        ]
+      }
     },
     {
       "id": "mus-all-for-you",
@@ -5010,7 +6356,16 @@
           "url": "https://brill.com/display/book/9789004733961/BP000024.xml"
         }
       ],
-      "url": "https://ghanacommons.org/music/all-for-you/"
+      "url": "https://ghanacommons.org/music/all-for-you/",
+      "linkedFrom": {
+        "related": [
+          "rec-retroafric-et-mensah-all-for-you",
+          "mus-dance-band-highlife",
+          "mus-et-mensah",
+          "mus-tempos",
+          "mus-lido"
+        ]
+      }
     },
     {
       "id": "mus-ebi-te-yie",
@@ -5094,7 +6449,17 @@
           "url": "https://nanakwameampadu.com/biography"
         }
       ],
-      "url": "https://ghanacommons.org/music/ebi-te-yie/"
+      "url": "https://ghanacommons.org/music/ebi-te-yie/",
+      "linkedFrom": {
+        "related": [
+          "rec-nana-ampadu-animal-stories-2018",
+          "rec-nana-ampadu-ebi-te-yie",
+          "mus-guitar-band-highlife",
+          "mus-nana-ampadu",
+          "mus-african-brothers",
+          "lif-nana-ampadu"
+        ]
+      }
     },
     {
       "id": "mus-osibisa-album",
@@ -5190,7 +6555,20 @@
           "url": "https://brill.com/display/book/9789004733961/BP000026.xml"
         }
       ],
-      "url": "https://ghanacommons.org/music/osibisa-album/"
+      "url": "https://ghanacommons.org/music/osibisa-album/",
+      "linkedFrom": {
+        "related": [
+          "rec-bfi-osibisa-plymouth-1980",
+          "rec-1971-osibisa-ayiko-bia",
+          "rec-2013-hideaway-osibisa-music-for-gong-gong",
+          "mus-afro-rock",
+          "mus-osibisa",
+          "mus-tip-toe-gardens",
+          "mus-teddy-osei",
+          "mus-sol-amarfio",
+          "mus-woyaya"
+        ]
+      }
     },
     {
       "id": "mus-love-and-death",
@@ -5254,7 +6632,15 @@
           "url": "https://www.youtube.com/watch?v=-_KA8jkv79w"
         }
       ],
-      "url": "https://ghanacommons.org/music/love-and-death/"
+      "url": "https://ghanacommons.org/music/love-and-death/",
+      "linkedFrom": {
+        "related": [
+          "rec-ebo-taylor-on-the-road-in-ghana",
+          "rec-ebo-taylor-love-and-death-story-2010",
+          "mus-afro-rock",
+          "mus-ebo-taylor"
+        ]
+      }
     },
     {
       "id": "mus-akoo-te-brofo",
@@ -5346,7 +6732,16 @@
           "url": "https://en.wikipedia.org/wiki/Makaa_Maka"
         }
       ],
-      "url": "https://ghanacommons.org/music/akoo-te-brofo/"
+      "url": "https://ghanacommons.org/music/akoo-te-brofo/",
+      "linkedFrom": {
+        "related": [
+          "rec-cdbaby-george-darko-akoo-tse-brofo",
+          "mus-burger-highlife",
+          "mus-george-darko",
+          "mus-makaa-maka",
+          "wri-collins-burger-highlife-history"
+        ]
+      }
     },
     {
       "id": "mus-makaa-maka",
@@ -5431,7 +6826,16 @@
           "url": "https://en.wikipedia.org/wiki/Pae_Mu_Ka"
         }
       ],
-      "url": "https://ghanacommons.org/music/makaa-maka/"
+      "url": "https://ghanacommons.org/music/makaa-maka/",
+      "linkedFrom": {
+        "related": [
+          "rec-reggie-rockstone-tsoo-boi-1996",
+          "mus-hiplife",
+          "mus-reggie-rockstone",
+          "mus-akoo-te-brofo",
+          "mus-pae-mu-ka"
+        ]
+      }
     },
     {
       "id": "mus-pae-mu-ka",
@@ -5500,7 +6904,18 @@
           "url": "https://en.wikipedia.org/wiki/Obrafour"
         }
       ],
-      "url": "https://ghanacommons.org/music/pae-mu-ka/"
+      "url": "https://ghanacommons.org/music/pae-mu-ka/",
+      "linkedFrom": {
+        "related": [
+          "rec-obrafour-pae-mu-ka-1999",
+          "rec-obrafour-pae-mu-ka-twenty-years",
+          "mus-hiplife",
+          "mus-obrafour",
+          "mus-osibisa",
+          "mus-makaa-maka",
+          "mus-ko-jo-cue"
+        ]
+      }
     },
     {
       "id": "mus-aben-wo-ha",
@@ -5563,7 +6978,16 @@
           "url": "https://en.wikipedia.org/wiki/Daddy_Lumba_discography"
         }
       ],
-      "url": "https://ghanacommons.org/music/aben-wo-ha/"
+      "url": "https://ghanacommons.org/music/aben-wo-ha/",
+      "linkedFrom": {
+        "related": [
+          "rec-daddy-lumba-aben-wo-ha-2021",
+          "mus-burger-highlife",
+          "mus-daddy-lumba",
+          "mus-akoo-te-brofo",
+          "mus-mpempem-do-me"
+        ]
+      }
     },
     {
       "id": "mus-the-villain-i-never-was",
@@ -5624,7 +7048,15 @@
           "url": "https://www.youtube.com/watch?v=GIDiI5kyBDQ"
         }
       ],
-      "url": "https://ghanacommons.org/music/the-villain-i-never-was/"
+      "url": "https://ghanacommons.org/music/the-villain-i-never-was/",
+      "linkedFrom": {
+        "related": [
+          "rec-black-sherif-kwaku-the-traveller-2022",
+          "mus-afrobeats",
+          "mus-black-sherif",
+          "mus-kwaku-the-traveller"
+        ]
+      }
     },
     {
       "id": "mus-the-angel-you-dont-know",
@@ -5688,7 +7120,16 @@
           "url": "https://www.youtube.com/watch?v=xfD8Xj92oqE"
         }
       ],
-      "url": "https://ghanacommons.org/music/the-angel-you-dont-know/"
+      "url": "https://ghanacommons.org/music/the-angel-you-dont-know/",
+      "linkedFrom": {
+        "related": [
+          "rec-amaarae-sad-girlz-luv-money-2021",
+          "rec-amaarae-sad-girlz-luv-money-2020",
+          "mus-afrobeats",
+          "mus-amaarae",
+          "mus-fountain-baby"
+        ]
+      }
     },
     {
       "id": "mus-anloga-junction",
@@ -5782,7 +7223,16 @@
           "url": "https://www.youtube.com/watch?v=638DFo92WqI"
         }
       ],
-      "url": "https://ghanacommons.org/music/anloga-junction/"
+      "url": "https://ghanacommons.org/music/anloga-junction/",
+      "linkedFrom": {
+        "related": [
+          "rec-stonebwoy-le-gba-gbe-2020",
+          "rec-stonebwoy-anloga-junction-2021",
+          "mus-reggae-dancehall",
+          "mus-kojo-antwi",
+          "mus-stonebwoy"
+        ]
+      }
     },
     {
       "id": "mus-lido",
@@ -5875,7 +7325,17 @@
           "url": "https://www.openstreetmap.org/node/5040124408"
         }
       ],
-      "url": "https://ghanacommons.org/music/lido/"
+      "url": "https://ghanacommons.org/music/lido/",
+      "linkedFrom": {
+        "related": [
+          "mus-dance-band-highlife",
+          "mus-all-for-you",
+          "mus-star-hotel",
+          "mus-ringway-hotel",
+          "mus-tip-toe-gardens",
+          "mus-paramount-club"
+        ]
+      }
     },
     {
       "id": "mus-star-hotel",
@@ -5939,7 +7399,13 @@
           "url": "https://en.wikipedia.org/wiki/Ajax_Bukana"
         }
       ],
-      "url": "https://ghanacommons.org/music/star-hotel/"
+      "url": "https://ghanacommons.org/music/star-hotel/",
+      "linkedFrom": {
+        "related": [
+          "rec-alkayida-star-boiz-2014",
+          "mus-dance-band-highlife"
+        ]
+      }
     },
     {
       "id": "mus-ringway-hotel",
@@ -5985,7 +7451,15 @@
           "url": "https://en.wikipedia.org/wiki/You_Told_Your_Mama_Not_to_Worry"
         }
       ],
-      "url": "https://ghanacommons.org/music/ringway-hotel/"
+      "url": "https://ghanacommons.org/music/ringway-hotel/",
+      "linkedFrom": {
+        "related": [
+          "mus-dance-band-highlife",
+          "mus-lido",
+          "mus-ambassador-studio",
+          "mus-paramount-club"
+        ]
+      }
     },
     {
       "id": "mus-tip-toe-gardens",
@@ -6065,7 +7539,17 @@
           "url": "https://www.openstreetmap.org/way/100307688"
         }
       ],
-      "url": "https://ghanacommons.org/music/tip-toe-gardens/"
+      "url": "https://ghanacommons.org/music/tip-toe-gardens/",
+      "linkedFrom": {
+        "related": [
+          "mus-dance-band-highlife",
+          "mus-lido",
+          "mus-oscarmore-ofori",
+          "mus-weekend-in-havana",
+          "mus-paramount-club",
+          "mus-stevo-atambire"
+        ]
+      }
     },
     {
       "id": "mus-ambassador-studio",
@@ -6130,7 +7614,19 @@
           "url": "https://en.wikipedia.org/wiki/Sam_Mangwana"
         }
       ],
-      "url": "https://ghanacommons.org/music/ambassador-studio/"
+      "url": "https://ghanacommons.org/music/ambassador-studio/",
+      "linkedFrom": {
+        "related": [
+          "rec-1979-mangwana-suzana-coulibaly",
+          "rec-1977-masekela-makonko",
+          "mus-guitar-band-highlife",
+          "mus-ringway-hotel",
+          "mus-kwaa-mensah",
+          "mus-decca-west-africa",
+          "mus-essiebons",
+          "mus-bokoor-studio"
+        ]
+      }
     },
     {
       "id": "mus-ek-nyame",
@@ -6189,7 +7685,24 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/ek-nyame/"
+      "externalIds": {
+        "wikidata": "Q98113920"
+      },
+      "url": "https://ghanacommons.org/music/ek-nyame/",
+      "linkedFrom": {
+        "related": [
+          "rec-alberts-nyame-dagomba",
+          "mus-palm-wine",
+          "mus-highlife",
+          "mus-guitar-band-highlife",
+          "mus-ephraim-amu",
+          "mus-king-onyina",
+          "mus-kwaa-mensah",
+          "mus-decca-west-africa",
+          "flm-concert-party",
+          "wri-sarpong-highlife-music"
+        ]
+      }
     },
     {
       "id": "mus-kakaiku",
@@ -6249,7 +7762,18 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/kakaiku/"
+      "url": "https://ghanacommons.org/music/kakaiku/",
+      "linkedFrom": {
+        "related": [
+          "rec-2015-gbc-remembering-bob-cole",
+          "rec-kakaiku-ohia-ma-adwendwen",
+          "mus-guitar-band-highlife",
+          "mus-ck-mann",
+          "mus-king-onyina",
+          "mus-f-kenya",
+          "wri-sarpong-highlife-music"
+        ]
+      }
     },
     {
       "id": "mus-king-onyina",
@@ -6307,7 +7831,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/king-onyina/"
+      "externalIds": {
+        "wikidata": "Q112709339"
+      },
+      "url": "https://ghanacommons.org/music/king-onyina/",
+      "linkedFrom": {
+        "related": [
+          "mus-guitar-band-highlife",
+          "mus-ek-nyame",
+          "mus-broadway-dance-band"
+        ]
+      }
     },
     {
       "id": "mus-kwaa-mensah",
@@ -6353,7 +7887,16 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/kwaa-mensah/"
+      "externalIds": {
+        "wikidata": "Q134426419"
+      },
+      "url": "https://ghanacommons.org/music/kwaa-mensah/",
+      "linkedFrom": {
+        "related": [
+          "mus-guitar-band-highlife",
+          "mus-konkoma"
+        ]
+      }
     },
     {
       "id": "mus-black-beats",
@@ -6416,7 +7959,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/black-beats/"
+      "url": "https://ghanacommons.org/music/black-beats/",
+      "linkedFrom": {
+        "related": [
+          "mus-oscarmore-ofori",
+          "mus-jazz-kings",
+          "mus-decca-west-africa",
+          "mus-adane-best"
+        ]
+      }
     },
     {
       "id": "mus-broadway-dance-band",
@@ -6477,7 +8028,19 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/broadway-dance-band/"
+      "url": "https://ghanacommons.org/music/broadway-dance-band/",
+      "linkedFrom": {
+        "related": [
+          "mus-ebo-taylor",
+          "mus-gyedu-blay-ambolley",
+          "mus-king-onyina",
+          "mus-stargazers",
+          "mus-oscarmore-ofori",
+          "mus-alfred-ladzekpo",
+          "mus-simigwa",
+          "mus-rim-kwaku-obeng"
+        ]
+      }
     },
     {
       "id": "mus-stargazers",
@@ -6551,7 +8114,20 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/stargazers/"
+      "url": "https://ghanacommons.org/music/stargazers/",
+      "linkedFrom": {
+        "related": [
+          "mus-osibisa",
+          "mus-osibisa-album",
+          "mus-broadway-dance-band",
+          "mus-oscarmore-ofori",
+          "mus-joe-mensah",
+          "mus-teddy-osei",
+          "mus-sol-amarfio",
+          "mus-eddie-quansah",
+          "mus-decca-west-africa"
+        ]
+      }
     },
     {
       "id": "mus-red-spots",
@@ -6596,7 +8172,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/red-spots/"
+      "url": "https://ghanacommons.org/music/red-spots/",
+      "linkedFrom": {
+        "related": [
+          "mus-oscarmore-ofori"
+        ]
+      }
     },
     {
       "id": "mus-rhythm-aces",
@@ -6682,7 +8263,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/oscarmore-ofori/"
+      "url": "https://ghanacommons.org/music/oscarmore-ofori/",
+      "linkedFrom": {
+        "related": [
+          "mus-broadway-dance-band",
+          "mus-stargazers",
+          "mus-red-spots",
+          "mus-konkoma"
+        ]
+      }
     },
     {
       "id": "mus-elgrand-koffie",
@@ -6727,7 +8316,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/elgrand-koffie/"
+      "url": "https://ghanacommons.org/music/elgrand-koffie/",
+      "linkedFrom": {
+        "related": [
+          "mus-jewel-ackah"
+        ]
+      }
     },
     {
       "id": "mus-jewel-ackah",
@@ -6766,7 +8360,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/jewel-ackah/"
+      "externalIds": {
+        "wikidata": "Q59132494",
+        "musicbrainz": "artist/d4e648c7-b774-44cd-85ba-ab6c930b3572"
+      },
+      "url": "https://ghanacommons.org/music/jewel-ackah/",
+      "linkedFrom": {
+        "related": [
+          "mus-elgrand-koffie",
+          "mus-kwaisey-pee",
+          "mus-joyce-blessing"
+        ]
+      }
     },
     {
       "id": "mus-ab-crentsil",
@@ -6807,7 +8412,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/ab-crentsil/"
+      "externalIds": {
+        "wikidata": "Q4647546",
+        "musicbrainz": "artist/c783dbc7-c1a7-4548-8fb9-195efc79bd85"
+      },
+      "url": "https://ghanacommons.org/music/ab-crentsil/",
+      "linkedFrom": {
+        "related": [
+          "rec-sweet-talks-kusum-beat",
+          "mus-sweet-talks"
+        ]
+      }
     },
     {
       "id": "mus-joe-mensah",
@@ -6840,7 +8455,19 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/joe-mensah/"
+      "externalIds": {
+        "wikidata": "Q18645794",
+        "musicbrainz": "artist/5cbde57e-bd2a-4a4e-a57f-f58d8f048211"
+      },
+      "url": "https://ghanacommons.org/music/joe-mensah/",
+      "linkedFrom": {
+        "related": [
+          "mus-stargazers",
+          "flm-hand-painted-movie-posters",
+          "flm-heavy-j",
+          "crf-hand-painted-film-posters"
+        ]
+      }
     },
     {
       "id": "mus-eddie-donkor",
@@ -6878,7 +8505,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/eddie-donkor/"
+      "externalIds": {
+        "wikidata": "Q97929067"
+      },
+      "url": "https://ghanacommons.org/music/eddie-donkor/",
+      "linkedFrom": {
+        "related": [
+          "mus-reggae-dancehall",
+          "mus-nana-ampadu",
+          "mus-african-brothers",
+          "mus-ebi-te-yie",
+          "lif-nana-ampadu"
+        ]
+      }
     },
     {
       "id": "mus-nana-tuffour",
@@ -6908,7 +8547,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/nana-tuffour/"
+      "externalIds": {
+        "wikidata": "Q96311327",
+        "musicbrainz": "artist/b86d9303-007c-4a3f-874f-8dae117c572d"
+      },
+      "url": "https://ghanacommons.org/music/nana-tuffour/",
+      "linkedFrom": {
+        "related": [
+          "mus-kwaisey-pee"
+        ]
+      }
     },
     {
       "id": "mus-rex-omar",
@@ -6939,7 +8587,20 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/rex-omar/"
+      "externalIds": {
+        "wikidata": "Q60194460",
+        "musicbrainz": "artist/fe1080b3-6d9d-4c43-9344-f67c3952e5ed"
+      },
+      "url": "https://ghanacommons.org/music/rex-omar/",
+      "linkedFrom": {
+        "related": [
+          "mus-kwaisey-pee",
+          "mus-nakorex",
+          "mus-amandzeba",
+          "mus-akosua-agyapong",
+          "mus-akwaboah-snr"
+        ]
+      }
     },
     {
       "id": "mus-ofori-amponsah",
@@ -6978,7 +8639,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/ofori-amponsah/"
+      "externalIds": {
+        "wikidata": "Q25999591",
+        "musicbrainz": "artist/ca71ce3b-d853-465b-abb8-e23cc5aa67e9"
+      },
+      "url": "https://ghanacommons.org/music/ofori-amponsah/",
+      "linkedFrom": {
+        "related": [
+          "mus-hiplife",
+          "mus-daddy-lumba",
+          "mus-kwaisey-pee"
+        ]
+      }
     },
     {
       "id": "mus-nana-acheampong",
@@ -7022,7 +8694,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/nana-acheampong/"
+      "externalIds": {
+        "wikidata": "Q20022272"
+      },
+      "url": "https://ghanacommons.org/music/nana-acheampong/",
+      "linkedFrom": {
+        "related": [
+          "mus-burger-highlife",
+          "mus-daddy-lumba",
+          "mus-sherifa-gunu",
+          "mus-gyakie"
+        ]
+      }
     },
     {
       "id": "mus-teddy-osei",
@@ -7066,7 +8749,25 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/teddy-osei/"
+      "externalIds": {
+        "wikidata": "Q20655917",
+        "musicbrainz": "artist/0ec3d6a3-6a07-4fe3-b7de-395dc9e68e4a"
+      },
+      "url": "https://ghanacommons.org/music/teddy-osei/",
+      "linkedFrom": {
+        "related": [
+          "rec-osibisa-sunshine-day",
+          "rec-bfi-osibisa-plymouth-1980",
+          "mus-afro-rock",
+          "mus-osibisa",
+          "mus-osibisa-album",
+          "mus-stargazers",
+          "mus-sol-amarfio",
+          "mus-eddie-quansah",
+          "mus-woyaya",
+          "flm-osofo-dadzie"
+        ]
+      }
     },
     {
       "id": "mus-sol-amarfio",
@@ -7105,7 +8806,25 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/sol-amarfio/"
+      "externalIds": {
+        "wikidata": "Q115723694",
+        "musicbrainz": "artist/a74a159f-de9e-4132-a280-a6800e4b4549"
+      },
+      "url": "https://ghanacommons.org/music/sol-amarfio/",
+      "linkedFrom": {
+        "related": [
+          "rec-osibisa-sunshine-day",
+          "rec-bfi-osibisa-plymouth-1980",
+          "mus-afro-rock",
+          "mus-osibisa",
+          "mus-osibisa-album",
+          "mus-tip-toe-gardens",
+          "mus-stargazers",
+          "mus-teddy-osei",
+          "mus-woyaya",
+          "flm-osofo-dadzie"
+        ]
+      }
     },
     {
       "id": "mus-atongo-zimba",
@@ -7125,7 +8844,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/atongo-zimba/"
+      "externalIds": {
+        "wikidata": "Q2869592",
+        "musicbrainz": "artist/1b3c86ff-51c2-44f2-88df-b4cf1e069d01"
+      },
+      "url": "https://ghanacommons.org/music/atongo-zimba/",
+      "linkedFrom": {
+        "related": [
+          "mus-afro-moses"
+        ]
+      }
     },
     {
       "id": "mus-kwabena-kwabena",
@@ -7158,6 +8886,10 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q26464793",
+        "musicbrainz": "artist/e8969143-ea20-46bc-9b96-ebcec436f81e"
+      },
       "url": "https://ghanacommons.org/music/kwabena-kwabena/"
     },
     {
@@ -7197,7 +8929,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/kidi/"
+      "externalIds": {
+        "wikidata": "Q52802465",
+        "musicbrainz": "artist/d0095ea3-5635-49f3-a508-db2e392584e3"
+      },
+      "url": "https://ghanacommons.org/music/kidi/",
+      "linkedFrom": {
+        "related": [
+          "mus-kuami-eugene",
+          "mus-touch-it",
+          "mus-lynx-entertainment"
+        ]
+      }
     },
     {
       "id": "mus-kuami-eugene",
@@ -7234,7 +8977,22 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/kuami-eugene/"
+      "externalIds": {
+        "wikidata": "Q52801612",
+        "musicbrainz": "artist/524f4652-b984-4a71-8328-9f98494060cc"
+      },
+      "url": "https://ghanacommons.org/music/kuami-eugene/",
+      "linkedFrom": {
+        "related": [
+          "mus-diana-hamilton",
+          "mus-kidi",
+          "mus-lasmid",
+          "mus-obaapa-christy",
+          "mus-lynx-entertainment",
+          "mus-highly-spiritual-music",
+          "flm-kejetia-vs-makola"
+        ]
+      }
     },
     {
       "id": "mus-lord-kenya",
@@ -7279,7 +9037,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/lord-kenya/"
+      "externalIds": {
+        "wikidata": "Q28151653",
+        "musicbrainz": "artist/2dc069c5-87ea-4701-9b2f-b525b12660e4"
+      },
+      "url": "https://ghanacommons.org/music/lord-kenya/",
+      "linkedFrom": {
+        "related": [
+          "mus-hiplife",
+          "mus-okyeame-kwame",
+          "mus-ko-jo-cue",
+          "mus-daasebre-dwamena"
+        ]
+      }
     },
     {
       "id": "mus-tic",
@@ -7312,7 +9082,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/tic/"
+      "externalIds": {
+        "wikidata": "Q7800565",
+        "musicbrainz": "artist/d25a21c7-7a59-42d9-a091-0be23def5ab1"
+      },
+      "url": "https://ghanacommons.org/music/tic/",
+      "linkedFrom": {
+        "related": [
+          "mus-hiplife",
+          "mus-m3nsa",
+          "mus-kwaisey-pee"
+        ]
+      }
     },
     {
       "id": "mus-kwaw-kese",
@@ -7351,7 +9132,20 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/kwaw-kese/"
+      "externalIds": {
+        "wikidata": "Q18815170"
+      },
+      "url": "https://ghanacommons.org/music/kwaw-kese/",
+      "linkedFrom": {
+        "related": [
+          "fest-black-art-street-festival",
+          "fest-batakari-festival",
+          "rec-ourmedia-kwaw-kese-tema",
+          "mus-hiplife",
+          "mus-r2bees",
+          "his-occupy-julorbi-house-2023"
+        ]
+      }
     },
     {
       "id": "mus-medikal",
@@ -7386,7 +9180,20 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/medikal/"
+      "externalIds": {
+        "wikidata": "Q29313086",
+        "musicbrainz": "artist/b5402cac-a7b1-484f-bfd8-b8e97c6488f3"
+      },
+      "url": "https://ghanacommons.org/music/medikal/",
+      "linkedFrom": {
+        "related": [
+          "mus-shatta-wale",
+          "mus-joe-mettle",
+          "mus-diana-hamilton",
+          "mus-kwesi-arthur",
+          "mus-no-pressure"
+        ]
+      }
     },
     {
       "id": "mus-edem",
@@ -7424,7 +9231,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/edem/"
+      "externalIds": {
+        "wikidata": "Q4831253"
+      },
+      "url": "https://ghanacommons.org/music/edem/",
+      "linkedFrom": {
+        "related": [
+          "mus-joey-b",
+          "mus-trigmatic",
+          "mus-darkovibes",
+          "mus-lynx-entertainment"
+        ]
+      }
     },
     {
       "id": "mus-manifest",
@@ -7457,7 +9275,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/manifest/"
+      "externalIds": {
+        "wikidata": "Q6713451",
+        "musicbrainz": "artist/c68b0d91-26ad-4945-bfea-b16ce3bbfbc0"
+      },
+      "url": "https://ghanacommons.org/music/manifest/",
+      "linkedFrom": {
+        "related": [
+          "rec-2014-an-african-city-the-return",
+          "mus-afro-moses",
+          "his-occupy-julorbi-house-2023"
+        ]
+      }
     },
     {
       "id": "mus-guru",
@@ -7500,6 +9329,10 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q25750440",
+        "musicbrainz": "artist/715ca35d-1bcb-4102-ba86-1ccb3a1ee876"
+      },
       "url": "https://ghanacommons.org/music/guru/"
     },
     {
@@ -7532,7 +9365,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/eno-barony/"
+      "externalIds": {
+        "wikidata": "Q41187710",
+        "musicbrainz": "artist/0c620755-1b02-4bf8-afe3-0402a823153a"
+      },
+      "url": "https://ghanacommons.org/music/eno-barony/",
+      "linkedFrom": {
+        "related": [
+          "mus-abrewa-nana"
+        ]
+      }
     },
     {
       "id": "mus-r2bees",
@@ -7574,7 +9416,20 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/r2bees/"
+      "externalIds": {
+        "wikidata": "Q20668254",
+        "musicbrainz": "artist/2cce847d-0d48-488d-8a51-a203808391f1"
+      },
+      "url": "https://ghanacommons.org/music/r2bees/",
+      "linkedFrom": {
+        "related": [
+          "fest-black-art-street-festival",
+          "mus-king-promise",
+          "mus-kwaw-kese",
+          "mus-gyakie",
+          "mus-mugeez"
+        ]
+      }
     },
     {
       "id": "mus-buk-bak",
@@ -7619,6 +9474,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q4986792"
+      },
       "url": "https://ghanacommons.org/music/buk-bak/"
     },
     {
@@ -7651,7 +9509,20 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/castro/"
+      "externalIds": {
+        "wikidata": "Q17320640",
+        "musicbrainz": "artist/a4169825-885b-4e57-bd71-701a13368813"
+      },
+      "url": "https://ghanacommons.org/music/castro/",
+      "linkedFrom": {
+        "related": [
+          "rec-1966-ina-cuba-and-ghana",
+          "rec-sarkodie-adonai-2014",
+          "mus-hiplife",
+          "mus-sarkodie",
+          "mus-16-years"
+        ]
+      }
     },
     {
       "id": "mus-pappy-kojo",
@@ -7684,7 +9555,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/pappy-kojo/"
+      "externalIds": {
+        "wikidata": "Q20655913",
+        "musicbrainz": "artist/0655d720-0ebc-4d8d-a4a3-a24e7f09024f"
+      },
+      "url": "https://ghanacommons.org/music/pappy-kojo/",
+      "linkedFrom": {
+        "related": [
+          "mus-joey-b",
+          "mus-dopenation",
+          "mus-patapaa",
+          "dnc-akwaaba"
+        ]
+      }
     },
     {
       "id": "mus-amerado",
@@ -7715,7 +9598,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/amerado/"
+      "externalIds": {
+        "wikidata": "Q60286763",
+        "musicbrainz": "artist/b43d8f22-f265-4745-b9d7-0f863304b510"
+      },
+      "url": "https://ghanacommons.org/music/amerado/",
+      "linkedFrom": {
+        "related": [
+          "mus-strongman"
+        ]
+      }
     },
     {
       "id": "mus-kweku-smoke",
@@ -7748,6 +9640,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q136524180"
+      },
       "url": "https://ghanacommons.org/music/kweku-smoke/"
     },
     {
@@ -7785,7 +9680,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/yaw-tog/"
+      "externalIds": {
+        "wikidata": "Q106363150",
+        "musicbrainz": "artist/11273437-f4ee-4414-bb3b-4ea51b0570b1"
+      },
+      "url": "https://ghanacommons.org/music/yaw-tog/",
+      "linkedFrom": {
+        "related": [
+          "rec-yaw-tog-sore-2020",
+          "mus-asakaa",
+          "mus-kwesi-arthur",
+          "mus-okenneth"
+        ]
+      }
     },
     {
       "id": "mus-gasmilla",
@@ -7822,6 +9729,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q19957858"
+      },
       "url": "https://ghanacommons.org/music/gasmilla/"
     },
     {
@@ -7852,7 +9762,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/fuse-odg/"
+      "url": "https://ghanacommons.org/music/fuse-odg/",
+      "linkedFrom": {
+        "related": [
+          "rec-fuse-odg-antenna-2012",
+          "mus-azonto",
+          "mus-afrobeats",
+          "mus-king-promise",
+          "mus-joey-b",
+          "mus-mugeez",
+          "dia-ghanaians-in-london"
+        ]
+      }
     },
     {
       "id": "mus-m3nsa",
@@ -7891,7 +9812,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/m3nsa/"
+      "externalIds": {
+        "wikidata": "Q104870143",
+        "musicbrainz": "artist/9eec60a8-12f4-412b-ba6e-2e9821f7c430"
+      },
+      "url": "https://ghanacommons.org/music/m3nsa/",
+      "linkedFrom": {
+        "related": [
+          "mus-wanlov"
+        ]
+      }
     },
     {
       "id": "mus-wanlov",
@@ -7934,7 +9864,23 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/wanlov/"
+      "externalIds": {
+        "wikidata": "Q24703028",
+        "musicbrainz": "artist/352c14cf-4da2-4548-b1cd-23af6eda5a01"
+      },
+      "url": "https://ghanacommons.org/music/wanlov/",
+      "linkedFrom": {
+        "related": [
+          "fest-abankese",
+          "fest-batakari-festival",
+          "mus-m3nsa",
+          "mus-sister-deborah",
+          "mus-stevo-atambire",
+          "mus-alostmen-kologo",
+          "his-occupy-julorbi-house-2023",
+          "wrd-kubolor"
+        ]
+      }
     },
     {
       "id": "mus-shasha-marley",
@@ -7965,7 +9911,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/shasha-marley/"
+      "externalIds": {
+        "wikidata": "Q114065881"
+      },
+      "url": "https://ghanacommons.org/music/shasha-marley/",
+      "linkedFrom": {
+        "related": [
+          "mus-reggae-dancehall",
+          "mus-felix-owusu"
+        ]
+      }
     },
     {
       "id": "mus-epixode",
@@ -8004,6 +9959,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q118189143"
+      },
       "url": "https://ghanacommons.org/music/epixode/"
     },
     {
@@ -8040,7 +9998,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/okyeame-kwame/"
+      "externalIds": {
+        "wikidata": "Q18217816",
+        "musicbrainz": "artist/df3b2387-7b79-4eb0-8a00-6ef1b9a27b86"
+      },
+      "url": "https://ghanacommons.org/music/okyeame-kwame/",
+      "linkedFrom": {
+        "related": [
+          "mus-hiplife",
+          "mus-lord-kenya",
+          "mus-ko-jo-cue",
+          "mus-lynx-entertainment"
+        ]
+      }
     },
     {
       "id": "mus-ko-jo-cue",
@@ -8073,7 +10043,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/ko-jo-cue/"
+      "externalIds": {
+        "wikidata": "Q23664291"
+      },
+      "url": "https://ghanacommons.org/music/ko-jo-cue/",
+      "linkedFrom": {
+        "related": [
+          "mus-lord-kenya"
+        ]
+      }
     },
     {
       "id": "mus-gyakie",
@@ -8109,7 +10087,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/gyakie/"
+      "externalIds": {
+        "wikidata": "Q106139190",
+        "musicbrainz": "artist/602a44f7-01da-4522-9b2c-5692ac0b06d7"
+      },
+      "url": "https://ghanacommons.org/music/gyakie/",
+      "linkedFrom": {
+        "related": [
+          "mus-nana-acheampong",
+          "mus-forever"
+        ]
+      }
     },
     {
       "id": "mus-forever",
@@ -8143,7 +10131,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/forever/"
+      "externalIds": {
+        "wikidata": "Q135235927"
+      },
+      "url": "https://ghanacommons.org/music/forever/",
+      "linkedFrom": {
+        "related": [
+          "mus-gyakie"
+        ]
+      }
     },
     {
       "id": "mus-efya",
@@ -8176,7 +10172,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/efya/"
+      "externalIds": {
+        "wikidata": "Q16208867",
+        "musicbrainz": "artist/03a04986-d743-4d32-ac98-19bd61dd96d3"
+      },
+      "url": "https://ghanacommons.org/music/efya/",
+      "linkedFrom": {
+        "related": [
+          "mus-celestine-donkor",
+          "mus-lynx-entertainment"
+        ]
+      }
     },
     {
       "id": "mus-kwaisey-pee",
@@ -8214,6 +10220,10 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q65454717",
+        "musicbrainz": "artist/5327ec3f-8565-463b-b666-8887b2714cb6"
+      },
       "url": "https://ghanacommons.org/music/kwaisey-pee/"
     },
     {
@@ -8253,7 +10263,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/nz-nayo/"
+      "url": "https://ghanacommons.org/music/nz-nayo/",
+      "linkedFrom": {
+        "related": [
+          "mus-kenneth-kafui",
+          "mus-gyimah-labi",
+          "mus-walter-blege",
+          "mus-akpalu"
+        ]
+      }
     },
     {
       "id": "mus-kenneth-kafui",
@@ -8290,7 +10308,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/kenneth-kafui/"
+      "externalIds": {
+        "wikidata": "Q16149133",
+        "musicbrainz": "artist/4b9d35a7-da2e-4f26-88cd-caefdf2dc41a"
+      },
+      "url": "https://ghanacommons.org/music/kenneth-kafui/",
+      "linkedFrom": {
+        "related": [
+          "mus-nz-nayo",
+          "mus-national-symphony-orchestra"
+        ]
+      }
     },
     {
       "id": "mus-gaddiel-acquaah",
@@ -8321,6 +10349,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q135693126"
+      },
       "url": "https://ghanacommons.org/music/gaddiel-acquaah/"
     },
     {
@@ -8354,7 +10385,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/gyimah-labi/"
+      "externalIds": {
+        "wikidata": "Q5373242",
+        "musicbrainz": "artist/599c5b05-9a47-4350-8d97-df88785092d8"
+      },
+      "url": "https://ghanacommons.org/music/gyimah-labi/",
+      "linkedFrom": {
+        "related": [
+          "mus-ato-turkson",
+          "mus-national-symphony-orchestra"
+        ]
+      }
     },
     {
       "id": "mus-michael-amissah",
@@ -8393,6 +10434,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q16089955"
+      },
       "url": "https://ghanacommons.org/music/michael-amissah/"
     },
     {
@@ -8422,7 +10466,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/mpempem-do-me/"
+      "url": "https://ghanacommons.org/music/mpempem-do-me/",
+      "linkedFrom": {
+        "related": [
+          "mus-daddy-lumba",
+          "mus-makra-mo"
+        ]
+      }
     },
     {
       "id": "mus-theresa",
@@ -8451,7 +10501,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/theresa/"
+      "url": "https://ghanacommons.org/music/theresa/",
+      "linkedFrom": {
+        "related": [
+          "mus-daddy-lumba",
+          "mus-tagoe-sisters",
+          "lif-john-kufuor",
+          "lif-philip-gbeho",
+          "lif-george-benneh",
+          "pln-abakrampa"
+        ]
+      }
     },
     {
       "id": "mus-ofon-na-edi-asem-fo",
@@ -8499,7 +10559,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/kwaku-the-traveller/"
+      "url": "https://ghanacommons.org/music/kwaku-the-traveller/",
+      "linkedFrom": {
+        "related": [
+          "rec-black-sherif-second-sermon-2021",
+          "mus-black-sherif",
+          "mus-the-villain-i-never-was"
+        ]
+      }
     },
     {
       "id": "mus-psychedelic-woman",
@@ -8547,7 +10614,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/terminator/"
+      "url": "https://ghanacommons.org/music/terminator/",
+      "linkedFrom": {
+        "related": [
+          "mus-true-to-self"
+        ]
+      }
     },
     {
       "id": "mus-true-to-self",
@@ -8571,7 +10643,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/true-to-self/"
+      "url": "https://ghanacommons.org/music/true-to-self/",
+      "linkedFrom": {
+        "related": [
+          "rec-king-promise-terminator-2023",
+          "mus-king-promise",
+          "mus-terminator"
+        ]
+      }
     },
     {
       "id": "mus-touch-it",
@@ -8601,7 +10680,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/touch-it/"
+      "url": "https://ghanacommons.org/music/touch-it/",
+      "linkedFrom": {
+        "related": [
+          "mus-kidi"
+        ]
+      }
     },
     {
       "id": "mus-16-years",
@@ -8677,7 +10761,18 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/konkoma/"
+      "url": "https://ghanacommons.org/music/konkoma/",
+      "linkedFrom": {
+        "related": [
+          "ppl-prang",
+          "mus-adaha",
+          "mus-kwaa-mensah",
+          "mus-oscarmore-ofori",
+          "mus-nyakrom-brass-band",
+          "mus-ghana-police-band",
+          "mus-francis-nuatro"
+        ]
+      }
     },
     {
       "id": "mus-simpa",
@@ -8728,7 +10823,21 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/simpa/"
+      "url": "https://ghanacommons.org/music/simpa/",
+      "linkedFrom": {
+        "related": [
+          "mus-nana-gazor",
+          "mus-depsocom-studio",
+          "mus-yakubu-gowan",
+          "mus-dickson-gawani",
+          "mus-yaa-naara",
+          "mus-dj-ebony",
+          "mus-studio-simpa",
+          "mus-see-is-believing",
+          "mus-jinjeling",
+          "mus-folk-music-of-ghana"
+        ]
+      }
     },
     {
       "id": "mus-raglife",
@@ -8752,7 +10861,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/raglife/"
+      "url": "https://ghanacommons.org/music/raglife/",
+      "linkedFrom": {
+        "related": [
+          "mus-abrewa-nana"
+        ]
+      }
     },
     {
       "id": "mus-nakorex",
@@ -8803,7 +10917,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/nakorex/"
+      "externalIds": {
+        "wikidata": "Q60776256"
+      },
+      "url": "https://ghanacommons.org/music/nakorex/",
+      "linkedFrom": {
+        "related": [
+          "mus-rex-omar",
+          "mus-amandzeba",
+          "mus-akosua-agyapong"
+        ]
+      }
     },
     {
       "id": "mus-amandzeba",
@@ -8839,7 +10963,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/amandzeba/"
+      "externalIds": {
+        "wikidata": "Q60194458"
+      },
+      "url": "https://ghanacommons.org/music/amandzeba/",
+      "linkedFrom": {
+        "related": [
+          "mus-rex-omar",
+          "mus-gasmilla",
+          "mus-nakorex",
+          "mus-akosua-agyapong",
+          "flm-sun-city"
+        ]
+      }
     },
     {
       "id": "mus-akosua-agyapong",
@@ -8880,7 +11016,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/akosua-agyapong/"
+      "externalIds": {
+        "wikidata": "Q20966001"
+      },
+      "url": "https://ghanacommons.org/music/akosua-agyapong/",
+      "linkedFrom": {
+        "related": [
+          "mus-rex-omar",
+          "mus-nakorex",
+          "mus-amandzeba"
+        ]
+      }
     },
     {
       "id": "mus-mustapha-tettey-addy",
@@ -8922,7 +11068,20 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/mustapha-tettey-addy/"
+      "externalIds": {
+        "wikidata": "Q188377",
+        "musicbrainz": "artist/cdae64b7-2783-4746-a032-bac203b05741"
+      },
+      "url": "https://ghanacommons.org/music/mustapha-tettey-addy/",
+      "linkedFrom": {
+        "related": [
+          "mus-aama-kokrobite",
+          "mus-yacub-addy",
+          "mus-obo-addy",
+          "dnc-fume-fume",
+          "dnc-oge"
+        ]
+      }
     },
     {
       "id": "mus-kofi-kinaata",
@@ -8962,7 +11121,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/kofi-kinaata/"
+      "externalIds": {
+        "wikidata": "Q24039677",
+        "musicbrainz": "artist/ff12b493-cfcb-4e18-b966-8fea341ed5f9"
+      },
+      "url": "https://ghanacommons.org/music/kofi-kinaata/",
+      "linkedFrom": {
+        "related": [
+          "mus-kwabena-kwabena",
+          "mus-lasmid"
+        ]
+      }
     },
     {
       "id": "mus-camidoh",
@@ -9002,7 +11171,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/camidoh/"
+      "externalIds": {
+        "wikidata": "Q111903384",
+        "musicbrainz": "artist/3bb1718e-7d87-4040-8e09-3513b210f354"
+      },
+      "url": "https://ghanacommons.org/music/camidoh/",
+      "linkedFrom": {
+        "related": [
+          "mus-sugarcane"
+        ]
+      }
     },
     {
       "id": "mus-sugarcane",
@@ -9027,7 +11205,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/sugarcane/"
+      "url": "https://ghanacommons.org/music/sugarcane/",
+      "linkedFrom": {
+        "related": [
+          "food-sugarcane",
+          "mus-camidoh"
+        ]
+      }
     },
     {
       "id": "mus-wendy-shay",
@@ -9064,6 +11248,10 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q58806824",
+        "musicbrainz": "artist/d79c2397-7e0c-47f4-bfe6-e49ccfdf8445"
+      },
       "url": "https://ghanacommons.org/music/wendy-shay/"
     },
     {
@@ -9095,6 +11283,10 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q16212661",
+        "musicbrainz": "artist/dfb52702-9b3e-481b-9f97-dc99efe90d0d"
+      },
       "url": "https://ghanacommons.org/music/sister-deborah/"
     },
     {
@@ -9137,7 +11329,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/harmonious-chorale/"
+      "externalIds": {
+        "wikidata": "Q28457210"
+      },
+      "url": "https://ghanacommons.org/music/harmonious-chorale/",
+      "linkedFrom": {
+        "related": [
+          "rec-harmonious-chorale-yen-ara-asaase-ni-2016",
+          "mus-george-mensah-essilfie",
+          "mus-winneba-youth-choir"
+        ]
+      }
     },
     {
       "id": "mus-alex-konadu",
@@ -9175,7 +11377,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/alex-konadu/"
+      "externalIds": {
+        "wikidata": "Q4717311",
+        "musicbrainz": "artist/4b5405fb-84cc-4855-a6a0-fc000d165878"
+      },
+      "url": "https://ghanacommons.org/music/alex-konadu/",
+      "linkedFrom": {
+        "related": [
+          "mus-nana-tuffour"
+        ]
+      }
     },
     {
       "id": "mus-bob-pinodo",
@@ -9206,7 +11417,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/bob-pinodo/"
+      "externalIds": {
+        "wikidata": "Q108171933",
+        "musicbrainz": "artist/f2883e58-fa81-4594-88fc-09ea175b368a"
+      },
+      "url": "https://ghanacommons.org/music/bob-pinodo/",
+      "linkedFrom": {
+        "related": [
+          "mus-essiebons",
+          "mus-apagya-show-band"
+        ]
+      }
     },
     {
       "id": "mus-kwesi-arthur",
@@ -9240,7 +11461,20 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/kwesi-arthur/"
+      "externalIds": {
+        "wikidata": "Q58303488",
+        "musicbrainz": "artist/0a1c9fb8-7c3a-458d-ab0e-749f8e079de5"
+      },
+      "url": "https://ghanacommons.org/music/kwesi-arthur/",
+      "linkedFrom": {
+        "related": [
+          "fest-black-art-street-festival",
+          "rec-yaw-tog-sore-2020",
+          "mus-yaw-tog",
+          "mus-camidoh",
+          "mus-no-pressure"
+        ]
+      }
     },
     {
       "id": "mus-joey-b",
@@ -9280,7 +11514,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/joey-b/"
+      "externalIds": {
+        "wikidata": "Q19958293",
+        "musicbrainz": "artist/0e49c76c-8686-4c34-a8e3-09716470b966"
+      },
+      "url": "https://ghanacommons.org/music/joey-b/",
+      "linkedFrom": {
+        "related": [
+          "mus-pappy-kojo"
+        ]
+      }
     },
     {
       "id": "mus-strongman",
@@ -9311,6 +11554,10 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q56290305",
+        "musicbrainz": "artist/ad476986-5cf7-4b31-8105-ad685751c32e"
+      },
       "url": "https://ghanacommons.org/music/strongman/"
     },
     {
@@ -9341,7 +11588,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/trigmatic/"
+      "externalIds": {
+        "wikidata": "Q26702600",
+        "musicbrainz": "artist/bee3a9f7-0a92-4801-8c49-e5e4d548392a"
+      },
+      "url": "https://ghanacommons.org/music/trigmatic/",
+      "linkedFrom": {
+        "related": [
+          "mus-edem"
+        ]
+      }
     },
     {
       "id": "mus-fancy-gadam",
@@ -9378,7 +11634,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/fancy-gadam/"
+      "externalIds": {
+        "wikidata": "Q28343685",
+        "musicbrainz": "artist/77e80d96-665e-4d71-ad8f-72c9d99176ad"
+      },
+      "url": "https://ghanacommons.org/music/fancy-gadam/",
+      "linkedFrom": {
+        "related": [
+          "mus-maccasio"
+        ]
+      }
     },
     {
       "id": "mus-maccasio",
@@ -9418,7 +11683,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/maccasio/"
+      "externalIds": {
+        "wikidata": "Q27101918"
+      },
+      "url": "https://ghanacommons.org/music/maccasio/",
+      "linkedFrom": {
+        "related": [
+          "mus-fancy-gadam"
+        ]
+      }
     },
     {
       "id": "mus-bernard-woma",
@@ -9461,7 +11734,20 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/bernard-woma/"
+      "externalIds": {
+        "wikidata": "Q56262944",
+        "musicbrainz": "artist/2f974021-2f2d-43d6-8f56-2c3004e7a1ab"
+      },
+      "url": "https://ghanacommons.org/music/bernard-woma/",
+      "linkedFrom": {
+        "related": [
+          "rec-aubeuf-dagara-gyil-funeral-hiineteng-2015",
+          "mus-gyil",
+          "mus-dagara-music-arts-centre",
+          "mus-aaron-bebe-sukura",
+          "mus-saakumu-dance-troupe"
+        ]
+      }
     },
     {
       "id": "mus-felix-owusu",
@@ -9525,7 +11811,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/cape-coast-sugar-babies/"
+      "url": "https://ghanacommons.org/music/cape-coast-sugar-babies/",
+      "linkedFrom": {
+        "related": [
+          "mus-dance-band-highlife",
+          "dnc-highlife-dancing"
+        ]
+      }
     },
     {
       "id": "mus-mugeez",
@@ -9555,7 +11847,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/mugeez/"
+      "externalIds": {
+        "wikidata": "Q96354336",
+        "musicbrainz": "artist/d48d06ce-93b5-4468-9ec7-66c5c981f0c6"
+      },
+      "url": "https://ghanacommons.org/music/mugeez/",
+      "linkedFrom": {
+        "related": [
+          "mus-r2bees"
+        ]
+      }
     },
     {
       "id": "mus-eddie-quansah",
@@ -9585,7 +11886,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/eddie-quansah/"
+      "url": "https://ghanacommons.org/music/eddie-quansah/",
+      "linkedFrom": {
+        "related": [
+          "mus-stargazers",
+          "mus-bokoor-studio"
+        ]
+      }
     },
     {
       "id": "mus-pan-african-orchestra",
@@ -9623,7 +11930,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/pan-african-orchestra/"
+      "url": "https://ghanacommons.org/music/pan-african-orchestra/",
+      "linkedFrom": {
+        "related": [
+          "mus-national-symphony-orchestra"
+        ]
+      }
     },
     {
       "id": "mus-mary-ghansah",
@@ -9651,7 +11963,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/mary-ghansah/"
+      "url": "https://ghanacommons.org/music/mary-ghansah/",
+      "linkedFrom": {
+        "related": [
+          "mus-joyce-blessing"
+        ]
+      }
     },
     {
       "id": "mus-dopenation",
@@ -9693,7 +12010,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/dopenation/"
+      "externalIds": {
+        "wikidata": "Q50345259",
+        "musicbrainz": "artist/0399c76e-5fde-44f6-8d76-a643623b9cee"
+      },
+      "url": "https://ghanacommons.org/music/dopenation/",
+      "linkedFrom": {
+        "related": [
+          "mus-lynx-entertainment",
+          "dnc-kakalika"
+        ]
+      }
     },
     {
       "id": "mus-fameye",
@@ -9729,6 +12056,10 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q65073629",
+        "musicbrainz": "artist/843baaf2-0b36-47a9-a1b9-b0e1cb4262ab"
+      },
       "url": "https://ghanacommons.org/music/fameye/"
     },
     {
@@ -9762,7 +12093,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/moliy/"
+      "externalIds": {
+        "wikidata": "Q113459671",
+        "musicbrainz": "artist/3472754c-1a8f-4466-aad8-b42626bbe8b0"
+      },
+      "url": "https://ghanacommons.org/music/moliy/",
+      "linkedFrom": {
+        "related": [
+          "rec-amaarae-sad-girlz-luv-money-2020",
+          "mus-amaarae",
+          "mus-the-angel-you-dont-know"
+        ]
+      }
     },
     {
       "id": "mus-hamilton-hall",
@@ -9794,7 +12136,16 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/hamilton-hall/"
+      "url": "https://ghanacommons.org/music/hamilton-hall/",
+      "linkedFrom": {
+        "related": [
+          "mus-highlife",
+          "mus-cape-coast-sugar-babies",
+          "mus-arkhurst-town-hall",
+          "mus-temple-house",
+          "wri-collins-entertainment-venues"
+        ]
+      }
     },
     {
       "id": "mus-arkhurst-town-hall",
@@ -9820,7 +12171,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/arkhurst-town-hall/"
+      "url": "https://ghanacommons.org/music/arkhurst-town-hall/",
+      "linkedFrom": {
+        "related": [
+          "mus-hamilton-hall"
+        ]
+      }
     },
     {
       "id": "mus-temple-house",
@@ -9853,7 +12209,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/temple-house/"
+      "url": "https://ghanacommons.org/music/temple-house/",
+      "linkedFrom": {
+        "related": [
+          "mus-et-mensah",
+          "mus-hamilton-hall"
+        ]
+      }
     },
     {
       "id": "mus-basshoun",
@@ -9882,7 +12244,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/basshoun/"
+      "url": "https://ghanacommons.org/music/basshoun/",
+      "linkedFrom": {
+        "related": [
+          "mus-weekend-in-havana"
+        ]
+      }
     },
     {
       "id": "mus-weekend-in-havana",
@@ -9910,7 +12277,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/weekend-in-havana/"
+      "url": "https://ghanacommons.org/music/weekend-in-havana/",
+      "linkedFrom": {
+        "related": [
+          "mus-basshoun",
+          "mus-hotel-de-kingsway"
+        ]
+      }
     },
     {
       "id": "mus-hotel-de-kingsway",
@@ -9968,7 +12341,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/paramount-club/"
+      "url": "https://ghanacommons.org/music/paramount-club/",
+      "linkedFrom": {
+        "related": [
+          "mus-et-mensah"
+        ]
+      }
     },
     {
       "id": "mus-accra-arts-centre",
@@ -9999,7 +12377,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/accra-arts-centre/"
+      "url": "https://ghanacommons.org/music/accra-arts-centre/",
+      "linkedFrom": {
+        "related": [
+          "plc-centre-national-culture-kumasi",
+          "lif-beattie-casely-hayford"
+        ]
+      }
     },
     {
       "id": "mus-aama-kokrobite",
@@ -10037,7 +12421,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/aama-kokrobite/"
+      "url": "https://ghanacommons.org/music/aama-kokrobite/",
+      "linkedFrom": {
+        "related": [
+          "mus-mustapha-tettey-addy",
+          "mus-dagbe-drum-school",
+          "mus-dagara-music-arts-centre",
+          "arc-kokrobitey-institute"
+        ]
+      }
     },
     {
       "id": "mus-dagbe-drum-school",
@@ -10065,7 +12457,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/dagbe-drum-school/"
+      "url": "https://ghanacommons.org/music/dagbe-drum-school/",
+      "linkedFrom": {
+        "related": [
+          "mus-aama-kokrobite",
+          "mus-godwin-agbeli"
+        ]
+      }
     },
     {
       "id": "mus-dagara-music-arts-centre",
@@ -10099,7 +12497,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/dagara-music-arts-centre/"
+      "url": "https://ghanacommons.org/music/dagara-music-arts-centre/",
+      "linkedFrom": {
+        "related": [
+          "mus-bernard-woma",
+          "mus-saakumu-dance-troupe"
+        ]
+      }
     },
     {
       "id": "mus-abrantie-spot",
@@ -10124,7 +12528,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/abrantie-spot/"
+      "url": "https://ghanacommons.org/music/abrantie-spot/",
+      "linkedFrom": {
+        "related": [
+          "mus-amakye-dede"
+        ]
+      }
     },
     {
       "id": "mus-alliance-francaise-accra",
@@ -10183,7 +12592,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/yacub-addy/"
+      "externalIds": {
+        "wikidata": "Q8046482"
+      },
+      "url": "https://ghanacommons.org/music/yacub-addy/",
+      "linkedFrom": {
+        "related": [
+          "mus-obo-addy",
+          "dnc-obonu"
+        ]
+      }
     },
     {
       "id": "mus-paapa-yankson",
@@ -10218,7 +12636,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/paapa-yankson/"
+      "externalIds": {
+        "wikidata": "Q33139695",
+        "musicbrainz": "artist/ba0f5bd6-251d-49ed-87b3-ce1d9d88fdff"
+      },
+      "url": "https://ghanacommons.org/music/paapa-yankson/",
+      "linkedFrom": {
+        "related": [
+          "mus-ck-mann",
+          "mus-essiebons"
+        ]
+      }
     },
     {
       "id": "mus-daasebre-dwamena",
@@ -10250,6 +12678,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q135479061"
+      },
       "url": "https://ghanacommons.org/music/daasebre-dwamena/"
     },
     {
@@ -10284,7 +12715,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/darkovibes/"
+      "externalIds": {
+        "wikidata": "Q50414836",
+        "musicbrainz": "artist/71b1bda9-d0e8-468a-8964-62c8d62d8c00"
+      },
+      "url": "https://ghanacommons.org/music/darkovibes/",
+      "linkedFrom": {
+        "related": [
+          "mus-yaw-tog",
+          "mus-camidoh",
+          "mus-no-pressure"
+        ]
+      }
     },
     {
       "id": "mus-jazz-kings",
@@ -10314,7 +12756,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/jazz-kings/"
+      "externalIds": {
+        "wikidata": "Q104846423"
+      },
+      "url": "https://ghanacommons.org/music/jazz-kings/",
+      "linkedFrom": {
+        "related": [
+          "mus-dance-band-highlife",
+          "dnc-highlife-dancing"
+        ]
+      }
     },
     {
       "id": "mus-ato-turkson",
@@ -10358,7 +12809,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/ato-turkson/"
+      "externalIds": {
+        "wikidata": "Q16013115"
+      },
+      "url": "https://ghanacommons.org/music/ato-turkson/",
+      "linkedFrom": {
+        "related": [
+          "mus-gyimah-labi"
+        ]
+      }
     },
     {
       "id": "mus-okenneth",
@@ -10389,7 +12848,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/okenneth/"
+      "url": "https://ghanacommons.org/music/okenneth/",
+      "linkedFrom": {
+        "related": [
+          "rec-yaw-tog-sore-2020",
+          "mus-asakaa",
+          "mus-yaw-tog"
+        ]
+      }
     },
     {
       "id": "mus-makra-mo",
@@ -10470,7 +12936,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/mzvee/"
+      "externalIds": {
+        "wikidata": "Q19958003",
+        "musicbrainz": "artist/27b59da3-22b4-455f-ba30-cb9fe20dc68e"
+      },
+      "url": "https://ghanacommons.org/music/mzvee/",
+      "linkedFrom": {
+        "related": [
+          "mus-joe-mettle",
+          "mus-kidi",
+          "mus-lynx-entertainment",
+          "sch-st-marys-senior-high-school"
+        ]
+      }
     },
     {
       "id": "mus-patapaa",
@@ -10501,7 +12979,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/patapaa/"
+      "externalIds": {
+        "wikidata": "Q52854647"
+      },
+      "url": "https://ghanacommons.org/music/patapaa/",
+      "linkedFrom": {
+        "related": [
+          "fest-kparekpare-yam",
+          "dnc-akwaaba"
+        ]
+      }
     },
     {
       "id": "mus-lasmid",
@@ -10532,7 +13019,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/lasmid/"
+      "externalIds": {
+        "wikidata": "Q113859687",
+        "musicbrainz": "artist/94e7a2fa-17c3-4aaa-a0d2-cfac1d774c36"
+      },
+      "url": "https://ghanacommons.org/music/lasmid/",
+      "linkedFrom": {
+        "related": [
+          "mus-true-to-self",
+          "mus-highly-spiritual-music"
+        ]
+      }
     },
     {
       "id": "mus-abrewa-nana",
@@ -10572,7 +13069,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/abrewa-nana/"
+      "externalIds": {
+        "wikidata": "Q4669524"
+      },
+      "url": "https://ghanacommons.org/music/abrewa-nana/",
+      "linkedFrom": {
+        "related": [
+          "mus-eno-barony",
+          "mus-raglife"
+        ]
+      }
     },
     {
       "id": "mus-akwasi-ampofo-adjei",
@@ -10633,7 +13139,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/obour/"
+      "externalIds": {
+        "wikidata": "Q4903547"
+      },
+      "url": "https://ghanacommons.org/music/obour/",
+      "linkedFrom": {
+        "related": [
+          "mus-hiplife",
+          "mus-m3nsa",
+          "mny-otumfuo-jubilee-stamps-2024"
+        ]
+      }
     },
     {
       "id": "mus-kontihene",
@@ -10663,7 +13179,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/kontihene/"
+      "externalIds": {
+        "wikidata": "Q60033758"
+      },
+      "url": "https://ghanacommons.org/music/kontihene/",
+      "linkedFrom": {
+        "related": [
+          "mus-kwaisey-pee"
+        ]
+      }
     },
     {
       "id": "mus-nyakrom-brass-band",
@@ -10733,7 +13257,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/yongo/"
+      "url": "https://ghanacommons.org/music/yongo/",
+      "linkedFrom": {
+        "related": [
+          "mus-kasena-flute-and-drum"
+        ]
+      }
     },
     {
       "id": "mus-guem",
@@ -10781,7 +13310,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/guem/"
+      "url": "https://ghanacommons.org/music/guem/",
+      "linkedFrom": {
+        "related": [
+          "mus-kasena-flute-and-drum"
+        ]
+      }
     },
     {
       "id": "mus-kono",
@@ -10822,7 +13356,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/kono/"
+      "externalIds": {
+        "wikidata": "Q7240510"
+      },
+      "url": "https://ghanacommons.org/music/kono/",
+      "linkedFrom": {
+        "related": [
+          "mus-kasena-flute-and-drum"
+        ]
+      }
     },
     {
       "id": "mus-seperewa",
@@ -10907,7 +13449,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/nana-gazor/"
+      "url": "https://ghanacommons.org/music/nana-gazor/",
+      "linkedFrom": {
+        "related": [
+          "mus-depsocom-studio",
+          "mus-yakubu-gowan"
+        ]
+      }
     },
     {
       "id": "mus-depsocom-studio",
@@ -10943,7 +13491,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/depsocom-studio/"
+      "url": "https://ghanacommons.org/music/depsocom-studio/",
+      "linkedFrom": {
+        "related": [
+          "mus-nana-gazor",
+          "mus-yakubu-gowan"
+        ]
+      }
     },
     {
       "id": "mus-yakubu-gowan",
@@ -11001,7 +13555,16 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/music/yakubu-gowan/"
+      "url": "https://ghanacommons.org/music/yakubu-gowan/",
+      "linkedFrom": {
+        "related": [
+          "mus-nana-gazor",
+          "mus-depsocom-studio",
+          "mus-dickson-gawani",
+          "mus-see-is-believing",
+          "mus-northern-reggae"
+        ]
+      }
     },
     {
       "id": "mus-dickson-gawani",
@@ -11067,7 +13630,16 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/music/dickson-gawani/"
+      "url": "https://ghanacommons.org/music/dickson-gawani/",
+      "linkedFrom": {
+        "related": [
+          "mus-simpa",
+          "mus-yakubu-gowan",
+          "mus-yaa-naara",
+          "mus-dj-ebony",
+          "mus-studio-simpa"
+        ]
+      }
     },
     {
       "id": "mus-yaa-naara",
@@ -11135,7 +13707,15 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/music/yaa-naara/"
+      "url": "https://ghanacommons.org/music/yaa-naara/",
+      "linkedFrom": {
+        "related": [
+          "mus-simpa",
+          "mus-dickson-gawani",
+          "mus-dj-ebony",
+          "mus-studio-simpa"
+        ]
+      }
     },
     {
       "id": "mus-dj-ebony",
@@ -11205,7 +13785,15 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/music/dj-ebony/"
+      "url": "https://ghanacommons.org/music/dj-ebony/",
+      "linkedFrom": {
+        "related": [
+          "mus-simpa",
+          "mus-dickson-gawani",
+          "mus-yaa-naara",
+          "mus-studio-simpa"
+        ]
+      }
     },
     {
       "id": "mus-studio-simpa",
@@ -11262,7 +13850,14 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/music/studio-simpa/"
+      "url": "https://ghanacommons.org/music/studio-simpa/",
+      "linkedFrom": {
+        "related": [
+          "mus-dickson-gawani",
+          "mus-yaa-naara",
+          "mus-dj-ebony"
+        ]
+      }
     },
     {
       "id": "mus-see-is-believing",
@@ -11374,7 +13969,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/prince-mahama/"
+      "url": "https://ghanacommons.org/music/prince-mahama/",
+      "linkedFrom": {
+        "related": [
+          "mus-dagbani-indian-style",
+          "mus-abu-sadiq",
+          "mus-bizung-school"
+        ]
+      }
     },
     {
       "id": "mus-memunatu-laadi",
@@ -11428,7 +14030,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/memunatu-laadi/"
+      "url": "https://ghanacommons.org/music/memunatu-laadi/",
+      "linkedFrom": {
+        "related": [
+          "mus-dagbani-indian-style",
+          "mus-sheriff-ghale"
+        ]
+      }
     },
     {
       "id": "mus-dagbani-indian-style",
@@ -11485,7 +14093,12 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/music/dagbani-indian-style/"
+      "url": "https://ghanacommons.org/music/dagbani-indian-style/",
+      "linkedFrom": {
+        "related": [
+          "mus-memunatu-laadi"
+        ]
+      }
     },
     {
       "id": "mus-northern-reggae",
@@ -11527,7 +14140,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/northern-reggae/"
+      "url": "https://ghanacommons.org/music/northern-reggae/",
+      "linkedFrom": {
+        "related": [
+          "mus-nana-gazor",
+          "mus-yakubu-gowan",
+          "mus-sheriff-ghale",
+          "mus-abu-sadiq"
+        ]
+      }
     },
     {
       "id": "mus-sheriff-ghale",
@@ -11590,7 +14211,19 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/sheriff-ghale/"
+      "externalIds": {
+        "wikidata": "Q16729261",
+        "musicbrainz": "artist/1cf38e89-8ba9-4ec0-9e0d-b381397ff1f5"
+      },
+      "url": "https://ghanacommons.org/music/sheriff-ghale/",
+      "linkedFrom": {
+        "related": [
+          "mus-memunatu-laadi",
+          "mus-northern-reggae",
+          "mus-abu-sadiq",
+          "mus-jinjeling"
+        ]
+      }
     },
     {
       "id": "mus-abu-sadiq",
@@ -11633,7 +14266,16 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/abu-sadiq/"
+      "externalIds": {
+        "wikidata": "Q112247345"
+      },
+      "url": "https://ghanacommons.org/music/abu-sadiq/",
+      "linkedFrom": {
+        "related": [
+          "mus-prince-mahama",
+          "mus-northern-reggae"
+        ]
+      }
     },
     {
       "id": "mus-alhaji-ibrahim-abdulai",
@@ -11701,7 +14343,28 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/alhaji-ibrahim-abdulai/"
+      "externalIds": {
+        "wikidata": "Q142101957"
+      },
+      "url": "https://ghanacommons.org/music/alhaji-ibrahim-abdulai/",
+      "linkedFrom": {
+        "related": [
+          "fest-konyuri-chugu",
+          "fest-chimsi-chugu",
+          "food-koose",
+          "plc-tamale-central-market",
+          "plc-yendi-market",
+          "plc-bolgatanga-market",
+          "cus-dagomba-funeral",
+          "mus-abubakari-lunna",
+          "mus-master-drummers-of-dagbon",
+          "kng-savelugu",
+          "kng-gushegu",
+          "kng-yendi-elders",
+          "wri-chernoff-rhythm",
+          "wri-drummers-testament"
+        ]
+      }
     },
     {
       "id": "mus-abubakari-lunna",
@@ -11737,7 +14400,48 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/abubakari-lunna/"
+      "externalIds": {
+        "wikidata": "Q16018506"
+      },
+      "url": "https://ghanacommons.org/music/abubakari-lunna/",
+      "linkedFrom": {
+        "related": [
+          "rhy-dogu-tuli",
+          "rec-ddd-naawuni-mali-kpam-pam",
+          "rec-ddd-jebo",
+          "rec-ddd-nagbiegu",
+          "rec-ddd-zim-taai-kulga",
+          "rec-ddd-zambalantong",
+          "rec-ddd-suligu",
+          "rec-ddd-nantoo-nimdi",
+          "rec-ddd-nakohi-waa",
+          "rec-ddd-jerigu-n-dari-o-salima",
+          "rec-ddd-jenkuno",
+          "rec-ddd-dikala",
+          "rec-ddd-dogu-tuli",
+          "rec-ddd-dogu-mangli",
+          "rec-ddd-dambobugo",
+          "rec-ddd-sangmari-gong",
+          "rec-ddd-naani-goo",
+          "rec-ddd-damba-sochendi",
+          "rec-ddd-damba-mangli",
+          "rec-ddd-takai",
+          "rec-ddd-nyagboli-takai",
+          "rec-ddd-tanchili-gong",
+          "rec-ddd-nunda-nyuli",
+          "rec-ddd-kondaliya",
+          "rec-ddd-ayiko",
+          "rec-ddd-tora",
+          "rec-ddd-nyagboli-tora",
+          "rec-ddd-naa-daa",
+          "rec-ddd-baamaaya",
+          "rec-ddd-maze",
+          "rec-ddd-nyagboli-baamaaya",
+          "dnc-bamaya",
+          "dnc-damba",
+          "dnc-tora"
+        ]
+      }
     },
     {
       "id": "mus-master-drummers-of-dagbon",
@@ -11818,7 +14522,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/master-drummers-of-dagbon/"
+      "url": "https://ghanacommons.org/music/master-drummers-of-dagbon/",
+      "linkedFrom": {
+        "related": [
+          "mus-alhaji-ibrahim-abdulai"
+        ]
+      }
     },
     {
       "id": "mus-music-of-the-dagomba",
@@ -11886,7 +14595,15 @@
           "year": "1978"
         }
       ],
-      "url": "https://ghanacommons.org/music/music-of-the-dagomba/"
+      "url": "https://ghanacommons.org/music/music-of-the-dagomba/",
+      "linkedFrom": {
+        "related": [
+          "rec-folkways-youth-gonje-group-praise",
+          "mus-jinjeling",
+          "mus-music-of-the-ashanti",
+          "mus-traditional-womens-music"
+        ]
+      }
     },
     {
       "id": "mus-bizung-school",
@@ -11948,7 +14665,13 @@
           "year": "2016"
         }
       ],
-      "url": "https://ghanacommons.org/music/bizung-school/"
+      "url": "https://ghanacommons.org/music/bizung-school/",
+      "linkedFrom": {
+        "related": [
+          "rec-pfc-gonje-bizung-2021",
+          "mus-prince-mahama"
+        ]
+      }
     },
     {
       "id": "mus-jinjeling",
@@ -11999,7 +14722,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/jinjeling/"
+      "url": "https://ghanacommons.org/music/jinjeling/",
+      "linkedFrom": {
+        "related": [
+          "mus-sheriff-ghale",
+          "mus-music-of-the-dagomba"
+        ]
+      }
     },
     {
       "id": "mus-guy-one",
@@ -12063,7 +14792,15 @@
           "year": "2010"
         }
       ],
-      "url": "https://ghanacommons.org/music/guy-one/"
+      "externalIds": {
+        "wikidata": "Q136437202"
+      },
+      "url": "https://ghanacommons.org/music/guy-one/",
+      "linkedFrom": {
+        "related": [
+          "mus-ayuune-sule"
+        ]
+      }
     },
     {
       "id": "mus-ayuune-sule",
@@ -12131,7 +14868,13 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/music/ayuune-sule/"
+      "url": "https://ghanacommons.org/music/ayuune-sule/",
+      "linkedFrom": {
+        "related": [
+          "mus-guy-one",
+          "mus-1000-can-die"
+        ]
+      }
     },
     {
       "id": "mus-stevo-atambire",
@@ -12203,7 +14946,13 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/music/stevo-atambire/"
+      "url": "https://ghanacommons.org/music/stevo-atambire/",
+      "linkedFrom": {
+        "related": [
+          "mus-guy-one",
+          "mus-alostmen-kologo"
+        ]
+      }
     },
     {
       "id": "mus-alostmen-kologo",
@@ -12260,7 +15009,12 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/music/alostmen-kologo/"
+      "url": "https://ghanacommons.org/music/alostmen-kologo/",
+      "linkedFrom": {
+        "related": [
+          "mus-stevo-atambire"
+        ]
+      }
     },
     {
       "id": "mus-amodo-akadumah",
@@ -12294,7 +15048,13 @@
           "year": "2015"
         }
       ],
-      "url": "https://ghanacommons.org/music/amodo-akadumah/"
+      "url": "https://ghanacommons.org/music/amodo-akadumah/",
+      "linkedFrom": {
+        "related": [
+          "mus-kologo",
+          "mus-lolig-tuopang"
+        ]
+      }
     },
     {
       "id": "mus-lolig-tuopang",
@@ -12349,7 +15109,13 @@
           "year": "2015"
         }
       ],
-      "url": "https://ghanacommons.org/music/lolig-tuopang/"
+      "url": "https://ghanacommons.org/music/lolig-tuopang/",
+      "linkedFrom": {
+        "related": [
+          "mus-kologo",
+          "mus-amodo-akadumah"
+        ]
+      }
     },
     {
       "id": "mus-1000-can-die",
@@ -12414,7 +15180,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/1000-can-die/"
+      "url": "https://ghanacommons.org/music/1000-can-die/",
+      "linkedFrom": {
+        "related": [
+          "mus-ayuune-sule"
+        ]
+      }
     },
     {
       "id": "mus-kasena-flute-and-drum",
@@ -12547,7 +15318,12 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/music/aaron-bebe-sukura/"
+      "url": "https://ghanacommons.org/music/aaron-bebe-sukura/",
+      "linkedFrom": {
+        "related": [
+          "mus-dagara-gyil-lawra"
+        ]
+      }
     },
     {
       "id": "mus-dagara-gyil-lawra",
@@ -12622,7 +15398,12 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/music/dagara-gyil-lawra/"
+      "url": "https://ghanacommons.org/music/dagara-gyil-lawra/",
+      "linkedFrom": {
+        "related": [
+          "mus-aaron-bebe-sukura"
+        ]
+      }
     },
     {
       "id": "mus-saakumu-dance-troupe",
@@ -12676,7 +15457,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/saakumu-dance-troupe/"
+      "url": "https://ghanacommons.org/music/saakumu-dance-troupe/",
+      "linkedFrom": {
+        "related": [
+          "mus-bernard-woma"
+        ]
+      }
     },
     {
       "id": "mus-sk-kakraba",
@@ -12734,7 +15520,16 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/music/sk-kakraba/"
+      "externalIds": {
+        "wikidata": "Q50825981"
+      },
+      "url": "https://ghanacommons.org/music/sk-kakraba/",
+      "linkedFrom": {
+        "related": [
+          "rec-atfa-sk-kakraba-guun",
+          "mus-kakraba-lobi"
+        ]
+      }
     },
     {
       "id": "mus-music-of-the-ashanti",
@@ -12798,7 +15593,13 @@
           "year": "1979"
         }
       ],
-      "url": "https://ghanacommons.org/music/music-of-the-ashanti/"
+      "url": "https://ghanacommons.org/music/music-of-the-ashanti/",
+      "linkedFrom": {
+        "related": [
+          "mus-music-of-the-dagomba",
+          "mus-traditional-womens-music"
+        ]
+      }
     },
     {
       "id": "mus-traditional-womens-music",
@@ -12861,7 +15662,14 @@
           "year": "1981"
         }
       ],
-      "url": "https://ghanacommons.org/music/traditional-womens-music/"
+      "url": "https://ghanacommons.org/music/traditional-womens-music/",
+      "linkedFrom": {
+        "related": [
+          "mus-music-of-the-dagomba",
+          "mus-music-of-the-ashanti",
+          "dnc-gabada"
+        ]
+      }
     },
     {
       "id": "mus-folk-music-of-ghana",
@@ -12964,7 +15772,13 @@
           "year": "1969"
         }
       ],
-      "url": "https://ghanacommons.org/music/ewe-music-of-ghana/"
+      "url": "https://ghanacommons.org/music/ewe-music-of-ghana/",
+      "linkedFrom": {
+        "related": [
+          "mus-songs-of-war-slave-coast",
+          "mus-kobla-ladzekpo"
+        ]
+      }
     },
     {
       "id": "mus-songs-of-war-slave-coast",
@@ -13010,7 +15824,12 @@
           "year": "1982"
         }
       ],
-      "url": "https://ghanacommons.org/music/songs-of-war-slave-coast/"
+      "url": "https://ghanacommons.org/music/songs-of-war-slave-coast/",
+      "linkedFrom": {
+        "related": [
+          "mus-ewe-music-of-ghana"
+        ]
+      }
     },
     {
       "id": "mus-kobla-ladzekpo",
@@ -13055,7 +15874,17 @@
           "year": "1969"
         }
       ],
-      "url": "https://ghanacommons.org/music/kobla-ladzekpo/"
+      "externalIds": {
+        "wikidata": "Q1777928"
+      },
+      "url": "https://ghanacommons.org/music/kobla-ladzekpo/",
+      "linkedFrom": {
+        "related": [
+          "mus-ewe-music-of-ghana",
+          "mus-alfred-ladzekpo",
+          "dnc-takada"
+        ]
+      }
     },
     {
       "id": "mus-alfred-ladzekpo",
@@ -13092,7 +15921,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/alfred-ladzekpo/"
+      "externalIds": {
+        "wikidata": "Q1641018"
+      },
+      "url": "https://ghanacommons.org/music/alfred-ladzekpo/",
+      "linkedFrom": {
+        "related": [
+          "mus-kobla-ladzekpo"
+        ]
+      }
     },
     {
       "id": "mus-gideon-alorwoyie",
@@ -13160,7 +15997,36 @@
           "year": "2014"
         }
       ],
-      "url": "https://ghanacommons.org/music/gideon-alorwoyie/"
+      "url": "https://ghanacommons.org/music/gideon-alorwoyie/",
+      "linkedFrom": {
+        "related": [
+          "rec-agbadza-01",
+          "rec-agbadza-02",
+          "rec-agbadza-03",
+          "rec-agbadza-04",
+          "rec-agbadza-05",
+          "rec-agbadza-06",
+          "rec-agbadza-07",
+          "rec-agbadza-08",
+          "rec-agbadza-09",
+          "rec-agbadza-10",
+          "rec-agbadza-11",
+          "rec-agbadza-12",
+          "rec-agbadza-13",
+          "rec-agbadza-14",
+          "rec-agbadza-15",
+          "rec-agbadza-16",
+          "rec-agbadza-17",
+          "rec-agbadza-18",
+          "rec-agbadza-19",
+          "rec-agbadza-20",
+          "rec-agbadza-21",
+          "rec-agbadza-22",
+          "rec-agbadza-23",
+          "rec-agbadza-24",
+          "rec-agbadza-25"
+        ]
+      }
     },
     {
       "id": "mus-kwasi-dunyo",
@@ -13218,7 +16084,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/kwasi-dunyo/"
+      "url": "https://ghanacommons.org/music/kwasi-dunyo/",
+      "linkedFrom": {
+        "related": [
+          "mus-godwin-agbeli"
+        ]
+      }
     },
     {
       "id": "mus-godwin-agbeli",
@@ -13289,7 +16160,15 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/music/godwin-agbeli/"
+      "url": "https://ghanacommons.org/music/godwin-agbeli/",
+      "linkedFrom": {
+        "related": [
+          "rhy-adavu",
+          "mus-kwasi-dunyo",
+          "mus-ageshe",
+          "dnc-kpegisu"
+        ]
+      }
     },
     {
       "id": "mus-walter-blege",
@@ -13348,7 +16227,12 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/music/walter-blege/"
+      "url": "https://ghanacommons.org/music/walter-blege/",
+      "linkedFrom": {
+        "related": [
+          "mus-francis-nuatro"
+        ]
+      }
     },
     {
       "id": "mus-celestine-donkor",
@@ -13389,7 +16273,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/celestine-donkor/"
+      "externalIds": {
+        "wikidata": "Q86375006"
+      },
+      "url": "https://ghanacommons.org/music/celestine-donkor/",
+      "linkedFrom": {
+        "related": [
+          "mus-piesie-esther"
+        ]
+      }
     },
     {
       "id": "mus-f-kenya",
@@ -13432,7 +16324,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/f-kenya/"
+      "url": "https://ghanacommons.org/music/f-kenya/",
+      "linkedFrom": {
+        "related": [
+          "mus-bokoor-studio"
+        ]
+      }
     },
     {
       "id": "mus-simigwa",
@@ -13480,7 +16377,12 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/music/simigwa/"
+      "url": "https://ghanacommons.org/music/simigwa/",
+      "linkedFrom": {
+        "related": [
+          "mus-gyedu-blay-ambolley"
+        ]
+      }
     },
     {
       "id": "mus-joe-beecham",
@@ -13513,7 +16415,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/joe-beecham/"
+      "externalIds": {
+        "wikidata": "Q20810476"
+      },
+      "url": "https://ghanacommons.org/music/joe-beecham/",
+      "linkedFrom": {
+        "related": [
+          "mus-danny-nettey"
+        ]
+      }
     },
     {
       "id": "mus-afro-moses",
@@ -13556,6 +16466,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q138689432"
+      },
       "url": "https://ghanacommons.org/music/afro-moses/"
     },
     {
@@ -13584,7 +16497,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/paulina-oduro/"
+      "externalIds": {
+        "wikidata": "Q26703001"
+      },
+      "url": "https://ghanacommons.org/music/paulina-oduro/",
+      "linkedFrom": {
+        "related": [
+          "mus-paapa-yankson"
+        ]
+      }
     },
     {
       "id": "mus-ghana-police-band",
@@ -13658,7 +16579,13 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/music/ghana-police-band/"
+      "url": "https://ghanacommons.org/music/ghana-police-band/",
+      "linkedFrom": {
+        "related": [
+          "mus-gold-coast-regiment-band",
+          "mus-awurama-badu"
+        ]
+      }
     },
     {
       "id": "mus-gold-coast-regiment-band",
@@ -13731,7 +16658,12 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/music/gold-coast-regiment-band/"
+      "url": "https://ghanacommons.org/music/gold-coast-regiment-band/",
+      "linkedFrom": {
+        "related": [
+          "mus-ghana-police-band"
+        ]
+      }
     },
     {
       "id": "mus-national-symphony-orchestra",
@@ -13784,7 +16716,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/national-symphony-orchestra/"
+      "externalIds": {
+        "wikidata": "Q1404074"
+      },
+      "url": "https://ghanacommons.org/music/national-symphony-orchestra/",
+      "linkedFrom": {
+        "related": [
+          "mus-nz-nayo"
+        ]
+      }
     },
     {
       "id": "mus-newlove-annan",
@@ -13838,6 +16778,9 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
+      "externalIds": {
+        "wikidata": "Q125637114"
+      },
       "url": "https://ghanacommons.org/music/newlove-annan/"
     },
     {
@@ -13897,7 +16840,13 @@
           "year": "2007"
         }
       ],
-      "url": "https://ghanacommons.org/music/george-mensah-essilfie/"
+      "url": "https://ghanacommons.org/music/george-mensah-essilfie/",
+      "linkedFrom": {
+        "related": [
+          "mus-winneba-youth-choir",
+          "mus-cwk-mereku"
+        ]
+      }
     },
     {
       "id": "mus-winneba-youth-choir",
@@ -13962,7 +16911,12 @@
           "year": "2014"
         }
       ],
-      "url": "https://ghanacommons.org/music/winneba-youth-choir/"
+      "url": "https://ghanacommons.org/music/winneba-youth-choir/",
+      "linkedFrom": {
+        "related": [
+          "mus-george-mensah-essilfie"
+        ]
+      }
     },
     {
       "id": "mus-cwk-mereku",
@@ -14006,7 +16960,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/cwk-mereku/"
+      "url": "https://ghanacommons.org/music/cwk-mereku/",
+      "linkedFrom": {
+        "related": [
+          "mus-george-mensah-essilfie"
+        ]
+      }
     },
     {
       "id": "mus-piesie-esther",
@@ -14048,7 +17007,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/piesie-esther/"
+      "externalIds": {
+        "wikidata": "Q118188862"
+      },
+      "url": "https://ghanacommons.org/music/piesie-esther/",
+      "linkedFrom": {
+        "related": [
+          "mus-celestine-donkor"
+        ]
+      }
     },
     {
       "id": "mus-obaapa-christy",
@@ -14087,7 +17054,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/obaapa-christy/"
+      "externalIds": {
+        "wikidata": "Q96240477"
+      },
+      "url": "https://ghanacommons.org/music/obaapa-christy/",
+      "linkedFrom": {
+        "related": [
+          "mus-gospel",
+          "mus-celestine-donkor"
+        ]
+      }
     },
     {
       "id": "mus-tagoe-sisters",
@@ -14133,7 +17109,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/tagoe-sisters/"
+      "externalIds": {
+        "wikidata": "Q38504452",
+        "musicbrainz": "artist/461bfc79-ae95-4901-91a4-affc90c07987"
+      },
+      "url": "https://ghanacommons.org/music/tagoe-sisters/",
+      "linkedFrom": {
+        "related": [
+          "mus-daughters-of-glorious-jesus"
+        ]
+      }
     },
     {
       "id": "mus-daughters-of-glorious-jesus",
@@ -14187,7 +17172,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/daughters-of-glorious-jesus/"
+      "externalIds": {
+        "wikidata": "Q86010298"
+      },
+      "url": "https://ghanacommons.org/music/daughters-of-glorious-jesus/",
+      "linkedFrom": {
+        "related": [
+          "mus-joe-mettle",
+          "mus-tagoe-sisters"
+        ]
+      }
     },
     {
       "id": "mus-diana-hopeson",
@@ -14222,6 +17216,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q26703049"
+      },
       "url": "https://ghanacommons.org/music/diana-hopeson/"
     },
     {
@@ -14264,7 +17261,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/ohemaa-mercy/"
+      "externalIds": {
+        "wikidata": "Q22003208"
+      },
+      "url": "https://ghanacommons.org/music/ohemaa-mercy/",
+      "linkedFrom": {
+        "related": [
+          "mus-gospel",
+          "mus-selina-boateng",
+          "mus-mog-music",
+          "wri-carl-never-go-back"
+        ]
+      }
     },
     {
       "id": "mus-cindy-thompson",
@@ -14294,7 +17302,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/cindy-thompson/"
+      "externalIds": {
+        "wikidata": "Q98075718"
+      },
+      "url": "https://ghanacommons.org/music/cindy-thompson/",
+      "linkedFrom": {
+        "related": [
+          "mus-joe-mettle"
+        ]
+      }
     },
     {
       "id": "mus-elder-mireku",
@@ -14328,6 +17344,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q104878297"
+      },
       "url": "https://ghanacommons.org/music/elder-mireku/"
     },
     {
@@ -14356,6 +17375,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q99975150"
+      },
       "url": "https://ghanacommons.org/music/selina-boateng/"
     },
     {
@@ -14423,7 +17445,13 @@
           "year": "2015"
         }
       ],
-      "url": "https://ghanacommons.org/music/decca-west-africa/"
+      "url": "https://ghanacommons.org/music/decca-west-africa/",
+      "linkedFrom": {
+        "related": [
+          "mus-all-for-you",
+          "mus-jerry-hansen"
+        ]
+      }
     },
     {
       "id": "mus-essiebons",
@@ -14494,7 +17522,21 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/music/essiebons/"
+      "url": "https://ghanacommons.org/music/essiebons/",
+      "linkedFrom": {
+        "related": [
+          "rec-ck-mann-osode-medley",
+          "rec-mr-bongo-ck-mann-asafo-beesuon",
+          "mus-ck-mann",
+          "mus-pat-thomas",
+          "mus-ebo-taylor",
+          "mus-gyedu-blay-ambolley",
+          "mus-yaa-amponsah",
+          "mus-apagya-show-band",
+          "mus-dr-k-gyasi",
+          "mus-sikyi-highlife"
+        ]
+      }
     },
     {
       "id": "mus-apagya-show-band",
@@ -14548,7 +17590,15 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/music/apagya-show-band/"
+      "url": "https://ghanacommons.org/music/apagya-show-band/",
+      "linkedFrom": {
+        "related": [
+          "rec-2011-ambolley-kwaku-ananse",
+          "mus-ebo-taylor",
+          "mus-gyedu-blay-ambolley",
+          "mus-essiebons"
+        ]
+      }
     },
     {
       "id": "mus-bokoor-studio",
@@ -14597,7 +17647,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/bokoor-studio/"
+      "url": "https://ghanacommons.org/music/bokoor-studio/",
+      "linkedFrom": {
+        "related": [
+          "mus-f-kenya"
+        ]
+      }
     },
     {
       "id": "mus-dr-k-gyasi",
@@ -14647,7 +17702,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/music/dr-k-gyasi/"
+      "url": "https://ghanacommons.org/music/dr-k-gyasi/",
+      "linkedFrom": {
+        "related": [
+          "mus-essiebons",
+          "mus-sikyi-highlife"
+        ]
+      }
     },
     {
       "id": "mus-sikyi-highlife",
@@ -14706,7 +17767,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/sikyi-highlife/"
+      "url": "https://ghanacommons.org/music/sikyi-highlife/",
+      "linkedFrom": {
+        "related": [
+          "mus-essiebons",
+          "mus-dr-k-gyasi"
+        ]
+      }
     },
     {
       "id": "mus-woyaya",
@@ -14764,7 +17831,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/woyaya/"
+      "url": "https://ghanacommons.org/music/woyaya/",
+      "linkedFrom": {
+        "related": [
+          "mus-afro-rock",
+          "mus-osibisa",
+          "flm-osofo-dadzie"
+        ]
+      }
     },
     {
       "id": "mus-no-pressure",
@@ -14795,7 +17869,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/no-pressure/"
+      "url": "https://ghanacommons.org/music/no-pressure/",
+      "linkedFrom": {
+        "related": [
+          "mus-sarkodie",
+          "mus-highly-spiritual-music",
+          "mus-mog-music"
+        ]
+      }
     },
     {
       "id": "mus-reign-shatta-wale",
@@ -14849,7 +17930,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/fountain-baby/"
+      "url": "https://ghanacommons.org/music/fountain-baby/",
+      "linkedFrom": {
+        "related": [
+          "mus-amaarae"
+        ]
+      }
     },
     {
       "id": "mus-lynx-entertainment",
@@ -14892,7 +17978,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/lynx-entertainment/"
+      "url": "https://ghanacommons.org/music/lynx-entertainment/",
+      "linkedFrom": {
+        "related": [
+          "mus-kidi",
+          "mus-kuami-eugene",
+          "mus-touch-it"
+        ]
+      }
     },
     {
       "id": "mus-highly-spiritual-music",
@@ -14929,7 +18022,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/highly-spiritual-music/"
+      "url": "https://ghanacommons.org/music/highly-spiritual-music/",
+      "linkedFrom": {
+        "related": [
+          "mus-lasmid"
+        ]
+      }
     },
     {
       "id": "mus-obo-addy",
@@ -14963,7 +18061,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/obo-addy/"
+      "externalIds": {
+        "wikidata": "Q3813611",
+        "musicbrainz": "artist/bd297b96-57d1-434a-80d6-f07f1c6df0c4"
+      },
+      "url": "https://ghanacommons.org/music/obo-addy/",
+      "linkedFrom": {
+        "related": [
+          "rec-2005-carvin-kente-weavers-bonwire",
+          "mus-mustapha-tettey-addy",
+          "mus-yacub-addy"
+        ]
+      }
     },
     {
       "id": "mus-abraham-adzenyah",
@@ -15039,7 +18148,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/naa-amanua/"
+      "externalIds": {
+        "wikidata": "Q62140739"
+      },
+      "url": "https://ghanacommons.org/music/naa-amanua/",
+      "linkedFrom": {
+        "related": [
+          "mus-wulomei"
+        ]
+      }
     },
     {
       "id": "mus-adane-best",
@@ -15076,7 +18193,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/adane-best/"
+      "externalIds": {
+        "wikidata": "Q138459735"
+      },
+      "url": "https://ghanacommons.org/music/adane-best/",
+      "linkedFrom": {
+        "related": [
+          "rec-2024-adane-best-afi-efeee-ngmotse",
+          "spt-2022-commonwealth-games",
+          "spt-2023-african-games-ghana-golds",
+          "spt-emmanuel-tuffour"
+        ]
+      }
     },
     {
       "id": "mus-ja-adofo",
@@ -15114,7 +18242,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/ja-adofo/"
+      "url": "https://ghanacommons.org/music/ja-adofo/",
+      "linkedFrom": {
+        "related": [
+          "rec-2022-ja-adofo-eka-pae-abusua"
+        ]
+      }
     },
     {
       "id": "mus-sisaala-zensi",
@@ -15309,7 +18442,14 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/music/akpalu/"
+      "url": "https://ghanacommons.org/music/akpalu/",
+      "linkedFrom": {
+        "related": [
+          "mus-nz-nayo",
+          "dnc-kinka",
+          "wri-awoonor-guardians"
+        ]
+      }
     },
     {
       "id": "mus-francis-nuatro",
@@ -15371,7 +18511,13 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/music/francis-nuatro/"
+      "url": "https://ghanacommons.org/music/francis-nuatro/",
+      "linkedFrom": {
+        "related": [
+          "rhy-borborbor",
+          "dnc-borborbor"
+        ]
+      }
     },
     {
       "id": "mus-ageshe",
@@ -15476,7 +18622,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/jerry-hansen/"
+      "externalIds": {
+        "wikidata": "Q61013288",
+        "musicbrainz": "artist/447c81dc-430a-47cb-a7cd-ca02ef9380f1"
+      },
+      "url": "https://ghanacommons.org/music/jerry-hansen/",
+      "linkedFrom": {
+        "related": [
+          "mus-ramblers",
+          "mus-black-beats",
+          "mus-decca-west-africa"
+        ]
+      }
     },
     {
       "id": "mus-awurama-badu",
@@ -15512,7 +18669,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/awurama-badu/"
+      "url": "https://ghanacommons.org/music/awurama-badu/",
+      "linkedFrom": {
+        "related": [
+          "mus-ghana-police-band"
+        ]
+      }
     },
     {
       "id": "mus-asabia-cropper",
@@ -15577,7 +18739,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/danny-nettey/"
+      "externalIds": {
+        "wikidata": "Q23541103",
+        "musicbrainz": "artist/1b066088-8e7a-45f2-b532-ef76659906ce"
+      },
+      "url": "https://ghanacommons.org/music/danny-nettey/",
+      "linkedFrom": {
+        "related": [
+          "mus-joe-mettle",
+          "mus-nii-okai",
+          "mus-mog-music"
+        ]
+      }
     },
     {
       "id": "mus-rim-kwaku-obeng",
@@ -15638,6 +18811,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q26207056"
+      },
       "url": "https://ghanacommons.org/music/bernice-offei/"
     },
     {
@@ -15673,7 +18849,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/nii-okai/"
+      "externalIds": {
+        "wikidata": "Q21066461"
+      },
+      "url": "https://ghanacommons.org/music/nii-okai/",
+      "linkedFrom": {
+        "related": [
+          "mus-danny-nettey"
+        ]
+      }
     },
     {
       "id": "mus-mog-music",
@@ -15711,7 +18895,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/mog-music/"
+      "url": "https://ghanacommons.org/music/mog-music/",
+      "linkedFrom": {
+        "related": [
+          "mus-danny-nettey",
+          "crf-boakye-adinkra-family"
+        ]
+      }
     },
     {
       "id": "mus-akwaboah-snr",
@@ -15787,6 +18977,10 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q21005034",
+        "musicbrainz": "artist/6cf77af8-0440-43a5-8fba-bef46ae6fe75"
+      },
       "url": "https://ghanacommons.org/music/ben-brako/"
     },
     {
@@ -15818,7 +19012,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/music/terry-bonchaka/"
+      "externalIds": {
+        "wikidata": "Q17323734"
+      },
+      "url": "https://ghanacommons.org/music/terry-bonchaka/",
+      "linkedFrom": {
+        "related": [
+          "mus-king-ayisoba",
+          "mus-sherifa-gunu"
+        ]
+      }
     },
     {
       "id": "mus-joyce-blessing",
@@ -15855,6 +19058,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q64748126"
+      },
       "url": "https://ghanacommons.org/music/joyce-blessing/"
     },
     {
@@ -15891,6 +19097,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q87648396"
+      },
       "url": "https://ghanacommons.org/music/efe-grace/"
     }
   ]

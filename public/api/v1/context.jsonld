@@ -1,0 +1,116 @@
+{
+  "@context": {
+    "@version": 1.1,
+    "@vocab": "https://ghanacommons.org/developers/#",
+    "schema": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "crm": "http://www.cidoc-crm.org/cidoc-crm/",
+    "id": "schema:identifier",
+    "catalogCode": "dcterms:identifier",
+    "name": "schema:name",
+    "title": "schema:name",
+    "otherNames": "schema:alternateName",
+    "autonym": "schema:alternateName",
+    "localName": "schema:alternateName",
+    "summary": "schema:description",
+    "body": "schema:text",
+    "era": "dcterms:temporal",
+    "date": "dcterms:date",
+    "year": "dcterms:date",
+    "language": "dcterms:language",
+    "license": "dcterms:license",
+    "author": "schema:author",
+    "publisher": "schema:publisher",
+    "url": {
+      "@id": "https://schema.org/url",
+      "@type": "@id"
+    },
+    "mediaUrl": {
+      "@id": "https://schema.org/contentUrl",
+      "@type": "@id"
+    },
+    "embedUrl": {
+      "@id": "https://schema.org/embedUrl",
+      "@type": "@id"
+    },
+    "dateModified": "schema:dateModified",
+    "sources": {
+      "@id": "schema:citation",
+      "@context": {
+        "title": "schema:name",
+        "institution": "schema:publisher",
+        "url": {
+          "@id": "https://schema.org/url",
+          "@type": "@id"
+        },
+        "license": "dcterms:license",
+        "year": "schema:datePublished"
+      }
+    },
+    "exactMatch": {
+      "@id": "http://www.w3.org/2004/02/skos/core#exactMatch",
+      "@type": "@id"
+    },
+    "related": {
+      "@id": "http://purl.org/dc/terms/relation",
+      "@type": "@id"
+    },
+    "spatial": {
+      "@id": "http://purl.org/dc/terms/spatial",
+      "@type": "@id"
+    },
+    "locatedIn": {
+      "@id": "https://schema.org/containedInPlace",
+      "@type": "@id"
+    },
+    "practisedBy": {
+      "@id": "http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by",
+      "@type": "@id"
+    },
+    "memberOf": {
+      "@id": "https://schema.org/memberOf",
+      "@type": "@id"
+    },
+    "partOf": {
+      "@id": "http://purl.org/dc/terms/isPartOf",
+      "@type": "@id"
+    },
+    "hasPart": {
+      "@id": "http://purl.org/dc/terms/hasPart",
+      "@type": "@id"
+    },
+    "derivedFrom": {
+      "@id": "https://schema.org/isBasedOn",
+      "@type": "@id"
+    },
+    "influencedBy": {
+      "@id": "http://www.cidoc-crm.org/cidoc-crm/P15_was_influenced_by",
+      "@type": "@id"
+    },
+    "originatedIn": {
+      "@id": "https://schema.org/locationCreated",
+      "@type": "@id"
+    },
+    "performedBy": {
+      "@id": "https://schema.org/performer",
+      "@type": "@id"
+    },
+    "foundedBy": {
+      "@id": "https://schema.org/founder",
+      "@type": "@id"
+    },
+    "about": {
+      "@id": "https://schema.org/about",
+      "@type": "@id"
+    },
+    "broader": {
+      "@id": "http://www.w3.org/2004/02/skos/core#broader",
+      "@type": "@id"
+    },
+    "sameAs": {
+      "@id": "https://schema.org/sameAs",
+      "@type": "@id"
+    }
+  }
+}

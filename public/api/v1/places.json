@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "places",
   "count": 272,
-  "generatedAt": "2026-12-23T23:28:35.507Z",
+  "generatedAt": "2026-12-24T01:31:50.112Z",
   "data": [
     {
       "id": "plc-larabanga",
@@ -40,7 +40,33 @@
           "url": "https://whc.unesco.org/en/tentativelists/1395/"
         }
       ],
-      "url": "https://ghanacommons.org/places/larabanga/"
+      "externalIds": {
+        "wikidata": "Q490898"
+      },
+      "url": "https://ghanacommons.org/places/larabanga/",
+      "linkedFrom": {
+        "related": [
+          "ppl-gonja-guan",
+          "plc-wa-naa-palace",
+          "plc-nakore-mosque",
+          "plc-dondoli-mosque",
+          "plc-wechiau-mosque",
+          "plc-wuriyanga-mosque",
+          "plc-bole-mosque",
+          "plc-maluwe-mosque",
+          "plc-banda-nkwanta-mosque",
+          "plc-dakrupe-mosque",
+          "plc-larabanga-mystic-stone",
+          "plc-mole-slave-route",
+          "plc-jakpa-palace",
+          "nat-mole-national-park",
+          "pln-larabanga",
+          "arc-sudano-sahelian-mosques",
+          "mny-1972-cedi-renamed",
+          "mny-cedi-notes-1972",
+          "mny-heritage-two-cedis"
+        ]
+      }
     },
     {
       "id": "plc-asante-buildings",
@@ -72,7 +98,27 @@
           "url": "https://whc.unesco.org/en/list/35/"
         }
       ],
-      "url": "https://ghanacommons.org/places/asante-buildings/"
+      "externalIds": {
+        "wikidata": "Q1141003"
+      },
+      "url": "https://ghanacommons.org/places/asante-buildings/",
+      "linkedFrom": {
+        "related": [
+          "ppl-asante",
+          "plc-besease-shrine",
+          "plc-abirim-shrine",
+          "plc-adarko-jachie-shrine",
+          "plc-asawase-shrine",
+          "plc-asenemaso-shrine",
+          "plc-bodwease-shrine",
+          "plc-edwenase-shrine",
+          "plc-kentinkrono-shrine",
+          "plc-patakro-shrine",
+          "plc-saaman-shrine",
+          "plc-yaa-asantewaa-museum",
+          "arc-asante-traditional-building"
+        ]
+      }
     },
     {
       "id": "plc-elmina",
@@ -108,7 +154,62 @@
           "url": "https://gmmb.gov.gh/forts-and-castles"
         }
       ],
-      "url": "https://ghanacommons.org/places/elmina/"
+      "externalIds": {
+        "wikidata": "Q55264655",
+        "geonames": "8841370"
+      },
+      "url": "https://ghanacommons.org/places/elmina/",
+      "linkedFrom": {
+        "related": [
+          "ppl-fante",
+          "fest-bakatue",
+          "plc-cape-coast",
+          "plc-fort-st-jago",
+          "plc-fort-san-sebastian",
+          "plc-fort-komenda",
+          "plc-fort-vredenburgh",
+          "plc-fort-nassau",
+          "plc-assin-manso",
+          "plc-elmina-posuban",
+          "plc-dutch-cemetery-elmina",
+          "plc-elmina-java-museum",
+          "plc-st-joseph-basilica-elmina",
+          "plc-benya-lagoon",
+          "plc-fort-de-veer",
+          "rec-2013-unesco-forts-and-castles",
+          "flm-elmina",
+          "lif-prempeh-i",
+          "lif-jacobus-capitein",
+          "lif-grace-ayensu",
+          "lif-john-kodwo-amissah",
+          "lif-rp-baffour",
+          "lif-john-van-der-puije",
+          "lif-kweku-andoh",
+          "kng-edina",
+          "kng-battle-of-elmina-1637",
+          "dat-tourism-surveys",
+          "sch-edinaman-secondary-school",
+          "his-portuguese-arrival-1471",
+          "his-elmina-founded-1482",
+          "his-portuguese-gold-coast",
+          "his-atlantic-slave-trade",
+          "his-dutch-gold-coast",
+          "his-battle-of-elmina-1625",
+          "his-battle-of-elmina-1781",
+          "clo-leiden-adinkra-cloth",
+          "pln-elmina",
+          "pln-adina",
+          "arc-coastal-forts-design",
+          "mny-manillas",
+          "dia-tackys-revolt",
+          "dia-belanda-hitam",
+          "wri-lawrence-trade-castles",
+          "wri-adjaye-elmina",
+          "wri-doorman-wic-goldkuste",
+          "wri-hadeler-hollandische-colonien",
+          "wri-de-jonge-oorsprong-bezittingen"
+        ]
+      }
     },
     {
       "id": "plc-cape-coast",
@@ -139,7 +240,94 @@
           "url": "https://whc.unesco.org/en/list/34/"
         }
       ],
-      "url": "https://ghanacommons.org/places/cape-coast/"
+      "externalIds": {
+        "wikidata": "Q1254826"
+      },
+      "url": "https://ghanacommons.org/places/cape-coast/",
+      "linkedFrom": {
+        "related": [
+          "ppl-fante",
+          "art-asafo-flag",
+          "fest-fetu",
+          "plc-elmina",
+          "plc-fort-amsterdam",
+          "plc-fort-william-anomabu",
+          "plc-fort-victoria",
+          "plc-fort-william-lighthouse",
+          "plc-fort-nassau",
+          "plc-assin-manso",
+          "plc-fosu-lagoon",
+          "plc-kotokuraba-market",
+          "plc-gothic-house-cape-coast",
+          "plc-christ-church-cathedral-cape-coast",
+          "plc-wesley-cathedral-cape-coast",
+          "rec-2009-ap-obama-cape-coast-castle",
+          "rec-2013-unesco-forts-and-castles",
+          "rec-2015-icaca-oguaa-asafo-sounds",
+          "mus-adaha",
+          "flm-kwaw-ansah",
+          "flm-concert-party",
+          "lif-philip-quaque",
+          "lif-jacob-wilson-sey",
+          "lif-john-kodwo-amissah",
+          "lif-chapman-nyaho",
+          "lif-catherine-phipps",
+          "lif-william-ansah-sessarakoo",
+          "lif-ottobah-cugoano",
+          "kng-oguaa",
+          "kng-maclean-treaty-1831",
+          "kng-bowdich-treaty-1817",
+          "crf-paa-joe",
+          "nat-the-sea",
+          "dat-tourism-surveys",
+          "sch-adisadel-college",
+          "his-atlantic-slave-trade",
+          "his-swedish-gold-coast",
+          "his-royal-african-company",
+          "his-african-company-of-merchants",
+          "his-slave-trade-act-1807",
+          "his-british-forts-under-the-crown-1821",
+          "his-maclean-years",
+          "his-legislative-council-1850",
+          "his-poll-tax-1852",
+          "his-capital-moves-to-accra",
+          "his-arps-founded",
+          "his-influenza-1918",
+          "his-holmes-expedition-1664",
+          "his-forest-bill-1911",
+          "pln-cape-coast",
+          "arc-coastal-forts-design",
+          "mny-gold-coast-ackey",
+          "mny-gold-coast-post-1853",
+          "mny-gold-coast-victoria-stamps-1875",
+          "dia-carson-and-crystal-reburial",
+          "dia-joseph-project",
+          "dia-year-of-return",
+          "dia-obama-visit-2009",
+          "dia-imahkus-okofu",
+          "dia-sankofa-film",
+          "dia-yaa-gyasi",
+          "prs-royal-gold-coast-gazette",
+          "prs-gold-coast-times-1874",
+          "prs-amansuon",
+          "wri-bowdich-mission",
+          "wri-cruickshank-eighteen-years",
+          "wri-lawrence-trade-castles",
+          "wri-sarbah-fanti-law-report",
+          "wri-duncan-travels-western-africa",
+          "wri-burton-wanderings-west-africa",
+          "wri-atkins-voyage-guinea",
+          "wri-detector-detected",
+          "wri-martin-english-establishments",
+          "wri-freeman-missions-western-africa",
+          "wri-holman-travels-madeira-cape-coast",
+          "wri-zook-royal-adventurers",
+          "wri-gyasi-homegoing",
+          "wri-thompson-memoirs-missionary-guinea",
+          "wri-dolben-bloodhound-volta",
+          "wri-gss-inbound-overnight-visitors-2023"
+        ]
+      }
     },
     {
       "id": "plc-tongo-hills",
@@ -170,7 +358,28 @@
           "url": "https://whc.unesco.org/en/tentativelists/1392/"
         }
       ],
-      "url": "https://ghanacommons.org/places/tongo-hills/"
+      "url": "https://ghanacommons.org/places/tongo-hills/",
+      "linkedFrom": {
+        "related": [
+          "ppl-frafra",
+          "ppl-talensi",
+          "plc-sirigu",
+          "plc-upper-east-museum",
+          "cus-talensi-tonnaab",
+          "cus-akan-nana-tongo",
+          "mus-lolig-tuopang",
+          "flm-hamile",
+          "nat-west-african-crocodile",
+          "nat-baobab",
+          "nat-jaagbo-sacred-grove",
+          "pln-tongo",
+          "pln-zandoya",
+          "wri-rattray-hinterland",
+          "wri-fortes-oedipus-job",
+          "wri-fortes-web-of-kinship",
+          "wri-dawson-shrines-in-africa"
+        ]
+      }
     },
     {
       "id": "plc-sirigu",
@@ -201,7 +410,25 @@
           "url": "https://ghanaculture.gov.gh/upper-east-region/"
         }
       ],
-      "url": "https://ghanacommons.org/places/sirigu/"
+      "url": "https://ghanacommons.org/places/sirigu/",
+      "linkedFrom": {
+        "related": [
+          "ppl-frafra",
+          "art-sirigu-mural",
+          "plc-tongo-hills",
+          "plc-paga-crocodile-pond",
+          "plc-upper-east-museum",
+          "rec-1999-walls-of-sirigu",
+          "rec-2024-pogmolgo-sirigu-potters",
+          "crf-sirigu-wall-painting",
+          "crf-sirigu-pottery",
+          "crf-sirigu",
+          "crf-swopa",
+          "nat-royal-python",
+          "pln-sirigu",
+          "arc-gurunsi-compound"
+        ]
+      }
     },
     {
       "id": "plc-wa-naa-palace",
@@ -230,7 +457,28 @@
           "url": "https://gmmb.gov.gh/other-monuments/"
         }
       ],
-      "url": "https://ghanacommons.org/places/wa-naa-palace/"
+      "externalIds": {
+        "wikidata": "Q98400098"
+      },
+      "url": "https://ghanacommons.org/places/wa-naa-palace/",
+      "linkedFrom": {
+        "related": [
+          "ppl-dagaaba-sissala",
+          "ppl-wala",
+          "plc-larabanga",
+          "plc-nakore-mosque",
+          "plc-dondoli-mosque",
+          "plc-sankana-caves",
+          "rec-2021-joynews-wa-naa-palace",
+          "rec-2024-joynews-wa-naa-damba",
+          "cus-wala-wa-na-gates",
+          "kng-wala",
+          "pln-wa",
+          "arc-sudano-sahelian-mosques",
+          "arc-dagaaba-flat-roof-house",
+          "wri-bin-salih-waala-chieftaincy"
+        ]
+      }
     },
     {
       "id": "plc-nzulezo",
@@ -261,7 +509,19 @@
           "url": "https://whc.unesco.org/en/tentativelists/1394/"
         }
       ],
-      "url": "https://ghanacommons.org/places/nzulezo/"
+      "url": "https://ghanacommons.org/places/nzulezo/",
+      "linkedFrom": {
+        "related": [
+          "ppl-nzema-ahanta",
+          "ppl-nzema",
+          "fest-kundum",
+          "plc-fort-apollonia",
+          "plc-nkroful-nkrumah-birthplace",
+          "pln-nzulezo",
+          "arc-juergen-strohmayer",
+          "arc-nzema-stilt-houses"
+        ]
+      }
     },
     {
       "id": "plc-manhyia",
@@ -294,7 +554,64 @@
           "url": "https://ias.ug.edu.gh/content/manhyia-archives"
         }
       ],
-      "url": "https://ghanacommons.org/places/manhyia/"
+      "url": "https://ghanacommons.org/places/manhyia/",
+      "linkedFrom": {
+        "related": [
+          "ppl-asante",
+          "fest-akwasidae",
+          "rhy-fontomfrom",
+          "rhy-kete",
+          "rhy-kuakuanisuo",
+          "rhy-abofoo",
+          "plc-asante-buildings",
+          "plc-bonwire",
+          "plc-kumasi-fort",
+          "plc-anokye-shrine-awukugua",
+          "plc-okomfo-anokye-sword",
+          "plc-adanwomase",
+          "plc-ahwiaa",
+          "plc-abankeseso",
+          "plc-feyiase",
+          "plc-kokofu-anyinam",
+          "plc-breman-royal-mausoleum",
+          "plc-anum-mission",
+          "rec-1961-movietone-royal-tour-kumasi",
+          "rec-2024-ap-looted-artifacts-returned",
+          "rec-1961-movietone-queen-meets-ashanti-chiefs-cuts",
+          "rec-1999-graphic-osei-tutu-enstoolment",
+          "rec-2017-joynews-asantehemaa-funeral-day-two",
+          "rec-2020-bbc-golden-stool-zeinab-badawi",
+          "rec-2019-manhyia-kete-fontomfrom",
+          "rec-2026-manhyia-seventh-akwasidae",
+          "rec-2026-manhyia-golden-stool-27th-anniversary",
+          "rec-2025-manhyia-konadu-yiadom-dote-yie",
+          "rec-2022-gtv-house-of-chiefs-galamsey",
+          "rec-sanga-cnc-kumasi-manhyia",
+          "cus-asante-enstoolment",
+          "cus-asante-ntam-oath",
+          "lif-prempeh-i",
+          "lif-afia-kobi-serwaa-ampem",
+          "lif-osei-tutu-ii",
+          "lif-bafuor-osei-akoto",
+          "lif-konadu-yiadom-iii",
+          "lif-opoku-ware-ii",
+          "lif-prempeh-ii",
+          "kng-asante",
+          "kng-golden-stool",
+          "kng-return-of-prempeh",
+          "crf-asante-goldsmithing",
+          "sch-garden-city-university-kenyase-kumasi",
+          "clo-ahenfie",
+          "pln-kumasi",
+          "pln-manhyia",
+          "arc-john-owusu-addo",
+          "arc-asante-traditional-building",
+          "wri-baden-powell-prempeh",
+          "wri-fuller-vanished-dynasty",
+          "wri-ampene-engaging-modernity",
+          "wri-tordoff-ashanti-prempehs"
+        ]
+      }
     },
     {
       "id": "plc-bonwire",
@@ -325,7 +642,58 @@
           "url": "https://www.kenteregistry.org/"
         }
       ],
-      "url": "https://ghanacommons.org/places/bonwire/"
+      "url": "https://ghanacommons.org/places/bonwire/",
+      "linkedFrom": {
+        "related": [
+          "ppl-asante",
+          "art-kente-adwenasa",
+          "plc-manhyia",
+          "plc-bodwease-shrine",
+          "plc-saaman-shrine",
+          "plc-ntonso",
+          "plc-adanwomase",
+          "plc-ahwiaa",
+          "plc-krofofrom",
+          "plc-sakora-wonoo",
+          "rec-2024-designing-kente-bonwire",
+          "rec-2010-kente-tailor-adanwomase",
+          "rec-2005-carvin-kente-weavers-bonwire",
+          "rec-2019-kwasi-asare-kente-folklife",
+          "rec-2023-nfb-kente-unesco-nomination",
+          "rec-2024-hand-and-foot-gestures-bonwire",
+          "rec-2024-kente-weaving-at-bonwire",
+          "rec-2025-krohekro-sound-of-kente-weaving",
+          "crf-asante-kente-weaving",
+          "crf-bonwire",
+          "clo-sika-futuro",
+          "clo-abusua-ye-dom",
+          "clo-toku-kra-ntoma",
+          "clo-wofro-dua-pa-a",
+          "clo-kyeretwie",
+          "clo-akyempem",
+          "clo-nyankonton",
+          "clo-asasia",
+          "clo-ahwepan",
+          "clo-topreko",
+          "clo-faprenu",
+          "clo-adwini-si-adwini-so",
+          "clo-mmeeda",
+          "clo-kyemfere",
+          "clo-nkontompo-ntama",
+          "clo-tikoro-nko-agyina",
+          "clo-wonya-wo-ho-a-wonnye-dehyee",
+          "clo-obi-te-obi-so",
+          "clo-mmaa-ma",
+          "clo-nkyimkyim-adwenasa",
+          "clo-kente-colour-classes",
+          "clo-kente-colours",
+          "clo-funeral-kente",
+          "pln-bonwire",
+          "dia-kente-stoles",
+          "wri-ross-wrapped-in-pride",
+          "wri-lamb-west-african-weaving"
+        ]
+      }
     },
     {
       "id": "plc-pikworo",
@@ -355,7 +723,21 @@
           "url": "https://gmmb.gov.gh/other-monuments/"
         }
       ],
-      "url": "https://ghanacommons.org/places/pikworo/"
+      "externalIds": {
+        "wikidata": "Q60753183"
+      },
+      "url": "https://ghanacommons.org/places/pikworo/",
+      "linkedFrom": {
+        "related": [
+          "ppl-kasena",
+          "fest-feok",
+          "plc-salaga",
+          "plc-paga-crocodile-pond",
+          "plc-assin-manso",
+          "plc-sankana-caves",
+          "his-atlantic-slave-trade"
+        ]
+      }
     },
     {
       "id": "plc-salaga",
@@ -386,7 +768,34 @@
           "url": "https://gmmb.gov.gh/other-monuments/"
         }
       ],
-      "url": "https://ghanacommons.org/places/salaga/"
+      "url": "https://ghanacommons.org/places/salaga/",
+      "linkedFrom": {
+        "related": [
+          "ppl-gonja-guan",
+          "ppl-gonja",
+          "ppl-hausa-zongo",
+          "plc-pikworo",
+          "plc-mole-slave-route",
+          "plc-old-buipe",
+          "plc-daboya",
+          "plc-kete-krachi",
+          "plc-abonse",
+          "plc-assin-manso",
+          "lif-ja-braimah",
+          "kng-gonja",
+          "kng-kpembe",
+          "kng-salaga-civil-war",
+          "kng-kpandai",
+          "nat-baobab",
+          "nat-kola-tree",
+          "his-atlantic-slave-trade",
+          "pln-salaga",
+          "pln-masaka",
+          "wri-wilks-asante",
+          "wri-binger-niger-golfe",
+          "wri-klose-togo"
+        ]
+      }
     },
     {
       "id": "plc-nalerigu-wall",
@@ -420,7 +829,20 @@
           "url": "https://gmmb.gov.gh/nalerigu-defence-wall/"
         }
       ],
-      "url": "https://ghanacommons.org/places/nalerigu-wall/"
+      "url": "https://ghanacommons.org/places/nalerigu-wall/",
+      "linkedFrom": {
+        "related": [
+          "ppl-mole-dagbani",
+          "ppl-mamprusi",
+          "plc-gwollu-wall",
+          "plc-naa-gbewaa-shrine",
+          "plc-zayaa",
+          "plc-nayiri-palace",
+          "plc-gambaga",
+          "kng-mamprugu",
+          "pln-nalerigu"
+        ]
+      }
     },
     {
       "id": "plc-navrongo-cathedral",
@@ -450,7 +872,23 @@
           "url": "https://whc.unesco.org/en/tentativelists/1393/"
         }
       ],
-      "url": "https://ghanacommons.org/places/navrongo-cathedral/"
+      "url": "https://ghanacommons.org/places/navrongo-cathedral/",
+      "linkedFrom": {
+        "related": [
+          "ppl-frafra",
+          "ppl-kasena",
+          "plc-paga-crocodile-pond",
+          "lif-peter-dery",
+          "lif-lucas-abadamloora",
+          "lif-lr-abavana",
+          "lif-alfred-agyenta",
+          "kng-navrongo",
+          "sch-st-john-boscos-college-of-education",
+          "pln-navrongo",
+          "arc-gurunsi-compound",
+          "wri-cardinall-natives-northern-territories"
+        ]
+      }
     },
     {
       "id": "plc-gwollu-wall",
@@ -480,7 +918,19 @@
           "url": "https://gmmb.gov.gh/other-monuments/"
         }
       ],
-      "url": "https://ghanacommons.org/places/gwollu-wall/"
+      "url": "https://ghanacommons.org/places/gwollu-wall/",
+      "linkedFrom": {
+        "related": [
+          "ppl-dagaaba-sissala",
+          "ppl-sissala",
+          "plc-nalerigu-wall",
+          "plc-sankana-caves",
+          "kng-gwollu",
+          "kng-zabarma-raids",
+          "his-atlantic-slave-trade",
+          "pln-gwollu"
+        ]
+      }
     },
     {
       "id": "plc-tano-boase",
@@ -511,7 +961,25 @@
           "url": "https://ghanaculture.gov.gh/bono-east-region/"
         }
       ],
-      "url": "https://ghanacommons.org/places/tano-boase/"
+      "url": "https://ghanacommons.org/places/tano-boase/",
+      "linkedFrom": {
+        "related": [
+          "ppl-bono-sefwi",
+          "ppl-bono",
+          "fest-apoo",
+          "plc-kwaku-firi-shrine",
+          "plc-bono-manso",
+          "plc-boabeng-fiema",
+          "plc-buoyem",
+          "plc-forikrom-boten",
+          "plc-malshegu-grove",
+          "rec-aodl-tano-oboase",
+          "cus-bono-tano",
+          "nat-tano-river",
+          "nat-jachie-sacred-grove",
+          "pln-kuntunso"
+        ]
+      }
     },
     {
       "id": "plc-fort-prinzenstein",
@@ -541,7 +1009,29 @@
           "url": "https://whc.unesco.org/en/list/34/"
         }
       ],
-      "url": "https://ghanacommons.org/places/fort-prinzenstein/"
+      "externalIds": {
+        "wikidata": "Q1438675"
+      },
+      "url": "https://ghanacommons.org/places/fort-prinzenstein/",
+      "linkedFrom": {
+        "related": [
+          "ppl-ewe",
+          "ppl-anlo",
+          "plc-fort-kongenstein",
+          "plc-atorkor",
+          "plc-cape-st-paul-lighthouse",
+          "rec-2025-france24-keta-fort-prinzenstein",
+          "kng-sagbadre-war",
+          "kng-some",
+          "his-danish-gold-coast",
+          "his-danish-ban-on-slave-trade",
+          "his-danish-forts-sold-1850",
+          "pln-keta",
+          "pln-agbozume",
+          "arc-coastal-forts-design",
+          "wri-osswald-fifty-years-keta"
+        ]
+      }
     },
     {
       "id": "plc-osu-castle",
@@ -572,7 +1062,64 @@
           "url": "https://gmmb.gov.gh/forts-and-castles"
         }
       ],
-      "url": "https://ghanacommons.org/places/osu-castle/"
+      "externalIds": {
+        "wikidata": "Q1082964",
+        "geonames": "2295773"
+      },
+      "url": "https://ghanacommons.org/places/osu-castle/",
+      "linkedFrom": {
+        "related": [
+          "ppl-ga",
+          "ppl-akwamu",
+          "plc-ussher-fort",
+          "plc-james-fort",
+          "plc-fort-augustaborg",
+          "plc-fort-fredensborg",
+          "plc-frederiksgave",
+          "plc-akwamufie-palace",
+          "plc-black-star-square",
+          "plc-osu-ebenezer-church",
+          "plc-28-february-cenotaph",
+          "plc-osu-salem",
+          "plc-osu-night-market",
+          "rec-1958-movietone-accra-buildings",
+          "rec-1961-movietone-royal-tour-ghana",
+          "lif-nii-kwabena-bonne",
+          "lif-carl-christian-reindorf",
+          "lif-kwame-nkrumah",
+          "lif-okai-koi",
+          "lif-fathia-nkrumah",
+          "kng-akwamu",
+          "kng-ga-state",
+          "kng-akwamu-seizes-christiansborg",
+          "his-danish-gold-coast",
+          "his-danish-ban-on-slave-trade",
+          "his-danish-forts-sold-1850",
+          "his-capital-moves-to-accra",
+          "his-accra-earthquake-1939",
+          "his-christiansborg-crossroads-1948",
+          "pln-osu",
+          "pln-christiansborg",
+          "arc-peter-turkson",
+          "arc-charles-polonyi",
+          "arc-christiansborg-housing-estate",
+          "arc-jubilee-house",
+          "arc-colonial-civic-classical",
+          "arc-coastal-forts-design",
+          "mny-five-thousand-cedis-1994",
+          "mny-fifty-cedis-2007",
+          "mny-gold-coast-pictorials-1948",
+          "dia-web-du-bois",
+          "dia-george-padmore",
+          "prs-timothy-laing",
+          "wri-reindorf-history",
+          "wri-lawrence-trade-castles",
+          "wri-rask-two-views-christiansborg",
+          "wri-monrad-guinea-kysten",
+          "wri-isert-reise-nach-guinea",
+          "wri-romer-nachrichten-guinea"
+        ]
+      }
     },
     {
       "id": "plc-nandom-basilica",
@@ -602,7 +1149,20 @@
           "url": "https://www.nandomdistrict.gov.gh/tourism"
         }
       ],
-      "url": "https://ghanacommons.org/places/nandom-basilica/"
+      "url": "https://ghanacommons.org/places/nandom-basilica/",
+      "linkedFrom": {
+        "related": [
+          "ppl-dagaaba-sissala",
+          "ppl-dagaaba",
+          "fest-kakube",
+          "plc-nandom-market",
+          "lif-richard-baawobr",
+          "lif-benjamin-kunbuor",
+          "kng-nandom",
+          "pln-nandom",
+          "arc-dagaaba-flat-roof-house"
+        ]
+      }
     },
     {
       "id": "plc-fort-good-hope",
@@ -649,7 +1209,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/fort-good-hope/"
+      "externalIds": {
+        "wikidata": "Q1963564"
+      },
+      "url": "https://ghanacommons.org/places/fort-good-hope/",
+      "linkedFrom": {
+        "related": [
+          "ppl-senya",
+          "plc-fort-patience",
+          "kng-awutu"
+        ]
+      }
     },
     {
       "id": "plc-fort-patience",
@@ -693,7 +1263,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/fort-patience/"
+      "externalIds": {
+        "wikidata": "Q954593"
+      },
+      "url": "https://ghanacommons.org/places/fort-patience/",
+      "linkedFrom": {
+        "related": [
+          "plc-fort-good-hope",
+          "plc-fort-tantumquery",
+          "sch-apam-senior-high-school",
+          "pln-apam"
+        ]
+      }
     },
     {
       "id": "plc-fort-amsterdam",
@@ -739,7 +1320,24 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/fort-amsterdam/"
+      "externalIds": {
+        "wikidata": "Q478784"
+      },
+      "url": "https://ghanacommons.org/places/fort-amsterdam/",
+      "linkedFrom": {
+        "related": [
+          "plc-fort-good-hope",
+          "plc-fort-patience",
+          "plc-fort-william-anomabu",
+          "plc-fort-tantumquery",
+          "plc-legon-archaeology-museum",
+          "his-dutch-gold-coast",
+          "pln-kormantse",
+          "pln-abandze",
+          "dia-robert-and-sara-lee",
+          "dia-coromantee"
+        ]
+      }
     },
     {
       "id": "plc-fort-william-anomabu",
@@ -787,7 +1385,22 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/fort-william-anomabu/"
+      "url": "https://ghanacommons.org/places/fort-william-anomabu/",
+      "linkedFrom": {
+        "related": [
+          "plc-fort-amsterdam",
+          "plc-castle-brew",
+          "plc-anomabu-posuban",
+          "lif-william-ansah-sessarakoo",
+          "kng-fante-confederacy",
+          "kng-battle-of-anomabo-1806",
+          "kng-anomabo",
+          "pln-anomabu",
+          "arc-fante-merchant-house",
+          "arc-russell-house-anomabo",
+          "arc-coastal-forts-design"
+        ]
+      }
     },
     {
       "id": "plc-fort-victoria",
@@ -831,7 +1444,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/fort-victoria/"
+      "url": "https://ghanacommons.org/places/fort-victoria/",
+      "linkedFrom": {
+        "related": [
+          "plc-fort-william-lighthouse",
+          "plc-kotokuraba-market"
+        ]
+      }
     },
     {
       "id": "plc-fort-william-lighthouse",
@@ -874,7 +1493,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/fort-william-lighthouse/"
+      "url": "https://ghanacommons.org/places/fort-william-lighthouse/",
+      "linkedFrom": {
+        "related": [
+          "ppl-anomabo",
+          "plc-fort-victoria",
+          "kng-anomabo"
+        ]
+      }
     },
     {
       "id": "plc-fort-st-jago",
@@ -917,7 +1543,23 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/fort-st-jago/"
+      "externalIds": {
+        "wikidata": "Q478471"
+      },
+      "url": "https://ghanacommons.org/places/fort-st-jago/",
+      "linkedFrom": {
+        "related": [
+          "plc-dutch-cemetery-elmina",
+          "plc-elmina-java-museum",
+          "plc-st-joseph-basilica-elmina",
+          "plc-benya-lagoon",
+          "plc-fort-de-veer",
+          "plc-fort-java",
+          "his-dutch-gold-coast",
+          "pln-elmina",
+          "arc-coastal-forts-design"
+        ]
+      }
     },
     {
       "id": "plc-fort-san-sebastian",
@@ -961,7 +1603,21 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/fort-san-sebastian/"
+      "externalIds": {
+        "wikidata": "Q1318387"
+      },
+      "url": "https://ghanacommons.org/places/fort-san-sebastian/",
+      "linkedFrom": {
+        "related": [
+          "ppl-shama",
+          "plc-fort-orange",
+          "lif-anton-wilhelm-amo",
+          "kng-shama",
+          "his-portuguese-arrival-1471",
+          "his-portuguese-gold-coast",
+          "pln-shama"
+        ]
+      }
     },
     {
       "id": "plc-fort-orange",
@@ -1007,7 +1663,23 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/fort-orange/"
+      "externalIds": {
+        "wikidata": "Q2182050",
+        "geonames": "11808943"
+      },
+      "url": "https://ghanacommons.org/places/fort-orange/",
+      "linkedFrom": {
+        "related": [
+          "plc-fort-san-sebastian",
+          "plc-fort-batenstein",
+          "plc-fort-sekondi",
+          "plc-bisa-aberwa-museum",
+          "plc-takoradi-harbour",
+          "plc-sekondi-railway-station",
+          "kng-sekondi",
+          "crf-paa-joe"
+        ]
+      }
     },
     {
       "id": "plc-fort-batenstein",
@@ -1051,7 +1723,21 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/fort-batenstein/"
+      "externalIds": {
+        "wikidata": "Q472588"
+      },
+      "url": "https://ghanacommons.org/places/fort-batenstein/",
+      "linkedFrom": {
+        "related": [
+          "plc-fort-orange",
+          "plc-fort-metal-cross",
+          "lif-badu-bonsu-ii",
+          "kng-treaty-of-butre",
+          "kng-ahanta",
+          "kng-badu-bonsu-war",
+          "his-dutch-gold-coast"
+        ]
+      }
     },
     {
       "id": "plc-fort-metal-cross",
@@ -1097,7 +1783,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/fort-metal-cross/"
+      "externalIds": {
+        "wikidata": "Q1427246"
+      },
+      "url": "https://ghanacommons.org/places/fort-metal-cross/",
+      "linkedFrom": {
+        "related": [
+          "plc-fort-batenstein",
+          "plc-fort-dorothea",
+          "lif-john-konny",
+          "pln-dixcove",
+          "arc-coastal-forts-design"
+        ]
+      }
     },
     {
       "id": "plc-fort-dorothea",
@@ -1142,7 +1840,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/fort-dorothea/"
+      "url": "https://ghanacommons.org/places/fort-dorothea/",
+      "linkedFrom": {
+        "related": [
+          "plc-fort-gross-friedrichsburg",
+          "plc-cape-three-points-lighthouse",
+          "his-brandenburger-gold-coast"
+        ]
+      }
     },
     {
       "id": "plc-fort-gross-friedrichsburg",
@@ -1187,7 +1892,22 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/fort-gross-friedrichsburg/"
+      "externalIds": {
+        "wikidata": "Q896065"
+      },
+      "url": "https://ghanacommons.org/places/fort-gross-friedrichsburg/",
+      "linkedFrom": {
+        "related": [
+          "plc-fort-metal-cross",
+          "plc-fort-dorothea",
+          "plc-fort-st-anthony",
+          "plc-fort-elize-carthago",
+          "plc-cape-three-points-lighthouse",
+          "lif-john-konny",
+          "his-brandenburger-gold-coast",
+          "pln-princes-town"
+        ]
+      }
     },
     {
       "id": "plc-fort-st-anthony",
@@ -1235,7 +1955,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/fort-st-anthony/"
+      "externalIds": {
+        "wikidata": "Q1998460"
+      },
+      "url": "https://ghanacommons.org/places/fort-st-anthony/",
+      "linkedFrom": {
+        "related": [
+          "plc-fort-gross-friedrichsburg",
+          "plc-fort-elize-carthago",
+          "plc-fort-apollonia",
+          "his-portuguese-gold-coast",
+          "pln-axim"
+        ]
+      }
     },
     {
       "id": "plc-fort-elize-carthago",
@@ -1273,7 +2005,16 @@
           "url": "https://gmmb.gov.gh/archaeological-sites-and-other-sites-of-historical-cultural-relevance-to-ghana/"
         }
       ],
-      "url": "https://ghanacommons.org/places/fort-elize-carthago/"
+      "externalIds": {
+        "wikidata": "Q28969684"
+      },
+      "url": "https://ghanacommons.org/places/fort-elize-carthago/",
+      "linkedFrom": {
+        "related": [
+          "plc-fort-st-anthony",
+          "nat-ankobra-river"
+        ]
+      }
     },
     {
       "id": "plc-fort-apollonia",
@@ -1322,7 +2063,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/fort-apollonia/"
+      "externalIds": {
+        "wikidata": "Q2159452"
+      },
+      "url": "https://ghanacommons.org/places/fort-apollonia/",
+      "linkedFrom": {
+        "related": [
+          "plc-nkroful-nkrumah-birthplace",
+          "kng-nzema",
+          "pln-beyin",
+          "arc-coastal-forts-design"
+        ]
+      }
     },
     {
       "id": "plc-fort-komenda",
@@ -1367,7 +2119,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/fort-komenda/"
+      "url": "https://ghanacommons.org/places/fort-komenda/",
+      "linkedFrom": {
+        "related": [
+          "plc-fort-vredenburgh",
+          "kng-dutch-leave-the-gold-coast",
+          "kng-komenda-wars",
+          "kng-eguafo",
+          "his-royal-african-company",
+          "pln-komenda"
+        ]
+      }
     },
     {
       "id": "plc-fort-vredenburgh",
@@ -1413,7 +2175,15 @@
           "license": "CC BY-SA IGO 3.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/fort-vredenburgh/"
+      "externalIds": {
+        "wikidata": "Q2139666"
+      },
+      "url": "https://ghanacommons.org/places/fort-vredenburgh/",
+      "linkedFrom": {
+        "related": [
+          "plc-fort-komenda"
+        ]
+      }
     },
     {
       "id": "plc-fort-nassau",
@@ -1458,7 +2228,14 @@
           "license": "CC BY-SA IGO 3.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/fort-nassau/"
+      "url": "https://ghanacommons.org/places/fort-nassau/",
+      "linkedFrom": {
+        "related": [
+          "kng-asebu",
+          "kng-treaty-of-asebu",
+          "his-dutch-gold-coast"
+        ]
+      }
     },
     {
       "id": "plc-fort-tantumquery",
@@ -1495,6 +2272,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q28133955"
+      },
       "url": "https://ghanacommons.org/places/fort-tantumquery/"
     },
     {
@@ -1540,7 +2320,30 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/ussher-fort/"
+      "externalIds": {
+        "wikidata": "Q2424003"
+      },
+      "url": "https://ghanacommons.org/places/ussher-fort/",
+      "linkedFrom": {
+        "related": [
+          "plc-james-fort",
+          "plc-jamestown-lighthouse",
+          "plc-national-museum",
+          "plc-holy-trinity-cathedral-accra",
+          "plc-jamestown-usshertown",
+          "plc-legon-archaeology-museum",
+          "lif-jan-niezer",
+          "kng-manowota-war-1782",
+          "his-capital-moves-to-accra",
+          "pln-ussher-town",
+          "pln-kankan",
+          "arc-colonial-civic-classical",
+          "arc-coastal-forts-design",
+          "dia-fihankra",
+          "prs-ashanti-pioneer",
+          "prs-kwame-kesse-adu"
+        ]
+      }
     },
     {
       "id": "plc-james-fort",
@@ -1587,7 +2390,33 @@
           "license": "CC BY-SA IGO 3.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/james-fort/"
+      "url": "https://ghanacommons.org/places/james-fort/",
+      "linkedFrom": {
+        "related": [
+          "plc-ussher-fort",
+          "plc-jamestown-lighthouse",
+          "plc-holy-trinity-cathedral-accra",
+          "plc-jamestown-usshertown",
+          "plc-korle-lagoon",
+          "plc-brazil-house",
+          "rec-1951-movietone-gold-coast-leaders-released",
+          "rec-1951-pathe-cpp-welcome-freed-leader",
+          "lif-kwame-nkrumah",
+          "lif-komla-gbedemah",
+          "kng-manowota-war-1782",
+          "his-royal-african-company",
+          "his-capital-moves-to-accra",
+          "his-positive-action-1950",
+          "his-election-1951",
+          "his-coup-attempt-1983",
+          "pln-jamestown",
+          "pln-ussher-town",
+          "arc-colonial-civic-classical",
+          "arc-franklin-house-jamestown",
+          "arc-coastal-forts-design",
+          "dia-fihankra"
+        ]
+      }
     },
     {
       "id": "plc-fort-augustaborg",
@@ -1631,7 +2460,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/fort-augustaborg/"
+      "externalIds": {
+        "wikidata": "Q1438441"
+      },
+      "url": "https://ghanacommons.org/places/fort-augustaborg/",
+      "linkedFrom": {
+        "related": [
+          "ppl-teshie",
+          "plc-fort-vernon",
+          "plc-kane-kwei-workshop",
+          "kng-teshie",
+          "his-danish-gold-coast"
+        ]
+      }
     },
     {
       "id": "plc-fort-vernon",
@@ -1675,7 +2516,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/fort-vernon/"
+      "externalIds": {
+        "wikidata": "Q26905897"
+      },
+      "url": "https://ghanacommons.org/places/fort-vernon/",
+      "linkedFrom": {
+        "related": [
+          "plc-fort-fredensborg",
+          "kng-prampram"
+        ]
+      }
     },
     {
       "id": "plc-fort-fredensborg",
@@ -1719,7 +2569,21 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/fort-fredensborg/"
+      "externalIds": {
+        "wikidata": "Q11970014"
+      },
+      "url": "https://ghanacommons.org/places/fort-fredensborg/",
+      "linkedFrom": {
+        "related": [
+          "ppl-ningo",
+          "plc-fort-augustaborg",
+          "plc-fort-vernon",
+          "plc-fort-kongenstein",
+          "his-danish-gold-coast",
+          "his-danish-forts-sold-1850",
+          "his-asante-conquest-of-akyem-1742"
+        ]
+      }
     },
     {
       "id": "plc-fort-kongenstein",
@@ -1757,7 +2621,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/fort-kongenstein/"
+      "externalIds": {
+        "wikidata": "Q1438586"
+      },
+      "url": "https://ghanacommons.org/places/fort-kongenstein/",
+      "linkedFrom": {
+        "related": [
+          "plc-fort-fredensborg",
+          "his-danish-gold-coast",
+          "his-danish-forts-sold-1850",
+          "pln-ada-foah"
+        ]
+      }
     },
     {
       "id": "plc-kumasi-fort",
@@ -1794,7 +2669,27 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/kumasi-fort/"
+      "url": "https://ghanacommons.org/places/kumasi-fort/",
+      "linkedFrom": {
+        "related": [
+          "plc-assin-praso",
+          "plc-yaa-asantewaa-museum",
+          "plc-okomfo-anokye-sword",
+          "plc-kumasi-railway-station",
+          "plc-kejetia-market",
+          "lif-yaa-asantewaa",
+          "lif-prempeh-i",
+          "lif-frederick-nanka-bruce",
+          "kng-asante",
+          "kng-yaa-asantewaa-war",
+          "his-ashanti-colony",
+          "his-gold-coast-regiment-first-world-war",
+          "his-gold-coast-regiment-second-world-war",
+          "wri-ramseyer-dark-stormy-days",
+          "wri-willcocks-kabul-to-kumassi",
+          "wri-correspondence-ashanti-war-1900"
+        ]
+      }
     },
     {
       "id": "plc-besease-shrine",
@@ -1847,7 +2742,16 @@
           "license": "CC BY-SA IGO 3.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/besease-shrine/"
+      "url": "https://ghanacommons.org/places/besease-shrine/",
+      "linkedFrom": {
+        "related": [
+          "plc-edwenase-shrine",
+          "plc-yaa-asantewaa-museum",
+          "cus-asante-abosom",
+          "pln-ejisu",
+          "arc-asante-traditional-building"
+        ]
+      }
     },
     {
       "id": "plc-abirim-shrine",
@@ -1892,7 +2796,13 @@
           "license": "CC BY-SA IGO 3.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/abirim-shrine/"
+      "url": "https://ghanacommons.org/places/abirim-shrine/",
+      "linkedFrom": {
+        "related": [
+          "plc-saaman-shrine",
+          "arc-asante-traditional-building"
+        ]
+      }
     },
     {
       "id": "plc-adarko-jachie-shrine",
@@ -1939,7 +2849,14 @@
           "license": "CC BY-SA IGO 3.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/adarko-jachie-shrine/"
+      "url": "https://ghanacommons.org/places/adarko-jachie-shrine/",
+      "linkedFrom": {
+        "related": [
+          "plc-kentinkrono-shrine",
+          "nat-jachie-sacred-grove",
+          "arc-asante-traditional-building"
+        ]
+      }
     },
     {
       "id": "plc-asawase-shrine",
@@ -1986,7 +2903,14 @@
           "license": "CC BY-SA IGO 3.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/asawase-shrine/"
+      "url": "https://ghanacommons.org/places/asawase-shrine/",
+      "linkedFrom": {
+        "related": [
+          "plc-edwenase-shrine",
+          "pln-asawase",
+          "arc-asante-traditional-building"
+        ]
+      }
     },
     {
       "id": "plc-asenemaso-shrine",
@@ -2032,7 +2956,15 @@
           "license": "CC BY-SA IGO 3.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/asenemaso-shrine/"
+      "externalIds": {
+        "wikidata": "Q42606435"
+      },
+      "url": "https://ghanacommons.org/places/asenemaso-shrine/",
+      "linkedFrom": {
+        "related": [
+          "arc-asante-traditional-building"
+        ]
+      }
     },
     {
       "id": "plc-bodwease-shrine",
@@ -2078,7 +3010,12 @@
           "license": "CC BY-SA IGO 3.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/bodwease-shrine/"
+      "url": "https://ghanacommons.org/places/bodwease-shrine/",
+      "linkedFrom": {
+        "related": [
+          "arc-asante-traditional-building"
+        ]
+      }
     },
     {
       "id": "plc-edwenase-shrine",
@@ -2125,7 +3062,14 @@
           "license": "CC BY-SA IGO 3.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/edwenase-shrine/"
+      "url": "https://ghanacommons.org/places/edwenase-shrine/",
+      "linkedFrom": {
+        "related": [
+          "plc-besease-shrine",
+          "plc-asawase-shrine",
+          "arc-asante-traditional-building"
+        ]
+      }
     },
     {
       "id": "plc-kentinkrono-shrine",
@@ -2171,7 +3115,17 @@
           "license": "CC BY-SA IGO 3.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/kentinkrono-shrine/"
+      "externalIds": {
+        "wikidata": "Q42606300"
+      },
+      "url": "https://ghanacommons.org/places/kentinkrono-shrine/",
+      "linkedFrom": {
+        "related": [
+          "plc-adarko-jachie-shrine",
+          "nat-west-african-crocodile",
+          "arc-asante-traditional-building"
+        ]
+      }
     },
     {
       "id": "plc-patakro-shrine",
@@ -2229,7 +3183,13 @@
           "license": "CC BY-SA IGO 3.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/patakro-shrine/"
+      "url": "https://ghanacommons.org/places/patakro-shrine/",
+      "linkedFrom": {
+        "related": [
+          "plc-obuasi-gold-mine",
+          "arc-asante-traditional-building"
+        ]
+      }
     },
     {
       "id": "plc-saaman-shrine",
@@ -2275,7 +3235,14 @@
           "license": "CC BY-SA IGO 3.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/saaman-shrine/"
+      "url": "https://ghanacommons.org/places/saaman-shrine/",
+      "linkedFrom": {
+        "related": [
+          "plc-abirim-shrine",
+          "plc-bodwease-shrine",
+          "arc-asante-traditional-building"
+        ]
+      }
     },
     {
       "id": "plc-nakore-mosque",
@@ -2320,7 +3287,19 @@
           "year": "2000"
         }
       ],
-      "url": "https://ghanacommons.org/places/nakore-mosque/"
+      "externalIds": {
+        "wikidata": "Q98293324"
+      },
+      "url": "https://ghanacommons.org/places/nakore-mosque/",
+      "linkedFrom": {
+        "related": [
+          "plc-dondoli-mosque",
+          "plc-wechiau-mosque",
+          "plc-wuriyanga-mosque",
+          "cus-wala-wa-na-gates",
+          "arc-sudano-sahelian-mosques"
+        ]
+      }
     },
     {
       "id": "plc-dondoli-mosque",
@@ -2357,7 +3336,16 @@
           "url": "https://gmmb.gov.gh/ancient-mosques-of-the-northern-region/"
         }
       ],
-      "url": "https://ghanacommons.org/places/dondoli-mosque/"
+      "externalIds": {
+        "wikidata": "Q42432905"
+      },
+      "url": "https://ghanacommons.org/places/dondoli-mosque/",
+      "linkedFrom": {
+        "related": [
+          "plc-nakore-mosque",
+          "arc-sudano-sahelian-mosques"
+        ]
+      }
     },
     {
       "id": "plc-wechiau-mosque",
@@ -2394,7 +3382,16 @@
           "url": "https://gmmb.gov.gh/ancient-mosques-of-the-northern-region/"
         }
       ],
-      "url": "https://ghanacommons.org/places/wechiau-mosque/"
+      "url": "https://ghanacommons.org/places/wechiau-mosque/",
+      "linkedFrom": {
+        "related": [
+          "kng-wechiau",
+          "nat-hippopotamus",
+          "nat-wechiau-hippo-sanctuary",
+          "pln-wechiau",
+          "arc-sudano-sahelian-mosques"
+        ]
+      }
     },
     {
       "id": "plc-wuriyanga-mosque",
@@ -2438,7 +3435,15 @@
           "year": "2000"
         }
       ],
-      "url": "https://ghanacommons.org/places/wuriyanga-mosque/"
+      "externalIds": {
+        "wikidata": "Q98410156"
+      },
+      "url": "https://ghanacommons.org/places/wuriyanga-mosque/",
+      "linkedFrom": {
+        "related": [
+          "arc-sudano-sahelian-mosques"
+        ]
+      }
     },
     {
       "id": "plc-bole-mosque",
@@ -2480,7 +3485,17 @@
           "url": "https://arcan.unige.ch/en/research/completed-projects/gonja-project-archeologie-et-islamisation-au-nord-du-ghana"
         }
       ],
-      "url": "https://ghanacommons.org/places/bole-mosque/"
+      "url": "https://ghanacommons.org/places/bole-mosque/",
+      "linkedFrom": {
+        "related": [
+          "plc-maluwe-mosque",
+          "plc-banda-nkwanta-mosque",
+          "plc-dakrupe-mosque",
+          "plc-old-buipe",
+          "pln-bole",
+          "arc-sudano-sahelian-mosques"
+        ]
+      }
     },
     {
       "id": "plc-maluwe-mosque",
@@ -2518,7 +3533,17 @@
           "url": "https://gmmb.gov.gh/ancient-mosques-of-the-northern-region/"
         }
       ],
-      "url": "https://ghanacommons.org/places/maluwe-mosque/"
+      "externalIds": {
+        "wikidata": "Q98399192"
+      },
+      "url": "https://ghanacommons.org/places/maluwe-mosque/",
+      "linkedFrom": {
+        "related": [
+          "plc-bole-mosque",
+          "plc-banda-nkwanta-mosque",
+          "arc-sudano-sahelian-mosques"
+        ]
+      }
     },
     {
       "id": "plc-banda-nkwanta-mosque",
@@ -2555,7 +3580,20 @@
           "url": "https://gmmb.gov.gh/ancient-mosques-of-the-northern-region/"
         }
       ],
-      "url": "https://ghanacommons.org/places/banda-nkwanta-mosque/"
+      "externalIds": {
+        "wikidata": "Q98399169"
+      },
+      "url": "https://ghanacommons.org/places/banda-nkwanta-mosque/",
+      "linkedFrom": {
+        "related": [
+          "plc-bole-mosque",
+          "plc-maluwe-mosque",
+          "kng-banda",
+          "pln-banda-ahenkro",
+          "pln-banda-nkwanta",
+          "arc-sudano-sahelian-mosques"
+        ]
+      }
     },
     {
       "id": "plc-dakrupe-mosque",
@@ -2593,7 +3631,16 @@
           "url": "https://gmmb.gov.gh/ancient-mosques-of-the-northern-region/"
         }
       ],
-      "url": "https://ghanacommons.org/places/dakrupe-mosque/"
+      "externalIds": {
+        "wikidata": "Q98410401"
+      },
+      "url": "https://ghanacommons.org/places/dakrupe-mosque/",
+      "linkedFrom": {
+        "related": [
+          "pln-dakrupe",
+          "arc-sudano-sahelian-mosques"
+        ]
+      }
     },
     {
       "id": "plc-larabanga-mystic-stone",
@@ -2631,7 +3678,13 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/places/larabanga-mystic-stone/"
+      "url": "https://ghanacommons.org/places/larabanga-mystic-stone/",
+      "linkedFrom": {
+        "related": [
+          "plc-mole-slave-route",
+          "pln-larabanga"
+        ]
+      }
     },
     {
       "id": "plc-mole-slave-route",
@@ -2667,7 +3720,17 @@
           "year": "2000"
         }
       ],
-      "url": "https://ghanacommons.org/places/mole-slave-route/"
+      "url": "https://ghanacommons.org/places/mole-slave-route/",
+      "linkedFrom": {
+        "related": [
+          "plc-larabanga-mystic-stone",
+          "rec-xc-954825-red-billed-hornbill-mole",
+          "nat-leopard",
+          "nat-african-buffalo",
+          "nat-elephant",
+          "nat-mole-national-park"
+        ]
+      }
     },
     {
       "id": "plc-old-buipe",
@@ -2709,7 +3772,26 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/old-buipe/"
+      "externalIds": {
+        "wikidata": "Q134555115",
+        "geonames": "2302494"
+      },
+      "url": "https://ghanacommons.org/places/old-buipe/",
+      "linkedFrom": {
+        "related": [
+          "plc-jakpa-palace",
+          "plc-daboya",
+          "plc-begho",
+          "cus-gonja-yagbonwura-rotation",
+          "lif-ndewura-jakpa",
+          "kng-gonja",
+          "kng-buipe",
+          "nat-kola-tree",
+          "his-early-iron-age",
+          "pln-buipe",
+          "wri-dawda-gonja-succession"
+        ]
+      }
     },
     {
       "id": "plc-jakpa-palace",
@@ -2744,7 +3826,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/jakpa-palace/"
+      "externalIds": {
+        "wikidata": "Q125681530"
+      },
+      "url": "https://ghanacommons.org/places/jakpa-palace/",
+      "linkedFrom": {
+        "related": [
+          "plc-old-buipe",
+          "cus-gonja-yagbonwura-rotation",
+          "lif-ndewura-jakpa",
+          "kng-gonja",
+          "wri-dawda-gonja-succession"
+        ]
+      }
     },
     {
       "id": "plc-daboya",
@@ -2783,7 +3877,24 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/places/daboya/"
+      "url": "https://ghanacommons.org/places/daboya/",
+      "linkedFrom": {
+        "related": [
+          "plc-kintampo",
+          "lif-ndewura-jakpa",
+          "kng-gonja",
+          "kng-wasipe",
+          "crf-daboya",
+          "his-early-iron-age",
+          "clo-singbinwura",
+          "clo-angelina-fugu",
+          "clo-ketalampe",
+          "clo-bu-wulonso",
+          "clo-kanyiti-wale",
+          "pln-daboya",
+          "wri-abaah-fugu-weaving"
+        ]
+      }
     },
     {
       "id": "plc-paga-crocodile-pond",
@@ -2815,7 +3926,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/paga-crocodile-pond/"
+      "externalIds": {
+        "wikidata": "Q17110216"
+      },
+      "url": "https://ghanacommons.org/places/paga-crocodile-pond/",
+      "linkedFrom": {
+        "related": [
+          "plc-upper-east-museum",
+          "lif-ck-tedam",
+          "kng-paga",
+          "nat-west-african-crocodile",
+          "pln-paga"
+        ]
+      }
     },
     {
       "id": "plc-naa-gbewaa-shrine",
@@ -2860,7 +3983,26 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/places/naa-gbewaa-shrine/"
+      "externalIds": {
+        "wikidata": "Q137034404"
+      },
+      "url": "https://ghanacommons.org/places/naa-gbewaa-shrine/",
+      "linkedFrom": {
+        "related": [
+          "plc-kulungugu",
+          "plc-nayiri-palace",
+          "plc-gbewaa-palace",
+          "rec-gunu-music-sherifa-gunu-naa-gbewaa",
+          "cus-mamprusi-nayiri-enskinment",
+          "cus-dagomba-ya-na-enskinment",
+          "cus-nanumba-zuu-regency",
+          "lif-naa-gbewaa",
+          "kng-dagbon",
+          "kng-mamprugu",
+          "kng-tindana",
+          "nat-royal-python"
+        ]
+      }
     },
     {
       "id": "plc-kulungugu",
@@ -2896,7 +4038,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/kulungugu/"
+      "url": "https://ghanacommons.org/places/kulungugu/",
+      "linkedFrom": {
+        "related": [
+          "cus-founders-day",
+          "lif-tawia-adamafio",
+          "lif-kobina-arku-korsah",
+          "his-kulungugu-1962",
+          "his-flagstaff-house-attack-1964",
+          "pln-kulungungu"
+        ]
+      }
     },
     {
       "id": "plc-zayaa",
@@ -2933,7 +4085,13 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/places/zayaa/"
+      "url": "https://ghanacommons.org/places/zayaa/",
+      "linkedFrom": {
+        "related": [
+          "pln-karimenga",
+          "pln-kpasenkpe"
+        ]
+      }
     },
     {
       "id": "plc-nayiri-palace",
@@ -2972,7 +4130,25 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/places/nayiri-palace/"
+      "externalIds": {
+        "wikidata": "Q138332900"
+      },
+      "url": "https://ghanacommons.org/places/nayiri-palace/",
+      "linkedFrom": {
+        "related": [
+          "plc-naa-gbewaa-shrine",
+          "plc-zayaa",
+          "plc-gbewaa-palace",
+          "plc-birimi",
+          "plc-gambaga",
+          "cus-mamprusi-nayiri-enskinment",
+          "lif-naa-gbewaa",
+          "kng-mamprugu",
+          "pln-nalerigu",
+          "pln-mankarigu",
+          "pln-namiyili"
+        ]
+      }
     },
     {
       "id": "plc-gbewaa-palace",
@@ -3015,7 +4191,34 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/gbewaa-palace/"
+      "externalIds": {
+        "wikidata": "Q65119413"
+      },
+      "url": "https://ghanacommons.org/places/gbewaa-palace/",
+      "linkedFrom": {
+        "related": [
+          "ppl-dagomba",
+          "plc-naa-gbewaa-shrine",
+          "plc-yendi-german-cemetery",
+          "rec-2019-joynews-yaa-naa-andani-funeral",
+          "rec-2019-joynews-ya-na-investiture",
+          "cus-dagomba-ya-na-enskinment",
+          "cus-dagomba-gbong-lana-regency",
+          "lif-naa-gbewaa",
+          "lif-yakubu-andani-ii",
+          "lif-gariba-ii",
+          "kng-dagbon",
+          "kng-yendi-crisis",
+          "kng-dagbon-settlement",
+          "kng-kingmakers",
+          "kng-tolon",
+          "kng-gushegu",
+          "his-battle-of-adibo",
+          "arc-dagomba-round-compound",
+          "wri-owusu-mensah-dagbon-kingmakers",
+          "wri-owusu-mensah-dagbon-regency"
+        ]
+      }
     },
     {
       "id": "plc-shiare",
@@ -3051,7 +4254,13 @@
           "year": "2013"
         }
       ],
-      "url": "https://ghanacommons.org/places/shiare/"
+      "url": "https://ghanacommons.org/places/shiare/",
+      "linkedFrom": {
+        "related": [
+          "plc-kete-krachi",
+          "nat-kyabobo-national-park"
+        ]
+      }
     },
     {
       "id": "plc-kete-krachi",
@@ -3099,7 +4308,21 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/kete-krachi/"
+      "url": "https://ghanacommons.org/places/kete-krachi/",
+      "linkedFrom": {
+        "related": [
+          "plc-shiare",
+          "cus-larteh-akonnedi",
+          "cus-krachi-dente",
+          "nat-lake-volta",
+          "lng-krache",
+          "his-german-togoland",
+          "pln-kete-krachi",
+          "pln-dentemanso",
+          "wri-ankermann-fetische-togo",
+          "wri-ntewusu-german-kete-krachi"
+        ]
+      }
     },
     {
       "id": "plc-jamestown-lighthouse",
@@ -3132,7 +4355,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/jamestown-lighthouse/"
+      "externalIds": {
+        "wikidata": "Q32945367"
+      },
+      "url": "https://ghanacommons.org/places/jamestown-lighthouse/",
+      "linkedFrom": {
+        "related": [
+          "plc-james-fort",
+          "plc-cape-st-paul-lighthouse",
+          "plc-jamestown-usshertown",
+          "plc-brazil-house",
+          "pln-jamestown"
+        ]
+      }
     },
     {
       "id": "plc-frederiksgave",
@@ -3170,7 +4405,14 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/places/frederiksgave/"
+      "url": "https://ghanacommons.org/places/frederiksgave/",
+      "linkedFrom": {
+        "related": [
+          "plc-abokobi",
+          "his-danish-gold-coast",
+          "his-danish-ban-on-slave-trade"
+        ]
+      }
     },
     {
       "id": "plc-abokobi",
@@ -3202,7 +4444,18 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/places/abokobi/"
+      "url": "https://ghanacommons.org/places/abokobi/",
+      "linkedFrom": {
+        "related": [
+          "plc-frederiksgave",
+          "plc-akropong-seminary",
+          "plc-osu-ebenezer-church",
+          "lif-carl-christian-reindorf",
+          "lif-daniel-adzei-bekoe",
+          "lif-regina-hesse",
+          "pln-abokobi"
+        ]
+      }
     },
     {
       "id": "plc-shai-hills",
@@ -3245,7 +4498,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/shai-hills/"
+      "url": "https://ghanacommons.org/places/shai-hills/",
+      "linkedFrom": {
+        "related": [
+          "plc-krobo-mountain",
+          "plc-dodowa-forest",
+          "kng-shai",
+          "kng-shai-expulsion-1892",
+          "nat-baobab",
+          "nat-shai-hills-resource-reserve",
+          "his-stone-age"
+        ]
+      }
     },
     {
       "id": "plc-krobo-mountain",
@@ -3291,7 +4555,32 @@
           "year": "2016"
         }
       ],
-      "url": "https://ghanacommons.org/places/krobo-mountain/"
+      "externalIds": {
+        "wikidata": "Q24696833",
+        "geonames": "2299092"
+      },
+      "url": "https://ghanacommons.org/places/krobo-mountain/",
+      "linkedFrom": {
+        "related": [
+          "ppl-krobo",
+          "fest-ngmayem",
+          "plc-shai-hills",
+          "plc-odumase-krobo-beads",
+          "plc-legon-archaeology-museum",
+          "plc-agomanya-market",
+          "plc-boti-falls-umbrella-rock",
+          "cus-krobo-customary-marriage",
+          "kng-krobo",
+          "kng-konor",
+          "kng-shai-expulsion-1892",
+          "kng-morck-krobo-expedition",
+          "crf-blacksmithing",
+          "lng-klogbi",
+          "pln-ningo",
+          "pln-somanya",
+          "pln-krobo-odumase"
+        ]
+      }
     },
     {
       "id": "plc-odumase-krobo-beads",
@@ -3330,7 +4619,22 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/places/odumase-krobo-beads/"
+      "url": "https://ghanacommons.org/places/odumase-krobo-beads/",
+      "linkedFrom": {
+        "related": [
+          "plc-krobo-mountain",
+          "plc-koforidua-bead-market",
+          "plc-agomanya-market",
+          "rec-2025-traditional-bead-making-ghana",
+          "rec-2025-piercing-powder-glass-beads",
+          "kng-krobo",
+          "crf-krobo-powder-glass-beads",
+          "crf-odumase-krobo",
+          "crf-cedi-beads",
+          "pln-krobo-odumase",
+          "wri-affum-beads-krobo-culture"
+        ]
+      }
     },
     {
       "id": "plc-abetifi-bosumpra",
@@ -3374,7 +4678,17 @@
           "url": "https://gmmb.gov.gh/archaeological-sites-and-other-sites-of-historical-cultural-relevance-to-ghana/"
         }
       ],
-      "url": "https://ghanacommons.org/places/abetifi-bosumpra/"
+      "url": "https://ghanacommons.org/places/abetifi-bosumpra/",
+      "linkedFrom": {
+        "related": [
+          "plc-kintampo",
+          "plc-abetifi-mission",
+          "plc-bruku-rock",
+          "nat-pra-river",
+          "his-stone-age",
+          "pln-abetifi"
+        ]
+      }
     },
     {
       "id": "plc-akropong-seminary",
@@ -3412,7 +4726,49 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/akropong-seminary/"
+      "url": "https://ghanacommons.org/places/akropong-seminary/",
+      "linkedFrom": {
+        "related": [
+          "plc-abokobi",
+          "plc-tetteh-quarshie-farm",
+          "plc-osu-ebenezer-church",
+          "plc-osu-salem",
+          "plc-abetifi-mission",
+          "plc-kyebi-presbyterian-church",
+          "plc-akropong-christ-church",
+          "rec-arion-akropong-singing-band-monyi-moho-adi",
+          "rec-harmonious-chorale-yen-ara-asaase-ni-2016",
+          "rec-2018-pce-170th",
+          "rec-2023-pce-175th",
+          "lif-carl-christian-reindorf",
+          "lif-kwabena-nketia",
+          "lif-nii-amaa-ollennu",
+          "lif-senyo-antor",
+          "lif-emmanuel-charles-quist",
+          "lif-david-asante",
+          "lif-kwame-bediako",
+          "lif-christian-baeta",
+          "lif-theophilus-opoku",
+          "lif-johann-gottlieb-christaller",
+          "lif-clement-akrofi",
+          "lif-fkd-goka",
+          "lif-emmanuel-mate-kole",
+          "lif-peter-hall",
+          "sch-agogo-presbyterian-college-of-education",
+          "sch-presbyterian-college-of-education-akropong",
+          "sch-akropong-school-for-the-blind",
+          "pln-akropong-akuapem",
+          "arc-basel-mission-houses",
+          "arc-david-asante-house",
+          "dia-west-indian-missionaries-1843",
+          "prs-eastern-star",
+          "prs-christian-messenger",
+          "wri-christaller-twi-bible-1871",
+          "wri-schott-basel-mission-gold-coast",
+          "wri-basel-mission-primary-standard-1902",
+          "wri-basel-mission-middle-standard-1904"
+        ]
+      }
     },
     {
       "id": "plc-abonse",
@@ -3457,7 +4813,13 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/places/abonse/"
+      "url": "https://ghanacommons.org/places/abonse/",
+      "linkedFrom": {
+        "related": [
+          "plc-anokye-shrine-awukugua",
+          "his-atlantic-slave-trade"
+        ]
+      }
     },
     {
       "id": "plc-anokye-shrine-awukugua",
@@ -3497,7 +4859,18 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/places/anokye-shrine-awukugua/"
+      "url": "https://ghanacommons.org/places/anokye-shrine-awukugua/",
+      "linkedFrom": {
+        "related": [
+          "plc-abonse",
+          "plc-akonnedi-shrine",
+          "plc-okomfo-anokye-sword",
+          "plc-okomfo-anokye-akoma-amafie",
+          "cus-akan-oware",
+          "lif-okomfo-anokye",
+          "kng-akuapem"
+        ]
+      }
     },
     {
       "id": "plc-tetteh-quarshie-farm",
@@ -3535,7 +4908,17 @@
           "url": "https://cocobod.gh/pages/cocoa"
         }
       ],
-      "url": "https://ghanacommons.org/places/tetteh-quarshie-farm/"
+      "url": "https://ghanacommons.org/places/tetteh-quarshie-farm/",
+      "linkedFrom": {
+        "related": [
+          "plc-aburi-botanical-gardens",
+          "plc-crig-tafo",
+          "lif-tetteh-quarshie",
+          "nat-cocoa-tree",
+          "his-cocoa-boom",
+          "pln-akuapem-mampong"
+        ]
+      }
     },
     {
       "id": "plc-akwamufie-palace",
@@ -3573,7 +4956,22 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/akwamufie-palace/"
+      "externalIds": {
+        "wikidata": "Q98399200"
+      },
+      "url": "https://ghanacommons.org/places/akwamufie-palace/",
+      "linkedFrom": {
+        "related": [
+          "plc-anum-mission",
+          "plc-adomi-bridge",
+          "plc-akosombo-dam",
+          "rec-2026-gbc-akwamu-odwira-akyi-akwasidae",
+          "kng-akwamu",
+          "kng-akwamu-seizes-christiansborg",
+          "kng-fall-of-akwamu",
+          "pln-akwamufie"
+        ]
+      }
     },
     {
       "id": "plc-akonnedi-shrine",
@@ -3615,7 +5013,14 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/places/akonnedi-shrine/"
+      "url": "https://ghanacommons.org/places/akonnedi-shrine/",
+      "linkedFrom": {
+        "related": [
+          "rec-aodl-okomfo-ataa",
+          "cus-larteh-akonnedi",
+          "lif-nana-oparebea"
+        ]
+      }
     },
     {
       "id": "plc-assin-manso",
@@ -3664,7 +5069,19 @@
           "year": "1998"
         }
       ],
-      "url": "https://ghanacommons.org/places/assin-manso/"
+      "url": "https://ghanacommons.org/places/assin-manso/",
+      "linkedFrom": {
+        "related": [
+          "plc-abonse",
+          "plc-assin-praso",
+          "kng-assin",
+          "his-atlantic-slave-trade",
+          "pln-assin-manso",
+          "dia-carson-and-crystal-reburial",
+          "dia-joseph-project",
+          "dia-year-of-return"
+        ]
+      }
     },
     {
       "id": "plc-assin-praso",
@@ -3697,7 +5114,16 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/places/assin-praso/"
+      "url": "https://ghanacommons.org/places/assin-praso/",
+      "linkedFrom": {
+        "related": [
+          "plc-assin-manso",
+          "kng-assin",
+          "nat-pra-river",
+          "pln-assin-praso",
+          "wri-brackenbury-ashanti-war"
+        ]
+      }
     },
     {
       "id": "plc-elmina-posuban",
@@ -3741,7 +5167,18 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/places/elmina-posuban/"
+      "url": "https://ghanacommons.org/places/elmina-posuban/",
+      "linkedFrom": {
+        "related": [
+          "plc-mankessim-posuban",
+          "plc-anomabu-posuban",
+          "kng-asafo",
+          "kng-edina",
+          "crf-asafo-flag-making",
+          "pln-elmina",
+          "arc-posuban"
+        ]
+      }
     },
     {
       "id": "plc-mankessim-posuban",
@@ -3780,7 +5217,21 @@
           "url": "https://visitghana.app/attractions/mankessim-posuban-shrines"
         }
       ],
-      "url": "https://ghanacommons.org/places/mankessim-posuban/"
+      "url": "https://ghanacommons.org/places/mankessim-posuban/",
+      "linkedFrom": {
+        "related": [
+          "plc-elmina-posuban",
+          "plc-nananom-mpow",
+          "plc-anomabu-posuban",
+          "plc-mankessim-market",
+          "kng-fante-confederacy",
+          "kng-asafo",
+          "kng-mankessim",
+          "nat-amisa-river",
+          "pln-mankessim",
+          "arc-posuban"
+        ]
+      }
     },
     {
       "id": "plc-dutch-cemetery-elmina",
@@ -3815,7 +5266,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/dutch-cemetery-elmina/"
+      "url": "https://ghanacommons.org/places/dutch-cemetery-elmina/",
+      "linkedFrom": {
+        "related": [
+          "plc-elmina-java-museum",
+          "plc-st-joseph-basilica-elmina",
+          "lif-kobina-gyan",
+          "his-dutch-gold-coast"
+        ]
+      }
     },
     {
       "id": "plc-yaa-asantewaa-museum",
@@ -3856,7 +5315,23 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/places/yaa-asantewaa-museum/"
+      "externalIds": {
+        "wikidata": "Q2585962"
+      },
+      "url": "https://ghanacommons.org/places/yaa-asantewaa-museum/",
+      "linkedFrom": {
+        "related": [
+          "plc-kumasi-fort",
+          "plc-besease-shrine",
+          "rec-2018-bbc-yaa-asantewaa",
+          "lif-yaa-asantewaa",
+          "kng-yaa-asantewaa-war",
+          "kng-ohemmaa",
+          "kng-ejisu",
+          "pln-ejisu",
+          "mny-twenty-cedis-1986"
+        ]
+      }
     },
     {
       "id": "plc-okomfo-anokye-sword",
@@ -3897,7 +5372,19 @@
           "url": "https://www.atlasobscura.com/places/sword-of-okomfo-anokye"
         }
       ],
-      "url": "https://ghanacommons.org/places/okomfo-anokye-sword/"
+      "url": "https://ghanacommons.org/places/okomfo-anokye-sword/",
+      "linkedFrom": {
+        "related": [
+          "plc-anokye-shrine-awukugua",
+          "plc-feyiase",
+          "plc-breman-royal-mausoleum",
+          "plc-okomfo-anokye-akoma-amafie",
+          "plc-antoa-nyamaa",
+          "lif-osei-tutu",
+          "lif-okomfo-anokye",
+          "kng-asante"
+        ]
+      }
     },
     {
       "id": "plc-ntonso",
@@ -3938,7 +5425,36 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/ntonso/"
+      "externalIds": {
+        "wikidata": "Q106962977"
+      },
+      "url": "https://ghanacommons.org/places/ntonso/",
+      "linkedFrom": {
+        "related": [
+          "plc-adanwomase",
+          "plc-ahwiaa",
+          "plc-krofofrom",
+          "plc-sakora-wonoo",
+          "rec-2024-designing-kente-bonwire",
+          "rec-2019-adinkra-printing-ntonso",
+          "rec-2021-pounding-bark-adinkra-dye-ntonso",
+          "rec-2021-calabash-adinkra-stamps-ntonso",
+          "cus-akan-ayie",
+          "crf-adinkra-printing",
+          "crf-ntonso",
+          "crf-boakye-adinkra-family",
+          "clo-adinkra-funeral-colours",
+          "clo-kwasiada-adinkra",
+          "clo-ohene-ko-hia",
+          "clo-makoma-mu-tofe",
+          "clo-kontonkrowi-adinkra",
+          "clo-bowdich-adinkra-cloth",
+          "clo-leiden-adinkra-cloth",
+          "clo-ntiamu-ntoma",
+          "pln-ntonso",
+          "wri-mato-clothed-in-symbols"
+        ]
+      }
     },
     {
       "id": "plc-adanwomase",
@@ -3985,7 +5501,41 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/places/adanwomase/"
+      "url": "https://ghanacommons.org/places/adanwomase/",
+      "linkedFrom": {
+        "related": [
+          "plc-ntonso",
+          "plc-sakora-wonoo",
+          "rec-2010-kente-tailor-adanwomase",
+          "rec-2013-kente-weaving-adanwomase",
+          "crf-asante-kente-weaving",
+          "crf-adanwomase",
+          "clo-sika-futuro",
+          "clo-abusua-ye-dom",
+          "clo-toku-kra-ntoma",
+          "clo-wofro-dua-pa-a",
+          "clo-kyeretwie",
+          "clo-akyempem",
+          "clo-nyankonton",
+          "clo-asasia",
+          "clo-ahwepan",
+          "clo-topreko",
+          "clo-faprenu",
+          "clo-adwini-si-adwini-so",
+          "clo-mmeeda",
+          "clo-kyemfere",
+          "clo-nkontompo-ntama",
+          "clo-tikoro-nko-agyina",
+          "clo-wonya-wo-ho-a-wonnye-dehyee",
+          "clo-obi-te-obi-so",
+          "clo-mmaa-ma",
+          "clo-nkyimkyim-adwenasa",
+          "clo-kente-colour-classes",
+          "clo-kente-colours",
+          "clo-funeral-kente",
+          "pln-adanwomase"
+        ]
+      }
     },
     {
       "id": "plc-ahwiaa",
@@ -4028,7 +5578,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/ahwiaa/"
+      "url": "https://ghanacommons.org/places/ahwiaa/",
+      "linkedFrom": {
+        "related": [
+          "plc-ntonso",
+          "plc-krofofrom",
+          "plc-aburi-craft-village",
+          "rec-2023-ahwiaa-wood-carver",
+          "crf-stool-carving",
+          "crf-ahwiaa",
+          "pln-ahwiaa"
+        ]
+      }
     },
     {
       "id": "plc-atorkor",
@@ -4064,7 +5625,13 @@
           "url": "https://www.adfatorkor.org/about-atorkor/"
         }
       ],
-      "url": "https://ghanacommons.org/places/atorkor/"
+      "url": "https://ghanacommons.org/places/atorkor/",
+      "linkedFrom": {
+        "related": [
+          "kng-anlo",
+          "his-atlantic-slave-trade"
+        ]
+      }
     },
     {
       "id": "plc-cape-st-paul-lighthouse",
@@ -4101,6 +5668,10 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q16256473",
+        "geonames": "11808898"
+      },
       "url": "https://ghanacommons.org/places/cape-st-paul-lighthouse/"
     },
     {
@@ -4136,7 +5707,22 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/kpetoe/"
+      "url": "https://ghanacommons.org/places/kpetoe/",
+      "linkedFrom": {
+        "related": [
+          "plc-agbozume",
+          "plc-volta-regional-museum",
+          "plc-tafi-abuife",
+          "plc-sakora-wonoo",
+          "rec-2019-kente-weaving-centre-agotime-kpetoe",
+          "flm-amenus-child",
+          "lif-juliana-azumah-mensah",
+          "crf-ewe-kente-weaving",
+          "crf-agotime-kpetoe",
+          "lng-agotime",
+          "pln-kpetoe"
+        ]
+      }
     },
     {
       "id": "plc-agbozume",
@@ -4173,7 +5759,17 @@
           "url": "https://agbozumekenteweavers.org/about-us/"
         }
       ],
-      "url": "https://ghanacommons.org/markets/agbozume/"
+      "url": "https://ghanacommons.org/markets/agbozume/",
+      "linkedFrom": {
+        "related": [
+          "plc-kpetoe",
+          "plc-tafi-abuife",
+          "plc-nogokpo",
+          "rec-2023-nfb-kente-unesco-nomination",
+          "crf-ewe-kente-weaving",
+          "crf-agbozume"
+        ]
+      }
     },
     {
       "id": "plc-kpando-pottery",
@@ -4208,7 +5804,15 @@
           "year": "2016"
         }
       ],
-      "url": "https://ghanacommons.org/places/kpando-pottery/"
+      "url": "https://ghanacommons.org/places/kpando-pottery/",
+      "linkedFrom": {
+        "related": [
+          "plc-vume",
+          "plc-kpando-market",
+          "crf-vume-pottery",
+          "pln-kpando"
+        ]
+      }
     },
     {
       "id": "plc-vume",
@@ -4248,7 +5852,17 @@
           "url": "https://www.thecalabashhub.com/vume-pottery/"
         }
       ],
-      "url": "https://ghanacommons.org/places/vume/"
+      "url": "https://ghanacommons.org/places/vume/",
+      "linkedFrom": {
+        "related": [
+          "ppl-vume",
+          "plc-kpando-pottery",
+          "rec-ahelegbe-vume-pottery",
+          "rec-2013-vume-pottery",
+          "crf-vume-pottery",
+          "pln-vume"
+        ]
+      }
     },
     {
       "id": "plc-amedzofe",
@@ -4285,7 +5899,17 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/places/amedzofe/"
+      "url": "https://ghanacommons.org/places/amedzofe/",
+      "linkedFrom": {
+        "related": [
+          "plc-likpe-caves",
+          "plc-volta-regional-museum",
+          "lif-senyo-antor",
+          "sch-evangelical-presbyterian-college-of-education-amedzofe",
+          "his-german-togoland",
+          "pln-amedzofe"
+        ]
+      }
     },
     {
       "id": "plc-begho",
@@ -4330,7 +5954,28 @@
           "url": "https://gmmb.gov.gh/archaeological-sites-and-other-sites-of-historical-cultural-relevance-to-ghana/"
         }
       ],
-      "url": "https://ghanacommons.org/places/begho/"
+      "url": "https://ghanacommons.org/places/begho/",
+      "linkedFrom": {
+        "related": [
+          "ppl-bono",
+          "ppl-ligbi",
+          "ppl-nsoatre",
+          "plc-bono-manso",
+          "plc-kintampo",
+          "plc-legon-archaeology-museum",
+          "kng-bono-manso",
+          "kng-gonja",
+          "kng-bole",
+          "kng-gyaman",
+          "kng-wenchi",
+          "kng-aowin",
+          "crf-asante-kente-weaving",
+          "lng-ligbi",
+          "his-northern-gold-trade",
+          "his-asante-conquest-of-bono-1723",
+          "pln-old-tafo"
+        ]
+      }
     },
     {
       "id": "plc-busia-mausoleum",
@@ -4370,7 +6015,14 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/places/busia-mausoleum/"
+      "url": "https://ghanacommons.org/places/busia-mausoleum/",
+      "linkedFrom": {
+        "related": [
+          "plc-kwaku-firi-shrine",
+          "lif-ka-busia",
+          "his-second-republic"
+        ]
+      }
     },
     {
       "id": "plc-kwaku-firi-shrine",
@@ -4405,7 +6057,15 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/places/kwaku-firi-shrine/"
+      "url": "https://ghanacommons.org/places/kwaku-firi-shrine/",
+      "linkedFrom": {
+        "related": [
+          "plc-busia-mausoleum",
+          "kng-techiman",
+          "nat-west-african-crocodile",
+          "nat-odum"
+        ]
+      }
     },
     {
       "id": "plc-bono-manso",
@@ -4449,7 +6109,26 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/bono-manso/"
+      "externalIds": {
+        "wikidata": "Q134373893"
+      },
+      "url": "https://ghanacommons.org/places/bono-manso/",
+      "linkedFrom": {
+        "related": [
+          "plc-begho",
+          "plc-boabeng-fiema",
+          "plc-forikrom-boten",
+          "plc-techiman-market",
+          "dnc-fontomfrom",
+          "lif-opoku-ware",
+          "his-northern-gold-trade",
+          "pln-techiman",
+          "pln-agyina",
+          "pln-yefri",
+          "pln-manso",
+          "pln-kramokrom"
+        ]
+      }
     },
     {
       "id": "plc-kintampo",
@@ -4495,7 +6174,22 @@
           "year": "2005"
         }
       ],
-      "url": "https://ghanacommons.org/places/kintampo/"
+      "url": "https://ghanacommons.org/places/kintampo/",
+      "linkedFrom": {
+        "related": [
+          "plc-abetifi-bosumpra",
+          "plc-begho",
+          "plc-legon-archaeology-museum",
+          "plc-birimi",
+          "plc-kintampo-waterfalls",
+          "plc-kintampo-market",
+          "kng-nkoranza",
+          "his-stone-age",
+          "his-kintampo-complex",
+          "pln-kintampo",
+          "pln-ntereso"
+        ]
+      }
     },
     {
       "id": "plc-boabeng-fiema",
@@ -4533,7 +6227,20 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/boabeng-fiema/"
+      "externalIds": {
+        "wikidata": "Q997322"
+      },
+      "url": "https://ghanacommons.org/places/boabeng-fiema/",
+      "linkedFrom": {
+        "related": [
+          "plc-buoyem",
+          "plc-kintampo-waterfalls",
+          "plc-tafi-atome",
+          "nat-mona-monkey",
+          "nat-colobus-monkey",
+          "nat-jachie-sacred-grove"
+        ]
+      }
     },
     {
       "id": "plc-buoyem",
@@ -4565,7 +6272,17 @@
           "url": "https://www.ncrc-ghana.org/buoyemhome/"
         }
       ],
-      "url": "https://ghanacommons.org/places/buoyem/"
+      "url": "https://ghanacommons.org/places/buoyem/",
+      "linkedFrom": {
+        "related": [
+          "plc-boabeng-fiema",
+          "plc-forikrom-boten",
+          "plc-kintampo-waterfalls",
+          "plc-malshegu-grove",
+          "nat-fruit-bat",
+          "nat-jachie-sacred-grove"
+        ]
+      }
     },
     {
       "id": "plc-forikrom-boten",
@@ -4607,7 +6324,13 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/places/forikrom-boten/"
+      "url": "https://ghanacommons.org/places/forikrom-boten/",
+      "linkedFrom": {
+        "related": [
+          "plc-bono-manso",
+          "plc-buoyem"
+        ]
+      }
     },
     {
       "id": "plc-mim-bour",
@@ -4634,7 +6357,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/mim-bour/"
+      "externalIds": {
+        "wikidata": "Q108240412"
+      },
+      "url": "https://ghanacommons.org/places/mim-bour/",
+      "linkedFrom": {
+        "related": [
+          "fest-akwansramu-mim",
+          "kng-ahafo",
+          "pln-mim"
+        ]
+      }
     },
     {
       "id": "plc-house-of-israel-synagogue",
@@ -4672,7 +6405,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/house-of-israel-synagogue/"
+      "url": "https://ghanacommons.org/places/house-of-israel-synagogue/",
+      "linkedFrom": {
+        "related": [
+          "plc-nyamedua-nyamebekyere",
+          "plc-bahai-centre-accra"
+        ]
+      }
     },
     {
       "id": "plc-nyamedua-nyamebekyere",
@@ -4705,7 +6444,14 @@
           "url": "https://www.swma.gov.gh/copy-of-articles"
         }
       ],
-      "url": "https://ghanacommons.org/places/nyamedua-nyamebekyere/"
+      "url": "https://ghanacommons.org/places/nyamedua-nyamebekyere/",
+      "linkedFrom": {
+        "related": [
+          "plc-house-of-israel-synagogue",
+          "plc-okomfo-anokye-akoma-amafie",
+          "plc-sefwi-boako-tortoise-forest"
+        ]
+      }
     },
     {
       "id": "plc-likpe-caves",
@@ -4739,7 +6485,18 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/places/likpe-caves/"
+      "url": "https://ghanacommons.org/places/likpe-caves/",
+      "linkedFrom": {
+        "related": [
+          "plc-amedzofe",
+          "plc-akpafu-todzi",
+          "lng-sekpele",
+          "pln-hohoe",
+          "pln-likpe-koforidua",
+          "pln-likpe-mate",
+          "pln-likpe-todome"
+        ]
+      }
     },
     {
       "id": "plc-akpafu-todzi",
@@ -4778,7 +6535,18 @@
           "year": "1916"
         }
       ],
-      "url": "https://ghanacommons.org/places/akpafu-todzi/"
+      "url": "https://ghanacommons.org/places/akpafu-todzi/",
+      "linkedFrom": {
+        "related": [
+          "plc-likpe-caves",
+          "lng-siwu",
+          "his-early-iron-age",
+          "pln-akpafu-mempeasem",
+          "pln-akpafu-odomi",
+          "pln-akpafu-todzi",
+          "wri-schosser-akpafu"
+        ]
+      }
     },
     {
       "id": "plc-sankana-caves",
@@ -4825,7 +6593,12 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/places/sankana-caves/"
+      "url": "https://ghanacommons.org/places/sankana-caves/",
+      "linkedFrom": {
+        "related": [
+          "pln-sankana"
+        ]
+      }
     },
     {
       "id": "plc-yendi-german-cemetery",
@@ -4858,7 +6631,16 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/places/yendi-german-cemetery/"
+      "url": "https://ghanacommons.org/places/yendi-german-cemetery/",
+      "linkedFrom": {
+        "related": [
+          "plc-yendi-market",
+          "kng-dagbon",
+          "his-german-togoland",
+          "his-battle-of-adibo",
+          "pln-yendi"
+        ]
+      }
     },
     {
       "id": "plc-upper-east-museum",
@@ -4895,7 +6677,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/upper-east-museum/"
+      "externalIds": {
+        "wikidata": "Q16267978"
+      },
+      "url": "https://ghanacommons.org/places/upper-east-museum/",
+      "linkedFrom": {
+        "related": [
+          "plc-national-museum",
+          "crf-bolgatanga"
+        ]
+      }
     },
     {
       "id": "plc-volta-regional-museum",
@@ -4931,7 +6722,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/volta-regional-museum/"
+      "externalIds": {
+        "wikidata": "Q1282665"
+      },
+      "url": "https://ghanacommons.org/places/volta-regional-museum/",
+      "linkedFrom": {
+        "related": [
+          "plc-national-museum",
+          "lif-grace-kwami",
+          "his-british-togoland"
+        ]
+      }
     },
     {
       "id": "plc-national-museum",
@@ -4977,7 +6778,24 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/places/national-museum/"
+      "externalIds": {
+        "wikidata": "Q1967472"
+      },
+      "url": "https://ghanacommons.org/places/national-museum/",
+      "linkedFrom": {
+        "related": [
+          "plc-museum-science-technology",
+          "plc-nkrumah-memorial-park",
+          "plc-holy-spirit-cathedral-accra",
+          "plc-national-theatre",
+          "plc-legon-archaeology-museum",
+          "plc-achimota-school",
+          "lif-kofi-antubam",
+          "lif-grace-kwami",
+          "his-stone-age",
+          "arc-drake-and-lasdun"
+        ]
+      }
     },
     {
       "id": "plc-museum-science-technology",
@@ -5016,7 +6834,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/museum-science-technology/"
+      "externalIds": {
+        "wikidata": "Q98077924"
+      },
+      "url": "https://ghanacommons.org/places/museum-science-technology/",
+      "linkedFrom": {
+        "related": [
+          "fest-knust-end-of-year-exhibition",
+          "arc-daniel-kpodo-tay"
+        ]
+      }
     },
     {
       "id": "plc-nkrumah-memorial-park",
@@ -5055,7 +6882,33 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/places/nkrumah-memorial-park/"
+      "url": "https://ghanacommons.org/places/nkrumah-memorial-park/",
+      "linkedFrom": {
+        "related": [
+          "plc-black-star-square",
+          "plc-padmore-library",
+          "plc-dubois-centre",
+          "plc-28-february-cenotaph",
+          "plc-canaan-lodge",
+          "plc-nkroful-nkrumah-birthplace",
+          "plc-peduase-lodge",
+          "rec-1949-pathe-durbar-at-accra",
+          "rec-1957-sean-graham-freedom-for-ghana",
+          "rec-1957-movietone-ghanas-great-day",
+          "rec-1957-huntley-nkrumah-addresses-crowds",
+          "rec-1957-nkrumah-midnight-speech-park",
+          "cus-founders-day",
+          "lif-kwame-nkrumah",
+          "lif-fathia-nkrumah",
+          "dat-tourism-surveys",
+          "his-independence-day",
+          "his-independence-speech-1957",
+          "arc-don-arthur",
+          "mny-two-cedis-2010",
+          "mny-heritage-two-hundred-cedis",
+          "dia-carson-and-crystal-reburial"
+        ]
+      }
     },
     {
       "id": "plc-black-star-square",
@@ -5099,7 +6952,50 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/black-star-square/"
+      "url": "https://ghanacommons.org/places/black-star-square/",
+      "linkedFrom": {
+        "related": [
+          "plc-nkrumah-memorial-park",
+          "plc-padmore-library",
+          "plc-national-theatre",
+          "plc-28-february-cenotaph",
+          "rec-1957-usia-and-now-tomorrow",
+          "rec-1957-sean-graham-freedom-for-ghana",
+          "rec-1957-huntley-flag-raising",
+          "rec-1957-universal-a-new-nation",
+          "rec-1961-pathe-queens-tour-cuts-5",
+          "rec-1961-movietone-royal-tour-ghana",
+          "rec-1962-pathe-mikoyan-in-ghana",
+          "rec-1964-ap-nkrumah-file-film",
+          "rec-1964-ap-background-roundup-ghana",
+          "rec-1967-ap-ghana-search-for-democracy",
+          "rec-1998-clinton-independence-square",
+          "rec-2012-ap-mills-state-funeral",
+          "rec-2017-ap-akufo-addo-sworn-in",
+          "rec-2022-ap-economic-crisis",
+          "rec-2025-ap-mahama-sworn-in",
+          "rec-1957-nkrumah-midnight-speech-park",
+          "cus-independence-day-parade",
+          "cus-republic-day",
+          "lif-kwame-nkrumah",
+          "lif-saka-acquaye",
+          "lif-mike-eghan",
+          "dat-tourism-surveys",
+          "his-independence-day",
+          "his-queen-visit-1961",
+          "arc-victor-adegbite",
+          "arc-supreme-court-accra",
+          "arc-national-cathedral-ghana",
+          "arc-aicc",
+          "mny-first-cedi-notes-1965",
+          "mny-ten-thousand-cedis-2002",
+          "mny-ten-shillings-1958",
+          "dia-independence-1957-african-american-guests",
+          "dia-marcus-garvey",
+          "dia-soul-to-soul",
+          "wri-lentz-ghana-national-days"
+        ]
+      }
     },
     {
       "id": "plc-holy-trinity-cathedral-accra",
@@ -5138,7 +7034,21 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/holy-trinity-cathedral-accra/"
+      "externalIds": {
+        "wikidata": "Q9710080"
+      },
+      "url": "https://ghanacommons.org/places/holy-trinity-cathedral-accra/",
+      "linkedFrom": {
+        "related": [
+          "plc-wesley-cathedral-accra",
+          "plc-holy-spirit-cathedral-accra",
+          "plc-accra-general-post-office",
+          "lif-nii-kojo-ababio-v",
+          "sch-accra-high-school",
+          "his-prince-of-wales-visit-1925",
+          "arc-national-cathedral-ghana"
+        ]
+      }
     },
     {
       "id": "plc-wesley-cathedral-accra",
@@ -5170,7 +7080,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/wesley-cathedral-accra/"
+      "url": "https://ghanacommons.org/places/wesley-cathedral-accra/",
+      "linkedFrom": {
+        "related": [
+          "plc-holy-trinity-cathedral-accra",
+          "lif-thomas-birch-freeman"
+        ]
+      }
     },
     {
       "id": "plc-holy-spirit-cathedral-accra",
@@ -5201,7 +7117,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/holy-spirit-cathedral-accra/"
+      "externalIds": {
+        "wikidata": "Q3663658"
+      },
+      "url": "https://ghanacommons.org/places/holy-spirit-cathedral-accra/",
+      "linkedFrom": {
+        "related": [
+          "rec-1961-pathe-ghana-greets-the-queen-1",
+          "lif-charles-palmer-buckle"
+        ]
+      }
     },
     {
       "id": "plc-osu-ebenezer-church",
@@ -5234,7 +7159,26 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/osu-ebenezer-church/"
+      "externalIds": {
+        "wikidata": "Q48800296"
+      },
+      "url": "https://ghanacommons.org/places/osu-ebenezer-church/",
+      "linkedFrom": {
+        "related": [
+          "plc-osu-salem",
+          "plc-akropong-christ-church",
+          "plc-osu-night-market",
+          "cus-church-harvest",
+          "mus-choral-music",
+          "lif-carl-christian-reindorf",
+          "lif-matilda-clerk",
+          "lif-pauline-clerk",
+          "lif-nicholas-timothy-clerk",
+          "lif-carl-henry-clerk",
+          "pln-osu",
+          "prs-presbyterian-book-depot"
+        ]
+      }
     },
     {
       "id": "plc-padmore-library",
@@ -5266,7 +7210,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/padmore-library/"
+      "externalIds": {
+        "wikidata": "Q68652530"
+      },
+      "url": "https://ghanacommons.org/places/padmore-library/",
+      "linkedFrom": {
+        "related": [
+          "plc-dubois-centre",
+          "his-manchester-congress-1945",
+          "dia-george-padmore"
+        ]
+      }
     },
     {
       "id": "plc-makola-market",
@@ -5298,7 +7252,150 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/makola-market/"
+      "externalIds": {
+        "wikidata": "Q6739865"
+      },
+      "url": "https://ghanacommons.org/markets/makola-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-accra-central-station",
+          "plc-abossey-okai-mosque",
+          "plc-accra-general-post-office",
+          "plc-agbogbloshie-market",
+          "plc-kaneshie-market",
+          "plc-kantamanto-market",
+          "rec-1961-movietone-royal-tour-cuts-1",
+          "rec-1961-pathe-accra-acclaims-queen",
+          "spt-samuel-takyi",
+          "flm-kejetia-vs-makola",
+          "lif-jerry-rawlings",
+          "crf-wax-print-making",
+          "his-boycott-1948",
+          "his-makola-demolition-1979",
+          "wrd-kalabule",
+          "wrd-husband",
+          "wrd-kayayei",
+          "clo-akyekyedee-akyi",
+          "clo-akonfem",
+          "clo-efie-mmosea",
+          "clo-ahwedepo",
+          "clo-highlife-print",
+          "clo-bonsu",
+          "clo-gramophone",
+          "clo-sika-wo-ntaban",
+          "clo-se-wobeka-me-ho-asem",
+          "clo-nsubura",
+          "clo-akofena-print",
+          "clo-sitea-bekum-droba",
+          "clo-akuffo",
+          "clo-kotoko",
+          "clo-abc-print",
+          "clo-konko-ahaban",
+          "clo-owuo-atwedee",
+          "clo-ahenfie",
+          "clo-okwan-a-yereko",
+          "clo-krakas",
+          "clo-nyame-bekyere",
+          "clo-abofra-bo-nwa",
+          "clo-afe-bi-ye-asane",
+          "clo-kwadusa",
+          "clo-aniwa",
+          "clo-okunu-pa",
+          "clo-yaw-donkor",
+          "clo-ses-botlos",
+          "clo-dua-koro",
+          "clo-wadoe-nti",
+          "clo-obaatampa-wode-yen-gyaa-hwan",
+          "clo-ani-bere-print",
+          "clo-obiara-ba-nye",
+          "clo-salad",
+          "clo-ama-serwaa",
+          "clo-yeade-kesee",
+          "clo-mako-nyinaa",
+          "clo-se-asa",
+          "clo-ananse-ntentan-print",
+          "clo-odehyee-nsu",
+          "clo-odo-blade",
+          "clo-akoko-baatan-ne-ne-mma",
+          "clo-papaye-asa",
+          "clo-ahwene-pa-nkasa",
+          "clo-dee-onyame-aye",
+          "clo-obaa-pa",
+          "clo-senchi-bridge",
+          "clo-wafa-me-nwa",
+          "clo-abankaba",
+          "clo-aben-wo-ha",
+          "clo-awaree-nni-taem",
+          "clo-awuo-ye",
+          "clo-kumkum-bhagya",
+          "clo-wosere-kyere-me-kwa",
+          "clo-mede-me-se",
+          "clo-konkonsani-bebre",
+          "clo-aboa-bi-beka-wo",
+          "clo-wo-nsa-akyi",
+          "clo-obaatan-na-onim",
+          "clo-ketepa",
+          "clo-nsasawa",
+          "clo-meho-yefe",
+          "clo-enka-me-nhye",
+          "clo-woko-awaree-bisa",
+          "clo-nkrumah-pencil",
+          "clo-koforidua-flowers",
+          "clo-adukuro-mu-nsuo",
+          "clo-odehyee-kyiniie",
+          "clo-blocks",
+          "clo-nipa-tire",
+          "clo-huhuuhu",
+          "clo-achimota-print",
+          "clo-ada-asafotufiam-print",
+          "clo-mecca-print",
+          "clo-gbedzevo",
+          "clo-suklikpe",
+          "clo-gabati",
+          "clo-xexemeleve",
+          "clo-nutsumenyeaziwoklenao",
+          "clo-biaafeameta",
+          "clo-klogo",
+          "clo-hagla",
+          "clo-nutsunyuimakpode",
+          "clo-agbeno-xevi",
+          "clo-kplokowome",
+          "clo-yevuba",
+          "clo-ale-nku",
+          "clo-atrakpui",
+          "clo-ebunuto-nu",
+          "clo-deafeamekpo",
+          "clo-tro-gbo",
+          "clo-ginger",
+          "clo-makeva",
+          "clo-felicia",
+          "clo-angelina",
+          "clo-abobotolegome",
+          "clo-xevivo",
+          "clo-ewe-plain-cloths",
+          "clo-tsigavo",
+          "clo-vumedo",
+          "clo-abee-makola",
+          "clo-shito",
+          "clo-akpaki-ke-enaano",
+          "clo-mango-leaves",
+          "clo-ye-kasa-wu",
+          "clo-sanga-do",
+          "clo-koli",
+          "clo-ludu-dice",
+          "clo-lipstick",
+          "clo-city-hotel",
+          "clo-akosombo-kanea",
+          "clo-oboo-fa-dadee-fa",
+          "clo-fellow-ghanaians",
+          "clo-printex",
+          "clo-naming-wax-prints",
+          "clo-classic-and-contemporary-prints",
+          "pln-makola",
+          "mny-heritage-one-cedi",
+          "wri-hendriks-makola-market-queens"
+        ]
+      }
     },
     {
       "id": "plc-jamestown-usshertown",
@@ -5333,7 +7430,41 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/jamestown-usshertown/"
+      "url": "https://ghanacommons.org/places/jamestown-usshertown/",
+      "linkedFrom": {
+        "related": [
+          "plc-wesley-cathedral-accra",
+          "plc-makola-market",
+          "plc-accra-central-station",
+          "plc-korle-lagoon",
+          "plc-brazil-house",
+          "plc-ayawaso",
+          "plc-accra-general-post-office",
+          "plc-bukom-boxing-arena",
+          "rec-2020-voa-jamestown-harbour",
+          "rec-1999-toprank-de-la-hoya-quartey",
+          "cus-ga-mantse-and-wulomo",
+          "spt-ike-quartey",
+          "spt-dk-poison",
+          "spt-roy-ankrah",
+          "spt-accra-turf-club",
+          "lif-james-barnor",
+          "lif-felicia-abban",
+          "his-capital-moves-to-accra",
+          "his-accra-earthquake-1939",
+          "pln-accra",
+          "pln-jamestown",
+          "pln-ussher-town",
+          "arc-ga-family-house",
+          "arc-tabom-afro-brazilian-house",
+          "arc-afropean-architecture",
+          "arc-franklin-house-jamestown",
+          "prs-accra-herald",
+          "wri-salm-bukom-boys",
+          "wri-ga-mashie-boxing-heritage",
+          "wri-botchway-boxing-is-no-cakewalk"
+        ]
+      }
     },
     {
       "id": "plc-accra-central-station",
@@ -5366,7 +7497,21 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/accra-central-station/"
+      "externalIds": {
+        "wikidata": "Q65053142"
+      },
+      "url": "https://ghanacommons.org/places/accra-central-station/",
+      "linkedFrom": {
+        "related": [
+          "plc-makola-market",
+          "plc-sekondi-railway-station",
+          "plc-kumasi-railway-station",
+          "plc-kantamanto-market",
+          "his-western-railway-1903",
+          "his-eastern-railway-1923",
+          "arc-colonial-civic-classical"
+        ]
+      }
     },
     {
       "id": "plc-national-theatre",
@@ -5399,7 +7544,40 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/national-theatre/"
+      "externalIds": {
+        "wikidata": "Q6978924"
+      },
+      "url": "https://ghanacommons.org/places/national-theatre/",
+      "linkedFrom": {
+        "related": [
+          "plc-efua-sutherland-childrens-park",
+          "rec-2020-national-theatre-arrow-of-god",
+          "rec-gbc-key-soap-concert-party-who-is-who",
+          "mus-azonto",
+          "mus-bernard-woma",
+          "mus-pan-african-orchestra",
+          "mus-accra-arts-centre",
+          "mus-national-symphony-orchestra",
+          "mus-newlove-annan",
+          "mus-awurama-badu",
+          "flm-agya-koo",
+          "flm-bob-cole",
+          "flm-concert-party",
+          "flm-drama-studio",
+          "flm-abibigromma",
+          "flm-key-soap-concert-party",
+          "flm-david-dontoh",
+          "dnc-azonto",
+          "lif-efua-sutherland",
+          "lif-kwabena-nketia",
+          "lif-efo-kodjo-mawugbe",
+          "lif-mohammed-ben-abdallah",
+          "lif-yaw-asare",
+          "mny-twenty-thousand-cedis-2002",
+          "mny-heritage-twenty-cedis",
+          "prs-graphic-showbiz"
+        ]
+      }
     },
     {
       "id": "plc-kane-kwei-workshop",
@@ -5433,7 +7611,23 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/kane-kwei-workshop/"
+      "externalIds": {
+        "wikidata": "Q2474271"
+      },
+      "url": "https://ghanacommons.org/places/kane-kwei-workshop/",
+      "linkedFrom": {
+        "related": [
+          "cus-ga-yala",
+          "mus-guy-warren",
+          "lif-seth-kane-kwei",
+          "crf-figurative-coffins",
+          "crf-teshie",
+          "crf-kane-kwei-carpentry-workshop",
+          "crf-eric-adjetey-anang",
+          "wri-tschumi-concealed-art",
+          "wri-bonetti-abebu-adekai"
+        ]
+      }
     },
     {
       "id": "plc-hindu-monastery-africa",
@@ -5462,7 +7656,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/hindu-monastery-africa/"
+      "externalIds": {
+        "wikidata": "Q45905912"
+      },
+      "url": "https://ghanacommons.org/places/hindu-monastery-africa/",
+      "linkedFrom": {
+        "related": [
+          "plc-bahai-centre-accra",
+          "lif-swami-ghanananda"
+        ]
+      }
     },
     {
       "id": "plc-korle-lagoon",
@@ -5494,7 +7697,22 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/korle-lagoon/"
+      "externalIds": {
+        "wikidata": "Q65040512"
+      },
+      "url": "https://ghanacommons.org/places/korle-lagoon/",
+      "linkedFrom": {
+        "related": [
+          "plc-jamestown-usshertown",
+          "plc-agbogbloshie-market",
+          "plc-bukom-boxing-arena",
+          "cus-ga-wulomo-jemawoji",
+          "his-korle-bu-1923",
+          "pln-korle-gonno",
+          "pln-korle-bu",
+          "arc-korle-bu-hospital"
+        ]
+      }
     },
     {
       "id": "plc-dodowa-forest",
@@ -5528,7 +7746,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/dodowa-forest/"
+      "url": "https://ghanacommons.org/places/dodowa-forest/",
+      "linkedFrom": {
+        "related": [
+          "nat-baobab",
+          "pln-katamanso",
+          "pln-dodowa"
+        ]
+      }
     },
     {
       "id": "plc-abossey-okai-mosque",
@@ -5564,7 +7789,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/abossey-okai-mosque/"
+      "externalIds": {
+        "wikidata": "Q124166888"
+      },
+      "url": "https://ghanacommons.org/places/abossey-okai-mosque/",
+      "linkedFrom": {
+        "related": [
+          "plc-ghana-national-mosque",
+          "plc-kumasi-central-mosque",
+          "plc-madina-central-mosque",
+          "lif-osman-sharubutu"
+        ]
+      }
     },
     {
       "id": "plc-ghana-national-mosque",
@@ -5593,7 +7829,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/ghana-national-mosque/"
+      "externalIds": {
+        "wikidata": "Q105555389"
+      },
+      "url": "https://ghanacommons.org/places/ghana-national-mosque/",
+      "linkedFrom": {
+        "related": [
+          "fest-eid-ul-fitr-ghana",
+          "fest-eid-ul-adha-ghana",
+          "plc-abossey-okai-mosque",
+          "plc-madina-central-mosque",
+          "lif-osman-sharubutu"
+        ]
+      }
     },
     {
       "id": "plc-elmina-java-museum",
@@ -5625,7 +7873,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/elmina-java-museum/"
+      "externalIds": {
+        "wikidata": "Q15045463"
+      },
+      "url": "https://ghanacommons.org/places/elmina-java-museum/",
+      "linkedFrom": {
+        "related": [
+          "plc-fort-java",
+          "his-dutch-gold-coast",
+          "pln-elmina",
+          "dia-belanda-hitam"
+        ]
+      }
     },
     {
       "id": "plc-fosu-lagoon",
@@ -5656,7 +7915,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/fosu-lagoon/"
+      "externalIds": {
+        "wikidata": "Q96378237"
+      },
+      "url": "https://ghanacommons.org/places/fosu-lagoon/",
+      "linkedFrom": {
+        "related": [
+          "food-ampatoa",
+          "plc-gothic-house-cape-coast"
+        ]
+      }
     },
     {
       "id": "plc-muni-lagoon",
@@ -5687,7 +7955,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/muni-lagoon/"
+      "url": "https://ghanacommons.org/places/muni-lagoon/",
+      "linkedFrom": {
+        "related": [
+          "plc-penkye-otu-shrine",
+          "nat-ayensu-river",
+          "lng-awutu",
+          "dia-pan-african-heritage-museum"
+        ]
+      }
     },
     {
       "id": "plc-nananom-mpow",
@@ -5717,7 +7993,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/nananom-mpow/"
+      "url": "https://ghanacommons.org/places/nananom-mpow/",
+      "linkedFrom": {
+        "related": [
+          "plc-mankessim-market",
+          "kng-fante-confederacy",
+          "kng-mankessim",
+          "kng-nkusukum",
+          "nat-amisa-river",
+          "pln-mankessim",
+          "pln-obidan"
+        ]
+      }
     },
     {
       "id": "plc-kotokuraba-market",
@@ -5750,7 +8037,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/kotokuraba-market/"
+      "externalIds": {
+        "wikidata": "Q111084782"
+      },
+      "url": "https://ghanacommons.org/markets/kotokuraba-market/",
+      "linkedFrom": {
+        "related": [
+          "trn-tantri-station",
+          "pln-cape-coast",
+          "wri-asante-helbrecht-market-redevelopment"
+        ]
+      }
     },
     {
       "id": "plc-fort-sekondi",
@@ -5782,7 +8079,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/fort-sekondi/"
+      "externalIds": {
+        "wikidata": "Q1438711"
+      },
+      "url": "https://ghanacommons.org/places/fort-sekondi/",
+      "linkedFrom": {
+        "related": [
+          "plc-sekondi-railway-station",
+          "pln-sekondi",
+          "prs-morning-telegraph"
+        ]
+      }
     },
     {
       "id": "plc-bisa-aberwa-museum",
@@ -5813,7 +8120,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/bisa-aberwa-museum/"
+      "externalIds": {
+        "wikidata": "Q104762344"
+      },
+      "url": "https://ghanacommons.org/places/bisa-aberwa-museum/",
+      "linkedFrom": {
+        "related": [
+          "lif-kwaw-ansah"
+        ]
+      }
     },
     {
       "id": "plc-takoradi-market-circle",
@@ -5844,7 +8159,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/takoradi-market-circle/"
+      "externalIds": {
+        "wikidata": "Q7678481"
+      },
+      "url": "https://ghanacommons.org/markets/takoradi-market-circle/",
+      "linkedFrom": {
+        "related": [
+          "plc-takoradi-harbour",
+          "trn-takoradi-market-circle-station",
+          "pln-takoradi",
+          "wri-asante-helbrecht-market-redevelopment"
+        ]
+      }
     },
     {
       "id": "plc-takoradi-harbour",
@@ -5877,7 +8203,33 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/takoradi-harbour/"
+      "externalIds": {
+        "wikidata": "Q7678478"
+      },
+      "url": "https://ghanacommons.org/places/takoradi-harbour/",
+      "linkedFrom": {
+        "related": [
+          "plc-takoradi-market-circle",
+          "plc-takoradi-european-cemetery",
+          "plc-sekondi-railway-station",
+          "rec-1928-pathe-jh-thomas-leaves-for-gold-coast",
+          "rec-1930-pathe-the-harbour-silent",
+          "rec-1930-pathe-the-harbour-sound",
+          "rec-1950-movietone-raf-takoradi",
+          "rec-1953-movietone-takoradi-harbour-extension",
+          "rec-1996-ap-liberian-refugees-takoradi",
+          "lif-gordon-guggisberg",
+          "his-western-railway-1903",
+          "his-guggisberg-years",
+          "his-tema-harbour-1961",
+          "his-takoradi-air-route",
+          "his-black-star-line-1957",
+          "his-prince-of-wales-visit-1925",
+          "pln-takoradi",
+          "mny-five-thousand-cedis-1994",
+          "mny-tema-harbour-stamps-1962"
+        ]
+      }
     },
     {
       "id": "plc-takoradi-european-cemetery",
@@ -5907,7 +8259,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/takoradi-european-cemetery/"
+      "externalIds": {
+        "wikidata": "Q7678477"
+      },
+      "url": "https://ghanacommons.org/places/takoradi-european-cemetery/",
+      "linkedFrom": {
+        "related": [
+          "his-takoradi-air-route",
+          "pln-takoradi"
+        ]
+      }
     },
     {
       "id": "plc-cape-three-points-lighthouse",
@@ -5940,7 +8301,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/cape-three-points-lighthouse/"
+      "url": "https://ghanacommons.org/places/cape-three-points-lighthouse/",
+      "linkedFrom": {
+        "related": [
+          "nat-cape-three-points-marine-area",
+          "pln-adum-banso",
+          "pln-cape-three-points"
+        ]
+      }
     },
     {
       "id": "plc-dubois-centre",
@@ -5985,7 +8353,20 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/places/dubois-centre/"
+      "url": "https://ghanacommons.org/places/dubois-centre/",
+      "linkedFrom": {
+        "related": [
+          "lif-efua-sutherland",
+          "lif-lawrence-henry-yaw-ofosu-appiah",
+          "his-manchester-congress-1945",
+          "arc-david-adjaye",
+          "dia-web-du-bois",
+          "dia-shirley-graham-du-bois",
+          "dia-robert-and-sara-lee",
+          "dia-carson-and-crystal-reburial",
+          "dia-loatad"
+        ]
+      }
     },
     {
       "id": "plc-brazil-house",
@@ -6032,7 +8413,14 @@
           "year": "2013"
         }
       ],
-      "url": "https://ghanacommons.org/places/brazil-house/"
+      "url": "https://ghanacommons.org/places/brazil-house/",
+      "linkedFrom": {
+        "related": [
+          "ppl-tabom",
+          "arc-tabom-afro-brazilian-house",
+          "dia-rastafari-in-ghana"
+        ]
+      }
     },
     {
       "id": "plc-28-february-cenotaph",
@@ -6071,7 +8459,20 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/places/28-february-cenotaph/"
+      "url": "https://ghanacommons.org/places/28-february-cenotaph/",
+      "linkedFrom": {
+        "related": [
+          "plc-canaan-lodge",
+          "lif-nii-kwabena-bonne",
+          "lif-kwame-nkrumah",
+          "lif-ako-adjei",
+          "lif-edward-akufo-addo",
+          "lif-william-ofori-atta",
+          "lif-obetsebi-lamptey",
+          "lif-hannah-kudjoe",
+          "his-christiansborg-crossroads-1948"
+        ]
+      }
     },
     {
       "id": "plc-legon-archaeology-museum",
@@ -6118,7 +8519,20 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/places/legon-archaeology-museum/"
+      "url": "https://ghanacommons.org/places/legon-archaeology-museum/",
+      "linkedFrom": {
+        "related": [
+          "plc-ayawaso",
+          "plc-achimota-school",
+          "plc-koma-land-yikpabongo",
+          "sch-university-of-ghana",
+          "sch-achimota-school",
+          "his-stone-age",
+          "his-kintampo-complex",
+          "pln-legon",
+          "arc-legon-campus"
+        ]
+      }
     },
     {
       "id": "plc-ayawaso",
@@ -6160,7 +8574,17 @@
           "year": "1990"
         }
       ],
-      "url": "https://ghanacommons.org/places/ayawaso/"
+      "url": "https://ghanacommons.org/places/ayawaso/",
+      "linkedFrom": {
+        "related": [
+          "lif-dode-akabi",
+          "lif-okai-koi",
+          "kng-ga-state",
+          "kng-fall-of-ayawaso",
+          "pln-accra",
+          "pln-ayawaso"
+        ]
+      }
     },
     {
       "id": "plc-osu-salem",
@@ -6198,7 +8622,29 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/osu-salem/"
+      "url": "https://ghanacommons.org/places/osu-salem/",
+      "linkedFrom": {
+        "related": [
+          "rec-2022-hacsa-osu-salem",
+          "lif-carl-christian-reindorf",
+          "lif-nii-amaa-ollennu",
+          "lif-emmanuel-charles-quist",
+          "lif-silas-dodu",
+          "lif-fred-sai",
+          "lif-emmanuel-evans-anfom",
+          "lif-regina-hesse",
+          "lif-pauline-clerk",
+          "lif-nicholas-timothy-clerk",
+          "lif-carl-henry-clerk",
+          "lif-gottlieb-ababio-adom",
+          "lif-george-tawia-odamtten",
+          "sch-presbyterian-senior-high-school-osu",
+          "pln-osu",
+          "arc-theodore-clerk",
+          "dia-west-indian-missionaries-1843",
+          "wri-basel-mission-middle-standard-1904"
+        ]
+      }
     },
     {
       "id": "plc-accra-general-post-office",
@@ -6240,7 +8686,17 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/places/accra-general-post-office/"
+      "externalIds": {
+        "wikidata": "Q107034158"
+      },
+      "url": "https://ghanacommons.org/places/accra-general-post-office/",
+      "linkedFrom": {
+        "related": [
+          "arc-colonial-civic-classical",
+          "mny-gold-coast-post-1853",
+          "mny-nkrumah-centenary-stamps"
+        ]
+      }
     },
     {
       "id": "plc-achimota-school",
@@ -6284,7 +8740,81 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/places/achimota-school/"
+      "externalIds": {
+        "wikidata": "Q4673779"
+      },
+      "url": "https://ghanacommons.org/places/achimota-school/",
+      "linkedFrom": {
+        "related": [
+          "art-kente-achimota-nsafoa",
+          "rec-1944-achimota-film",
+          "rec-1945-pottery-in-the-gold-coast",
+          "rec-2023-nsmq-grand-finale",
+          "rec-2021-legon-palmwine-band-dee-obre-na-odie",
+          "cus-shs-homo-night",
+          "cus-cadet-corps",
+          "mus-reggie-rockstone",
+          "mus-kenneth-kafui",
+          "mus-jerry-hansen",
+          "mus-bernice-offei",
+          "flm-blitz-bazawule",
+          "flm-john-dumelo",
+          "flm-emmanuel-apea",
+          "lif-ofori-atta-i",
+          "lif-ayi-kwei-armah",
+          "lif-kofi-awoonor",
+          "lif-susanna-al-hassan",
+          "lif-annie-jiagge",
+          "lif-john-atta-mills",
+          "lif-kwegyir-aggrey",
+          "lif-matilda-clerk",
+          "lif-susan-ofori-atta",
+          "lif-esther-ocloo",
+          "lif-letitia-obeng",
+          "lif-felix-konotey-ahulu",
+          "lif-mercy-oduyoye",
+          "lif-ephraim-amu",
+          "lif-philip-gbeho",
+          "lif-kofi-antubam",
+          "lif-vincent-kofi",
+          "lif-saka-acquaye",
+          "lif-theodosia-okoh",
+          "lif-kofi-ghanaba",
+          "lif-victor-owusu",
+          "lif-akua-kuenyehia",
+          "lif-joana-foster",
+          "lif-patrick-awuah",
+          "lif-obed-asamoah",
+          "lif-joyce-aryee",
+          "lif-afari-gyan",
+          "lif-akilagpa-sawyerr",
+          "lif-ivan-addae-mensah",
+          "lif-r-s-amegashie",
+          "lif-kofi-agawu",
+          "lif-ruby-yayra-goka",
+          "lif-esi-sutherland-addy",
+          "kng-akyem-abuakwa",
+          "nat-achimota-forest",
+          "sch-achimota-school",
+          "his-guggisberg-years",
+          "clo-achimota-print",
+          "pln-achimota",
+          "arc-theodore-clerk",
+          "arc-victor-adegbite",
+          "arc-peter-turkson",
+          "arc-walter-hedges",
+          "arc-legon-campus",
+          "arc-nat-nuno-amarteifio",
+          "mny-heritage-five-cedis",
+          "wri-smith-aggrey-of-africa",
+          "wri-williams-aggrey-remembrance-address",
+          "wri-agbodeka-achimota-national-setting",
+          "wri-ward-fraser-of-trinity-and-achimota",
+          "wri-wraith-guggisberg",
+          "wri-guggisberg-founder-of-achimota-1945",
+          "wri-yamada-achimota-character-education"
+        ]
+      }
     },
     {
       "id": "plc-tema-meridian-church",
@@ -6317,7 +8847,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/places/tema-meridian-church/"
+      "url": "https://ghanacommons.org/places/tema-meridian-church/",
+      "linkedFrom": {
+        "related": [
+          "his-tema-harbour-1961",
+          "pln-tema",
+          "arc-tema-new-town"
+        ]
+      }
     },
     {
       "id": "plc-castle-brew",
@@ -6364,7 +8901,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/places/castle-brew/"
+      "url": "https://ghanacommons.org/places/castle-brew/",
+      "linkedFrom": {
+        "related": [
+          "plc-anomabu-posuban"
+        ]
+      }
     },
     {
       "id": "plc-anomabu-posuban",
@@ -6397,7 +8939,16 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/places/anomabu-posuban/"
+      "url": "https://ghanacommons.org/places/anomabu-posuban/",
+      "linkedFrom": {
+        "related": [
+          "dnc-asafo",
+          "kng-fante-confederacy",
+          "kng-asafo",
+          "pln-anomabu",
+          "arc-posuban"
+        ]
+      }
     },
     {
       "id": "plc-gothic-house-cape-coast",
@@ -6430,7 +8981,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/places/gothic-house-cape-coast/"
+      "url": "https://ghanacommons.org/places/gothic-house-cape-coast/",
+      "linkedFrom": {
+        "related": [
+          "kng-bond-of-1844",
+          "arc-fante-merchant-house"
+        ]
+      }
     },
     {
       "id": "plc-christ-church-cathedral-cape-coast",
@@ -6468,7 +9025,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/places/christ-church-cathedral-cape-coast/"
+      "url": "https://ghanacommons.org/places/christ-church-cathedral-cape-coast/",
+      "linkedFrom": {
+        "related": [
+          "plc-wesley-cathedral-cape-coast",
+          "lif-philip-quaque",
+          "sch-adisadel-college"
+        ]
+      }
     },
     {
       "id": "plc-wesley-cathedral-cape-coast",
@@ -6508,7 +9072,16 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/places/wesley-cathedral-cape-coast/"
+      "url": "https://ghanacommons.org/places/wesley-cathedral-cape-coast/",
+      "linkedFrom": {
+        "related": [
+          "plc-christ-church-cathedral-cape-coast",
+          "mus-choral-music",
+          "lif-thomas-birch-freeman",
+          "prs-gold-coast-methodist-times",
+          "prs-methodist-book-depot"
+        ]
+      }
     },
     {
       "id": "plc-st-joseph-basilica-elmina",
@@ -6549,7 +9122,13 @@
           "year": "2012"
         }
       ],
-      "url": "https://ghanacommons.org/places/st-joseph-basilica-elmina/"
+      "url": "https://ghanacommons.org/places/st-joseph-basilica-elmina/",
+      "linkedFrom": {
+        "related": [
+          "plc-st-peters-basilica-kumasi",
+          "his-elmina-founded-1482"
+        ]
+      }
     },
     {
       "id": "plc-penkye-otu-shrine",
@@ -6619,7 +9198,17 @@
           "year": "2016"
         }
       ],
-      "url": "https://ghanacommons.org/places/canaan-lodge/"
+      "url": "https://ghanacommons.org/places/canaan-lodge/",
+      "linkedFrom": {
+        "related": [
+          "lif-jb-danquah",
+          "lif-kwame-nkrumah",
+          "lif-ako-adjei",
+          "lif-edward-akufo-addo",
+          "lif-william-ofori-atta",
+          "lif-obetsebi-lamptey"
+        ]
+      }
     },
     {
       "id": "plc-benya-lagoon",
@@ -6658,7 +9247,20 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/places/benya-lagoon/"
+      "externalIds": {
+        "wikidata": "Q24697188",
+        "geonames": "2303164"
+      },
+      "url": "https://ghanacommons.org/places/benya-lagoon/",
+      "linkedFrom": {
+        "related": [
+          "fest-bakatue",
+          "plc-elmina",
+          "nat-the-sea",
+          "his-elmina-founded-1482",
+          "pln-elmina"
+        ]
+      }
     },
     {
       "id": "plc-fort-de-veer",
@@ -6697,7 +9299,15 @@
           "license": "CC BY-SA IGO 3.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/fort-de-veer/"
+      "externalIds": {
+        "wikidata": "Q1438862"
+      },
+      "url": "https://ghanacommons.org/places/fort-de-veer/",
+      "linkedFrom": {
+        "related": [
+          "plc-fort-java"
+        ]
+      }
     },
     {
       "id": "plc-fort-java",
@@ -6742,7 +9352,16 @@
           "license": "CC BY-SA IGO 3.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/fort-java/"
+      "externalIds": {
+        "wikidata": "Q1438574"
+      },
+      "url": "https://ghanacommons.org/places/fort-java/",
+      "linkedFrom": {
+        "related": [
+          "plc-fort-de-veer",
+          "dia-belanda-hitam"
+        ]
+      }
     },
     {
       "id": "plc-sekondi-railway-station",
@@ -6784,7 +9403,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/places/sekondi-railway-station/"
+      "url": "https://ghanacommons.org/places/sekondi-railway-station/",
+      "linkedFrom": {
+        "related": [
+          "plc-kumasi-railway-station",
+          "his-western-railway-1903",
+          "his-strike-1961",
+          "pln-sekondi"
+        ]
+      }
     },
     {
       "id": "plc-nkroful-nkrumah-birthplace",
@@ -6826,7 +9453,16 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/places/nkroful-nkrumah-birthplace/"
+      "url": "https://ghanacommons.org/places/nkroful-nkrumah-birthplace/",
+      "linkedFrom": {
+        "related": [
+          "rec-1972-ap-nkrumah-lying-in-state",
+          "lif-kwame-nkrumah",
+          "lif-ignatius-acheampong",
+          "pln-nkroful",
+          "arc-don-arthur"
+        ]
+      }
     },
     {
       "id": "plc-abankeseso",
@@ -6870,7 +9506,20 @@
           "year": "2007"
         }
       ],
-      "url": "https://ghanacommons.org/places/abankeseso/"
+      "externalIds": {
+        "wikidata": "Q4663409"
+      },
+      "url": "https://ghanacommons.org/places/abankeseso/",
+      "linkedFrom": {
+        "related": [
+          "ppl-denkyira",
+          "plc-feyiase",
+          "lif-osei-tutu",
+          "lif-ntim-gyakari",
+          "kng-denkyira",
+          "kng-battle-of-feyiase"
+        ]
+      }
     },
     {
       "id": "plc-feyiase",
@@ -6913,7 +9562,23 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/places/feyiase/"
+      "url": "https://ghanacommons.org/places/feyiase/",
+      "linkedFrom": {
+        "related": [
+          "plc-abankeseso",
+          "plc-kokofu-anyinam",
+          "cus-akan-oware",
+          "gam-oware",
+          "lif-osei-tutu",
+          "lif-okomfo-anokye",
+          "lif-ntim-gyakari",
+          "kng-denkyira",
+          "kng-asante",
+          "kng-battle-of-feyiase",
+          "pln-feyiase",
+          "pln-nkawie"
+        ]
+      }
     },
     {
       "id": "plc-kokofu-anyinam",
@@ -6954,7 +9619,16 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/places/kokofu-anyinam/"
+      "url": "https://ghanacommons.org/places/kokofu-anyinam/",
+      "linkedFrom": {
+        "related": [
+          "lif-osei-tutu",
+          "kng-asante",
+          "kng-kokofu",
+          "nat-silk-cotton-tree",
+          "pln-kokofu"
+        ]
+      }
     },
     {
       "id": "plc-breman-royal-mausoleum",
@@ -6994,7 +9668,15 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/places/breman-royal-mausoleum/"
+      "url": "https://ghanacommons.org/places/breman-royal-mausoleum/",
+      "linkedFrom": {
+        "related": [
+          "lif-afia-kobi-serwaa-ampem",
+          "kng-asante",
+          "pln-bantama",
+          "pln-pankrono"
+        ]
+      }
     },
     {
       "id": "plc-okomfo-anokye-akoma-amafie",
@@ -7029,7 +9711,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/places/okomfo-anokye-akoma-amafie/"
+      "url": "https://ghanacommons.org/places/okomfo-anokye-akoma-amafie/",
+      "linkedFrom": {
+        "related": [
+          "plc-sefwi-boako-tortoise-forest",
+          "lif-okomfo-anokye"
+        ]
+      }
     },
     {
       "id": "plc-sefwi-boako-tortoise-forest",
@@ -7061,7 +9749,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/places/sefwi-boako-tortoise-forest/"
+      "url": "https://ghanacommons.org/places/sefwi-boako-tortoise-forest/",
+      "linkedFrom": {
+        "related": [
+          "nat-tortoise"
+        ]
+      }
     },
     {
       "id": "plc-kumasi-railway-station",
@@ -7110,7 +9803,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/kumasi-railway-station/"
+      "url": "https://ghanacommons.org/places/kumasi-railway-station/",
+      "linkedFrom": {
+        "related": [
+          "plc-obuasi-gold-mine",
+          "plc-kejetia-market",
+          "his-western-railway-1903",
+          "his-eastern-railway-1923"
+        ]
+      }
     },
     {
       "id": "plc-obuasi-gold-mine",
@@ -7149,7 +9850,22 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/places/obuasi-gold-mine/"
+      "externalIds": {
+        "wikidata": "Q7075577"
+      },
+      "url": "https://ghanacommons.org/places/obuasi-gold-mine/",
+      "linkedFrom": {
+        "related": [
+          "lif-sam-jonah",
+          "his-ashanti-goldfields-1897",
+          "his-helicopter-crash-2025",
+          "pln-obuasi",
+          "mny-gold-dust",
+          "mny-five-hundred-cedis-1986",
+          "mny-bank-of-british-west-africa",
+          "mny-goldbod-2025"
+        ]
+      }
     },
     {
       "id": "plc-krofofrom",
@@ -7188,7 +9904,13 @@
           "year": "2009"
         }
       ],
-      "url": "https://ghanacommons.org/places/krofofrom/"
+      "url": "https://ghanacommons.org/places/krofofrom/",
+      "linkedFrom": {
+        "related": [
+          "crf-lost-wax-brass-casting",
+          "crf-krofofrom"
+        ]
+      }
     },
     {
       "id": "plc-agogo-hospital",
@@ -7225,7 +9947,18 @@
           "year": "2014"
         }
       ],
-      "url": "https://ghanacommons.org/places/agogo-hospital/"
+      "externalIds": {
+        "wikidata": "Q118746750"
+      },
+      "url": "https://ghanacommons.org/places/agogo-hospital/",
+      "linkedFrom": {
+        "related": [
+          "ppl-agogo",
+          "kng-agogo",
+          "sch-nurses-training-college-agogo",
+          "pln-agogo"
+        ]
+      }
     },
     {
       "id": "plc-abetifi-mission",
@@ -7267,7 +10000,18 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/places/abetifi-mission/"
+      "url": "https://ghanacommons.org/places/abetifi-mission/",
+      "linkedFrom": {
+        "related": [
+          "plc-agogo-hospital",
+          "plc-anum-mission",
+          "plc-bruku-rock",
+          "kng-kwahu",
+          "pln-abetifi",
+          "pln-bompata",
+          "arc-basel-mission-houses"
+        ]
+      }
     },
     {
       "id": "plc-anum-mission",
@@ -7308,7 +10052,15 @@
           "year": "2014"
         }
       ],
-      "url": "https://ghanacommons.org/places/anum-mission/"
+      "url": "https://ghanacommons.org/places/anum-mission/",
+      "linkedFrom": {
+        "related": [
+          "plc-abetifi-mission",
+          "kng-anum",
+          "lng-gua",
+          "arc-basel-mission-houses"
+        ]
+      }
     },
     {
       "id": "plc-kyebi-presbyterian-church",
@@ -7349,7 +10101,14 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/places/kyebi-presbyterian-church/"
+      "url": "https://ghanacommons.org/places/kyebi-presbyterian-church/",
+      "linkedFrom": {
+        "related": [
+          "plc-ofori-panin-fie",
+          "kng-akyem-abuakwa",
+          "pln-kibi"
+        ]
+      }
     },
     {
       "id": "plc-ofori-panin-fie",
@@ -7380,7 +10139,22 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/ofori-panin-fie/"
+      "externalIds": {
+        "wikidata": "Q16733971"
+      },
+      "url": "https://ghanacommons.org/places/ofori-panin-fie/",
+      "linkedFrom": {
+        "related": [
+          "plc-kyebi-presbyterian-church",
+          "plc-big-tree-oda",
+          "rec-2022-adom-ofori-panin-fie",
+          "cus-akyem-abuakwa-okyenhene-nomination",
+          "lif-ofori-atta-i",
+          "lif-robert-addo-fening",
+          "kng-akyem-abuakwa",
+          "pln-kibi"
+        ]
+      }
     },
     {
       "id": "plc-akropong-christ-church",
@@ -7412,7 +10186,20 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/akropong-christ-church/"
+      "externalIds": {
+        "wikidata": "Q55607545"
+      },
+      "url": "https://ghanacommons.org/places/akropong-christ-church/",
+      "linkedFrom": {
+        "related": [
+          "mus-choral-music",
+          "lif-peter-hall",
+          "sch-presbyterian-college-of-education-akropong",
+          "pln-akropong-akuapem",
+          "arc-david-asante-house",
+          "dia-west-indian-missionaries-1843"
+        ]
+      }
     },
     {
       "id": "plc-aburi-botanical-gardens",
@@ -7443,7 +10230,22 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/aburi-botanical-gardens/"
+      "externalIds": {
+        "wikidata": "Q4055198"
+      },
+      "url": "https://ghanacommons.org/places/aburi-botanical-gardens/",
+      "linkedFrom": {
+        "related": [
+          "plc-aburi-craft-village",
+          "plc-peduase-lodge",
+          "plc-crig-tafo",
+          "crf-aburi",
+          "nat-cocoa-tree",
+          "nat-bunso-arboretum",
+          "pln-aburi",
+          "mny-jubilee-stamps-2007"
+        ]
+      }
     },
     {
       "id": "plc-aburi-craft-village",
@@ -7482,7 +10284,15 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/places/aburi-craft-village/"
+      "url": "https://ghanacommons.org/places/aburi-craft-village/",
+      "linkedFrom": {
+        "related": [
+          "plc-aburi-botanical-gardens",
+          "crf-drum-carving",
+          "crf-aburi",
+          "pln-aburi"
+        ]
+      }
     },
     {
       "id": "plc-peduase-lodge",
@@ -7515,7 +10325,20 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/peduase-lodge/"
+      "externalIds": {
+        "wikidata": "Q137049441"
+      },
+      "url": "https://ghanacommons.org/places/peduase-lodge/",
+      "linkedFrom": {
+        "related": [
+          "plc-aburi-botanical-gardens",
+          "lif-kwame-nkrumah",
+          "lif-edward-akufo-addo",
+          "lif-hilla-limann",
+          "lif-theresa-kufuor",
+          "pln-peduase"
+        ]
+      }
     },
     {
       "id": "plc-adomi-bridge",
@@ -7550,7 +10373,23 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/adomi-bridge/"
+      "externalIds": {
+        "wikidata": "Q167088"
+      },
+      "url": "https://ghanacommons.org/places/adomi-bridge/",
+      "linkedFrom": {
+        "related": [
+          "plc-akosombo-dam",
+          "nat-volta-river",
+          "his-akosombo-dam-1966",
+          "clo-senchi-bridge",
+          "pln-akosombo",
+          "mny-pesewa",
+          "mny-two-thousand-cedis-1994",
+          "mny-ghana-cedi-coins-2007",
+          "mny-volta-river-project-stamps"
+        ]
+      }
     },
     {
       "id": "plc-akosombo-dam",
@@ -7588,7 +10427,49 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/akosombo-dam/"
+      "url": "https://ghanacommons.org/places/akosombo-dam/",
+      "linkedFrom": {
+        "related": [
+          "plc-adomi-bridge",
+          "plc-akosombo-textiles",
+          "rec-1961-movietone-queen-west-africa",
+          "rec-1966-ap-ankrah-lake-volta",
+          "rec-1967-ap-world-power-conference-volta",
+          "rec-1967-ap-ghana-search-for-democracy",
+          "rec-1972-ap-acheampong-akosombo",
+          "rec-1966-webuild-akosombo-hydroelectric-plant",
+          "rec-2013-vra-oral-history-akosombo-dam",
+          "rec-akosombo-dam-resettlements",
+          "lif-kwame-nkrumah",
+          "lif-komla-gbedemah",
+          "nat-digya-national-park",
+          "nat-volta-river",
+          "nat-lake-volta",
+          "nat-african-manatee",
+          "nat-afram-river",
+          "nat-kpong-reservoir",
+          "his-akosombo-dam-1966",
+          "his-dumsor-crisis",
+          "his-akosombo-spillage-2023",
+          "wrd-dumsor",
+          "wrd-light",
+          "clo-akosombo-kanea",
+          "pln-akosombo",
+          "pln-ehiamankyene",
+          "pln-otiso",
+          "pln-asukawkaw",
+          "pln-botoku",
+          "pln-kitare",
+          "pln-gulubi",
+          "pln-dodi-island",
+          "arc-constantinos-doxiadis",
+          "arc-akosombo-township",
+          "mny-cedi-notes-1972",
+          "mny-one-cedi-2007",
+          "mny-volta-river-project-stamps",
+          "mny-nkrumah-centenary-stamps"
+        ]
+      }
     },
     {
       "id": "plc-koforidua-bead-market",
@@ -7628,7 +10509,19 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/markets/koforidua-bead-market/"
+      "url": "https://ghanacommons.org/markets/koforidua-bead-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-jackson-park-koforidua",
+          "plc-agomanya-market",
+          "plc-boti-falls-umbrella-rock",
+          "trn-koforidua-station",
+          "crf-krobo-powder-glass-beads",
+          "clo-koli",
+          "pln-koforidua",
+          "wri-francis-where-beads-are-loved"
+        ]
+      }
     },
     {
       "id": "plc-jackson-park-koforidua",
@@ -7660,7 +10553,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/jackson-park-koforidua/"
+      "url": "https://ghanacommons.org/places/jackson-park-koforidua/",
+      "linkedFrom": {
+        "related": [
+          "plc-koforidua-bead-market",
+          "rec-koetting-146519",
+          "clo-koforidua-flowers",
+          "pln-koforidua"
+        ]
+      }
     },
     {
       "id": "plc-agomanya-market",
@@ -7704,7 +10605,17 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/markets/agomanya-market/"
+      "url": "https://ghanacommons.org/markets/agomanya-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-koforidua-bead-market",
+          "plc-asesewa-market",
+          "rec-2025-traditional-bead-making-ghana",
+          "crf-krobo-powder-glass-beads",
+          "crf-odumase-krobo",
+          "wri-francis-where-beads-are-loved"
+        ]
+      }
     },
     {
       "id": "plc-bruku-rock",
@@ -7783,7 +10694,19 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/places/big-tree-oda/"
+      "externalIds": {
+        "wikidata": "Q107377083"
+      },
+      "url": "https://ghanacommons.org/places/big-tree-oda/",
+      "linkedFrom": {
+        "related": [
+          "kng-akyem-abuakwa",
+          "kng-akyem-kotoku",
+          "nat-odum",
+          "nat-birim-river",
+          "pln-akim-oda"
+        ]
+      }
     },
     {
       "id": "plc-crig-tafo",
@@ -7821,7 +10744,18 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/places/crig-tafo/"
+      "url": "https://ghanacommons.org/places/crig-tafo/",
+      "linkedFrom": {
+        "related": [
+          "plc-tetteh-quarshie-farm",
+          "lif-tetteh-quarshie",
+          "lif-david-kpakpoe-acquaye",
+          "nat-cocoa-tree",
+          "dat-cocoa-statistics",
+          "his-swollen-shoot",
+          "wri-cocobod-annual-report-2020-2021"
+        ]
+      }
     },
     {
       "id": "plc-boti-falls-umbrella-rock",
@@ -7859,7 +10793,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/boti-falls-umbrella-rock/"
+      "url": "https://ghanacommons.org/places/boti-falls-umbrella-rock/",
+      "linkedFrom": {
+        "related": [
+          "nat-wli-falls",
+          "nat-akaa-falls",
+          "pln-huhunya"
+        ]
+      }
     },
     {
       "id": "plc-koma-land-yikpabongo",
@@ -7893,7 +10834,17 @@
           "url": "https://gmmb.gov.gh/archaeological-sites-and-other-sites-of-historical-cultural-relevance-to-ghana/"
         }
       ],
-      "url": "https://ghanacommons.org/places/koma-land-yikpabongo/"
+      "url": "https://ghanacommons.org/places/koma-land-yikpabongo/",
+      "linkedFrom": {
+        "related": [
+          "plc-legon-archaeology-museum",
+          "pln-yikpabongu",
+          "pln-zangbiyiri",
+          "pln-nangruma",
+          "pln-tantuosi",
+          "pln-bayeba-tiging"
+        ]
+      }
     },
     {
       "id": "plc-birimi",
@@ -7930,7 +10881,18 @@
           "url": "https://northeastghana.com/ghanas-prehistoric-birimi-site/"
         }
       ],
-      "url": "https://ghanacommons.org/places/birimi/"
+      "url": "https://ghanacommons.org/places/birimi/",
+      "linkedFrom": {
+        "related": [
+          "plc-nalerigu-wall",
+          "plc-nayiri-palace",
+          "plc-kintampo",
+          "plc-koma-land-yikpabongo",
+          "plc-gingana-rock-art",
+          "plc-gambaga",
+          "pln-ntereso"
+        ]
+      }
     },
     {
       "id": "plc-gingana-rock-art",
@@ -7962,7 +10924,17 @@
           "url": "https://northeastghana.com/gingana-mountain/"
         }
       ],
-      "url": "https://ghanacommons.org/places/gingana-rock-art/"
+      "url": "https://ghanacommons.org/places/gingana-rock-art/",
+      "linkedFrom": {
+        "related": [
+          "plc-nalerigu-wall",
+          "plc-nayiri-palace",
+          "plc-birimi",
+          "plc-kpatiritinga-rock-art",
+          "plc-jilik-rock-paintings",
+          "plc-gambaga"
+        ]
+      }
     },
     {
       "id": "plc-kpatiritinga-rock-art",
@@ -7995,7 +10967,15 @@
           "url": "https://northeastghana.com/kpatiritinga-rock-art-granaries/"
         }
       ],
-      "url": "https://ghanacommons.org/places/kpatiritinga-rock-art/"
+      "url": "https://ghanacommons.org/places/kpatiritinga-rock-art/",
+      "linkedFrom": {
+        "related": [
+          "plc-gingana-rock-art",
+          "plc-jilik-rock-paintings",
+          "nat-horse",
+          "pln-kpatiritinga"
+        ]
+      }
     },
     {
       "id": "plc-jilik-rock-paintings",
@@ -8022,7 +11002,14 @@
           "url": "https://northeastghana.com/tanfiok-naamaa-rock-paintings-jilik-ghana/"
         }
       ],
-      "url": "https://ghanacommons.org/places/jilik-rock-paintings/"
+      "url": "https://ghanacommons.org/places/jilik-rock-paintings/",
+      "linkedFrom": {
+        "related": [
+          "plc-gingana-rock-art",
+          "plc-kpatiritinga-rock-art",
+          "nat-west-african-crocodile"
+        ]
+      }
     },
     {
       "id": "plc-gambaga",
@@ -8070,7 +11057,27 @@
           "url": "https://northeastghana.com/gambaga-escarpment/"
         }
       ],
-      "url": "https://ghanacommons.org/places/gambaga/"
+      "externalIds": {
+        "wikidata": "Q1765279",
+        "geonames": "2300776"
+      },
+      "url": "https://ghanacommons.org/places/gambaga/",
+      "linkedFrom": {
+        "related": [
+          "plc-nalerigu-wall",
+          "plc-nayiri-palace",
+          "cus-mamprusi-gambaga-sanctuary",
+          "cus-mamprusi-nayiri-enskinment",
+          "flm-witches-of-gambaga",
+          "lif-atukwei-okai",
+          "lif-alima-mahama",
+          "lif-yennenga",
+          "kng-mamprugu",
+          "kng-northern-territories-protectorate",
+          "sch-gambaga-college-of-education",
+          "pln-gambaga"
+        ]
+      }
     },
     {
       "id": "plc-kintampo-waterfalls",
@@ -8102,7 +11109,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/kintampo-waterfalls/"
+      "externalIds": {
+        "wikidata": "Q6414333"
+      },
+      "url": "https://ghanacommons.org/places/kintampo-waterfalls/",
+      "linkedFrom": {
+        "related": [
+          "plc-kintampo",
+          "plc-kintampo-market",
+          "nat-wli-falls",
+          "pln-kintampo"
+        ]
+      }
     },
     {
       "id": "plc-kejetia-market",
@@ -8150,7 +11168,101 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/markets/kejetia-market/"
+      "externalIds": {
+        "wikidata": "Q6385318"
+      },
+      "url": "https://ghanacommons.org/markets/kejetia-market/",
+      "linkedFrom": {
+        "related": [
+          "rec-aodl-tailors-imam-kumasi",
+          "trn-kejetia-station",
+          "flm-kumawood",
+          "flm-kejetia-vs-makola",
+          "nat-chewing-sticks",
+          "clo-akyekyedee-akyi",
+          "clo-akonfem",
+          "clo-efie-mmosea",
+          "clo-ahwedepo",
+          "clo-highlife-print",
+          "clo-bonsu",
+          "clo-gramophone",
+          "clo-sika-wo-ntaban",
+          "clo-se-wobeka-me-ho-asem",
+          "clo-nsubura",
+          "clo-akofena-print",
+          "clo-sitea-bekum-droba",
+          "clo-akuffo",
+          "clo-kotoko",
+          "clo-abc-print",
+          "clo-konko-ahaban",
+          "clo-owuo-atwedee",
+          "clo-ahenfie",
+          "clo-okwan-a-yereko",
+          "clo-krakas",
+          "clo-nyame-bekyere",
+          "clo-abofra-bo-nwa",
+          "clo-afe-bi-ye-asane",
+          "clo-kwadusa",
+          "clo-aniwa",
+          "clo-okunu-pa",
+          "clo-yaw-donkor",
+          "clo-ses-botlos",
+          "clo-dua-koro",
+          "clo-wadoe-nti",
+          "clo-obaatampa-wode-yen-gyaa-hwan",
+          "clo-ani-bere-print",
+          "clo-obiara-ba-nye",
+          "clo-salad",
+          "clo-ama-serwaa",
+          "clo-yeade-kesee",
+          "clo-mako-nyinaa",
+          "clo-se-asa",
+          "clo-ananse-ntentan-print",
+          "clo-odehyee-nsu",
+          "clo-odo-blade",
+          "clo-akoko-baatan-ne-ne-mma",
+          "clo-papaye-asa",
+          "clo-ahwene-pa-nkasa",
+          "clo-dee-onyame-aye",
+          "clo-obaa-pa",
+          "clo-senchi-bridge",
+          "clo-wafa-me-nwa",
+          "clo-abankaba",
+          "clo-aben-wo-ha",
+          "clo-awaree-nni-taem",
+          "clo-awuo-ye",
+          "clo-kumkum-bhagya",
+          "clo-wosere-kyere-me-kwa",
+          "clo-mede-me-se",
+          "clo-konkonsani-bebre",
+          "clo-aboa-bi-beka-wo",
+          "clo-wo-nsa-akyi",
+          "clo-obaatan-na-onim",
+          "clo-ketepa",
+          "clo-nsasawa",
+          "clo-meho-yefe",
+          "clo-enka-me-nhye",
+          "clo-woko-awaree-bisa",
+          "clo-nkrumah-pencil",
+          "clo-koforidua-flowers",
+          "clo-adukuro-mu-nsuo",
+          "clo-odehyee-kyiniie",
+          "clo-blocks",
+          "clo-nipa-tire",
+          "clo-huhuuhu",
+          "clo-achimota-print",
+          "clo-ada-asafotufiam-print",
+          "clo-mecca-print",
+          "clo-naming-wax-prints",
+          "clo-classic-and-contemporary-prints",
+          "pln-kumasi",
+          "pln-kejetia",
+          "wri-clark-onions-are-my-husband",
+          "wri-clark-african-market-women",
+          "wri-clark-gender-fictions",
+          "wri-asante-helbrecht-market-redevelopment"
+        ]
+      }
     },
     {
       "id": "plc-techiman-market",
@@ -8187,7 +11299,16 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/techiman-market/"
+      "url": "https://ghanacommons.org/markets/techiman-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-kintampo-market",
+          "plc-ejura-market",
+          "trn-techiman-station",
+          "kng-techiman",
+          "pln-techiman"
+        ]
+      }
     },
     {
       "id": "plc-agbogbloshie-market",
@@ -8247,7 +11368,14 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/agbogbloshie-market/"
+      "url": "https://ghanacommons.org/markets/agbogbloshie-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-kaneshie-market",
+          "arc-dk-osseo-asare",
+          "wri-imoro-agbogbloshie-migrant-traders"
+        ]
+      }
     },
     {
       "id": "plc-kaneshie-market",
@@ -8286,7 +11414,30 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/kaneshie-market/"
+      "externalIds": {
+        "wikidata": "Q6362038"
+      },
+      "url": "https://ghanacommons.org/markets/kaneshie-market/",
+      "linkedFrom": {
+        "related": [
+          "trn-kaneshie-station",
+          "clo-ginger",
+          "clo-abee-makola",
+          "clo-shito",
+          "clo-akpaki-ke-enaano",
+          "clo-mango-leaves",
+          "clo-ye-kasa-wu",
+          "clo-sanga-do",
+          "clo-koli",
+          "clo-ludu-dice",
+          "clo-lipstick",
+          "clo-city-hotel",
+          "clo-akosombo-kanea",
+          "clo-oboo-fa-dadee-fa",
+          "clo-fellow-ghanaians",
+          "pln-kaneshie"
+        ]
+      }
     },
     {
       "id": "plc-kantamanto-market",
@@ -8324,7 +11475,14 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/kantamanto-market/"
+      "url": "https://ghanacommons.org/markets/kantamanto-market/",
+      "linkedFrom": {
+        "related": [
+          "crf-wax-print-making",
+          "wrd-broni-wawu",
+          "wrd-fos"
+        ]
+      }
     },
     {
       "id": "plc-tamale-central-market",
@@ -8376,7 +11534,20 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/markets/tamale-central-market/"
+      "externalIds": {
+        "wikidata": "Q109650300"
+      },
+      "url": "https://ghanacommons.org/markets/tamale-central-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-yendi-market",
+          "plc-savelugu-market",
+          "plc-bolgatanga-market",
+          "plc-tamale-central-mosque",
+          "trn-tamale-main-station",
+          "pln-tamale"
+        ]
+      }
     },
     {
       "id": "plc-yendi-market",
@@ -8421,7 +11592,15 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/yendi-market/"
+      "url": "https://ghanacommons.org/markets/yendi-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-tamale-central-market",
+          "plc-savelugu-market",
+          "kng-dagbon",
+          "pln-yendi"
+        ]
+      }
     },
     {
       "id": "plc-savelugu-market",
@@ -8460,7 +11639,15 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/savelugu-market/"
+      "url": "https://ghanacommons.org/markets/savelugu-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-tamale-central-market",
+          "lif-gariba-ii",
+          "kng-savelugu",
+          "pln-savelugu"
+        ]
+      }
     },
     {
       "id": "plc-bolgatanga-market",
@@ -8522,7 +11709,24 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/bolgatanga-market/"
+      "externalIds": {
+        "wikidata": "Q116198653"
+      },
+      "url": "https://ghanacommons.org/markets/bolgatanga-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-bawku-market",
+          "plc-fumbisi-market",
+          "trn-bolgatanga-station",
+          "mus-kologo",
+          "kng-zuarungu",
+          "crf-bolga-basket-weaving",
+          "crf-northern-leatherwork",
+          "crf-bolgatanga",
+          "pln-bolgatanga",
+          "arc-bolgatanga-library"
+        ]
+      }
     },
     {
       "id": "plc-bawku-market",
@@ -8567,7 +11771,13 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/bawku-market/"
+      "url": "https://ghanacommons.org/markets/bawku-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-bolgatanga-market",
+          "pln-bawku"
+        ]
+      }
     },
     {
       "id": "plc-fumbisi-market",
@@ -8605,7 +11815,14 @@
           "license": "CC BY-IGO"
         }
       ],
-      "url": "https://ghanacommons.org/markets/fumbisi-market/"
+      "url": "https://ghanacommons.org/markets/fumbisi-market/",
+      "linkedFrom": {
+        "related": [
+          "lif-akantigsi-afoko",
+          "pln-senta",
+          "pln-fumbisi"
+        ]
+      }
     },
     {
       "id": "plc-nandom-market",
@@ -8647,7 +11864,14 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/nandom-market/"
+      "url": "https://ghanacommons.org/markets/nandom-market/",
+      "linkedFrom": {
+        "related": [
+          "kng-nandom",
+          "pln-nandom",
+          "arc-dagaaba-flat-roof-house"
+        ]
+      }
     },
     {
       "id": "plc-ho-central-market",
@@ -8698,7 +11922,18 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/ho-central-market/"
+      "url": "https://ghanacommons.org/markets/ho-central-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-kpando-market",
+          "plc-dzodze-market",
+          "plc-mafi-kumase-market",
+          "trn-ho-main-station",
+          "lif-togbe-afede-xiv",
+          "pln-ho",
+          "wri-asante-helbrecht-market-redevelopment"
+        ]
+      }
     },
     {
       "id": "plc-kpando-market",
@@ -8747,7 +11982,14 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/kpando-market/"
+      "url": "https://ghanacommons.org/markets/kpando-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-ho-central-market",
+          "plc-dzemeni-market",
+          "pln-kpando"
+        ]
+      }
     },
     {
       "id": "plc-dzemeni-market",
@@ -8790,7 +12032,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/markets/dzemeni-market/"
+      "url": "https://ghanacommons.org/markets/dzemeni-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-kpando-market",
+          "nat-cattle",
+          "pln-fantekope"
+        ]
+      }
     },
     {
       "id": "plc-dzodze-market",
@@ -8835,7 +12084,13 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/dzodze-market/"
+      "url": "https://ghanacommons.org/markets/dzodze-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-ho-central-market",
+          "pln-dzodze"
+        ]
+      }
     },
     {
       "id": "plc-mafi-kumase-market",
@@ -8924,7 +12179,17 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/markets/yeji-market/"
+      "url": "https://ghanacommons.org/markets/yeji-market/",
+      "linkedFrom": {
+        "related": [
+          "rec-2020-makango-ferry-lake-volta",
+          "mus-abele",
+          "kng-yeji",
+          "nat-lake-volta",
+          "pln-yeji",
+          "wri-ofori-volta-lake-markets"
+        ]
+      }
     },
     {
       "id": "plc-kintampo-market",
@@ -8973,7 +12238,12 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/kintampo-market/"
+      "url": "https://ghanacommons.org/markets/kintampo-market/",
+      "linkedFrom": {
+        "related": [
+          "pln-kintampo"
+        ]
+      }
     },
     {
       "id": "plc-ejura-market",
@@ -9055,7 +12325,25 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/markets/asesewa-market/"
+      "url": "https://ghanacommons.org/markets/asesewa-market/",
+      "linkedFrom": {
+        "related": [
+          "clo-ginger",
+          "clo-abee-makola",
+          "clo-shito",
+          "clo-akpaki-ke-enaano",
+          "clo-mango-leaves",
+          "clo-ye-kasa-wu",
+          "clo-sanga-do",
+          "clo-koli",
+          "clo-ludu-dice",
+          "clo-lipstick",
+          "clo-city-hotel",
+          "clo-akosombo-kanea",
+          "clo-oboo-fa-dadee-fa",
+          "clo-fellow-ghanaians"
+        ]
+      }
     },
     {
       "id": "plc-mankessim-market",
@@ -9096,7 +12384,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/markets/mankessim-market/"
+      "url": "https://ghanacommons.org/markets/mankessim-market/",
+      "linkedFrom": {
+        "related": [
+          "kng-mankessim",
+          "pln-mankessim",
+          "wri-porter-gomoa-markets-gazetteer"
+        ]
+      }
     },
     {
       "id": "plc-osu-night-market",
@@ -9143,7 +12438,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/markets/osu-night-market/"
+      "url": "https://ghanacommons.org/markets/osu-night-market/",
+      "linkedFrom": {
+        "related": [
+          "pln-osu"
+        ]
+      }
     },
     {
       "id": "plc-madina-market",
@@ -9187,7 +12487,18 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/madina-market/"
+      "externalIds": {
+        "wikidata": "Q115571535"
+      },
+      "url": "https://ghanacommons.org/markets/madina-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-nima-market",
+          "plc-madina-central-mosque",
+          "trn-madina-station",
+          "pln-madina"
+        ]
+      }
     },
     {
       "id": "plc-nima-market",
@@ -9224,7 +12535,18 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/nima-market/"
+      "externalIds": {
+        "wikidata": "Q7037542"
+      },
+      "url": "https://ghanacommons.org/markets/nima-market/",
+      "linkedFrom": {
+        "related": [
+          "lng-tem",
+          "lng-hausa",
+          "his-aliens-compliance-order-1969",
+          "pln-nima"
+        ]
+      }
     },
     {
       "id": "plc-accra-sports-stadium",
@@ -9270,7 +12592,32 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/accra-sports-stadium/"
+      "externalIds": {
+        "wikidata": "Q339568",
+        "geonames": "6619729"
+      },
+      "url": "https://ghanacommons.org/places/accra-sports-stadium/",
+      "linkedFrom": {
+        "related": [
+          "plc-black-star-square",
+          "plc-baba-yara-stadium",
+          "rec-2015-bbc-witness-black-stars-1965",
+          "spt-1962-real-madrid-in-accra",
+          "spt-2001-accra-stadium-disaster",
+          "spt-1976-poison-lopez-accra",
+          "spt-afcon-1963",
+          "spt-afcon-1978",
+          "spt-hearts-of-oak",
+          "spt-accra-great-olympics",
+          "spt-legon-cities",
+          "spt-2008-afcon-ghana",
+          "spt-2018-wafcon-ghana",
+          "spt-2000-hearts-champions-league",
+          "spt-national-sports-authority",
+          "lif-ohene-djan",
+          "arc-aicc"
+        ]
+      }
     },
     {
       "id": "plc-baba-yara-stadium",
@@ -9303,7 +12650,24 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/baba-yara-stadium/"
+      "externalIds": {
+        "wikidata": "Q288618"
+      },
+      "url": "https://ghanacommons.org/places/baba-yara-stadium/",
+      "linkedFrom": {
+        "related": [
+          "plc-accra-sports-stadium",
+          "spt-asante-kotoko",
+          "spt-baba-yara",
+          "spt-2000-afcon-co-hosts",
+          "spt-2008-afcon-ghana",
+          "spt-1983-kotoko-african-champions",
+          "spt-national-sports-authority",
+          "his-woyome-judgment-debt",
+          "arc-peter-turkson",
+          "arc-kenneth-scott"
+        ]
+      }
     },
     {
       "id": "plc-bukom-boxing-arena",
@@ -9361,7 +12725,22 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/places/bukom-boxing-arena/"
+      "externalIds": {
+        "wikidata": "Q94522358"
+      },
+      "url": "https://ghanacommons.org/places/bukom-boxing-arena/",
+      "linkedFrom": {
+        "related": [
+          "rec-1999-toprank-de-la-hoya-quartey",
+          "rec-2022-familysearch-azumah-nelson",
+          "spt-azumah-nelson",
+          "spt-joseph-agbeko",
+          "spt-bukom-banku",
+          "spt-emmanuel-tagoe",
+          "mus-fancy-gadam",
+          "mus-maccasio"
+        ]
+      }
     },
     {
       "id": "plc-labadi-beach",
@@ -9413,7 +12792,22 @@
           "license": "CC BY-SA 4.0 and other free licences, per file"
         }
       ],
-      "url": "https://ghanacommons.org/places/labadi-beach/"
+      "externalIds": {
+        "wikidata": "Q6466698"
+      },
+      "url": "https://ghanacommons.org/places/labadi-beach/",
+      "linkedFrom": {
+        "related": [
+          "fest-detty-rave",
+          "rec-2017-ga-fisherman-labadi",
+          "rec-azonto-labadi-beach-2012",
+          "mus-reggae-dancehall",
+          "mus-kojo-antwi",
+          "mus-felix-owusu",
+          "flm-shirley-frimpong-manso",
+          "pln-la"
+        ]
+      }
     },
     {
       "id": "plc-busua-beach",
@@ -9455,7 +12849,13 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/busua-beach/"
+      "url": "https://ghanacommons.org/places/busua-beach/",
+      "linkedFrom": {
+        "related": [
+          "pln-busua",
+          "arc-surf-ghana-collective"
+        ]
+      }
     },
     {
       "id": "plc-freedom-skatepark",
@@ -9530,7 +12930,19 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/efua-sutherland-childrens-park/"
+      "externalIds": {
+        "wikidata": "Q63466847"
+      },
+      "url": "https://ghanacommons.org/places/efua-sutherland-childrens-park/",
+      "linkedFrom": {
+        "related": [
+          "fest-guinea-fowl-bazaar",
+          "flm-drama-studio",
+          "lif-efua-sutherland",
+          "his-occupy-flagstaff-house-2014",
+          "prs-afram-publications"
+        ]
+      }
     },
     {
       "id": "plc-centre-national-culture-kumasi",
@@ -9566,7 +12978,14 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/centre-national-culture-kumasi/"
+      "url": "https://ghanacommons.org/places/centre-national-culture-kumasi/",
+      "linkedFrom": {
+        "related": [
+          "rec-sanga-cnc-kumasi-manhyia",
+          "mus-accra-arts-centre",
+          "arc-samuel-opare-larbi"
+        ]
+      }
     },
     {
       "id": "plc-kumasi-central-mosque",
@@ -9598,7 +13017,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/kumasi-central-mosque/"
+      "externalIds": {
+        "wikidata": "Q117196194"
+      },
+      "url": "https://ghanacommons.org/places/kumasi-central-mosque/",
+      "linkedFrom": {
+        "related": [
+          "rec-aodl-eid-parade-kumasi-2011",
+          "lif-osei-tutu-ii",
+          "lif-osman-sharubutu"
+        ]
+      }
     },
     {
       "id": "plc-gallery-1957",
@@ -9647,7 +13076,17 @@
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
       ],
-      "url": "https://ghanacommons.org/places/gallery-1957/"
+      "externalIds": {
+        "wikidata": "Q106609823"
+      },
+      "url": "https://ghanacommons.org/places/gallery-1957/",
+      "linkedFrom": {
+        "related": [
+          "lif-yaa-asantewaa",
+          "lif-james-barnor",
+          "dia-ekow-eshun"
+        ]
+      }
     },
     {
       "id": "plc-nubuke-foundation",
@@ -9712,7 +13151,18 @@
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
       ],
-      "url": "https://ghanacommons.org/places/nubuke-foundation/"
+      "externalIds": {
+        "wikidata": "Q39061164"
+      },
+      "url": "https://ghanacommons.org/places/nubuke-foundation/",
+      "linkedFrom": {
+        "related": [
+          "fest-knust-end-of-year-exhibition",
+          "lif-kofi-setordji",
+          "arc-juergen-strohmayer",
+          "wri-oduro-frimpong-dis-no-be-art"
+        ]
+      }
     },
     {
       "id": "plc-artists-alliance-gallery",
@@ -9761,7 +13211,16 @@
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
       ],
-      "url": "https://ghanacommons.org/places/artists-alliance-gallery/"
+      "externalIds": {
+        "wikidata": "Q110950469"
+      },
+      "url": "https://ghanacommons.org/places/artists-alliance-gallery/",
+      "linkedFrom": {
+        "related": [
+          "lif-kofi-annan",
+          "lif-ablade-glover"
+        ]
+      }
     },
     {
       "id": "plc-dikan-center",
@@ -9856,7 +13315,17 @@
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
       ],
-      "url": "https://ghanacommons.org/places/scca-tamale/"
+      "externalIds": {
+        "wikidata": "Q98399090"
+      },
+      "url": "https://ghanacommons.org/places/scca-tamale/",
+      "linkedFrom": {
+        "related": [
+          "plc-red-clay-studio",
+          "rec-louisiana-ibrahim-mahama-2021",
+          "lif-ibrahim-mahama"
+        ]
+      }
     },
     {
       "id": "plc-red-clay-studio",
@@ -9917,7 +13386,15 @@
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
       ],
-      "url": "https://ghanacommons.org/places/red-clay-studio/"
+      "externalIds": {
+        "wikidata": "Q116982152"
+      },
+      "url": "https://ghanacommons.org/places/red-clay-studio/",
+      "linkedFrom": {
+        "related": [
+          "lif-ibrahim-mahama"
+        ]
+      }
     },
     {
       "id": "plc-nkrumah-volini",
@@ -10030,7 +13507,16 @@
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
       ],
-      "url": "https://ghanacommons.org/places/knust-faculty-of-art/"
+      "url": "https://ghanacommons.org/places/knust-faculty-of-art/",
+      "linkedFrom": {
+        "related": [
+          "lif-vincent-kofi",
+          "lif-ablade-glover",
+          "lif-el-anatsui",
+          "sch-kwame-nkrumah-university-of-science-and-technology",
+          "arc-knust-campus"
+        ]
+      }
     },
     {
       "id": "plc-tafi-abuife",
@@ -10084,7 +13570,18 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/tafi-abuife/"
+      "url": "https://ghanacommons.org/places/tafi-abuife/",
+      "linkedFrom": {
+        "related": [
+          "rec-2024-kente-loom-sound-tafi-abuife-1",
+          "rec-2024-kente-loom-sound-tafi-abuife-2",
+          "rec-2024-kente-loom-sound-tafi-abuife-3",
+          "rec-2024-beneath-the-loom-tafi-abuife",
+          "rec-2024-kente-weaving-tafi-abuife-04",
+          "crf-ewe-kente-weaving",
+          "lng-nyangbo-tafi"
+        ]
+      }
     },
     {
       "id": "plc-sakora-wonoo",
@@ -10135,7 +13632,12 @@
           "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/places/sakora-wonoo/"
+      "url": "https://ghanacommons.org/places/sakora-wonoo/",
+      "linkedFrom": {
+        "related": [
+          "crf-asante-kente-weaving"
+        ]
+      }
     },
     {
       "id": "plc-gtp-tema",
@@ -10181,7 +13683,135 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/gtp-tema/"
+      "url": "https://ghanacommons.org/places/gtp-tema/",
+      "linkedFrom": {
+        "related": [
+          "crf-wax-print-making",
+          "his-tema-harbour-1961",
+          "clo-akyekyedee-akyi",
+          "clo-akonfem",
+          "clo-efie-mmosea",
+          "clo-ahwedepo",
+          "clo-highlife-print",
+          "clo-bonsu",
+          "clo-gramophone",
+          "clo-sika-wo-ntaban",
+          "clo-se-wobeka-me-ho-asem",
+          "clo-nsubura",
+          "clo-akofena-print",
+          "clo-sitea-bekum-droba",
+          "clo-akuffo",
+          "clo-kotoko",
+          "clo-abc-print",
+          "clo-konko-ahaban",
+          "clo-owuo-atwedee",
+          "clo-ahenfie",
+          "clo-okwan-a-yereko",
+          "clo-krakas",
+          "clo-nyame-bekyere",
+          "clo-abofra-bo-nwa",
+          "clo-afe-bi-ye-asane",
+          "clo-kwadusa",
+          "clo-aniwa",
+          "clo-okunu-pa",
+          "clo-yaw-donkor",
+          "clo-ses-botlos",
+          "clo-dua-koro",
+          "clo-wadoe-nti",
+          "clo-obaatampa-wode-yen-gyaa-hwan",
+          "clo-ani-bere-print",
+          "clo-obiara-ba-nye",
+          "clo-salad",
+          "clo-ama-serwaa",
+          "clo-yeade-kesee",
+          "clo-mako-nyinaa",
+          "clo-se-asa",
+          "clo-ananse-ntentan-print",
+          "clo-odehyee-nsu",
+          "clo-odo-blade",
+          "clo-akoko-baatan-ne-ne-mma",
+          "clo-papaye-asa",
+          "clo-ahwene-pa-nkasa",
+          "clo-dee-onyame-aye",
+          "clo-obaa-pa",
+          "clo-senchi-bridge",
+          "clo-wafa-me-nwa",
+          "clo-abankaba",
+          "clo-aben-wo-ha",
+          "clo-awaree-nni-taem",
+          "clo-awuo-ye",
+          "clo-kumkum-bhagya",
+          "clo-wosere-kyere-me-kwa",
+          "clo-mede-me-se",
+          "clo-konkonsani-bebre",
+          "clo-aboa-bi-beka-wo",
+          "clo-wo-nsa-akyi",
+          "clo-obaatan-na-onim",
+          "clo-ketepa",
+          "clo-nsasawa",
+          "clo-meho-yefe",
+          "clo-enka-me-nhye",
+          "clo-woko-awaree-bisa",
+          "clo-nkrumah-pencil",
+          "clo-koforidua-flowers",
+          "clo-adukuro-mu-nsuo",
+          "clo-odehyee-kyiniie",
+          "clo-blocks",
+          "clo-nipa-tire",
+          "clo-huhuuhu",
+          "clo-achimota-print",
+          "clo-ada-asafotufiam-print",
+          "clo-mecca-print",
+          "clo-gbedzevo",
+          "clo-suklikpe",
+          "clo-gabati",
+          "clo-xexemeleve",
+          "clo-nutsumenyeaziwoklenao",
+          "clo-biaafeameta",
+          "clo-klogo",
+          "clo-hagla",
+          "clo-nutsunyuimakpode",
+          "clo-agbeno-xevi",
+          "clo-kplokowome",
+          "clo-yevuba",
+          "clo-ale-nku",
+          "clo-atrakpui",
+          "clo-ebunuto-nu",
+          "clo-deafeamekpo",
+          "clo-tro-gbo",
+          "clo-ginger",
+          "clo-makeva",
+          "clo-felicia",
+          "clo-angelina",
+          "clo-abobotolegome",
+          "clo-xevivo",
+          "clo-ewe-plain-cloths",
+          "clo-tsigavo",
+          "clo-vumedo",
+          "clo-abee-makola",
+          "clo-shito",
+          "clo-akpaki-ke-enaano",
+          "clo-mango-leaves",
+          "clo-ye-kasa-wu",
+          "clo-sanga-do",
+          "clo-koli",
+          "clo-ludu-dice",
+          "clo-lipstick",
+          "clo-city-hotel",
+          "clo-akosombo-kanea",
+          "clo-oboo-fa-dadee-fa",
+          "clo-fellow-ghanaians",
+          "clo-printex",
+          "clo-naming-wax-prints",
+          "clo-classic-and-contemporary-prints",
+          "pln-tema",
+          "wri-grosfilley-global-trade-wax-fabric",
+          "wri-gerlich-waxprints-ghana",
+          "wri-axelsson-making-borders",
+          "wri-waddington-onumah-ilo-textiles-ghana",
+          "wri-korley-textile-industry-gtp-atl"
+        ]
+      }
     },
     {
       "id": "plc-akosombo-textiles",
@@ -10231,7 +13861,135 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/akosombo-textiles/"
+      "url": "https://ghanacommons.org/places/akosombo-textiles/",
+      "linkedFrom": {
+        "related": [
+          "crf-wax-print-making",
+          "clo-akyekyedee-akyi",
+          "clo-akonfem",
+          "clo-efie-mmosea",
+          "clo-ahwedepo",
+          "clo-highlife-print",
+          "clo-bonsu",
+          "clo-gramophone",
+          "clo-sika-wo-ntaban",
+          "clo-se-wobeka-me-ho-asem",
+          "clo-nsubura",
+          "clo-akofena-print",
+          "clo-sitea-bekum-droba",
+          "clo-akuffo",
+          "clo-kotoko",
+          "clo-abc-print",
+          "clo-konko-ahaban",
+          "clo-owuo-atwedee",
+          "clo-ahenfie",
+          "clo-okwan-a-yereko",
+          "clo-krakas",
+          "clo-nyame-bekyere",
+          "clo-abofra-bo-nwa",
+          "clo-afe-bi-ye-asane",
+          "clo-kwadusa",
+          "clo-aniwa",
+          "clo-okunu-pa",
+          "clo-yaw-donkor",
+          "clo-ses-botlos",
+          "clo-dua-koro",
+          "clo-wadoe-nti",
+          "clo-obaatampa-wode-yen-gyaa-hwan",
+          "clo-ani-bere-print",
+          "clo-obiara-ba-nye",
+          "clo-salad",
+          "clo-ama-serwaa",
+          "clo-yeade-kesee",
+          "clo-mako-nyinaa",
+          "clo-se-asa",
+          "clo-ananse-ntentan-print",
+          "clo-odehyee-nsu",
+          "clo-odo-blade",
+          "clo-akoko-baatan-ne-ne-mma",
+          "clo-papaye-asa",
+          "clo-ahwene-pa-nkasa",
+          "clo-dee-onyame-aye",
+          "clo-obaa-pa",
+          "clo-senchi-bridge",
+          "clo-wafa-me-nwa",
+          "clo-abankaba",
+          "clo-aben-wo-ha",
+          "clo-awaree-nni-taem",
+          "clo-awuo-ye",
+          "clo-kumkum-bhagya",
+          "clo-wosere-kyere-me-kwa",
+          "clo-mede-me-se",
+          "clo-konkonsani-bebre",
+          "clo-aboa-bi-beka-wo",
+          "clo-wo-nsa-akyi",
+          "clo-obaatan-na-onim",
+          "clo-ketepa",
+          "clo-nsasawa",
+          "clo-meho-yefe",
+          "clo-enka-me-nhye",
+          "clo-woko-awaree-bisa",
+          "clo-nkrumah-pencil",
+          "clo-koforidua-flowers",
+          "clo-adukuro-mu-nsuo",
+          "clo-odehyee-kyiniie",
+          "clo-blocks",
+          "clo-nipa-tire",
+          "clo-huhuuhu",
+          "clo-achimota-print",
+          "clo-ada-asafotufiam-print",
+          "clo-mecca-print",
+          "clo-gbedzevo",
+          "clo-suklikpe",
+          "clo-gabati",
+          "clo-xexemeleve",
+          "clo-nutsumenyeaziwoklenao",
+          "clo-biaafeameta",
+          "clo-klogo",
+          "clo-hagla",
+          "clo-nutsunyuimakpode",
+          "clo-agbeno-xevi",
+          "clo-kplokowome",
+          "clo-yevuba",
+          "clo-ale-nku",
+          "clo-atrakpui",
+          "clo-ebunuto-nu",
+          "clo-deafeamekpo",
+          "clo-tro-gbo",
+          "clo-ginger",
+          "clo-makeva",
+          "clo-felicia",
+          "clo-angelina",
+          "clo-abobotolegome",
+          "clo-xevivo",
+          "clo-ewe-plain-cloths",
+          "clo-tsigavo",
+          "clo-vumedo",
+          "clo-abee-makola",
+          "clo-shito",
+          "clo-akpaki-ke-enaano",
+          "clo-mango-leaves",
+          "clo-ye-kasa-wu",
+          "clo-sanga-do",
+          "clo-koli",
+          "clo-ludu-dice",
+          "clo-lipstick",
+          "clo-city-hotel",
+          "clo-akosombo-kanea",
+          "clo-oboo-fa-dadee-fa",
+          "clo-fellow-ghanaians",
+          "clo-printex",
+          "clo-naming-wax-prints",
+          "clo-classic-and-contemporary-prints",
+          "arc-akosombo-township",
+          "wri-ghartey-essel-atl-wax-print-history",
+          "wri-grosfilley-global-trade-wax-fabric",
+          "wri-axelsson-making-borders",
+          "wri-smith-ayavoro-cross-cultural-textiles",
+          "wri-waddington-onumah-ilo-textiles-ghana",
+          "wri-korley-textile-industry-gtp-atl"
+        ]
+      }
     },
     {
       "id": "plc-action-chapel-prayer-cathedral",
@@ -10305,7 +14063,12 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/lighthouse-qodesh/"
+      "url": "https://ghanacommons.org/places/lighthouse-qodesh/",
+      "linkedFrom": {
+        "related": [
+          "mus-gospel"
+        ]
+      }
     },
     {
       "id": "plc-icgc-christ-temple",
@@ -10397,7 +14160,17 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/pentecost-convention-centre/"
+      "externalIds": {
+        "wikidata": "Q30595124"
+      },
+      "url": "https://ghanacommons.org/places/pentecost-convention-centre/",
+      "linkedFrom": {
+        "related": [
+          "lif-peter-anim",
+          "lif-michael-kwabena-ntumy",
+          "lif-opoku-onyinah"
+        ]
+      }
     },
     {
       "id": "plc-st-peters-basilica-kumasi",
@@ -10441,7 +14214,13 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/places/st-peters-basilica-kumasi/"
+      "url": "https://ghanacommons.org/places/st-peters-basilica-kumasi/",
+      "linkedFrom": {
+        "related": [
+          "lif-peter-sarpong",
+          "prs-catholic-standard"
+        ]
+      }
     },
     {
       "id": "plc-mozano",
@@ -10482,7 +14261,13 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/mozano/"
+      "url": "https://ghanacommons.org/places/mozano/",
+      "linkedFrom": {
+        "related": [
+          "cus-mdcc-peace-festival",
+          "mus-gospel"
+        ]
+      }
     },
     {
       "id": "plc-accra-ghana-temple",
@@ -10515,7 +14300,15 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/accra-ghana-temple/"
+      "externalIds": {
+        "wikidata": "Q3086561"
+      },
+      "url": "https://ghanacommons.org/places/accra-ghana-temple/",
+      "linkedFrom": {
+        "related": [
+          "lif-john-kufuor"
+        ]
+      }
     },
     {
       "id": "plc-tamale-central-mosque",
@@ -10551,7 +14344,15 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/tamale-central-mosque/"
+      "externalIds": {
+        "wikidata": "Q116982515"
+      },
+      "url": "https://ghanacommons.org/places/tamale-central-mosque/",
+      "linkedFrom": {
+        "related": [
+          "pln-tamale"
+        ]
+      }
     },
     {
       "id": "plc-anbariya-mosque-tamale",
@@ -10593,7 +14394,16 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/places/anbariya-mosque-tamale/"
+      "url": "https://ghanacommons.org/places/anbariya-mosque-tamale/",
+      "linkedFrom": {
+        "related": [
+          "lif-afa-ajura",
+          "lif-ibrahim-basha",
+          "lif-saeed-abubakar-zakaria",
+          "pln-tamale",
+          "wri-haas-afa-ajura-biography"
+        ]
+      }
     },
     {
       "id": "plc-madina-central-mosque",
@@ -10634,7 +14444,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/madina-central-mosque/"
+      "url": "https://ghanacommons.org/places/madina-central-mosque/",
+      "linkedFrom": {
+        "related": [
+          "pln-madina"
+        ]
+      }
     },
     {
       "id": "plc-antoa-nyamaa",
@@ -10680,7 +14495,12 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/antoa-nyamaa/"
+      "url": "https://ghanacommons.org/places/antoa-nyamaa/",
+      "linkedFrom": {
+        "related": [
+          "lif-osei-tutu"
+        ]
+      }
     },
     {
       "id": "plc-malshegu-grove",
@@ -10722,7 +14542,17 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/malshegu-grove/"
+      "externalIds": {
+        "wikidata": "Q103557564"
+      },
+      "url": "https://ghanacommons.org/places/malshegu-grove/",
+      "linkedFrom": {
+        "related": [
+          "nat-baobab",
+          "nat-jaagbo-sacred-grove",
+          "nat-klusikya-sacred-grove"
+        ]
+      }
     },
     {
       "id": "plc-nogokpo",
@@ -10800,7 +14630,29 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/lake-bosomtwe/"
+      "externalIds": {
+        "wikidata": "Q894613",
+        "geonames": "2302657"
+      },
+      "url": "https://ghanacommons.org/places/lake-bosomtwe/",
+      "linkedFrom": {
+        "related": [
+          "ppl-akyem-kotoku",
+          "ppl-akyem-bosome",
+          "lif-osei-tutu-ii",
+          "kng-agona",
+          "kng-akyem-kotoku",
+          "kng-akyem-bosome",
+          "nat-west-african-crocodile",
+          "nat-odum",
+          "nat-tano-river",
+          "pln-kuntanase",
+          "pln-akim-swedru",
+          "pln-worawora",
+          "pln-brodekwano",
+          "mny-gold-coast-pictorials-1948"
+        ]
+      }
     },
     {
       "id": "plc-tafi-atome",
@@ -10837,7 +14689,13 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/tafi-atome/"
+      "url": "https://ghanacommons.org/places/tafi-atome/",
+      "linkedFrom": {
+        "related": [
+          "nat-mona-monkey",
+          "lng-nyangbo-tafi"
+        ]
+      }
     },
     {
       "id": "plc-bahai-centre-accra",

@@ -24,6 +24,7 @@ import {
   TOPIC_PREFIX,
   type TopicKey,
 } from "../src/lib/schema";
+import { INFERRED } from "../src/lib/vocab";
 
 const DATA_DIR = path.join(process.cwd(), "data");
 
@@ -123,6 +124,26 @@ for (const [colName, items] of Object.entries(parsed)) {
       for (const rel of item.relatedIds as string[]) {
         if (!allIds.has(rel)) {
           console.error(`❌ ${colName}/${id} references unknown relatedId: ${rel}`);
+          hasErrors = true;
+        }
+      }
+    }
+    // A typed link names a record that exists, not the record itself, once, with a predicate a person may write.
+    if (Array.isArray(item.relations)) {
+      const seen = new Set<string>();
+      for (const r of item.relations as Array<{ predicate: string; target: string }>) {
+        const problem = !allIds.has(r.target)
+          ? `names an unknown record: ${r.target}`
+          : r.target === id
+            ? "links to itself"
+            : (INFERRED as string[]).includes(r.predicate)
+              ? `uses ${r.predicate}, which the build gives on its own; use relatedIds or regionIds`
+              : seen.has(`${r.predicate} ${r.target}`)
+                ? `states ${r.predicate} ${r.target} twice`
+                : null;
+        seen.add(`${r.predicate} ${r.target}`);
+        if (problem) {
+          console.error(`❌ ${colName}/${id} relation ${problem}`);
           hasErrors = true;
         }
       }

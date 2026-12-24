@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "faith",
   "count": 220,
-  "generatedAt": "2026-12-23T23:28:35.624Z",
+  "generatedAt": "2026-12-24T01:31:50.379Z",
   "data": [
     {
       "id": "plc-larabanga",
@@ -40,7 +40,33 @@
           "url": "https://whc.unesco.org/en/tentativelists/1395/"
         }
       ],
-      "url": "https://ghanacommons.org/places/larabanga/"
+      "externalIds": {
+        "wikidata": "Q490898"
+      },
+      "url": "https://ghanacommons.org/places/larabanga/",
+      "linkedFrom": {
+        "related": [
+          "ppl-gonja-guan",
+          "plc-wa-naa-palace",
+          "plc-nakore-mosque",
+          "plc-dondoli-mosque",
+          "plc-wechiau-mosque",
+          "plc-wuriyanga-mosque",
+          "plc-bole-mosque",
+          "plc-maluwe-mosque",
+          "plc-banda-nkwanta-mosque",
+          "plc-dakrupe-mosque",
+          "plc-larabanga-mystic-stone",
+          "plc-mole-slave-route",
+          "plc-jakpa-palace",
+          "nat-mole-national-park",
+          "pln-larabanga",
+          "arc-sudano-sahelian-mosques",
+          "mny-1972-cedi-renamed",
+          "mny-cedi-notes-1972",
+          "mny-heritage-two-cedis"
+        ]
+      }
     },
     {
       "id": "plc-tongo-hills",
@@ -71,7 +97,28 @@
           "url": "https://whc.unesco.org/en/tentativelists/1392/"
         }
       ],
-      "url": "https://ghanacommons.org/places/tongo-hills/"
+      "url": "https://ghanacommons.org/places/tongo-hills/",
+      "linkedFrom": {
+        "related": [
+          "ppl-frafra",
+          "ppl-talensi",
+          "plc-sirigu",
+          "plc-upper-east-museum",
+          "cus-talensi-tonnaab",
+          "cus-akan-nana-tongo",
+          "mus-lolig-tuopang",
+          "flm-hamile",
+          "nat-west-african-crocodile",
+          "nat-baobab",
+          "nat-jaagbo-sacred-grove",
+          "pln-tongo",
+          "pln-zandoya",
+          "wri-rattray-hinterland",
+          "wri-fortes-oedipus-job",
+          "wri-fortes-web-of-kinship",
+          "wri-dawson-shrines-in-africa"
+        ]
+      }
     },
     {
       "id": "plc-navrongo-cathedral",
@@ -101,7 +148,23 @@
           "url": "https://whc.unesco.org/en/tentativelists/1393/"
         }
       ],
-      "url": "https://ghanacommons.org/places/navrongo-cathedral/"
+      "url": "https://ghanacommons.org/places/navrongo-cathedral/",
+      "linkedFrom": {
+        "related": [
+          "ppl-frafra",
+          "ppl-kasena",
+          "plc-paga-crocodile-pond",
+          "lif-peter-dery",
+          "lif-lucas-abadamloora",
+          "lif-lr-abavana",
+          "lif-alfred-agyenta",
+          "kng-navrongo",
+          "sch-st-john-boscos-college-of-education",
+          "pln-navrongo",
+          "arc-gurunsi-compound",
+          "wri-cardinall-natives-northern-territories"
+        ]
+      }
     },
     {
       "id": "plc-tano-boase",
@@ -132,7 +195,25 @@
           "url": "https://ghanaculture.gov.gh/bono-east-region/"
         }
       ],
-      "url": "https://ghanacommons.org/places/tano-boase/"
+      "url": "https://ghanacommons.org/places/tano-boase/",
+      "linkedFrom": {
+        "related": [
+          "ppl-bono-sefwi",
+          "ppl-bono",
+          "fest-apoo",
+          "plc-kwaku-firi-shrine",
+          "plc-bono-manso",
+          "plc-boabeng-fiema",
+          "plc-buoyem",
+          "plc-forikrom-boten",
+          "plc-malshegu-grove",
+          "rec-aodl-tano-oboase",
+          "cus-bono-tano",
+          "nat-tano-river",
+          "nat-jachie-sacred-grove",
+          "pln-kuntunso"
+        ]
+      }
     },
     {
       "id": "plc-nandom-basilica",
@@ -162,7 +243,20 @@
           "url": "https://www.nandomdistrict.gov.gh/tourism"
         }
       ],
-      "url": "https://ghanacommons.org/places/nandom-basilica/"
+      "url": "https://ghanacommons.org/places/nandom-basilica/",
+      "linkedFrom": {
+        "related": [
+          "ppl-dagaaba-sissala",
+          "ppl-dagaaba",
+          "fest-kakube",
+          "plc-nandom-market",
+          "lif-richard-baawobr",
+          "lif-benjamin-kunbuor",
+          "kng-nandom",
+          "pln-nandom",
+          "arc-dagaaba-flat-roof-house"
+        ]
+      }
     },
     {
       "id": "plc-besease-shrine",
@@ -215,7 +309,16 @@
           "license": "CC BY-SA IGO 3.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/besease-shrine/"
+      "url": "https://ghanacommons.org/places/besease-shrine/",
+      "linkedFrom": {
+        "related": [
+          "plc-edwenase-shrine",
+          "plc-yaa-asantewaa-museum",
+          "cus-asante-abosom",
+          "pln-ejisu",
+          "arc-asante-traditional-building"
+        ]
+      }
     },
     {
       "id": "plc-abirim-shrine",
@@ -260,7 +363,13 @@
           "license": "CC BY-SA IGO 3.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/abirim-shrine/"
+      "url": "https://ghanacommons.org/places/abirim-shrine/",
+      "linkedFrom": {
+        "related": [
+          "plc-saaman-shrine",
+          "arc-asante-traditional-building"
+        ]
+      }
     },
     {
       "id": "plc-adarko-jachie-shrine",
@@ -307,7 +416,14 @@
           "license": "CC BY-SA IGO 3.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/adarko-jachie-shrine/"
+      "url": "https://ghanacommons.org/places/adarko-jachie-shrine/",
+      "linkedFrom": {
+        "related": [
+          "plc-kentinkrono-shrine",
+          "nat-jachie-sacred-grove",
+          "arc-asante-traditional-building"
+        ]
+      }
     },
     {
       "id": "plc-asawase-shrine",
@@ -354,7 +470,14 @@
           "license": "CC BY-SA IGO 3.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/asawase-shrine/"
+      "url": "https://ghanacommons.org/places/asawase-shrine/",
+      "linkedFrom": {
+        "related": [
+          "plc-edwenase-shrine",
+          "pln-asawase",
+          "arc-asante-traditional-building"
+        ]
+      }
     },
     {
       "id": "plc-asenemaso-shrine",
@@ -400,7 +523,15 @@
           "license": "CC BY-SA IGO 3.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/asenemaso-shrine/"
+      "externalIds": {
+        "wikidata": "Q42606435"
+      },
+      "url": "https://ghanacommons.org/places/asenemaso-shrine/",
+      "linkedFrom": {
+        "related": [
+          "arc-asante-traditional-building"
+        ]
+      }
     },
     {
       "id": "plc-bodwease-shrine",
@@ -446,7 +577,12 @@
           "license": "CC BY-SA IGO 3.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/bodwease-shrine/"
+      "url": "https://ghanacommons.org/places/bodwease-shrine/",
+      "linkedFrom": {
+        "related": [
+          "arc-asante-traditional-building"
+        ]
+      }
     },
     {
       "id": "plc-edwenase-shrine",
@@ -493,7 +629,14 @@
           "license": "CC BY-SA IGO 3.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/edwenase-shrine/"
+      "url": "https://ghanacommons.org/places/edwenase-shrine/",
+      "linkedFrom": {
+        "related": [
+          "plc-besease-shrine",
+          "plc-asawase-shrine",
+          "arc-asante-traditional-building"
+        ]
+      }
     },
     {
       "id": "plc-kentinkrono-shrine",
@@ -539,7 +682,17 @@
           "license": "CC BY-SA IGO 3.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/kentinkrono-shrine/"
+      "externalIds": {
+        "wikidata": "Q42606300"
+      },
+      "url": "https://ghanacommons.org/places/kentinkrono-shrine/",
+      "linkedFrom": {
+        "related": [
+          "plc-adarko-jachie-shrine",
+          "nat-west-african-crocodile",
+          "arc-asante-traditional-building"
+        ]
+      }
     },
     {
       "id": "plc-patakro-shrine",
@@ -597,7 +750,13 @@
           "license": "CC BY-SA IGO 3.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/patakro-shrine/"
+      "url": "https://ghanacommons.org/places/patakro-shrine/",
+      "linkedFrom": {
+        "related": [
+          "plc-obuasi-gold-mine",
+          "arc-asante-traditional-building"
+        ]
+      }
     },
     {
       "id": "plc-saaman-shrine",
@@ -643,7 +802,14 @@
           "license": "CC BY-SA IGO 3.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/saaman-shrine/"
+      "url": "https://ghanacommons.org/places/saaman-shrine/",
+      "linkedFrom": {
+        "related": [
+          "plc-abirim-shrine",
+          "plc-bodwease-shrine",
+          "arc-asante-traditional-building"
+        ]
+      }
     },
     {
       "id": "plc-nakore-mosque",
@@ -688,7 +854,19 @@
           "year": "2000"
         }
       ],
-      "url": "https://ghanacommons.org/places/nakore-mosque/"
+      "externalIds": {
+        "wikidata": "Q98293324"
+      },
+      "url": "https://ghanacommons.org/places/nakore-mosque/",
+      "linkedFrom": {
+        "related": [
+          "plc-dondoli-mosque",
+          "plc-wechiau-mosque",
+          "plc-wuriyanga-mosque",
+          "cus-wala-wa-na-gates",
+          "arc-sudano-sahelian-mosques"
+        ]
+      }
     },
     {
       "id": "plc-dondoli-mosque",
@@ -725,7 +903,16 @@
           "url": "https://gmmb.gov.gh/ancient-mosques-of-the-northern-region/"
         }
       ],
-      "url": "https://ghanacommons.org/places/dondoli-mosque/"
+      "externalIds": {
+        "wikidata": "Q42432905"
+      },
+      "url": "https://ghanacommons.org/places/dondoli-mosque/",
+      "linkedFrom": {
+        "related": [
+          "plc-nakore-mosque",
+          "arc-sudano-sahelian-mosques"
+        ]
+      }
     },
     {
       "id": "plc-wechiau-mosque",
@@ -762,7 +949,16 @@
           "url": "https://gmmb.gov.gh/ancient-mosques-of-the-northern-region/"
         }
       ],
-      "url": "https://ghanacommons.org/places/wechiau-mosque/"
+      "url": "https://ghanacommons.org/places/wechiau-mosque/",
+      "linkedFrom": {
+        "related": [
+          "kng-wechiau",
+          "nat-hippopotamus",
+          "nat-wechiau-hippo-sanctuary",
+          "pln-wechiau",
+          "arc-sudano-sahelian-mosques"
+        ]
+      }
     },
     {
       "id": "plc-wuriyanga-mosque",
@@ -806,7 +1002,15 @@
           "year": "2000"
         }
       ],
-      "url": "https://ghanacommons.org/places/wuriyanga-mosque/"
+      "externalIds": {
+        "wikidata": "Q98410156"
+      },
+      "url": "https://ghanacommons.org/places/wuriyanga-mosque/",
+      "linkedFrom": {
+        "related": [
+          "arc-sudano-sahelian-mosques"
+        ]
+      }
     },
     {
       "id": "plc-bole-mosque",
@@ -848,7 +1052,17 @@
           "url": "https://arcan.unige.ch/en/research/completed-projects/gonja-project-archeologie-et-islamisation-au-nord-du-ghana"
         }
       ],
-      "url": "https://ghanacommons.org/places/bole-mosque/"
+      "url": "https://ghanacommons.org/places/bole-mosque/",
+      "linkedFrom": {
+        "related": [
+          "plc-maluwe-mosque",
+          "plc-banda-nkwanta-mosque",
+          "plc-dakrupe-mosque",
+          "plc-old-buipe",
+          "pln-bole",
+          "arc-sudano-sahelian-mosques"
+        ]
+      }
     },
     {
       "id": "plc-maluwe-mosque",
@@ -886,7 +1100,17 @@
           "url": "https://gmmb.gov.gh/ancient-mosques-of-the-northern-region/"
         }
       ],
-      "url": "https://ghanacommons.org/places/maluwe-mosque/"
+      "externalIds": {
+        "wikidata": "Q98399192"
+      },
+      "url": "https://ghanacommons.org/places/maluwe-mosque/",
+      "linkedFrom": {
+        "related": [
+          "plc-bole-mosque",
+          "plc-banda-nkwanta-mosque",
+          "arc-sudano-sahelian-mosques"
+        ]
+      }
     },
     {
       "id": "plc-banda-nkwanta-mosque",
@@ -923,7 +1147,20 @@
           "url": "https://gmmb.gov.gh/ancient-mosques-of-the-northern-region/"
         }
       ],
-      "url": "https://ghanacommons.org/places/banda-nkwanta-mosque/"
+      "externalIds": {
+        "wikidata": "Q98399169"
+      },
+      "url": "https://ghanacommons.org/places/banda-nkwanta-mosque/",
+      "linkedFrom": {
+        "related": [
+          "plc-bole-mosque",
+          "plc-maluwe-mosque",
+          "kng-banda",
+          "pln-banda-ahenkro",
+          "pln-banda-nkwanta",
+          "arc-sudano-sahelian-mosques"
+        ]
+      }
     },
     {
       "id": "plc-dakrupe-mosque",
@@ -961,7 +1198,16 @@
           "url": "https://gmmb.gov.gh/ancient-mosques-of-the-northern-region/"
         }
       ],
-      "url": "https://ghanacommons.org/places/dakrupe-mosque/"
+      "externalIds": {
+        "wikidata": "Q98410401"
+      },
+      "url": "https://ghanacommons.org/places/dakrupe-mosque/",
+      "linkedFrom": {
+        "related": [
+          "pln-dakrupe",
+          "arc-sudano-sahelian-mosques"
+        ]
+      }
     },
     {
       "id": "plc-naa-gbewaa-shrine",
@@ -1006,7 +1252,26 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/places/naa-gbewaa-shrine/"
+      "externalIds": {
+        "wikidata": "Q137034404"
+      },
+      "url": "https://ghanacommons.org/places/naa-gbewaa-shrine/",
+      "linkedFrom": {
+        "related": [
+          "plc-kulungugu",
+          "plc-nayiri-palace",
+          "plc-gbewaa-palace",
+          "rec-gunu-music-sherifa-gunu-naa-gbewaa",
+          "cus-mamprusi-nayiri-enskinment",
+          "cus-dagomba-ya-na-enskinment",
+          "cus-nanumba-zuu-regency",
+          "lif-naa-gbewaa",
+          "kng-dagbon",
+          "kng-mamprugu",
+          "kng-tindana",
+          "nat-royal-python"
+        ]
+      }
     },
     {
       "id": "plc-kete-krachi",
@@ -1054,7 +1319,21 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/kete-krachi/"
+      "url": "https://ghanacommons.org/places/kete-krachi/",
+      "linkedFrom": {
+        "related": [
+          "plc-shiare",
+          "cus-larteh-akonnedi",
+          "cus-krachi-dente",
+          "nat-lake-volta",
+          "lng-krache",
+          "his-german-togoland",
+          "pln-kete-krachi",
+          "pln-dentemanso",
+          "wri-ankermann-fetische-togo",
+          "wri-ntewusu-german-kete-krachi"
+        ]
+      }
     },
     {
       "id": "plc-abokobi",
@@ -1086,7 +1365,18 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/places/abokobi/"
+      "url": "https://ghanacommons.org/places/abokobi/",
+      "linkedFrom": {
+        "related": [
+          "plc-frederiksgave",
+          "plc-akropong-seminary",
+          "plc-osu-ebenezer-church",
+          "lif-carl-christian-reindorf",
+          "lif-daniel-adzei-bekoe",
+          "lif-regina-hesse",
+          "pln-abokobi"
+        ]
+      }
     },
     {
       "id": "plc-akropong-seminary",
@@ -1124,7 +1414,49 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/akropong-seminary/"
+      "url": "https://ghanacommons.org/places/akropong-seminary/",
+      "linkedFrom": {
+        "related": [
+          "plc-abokobi",
+          "plc-tetteh-quarshie-farm",
+          "plc-osu-ebenezer-church",
+          "plc-osu-salem",
+          "plc-abetifi-mission",
+          "plc-kyebi-presbyterian-church",
+          "plc-akropong-christ-church",
+          "rec-arion-akropong-singing-band-monyi-moho-adi",
+          "rec-harmonious-chorale-yen-ara-asaase-ni-2016",
+          "rec-2018-pce-170th",
+          "rec-2023-pce-175th",
+          "lif-carl-christian-reindorf",
+          "lif-kwabena-nketia",
+          "lif-nii-amaa-ollennu",
+          "lif-senyo-antor",
+          "lif-emmanuel-charles-quist",
+          "lif-david-asante",
+          "lif-kwame-bediako",
+          "lif-christian-baeta",
+          "lif-theophilus-opoku",
+          "lif-johann-gottlieb-christaller",
+          "lif-clement-akrofi",
+          "lif-fkd-goka",
+          "lif-emmanuel-mate-kole",
+          "lif-peter-hall",
+          "sch-agogo-presbyterian-college-of-education",
+          "sch-presbyterian-college-of-education-akropong",
+          "sch-akropong-school-for-the-blind",
+          "pln-akropong-akuapem",
+          "arc-basel-mission-houses",
+          "arc-david-asante-house",
+          "dia-west-indian-missionaries-1843",
+          "prs-eastern-star",
+          "prs-christian-messenger",
+          "wri-christaller-twi-bible-1871",
+          "wri-schott-basel-mission-gold-coast",
+          "wri-basel-mission-primary-standard-1902",
+          "wri-basel-mission-middle-standard-1904"
+        ]
+      }
     },
     {
       "id": "plc-anokye-shrine-awukugua",
@@ -1164,7 +1496,18 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/places/anokye-shrine-awukugua/"
+      "url": "https://ghanacommons.org/places/anokye-shrine-awukugua/",
+      "linkedFrom": {
+        "related": [
+          "plc-abonse",
+          "plc-akonnedi-shrine",
+          "plc-okomfo-anokye-sword",
+          "plc-okomfo-anokye-akoma-amafie",
+          "cus-akan-oware",
+          "lif-okomfo-anokye",
+          "kng-akuapem"
+        ]
+      }
     },
     {
       "id": "plc-akonnedi-shrine",
@@ -1206,7 +1549,14 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/places/akonnedi-shrine/"
+      "url": "https://ghanacommons.org/places/akonnedi-shrine/",
+      "linkedFrom": {
+        "related": [
+          "rec-aodl-okomfo-ataa",
+          "cus-larteh-akonnedi",
+          "lif-nana-oparebea"
+        ]
+      }
     },
     {
       "id": "plc-elmina-posuban",
@@ -1250,7 +1600,18 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/places/elmina-posuban/"
+      "url": "https://ghanacommons.org/places/elmina-posuban/",
+      "linkedFrom": {
+        "related": [
+          "plc-mankessim-posuban",
+          "plc-anomabu-posuban",
+          "kng-asafo",
+          "kng-edina",
+          "crf-asafo-flag-making",
+          "pln-elmina",
+          "arc-posuban"
+        ]
+      }
     },
     {
       "id": "plc-amedzofe",
@@ -1287,7 +1648,17 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/places/amedzofe/"
+      "url": "https://ghanacommons.org/places/amedzofe/",
+      "linkedFrom": {
+        "related": [
+          "plc-likpe-caves",
+          "plc-volta-regional-museum",
+          "lif-senyo-antor",
+          "sch-evangelical-presbyterian-college-of-education-amedzofe",
+          "his-german-togoland",
+          "pln-amedzofe"
+        ]
+      }
     },
     {
       "id": "plc-kwaku-firi-shrine",
@@ -1322,7 +1693,15 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/places/kwaku-firi-shrine/"
+      "url": "https://ghanacommons.org/places/kwaku-firi-shrine/",
+      "linkedFrom": {
+        "related": [
+          "plc-busia-mausoleum",
+          "kng-techiman",
+          "nat-west-african-crocodile",
+          "nat-odum"
+        ]
+      }
     },
     {
       "id": "plc-buoyem",
@@ -1354,7 +1733,17 @@
           "url": "https://www.ncrc-ghana.org/buoyemhome/"
         }
       ],
-      "url": "https://ghanacommons.org/places/buoyem/"
+      "url": "https://ghanacommons.org/places/buoyem/",
+      "linkedFrom": {
+        "related": [
+          "plc-boabeng-fiema",
+          "plc-forikrom-boten",
+          "plc-kintampo-waterfalls",
+          "plc-malshegu-grove",
+          "nat-fruit-bat",
+          "nat-jachie-sacred-grove"
+        ]
+      }
     },
     {
       "id": "plc-forikrom-boten",
@@ -1396,7 +1785,13 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/places/forikrom-boten/"
+      "url": "https://ghanacommons.org/places/forikrom-boten/",
+      "linkedFrom": {
+        "related": [
+          "plc-bono-manso",
+          "plc-buoyem"
+        ]
+      }
     },
     {
       "id": "plc-nyamedua-nyamebekyere",
@@ -1429,7 +1824,14 @@
           "url": "https://www.swma.gov.gh/copy-of-articles"
         }
       ],
-      "url": "https://ghanacommons.org/places/nyamedua-nyamebekyere/"
+      "url": "https://ghanacommons.org/places/nyamedua-nyamebekyere/",
+      "linkedFrom": {
+        "related": [
+          "plc-house-of-israel-synagogue",
+          "plc-okomfo-anokye-akoma-amafie",
+          "plc-sefwi-boako-tortoise-forest"
+        ]
+      }
     },
     {
       "id": "plc-holy-trinity-cathedral-accra",
@@ -1468,7 +1870,21 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/holy-trinity-cathedral-accra/"
+      "externalIds": {
+        "wikidata": "Q9710080"
+      },
+      "url": "https://ghanacommons.org/places/holy-trinity-cathedral-accra/",
+      "linkedFrom": {
+        "related": [
+          "plc-wesley-cathedral-accra",
+          "plc-holy-spirit-cathedral-accra",
+          "plc-accra-general-post-office",
+          "lif-nii-kojo-ababio-v",
+          "sch-accra-high-school",
+          "his-prince-of-wales-visit-1925",
+          "arc-national-cathedral-ghana"
+        ]
+      }
     },
     {
       "id": "plc-wesley-cathedral-accra",
@@ -1500,7 +1916,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/wesley-cathedral-accra/"
+      "url": "https://ghanacommons.org/places/wesley-cathedral-accra/",
+      "linkedFrom": {
+        "related": [
+          "plc-holy-trinity-cathedral-accra",
+          "lif-thomas-birch-freeman"
+        ]
+      }
     },
     {
       "id": "plc-holy-spirit-cathedral-accra",
@@ -1531,7 +1953,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/holy-spirit-cathedral-accra/"
+      "externalIds": {
+        "wikidata": "Q3663658"
+      },
+      "url": "https://ghanacommons.org/places/holy-spirit-cathedral-accra/",
+      "linkedFrom": {
+        "related": [
+          "rec-1961-pathe-ghana-greets-the-queen-1",
+          "lif-charles-palmer-buckle"
+        ]
+      }
     },
     {
       "id": "plc-osu-ebenezer-church",
@@ -1564,7 +1995,26 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/osu-ebenezer-church/"
+      "externalIds": {
+        "wikidata": "Q48800296"
+      },
+      "url": "https://ghanacommons.org/places/osu-ebenezer-church/",
+      "linkedFrom": {
+        "related": [
+          "plc-osu-salem",
+          "plc-akropong-christ-church",
+          "plc-osu-night-market",
+          "cus-church-harvest",
+          "mus-choral-music",
+          "lif-carl-christian-reindorf",
+          "lif-matilda-clerk",
+          "lif-pauline-clerk",
+          "lif-nicholas-timothy-clerk",
+          "lif-carl-henry-clerk",
+          "pln-osu",
+          "prs-presbyterian-book-depot"
+        ]
+      }
     },
     {
       "id": "plc-hindu-monastery-africa",
@@ -1593,7 +2043,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/hindu-monastery-africa/"
+      "externalIds": {
+        "wikidata": "Q45905912"
+      },
+      "url": "https://ghanacommons.org/places/hindu-monastery-africa/",
+      "linkedFrom": {
+        "related": [
+          "plc-bahai-centre-accra",
+          "lif-swami-ghanananda"
+        ]
+      }
     },
     {
       "id": "plc-abossey-okai-mosque",
@@ -1629,7 +2088,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/abossey-okai-mosque/"
+      "externalIds": {
+        "wikidata": "Q124166888"
+      },
+      "url": "https://ghanacommons.org/places/abossey-okai-mosque/",
+      "linkedFrom": {
+        "related": [
+          "plc-ghana-national-mosque",
+          "plc-kumasi-central-mosque",
+          "plc-madina-central-mosque",
+          "lif-osman-sharubutu"
+        ]
+      }
     },
     {
       "id": "plc-ghana-national-mosque",
@@ -1658,7 +2128,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/ghana-national-mosque/"
+      "externalIds": {
+        "wikidata": "Q105555389"
+      },
+      "url": "https://ghanacommons.org/places/ghana-national-mosque/",
+      "linkedFrom": {
+        "related": [
+          "fest-eid-ul-fitr-ghana",
+          "fest-eid-ul-adha-ghana",
+          "plc-abossey-okai-mosque",
+          "plc-madina-central-mosque",
+          "lif-osman-sharubutu"
+        ]
+      }
     },
     {
       "id": "plc-tema-meridian-church",
@@ -1691,7 +2173,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/places/tema-meridian-church/"
+      "url": "https://ghanacommons.org/places/tema-meridian-church/",
+      "linkedFrom": {
+        "related": [
+          "his-tema-harbour-1961",
+          "pln-tema",
+          "arc-tema-new-town"
+        ]
+      }
     },
     {
       "id": "plc-christ-church-cathedral-cape-coast",
@@ -1729,7 +2218,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/places/christ-church-cathedral-cape-coast/"
+      "url": "https://ghanacommons.org/places/christ-church-cathedral-cape-coast/",
+      "linkedFrom": {
+        "related": [
+          "plc-wesley-cathedral-cape-coast",
+          "lif-philip-quaque",
+          "sch-adisadel-college"
+        ]
+      }
     },
     {
       "id": "plc-wesley-cathedral-cape-coast",
@@ -1769,7 +2265,16 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/places/wesley-cathedral-cape-coast/"
+      "url": "https://ghanacommons.org/places/wesley-cathedral-cape-coast/",
+      "linkedFrom": {
+        "related": [
+          "plc-christ-church-cathedral-cape-coast",
+          "mus-choral-music",
+          "lif-thomas-birch-freeman",
+          "prs-gold-coast-methodist-times",
+          "prs-methodist-book-depot"
+        ]
+      }
     },
     {
       "id": "plc-st-joseph-basilica-elmina",
@@ -1810,7 +2315,13 @@
           "year": "2012"
         }
       ],
-      "url": "https://ghanacommons.org/places/st-joseph-basilica-elmina/"
+      "url": "https://ghanacommons.org/places/st-joseph-basilica-elmina/",
+      "linkedFrom": {
+        "related": [
+          "plc-st-peters-basilica-kumasi",
+          "his-elmina-founded-1482"
+        ]
+      }
     },
     {
       "id": "plc-penkye-otu-shrine",
@@ -1876,7 +2387,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/places/okomfo-anokye-akoma-amafie/"
+      "url": "https://ghanacommons.org/places/okomfo-anokye-akoma-amafie/",
+      "linkedFrom": {
+        "related": [
+          "plc-sefwi-boako-tortoise-forest",
+          "lif-okomfo-anokye"
+        ]
+      }
     },
     {
       "id": "plc-abetifi-mission",
@@ -1918,7 +2435,18 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/places/abetifi-mission/"
+      "url": "https://ghanacommons.org/places/abetifi-mission/",
+      "linkedFrom": {
+        "related": [
+          "plc-agogo-hospital",
+          "plc-anum-mission",
+          "plc-bruku-rock",
+          "kng-kwahu",
+          "pln-abetifi",
+          "pln-bompata",
+          "arc-basel-mission-houses"
+        ]
+      }
     },
     {
       "id": "plc-anum-mission",
@@ -1959,7 +2487,15 @@
           "year": "2014"
         }
       ],
-      "url": "https://ghanacommons.org/places/anum-mission/"
+      "url": "https://ghanacommons.org/places/anum-mission/",
+      "linkedFrom": {
+        "related": [
+          "plc-abetifi-mission",
+          "kng-anum",
+          "lng-gua",
+          "arc-basel-mission-houses"
+        ]
+      }
     },
     {
       "id": "plc-kyebi-presbyterian-church",
@@ -2000,7 +2536,14 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/places/kyebi-presbyterian-church/"
+      "url": "https://ghanacommons.org/places/kyebi-presbyterian-church/",
+      "linkedFrom": {
+        "related": [
+          "plc-ofori-panin-fie",
+          "kng-akyem-abuakwa",
+          "pln-kibi"
+        ]
+      }
     },
     {
       "id": "plc-akropong-christ-church",
@@ -2032,7 +2575,20 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/akropong-christ-church/"
+      "externalIds": {
+        "wikidata": "Q55607545"
+      },
+      "url": "https://ghanacommons.org/places/akropong-christ-church/",
+      "linkedFrom": {
+        "related": [
+          "mus-choral-music",
+          "lif-peter-hall",
+          "sch-presbyterian-college-of-education-akropong",
+          "pln-akropong-akuapem",
+          "arc-david-asante-house",
+          "dia-west-indian-missionaries-1843"
+        ]
+      }
     },
     {
       "id": "plc-bruku-rock",
@@ -2103,7 +2659,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/kumasi-central-mosque/"
+      "externalIds": {
+        "wikidata": "Q117196194"
+      },
+      "url": "https://ghanacommons.org/places/kumasi-central-mosque/",
+      "linkedFrom": {
+        "related": [
+          "rec-aodl-eid-parade-kumasi-2011",
+          "lif-osei-tutu-ii",
+          "lif-osman-sharubutu"
+        ]
+      }
     },
     {
       "id": "plc-action-chapel-prayer-cathedral",
@@ -2177,7 +2743,12 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/lighthouse-qodesh/"
+      "url": "https://ghanacommons.org/places/lighthouse-qodesh/",
+      "linkedFrom": {
+        "related": [
+          "mus-gospel"
+        ]
+      }
     },
     {
       "id": "plc-icgc-christ-temple",
@@ -2269,7 +2840,17 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/pentecost-convention-centre/"
+      "externalIds": {
+        "wikidata": "Q30595124"
+      },
+      "url": "https://ghanacommons.org/places/pentecost-convention-centre/",
+      "linkedFrom": {
+        "related": [
+          "lif-peter-anim",
+          "lif-michael-kwabena-ntumy",
+          "lif-opoku-onyinah"
+        ]
+      }
     },
     {
       "id": "plc-st-peters-basilica-kumasi",
@@ -2313,7 +2894,13 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/places/st-peters-basilica-kumasi/"
+      "url": "https://ghanacommons.org/places/st-peters-basilica-kumasi/",
+      "linkedFrom": {
+        "related": [
+          "lif-peter-sarpong",
+          "prs-catholic-standard"
+        ]
+      }
     },
     {
       "id": "plc-mozano",
@@ -2354,7 +2941,13 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/mozano/"
+      "url": "https://ghanacommons.org/places/mozano/",
+      "linkedFrom": {
+        "related": [
+          "cus-mdcc-peace-festival",
+          "mus-gospel"
+        ]
+      }
     },
     {
       "id": "plc-accra-ghana-temple",
@@ -2387,7 +2980,15 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/accra-ghana-temple/"
+      "externalIds": {
+        "wikidata": "Q3086561"
+      },
+      "url": "https://ghanacommons.org/places/accra-ghana-temple/",
+      "linkedFrom": {
+        "related": [
+          "lif-john-kufuor"
+        ]
+      }
     },
     {
       "id": "plc-tamale-central-mosque",
@@ -2423,7 +3024,15 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/tamale-central-mosque/"
+      "externalIds": {
+        "wikidata": "Q116982515"
+      },
+      "url": "https://ghanacommons.org/places/tamale-central-mosque/",
+      "linkedFrom": {
+        "related": [
+          "pln-tamale"
+        ]
+      }
     },
     {
       "id": "plc-anbariya-mosque-tamale",
@@ -2465,7 +3074,16 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/places/anbariya-mosque-tamale/"
+      "url": "https://ghanacommons.org/places/anbariya-mosque-tamale/",
+      "linkedFrom": {
+        "related": [
+          "lif-afa-ajura",
+          "lif-ibrahim-basha",
+          "lif-saeed-abubakar-zakaria",
+          "pln-tamale",
+          "wri-haas-afa-ajura-biography"
+        ]
+      }
     },
     {
       "id": "plc-madina-central-mosque",
@@ -2506,7 +3124,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/madina-central-mosque/"
+      "url": "https://ghanacommons.org/places/madina-central-mosque/",
+      "linkedFrom": {
+        "related": [
+          "pln-madina"
+        ]
+      }
     },
     {
       "id": "plc-antoa-nyamaa",
@@ -2552,7 +3175,12 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/antoa-nyamaa/"
+      "url": "https://ghanacommons.org/places/antoa-nyamaa/",
+      "linkedFrom": {
+        "related": [
+          "lif-osei-tutu"
+        ]
+      }
     },
     {
       "id": "plc-malshegu-grove",
@@ -2594,7 +3222,17 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/malshegu-grove/"
+      "externalIds": {
+        "wikidata": "Q103557564"
+      },
+      "url": "https://ghanacommons.org/places/malshegu-grove/",
+      "linkedFrom": {
+        "related": [
+          "nat-baobab",
+          "nat-jaagbo-sacred-grove",
+          "nat-klusikya-sacred-grove"
+        ]
+      }
     },
     {
       "id": "plc-nogokpo",
@@ -2672,7 +3310,29 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/lake-bosomtwe/"
+      "externalIds": {
+        "wikidata": "Q894613",
+        "geonames": "2302657"
+      },
+      "url": "https://ghanacommons.org/places/lake-bosomtwe/",
+      "linkedFrom": {
+        "related": [
+          "ppl-akyem-kotoku",
+          "ppl-akyem-bosome",
+          "lif-osei-tutu-ii",
+          "kng-agona",
+          "kng-akyem-kotoku",
+          "kng-akyem-bosome",
+          "nat-west-african-crocodile",
+          "nat-odum",
+          "nat-tano-river",
+          "pln-kuntanase",
+          "pln-akim-swedru",
+          "pln-worawora",
+          "pln-brodekwano",
+          "mny-gold-coast-pictorials-1948"
+        ]
+      }
     },
     {
       "id": "plc-tafi-atome",
@@ -2709,7 +3369,13 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/tafi-atome/"
+      "url": "https://ghanacommons.org/places/tafi-atome/",
+      "linkedFrom": {
+        "related": [
+          "nat-mona-monkey",
+          "lng-nyangbo-tafi"
+        ]
+      }
     },
     {
       "id": "plc-bahai-centre-accra",
@@ -2788,7 +3454,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/house-of-israel-synagogue/"
+      "url": "https://ghanacommons.org/places/house-of-israel-synagogue/",
+      "linkedFrom": {
+        "related": [
+          "plc-nyamedua-nyamebekyere",
+          "plc-bahai-centre-accra"
+        ]
+      }
     },
     {
       "id": "cus-ghana-libation",
@@ -2875,7 +3547,17 @@
           "year": "2008"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ghana-libation/"
+      "url": "https://ghanacommons.org/customs/ghana-libation/",
+      "linkedFrom": {
+        "related": [
+          "cus-asante-asase-yaa-thursday",
+          "cus-afrikania-sunday-service",
+          "lif-john-atta-mills",
+          "kng-okyeame",
+          "nat-oil-palm",
+          "wri-kallinen-independence-day-libation"
+        ]
+      }
     },
     {
       "id": "cus-asante-asase-yaa-thursday",
@@ -2944,7 +3626,18 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/customs/asante-asase-yaa-thursday/"
+      "url": "https://ghanacommons.org/customs/asante-asase-yaa-thursday/",
+      "linkedFrom": {
+        "related": [
+          "art-adinkra-asase-ye-duru",
+          "plc-lake-bosomtwe",
+          "cus-asante-onyame",
+          "cus-ghana-libation",
+          "lif-osei-tutu",
+          "lif-okomfo-anokye",
+          "nat-plantain"
+        ]
+      }
     },
     {
       "id": "cus-asante-okomfo-healing-day",
@@ -3003,7 +3696,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/customs/asante-okomfo-healing-day/"
+      "url": "https://ghanacommons.org/customs/asante-okomfo-healing-day/",
+      "linkedFrom": {
+        "related": [
+          "wri-wilson-ashanti-healing-drumming"
+        ]
+      }
     },
     {
       "id": "cus-afrikania-sunday-service",
@@ -3068,7 +3766,13 @@
           "year": "2008"
         }
       ],
-      "url": "https://ghanacommons.org/customs/afrikania-sunday-service/"
+      "url": "https://ghanacommons.org/customs/afrikania-sunday-service/",
+      "linkedFrom": {
+        "related": [
+          "cus-ghana-libation",
+          "wri-de-witte-spirit-media"
+        ]
+      }
     },
     {
       "id": "cus-charismatic-prayer-meetings",
@@ -3128,7 +3832,13 @@
           "year": "2014"
         }
       ],
-      "url": "https://ghanacommons.org/customs/charismatic-prayer-meetings/"
+      "url": "https://ghanacommons.org/customs/charismatic-prayer-meetings/",
+      "linkedFrom": {
+        "related": [
+          "cus-pentecostal-deliverance",
+          "wri-asamoah-gyadu-african-charismatics"
+        ]
+      }
     },
     {
       "id": "cus-pentecostal-deliverance",
@@ -3200,7 +3910,16 @@
           "year": "2002"
         }
       ],
-      "url": "https://ghanacommons.org/customs/pentecostal-deliverance/"
+      "url": "https://ghanacommons.org/customs/pentecostal-deliverance/",
+      "linkedFrom": {
+        "related": [
+          "cus-charismatic-prayer-meetings",
+          "cus-prayer-camps",
+          "lif-j-kwabena-asamoah-gyadu",
+          "wri-onyinah-deliverance-ajps",
+          "wri-asamoah-gyadu-african-charismatics"
+        ]
+      }
     },
     {
       "id": "cus-prayer-camps",
@@ -3279,7 +3998,15 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/customs/prayer-camps/"
+      "url": "https://ghanacommons.org/customs/prayer-camps/",
+      "linkedFrom": {
+        "related": [
+          "rec-atwea-prayer-songs-2025",
+          "cus-pentecostal-deliverance",
+          "wri-benyah-prayer-camps",
+          "wri-hrw-like-a-death-sentence"
+        ]
+      }
     },
     {
       "id": "cus-fante-ebibindwom",
@@ -3345,7 +4072,14 @@
           "year": "1981"
         }
       ],
-      "url": "https://ghanacommons.org/customs/fante-ebibindwom/"
+      "url": "https://ghanacommons.org/customs/fante-ebibindwom/",
+      "linkedFrom": {
+        "related": [
+          "mus-choral-music",
+          "prs-gold-coast-methodist-times",
+          "wri-essamuah-wesleyan-theology"
+        ]
+      }
     },
     {
       "id": "cus-mdcc-peace-festival",
@@ -3421,7 +4155,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/customs/mdcc-peace-festival/"
+      "url": "https://ghanacommons.org/customs/mdcc-peace-festival/",
+      "linkedFrom": {
+        "related": [
+          "mus-gospel",
+          "wri-amo-nyampong-hannah-barnes"
+        ]
+      }
     },
     {
       "id": "cus-ghana-ramadan",
@@ -3502,7 +4242,14 @@
           "license": "For educational use only."
         }
       ],
-      "url": "https://ghanacommons.org/customs/ghana-ramadan/"
+      "url": "https://ghanacommons.org/customs/ghana-ramadan/",
+      "linkedFrom": {
+        "related": [
+          "rec-aodl-ramadan-class-bantama-2009",
+          "rec-aodl-eid-parade-kumasi-2011",
+          "cus-ghana-jumuah"
+        ]
+      }
     },
     {
       "id": "cus-ghana-jumuah",
@@ -3585,7 +4332,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ghana-jumuah/"
+      "url": "https://ghanacommons.org/customs/ghana-jumuah/",
+      "linkedFrom": {
+        "related": [
+          "plc-abossey-okai-mosque",
+          "plc-madina-central-mosque",
+          "rec-aodl-tailors-imam-kumasi",
+          "rec-aodl-ramadan-class-bantama-2009",
+          "rec-aodl-alternative-eid-kumasi-2011",
+          "lif-osman-sharubutu"
+        ]
+      }
     },
     {
       "id": "cus-tijaniyya-wazifa-hailala",
@@ -3651,7 +4408,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/customs/tijaniyya-wazifa-hailala/"
+      "url": "https://ghanacommons.org/customs/tijaniyya-wazifa-hailala/",
+      "linkedFrom": {
+        "related": [
+          "lif-afa-ajura",
+          "wri-firdaws-zakaria-tijaniyya"
+        ]
+      }
     },
     {
       "id": "cus-ahmadiyya-jalsa-salana",
@@ -3720,7 +4483,12 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ahmadiyya-jalsa-salana/"
+      "url": "https://ghanacommons.org/customs/ahmadiyya-jalsa-salana/",
+      "linkedFrom": {
+        "related": [
+          "sch-potsin-ti-ahmadiya-senior-high-school"
+        ]
+      }
     },
     {
       "id": "cus-ghana-hajj",
@@ -3791,7 +4559,12 @@
           "year": "2011"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ghana-hajj/"
+      "url": "https://ghanacommons.org/customs/ghana-hajj/",
+      "linkedFrom": {
+        "related": [
+          "rec-aodl-hajj-pageant-kumasi-2011"
+        ]
+      }
     },
     {
       "id": "cus-iskcon-kirtan-medie",
@@ -3853,7 +4626,12 @@
           "year": "2009"
         }
       ],
-      "url": "https://ghanacommons.org/customs/iskcon-kirtan-medie/"
+      "url": "https://ghanacommons.org/customs/iskcon-kirtan-medie/",
+      "linkedFrom": {
+        "related": [
+          "wri-wuaku-krishna-rituals"
+        ]
+      }
     },
     {
       "id": "cus-mamprusi-gambaga-sanctuary",
@@ -3921,7 +4699,20 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/customs/mamprusi-gambaga-sanctuary/"
+      "url": "https://ghanacommons.org/customs/mamprusi-gambaga-sanctuary/",
+      "linkedFrom": {
+        "related": [
+          "cus-akan-bayie",
+          "flm-cursed-ones",
+          "flm-witches-of-gambaga",
+          "lif-yaba-badoe",
+          "lif-lordina-mahama",
+          "kng-mamprugu",
+          "wri-riedel-sanctuaries-witch-hunt",
+          "wri-amnesty-branded-for-life",
+          "wri-ncce-witchcraft-human-rights"
+        ]
+      }
     },
     {
       "id": "cus-konkomba-gnani-tindang",
@@ -3979,7 +4770,13 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/customs/konkomba-gnani-tindang/"
+      "url": "https://ghanacommons.org/customs/konkomba-gnani-tindang/",
+      "linkedFrom": {
+        "related": [
+          "wri-riedel-sanctuaries-witch-hunt",
+          "wri-amnesty-branded-for-life"
+        ]
+      }
     },
     {
       "id": "cus-nanumba-kukuo-sanctuary",
@@ -4023,7 +4820,13 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/customs/nanumba-kukuo-sanctuary/"
+      "url": "https://ghanacommons.org/customs/nanumba-kukuo-sanctuary/",
+      "linkedFrom": {
+        "related": [
+          "wri-riedel-sanctuaries-witch-hunt",
+          "wri-amnesty-branded-for-life"
+        ]
+      }
     },
     {
       "id": "cus-dagomba-kpatinga-sanctuary",
@@ -4067,7 +4870,13 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/customs/dagomba-kpatinga-sanctuary/"
+      "url": "https://ghanacommons.org/customs/dagomba-kpatinga-sanctuary/",
+      "linkedFrom": {
+        "related": [
+          "wri-riedel-sanctuaries-witch-hunt",
+          "wri-amnesty-branded-for-life"
+        ]
+      }
     },
     {
       "id": "cus-talensi-tonnaab",
@@ -4138,7 +4947,15 @@
           "year": "2009"
         }
       ],
-      "url": "https://ghanacommons.org/customs/talensi-tonnaab/"
+      "externalIds": {
+        "wikidata": "Q16734176"
+      },
+      "url": "https://ghanacommons.org/customs/talensi-tonnaab/",
+      "linkedFrom": {
+        "related": [
+          "wri-dawson-shrines-in-africa"
+        ]
+      }
     },
     {
       "id": "cus-akan-nana-tongo",
@@ -4201,7 +5018,13 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/customs/akan-nana-tongo/"
+      "url": "https://ghanacommons.org/customs/akan-nana-tongo/",
+      "linkedFrom": {
+        "related": [
+          "mus-folk-music-of-ghana",
+          "lif-jb-danquah"
+        ]
+      }
     },
     {
       "id": "cus-konkomba-utindaan",
@@ -4273,7 +5096,15 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/customs/konkomba-utindaan/"
+      "url": "https://ghanacommons.org/customs/konkomba-utindaan/",
+      "linkedFrom": {
+        "related": [
+          "kng-konkomba-nanumba-war",
+          "nat-baobab",
+          "pln-chagbani",
+          "wri-dawson-shrines-in-africa"
+        ]
+      }
     },
     {
       "id": "cus-kasena-paga-crocodiles",
@@ -4326,7 +5157,13 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/customs/kasena-paga-crocodiles/"
+      "url": "https://ghanacommons.org/customs/kasena-paga-crocodiles/",
+      "linkedFrom": {
+        "related": [
+          "kng-paga",
+          "nat-west-african-crocodile"
+        ]
+      }
     },
     {
       "id": "cus-sissala-nyibivian-crocodiles",
@@ -4358,7 +5195,13 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/customs/sissala-nyibivian-crocodiles/"
+      "url": "https://ghanacommons.org/customs/sissala-nyibivian-crocodiles/",
+      "linkedFrom": {
+        "related": [
+          "kng-tumu",
+          "nat-west-african-crocodile"
+        ]
+      }
     },
     {
       "id": "cus-nankani-tingani",
@@ -4687,7 +5530,14 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/customs/dagaaba-tengan/"
+      "url": "https://ghanacommons.org/customs/dagaaba-tengan/",
+      "linkedFrom": {
+        "related": [
+          "cus-birifor-shrines",
+          "arc-dagaaba-flat-roof-house",
+          "wri-dawson-shrines-in-africa"
+        ]
+      }
     },
     {
       "id": "cus-sissala-tebuo",
@@ -4805,7 +5655,15 @@
           "year": "1999"
         }
       ],
-      "url": "https://ghanacommons.org/customs/anlo-mawu-trowo/"
+      "url": "https://ghanacommons.org/customs/anlo-mawu-trowo/",
+      "linkedFrom": {
+        "related": [
+          "kng-anlo",
+          "nat-keta-lagoon",
+          "wri-nukunya-afa-divination",
+          "wri-wright-ewe-religion-klikor"
+        ]
+      }
     },
     {
       "id": "cus-anlo-afa",
@@ -4868,7 +5726,14 @@
           "year": "1969"
         }
       ],
-      "url": "https://ghanacommons.org/customs/anlo-afa/"
+      "url": "https://ghanacommons.org/customs/anlo-afa/",
+      "linkedFrom": {
+        "related": [
+          "rec-agbadza-11",
+          "dnc-afa",
+          "wri-nukunya-afa-divination"
+        ]
+      }
     },
     {
       "id": "cus-ewe-yewe",
@@ -4936,7 +5801,14 @@
           "license": "No licence stated. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/customs/ewe-yewe/"
+      "url": "https://ghanacommons.org/customs/ewe-yewe/",
+      "linkedFrom": {
+        "related": [
+          "mus-ageshe",
+          "pln-nogokpo",
+          "wri-wright-ewe-religion-klikor"
+        ]
+      }
     },
     {
       "id": "cus-ewe-mami-water",
@@ -4977,7 +5849,13 @@
           "year": "1999"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ewe-mami-water/"
+      "url": "https://ghanacommons.org/customs/ewe-mami-water/",
+      "linkedFrom": {
+        "related": [
+          "nat-the-sea",
+          "wri-wright-ewe-religion-klikor"
+        ]
+      }
     },
     {
       "id": "cus-ewe-brekete",
@@ -5085,7 +5963,14 @@
           "year": "2015"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ewe-trokosi/"
+      "url": "https://ghanacommons.org/customs/ewe-trokosi/",
+      "linkedFrom": {
+        "related": [
+          "lif-juliana-dogbadzi",
+          "wri-gedzi-trokosi-culture-law",
+          "wri-asomah-trokosi-rights"
+        ]
+      }
     },
     {
       "id": "cus-ga-wulomo-jemawoji",
@@ -5156,7 +6041,13 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ga-wulomo-jemawoji/"
+      "url": "https://ghanacommons.org/customs/ga-wulomo-jemawoji/",
+      "linkedFrom": {
+        "related": [
+          "kng-ga-state",
+          "wri-odotei-external-influences-ga"
+        ]
+      }
     },
     {
       "id": "cus-ga-ban-on-drumming",
@@ -5208,7 +6099,13 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ga-ban-on-drumming/"
+      "url": "https://ghanacommons.org/customs/ga-ban-on-drumming/",
+      "linkedFrom": {
+        "related": [
+          "kng-ga-state",
+          "wri-goshadze-noise-silence-makes"
+        ]
+      }
     },
     {
       "id": "cus-asante-onyame",
@@ -5286,7 +6183,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/customs/asante-onyame/"
+      "url": "https://ghanacommons.org/customs/asante-onyame/",
+      "linkedFrom": {
+        "related": [
+          "cus-ghana-libation",
+          "cus-asante-asase-yaa-thursday",
+          "lif-jb-danquah"
+        ]
+      }
     },
     {
       "id": "cus-asante-abosom",
@@ -5360,7 +6264,21 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/customs/asante-abosom/"
+      "url": "https://ghanacommons.org/customs/asante-abosom/",
+      "linkedFrom": {
+        "related": [
+          "plc-antoa-nyamaa",
+          "plc-lake-bosomtwe",
+          "cus-ghana-libation",
+          "cus-asante-okomfo-healing-day",
+          "dnc-akom",
+          "nat-odum",
+          "nat-silk-cotton-tree",
+          "nat-pra-river",
+          "nat-tano-river",
+          "wri-nrenzah-indigenous-priesthood"
+        ]
+      }
     },
     {
       "id": "cus-bono-tano",
@@ -5420,7 +6338,14 @@
           "year": "1923"
         }
       ],
-      "url": "https://ghanacommons.org/customs/bono-tano/"
+      "url": "https://ghanacommons.org/customs/bono-tano/",
+      "linkedFrom": {
+        "related": [
+          "kng-sunyani",
+          "nat-tano-river",
+          "pln-kuntunso"
+        ]
+      }
     },
     {
       "id": "cus-asante-ntoro",
@@ -5475,7 +6400,17 @@
           "year": "1923"
         }
       ],
-      "url": "https://ghanacommons.org/customs/asante-ntoro/"
+      "url": "https://ghanacommons.org/customs/asante-ntoro/",
+      "linkedFrom": {
+        "related": [
+          "nat-abusua-animals",
+          "nat-west-african-crocodile",
+          "nat-mona-monkey",
+          "nat-royal-python",
+          "nat-leopard",
+          "nat-tortoise"
+        ]
+      }
     },
     {
       "id": "cus-akan-bayie",
@@ -5532,7 +6467,14 @@
           "year": "2002"
         }
       ],
-      "url": "https://ghanacommons.org/customs/akan-bayie/"
+      "url": "https://ghanacommons.org/customs/akan-bayie/",
+      "linkedFrom": {
+        "related": [
+          "cus-fante-tigare",
+          "cus-pentecostal-deliverance",
+          "wri-onyinah-akan-witchcraft"
+        ]
+      }
     },
     {
       "id": "cus-fante-tigare",
@@ -5579,7 +6521,14 @@
           "year": "2002"
         }
       ],
-      "url": "https://ghanacommons.org/customs/fante-tigare/"
+      "url": "https://ghanacommons.org/customs/fante-tigare/",
+      "linkedFrom": {
+        "related": [
+          "lif-nana-oparebea",
+          "pln-kwamoso",
+          "wri-onyinah-akan-witchcraft"
+        ]
+      }
     },
     {
       "id": "cus-larteh-akonnedi",
@@ -5642,7 +6591,18 @@
           "year": "2014"
         }
       ],
-      "url": "https://ghanacommons.org/customs/larteh-akonnedi/"
+      "url": "https://ghanacommons.org/customs/larteh-akonnedi/",
+      "linkedFrom": {
+        "related": [
+          "plc-akonnedi-shrine",
+          "cus-fante-tigare",
+          "cus-akan-traditional-healers",
+          "cus-krachi-dente",
+          "dnc-akom",
+          "lif-nana-oparebea",
+          "lng-larteh"
+        ]
+      }
     },
     {
       "id": "cus-krobo-kodaa-kpami",
@@ -5707,7 +6667,12 @@
           "year": "2008"
         }
       ],
-      "url": "https://ghanacommons.org/customs/krobo-kodaa-kpami/"
+      "url": "https://ghanacommons.org/customs/krobo-kodaa-kpami/",
+      "linkedFrom": {
+        "related": [
+          "wri-ossom-batsa-krobo-ritual"
+        ]
+      }
     },
     {
       "id": "cus-dagomba-diviners",
@@ -5768,7 +6733,12 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/customs/dagomba-diviners/"
+      "url": "https://ghanacommons.org/customs/dagomba-diviners/",
+      "linkedFrom": {
+        "related": [
+          "wri-abukari-dagomba-divination"
+        ]
+      }
     },
     {
       "id": "cus-birifor-shrines",
@@ -5837,7 +6807,13 @@
           "year": "2014"
         }
       ],
-      "url": "https://ghanacommons.org/customs/birifor-shrines/"
+      "url": "https://ghanacommons.org/customs/birifor-shrines/",
+      "linkedFrom": {
+        "related": [
+          "nat-wechiau-hippo-sanctuary",
+          "wri-saako-birifor-belief-system"
+        ]
+      }
     },
     {
       "id": "cus-krachi-dente",
@@ -5896,7 +6872,17 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/customs/krachi-dente/"
+      "url": "https://ghanacommons.org/customs/krachi-dente/",
+      "linkedFrom": {
+        "related": [
+          "cus-larteh-akonnedi",
+          "kng-krachi",
+          "nat-lake-volta",
+          "lng-krache",
+          "pln-dentemanso",
+          "wri-ntewusu-german-kete-krachi"
+        ]
+      }
     },
     {
       "id": "fest-eid-ul-fitr-ghana",
@@ -5962,7 +6948,15 @@
           "license": "No licence stated"
         }
       ],
-      "url": "https://ghanacommons.org/festivals/eid-ul-fitr-ghana/"
+      "url": "https://ghanacommons.org/festivals/eid-ul-fitr-ghana/",
+      "linkedFrom": {
+        "related": [
+          "rec-aodl-eid-parade-kumasi-2011",
+          "rec-aodl-alternative-eid-kumasi-2011",
+          "cus-ghana-ramadan",
+          "lif-osman-sharubutu"
+        ]
+      }
     },
     {
       "id": "fest-eid-ul-adha-ghana",
@@ -6021,7 +7015,14 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/festivals/eid-ul-adha-ghana/"
+      "url": "https://ghanacommons.org/festivals/eid-ul-adha-ghana/",
+      "linkedFrom": {
+        "related": [
+          "cus-ghana-hajj",
+          "lif-osman-sharubutu",
+          "nat-cattle"
+        ]
+      }
     },
     {
       "id": "fest-prang-maulid",
@@ -6064,7 +7065,15 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/festivals/prang-maulid/"
+      "url": "https://ghanacommons.org/festivals/prang-maulid/",
+      "linkedFrom": {
+        "related": [
+          "cus-tijaniyya-wazifa-hailala",
+          "lng-kplang",
+          "pln-prang",
+          "wri-firdaws-zakaria-tijaniyya"
+        ]
+      }
     },
     {
       "id": "fest-akonnedi",
@@ -6108,7 +7117,19 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/festivals/akonnedi/"
+      "externalIds": {
+        "wikidata": "Q108873119"
+      },
+      "url": "https://ghanacommons.org/festivals/akonnedi/",
+      "linkedFrom": {
+        "related": [
+          "plc-akonnedi-shrine",
+          "rec-aodl-okomfo-ataa",
+          "cus-krachi-dente",
+          "lif-nana-oparebea",
+          "lng-larteh"
+        ]
+      }
     },
     {
       "id": "fest-akwasidae",
@@ -6161,7 +7182,52 @@
           "url": "https://whc.unesco.org/en/list/35/"
         }
       ],
-      "url": "https://ghanacommons.org/festivals/akwasidae/"
+      "externalIds": {
+        "wikidata": "Q4702012"
+      },
+      "url": "https://ghanacommons.org/festivals/akwasidae/",
+      "linkedFrom": {
+        "related": [
+          "ppl-akan",
+          "ppl-asante",
+          "ppl-kwahu",
+          "ppl-akwamu",
+          "ppl-kadjebi-akan",
+          "art-kente-adwenasa",
+          "fest-adae-tuntum",
+          "fest-akwasidae-kesie-kadjebi",
+          "fest-adeakwasi-dea",
+          "fest-adikanfo",
+          "fest-akwasidae-tuntum-kenyasi",
+          "fest-awukudae",
+          "fest-eto-pitie-obo",
+          "rhy-adowa",
+          "rhy-fontomfrom",
+          "rhy-kete",
+          "plc-manhyia",
+          "plc-asawase-shrine",
+          "rec-1921-pitt-rivers-rattray-adae",
+          "rec-2020-bbc-golden-stool-zeinab-badawi",
+          "rec-2026-manhyia-seventh-akwasidae",
+          "rec-2026-manhyia-golden-stool-27th-anniversary",
+          "rec-2026-gbc-akwamu-odwira-akyi-akwasidae",
+          "rec-akom-akwasidae-koforidua",
+          "cus-asante-ntoro",
+          "cus-asante-enstoolment",
+          "cus-asante-destoolment",
+          "dnc-kete",
+          "dnc-fontomfrom",
+          "dnc-akom",
+          "kng-akwamu",
+          "kng-asante",
+          "kng-stool",
+          "crf-boakye-adinkra-family",
+          "pln-kumasi",
+          "pln-manhyia",
+          "wri-rattray-ashanti",
+          "wri-ampene-engaging-modernity"
+        ]
+      }
     },
     {
       "id": "fest-odwira",
@@ -6200,7 +7266,49 @@
           "url": "https://ghanaculture.gov.gh/festivals-list/"
         }
       ],
-      "url": "https://ghanacommons.org/festivals/odwira/"
+      "externalIds": {
+        "wikidata": "Q7078389"
+      },
+      "url": "https://ghanacommons.org/festivals/odwira/",
+      "linkedFrom": {
+        "related": [
+          "ppl-akan",
+          "ppl-akuapem",
+          "ppl-larteh-okere",
+          "ppl-breman",
+          "ppl-asante-akyem",
+          "art-adinkra-kwatakye-atiko",
+          "art-adinkra-gyawu-atiko",
+          "fest-akonnedi",
+          "fest-odwira-akyem-kotoku",
+          "fest-odwira-asukawkaw",
+          "fest-odwira-breman",
+          "fest-dwira-adansi",
+          "fest-odwira-akyi-adae-kese",
+          "fest-akpa",
+          "fest-odwira-mpohor",
+          "fest-odwira-denkyira",
+          "fest-odwira-akyem-manso",
+          "fest-odwira-asante-effiduase",
+          "fest-ahwie-begoro",
+          "fest-odwira-adoagyiri",
+          "fest-odwira-suhum",
+          "fest-ohum-mamfe",
+          "food-eto",
+          "plc-akropong-seminary",
+          "plc-akropong-christ-church",
+          "rec-kumasi-life-17",
+          "rec-2026-gbc-akwamu-odwira-akyi-akwasidae",
+          "dnc-fontomfrom",
+          "lif-osei-tutu",
+          "lif-osei-kwame-panyin",
+          "kng-asante",
+          "kng-akuapem",
+          "kng-akyem-bosome",
+          "pln-ejura",
+          "pln-akropong-akuapem"
+        ]
+      }
     },
     {
       "id": "rec-1966-ap-independence-church-service",
@@ -6233,7 +7341,12 @@
       "relatedIds": [
         "pln-accra"
       ],
-      "url": "https://ghanacommons.org/recordings/1966-ap-independence-church-service/"
+      "url": "https://ghanacommons.org/recordings/1966-ap-independence-church-service/",
+      "linkedFrom": {
+        "related": [
+          "cus-independence-day-parade"
+        ]
+      }
     },
     {
       "id": "rec-1986-uw-atano-river-deities",
@@ -6275,7 +7388,14 @@
       "relatedIds": [
         "nat-tano-river"
       ],
-      "url": "https://ghanacommons.org/recordings/1986-uw-atano-river-deities/"
+      "url": "https://ghanacommons.org/recordings/1986-uw-atano-river-deities/",
+      "linkedFrom": {
+        "related": [
+          "cus-bono-tano",
+          "cus-asante-okomfo-healing-day",
+          "nat-tano-river"
+        ]
+      }
     },
     {
       "id": "rec-koetting-146448",
@@ -6323,7 +7443,12 @@
           "license": "In Copyright"
         }
       ],
-      "url": "https://ghanacommons.org/recordings/koetting-146448/"
+      "url": "https://ghanacommons.org/recordings/koetting-146448/",
+      "linkedFrom": {
+        "related": [
+          "rec-koetting-146283"
+        ]
+      }
     },
     {
       "id": "rec-koetting-146485",
@@ -6421,7 +7546,12 @@
         "kng-new-juaben",
         "pln-kumasi"
       ],
-      "url": "https://ghanacommons.org/recordings/koetting-146478/"
+      "url": "https://ghanacommons.org/recordings/koetting-146478/",
+      "linkedFrom": {
+        "related": [
+          "mus-choral-music"
+        ]
+      }
     },
     {
       "id": "rec-koetting-146504",
@@ -6473,7 +7603,12 @@
         "kng-navrongo",
         "kng-new-juaben"
       ],
-      "url": "https://ghanacommons.org/recordings/koetting-146504/"
+      "url": "https://ghanacommons.org/recordings/koetting-146504/",
+      "linkedFrom": {
+        "related": [
+          "mus-choral-music"
+        ]
+      }
     },
     {
       "id": "rec-tutu-nana-tepire",
@@ -6560,7 +7695,18 @@
           "license": "Public Domain Mark 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/recordings/ars-church-song-ho-2004/"
+      "url": "https://ghanacommons.org/recordings/ars-church-song-ho-2004/",
+      "linkedFrom": {
+        "related": [
+          "rec-ars-night-service-ho-2004",
+          "rec-ars-service-opening-ho-2004",
+          "rec-ars-kneeling-prayer-ho-2004",
+          "rec-ars-free-prayer-fire-ho-2004",
+          "rec-ars-church-kpando-2004",
+          "mus-gospel",
+          "wri-agordoh-church-music"
+        ]
+      }
     },
     {
       "id": "rec-ars-free-prayer-fire-ho-2004",
@@ -6689,7 +7835,14 @@
           "license": "For educational use only."
         }
       ],
-      "url": "https://ghanacommons.org/recordings/aodl-asokore-mamponghene/"
+      "url": "https://ghanacommons.org/recordings/aodl-asokore-mamponghene/",
+      "linkedFrom": {
+        "related": [
+          "plc-antoa-nyamaa",
+          "cus-asante-abosom",
+          "kng-akan-divisional-chiefs"
+        ]
+      }
     },
     {
       "id": "rec-aodl-okomfo-ataa",
@@ -6736,7 +7889,14 @@
           "license": "For educational use only."
         }
       ],
-      "url": "https://ghanacommons.org/recordings/aodl-okomfo-ataa/"
+      "url": "https://ghanacommons.org/recordings/aodl-okomfo-ataa/",
+      "linkedFrom": {
+        "related": [
+          "cus-larteh-akonnedi",
+          "cus-asante-okomfo-healing-day",
+          "lif-nana-oparebea"
+        ]
+      }
     },
     {
       "id": "rec-aodl-akosua-sekina",
@@ -6779,7 +7939,12 @@
           "license": "For educational use only."
         }
       ],
-      "url": "https://ghanacommons.org/recordings/aodl-akosua-sekina/"
+      "url": "https://ghanacommons.org/recordings/aodl-akosua-sekina/",
+      "linkedFrom": {
+        "related": [
+          "sch-ti-ahmadiyya-senior-high-school-kumasi"
+        ]
+      }
     },
     {
       "id": "rec-aodl-tano-oboase",
@@ -6835,7 +8000,13 @@
           "license": "For educational use only."
         }
       ],
-      "url": "https://ghanacommons.org/recordings/aodl-tano-oboase/"
+      "url": "https://ghanacommons.org/recordings/aodl-tano-oboase/",
+      "linkedFrom": {
+        "related": [
+          "cus-bono-tano",
+          "nat-tano-river"
+        ]
+      }
     },
     {
       "id": "rec-aodl-kaamil-amin",
@@ -6925,7 +8096,19 @@
           "license": "For educational use only."
         }
       ],
-      "url": "https://ghanacommons.org/recordings/aodl-mensa-otabil/"
+      "url": "https://ghanacommons.org/recordings/aodl-mensa-otabil/",
+      "linkedFrom": {
+        "related": [
+          "plc-action-chapel-prayer-cathedral",
+          "plc-lighthouse-qodesh",
+          "plc-icgc-christ-temple",
+          "cus-watch-night",
+          "cus-charismatic-prayer-meetings",
+          "mus-gospel",
+          "sch-central-university",
+          "wri-carl-gospel-ritualization"
+        ]
+      }
     },
     {
       "id": "rec-aodl-imam-ibrahim-umar",
@@ -7005,7 +8188,12 @@
           "license": "For educational use only."
         }
       ],
-      "url": "https://ghanacommons.org/recordings/aodl-afa-mumuni-sulemana/"
+      "url": "https://ghanacommons.org/recordings/aodl-afa-mumuni-sulemana/",
+      "linkedFrom": {
+        "related": [
+          "cus-dagomba-diviners"
+        ]
+      }
     },
     {
       "id": "rec-aodl-maulvi-wahab-adam",
@@ -7044,7 +8232,13 @@
           "license": "For educational use only."
         }
       ],
-      "url": "https://ghanacommons.org/recordings/aodl-maulvi-wahab-adam/"
+      "url": "https://ghanacommons.org/recordings/aodl-maulvi-wahab-adam/",
+      "linkedFrom": {
+        "related": [
+          "sch-potsin-ti-ahmadiya-senior-high-school",
+          "sch-ti-ahmadiyya-senior-high-school-kumasi"
+        ]
+      }
     },
     {
       "id": "rec-aodl-archbishop-akrofi",
@@ -7126,7 +8320,16 @@
           "license": "For educational use only."
         }
       ],
-      "url": "https://ghanacommons.org/recordings/aodl-chief-imam-sharubutu/"
+      "url": "https://ghanacommons.org/recordings/aodl-chief-imam-sharubutu/",
+      "linkedFrom": {
+        "related": [
+          "cus-ghana-jumuah",
+          "cus-ahmadiyya-jalsa-salana",
+          "lif-osman-sharubutu",
+          "lng-hausa",
+          "lng-arabic"
+        ]
+      }
     },
     {
       "id": "rec-aodl-nathan-samwini",
@@ -7284,7 +8487,12 @@
           "institution": "Cambridge Core",
           "url": "https://www.cambridge.org/core/journals/africa/article/religion-and-medicine-of-the-ga-people-by-m-j-field-london-oxford-university-press-1937-pp-xii-214-17s-6d/86EA9D37899972D0BBB1ABFA54144C6C"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-ga-wulomo-jemawoji"
+        ]
+      }
     },
     {
       "id": "wri-rattray-religion-art",
@@ -7322,7 +8530,12 @@
           "url": "https://en.wikipedia.org/wiki/Robert_Sutherland_Rattray",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-asante-abosom"
+        ]
+      }
     },
     {
       "id": "wri-fortes-oedipus-job",
@@ -7361,7 +8574,12 @@
           "url": "https://en.wikipedia.org/wiki/Meyer_Fortes",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-talensi-tonnaab"
+        ]
+      }
     },
     {
       "id": "wri-huber-krobo",
@@ -7395,7 +8613,17 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/krobotraditional0000hube"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-krobo-kodaa-kpami",
+          "cus-krobo-customary-marriage",
+          "cus-manya-krobo-queen-mothers",
+          "wri-ossom-batsa-krobo-ritual",
+          "wri-brown-manya-krobo-queen-mothers",
+          "wri-afful-krobo-marriage-art"
+        ]
+      }
     },
     {
       "id": "wri-levtzion-muslims-chiefs",
@@ -7425,7 +8653,13 @@
           "institution": "African Affairs, Oxford Academic",
           "url": "https://academic.oup.com/afraf/article-abstract/68/273/363/14803"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-dagomba-diviners",
+          "kng-gonja"
+        ]
+      }
     },
     {
       "id": "wri-kilson-kpele-lala",
@@ -7455,7 +8689,13 @@
           "institution": "Internet Archive",
           "url": "https://archive.org/details/kpelelalagarelig00kils"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-ga-wulomo-jemawoji",
+          "wri-kilson-african-urban-kinsmen"
+        ]
+      }
     },
     {
       "id": "wri-macgaffey-chiefs-priests",
@@ -7520,7 +8760,14 @@
           "url": "https://archive.org/details/anyamesemanaseky00chri",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-akan",
+          "lng-akuapem-twi",
+          "prs-christian-messenger"
+        ]
+      }
     },
     {
       "id": "wri-schott-basel-mission-gold-coast",
@@ -7554,7 +8801,12 @@
           "url": "https://archive.org/details/baselmissionongo00scho",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-church-harvest"
+        ]
+      }
     },
     {
       "id": "wri-spieth-funfzig-jahre-ho",
@@ -7617,7 +8869,13 @@
           "url": "https://archive.org/details/fiftyyearsmissio00ossw",
           "license": "Public domain in the United States (published before 1931)"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "nat-keta-lagoon",
+          "pln-keta"
+        ]
+      }
     },
     {
       "id": "wri-milum-thomas-birch-freeman",
@@ -7686,7 +8944,12 @@
           "url": "https://archive.org/details/holybibletransl00unkngoog",
           "license": "Public domain"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lng-ga"
+        ]
+      }
     },
     {
       "id": "wri-freeman-missions-western-africa",
@@ -7783,7 +9046,13 @@
           "url": "https://www.taylorfrancis.com/books/mono/10.4324/9781315033068/akan-doctrine-god-danquah",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-asante-onyame",
+          "lif-jb-danquah"
+        ]
+      }
     },
     {
       "id": "wri-meyer-translating-the-devil",
@@ -7813,7 +9082,14 @@
           "url": "https://www.jstor.org/stable/10.3366/j.ctvxcrhvm",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-anlo-mawu-trowo",
+          "wri-de-surgy-ewe-widowhood",
+          "wri-meyer-sensational-movies"
+        ]
+      }
     },
     {
       "id": "wri-opoku-west-african-traditional-religion",
@@ -7868,7 +9144,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2000"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-fante-ebibindwom",
+          "mus-choral-music",
+          "mus-gospel",
+          "mus-ephraim-amu"
+        ]
+      }
     },
     {
       "id": "wri-fiagbedzi-kekeli-nedo",
@@ -7895,7 +9179,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2017"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "mus-choral-music",
+          "mus-gospel"
+        ]
+      }
     },
     {
       "id": "wri-pontzen-islam-in-a-zongo",
@@ -7969,7 +9259,12 @@
           "license": "CC BY 4.0",
           "year": "2024"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "pln-klikor"
+        ]
+      }
     },
     {
       "id": "wri-saeed-asawase-rites",
@@ -8072,7 +9367,12 @@
           "license": "Licence not stated in the copy read. Cited as a source; the facts are restated in our own words.",
           "year": "2014"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-larteh-akonnedi"
+        ]
+      }
     },
     {
       "id": "wri-dawson-shrines-in-africa",
@@ -8150,7 +9450,13 @@
           "license": "CC BY-NC-ND 4.0",
           "year": "2025"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-charismatic-prayer-meetings",
+          "mus-gospel"
+        ]
+      }
     },
     {
       "id": "wri-onyinah-akan-witchcraft",
@@ -8187,7 +9493,16 @@
           "license": "All rights reserved.",
           "year": "2002"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "plc-pentecost-convention-centre",
+          "cus-pentecostal-deliverance",
+          "lif-michael-kwabena-ntumy",
+          "lif-opoku-onyinah",
+          "wri-onyinah-deliverance-ajps"
+        ]
+      }
     },
     {
       "id": "wri-wright-ewe-religion-klikor",
@@ -8224,7 +9539,13 @@
           "license": "No licence stated.",
           "year": "1999"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "plc-nogokpo",
+          "pln-klikor"
+        ]
+      }
     },
     {
       "id": "wri-nrenzah-indigenous-priesthood",
@@ -8295,7 +9616,18 @@
           "url": "https://archive.org/details/sensationalmovie0000meye",
           "year": "2015"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "flm-ghallywood",
+          "flm-kumawood",
+          "flm-venus-films",
+          "flm-zinabu",
+          "flm-william-akuffo",
+          "flm-socrate-safo",
+          "flm-video-theatres"
+        ]
+      }
     },
     {
       "id": "dir-aci-ccra",
@@ -8316,7 +9648,16 @@
         "Historical Gold Coast manuscripts",
         "Searchable digital objects"
       ],
-      "location": "Akropong-Akuapem, Ghana"
+      "location": "Akropong-Akuapem, Ghana",
+      "linkedFrom": {
+        "related": [
+          "lng-akan",
+          "lng-akuapem-twi",
+          "prs-christian-messenger",
+          "prs-bureau-of-ghana-languages",
+          "prs-presbyterian-book-depot"
+        ]
+      }
     },
     {
       "id": "dir-eap540-shrines-of-accra",
@@ -8336,7 +9677,12 @@
         "Shrines of the lagoon, the sea and war",
         "Photographs, paintings and letters"
       ],
-      "location": "Accra / Online"
+      "location": "Accra / Online",
+      "linkedFrom": {
+        "related": [
+          "nat-sakumo-lagoon"
+        ]
+      }
     },
     {
       "id": "dir-basel-mission-archives",
@@ -8356,7 +9702,16 @@
         "6,700 maps, sketches and plans",
         "Photographs of Akropong from the 1880s"
       ],
-      "location": "Basel / Online"
+      "location": "Basel / Online",
+      "linkedFrom": {
+        "related": [
+          "plc-abetifi-mission",
+          "arc-basel-mission-houses",
+          "dia-west-indian-missionaries-1843",
+          "prs-christian-messenger",
+          "prs-presbyterian-book-depot"
+        ]
+      }
     },
     {
       "id": "dir-impa-usc",
@@ -8474,7 +9829,12 @@
         "1833 to 1998",
         "Some papers in Akan"
       ],
-      "location": "London, United Kingdom"
+      "location": "London, United Kingdom",
+      "linkedFrom": {
+        "related": [
+          "prs-methodist-book-depot"
+        ]
+      }
     },
     {
       "id": "dir-arda-ghana",
@@ -8512,7 +9872,12 @@
         "Read online or download",
         "Bible Society of Ghana editions"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-akan"
+        ]
+      }
     },
     {
       "id": "dir-bible-ga",
@@ -8531,7 +9896,12 @@
         "Bible Society of Ghana",
         "Read free online"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-ga"
+        ]
+      }
     },
     {
       "id": "dir-gillbt",
@@ -8550,7 +9920,12 @@
         "Offices in Accra and Tamale",
         "Publisher of local-language dictionaries"
       ],
-      "location": "Accra and Tamale, Ghana"
+      "location": "Accra and Tamale, Ghana",
+      "linkedFrom": {
+        "related": [
+          "lng-ghanaian-language-orthographies"
+        ]
+      }
     },
     {
       "id": "rec-aodl-tailors-imam-kumasi",
@@ -8599,7 +9974,14 @@
           "license": "For educational use only."
         }
       ],
-      "url": "https://ghanacommons.org/recordings/aodl-tailors-imam-kumasi/"
+      "url": "https://ghanacommons.org/recordings/aodl-tailors-imam-kumasi/",
+      "linkedFrom": {
+        "related": [
+          "cus-ghana-jumuah",
+          "lng-hausa",
+          "lng-ajami"
+        ]
+      }
     },
     {
       "id": "rec-aodl-ramadan-class-bantama-2009",
@@ -8654,7 +10036,12 @@
           "license": "For educational use only."
         }
       ],
-      "url": "https://ghanacommons.org/recordings/aodl-ramadan-class-bantama-2009/"
+      "url": "https://ghanacommons.org/recordings/aodl-ramadan-class-bantama-2009/",
+      "linkedFrom": {
+        "related": [
+          "cus-ghana-ramadan"
+        ]
+      }
     },
     {
       "id": "rec-aodl-hajj-pageant-kumasi-2011",
@@ -8693,7 +10080,12 @@
           "license": "For educational use only."
         }
       ],
-      "url": "https://ghanacommons.org/recordings/aodl-hajj-pageant-kumasi-2011/"
+      "url": "https://ghanacommons.org/recordings/aodl-hajj-pageant-kumasi-2011/",
+      "linkedFrom": {
+        "related": [
+          "cus-ghana-hajj"
+        ]
+      }
     },
     {
       "id": "rec-aodl-eid-parade-kumasi-2011",
@@ -8748,7 +10140,12 @@
           "license": "For educational use only."
         }
       ],
-      "url": "https://ghanacommons.org/recordings/aodl-eid-parade-kumasi-2011/"
+      "url": "https://ghanacommons.org/recordings/aodl-eid-parade-kumasi-2011/",
+      "linkedFrom": {
+        "related": [
+          "cus-ghana-ramadan"
+        ]
+      }
     },
     {
       "id": "rec-aodl-alternative-eid-kumasi-2011",
@@ -8842,7 +10239,13 @@
           "license": "In Copyright"
         }
       ],
-      "url": "https://ghanacommons.org/recordings/koetting-146283/"
+      "url": "https://ghanacommons.org/recordings/koetting-146283/",
+      "linkedFrom": {
+        "related": [
+          "rec-koetting-146275",
+          "rec-koetting-146453"
+        ]
+      }
     },
     {
       "id": "rec-koetting-146275",
@@ -8893,7 +10296,12 @@
           "license": "In Copyright"
         }
       ],
-      "url": "https://ghanacommons.org/recordings/koetting-146275/"
+      "url": "https://ghanacommons.org/recordings/koetting-146275/",
+      "linkedFrom": {
+        "related": [
+          "rec-koetting-146283"
+        ]
+      }
     },
     {
       "id": "rec-koetting-146453",
@@ -8987,7 +10395,12 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/recordings/atwea-prayer-songs-2025/"
+      "url": "https://ghanacommons.org/recordings/atwea-prayer-songs-2025/",
+      "linkedFrom": {
+        "related": [
+          "cus-prayer-camps"
+        ]
+      }
     },
     {
       "id": "rec-churches-closed-covid-2020",
@@ -9020,7 +10433,12 @@
           "license": "CC BY 3.0"
         }
       ],
-      "url": "https://ghanacommons.org/recordings/churches-closed-covid-2020/"
+      "url": "https://ghanacommons.org/recordings/churches-closed-covid-2020/",
+      "linkedFrom": {
+        "related": [
+          "his-covid-19-2020"
+        ]
+      }
     },
     {
       "id": "wri-kallinen-independence-day-libation",
@@ -9056,7 +10474,13 @@
           "license": "CC BY 4.0",
           "year": "2022"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-ghana-libation",
+          "lif-john-atta-mills"
+        ]
+      }
     },
     {
       "id": "wri-benyah-prayer-camps",
@@ -9089,7 +10513,13 @@
           "license": "CC BY 4.0",
           "year": "2023"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-prayer-camps",
+          "wri-hrw-like-a-death-sentence"
+        ]
+      }
     },
     {
       "id": "wri-onyinah-deliverance-ajps",
@@ -9123,7 +10553,12 @@
           "license": "No licence stated. Cited as a source; the facts are restated in our own words.",
           "year": "2002"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-pentecostal-deliverance"
+        ]
+      }
     },
     {
       "id": "wri-firdaws-zakaria-tijaniyya",
@@ -9158,7 +10593,12 @@
           "license": "CC BY-NC 4.0",
           "year": "2026"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-tijaniyya-wazifa-hailala"
+        ]
+      }
     },
     {
       "id": "wri-essamuah-wesleyan-theology",
@@ -9191,7 +10631,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2003"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-fante-ebibindwom"
+        ]
+      }
     },
     {
       "id": "wri-amo-nyampong-hannah-barnes",
@@ -9224,7 +10669,13 @@
           "license": "CC BY-NC 4.0",
           "year": "2025"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-mdcc-peace-festival",
+          "mus-gospel"
+        ]
+      }
     },
     {
       "id": "wri-de-witte-spirit-media",
@@ -9258,7 +10709,12 @@
           "license": "Personal use only under UvA-DARE terms. Cited as a source; the facts are restated in our own words.",
           "year": "2008"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-afrikania-sunday-service"
+        ]
+      }
     },
     {
       "id": "wri-wuaku-krishna-rituals",
@@ -9290,7 +10746,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-iskcon-kirtan-medie"
+        ]
+      }
     },
     {
       "id": "wri-hrw-like-a-death-sentence",
@@ -9325,7 +10786,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2012"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-prayer-camps",
+          "wri-benyah-prayer-camps"
+        ]
+      }
     },
     {
       "id": "wri-wilson-ashanti-healing-drumming",
@@ -9388,7 +10855,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2005"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-j-kwabena-asamoah-gyadu"
+        ]
+      }
     },
     {
       "id": "wri-afua-kuma-jesus-deep-forest",
@@ -9439,7 +10911,17 @@
         "Journal of African Christian Biography, free to download",
         "Site text under CC BY 4.0; the journal under CC BY-NC 4.0"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lif-jacobus-capitein",
+          "lif-philip-quaque",
+          "lif-mensah-sarbah",
+          "lif-attoh-ahuma",
+          "lif-peter-anim",
+          "sch-mfantsipim-school"
+        ]
+      }
     },
     {
       "id": "dir-aodl-public-face-islam-kumasi",

@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "diaspora",
   "count": 77,
-  "generatedAt": "2026-12-23T23:28:35.614Z",
+  "generatedAt": "2026-12-24T01:31:50.350Z",
   "data": [
     {
       "id": "dia-web-du-bois",
@@ -68,7 +68,28 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/web-du-bois/"
+      "externalIds": {
+        "wikidata": "Q158060",
+        "musicbrainz": "artist/cc92038b-0460-4de9-b7f8-da1bdd96375a"
+      },
+      "url": "https://ghanacommons.org/diaspora/web-du-bois/",
+      "linkedFrom": {
+        "related": [
+          "plc-dubois-centre",
+          "lif-lawrence-henry-yaw-ofosu-appiah",
+          "his-manchester-congress-1945",
+          "arc-david-adjaye",
+          "dia-shirley-graham-du-bois",
+          "dia-alphaeus-hunton",
+          "dia-robert-and-sara-lee",
+          "dia-encyclopedia-africana-accra",
+          "dia-all-african-peoples-conference",
+          "dia-african-american-community-accra",
+          "dia-accra-embassy-picket-1963",
+          "dia-right-of-abode",
+          "dia-marcus-garvey"
+        ]
+      }
     },
     {
       "id": "dia-shirley-graham-du-bois",
@@ -120,7 +141,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/shirley-graham-du-bois/"
+      "url": "https://ghanacommons.org/diaspora/shirley-graham-du-bois/",
+      "linkedFrom": {
+        "related": [
+          "dia-web-du-bois",
+          "dia-malcolm-x-in-ghana",
+          "dia-all-african-peoples-conference",
+          "dia-departures-of-1966"
+        ]
+      }
     },
     {
       "id": "dia-george-padmore",
@@ -179,7 +208,23 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/george-padmore/"
+      "url": "https://ghanacommons.org/diaspora/george-padmore/",
+      "linkedFrom": {
+        "related": [
+          "plc-padmore-library",
+          "lif-kwame-nkrumah",
+          "lif-joe-appiah",
+          "lif-esi-sutherland-addy",
+          "lif-bankole-awoonor-renner",
+          "his-manchester-congress-1945",
+          "dia-bill-sutherland",
+          "dia-st-clair-drake",
+          "dia-ras-makonnen",
+          "dia-all-african-peoples-conference",
+          "dia-richard-wright",
+          "dia-w-arthur-lewis"
+        ]
+      }
     },
     {
       "id": "dia-maya-angelou",
@@ -213,7 +258,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/maya-angelou/"
+      "url": "https://ghanacommons.org/diaspora/maya-angelou/",
+      "linkedFrom": {
+        "related": [
+          "lif-kwesi-brew",
+          "dia-julian-mayfield",
+          "dia-malcolm-x-in-ghana",
+          "dia-african-american-community-accra",
+          "dia-vicki-garvin",
+          "dia-alice-windom",
+          "dia-accra-embassy-picket-1963",
+          "dia-rita-marley"
+        ]
+      }
     },
     {
       "id": "dia-julian-mayfield",
@@ -249,7 +306,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/julian-mayfield/"
+      "url": "https://ghanacommons.org/diaspora/julian-mayfield/",
+      "linkedFrom": {
+        "related": [
+          "dia-maya-angelou",
+          "dia-tom-feelings",
+          "dia-malcolm-x-in-ghana",
+          "dia-african-american-community-accra",
+          "dia-departures-of-1966",
+          "dia-vicki-garvin",
+          "dia-alice-windom",
+          "dia-accra-embassy-picket-1963"
+        ]
+      }
     },
     {
       "id": "dia-pauli-murray",
@@ -303,7 +372,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/tom-feelings/"
+      "url": "https://ghanacommons.org/diaspora/tom-feelings/",
+      "linkedFrom": {
+        "related": [
+          "dia-julian-mayfield",
+          "dia-departures-of-1966"
+        ]
+      }
     },
     {
       "id": "dia-bill-sutherland",
@@ -370,7 +445,17 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/bill-sutherland/"
+      "url": "https://ghanacommons.org/diaspora/bill-sutherland/",
+      "linkedFrom": {
+        "related": [
+          "lif-efua-sutherland",
+          "lif-esi-sutherland-addy",
+          "dia-robert-and-sara-lee",
+          "dia-all-african-peoples-conference",
+          "dia-independence-1957-african-american-guests",
+          "dia-sahara-protest-team"
+        ]
+      }
     },
     {
       "id": "dia-st-clair-drake",
@@ -402,7 +487,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/st-clair-drake/"
+      "url": "https://ghanacommons.org/diaspora/st-clair-drake/",
+      "linkedFrom": {
+        "related": [
+          "dia-all-african-peoples-conference"
+        ]
+      }
     },
     {
       "id": "dia-alphaeus-hunton",
@@ -432,7 +522,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/alphaeus-hunton/"
+      "url": "https://ghanacommons.org/diaspora/alphaeus-hunton/",
+      "linkedFrom": {
+        "related": [
+          "dia-encyclopedia-africana-accra",
+          "dia-african-american-community-accra",
+          "dia-departures-of-1966"
+        ]
+      }
     },
     {
       "id": "dia-robert-and-sara-lee",
@@ -498,7 +595,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/robert-and-sara-lee/"
+      "url": "https://ghanacommons.org/diaspora/robert-and-sara-lee/",
+      "linkedFrom": {
+        "related": [
+          "dia-bill-sutherland",
+          "dia-african-american-community-accra",
+          "dia-departures-of-1966",
+          "dia-independence-1957-african-american-guests"
+        ]
+      }
     },
     {
       "id": "dia-ras-makonnen",
@@ -541,7 +646,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/ras-makonnen/"
+      "url": "https://ghanacommons.org/diaspora/ras-makonnen/",
+      "linkedFrom": {
+        "related": [
+          "dia-george-padmore",
+          "dia-departures-of-1966"
+        ]
+      }
     },
     {
       "id": "dia-malcolm-x-in-ghana",
@@ -599,7 +710,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/malcolm-x-in-ghana/"
+      "url": "https://ghanacommons.org/diaspora/malcolm-x-in-ghana/",
+      "linkedFrom": {
+        "related": [
+          "dia-maya-angelou",
+          "dia-julian-mayfield",
+          "dia-african-american-community-accra",
+          "dia-vicki-garvin",
+          "dia-alice-windom"
+        ]
+      }
     },
     {
       "id": "dia-encyclopedia-africana-accra",
@@ -666,7 +786,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/encyclopedia-africana-accra/"
+      "url": "https://ghanacommons.org/diaspora/encyclopedia-africana-accra/",
+      "linkedFrom": {
+        "related": [
+          "plc-dubois-centre",
+          "lif-lawrence-henry-yaw-ofosu-appiah",
+          "dia-web-du-bois",
+          "dia-alphaeus-hunton"
+        ]
+      }
     },
     {
       "id": "dia-all-african-peoples-conference",
@@ -739,7 +867,18 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/all-african-peoples-conference/"
+      "url": "https://ghanacommons.org/diaspora/all-african-peoples-conference/",
+      "linkedFrom": {
+        "related": [
+          "his-conference-of-independent-african-states-1958",
+          "his-oau-1963",
+          "dia-shirley-graham-du-bois",
+          "dia-george-padmore",
+          "dia-bill-sutherland",
+          "dia-st-clair-drake",
+          "dia-ras-makonnen"
+        ]
+      }
     },
     {
       "id": "dia-carson-and-crystal-reburial",
@@ -824,7 +963,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/carson-and-crystal-reburial/"
+      "url": "https://ghanacommons.org/diaspora/carson-and-crystal-reburial/",
+      "linkedFrom": {
+        "related": [
+          "dia-joseph-project",
+          "dia-fihankra",
+          "dia-imahkus-okofu"
+        ]
+      }
     },
     {
       "id": "dia-african-american-community-accra",
@@ -891,7 +1037,31 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/african-american-community-accra/"
+      "url": "https://ghanacommons.org/diaspora/african-american-community-accra/",
+      "linkedFrom": {
+        "related": [
+          "dia-maya-angelou",
+          "dia-julian-mayfield",
+          "dia-pauli-murray",
+          "dia-tom-feelings",
+          "dia-st-clair-drake",
+          "dia-robert-and-sara-lee",
+          "dia-malcolm-x-in-ghana",
+          "dia-departures-of-1966",
+          "dia-vicki-garvin",
+          "dia-alice-windom",
+          "dia-max-bond",
+          "dia-accra-embassy-picket-1963",
+          "dia-diaspora-citizenship",
+          "dia-beyond-the-return",
+          "dia-diaspora-chiefs",
+          "dia-ghanaian-americans",
+          "dia-obama-visit-2009",
+          "dia-imahkus-okofu",
+          "dia-loatad",
+          "dia-diaspora-african-forum"
+        ]
+      }
     },
     {
       "id": "dia-departures-of-1966",
@@ -958,7 +1128,19 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/departures-of-1966/"
+      "url": "https://ghanacommons.org/diaspora/departures-of-1966/",
+      "linkedFrom": {
+        "related": [
+          "dia-shirley-graham-du-bois",
+          "dia-julian-mayfield",
+          "dia-tom-feelings",
+          "dia-alphaeus-hunton",
+          "dia-ras-makonnen",
+          "dia-african-american-community-accra",
+          "dia-paul-boateng",
+          "dia-john-akomfrah"
+        ]
+      }
     },
     {
       "id": "dia-independence-1957-african-american-guests",
@@ -1024,7 +1206,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/independence-1957-african-american-guests/"
+      "url": "https://ghanacommons.org/diaspora/independence-1957-african-american-guests/",
+      "linkedFrom": {
+        "related": [
+          "dia-bill-sutherland",
+          "dia-robert-and-sara-lee",
+          "dia-louis-armstrong-in-accra",
+          "dia-w-arthur-lewis"
+        ]
+      }
     },
     {
       "id": "dia-sahara-protest-team",
@@ -1078,7 +1268,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/sahara-protest-team/"
+      "url": "https://ghanacommons.org/diaspora/sahara-protest-team/",
+      "linkedFrom": {
+        "related": [
+          "dia-bill-sutherland"
+        ]
+      }
     },
     {
       "id": "dia-louis-armstrong-in-accra",
@@ -1141,7 +1336,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/louis-armstrong-in-accra/"
+      "url": "https://ghanacommons.org/diaspora/louis-armstrong-in-accra/",
+      "linkedFrom": {
+        "related": [
+          "mus-dance-band-highlife",
+          "dia-independence-1957-african-american-guests",
+          "dia-soul-to-soul"
+        ]
+      }
     },
     {
       "id": "dia-richard-wright",
@@ -1177,7 +1379,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/richard-wright/"
+      "url": "https://ghanacommons.org/diaspora/richard-wright/",
+      "linkedFrom": {
+        "related": [
+          "wri-wright-black-power"
+        ]
+      }
     },
     {
       "id": "dia-vicki-garvin",
@@ -1220,7 +1427,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/vicki-garvin/"
+      "url": "https://ghanacommons.org/diaspora/vicki-garvin/",
+      "linkedFrom": {
+        "related": [
+          "dia-african-american-community-accra",
+          "dia-alice-windom"
+        ]
+      }
     },
     {
       "id": "dia-alice-windom",
@@ -1264,7 +1477,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/alice-windom/"
+      "url": "https://ghanacommons.org/diaspora/alice-windom/",
+      "linkedFrom": {
+        "related": [
+          "dia-malcolm-x-in-ghana",
+          "dia-african-american-community-accra",
+          "dia-vicki-garvin"
+        ]
+      }
     },
     {
       "id": "dia-max-bond",
@@ -1325,7 +1545,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/accra-embassy-picket-1963/"
+      "url": "https://ghanacommons.org/diaspora/accra-embassy-picket-1963/",
+      "linkedFrom": {
+        "related": [
+          "dia-african-american-community-accra"
+        ]
+      }
     },
     {
       "id": "dia-five-men-of-shama-1555",
@@ -1381,7 +1606,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/five-men-of-shama-1555/"
+      "url": "https://ghanacommons.org/diaspora/five-men-of-shama-1555/",
+      "linkedFrom": {
+        "related": [
+          "dia-ghanaians-in-london"
+        ]
+      }
     },
     {
       "id": "dia-ghanaians-in-london",
@@ -1417,7 +1647,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/ghanaians-in-london/"
+      "url": "https://ghanacommons.org/diaspora/ghanaians-in-london/",
+      "linkedFrom": {
+        "related": [
+          "dia-five-men-of-shama-1555",
+          "dia-gold-coast-seamen-liverpool-cardiff",
+          "dia-arthur-wharton",
+          "dia-paul-boateng",
+          "dia-john-akomfrah",
+          "dia-ekow-eshun",
+          "dia-ghanaian-diaspora"
+        ]
+      }
     },
     {
       "id": "dia-ghanaians-in-the-bronx",
@@ -1486,7 +1727,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/ghanaians-in-the-bronx/"
+      "url": "https://ghanacommons.org/diaspora/ghanaians-in-the-bronx/",
+      "linkedFrom": {
+        "related": [
+          "dia-ghanaian-americans"
+        ]
+      }
     },
     {
       "id": "dia-ghanaians-in-germany",
@@ -1524,7 +1770,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/ghanaians-in-germany/"
+      "url": "https://ghanacommons.org/diaspora/ghanaians-in-germany/",
+      "linkedFrom": {
+        "related": [
+          "dia-ghanaians-in-hamburg",
+          "dia-ghanaian-diaspora"
+        ]
+      }
     },
     {
       "id": "dia-ghanaians-in-hamburg",
@@ -1576,7 +1828,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/ghanaians-in-hamburg/"
+      "url": "https://ghanacommons.org/diaspora/ghanaians-in-hamburg/",
+      "linkedFrom": {
+        "related": [
+          "mus-george-darko",
+          "dia-ghanaians-in-germany",
+          "wri-collins-burger-highlife-history"
+        ]
+      }
     },
     {
       "id": "dia-ghanaians-in-toronto",
@@ -1628,7 +1887,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/ghanaians-in-toronto/"
+      "url": "https://ghanacommons.org/diaspora/ghanaians-in-toronto/",
+      "linkedFrom": {
+        "related": [
+          "dia-ghanaian-americans",
+          "dia-ghanaian-diaspora"
+        ]
+      }
     },
     {
       "id": "dia-ghanaians-in-amsterdam",
@@ -1679,7 +1944,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/ghanaians-in-amsterdam/"
+      "url": "https://ghanacommons.org/diaspora/ghanaians-in-amsterdam/",
+      "linkedFrom": {
+        "related": [
+          "dia-ghana-must-go",
+          "dia-belanda-hitam",
+          "dia-ghanaians-in-nigeria"
+        ]
+      }
     },
     {
       "id": "dia-ghanaians-in-johannesburg",
@@ -1769,7 +2041,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/gold-coast-seamen-liverpool-cardiff/"
+      "url": "https://ghanacommons.org/diaspora/gold-coast-seamen-liverpool-cardiff/",
+      "linkedFrom": {
+        "related": [
+          "dia-ghanaians-in-london"
+        ]
+      }
     },
     {
       "id": "dia-castel-volturno-massacre",
@@ -1801,7 +2078,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/castel-volturno-massacre/"
+      "url": "https://ghanacommons.org/diaspora/castel-volturno-massacre/",
+      "linkedFrom": {
+        "related": [
+          "dia-ghanaians-in-italy"
+        ]
+      }
     },
     {
       "id": "dia-ghana-must-go",
@@ -1871,7 +2153,17 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/ghana-must-go/"
+      "url": "https://ghanacommons.org/diaspora/ghana-must-go/",
+      "linkedFrom": {
+        "related": [
+          "his-aliens-compliance-order-1969",
+          "his-famine-1983",
+          "dia-ghanaians-in-amsterdam",
+          "dia-ghanaian-diaspora",
+          "dia-ghanaians-in-italy",
+          "dia-ghanaians-in-nigeria"
+        ]
+      }
     },
     {
       "id": "dia-joseph-project",
@@ -1926,7 +2218,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/joseph-project/"
+      "url": "https://ghanacommons.org/diaspora/joseph-project/",
+      "linkedFrom": {
+        "related": [
+          "dia-year-of-return"
+        ]
+      }
     },
     {
       "id": "dia-right-of-abode",
@@ -1982,7 +2279,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/right-of-abode/"
+      "url": "https://ghanacommons.org/diaspora/right-of-abode/",
+      "linkedFrom": {
+        "related": [
+          "dia-diaspora-citizenship"
+        ]
+      }
     },
     {
       "id": "dia-diaspora-citizenship",
@@ -2038,7 +2340,16 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/diaspora-citizenship/"
+      "url": "https://ghanacommons.org/diaspora/diaspora-citizenship/",
+      "linkedFrom": {
+        "related": [
+          "dia-right-of-abode",
+          "dia-year-of-return",
+          "dia-beyond-the-return",
+          "dia-rita-marley",
+          "dia-stevie-wonder"
+        ]
+      }
     },
     {
       "id": "dia-year-of-return",
@@ -2089,7 +2400,20 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/year-of-return/"
+      "externalIds": {
+        "wikidata": "Q80594928"
+      },
+      "url": "https://ghanacommons.org/diaspora/year-of-return/",
+      "linkedFrom": {
+        "related": [
+          "dia-joseph-project",
+          "dia-right-of-abode",
+          "dia-diaspora-citizenship",
+          "dia-beyond-the-return",
+          "dia-pan-african-heritage-museum",
+          "dia-rastafari-in-ghana"
+        ]
+      }
     },
     {
       "id": "dia-beyond-the-return",
@@ -2140,7 +2464,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/beyond-the-return/"
+      "url": "https://ghanacommons.org/diaspora/beyond-the-return/",
+      "linkedFrom": {
+        "related": [
+          "dia-diaspora-citizenship",
+          "dia-year-of-return",
+          "dia-pan-african-heritage-museum",
+          "dia-diaspora-african-forum"
+        ]
+      }
     },
     {
       "id": "dia-fihankra",
@@ -2216,7 +2548,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/fihankra/"
+      "externalIds": {
+        "wikidata": "Q98690335"
+      },
+      "url": "https://ghanacommons.org/diaspora/fihankra/",
+      "linkedFrom": {
+        "related": [
+          "dia-diaspora-chiefs"
+        ]
+      }
     },
     {
       "id": "dia-diaspora-chiefs",
@@ -2261,7 +2601,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/diaspora-chiefs/"
+      "url": "https://ghanacommons.org/diaspora/diaspora-chiefs/",
+      "linkedFrom": {
+        "related": [
+          "dia-fihankra",
+          "dia-isaac-hayes",
+          "dia-rita-marley",
+          "dia-stevie-wonder"
+        ]
+      }
     },
     {
       "id": "dia-isaac-hayes",
@@ -2309,7 +2657,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/isaac-hayes/"
+      "url": "https://ghanacommons.org/diaspora/isaac-hayes/",
+      "linkedFrom": {
+        "related": [
+          "dia-diaspora-chiefs",
+          "dia-rita-marley"
+        ]
+      }
     },
     {
       "id": "dia-rita-marley",
@@ -2368,7 +2722,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/rita-marley/"
+      "url": "https://ghanacommons.org/diaspora/rita-marley/",
+      "linkedFrom": {
+        "related": [
+          "dia-diaspora-citizenship",
+          "dia-diaspora-chiefs",
+          "dia-isaac-hayes",
+          "dia-rastafari-in-ghana"
+        ]
+      }
     },
     {
       "id": "dia-coromantee",
@@ -2411,7 +2773,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/coromantee/"
+      "externalIds": {
+        "wikidata": "Q5172105"
+      },
+      "url": "https://ghanacommons.org/diaspora/coromantee/",
+      "linkedFrom": {
+        "related": [
+          "dia-tackys-revolt",
+          "dia-nanny-of-the-maroons",
+          "dia-accompong"
+        ]
+      }
     },
     {
       "id": "dia-tackys-revolt",
@@ -2450,7 +2822,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/tackys-revolt/"
+      "url": "https://ghanacommons.org/diaspora/tackys-revolt/",
+      "linkedFrom": {
+        "related": [
+          "dia-coromantee",
+          "dia-nanny-of-the-maroons"
+        ]
+      }
     },
     {
       "id": "dia-nanny-of-the-maroons",
@@ -2485,7 +2863,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/nanny-of-the-maroons/"
+      "externalIds": {
+        "wikidata": "Q274041"
+      },
+      "url": "https://ghanacommons.org/diaspora/nanny-of-the-maroons/",
+      "linkedFrom": {
+        "related": [
+          "dia-coromantee",
+          "dia-tackys-revolt",
+          "dia-accompong"
+        ]
+      }
     },
     {
       "id": "dia-accompong",
@@ -2514,7 +2902,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/accompong/"
+      "url": "https://ghanacommons.org/diaspora/accompong/",
+      "linkedFrom": {
+        "related": [
+          "dia-coromantee",
+          "dia-nanny-of-the-maroons"
+        ]
+      }
     },
     {
       "id": "dia-belanda-hitam",
@@ -2554,7 +2948,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/belanda-hitam/"
+      "url": "https://ghanacommons.org/diaspora/belanda-hitam/",
+      "linkedFrom": {
+        "related": [
+          "lif-jerry-afriyie",
+          "dia-ghanaians-in-amsterdam",
+          "dia-kwasi-boachi"
+        ]
+      }
     },
     {
       "id": "dia-kwasi-boachi",
@@ -2589,7 +2990,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/kwasi-boachi/"
+      "externalIds": {
+        "wikidata": "Q3293649"
+      },
+      "url": "https://ghanacommons.org/diaspora/kwasi-boachi/",
+      "linkedFrom": {
+        "related": [
+          "dia-belanda-hitam"
+        ]
+      }
     },
     {
       "id": "dia-alfred-sam",
@@ -2625,7 +3034,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/alfred-sam/"
+      "url": "https://ghanacommons.org/diaspora/alfred-sam/",
+      "linkedFrom": {
+        "related": [
+          "dia-marcus-garvey"
+        ]
+      }
     },
     {
       "id": "dia-marcus-garvey",
@@ -2654,7 +3068,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/marcus-garvey/"
+      "url": "https://ghanacommons.org/diaspora/marcus-garvey/",
+      "linkedFrom": {
+        "related": [
+          "lif-laura-adorkor-kofi",
+          "dia-alfred-sam",
+          "dia-rastafari-in-ghana",
+          "dia-amy-ashwood-garvey"
+        ]
+      }
     },
     {
       "id": "dia-john-bryan-small",
@@ -2710,6 +3132,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q2865387"
+      },
       "url": "https://ghanacommons.org/diaspora/arthur-wharton/"
     },
     {
@@ -2742,7 +3167,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/paul-boateng/"
+      "url": "https://ghanacommons.org/diaspora/paul-boateng/",
+      "linkedFrom": {
+        "related": [
+          "dia-ghanaians-in-london",
+          "dia-john-akomfrah",
+          "dia-ekow-eshun"
+        ]
+      }
     },
     {
       "id": "dia-john-akomfrah",
@@ -2770,7 +3202,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/john-akomfrah/"
+      "externalIds": {
+        "wikidata": "Q3809030"
+      },
+      "url": "https://ghanacommons.org/diaspora/john-akomfrah/",
+      "linkedFrom": {
+        "related": [
+          "dia-ghanaians-in-london",
+          "dia-paul-boateng",
+          "dia-ekow-eshun"
+        ]
+      }
     },
     {
       "id": "dia-ekow-eshun",
@@ -2798,7 +3240,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/ekow-eshun/"
+      "url": "https://ghanacommons.org/diaspora/ekow-eshun/",
+      "linkedFrom": {
+        "related": [
+          "plc-gallery-1957",
+          "dia-paul-boateng"
+        ]
+      }
     },
     {
       "id": "dia-west-indian-missionaries-1843",
@@ -2901,7 +3349,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/ghanaian-americans/"
+      "url": "https://ghanacommons.org/diaspora/ghanaian-americans/",
+      "linkedFrom": {
+        "related": [
+          "dia-ghanaians-in-the-bronx",
+          "dia-ghanaians-in-toronto",
+          "dia-ghanaian-diaspora",
+          "dia-yaa-gyasi"
+        ]
+      }
     },
     {
       "id": "dia-w-arthur-lewis",
@@ -3003,7 +3459,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/soul-to-soul/"
+      "url": "https://ghanacommons.org/diaspora/soul-to-soul/",
+      "linkedFrom": {
+        "related": [
+          "mus-afro-rock",
+          "lif-saka-acquaye",
+          "lif-mike-eghan"
+        ]
+      }
     },
     {
       "id": "dia-obama-visit-2009",
@@ -3103,7 +3566,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/pan-african-heritage-museum/"
+      "url": "https://ghanacommons.org/diaspora/pan-african-heritage-museum/",
+      "linkedFrom": {
+        "related": [
+          "prs-kojo-yankah"
+        ]
+      }
     },
     {
       "id": "dia-imahkus-okofu",
@@ -3141,7 +3609,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/imahkus-okofu/"
+      "url": "https://ghanacommons.org/diaspora/imahkus-okofu/",
+      "linkedFrom": {
+        "related": [
+          "dia-carson-and-crystal-reburial"
+        ]
+      }
     },
     {
       "id": "dia-ghanaian-diaspora",
@@ -3174,7 +3647,18 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/ghanaian-diaspora/"
+      "url": "https://ghanacommons.org/diaspora/ghanaian-diaspora/",
+      "linkedFrom": {
+        "related": [
+          "fest-december-in-gh",
+          "flm-ghana-film-industry-corporation",
+          "dnc-azonto",
+          "his-ropaa-2006",
+          "dia-ghanaians-in-london",
+          "dia-ghanaians-in-italy",
+          "dia-ghanaians-in-nigeria"
+        ]
+      }
     },
     {
       "id": "dia-ghanaians-in-italy",
@@ -3214,7 +3698,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/ghanaians-in-italy/"
+      "url": "https://ghanacommons.org/diaspora/ghanaians-in-italy/",
+      "linkedFrom": {
+        "related": [
+          "dia-ghanaian-diaspora",
+          "dia-ghanaians-in-nigeria"
+        ]
+      }
     },
     {
       "id": "dia-stevie-wonder",
@@ -3265,7 +3755,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/stevie-wonder/"
+      "url": "https://ghanacommons.org/diaspora/stevie-wonder/",
+      "linkedFrom": {
+        "related": [
+          "mus-winneba-youth-choir",
+          "dia-diaspora-citizenship"
+        ]
+      }
     },
     {
       "id": "dia-loatad",
@@ -3310,6 +3806,9 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
+      "externalIds": {
+        "wikidata": "Q141578128"
+      },
       "url": "https://ghanacommons.org/diaspora/loatad/"
     },
     {
@@ -3496,7 +3995,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/diaspora/amy-ashwood-garvey/"
+      "url": "https://ghanacommons.org/diaspora/amy-ashwood-garvey/",
+      "linkedFrom": {
+        "related": [
+          "lif-laura-adorkor-kofi"
+        ]
+      }
     },
     {
       "id": "dia-kente-stoles",
@@ -3563,6 +4067,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q27757818"
+      },
       "url": "https://ghanacommons.org/diaspora/yaa-gyasi/"
     },
     {

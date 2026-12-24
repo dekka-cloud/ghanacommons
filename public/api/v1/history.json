@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "history",
   "count": 268,
-  "generatedAt": "2026-12-23T23:28:35.594Z",
+  "generatedAt": "2026-12-24T01:31:50.293Z",
   "data": [
     {
       "id": "his-stone-age",
@@ -46,7 +46,12 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/stone-age/"
+      "url": "https://ghanacommons.org/history/stone-age/",
+      "linkedFrom": {
+        "related": [
+          "his-kintampo-complex"
+        ]
+      }
     },
     {
       "id": "his-kintampo-complex",
@@ -90,7 +95,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/kintampo-complex/"
+      "externalIds": {
+        "wikidata": "Q1320943",
+        "aat": "300137444"
+      },
+      "url": "https://ghanacommons.org/history/kintampo-complex/",
+      "linkedFrom": {
+        "related": [
+          "plc-kintampo",
+          "plc-legon-archaeology-museum",
+          "plc-birimi",
+          "his-early-iron-age"
+        ]
+      }
     },
     {
       "id": "his-early-iron-age",
@@ -175,7 +192,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/northern-gold-trade/"
+      "url": "https://ghanacommons.org/history/northern-gold-trade/",
+      "linkedFrom": {
+        "related": [
+          "his-asante-conquest-of-bono-1723",
+          "pln-kramokrom"
+        ]
+      }
     },
     {
       "id": "his-portuguese-arrival-1471",
@@ -218,7 +241,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/portuguese-arrival-1471/"
+      "url": "https://ghanacommons.org/history/portuguese-arrival-1471/",
+      "linkedFrom": {
+        "related": [
+          "his-elmina-founded-1482"
+        ]
+      }
     },
     {
       "id": "his-elmina-founded-1482",
@@ -282,7 +310,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/elmina-founded-1482/"
+      "url": "https://ghanacommons.org/history/elmina-founded-1482/",
+      "linkedFrom": {
+        "related": [
+          "his-portuguese-arrival-1471",
+          "his-portuguese-gold-coast",
+          "his-battle-of-elmina-1781"
+        ]
+      }
     },
     {
       "id": "his-portuguese-gold-coast",
@@ -326,7 +361,14 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/portuguese-gold-coast/"
+      "url": "https://ghanacommons.org/history/portuguese-gold-coast/",
+      "linkedFrom": {
+        "related": [
+          "his-portuguese-arrival-1471",
+          "his-elmina-founded-1482",
+          "his-battle-of-elmina-1625"
+        ]
+      }
     },
     {
       "id": "his-atlantic-slave-trade",
@@ -380,7 +422,23 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/atlantic-slave-trade/"
+      "url": "https://ghanacommons.org/history/atlantic-slave-trade/",
+      "linkedFrom": {
+        "related": [
+          "lif-catherine-phipps",
+          "lif-william-ansah-sessarakoo",
+          "lif-ottobah-cugoano",
+          "lif-mohammed-ben-abdallah",
+          "lif-jan-niezer",
+          "his-portuguese-gold-coast",
+          "his-royal-african-company",
+          "his-danish-ban-on-slave-trade",
+          "his-slave-trade-act-1807",
+          "his-slavery-proclamation-1874",
+          "his-holmes-expedition-1664",
+          "dia-coromantee"
+        ]
+      }
     },
     {
       "id": "his-dutch-gold-coast",
@@ -438,7 +496,15 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/dutch-gold-coast/"
+      "url": "https://ghanacommons.org/history/dutch-gold-coast/",
+      "linkedFrom": {
+        "related": [
+          "his-swedish-gold-coast",
+          "his-brandenburger-gold-coast",
+          "his-holmes-expedition-1664",
+          "his-battle-of-elmina-1781"
+        ]
+      }
     },
     {
       "id": "his-battle-of-elmina-1625",
@@ -531,7 +597,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/swedish-gold-coast/"
+      "url": "https://ghanacommons.org/history/swedish-gold-coast/",
+      "linkedFrom": {
+        "related": [
+          "his-danish-gold-coast",
+          "his-holmes-expedition-1664"
+        ]
+      }
     },
     {
       "id": "his-danish-gold-coast",
@@ -580,7 +652,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/danish-gold-coast/"
+      "url": "https://ghanacommons.org/history/danish-gold-coast/",
+      "linkedFrom": {
+        "related": [
+          "his-swedish-gold-coast",
+          "his-danish-ban-on-slave-trade",
+          "his-danish-forts-sold-1850",
+          "his-holmes-expedition-1664"
+        ]
+      }
     },
     {
       "id": "his-royal-african-company",
@@ -623,7 +703,15 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/royal-african-company/"
+      "url": "https://ghanacommons.org/history/royal-african-company/",
+      "linkedFrom": {
+        "related": [
+          "lif-catherine-phipps",
+          "lif-william-ansah-sessarakoo",
+          "his-african-company-of-merchants",
+          "his-holmes-expedition-1664"
+        ]
+      }
     },
     {
       "id": "his-brandenburger-gold-coast",
@@ -663,6 +751,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q700023"
+      },
       "url": "https://ghanacommons.org/history/brandenburger-gold-coast/"
     },
     {
@@ -708,7 +799,18 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/african-company-of-merchants/"
+      "url": "https://ghanacommons.org/history/african-company-of-merchants/",
+      "linkedFrom": {
+        "related": [
+          "lif-philip-quaque",
+          "his-royal-african-company",
+          "his-slave-trade-act-1807",
+          "his-british-forts-under-the-crown-1821",
+          "his-battle-of-elmina-1781",
+          "wri-detector-detected",
+          "wri-martin-english-establishments"
+        ]
+      }
     },
     {
       "id": "his-danish-ban-on-slave-trade",
@@ -749,7 +851,12 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/danish-ban-on-slave-trade/"
+      "url": "https://ghanacommons.org/history/danish-ban-on-slave-trade/",
+      "linkedFrom": {
+        "related": [
+          "his-slave-trade-act-1807"
+        ]
+      }
     },
     {
       "id": "his-slave-trade-act-1807",
@@ -799,7 +906,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/slave-trade-act-1807/"
+      "url": "https://ghanacommons.org/history/slave-trade-act-1807/",
+      "linkedFrom": {
+        "related": [
+          "his-atlantic-slave-trade",
+          "his-slavery-proclamation-1874"
+        ]
+      }
     },
     {
       "id": "his-british-forts-under-the-crown-1821",
@@ -847,7 +960,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/british-forts-under-the-crown-1821/"
+      "url": "https://ghanacommons.org/history/british-forts-under-the-crown-1821/",
+      "linkedFrom": {
+        "related": [
+          "his-african-company-of-merchants",
+          "his-maclean-years"
+        ]
+      }
     },
     {
       "id": "his-maclean-years",
@@ -897,7 +1016,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/maclean-years/"
+      "url": "https://ghanacommons.org/history/maclean-years/",
+      "linkedFrom": {
+        "related": [
+          "his-british-forts-under-the-crown-1821",
+          "his-legislative-council-1850",
+          "his-asante-war-1863",
+          "his-gold-coast-police-1894"
+        ]
+      }
     },
     {
       "id": "his-danish-forts-sold-1850",
@@ -947,7 +1074,12 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/danish-forts-sold-1850/"
+      "url": "https://ghanacommons.org/history/danish-forts-sold-1850/",
+      "linkedFrom": {
+        "related": [
+          "his-danish-gold-coast"
+        ]
+      }
     },
     {
       "id": "his-legislative-council-1850",
@@ -994,7 +1126,45 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/legislative-council-1850/"
+      "url": "https://ghanacommons.org/history/legislative-council-1850/",
+      "linkedFrom": {
+        "related": [
+          "lif-togbi-sri",
+          "lif-ofori-atta-i",
+          "lif-mensah-sarbah",
+          "lif-casely-hayford",
+          "lif-jb-danquah",
+          "lif-edward-akufo-addo",
+          "lif-ka-busia",
+          "lif-tetteh-quarshie",
+          "lif-thomas-hutton-mills",
+          "lif-frederick-nanka-bruce",
+          "lif-kobina-arku-korsah",
+          "lif-ja-braimah",
+          "lif-rs-blay",
+          "lif-emmanuel-mate-kole",
+          "lif-akilagpa-sawyerr-senior",
+          "lif-essi-matilda-forster",
+          "lif-henry-van-hien",
+          "lif-john-van-der-puije",
+          "kng-akyem-abuakwa",
+          "his-danish-forts-sold-1850",
+          "his-ashanti-colony",
+          "his-guggisberg-years",
+          "his-ncbwa-1920",
+          "his-constitution-1925",
+          "his-burns-constitution-1946",
+          "his-ugcc-founded-1947",
+          "his-coussey-report-1949",
+          "his-constitution-1951",
+          "his-plague-1908",
+          "his-legislative-council-1916",
+          "his-delegations-1934",
+          "his-supreme-court-ordinance-1876",
+          "his-town-councils-ordinance-1894",
+          "his-forest-bill-1911"
+        ]
+      }
     },
     {
       "id": "his-poll-tax-1852",
@@ -1042,7 +1212,13 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/poll-tax-1852/"
+      "url": "https://ghanacommons.org/history/poll-tax-1852/",
+      "linkedFrom": {
+        "related": [
+          "kng-maclean-treaty-1831",
+          "his-legislative-council-1850"
+        ]
+      }
     },
     {
       "id": "his-asante-war-1863",
@@ -1135,7 +1311,22 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/british-gold-coast/"
+      "externalIds": {
+        "wikidata": "Q503623"
+      },
+      "url": "https://ghanacommons.org/history/british-gold-coast/",
+      "linkedFrom": {
+        "related": [
+          "lif-charles-acolatse-sterling",
+          "his-british-forts-under-the-crown-1821",
+          "his-poll-tax-1852",
+          "his-ashanti-goldfields-1897",
+          "his-native-administration-ordinance-1927",
+          "his-plague-1908",
+          "his-takoradi-air-route",
+          "his-native-jurisdiction-ordinance-1883"
+        ]
+      }
     },
     {
       "id": "his-slavery-proclamation-1874",
@@ -1188,7 +1379,13 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/slavery-proclamation-1874/"
+      "url": "https://ghanacommons.org/history/slavery-proclamation-1874/",
+      "linkedFrom": {
+        "related": [
+          "lif-amoako-atta-i",
+          "his-slave-trade-act-1807"
+        ]
+      }
     },
     {
       "id": "his-capital-moves-to-accra",
@@ -1238,7 +1435,16 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/capital-moves-to-accra/"
+      "url": "https://ghanacommons.org/history/capital-moves-to-accra/",
+      "linkedFrom": {
+        "related": [
+          "his-danish-forts-sold-1850",
+          "his-plague-1908",
+          "his-holmes-expedition-1664",
+          "his-supreme-court-ordinance-1876",
+          "his-town-councils-ordinance-1894"
+        ]
+      }
     },
     {
       "id": "his-german-togoland",
@@ -1289,7 +1495,25 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/german-togoland/"
+      "url": "https://ghanacommons.org/history/german-togoland/",
+      "linkedFrom": {
+        "related": [
+          "ppl-buem",
+          "kng-dagbon",
+          "kng-kpandai",
+          "kng-abutia",
+          "sch-st-francis-college-of-education",
+          "his-battle-of-adibo",
+          "his-togoland-campaign-1914",
+          "his-british-togoland",
+          "his-ewe-unification-movement",
+          "his-western-togoland-2020",
+          "his-milner-simon-declaration-1919",
+          "wri-klose-togo",
+          "wri-gehrts-camera-actress-togoland",
+          "wri-military-operations-togoland-1915"
+        ]
+      }
     },
     {
       "id": "his-cocoa-boom",
@@ -1340,7 +1564,16 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/cocoa-boom/"
+      "url": "https://ghanacommons.org/history/cocoa-boom/",
+      "linkedFrom": {
+        "related": [
+          "his-cocoa-hold-up-1937",
+          "his-cocoa-marketing-board-1947",
+          "his-cocoa-hold-up-1930",
+          "his-eastern-railway-1923",
+          "his-swollen-shoot"
+        ]
+      }
     },
     {
       "id": "his-battle-of-adibo",
@@ -1382,7 +1615,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/battle-of-adibo/"
+      "externalIds": {
+        "wikidata": "Q2887801"
+      },
+      "url": "https://ghanacommons.org/history/battle-of-adibo/",
+      "linkedFrom": {
+        "related": [
+          "his-german-togoland"
+        ]
+      }
     },
     {
       "id": "his-arps-founded",
@@ -1445,7 +1686,21 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/arps-founded/"
+      "url": "https://ghanacommons.org/history/arps-founded/",
+      "linkedFrom": {
+        "related": [
+          "lif-henry-van-hien",
+          "lif-ernest-james-hayford",
+          "lif-john-van-der-puije",
+          "lif-willem-essuman-pietersen",
+          "his-ncbwa-1920",
+          "his-manchester-congress-1945",
+          "his-delegations-1934",
+          "his-concessions-ordinance-1900",
+          "his-town-councils-ordinance-1894",
+          "his-forest-bill-1911"
+        ]
+      }
     },
     {
       "id": "his-samori-at-wa-1897",
@@ -1490,7 +1745,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/samori-at-wa-1897/"
+      "url": "https://ghanacommons.org/history/samori-at-wa-1897/",
+      "linkedFrom": {
+        "related": [
+          "pln-bulenga"
+        ]
+      }
     },
     {
       "id": "his-ashanti-goldfields-1897",
@@ -1543,7 +1803,15 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/ashanti-goldfields-1897/"
+      "url": "https://ghanacommons.org/history/ashanti-goldfields-1897/",
+      "linkedFrom": {
+        "related": [
+          "his-western-railway-1903",
+          "his-agyapa-2020",
+          "his-concessions-ordinance-1900",
+          "his-minerals-and-mining-act-2006"
+        ]
+      }
     },
     {
       "id": "his-ashanti-colony",
@@ -1594,7 +1862,14 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/ashanti-colony/"
+      "url": "https://ghanacommons.org/history/ashanti-colony/",
+      "linkedFrom": {
+        "related": [
+          "his-british-gold-coast",
+          "his-burns-constitution-1946",
+          "his-asante-civil-war-1883"
+        ]
+      }
     },
     {
       "id": "his-western-railway-1903",
@@ -1642,7 +1917,13 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/western-railway-1903/"
+      "url": "https://ghanacommons.org/history/western-railway-1903/",
+      "linkedFrom": {
+        "related": [
+          "his-eastern-railway-1923",
+          "his-concessions-ordinance-1900"
+        ]
+      }
     },
     {
       "id": "his-togoland-campaign-1914",
@@ -1681,7 +1962,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/togoland-campaign-1914/"
+      "externalIds": {
+        "wikidata": "Q512700"
+      },
+      "url": "https://ghanacommons.org/history/togoland-campaign-1914/",
+      "linkedFrom": {
+        "related": [
+          "his-german-togoland",
+          "his-gold-coast-regiment-first-world-war",
+          "his-british-togoland",
+          "his-ewe-unification-movement",
+          "his-milner-simon-declaration-1919"
+        ]
+      }
     },
     {
       "id": "his-gold-coast-regiment-first-world-war",
@@ -1723,7 +2016,15 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/gold-coast-regiment-first-world-war/"
+      "url": "https://ghanacommons.org/history/gold-coast-regiment-first-world-war/",
+      "linkedFrom": {
+        "related": [
+          "mus-gold-coast-regiment-band",
+          "his-togoland-campaign-1914",
+          "his-gold-coast-regiment-second-world-war",
+          "his-gold-coast-police-1894"
+        ]
+      }
     },
     {
       "id": "his-british-togoland",
@@ -1779,7 +2080,43 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/british-togoland/"
+      "externalIds": {
+        "wikidata": "Q797527"
+      },
+      "url": "https://ghanacommons.org/history/british-togoland/",
+      "linkedFrom": {
+        "related": [
+          "ppl-anfoega",
+          "rec-1949-pathe-weaving-in-togoland",
+          "rec-1957-ina-ghana-independence",
+          "spt-1952-gold-coast-olympic-debut",
+          "trn-1937-drivers-strike",
+          "lif-senyo-antor",
+          "lif-fkd-goka",
+          "lif-anthony-kwami-adanuty",
+          "lif-kodzo-ayeke",
+          "kng-togoland-plebiscite-1956",
+          "kng-adele",
+          "crf-kente-loom-and-heddles",
+          "sch-gbewaa-college-of-education",
+          "sch-mawuli-school",
+          "his-british-gold-coast",
+          "his-german-togoland",
+          "his-togoland-campaign-1914",
+          "his-ewe-unification-movement",
+          "his-togoland-congress",
+          "his-election-1956",
+          "his-independence-act-1957",
+          "his-new-regions-2018",
+          "his-western-togoland-2020",
+          "his-milner-simon-declaration-1919",
+          "his-ghana-togo-border",
+          "wri-bourret-gold-coast",
+          "wri-maxwell-gold-coast-handbook-1928",
+          "wri-witherell-guide-official-publications",
+          "wri-twente-visit-togoland"
+        ]
+      }
     },
     {
       "id": "his-influenza-1918",
@@ -1824,7 +2161,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/influenza-1918/"
+      "url": "https://ghanacommons.org/history/influenza-1918/",
+      "linkedFrom": {
+        "related": [
+          "his-covid-19-2020",
+          "his-plague-1908"
+        ]
+      }
     },
     {
       "id": "his-guggisberg-years",
@@ -1876,7 +2219,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/guggisberg-years/"
+      "url": "https://ghanacommons.org/history/guggisberg-years/",
+      "linkedFrom": {
+        "related": [
+          "his-korle-bu-1923",
+          "his-constitution-1925",
+          "his-eastern-railway-1923",
+          "his-town-councils-ordinance-1894",
+          "his-forest-bill-1911",
+          "his-prince-of-wales-visit-1925"
+        ]
+      }
     },
     {
       "id": "his-ncbwa-1920",
@@ -1932,7 +2285,19 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/ncbwa-1920/"
+      "url": "https://ghanacommons.org/history/ncbwa-1920/",
+      "linkedFrom": {
+        "related": [
+          "lif-casely-hayford",
+          "lif-henry-van-hien",
+          "his-arps-founded",
+          "his-constitution-1925",
+          "his-west-african-youth-league-1934",
+          "his-cocoa-hold-up-1930",
+          "his-legislative-council-1916",
+          "his-gold-coast-youth-conference"
+        ]
+      }
     },
     {
       "id": "his-korle-bu-1923",
@@ -1973,7 +2338,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/korle-bu-1923/"
+      "url": "https://ghanacommons.org/history/korle-bu-1923/",
+      "linkedFrom": {
+        "related": [
+          "his-influenza-1918",
+          "his-guggisberg-years",
+          "his-plague-1908"
+        ]
+      }
     },
     {
       "id": "his-constitution-1925",
@@ -2016,7 +2388,19 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/constitution-1925/"
+      "url": "https://ghanacommons.org/history/constitution-1925/",
+      "linkedFrom": {
+        "related": [
+          "his-legislative-council-1850",
+          "his-guggisberg-years",
+          "his-ncbwa-1920",
+          "his-native-administration-ordinance-1927",
+          "his-burns-constitution-1946",
+          "his-legislative-council-1916",
+          "his-delegations-1934",
+          "his-prince-of-wales-visit-1925"
+        ]
+      }
     },
     {
       "id": "his-native-administration-ordinance-1927",
@@ -2051,7 +2435,16 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/native-administration-ordinance-1927/"
+      "url": "https://ghanacommons.org/history/native-administration-ordinance-1927/",
+      "linkedFrom": {
+        "related": [
+          "his-constitution-1925",
+          "his-native-jurisdiction-ordinance-1883",
+          "his-native-authority-ordinance-1944",
+          "his-sefwi-wiawso-riot-1935",
+          "his-supreme-court-ordinance-1876"
+        ]
+      }
     },
     {
       "id": "his-west-african-youth-league-1934",
@@ -2105,7 +2498,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/west-african-youth-league-1934/"
+      "url": "https://ghanacommons.org/history/west-african-youth-league-1934/",
+      "linkedFrom": {
+        "related": [
+          "lif-bankole-awoonor-renner",
+          "his-muslim-association-party"
+        ]
+      }
     },
     {
       "id": "his-cocoa-hold-up-1937",
@@ -2138,7 +2537,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/cocoa-hold-up-1937/"
+      "url": "https://ghanacommons.org/history/cocoa-hold-up-1937/",
+      "linkedFrom": {
+        "related": [
+          "lif-desmond-buckle",
+          "his-cocoa-boom",
+          "his-west-african-youth-league-1934",
+          "his-cocoa-marketing-board-1947",
+          "his-cocoa-hold-up-1930"
+        ]
+      }
     },
     {
       "id": "his-accra-earthquake-1939",
@@ -2171,7 +2579,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/accra-earthquake-1939/"
+      "url": "https://ghanacommons.org/history/accra-earthquake-1939/",
+      "linkedFrom": {
+        "related": [
+          "his-ga-shifimo-kpee-1957"
+        ]
+      }
     },
     {
       "id": "his-gold-coast-regiment-second-world-war",
@@ -2212,7 +2625,17 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/gold-coast-regiment-second-world-war/"
+      "url": "https://ghanacommons.org/history/gold-coast-regiment-second-world-war/",
+      "linkedFrom": {
+        "related": [
+          "mus-gold-coast-regiment-band",
+          "his-gold-coast-regiment-first-world-war",
+          "his-christiansborg-crossroads-1948",
+          "his-takoradi-air-route",
+          "his-unifil-1979",
+          "his-income-tax-1943"
+        ]
+      }
     },
     {
       "id": "his-ewe-unification-movement",
@@ -2248,7 +2671,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/ewe-unification-movement/"
+      "url": "https://ghanacommons.org/history/ewe-unification-movement/",
+      "linkedFrom": {
+        "related": [
+          "his-togoland-congress",
+          "his-ghana-togo-border"
+        ]
+      }
     },
     {
       "id": "his-manchester-congress-1945",
@@ -2311,7 +2740,22 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/manchester-congress-1945/"
+      "url": "https://ghanacommons.org/history/manchester-congress-1945/",
+      "linkedFrom": {
+        "related": [
+          "lif-kwame-nkrumah",
+          "lif-ako-adjei",
+          "lif-kojo-botsio",
+          "lif-raphael-armattoe",
+          "lif-joe-appiah",
+          "lif-bankole-awoonor-renner",
+          "dia-web-du-bois",
+          "dia-george-padmore",
+          "dia-ras-makonnen",
+          "dia-all-african-peoples-conference",
+          "dia-amy-ashwood-garvey"
+        ]
+      }
     },
     {
       "id": "his-burns-constitution-1946",
@@ -2354,7 +2798,15 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/burns-constitution-1946/"
+      "url": "https://ghanacommons.org/history/burns-constitution-1946/",
+      "linkedFrom": {
+        "related": [
+          "his-ashanti-colony",
+          "his-constitution-1925",
+          "his-native-authority-ordinance-1944",
+          "his-income-tax-1943"
+        ]
+      }
     },
     {
       "id": "his-cocoa-marketing-board-1947",
@@ -2409,7 +2861,22 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/cocoa-marketing-board-1947/"
+      "externalIds": {
+        "wikidata": "Q1105405"
+      },
+      "url": "https://ghanacommons.org/history/cocoa-marketing-board-1947/",
+      "linkedFrom": {
+        "related": [
+          "plc-crig-tafo",
+          "lif-tetteh-quarshie",
+          "nat-cocoa-tree",
+          "dat-cocoa-statistics",
+          "his-cocoa-hold-up-1937",
+          "his-cocoa-hold-up-1930",
+          "his-swollen-shoot",
+          "arc-cocoa-house-accra"
+        ]
+      }
     },
     {
       "id": "his-ugcc-founded-1947",
@@ -2471,7 +2938,20 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/ugcc-founded-1947/"
+      "externalIds": {
+        "wikidata": "Q2495200"
+      },
+      "url": "https://ghanacommons.org/history/ugcc-founded-1947/",
+      "linkedFrom": {
+        "related": [
+          "his-west-african-youth-league-1934",
+          "his-manchester-congress-1945",
+          "his-big-six-1948",
+          "his-cpp-founded-1949",
+          "his-coussey-report-1949",
+          "his-gold-coast-youth-conference"
+        ]
+      }
     },
     {
       "id": "his-boycott-1948",
@@ -2509,7 +2989,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/boycott-1948/"
+      "url": "https://ghanacommons.org/history/boycott-1948/",
+      "linkedFrom": {
+        "related": [
+          "his-christiansborg-crossroads-1948",
+          "his-swollen-shoot"
+        ]
+      }
     },
     {
       "id": "his-christiansborg-crossroads-1948",
@@ -2576,7 +3062,21 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/christiansborg-crossroads-1948/"
+      "externalIds": {
+        "wikidata": "Q339486"
+      },
+      "url": "https://ghanacommons.org/history/christiansborg-crossroads-1948/",
+      "linkedFrom": {
+        "related": [
+          "lif-eric-kwame-heymann",
+          "his-gold-coast-regiment-second-world-war",
+          "his-burns-constitution-1946",
+          "his-cocoa-marketing-board-1947",
+          "his-boycott-1948",
+          "his-big-six-1948",
+          "his-watson-report-1948"
+        ]
+      }
     },
     {
       "id": "his-big-six-1948",
@@ -2640,7 +3140,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/big-six-1948/"
+      "url": "https://ghanacommons.org/history/big-six-1948/",
+      "linkedFrom": {
+        "related": [
+          "his-ugcc-founded-1947",
+          "his-christiansborg-crossroads-1948",
+          "his-watson-report-1948"
+        ]
+      }
     },
     {
       "id": "his-watson-report-1948",
@@ -2690,7 +3197,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/watson-report-1948/"
+      "url": "https://ghanacommons.org/history/watson-report-1948/",
+      "linkedFrom": {
+        "related": [
+          "his-christiansborg-crossroads-1948",
+          "his-big-six-1948",
+          "his-coussey-report-1949",
+          "his-swollen-shoot"
+        ]
+      }
     },
     {
       "id": "his-cpp-founded-1949",
@@ -2753,7 +3268,25 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/cpp-founded-1949/"
+      "externalIds": {
+        "wikidata": "Q1129392"
+      },
+      "url": "https://ghanacommons.org/history/cpp-founded-1949/",
+      "linkedFrom": {
+        "related": [
+          "lif-ebenezer-adam",
+          "lif-bankole-awoonor-renner",
+          "lif-ashford-emmanuel-inkumsah",
+          "lif-kwamena-bentsi-enchill",
+          "his-ugcc-founded-1947",
+          "his-coussey-report-1949",
+          "his-positive-action-1950",
+          "his-election-1951",
+          "his-motion-of-destiny-1953",
+          "his-young-pioneers-1960",
+          "his-election-1965"
+        ]
+      }
     },
     {
       "id": "his-coussey-report-1949",
@@ -2797,7 +3330,15 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/coussey-report-1949/"
+      "url": "https://ghanacommons.org/history/coussey-report-1949/",
+      "linkedFrom": {
+        "related": [
+          "lif-cobina-kessie",
+          "his-watson-report-1948",
+          "his-constitution-1951",
+          "his-native-authority-ordinance-1944"
+        ]
+      }
     },
     {
       "id": "his-positive-action-1950",
@@ -2840,7 +3381,24 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/positive-action-1950/"
+      "externalIds": {
+        "wikidata": "Q7233215"
+      },
+      "url": "https://ghanacommons.org/history/positive-action-1950/",
+      "linkedFrom": {
+        "related": [
+          "lif-kwame-nkrumah",
+          "lif-hannah-kudjoe",
+          "lif-krobo-edusei",
+          "lif-leticia-quaye",
+          "lif-na-welbeck",
+          "lif-kobina-nketsia-v",
+          "lif-pobee-biney",
+          "his-cpp-founded-1949",
+          "his-winneba-ideological-institute",
+          "dia-sahara-protest-team"
+        ]
+      }
     },
     {
       "id": "his-constitution-1951",
@@ -2881,7 +3439,14 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/constitution-1951/"
+      "url": "https://ghanacommons.org/history/constitution-1951/",
+      "linkedFrom": {
+        "related": [
+          "his-coussey-report-1949",
+          "his-election-1951",
+          "his-constitution-1954"
+        ]
+      }
     },
     {
       "id": "his-election-1951",
@@ -2941,7 +3506,16 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/election-1951/"
+      "url": "https://ghanacommons.org/history/election-1951/",
+      "linkedFrom": {
+        "related": [
+          "lif-akantigsi-afoko",
+          "lif-emmanuel-kobla-bensah",
+          "his-cpp-founded-1949",
+          "his-positive-action-1950",
+          "his-constitution-1951"
+        ]
+      }
     },
     {
       "id": "his-togoland-congress",
@@ -2992,7 +3566,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/togoland-congress/"
+      "externalIds": {
+        "wikidata": "Q2438790"
+      },
+      "url": "https://ghanacommons.org/history/togoland-congress/",
+      "linkedFrom": {
+        "related": [
+          "lif-kodzo-ayeke",
+          "his-ga-shifimo-kpee-1957",
+          "his-milner-simon-declaration-1919"
+        ]
+      }
     },
     {
       "id": "his-motion-of-destiny-1953",
@@ -3060,7 +3644,14 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/constitution-1954/"
+      "url": "https://ghanacommons.org/history/constitution-1954/",
+      "linkedFrom": {
+        "related": [
+          "his-constitution-1951",
+          "his-motion-of-destiny-1953",
+          "his-election-1954"
+        ]
+      }
     },
     {
       "id": "his-northern-peoples-party-1954",
@@ -3117,7 +3708,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/northern-peoples-party-1954/"
+      "url": "https://ghanacommons.org/history/northern-peoples-party-1954/",
+      "linkedFrom": {
+        "related": [
+          "lif-salifu-yakubu",
+          "lif-jatoe-kaleo",
+          "lif-bukari-adama",
+          "his-election-1954",
+          "his-nlm-founded-1954",
+          "his-election-1956",
+          "his-avoidance-of-discrimination-act-1957"
+        ]
+      }
     },
     {
       "id": "his-muslim-association-party",
@@ -3154,7 +3756,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/muslim-association-party/"
+      "externalIds": {
+        "wikidata": "Q1955416"
+      },
+      "url": "https://ghanacommons.org/history/muslim-association-party/",
+      "linkedFrom": {
+        "related": [
+          "lif-bankole-awoonor-renner",
+          "lif-cobina-kessie"
+        ]
+      }
     },
     {
       "id": "his-election-1954",
@@ -3195,7 +3806,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/election-1954/"
+      "url": "https://ghanacommons.org/history/election-1954/",
+      "linkedFrom": {
+        "related": [
+          "lif-akantigsi-afoko",
+          "his-togoland-congress",
+          "his-motion-of-destiny-1953",
+          "his-constitution-1954",
+          "his-muslim-association-party"
+        ]
+      }
     },
     {
       "id": "his-nlm-founded-1954",
@@ -3257,7 +3877,23 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/nlm-founded-1954/"
+      "externalIds": {
+        "wikidata": "Q1967433"
+      },
+      "url": "https://ghanacommons.org/history/nlm-founded-1954/",
+      "linkedFrom": {
+        "related": [
+          "lif-bukari-adama",
+          "his-constitution-1954",
+          "his-northern-peoples-party-1954",
+          "his-muslim-association-party",
+          "his-election-1954",
+          "his-election-1956",
+          "his-avoidance-of-discrimination-act-1957",
+          "his-re-akoto-1961",
+          "his-brong-ahafo-region-1959"
+        ]
+      }
     },
     {
       "id": "his-election-1956",
@@ -3302,7 +3938,19 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/election-1956/"
+      "url": "https://ghanacommons.org/history/election-1956/",
+      "linkedFrom": {
+        "related": [
+          "lif-salifu-yakubu",
+          "lif-akantigsi-afoko",
+          "lif-jatoe-kaleo",
+          "his-togoland-congress",
+          "his-northern-peoples-party-1954",
+          "his-nlm-founded-1954",
+          "his-independence-motion-1956",
+          "his-election-1965"
+        ]
+      }
     },
     {
       "id": "his-independence-motion-1956",
@@ -3330,7 +3978,14 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/independence-motion-1956/"
+      "url": "https://ghanacommons.org/history/independence-motion-1956/",
+      "linkedFrom": {
+        "related": [
+          "his-motion-of-destiny-1953",
+          "his-election-1956",
+          "his-independence-act-1957"
+        ]
+      }
     },
     {
       "id": "his-independence-act-1957",
@@ -3378,7 +4033,13 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/independence-act-1957/"
+      "url": "https://ghanacommons.org/history/independence-act-1957/",
+      "linkedFrom": {
+        "related": [
+          "his-independence-motion-1956",
+          "his-independence-day"
+        ]
+      }
     },
     {
       "id": "his-independence-day",
@@ -3450,7 +4111,19 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/independence-day/"
+      "url": "https://ghanacommons.org/history/independence-day/",
+      "linkedFrom": {
+        "related": [
+          "his-northern-gold-trade",
+          "his-british-gold-coast",
+          "his-independence-motion-1956",
+          "his-independence-act-1957",
+          "his-independence-speech-1957",
+          "his-dominion-of-ghana",
+          "his-ghana-at-50-2007",
+          "his-black-star-line-1957"
+        ]
+      }
     },
     {
       "id": "his-independence-speech-1957",
@@ -3501,7 +4174,13 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/independence-speech-1957/"
+      "url": "https://ghanacommons.org/history/independence-speech-1957/",
+      "linkedFrom": {
+        "related": [
+          "his-independence-day",
+          "his-ghana-at-50-2007"
+        ]
+      }
     },
     {
       "id": "his-dominion-of-ghana",
@@ -3543,7 +4222,20 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/dominion-of-ghana/"
+      "externalIds": {
+        "wikidata": "Q5555325"
+      },
+      "url": "https://ghanacommons.org/history/dominion-of-ghana/",
+      "linkedFrom": {
+        "related": [
+          "his-independence-act-1957",
+          "his-deportation-act-1957",
+          "his-avoidance-of-discrimination-act-1957",
+          "his-preventive-detention-act-1958",
+          "his-ghana-airways-1958",
+          "his-republic-1960"
+        ]
+      }
     },
     {
       "id": "his-ga-shifimo-kpee-1957",
@@ -3602,7 +4294,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/ga-shifimo-kpee-1957/"
+      "url": "https://ghanacommons.org/history/ga-shifimo-kpee-1957/",
+      "linkedFrom": {
+        "related": [
+          "his-togoland-congress"
+        ]
+      }
     },
     {
       "id": "his-deportation-act-1957",
@@ -3676,7 +4373,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/avoidance-of-discrimination-act-1957/"
+      "url": "https://ghanacommons.org/history/avoidance-of-discrimination-act-1957/",
+      "linkedFrom": {
+        "related": [
+          "his-togoland-congress",
+          "his-northern-peoples-party-1954",
+          "his-muslim-association-party",
+          "his-nlm-founded-1954",
+          "his-dominion-of-ghana",
+          "his-ga-shifimo-kpee-1957",
+          "his-deportation-act-1957",
+          "his-preventive-detention-act-1958"
+        ]
+      }
     },
     {
       "id": "his-preventive-detention-act-1958",
@@ -3731,7 +4440,19 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/preventive-detention-act-1958/"
+      "url": "https://ghanacommons.org/history/preventive-detention-act-1958/",
+      "linkedFrom": {
+        "related": [
+          "lif-e-r-t-madjitey",
+          "his-dominion-of-ghana",
+          "his-ga-shifimo-kpee-1957",
+          "his-deportation-act-1957",
+          "his-avoidance-of-discrimination-act-1957",
+          "his-kulungugu-1962",
+          "his-re-akoto-1961",
+          "his-queen-visit-1961"
+        ]
+      }
     },
     {
       "id": "his-conference-of-independent-african-states-1958",
@@ -3760,7 +4481,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/conference-of-independent-african-states-1958/"
+      "url": "https://ghanacommons.org/history/conference-of-independent-african-states-1958/",
+      "linkedFrom": {
+        "related": [
+          "his-ghana-guinea-union-1958",
+          "his-congo-1960",
+          "his-oau-1963"
+        ]
+      }
     },
     {
       "id": "his-ghana-airways-1958",
@@ -3787,7 +4515,20 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/ghana-airways-1958/"
+      "externalIds": {
+        "wikidata": "Q1521343"
+      },
+      "url": "https://ghanacommons.org/history/ghana-airways-1958/",
+      "linkedFrom": {
+        "related": [
+          "rec-1960-pathe-crisis-in-the-congo-1",
+          "mus-broadway-dance-band",
+          "lif-saka-acquaye",
+          "lif-kow-arkaah",
+          "mny-black-star-line-stamps-1957",
+          "mny-ghana-airways-stamps-1958"
+        ]
+      }
     },
     {
       "id": "his-ghana-guinea-union-1958",
@@ -3825,7 +4566,13 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/ghana-guinea-union-1958/"
+      "url": "https://ghanacommons.org/history/ghana-guinea-union-1958/",
+      "linkedFrom": {
+        "related": [
+          "his-conference-of-independent-african-states-1958",
+          "his-oau-1963"
+        ]
+      }
     },
     {
       "id": "his-republic-1960",
@@ -3872,7 +4619,18 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/republic-1960/"
+      "url": "https://ghanacommons.org/history/republic-1960/",
+      "linkedFrom": {
+        "related": [
+          "rec-1960-movietone-republic-of-ghana",
+          "his-dominion-of-ghana",
+          "his-first-republic",
+          "his-re-akoto-1961",
+          "his-election-1965",
+          "his-upper-region-1960",
+          "his-queen-visit-1961"
+        ]
+      }
     },
     {
       "id": "his-congo-1960",
@@ -3898,7 +4656,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/congo-1960/"
+      "url": "https://ghanacommons.org/history/congo-1960/",
+      "linkedFrom": {
+        "related": [
+          "lif-c-d-benni",
+          "his-unifil-1979"
+        ]
+      }
     },
     {
       "id": "his-first-republic",
@@ -3944,7 +4708,40 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/first-republic/"
+      "url": "https://ghanacommons.org/history/first-republic/",
+      "linkedFrom": {
+        "related": [
+          "lif-emmanuel-kobla-bensah",
+          "lif-hans-kofi-boni",
+          "lif-ebenezer-adam",
+          "lif-theodore-obo-asare",
+          "his-preventive-detention-act-1958",
+          "his-ghana-airways-1958",
+          "his-republic-1960",
+          "his-congo-1960",
+          "his-winneba-ideological-institute",
+          "his-strike-1961",
+          "his-kulungugu-1962",
+          "his-one-party-state-1964",
+          "his-coup-1966",
+          "his-re-akoto-1961",
+          "his-young-pioneers-1960",
+          "his-election-1965",
+          "his-chieftaincy-act-1961",
+          "his-education-act-1961",
+          "his-workers-brigade",
+          "his-dawn-broadcast-1961",
+          "his-flagstaff-house-attack-1964",
+          "his-seven-year-plan-1964",
+          "his-atomic-energy-commission-1963",
+          "his-tema-oil-refinery-1963",
+          "his-censuses",
+          "his-industrial-relations-act-1958",
+          "his-ghana-television-1965",
+          "his-queen-visit-1961",
+          "his-break-with-britain-1965"
+        ]
+      }
     },
     {
       "id": "his-winneba-ideological-institute",
@@ -3978,7 +4775,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/winneba-ideological-institute/"
+      "externalIds": {
+        "wikidata": "Q6450085"
+      },
+      "url": "https://ghanacommons.org/history/winneba-ideological-institute/",
+      "linkedFrom": {
+        "related": [
+          "his-young-pioneers-1960"
+        ]
+      }
     },
     {
       "id": "his-strike-1961",
@@ -4009,7 +4814,13 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/strike-1961/"
+      "url": "https://ghanacommons.org/history/strike-1961/",
+      "linkedFrom": {
+        "related": [
+          "his-dawn-broadcast-1961",
+          "his-industrial-relations-act-1958"
+        ]
+      }
     },
     {
       "id": "his-tema-harbour-1961",
@@ -4054,7 +4865,19 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/tema-harbour-1961/"
+      "externalIds": {
+        "wikidata": "Q7697958"
+      },
+      "url": "https://ghanacommons.org/history/tema-harbour-1961/",
+      "linkedFrom": {
+        "related": [
+          "ppl-tema",
+          "his-valco",
+          "his-tema-oil-refinery-1963",
+          "his-black-star-line-1957",
+          "his-tema-motorway-1965"
+        ]
+      }
     },
     {
       "id": "his-kulungugu-1962",
@@ -4108,7 +4931,19 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/kulungugu-1962/"
+      "externalIds": {
+        "wikidata": "Q104847376"
+      },
+      "url": "https://ghanacommons.org/history/kulungugu-1962/",
+      "linkedFrom": {
+        "related": [
+          "his-preventive-detention-act-1958",
+          "his-first-republic",
+          "his-treason-trial-1963",
+          "his-flagstaff-house-attack-1964",
+          "pln-kulungungu"
+        ]
+      }
     },
     {
       "id": "his-oau-1963",
@@ -4141,7 +4976,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/oau-1963/"
+      "url": "https://ghanacommons.org/history/oau-1963/",
+      "linkedFrom": {
+        "related": [
+          "his-oau-summit-1965",
+          "his-break-with-britain-1965"
+        ]
+      }
     },
     {
       "id": "his-treason-trial-1963",
@@ -4187,7 +5028,15 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/treason-trial-1963/"
+      "url": "https://ghanacommons.org/history/treason-trial-1963/",
+      "linkedFrom": {
+        "related": [
+          "his-kulungugu-1962",
+          "his-one-party-state-1964",
+          "his-chief-justice-removal-2025",
+          "his-re-akoto-1961"
+        ]
+      }
     },
     {
       "id": "his-one-party-state-1964",
@@ -4230,7 +5079,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/one-party-state-1964/"
+      "url": "https://ghanacommons.org/history/one-party-state-1964/",
+      "linkedFrom": {
+        "related": [
+          "lif-hans-kofi-boni",
+          "lif-bukari-adama",
+          "his-republic-1960",
+          "his-first-republic",
+          "his-treason-trial-1963",
+          "his-young-pioneers-1960",
+          "his-election-1965",
+          "his-industrial-relations-act-1958"
+        ]
+      }
     },
     {
       "id": "his-akosombo-dam-1966",
@@ -4282,7 +5143,29 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/akosombo-dam-1966/"
+      "url": "https://ghanacommons.org/history/akosombo-dam-1966/",
+      "linkedFrom": {
+        "related": [
+          "rec-1967-ap-world-power-conference-volta",
+          "flm-ghana-film-industry-corporation",
+          "lif-komla-gbedemah",
+          "lif-louis-casely-hayford",
+          "his-first-republic",
+          "his-tema-harbour-1961",
+          "his-dumsor-crisis",
+          "his-bui-dam",
+          "his-akosombo-spillage-2023",
+          "his-kpong-dam-1982",
+          "his-valco",
+          "his-seven-year-plan-1964",
+          "his-tema-oil-refinery-1963",
+          "mny-nkrumah-visit-overprints-1958",
+          "mny-royal-visit-stamps",
+          "mny-tema-harbour-stamps-1962",
+          "mny-volta-river-project-stamps",
+          "wri-gfic-films-we-have-produced"
+        ]
+      }
     },
     {
       "id": "his-coup-1966",
@@ -4353,7 +5236,34 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/coup-1966/"
+      "url": "https://ghanacommons.org/history/coup-1966/",
+      "linkedFrom": {
+        "related": [
+          "lif-salifu-yakubu",
+          "lif-r-s-amegashie",
+          "lif-anthony-deku",
+          "lif-hans-kofi-boni",
+          "lif-ebenezer-adam",
+          "lif-theodore-obo-asare",
+          "lif-miranda-greenstreet",
+          "lif-e-r-t-madjitey",
+          "lif-ayeebo-asumda",
+          "his-first-republic",
+          "his-one-party-state-1964",
+          "his-nlc-years",
+          "his-counter-coup-1967",
+          "his-re-akoto-1961",
+          "his-young-pioneers-1960",
+          "his-election-1965",
+          "his-workers-brigade",
+          "his-oau-summit-1965",
+          "his-seven-year-plan-1964",
+          "his-atomic-energy-commission-1963",
+          "his-break-with-britain-1965",
+          "his-sallah-case-1970",
+          "dia-departures-of-1966"
+        ]
+      }
     },
     {
       "id": "his-nlc-years",
@@ -4395,7 +5305,28 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/nlc-years/"
+      "externalIds": {
+        "wikidata": "Q1967432"
+      },
+      "url": "https://ghanacommons.org/history/nlc-years/",
+      "linkedFrom": {
+        "related": [
+          "lif-jb-danquah",
+          "lif-edward-akufo-addo",
+          "lif-r-s-amegashie",
+          "lif-anthony-deku",
+          "lif-issifu-ali",
+          "lif-william-bedford-van-lare",
+          "lif-modjaben-dowuona",
+          "lif-kankam-twum-barima",
+          "his-coup-1966",
+          "his-counter-coup-1967",
+          "his-constitution-1969",
+          "his-sallah-case-1970",
+          "dia-departures-of-1966",
+          "prs-newspaper-licensing-act-1963"
+        ]
+      }
     },
     {
       "id": "his-counter-coup-1967",
@@ -4444,7 +5375,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/counter-coup-1967/"
+      "externalIds": {
+        "wikidata": "Q7097104"
+      },
+      "url": "https://ghanacommons.org/history/counter-coup-1967/",
+      "linkedFrom": {
+        "related": [
+          "his-nlc-years"
+        ]
+      }
     },
     {
       "id": "his-constitution-1969",
@@ -4481,7 +5420,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/constitution-1969/"
+      "url": "https://ghanacommons.org/history/constitution-1969/",
+      "linkedFrom": {
+        "related": [
+          "lif-g-k-agama",
+          "lif-bukari-adama",
+          "his-nlc-years",
+          "his-chieftaincy-act-1971",
+          "his-land-act-2020",
+          "his-sallah-case-1970"
+        ]
+      }
     },
     {
       "id": "his-election-1969",
@@ -4535,7 +5484,17 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/election-1969/"
+      "url": "https://ghanacommons.org/history/election-1969/",
+      "linkedFrom": {
+        "related": [
+          "lif-catherine-katuni-tedam",
+          "lif-e-r-t-madjitey",
+          "his-nlc-years",
+          "his-constitution-1969",
+          "his-second-republic",
+          "his-election-1965"
+        ]
+      }
     },
     {
       "id": "his-second-republic",
@@ -4576,7 +5535,20 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/second-republic/"
+      "url": "https://ghanacommons.org/history/second-republic/",
+      "linkedFrom": {
+        "related": [
+          "lif-catherine-katuni-tedam",
+          "lif-jatoe-kaleo",
+          "his-constitution-1969",
+          "his-election-1969",
+          "his-aliens-compliance-order-1969",
+          "his-coup-1972",
+          "his-chieftaincy-act-1971",
+          "his-devaluation-1971",
+          "his-sallah-case-1970"
+        ]
+      }
     },
     {
       "id": "his-aliens-compliance-order-1969",
@@ -4628,7 +5600,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/aliens-compliance-order-1969/"
+      "url": "https://ghanacommons.org/history/aliens-compliance-order-1969/",
+      "linkedFrom": {
+        "related": [
+          "ppl-yoruba",
+          "his-second-republic"
+        ]
+      }
     },
     {
       "id": "his-coup-1972",
@@ -4676,7 +5654,20 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/coup-1972/"
+      "url": "https://ghanacommons.org/history/coup-1972/",
+      "linkedFrom": {
+        "related": [
+          "lif-roger-joseph-felli",
+          "lif-kwame-baah",
+          "lif-c-d-benni",
+          "lif-kwamena-bentsi-enchill",
+          "lif-bukari-adama",
+          "his-second-republic",
+          "his-nrc-smc-years",
+          "his-operation-feed-yourself",
+          "his-devaluation-1971"
+        ]
+      }
     },
     {
       "id": "his-nrc-smc-years",
@@ -4720,7 +5711,22 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/nrc-smc-years/"
+      "url": "https://ghanacommons.org/history/nrc-smc-years/",
+      "linkedFrom": {
+        "related": [
+          "lif-roger-joseph-felli",
+          "lif-kwame-baah",
+          "lif-c-d-benni",
+          "his-coup-1972",
+          "his-operation-feed-yourself",
+          "his-unigov-referendum-1978",
+          "his-june-4-1979",
+          "his-national-service-scheme-1973",
+          "his-operation-keep-right-1974",
+          "his-devaluation-1971",
+          "his-palace-coup-1978"
+        ]
+      }
     },
     {
       "id": "his-operation-feed-yourself",
@@ -4756,7 +5762,17 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/operation-feed-yourself/"
+      "url": "https://ghanacommons.org/history/operation-feed-yourself/",
+      "linkedFrom": {
+        "related": [
+          "mus-nana-ampadu",
+          "lif-nana-ampadu",
+          "lif-ignatius-acheampong",
+          "nat-acheampong-weed",
+          "his-nrc-smc-years",
+          "his-operation-keep-right-1974"
+        ]
+      }
     },
     {
       "id": "his-unigov-referendum-1978",
@@ -4794,7 +5810,14 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/unigov-referendum-1978/"
+      "url": "https://ghanacommons.org/history/unigov-referendum-1978/",
+      "linkedFrom": {
+        "related": [
+          "lif-cornelius-odarquaye-quarcoopome",
+          "his-nrc-smc-years",
+          "his-palace-coup-1978"
+        ]
+      }
     },
     {
       "id": "his-constitution-1979",
@@ -4831,7 +5854,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/constitution-1979/"
+      "url": "https://ghanacommons.org/history/constitution-1979/",
+      "linkedFrom": {
+        "related": [
+          "his-election-1979",
+          "his-constitution-1992",
+          "his-chieftaincy-act-1961",
+          "his-palace-coup-1978"
+        ]
+      }
     },
     {
       "id": "his-june-4-1979",
@@ -4878,7 +5909,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/june-4-1979/"
+      "url": "https://ghanacommons.org/history/june-4-1979/",
+      "linkedFrom": {
+        "related": [
+          "lif-roger-joseph-felli",
+          "his-nrc-smc-years",
+          "his-unigov-referendum-1978",
+          "his-afrc",
+          "his-makola-demolition-1979",
+          "his-national-reconciliation-commission",
+          "his-palace-coup-1978"
+        ]
+      }
     },
     {
       "id": "his-afrc",
@@ -4918,7 +5960,14 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/afrc/"
+      "url": "https://ghanacommons.org/history/afrc/",
+      "linkedFrom": {
+        "related": [
+          "lif-roger-joseph-felli",
+          "his-june-4-1979",
+          "his-makola-demolition-1979"
+        ]
+      }
     },
     {
       "id": "his-election-1979",
@@ -4965,7 +6014,15 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/election-1979/"
+      "url": "https://ghanacommons.org/history/election-1979/",
+      "linkedFrom": {
+        "related": [
+          "lif-g-k-agama",
+          "his-constitution-1979",
+          "his-june-4-1979",
+          "his-afrc"
+        ]
+      }
     },
     {
       "id": "his-makola-demolition-1979",
@@ -5025,7 +6082,19 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/third-republic/"
+      "url": "https://ghanacommons.org/history/third-republic/",
+      "linkedFrom": {
+        "related": [
+          "lif-g-k-agama",
+          "lif-muhammad-mumuni",
+          "his-constitution-1979",
+          "his-afrc",
+          "his-election-1979",
+          "his-coup-1981",
+          "his-national-service-scheme-1973",
+          "his-konkomba-nanumba-clash-1981"
+        ]
+      }
     },
     {
       "id": "his-coup-1981",
@@ -5074,7 +6143,14 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/coup-1981/"
+      "url": "https://ghanacommons.org/history/coup-1981/",
+      "linkedFrom": {
+        "related": [
+          "his-third-republic",
+          "his-pndc",
+          "his-defence-committees-1982"
+        ]
+      }
     },
     {
       "id": "his-pndc",
@@ -5118,7 +6194,39 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/pndc/"
+      "externalIds": {
+        "wikidata": "Q931968"
+      },
+      "url": "https://ghanacommons.org/history/pndc/",
+      "linkedFrom": {
+        "related": [
+          "lif-harry-dumashie",
+          "lif-k-b-asante",
+          "lif-mohammed-ben-abdallah",
+          "lif-f-k-buah",
+          "lif-naa-polku-konkuu-chiiri",
+          "his-coup-1981",
+          "his-judges-murder-1982",
+          "his-famine-1983",
+          "his-economic-recovery-programme",
+          "his-district-assemblies-1988",
+          "his-constitution-1992",
+          "his-national-reconciliation-commission",
+          "his-intestate-succession-law-1985",
+          "his-local-government-act-1993",
+          "his-defence-committees-1982",
+          "his-public-tribunals-1982",
+          "his-coup-attempt-1983",
+          "his-education-reform-1987",
+          "his-ecomog-liberia-1990",
+          "his-nawuri-gonja-war-1991",
+          "his-hiv-in-ghana-1986",
+          "his-upper-region-1960",
+          "his-pamscad-1988",
+          "his-divestiture-1988",
+          "his-ghana-togo-border"
+        ]
+      }
     },
     {
       "id": "his-judges-murder-1982",
@@ -5168,7 +6276,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/judges-murder-1982/"
+      "url": "https://ghanacommons.org/history/judges-murder-1982/",
+      "linkedFrom": {
+        "related": [
+          "his-pndc",
+          "his-national-reconciliation-commission",
+          "his-public-tribunals-1982",
+          "his-montie-3-2016"
+        ]
+      }
     },
     {
       "id": "his-famine-1983",
@@ -5211,7 +6327,12 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/famine-1983/"
+      "url": "https://ghanacommons.org/history/famine-1983/",
+      "linkedFrom": {
+        "related": [
+          "his-economic-recovery-programme"
+        ]
+      }
     },
     {
       "id": "his-economic-recovery-programme",
@@ -5253,7 +6374,22 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/economic-recovery-programme/"
+      "url": "https://ghanacommons.org/history/economic-recovery-programme/",
+      "linkedFrom": {
+        "related": [
+          "his-pndc",
+          "his-famine-1983",
+          "his-kume-preko-1995",
+          "his-debt-default-2022",
+          "his-valco",
+          "his-education-reform-1987",
+          "his-hipc-2001",
+          "his-ghana-stock-exchange-1990",
+          "his-pamscad-1988",
+          "his-minerals-and-mining-act-2006",
+          "his-divestiture-1988"
+        ]
+      }
     },
     {
       "id": "his-district-assemblies-1988",
@@ -5290,7 +6426,15 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/district-assemblies-1988/"
+      "url": "https://ghanacommons.org/history/district-assemblies-1988/",
+      "linkedFrom": {
+        "related": [
+          "lif-johnson-asiedu-nketiah",
+          "his-pndc",
+          "his-local-government-act-1993",
+          "his-defence-committees-1982"
+        ]
+      }
     },
     {
       "id": "his-constitution-1992",
@@ -5327,7 +6471,29 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/constitution-1992/"
+      "url": "https://ghanacommons.org/history/constitution-1992/",
+      "linkedFrom": {
+        "related": [
+          "lif-johnson-asiedu-nketiah",
+          "his-constitution-1979",
+          "his-pndc",
+          "his-district-assemblies-1988",
+          "his-election-1992",
+          "his-fourth-republic",
+          "his-chief-justice-removal-2025",
+          "his-intestate-succession-law-1985",
+          "his-chieftaincy-act-2008",
+          "his-local-government-act-1993",
+          "his-childrens-act-1998",
+          "his-persons-with-disability-act-2006",
+          "his-public-tribunals-1982",
+          "his-right-to-information-act-2019",
+          "his-chraj-1993",
+          "his-fcube-1996",
+          "his-electoral-commission-1993",
+          "his-ncce-1993"
+        ]
+      }
     },
     {
       "id": "his-election-1992",
@@ -5376,7 +6542,14 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/election-1992/"
+      "url": "https://ghanacommons.org/history/election-1992/",
+      "linkedFrom": {
+        "related": [
+          "his-constitution-1992",
+          "his-fourth-republic",
+          "his-electoral-commission-1993"
+        ]
+      }
     },
     {
       "id": "his-fourth-republic",
@@ -5422,7 +6595,61 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/fourth-republic/"
+      "url": "https://ghanacommons.org/history/fourth-republic/",
+      "linkedFrom": {
+        "related": [
+          "lif-alhaji-abdulai-salifu",
+          "lif-harry-dumashie",
+          "his-constitution-1992",
+          "his-election-1992",
+          "his-kume-preko-1995",
+          "his-election-1996",
+          "his-election-2000",
+          "his-election-2004",
+          "his-jubilee-oil-field",
+          "his-election-2008",
+          "his-accra-flood-and-fire-2015",
+          "his-election-2016",
+          "his-new-regions-2018",
+          "his-ejura-2021",
+          "his-anti-lgbtq-bill",
+          "his-election-2024",
+          "his-ghanasat-1-2017",
+          "his-occupy-julorbi-house-2023",
+          "his-e-levy-2022",
+          "his-melcom-collapse-2012",
+          "his-school-feeding-2005",
+          "his-guinea-worm-eradication",
+          "his-education-act-2008",
+          "his-local-government-act-1993",
+          "his-childrens-act-1998",
+          "his-domestic-violence-act-2007",
+          "his-persons-with-disability-act-2006",
+          "his-human-trafficking-act-2005",
+          "his-rwanda-1994",
+          "his-national-health-insurance-2003",
+          "his-hipc-2001",
+          "his-ropaa-2006",
+          "his-leap-2008",
+          "his-northern-floods-2007",
+          "his-cholera-2014",
+          "his-special-prosecutor-2017",
+          "his-censuses",
+          "his-presidential-transition-act-2012",
+          "his-right-to-information-act-2019",
+          "his-affirmative-action-act-2024",
+          "his-takoradi-kidnappings-2019",
+          "his-abu-ramadan-case-2016",
+          "his-chraj-1993",
+          "his-petroleum-revenue-management-act-2011",
+          "his-ghana-card-2017",
+          "his-land-act-2020",
+          "his-one-district-one-factory-2017",
+          "his-planting-for-food-and-jobs-2017",
+          "his-electoral-commission-1993",
+          "his-ncce-1993"
+        ]
+      }
     },
     {
       "id": "his-kume-preko-1995",
@@ -5465,7 +6692,16 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/kume-preko-1995/"
+      "externalIds": {
+        "wikidata": "Q134963278"
+      },
+      "url": "https://ghanacommons.org/history/kume-preko-1995/",
+      "linkedFrom": {
+        "related": [
+          "his-economic-recovery-programme",
+          "prs-kwesi-pratt"
+        ]
+      }
     },
     {
       "id": "his-election-1996",
@@ -5493,7 +6729,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/election-1996/"
+      "url": "https://ghanacommons.org/history/election-1996/",
+      "linkedFrom": {
+        "related": [
+          "his-electoral-commission-1993"
+        ]
+      }
     },
     {
       "id": "his-election-2000",
@@ -5533,7 +6774,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/election-2000/"
+      "url": "https://ghanacommons.org/history/election-2000/",
+      "linkedFrom": {
+        "related": [
+          "lif-john-setuni-achuliwor",
+          "his-fourth-republic",
+          "his-national-reconciliation-commission",
+          "his-election-2008",
+          "his-hipc-2001",
+          "his-presidential-transition-act-2012"
+        ]
+      }
     },
     {
       "id": "his-national-reconciliation-commission",
@@ -5563,7 +6814,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/national-reconciliation-commission/"
+      "externalIds": {
+        "wikidata": "Q25101221"
+      },
+      "url": "https://ghanacommons.org/history/national-reconciliation-commission/",
+      "linkedFrom": {
+        "related": [
+          "lif-miranda-greenstreet",
+          "his-judges-murder-1982",
+          "his-election-2000",
+          "his-public-tribunals-1982",
+          "his-coup-attempt-1983"
+        ]
+      }
     },
     {
       "id": "his-election-2004",
@@ -5590,7 +6853,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/election-2004/"
+      "url": "https://ghanacommons.org/history/election-2004/",
+      "linkedFrom": {
+        "related": [
+          "lif-muhammad-mumuni",
+          "lif-nana-amba-eyiaba-i"
+        ]
+      }
     },
     {
       "id": "his-jubilee-oil-field",
@@ -5627,7 +6896,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/jubilee-oil-field/"
+      "url": "https://ghanacommons.org/history/jubilee-oil-field/",
+      "linkedFrom": {
+        "related": [
+          "his-itlos-ruling-2017",
+          "his-atuabo-gas-2014",
+          "his-tema-oil-refinery-1963",
+          "his-petroleum-revenue-management-act-2011"
+        ]
+      }
     },
     {
       "id": "his-election-2008",
@@ -5668,7 +6945,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/election-2008/"
+      "url": "https://ghanacommons.org/history/election-2008/",
+      "linkedFrom": {
+        "related": [
+          "lif-nana-amba-eyiaba-i",
+          "his-fourth-republic",
+          "his-death-of-mills-2012",
+          "his-ropaa-2006",
+          "his-presidential-transition-act-2012"
+        ]
+      }
     },
     {
       "id": "his-death-of-mills-2012",
@@ -5719,7 +7005,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/death-of-mills-2012/"
+      "url": "https://ghanacommons.org/history/death-of-mills-2012/",
+      "linkedFrom": {
+        "related": [
+          "his-election-2012"
+        ]
+      }
     },
     {
       "id": "his-election-2012",
@@ -5769,7 +7060,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/election-2012/"
+      "url": "https://ghanacommons.org/history/election-2012/",
+      "linkedFrom": {
+        "related": [
+          "lif-eva-lokko",
+          "his-death-of-mills-2012",
+          "his-election-2016"
+        ]
+      }
     },
     {
       "id": "his-dumsor-crisis",
@@ -5819,7 +7117,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/dumsor-crisis/"
+      "externalIds": {
+        "wikidata": "Q21072643"
+      },
+      "url": "https://ghanacommons.org/history/dumsor-crisis/",
+      "linkedFrom": {
+        "related": [
+          "his-bui-dam",
+          "his-atuabo-gas-2014",
+          "his-ghana-at-50-2007",
+          "his-occupy-flagstaff-house-2014",
+          "his-imf-programme-2015"
+        ]
+      }
     },
     {
       "id": "his-bui-dam",
@@ -5851,7 +7161,21 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/bui-dam/"
+      "url": "https://ghanacommons.org/history/bui-dam/",
+      "linkedFrom": {
+        "related": [
+          "his-onchocerciasis-control-1974",
+          "pln-lucene",
+          "pln-agbelikame",
+          "pln-ntereso",
+          "pln-agbegikrom",
+          "pln-banda-nkwanta",
+          "pln-akanyakrom",
+          "pln-dokokyina",
+          "pln-bui",
+          "pln-ahomansia"
+        ]
+      }
     },
     {
       "id": "his-accra-flood-and-fire-2015",
@@ -5887,7 +7211,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/accra-flood-and-fire-2015/"
+      "url": "https://ghanacommons.org/history/accra-flood-and-fire-2015/",
+      "linkedFrom": {
+        "related": [
+          "his-melcom-collapse-2012",
+          "his-northern-floods-2007"
+        ]
+      }
     },
     {
       "id": "his-election-2016",
@@ -5930,7 +7260,20 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/election-2016/"
+      "url": "https://ghanacommons.org/history/election-2016/",
+      "linkedFrom": {
+        "related": [
+          "his-fourth-republic",
+          "his-election-2012",
+          "his-dumsor-crisis",
+          "his-free-shs-2017",
+          "his-election-2020",
+          "his-special-prosecutor-2017",
+          "his-abu-ramadan-case-2016",
+          "his-montie-3-2016",
+          "his-delta-force-2017"
+        ]
+      }
     },
     {
       "id": "his-galamsey",
@@ -5974,7 +7317,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/galamsey/"
+      "url": "https://ghanacommons.org/history/galamsey/",
+      "linkedFrom": {
+        "related": [
+          "lif-eureka-emefa-adomako",
+          "his-agyapa-2020",
+          "his-minerals-and-mining-act-2006"
+        ]
+      }
     },
     {
       "id": "his-free-shs-2017",
@@ -6012,7 +7362,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/free-shs-2017/"
+      "externalIds": {
+        "wikidata": "Q48797639"
+      },
+      "url": "https://ghanacommons.org/history/free-shs-2017/",
+      "linkedFrom": {
+        "related": [
+          "his-school-feeding-2005",
+          "his-education-act-1961",
+          "his-education-act-2008",
+          "his-fcube-1996"
+        ]
+      }
     },
     {
       "id": "his-banking-crisis-2017",
@@ -6038,7 +7399,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/banking-crisis-2017/"
+      "url": "https://ghanacommons.org/history/banking-crisis-2017/",
+      "linkedFrom": {
+        "related": [
+          "his-covid-19-2020",
+          "his-debt-default-2022",
+          "his-imf-programme-2015"
+        ]
+      }
     },
     {
       "id": "his-itlos-ruling-2017",
@@ -6073,7 +7441,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/itlos-ruling-2017/"
+      "url": "https://ghanacommons.org/history/itlos-ruling-2017/",
+      "linkedFrom": {
+        "related": [
+          "his-jubilee-oil-field"
+        ]
+      }
     },
     {
       "id": "his-new-regions-2018",
@@ -6112,7 +7485,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/new-regions-2018/"
+      "url": "https://ghanacommons.org/history/new-regions-2018/",
+      "linkedFrom": {
+        "related": [
+          "his-local-government-act-1993",
+          "his-censuses",
+          "his-brong-ahafo-region-1959",
+          "his-upper-region-1960"
+        ]
+      }
     },
     {
       "id": "his-covid-19-2020",
@@ -6149,7 +7530,20 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/covid-19-2020/"
+      "url": "https://ghanacommons.org/history/covid-19-2020/",
+      "linkedFrom": {
+        "related": [
+          "lif-kwaku-agyemang-manu",
+          "his-banking-crisis-2017",
+          "his-debt-default-2022",
+          "his-e-levy-2022",
+          "his-hiv-in-ghana-1986",
+          "his-cholera-2014",
+          "his-censuses",
+          "his-fix-the-country-2021",
+          "his-unmeer-2014"
+        ]
+      }
     },
     {
       "id": "his-western-togoland-2020",
@@ -6184,7 +7578,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/western-togoland-2020/"
+      "url": "https://ghanacommons.org/history/western-togoland-2020/",
+      "linkedFrom": {
+        "related": [
+          "his-ewe-unification-movement",
+          "his-ghana-togo-border"
+        ]
+      }
     },
     {
       "id": "his-election-2020",
@@ -6224,7 +7624,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/election-2020/"
+      "url": "https://ghanacommons.org/history/election-2020/",
+      "linkedFrom": {
+        "related": [
+          "lif-akoto-ampaw",
+          "his-election-2024",
+          "his-ropaa-2006",
+          "his-agyapa-2020",
+          "his-abu-ramadan-case-2016"
+        ]
+      }
     },
     {
       "id": "his-ejura-2021",
@@ -6320,7 +7729,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/debt-default-2022/"
+      "url": "https://ghanacommons.org/history/debt-default-2022/",
+      "linkedFrom": {
+        "related": [
+          "his-banking-crisis-2017",
+          "his-covid-19-2020",
+          "his-occupy-julorbi-house-2023",
+          "his-e-levy-2022",
+          "his-hipc-2001",
+          "his-fix-the-country-2021",
+          "his-imf-programme-2015"
+        ]
+      }
     },
     {
       "id": "his-akosombo-spillage-2023",
@@ -6351,7 +7771,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/akosombo-spillage-2023/"
+      "url": "https://ghanacommons.org/history/akosombo-spillage-2023/",
+      "linkedFrom": {
+        "related": [
+          "his-akosombo-dam-1966",
+          "his-northern-floods-2007"
+        ]
+      }
     },
     {
       "id": "his-anti-lgbtq-bill",
@@ -6480,7 +7906,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/election-2024/"
+      "url": "https://ghanacommons.org/history/election-2024/",
+      "linkedFrom": {
+        "related": [
+          "his-fourth-republic",
+          "his-election-2020",
+          "his-anti-lgbtq-bill",
+          "his-e-levy-2022",
+          "his-ropaa-2006",
+          "his-affirmative-action-act-2024"
+        ]
+      }
     },
     {
       "id": "his-chief-justice-removal-2025",
@@ -6542,7 +7978,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/helicopter-crash-2025/"
+      "url": "https://ghanacommons.org/history/helicopter-crash-2025/",
+      "linkedFrom": {
+        "related": [
+          "lif-ibrahim-murtala-muhammed",
+          "his-galamsey"
+        ]
+      }
     },
     {
       "id": "his-plague-1908",
@@ -6608,7 +8050,13 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/plague-1908/"
+      "url": "https://ghanacommons.org/history/plague-1908/",
+      "linkedFrom": {
+        "related": [
+          "his-kumasi-plague-1924",
+          "his-cholera-2014"
+        ]
+      }
     },
     {
       "id": "his-cocoa-hold-up-1930",
@@ -6797,7 +8245,12 @@
         }
       ],
       "coordinates": "6.1167° N, 0.1333° E",
-      "url": "https://ghanacommons.org/history/kpong-dam-1982/"
+      "url": "https://ghanacommons.org/history/kpong-dam-1982/",
+      "linkedFrom": {
+        "related": [
+          "his-valco"
+        ]
+      }
     },
     {
       "id": "his-valco",
@@ -6840,7 +8293,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/valco/"
+      "url": "https://ghanacommons.org/history/valco/",
+      "linkedFrom": {
+        "related": [
+          "his-kpong-dam-1982"
+        ]
+      }
     },
     {
       "id": "his-re-akoto-1961",
@@ -6978,7 +8436,13 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/asante-conquest-of-bono-1723/"
+      "url": "https://ghanacommons.org/history/asante-conquest-of-bono-1723/",
+      "linkedFrom": {
+        "related": [
+          "his-asante-conquest-of-akyem-1742",
+          "his-brong-ahafo-region-1959"
+        ]
+      }
     },
     {
       "id": "his-holmes-expedition-1664",
@@ -7075,7 +8539,12 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/young-pioneers-1960/"
+      "url": "https://ghanacommons.org/history/young-pioneers-1960/",
+      "linkedFrom": {
+        "related": [
+          "his-workers-brigade"
+        ]
+      }
     },
     {
       "id": "his-native-jurisdiction-ordinance-1883",
@@ -7147,7 +8616,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/native-jurisdiction-ordinance-1883/"
+      "url": "https://ghanacommons.org/history/native-jurisdiction-ordinance-1883/",
+      "linkedFrom": {
+        "related": [
+          "his-native-authority-ordinance-1944",
+          "his-supreme-court-ordinance-1876"
+        ]
+      }
     },
     {
       "id": "his-battle-of-elmina-1781",
@@ -7333,7 +8808,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/occupy-julorbi-house-2023/"
+      "externalIds": {
+        "wikidata": "Q122830710"
+      },
+      "url": "https://ghanacommons.org/history/occupy-julorbi-house-2023/",
+      "linkedFrom": {
+        "related": [
+          "his-fix-the-country-2021",
+          "his-occupy-flagstaff-house-2014"
+        ]
+      }
     },
     {
       "id": "his-e-levy-2022",
@@ -7419,7 +8903,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/atuabo-gas-2014/"
+      "externalIds": {
+        "wikidata": "Q20630321"
+      },
+      "url": "https://ghanacommons.org/history/atuabo-gas-2014/",
+      "linkedFrom": {
+        "related": [
+          "his-petroleum-revenue-management-act-2011"
+        ]
+      }
     },
     {
       "id": "his-melcom-collapse-2012",
@@ -7476,7 +8968,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/school-feeding-2005/"
+      "externalIds": {
+        "wikidata": "Q5555402"
+      },
+      "url": "https://ghanacommons.org/history/school-feeding-2005/",
+      "linkedFrom": {
+        "related": [
+          "his-national-health-insurance-2003",
+          "his-leap-2008",
+          "his-fcube-1996"
+        ]
+      }
     },
     {
       "id": "his-guinea-worm-eradication",
@@ -7509,7 +9011,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/guinea-worm-eradication/"
+      "url": "https://ghanacommons.org/history/guinea-worm-eradication/",
+      "linkedFrom": {
+        "related": [
+          "his-meningitis-1997",
+          "his-onchocerciasis-control-1974"
+        ]
+      }
     },
     {
       "id": "his-intestate-succession-law-1985",
@@ -7556,7 +9064,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/intestate-succession-law-1985/"
+      "url": "https://ghanacommons.org/history/intestate-succession-law-1985/",
+      "linkedFrom": {
+        "related": [
+          "cus-asante-abusua-inheritance"
+        ]
+      }
     },
     {
       "id": "his-chieftaincy-act-1961",
@@ -7608,7 +9121,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/chieftaincy-act-1961/"
+      "url": "https://ghanacommons.org/history/chieftaincy-act-1961/",
+      "linkedFrom": {
+        "related": [
+          "his-chieftaincy-act-1971"
+        ]
+      }
     },
     {
       "id": "his-chieftaincy-act-1971",
@@ -7648,7 +9166,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/chieftaincy-act-1971/"
+      "url": "https://ghanacommons.org/history/chieftaincy-act-1971/",
+      "linkedFrom": {
+        "related": [
+          "his-chieftaincy-act-1961",
+          "his-chieftaincy-act-2008"
+        ]
+      }
     },
     {
       "id": "his-chieftaincy-act-2008",
@@ -7688,7 +9212,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/chieftaincy-act-2008/"
+      "url": "https://ghanacommons.org/history/chieftaincy-act-2008/",
+      "linkedFrom": {
+        "related": [
+          "cus-ghana-chieftaincy-act",
+          "his-chieftaincy-act-1971"
+        ]
+      }
     },
     {
       "id": "his-education-act-1961",
@@ -7737,7 +9267,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/education-act-1961/"
+      "url": "https://ghanacommons.org/history/education-act-1961/",
+      "linkedFrom": {
+        "related": [
+          "his-education-act-2008",
+          "his-education-reform-1987"
+        ]
+      }
     },
     {
       "id": "his-education-act-2008",
@@ -7783,7 +9319,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/education-act-2008/"
+      "url": "https://ghanacommons.org/history/education-act-2008/",
+      "linkedFrom": {
+        "related": [
+          "his-education-act-1961",
+          "his-education-reform-1987",
+          "his-fcube-1996"
+        ]
+      }
     },
     {
       "id": "his-local-government-act-1993",
@@ -7860,7 +9403,13 @@
           "license": "No licence stated (a statute of the Republic of Ghana)."
         }
       ],
-      "url": "https://ghanacommons.org/history/childrens-act-1998/"
+      "url": "https://ghanacommons.org/history/childrens-act-1998/",
+      "linkedFrom": {
+        "related": [
+          "his-domestic-violence-act-2007",
+          "his-human-trafficking-act-2005"
+        ]
+      }
     },
     {
       "id": "his-domestic-violence-act-2007",
@@ -7910,7 +9459,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/domestic-violence-act-2007/"
+      "url": "https://ghanacommons.org/history/domestic-violence-act-2007/",
+      "linkedFrom": {
+        "related": [
+          "his-affirmative-action-act-2024"
+        ]
+      }
     },
     {
       "id": "his-persons-with-disability-act-2006",
@@ -7984,7 +9538,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/human-trafficking-act-2005/"
+      "url": "https://ghanacommons.org/history/human-trafficking-act-2005/",
+      "linkedFrom": {
+        "related": [
+          "his-childrens-act-1998"
+        ]
+      }
     },
     {
       "id": "his-legislative-council-1916",
@@ -8457,7 +10016,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/workers-brigade/"
+      "url": "https://ghanacommons.org/history/workers-brigade/",
+      "linkedFrom": {
+        "related": [
+          "lif-sophia-doku",
+          "his-seven-year-plan-1964"
+        ]
+      }
     },
     {
       "id": "his-dawn-broadcast-1961",
@@ -8600,7 +10165,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/oau-summit-1965/"
+      "url": "https://ghanacommons.org/history/oau-summit-1965/",
+      "linkedFrom": {
+        "related": [
+          "his-ghana-television-1965",
+          "his-break-with-britain-1965"
+        ]
+      }
     },
     {
       "id": "his-seven-year-plan-1964",
@@ -8659,7 +10230,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/seven-year-plan-1964/"
+      "url": "https://ghanacommons.org/history/seven-year-plan-1964/",
+      "linkedFrom": {
+        "related": [
+          "his-workers-brigade",
+          "his-atomic-energy-commission-1963",
+          "his-tema-motorway-1965"
+        ]
+      }
     },
     {
       "id": "his-national-service-scheme-1973",
@@ -8748,7 +10326,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/operation-keep-right-1974/"
+      "url": "https://ghanacommons.org/history/operation-keep-right-1974/",
+      "linkedFrom": {
+        "related": [
+          "lif-fred-akuffo"
+        ]
+      }
     },
     {
       "id": "his-devaluation-1971",
@@ -8909,7 +10492,13 @@
           "license": "CC BY-ND 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/defence-committees-1982/"
+      "url": "https://ghanacommons.org/history/defence-committees-1982/",
+      "linkedFrom": {
+        "related": [
+          "his-pndc",
+          "his-public-tribunals-1982"
+        ]
+      }
     },
     {
       "id": "his-public-tribunals-1982",
@@ -8962,7 +10551,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/public-tribunals-1982/"
+      "url": "https://ghanacommons.org/history/public-tribunals-1982/",
+      "linkedFrom": {
+        "related": [
+          "his-defence-committees-1982"
+        ]
+      }
     },
     {
       "id": "his-coup-attempt-1983",
@@ -9030,7 +10624,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/coup-attempt-1983/"
+      "url": "https://ghanacommons.org/history/coup-attempt-1983/",
+      "linkedFrom": {
+        "related": [
+          "his-ghana-togo-border"
+        ]
+      }
     },
     {
       "id": "his-education-reform-1987",
@@ -9083,7 +10682,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/education-reform-1987/"
+      "url": "https://ghanacommons.org/history/education-reform-1987/",
+      "linkedFrom": {
+        "related": [
+          "his-fcube-1996"
+        ]
+      }
     },
     {
       "id": "his-ecomog-liberia-1990",
@@ -9133,7 +10737,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/ecomog-liberia-1990/"
+      "url": "https://ghanacommons.org/history/ecomog-liberia-1990/",
+      "linkedFrom": {
+        "related": [
+          "his-rwanda-1994",
+          "his-unifil-1979",
+          "his-unmeer-2014"
+        ]
+      }
     },
     {
       "id": "his-rwanda-1994",
@@ -9188,7 +10799,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/rwanda-1994/"
+      "url": "https://ghanacommons.org/history/rwanda-1994/",
+      "linkedFrom": {
+        "related": [
+          "his-ecomog-liberia-1990",
+          "his-unifil-1979"
+        ]
+      }
     },
     {
       "id": "his-konkomba-nanumba-clash-1981",
@@ -9232,7 +10849,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/konkomba-nanumba-clash-1981/"
+      "url": "https://ghanacommons.org/history/konkomba-nanumba-clash-1981/",
+      "linkedFrom": {
+        "related": [
+          "his-nawuri-gonja-war-1991"
+        ]
+      }
     },
     {
       "id": "his-nawuri-gonja-war-1991",
@@ -9279,7 +10901,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/nawuri-gonja-war-1991/"
+      "url": "https://ghanacommons.org/history/nawuri-gonja-war-1991/",
+      "linkedFrom": {
+        "related": [
+          "his-konkomba-nanumba-clash-1981"
+        ]
+      }
     },
     {
       "id": "his-national-health-insurance-2003",
@@ -9319,7 +10946,20 @@
           "license": "No licence stated (a statute of the Republic of Ghana)."
         }
       ],
-      "url": "https://ghanacommons.org/history/national-health-insurance-2003/"
+      "externalIds": {
+        "wikidata": "Q6973003"
+      },
+      "url": "https://ghanacommons.org/history/national-health-insurance-2003/",
+      "linkedFrom": {
+        "related": [
+          "lif-john-kufuor",
+          "dat-glss-7",
+          "sch-bolgatanga-senior-high-school",
+          "his-hiv-in-ghana-1986",
+          "his-leap-2008",
+          "his-abu-ramadan-case-2016"
+        ]
+      }
     },
     {
       "id": "his-hipc-2001",
@@ -9375,7 +11015,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/hipc-2001/"
+      "url": "https://ghanacommons.org/history/hipc-2001/",
+      "linkedFrom": {
+        "related": [
+          "his-national-health-insurance-2003",
+          "his-pamscad-1988",
+          "his-imf-programme-2015"
+        ]
+      }
     },
     {
       "id": "his-asante-conquest-of-akyem-1742",
@@ -9427,7 +11074,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/asante-conquest-of-akyem-1742/"
+      "url": "https://ghanacommons.org/history/asante-conquest-of-akyem-1742/",
+      "linkedFrom": {
+        "related": [
+          "his-asante-and-dagbon-1744"
+        ]
+      }
     },
     {
       "id": "his-asante-and-dagbon-1744",
@@ -9617,6 +11269,9 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
+      "externalIds": {
+        "wikidata": "Q5555331"
+      },
       "url": "https://ghanacommons.org/history/atomic-energy-commission-1963/"
     },
     {
@@ -9669,7 +11324,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/tema-oil-refinery-1963/"
+      "externalIds": {
+        "wikidata": "Q7697962"
+      },
+      "url": "https://ghanacommons.org/history/tema-oil-refinery-1963/",
+      "linkedFrom": {
+        "related": [
+          "his-tema-motorway-1965"
+        ]
+      }
     },
     {
       "id": "his-hiv-in-ghana-1986",
@@ -9803,7 +11466,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/leap-2008/"
+      "url": "https://ghanacommons.org/history/leap-2008/",
+      "linkedFrom": {
+        "related": [
+          "his-pamscad-1988"
+        ]
+      }
     },
     {
       "id": "his-northern-floods-2007",
@@ -9852,7 +11520,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/northern-floods-2007/"
+      "url": "https://ghanacommons.org/history/northern-floods-2007/",
+      "linkedFrom": {
+        "related": [
+          "his-ghana-at-50-2007"
+        ]
+      }
     },
     {
       "id": "his-cholera-2014",
@@ -9897,7 +11570,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/cholera-2014/"
+      "url": "https://ghanacommons.org/history/cholera-2014/",
+      "linkedFrom": {
+        "related": [
+          "his-meningitis-1997",
+          "his-unmeer-2014"
+        ]
+      }
     },
     {
       "id": "his-special-prosecutor-2017",
@@ -9951,7 +11630,19 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/special-prosecutor-2017/"
+      "externalIds": {
+        "wikidata": "Q55648459"
+      },
+      "url": "https://ghanacommons.org/history/special-prosecutor-2017/",
+      "linkedFrom": {
+        "related": [
+          "his-right-to-information-act-2019",
+          "his-agyapa-2020",
+          "his-chraj-1993",
+          "his-woyome-judgment-debt",
+          "his-gyeeda-2013"
+        ]
+      }
     },
     {
       "id": "his-station-zoy-1935",
@@ -10004,7 +11695,17 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/station-zoy-1935/"
+      "url": "https://ghanacommons.org/history/station-zoy-1935/",
+      "linkedFrom": {
+        "related": [
+          "rec-2017-gbc-82nd-anniversary",
+          "flm-gbc",
+          "flm-ghana-television",
+          "his-ghana-television-1965",
+          "wri-gadzekpo-tuning-in-to-his-story",
+          "wri-karikari-independent-broadcasting-in-ghana"
+        ]
+      }
     },
     {
       "id": "his-swollen-shoot",
@@ -10094,7 +11795,12 @@
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
       ],
-      "url": "https://ghanacommons.org/history/censuses/"
+      "url": "https://ghanacommons.org/history/censuses/",
+      "linkedFrom": {
+        "related": [
+          "dat-gss-statsbank"
+        ]
+      }
     },
     {
       "id": "his-brong-ahafo-region-1959",
@@ -10141,7 +11847,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/brong-ahafo-region-1959/"
+      "url": "https://ghanacommons.org/history/brong-ahafo-region-1959/",
+      "linkedFrom": {
+        "related": [
+          "his-upper-region-1960"
+        ]
+      }
     },
     {
       "id": "his-upper-region-1960",
@@ -10198,7 +11909,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/upper-region-1960/"
+      "url": "https://ghanacommons.org/history/upper-region-1960/",
+      "linkedFrom": {
+        "related": [
+          "rec-koetting-146492",
+          "flm-ura-radio",
+          "lif-ayeebo-asumda",
+          "his-meningitis-1997"
+        ]
+      }
     },
     {
       "id": "his-ghana-at-50-2007",
@@ -10502,7 +12221,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/agyapa-2020/"
+      "url": "https://ghanacommons.org/history/agyapa-2020/",
+      "linkedFrom": {
+        "related": [
+          "his-special-prosecutor-2017",
+          "his-minerals-and-mining-act-2006"
+        ]
+      }
     },
     {
       "id": "his-fix-the-country-2021",
@@ -10558,7 +12283,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/fix-the-country-2021/"
+      "url": "https://ghanacommons.org/history/fix-the-country-2021/",
+      "linkedFrom": {
+        "related": [
+          "his-occupy-julorbi-house-2023",
+          "his-occupy-flagstaff-house-2014"
+        ]
+      }
     },
     {
       "id": "his-abu-ramadan-case-2016",
@@ -10599,7 +12330,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/abu-ramadan-case-2016/"
+      "url": "https://ghanacommons.org/history/abu-ramadan-case-2016/",
+      "linkedFrom": {
+        "related": [
+          "his-ghana-card-2017",
+          "his-electoral-commission-1993",
+          "his-montie-3-2016"
+        ]
+      }
     },
     {
       "id": "his-supreme-court-ordinance-1876",
@@ -10643,7 +12381,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/supreme-court-ordinance-1876/"
+      "url": "https://ghanacommons.org/history/supreme-court-ordinance-1876/",
+      "linkedFrom": {
+        "related": [
+          "his-legislative-council-1916",
+          "his-gold-coast-police-1894"
+        ]
+      }
     },
     {
       "id": "his-concessions-ordinance-1900",
@@ -10687,7 +12431,14 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/concessions-ordinance-1900/"
+      "url": "https://ghanacommons.org/history/concessions-ordinance-1900/",
+      "linkedFrom": {
+        "related": [
+          "his-minerals-and-mining-act-2006",
+          "his-land-act-2020",
+          "his-forest-bill-1911"
+        ]
+      }
     },
     {
       "id": "his-black-star-line-1957",
@@ -10733,6 +12484,9 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
+      "externalIds": {
+        "wikidata": "Q25393342"
+      },
       "url": "https://ghanacommons.org/history/black-star-line-1957/"
     },
     {
@@ -10791,7 +12545,12 @@
           "license": "CC BY-NC-ND 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/chraj-1993/"
+      "url": "https://ghanacommons.org/history/chraj-1993/",
+      "linkedFrom": {
+        "related": [
+          "his-ncce-1993"
+        ]
+      }
     },
     {
       "id": "his-ghana-stock-exchange-1990",
@@ -10839,7 +12598,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/ghana-stock-exchange-1990/"
+      "externalIds": {
+        "wikidata": "Q1521374"
+      },
+      "url": "https://ghanacommons.org/history/ghana-stock-exchange-1990/",
+      "linkedFrom": {
+        "related": [
+          "his-divestiture-1988"
+        ]
+      }
     },
     {
       "id": "his-pamscad-1988",
@@ -10879,7 +12646,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/pamscad-1988/"
+      "url": "https://ghanacommons.org/history/pamscad-1988/",
+      "linkedFrom": {
+        "related": [
+          "his-ghana-stock-exchange-1990",
+          "his-divestiture-1988"
+        ]
+      }
     },
     {
       "id": "his-minerals-and-mining-act-2006",
@@ -10917,7 +12690,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/minerals-and-mining-act-2006/"
+      "url": "https://ghanacommons.org/history/minerals-and-mining-act-2006/",
+      "linkedFrom": {
+        "related": [
+          "his-concessions-ordinance-1900"
+        ]
+      }
     },
     {
       "id": "his-petroleum-revenue-management-act-2011",
@@ -10962,7 +12740,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/petroleum-revenue-management-act-2011/"
+      "url": "https://ghanacommons.org/history/petroleum-revenue-management-act-2011/",
+      "linkedFrom": {
+        "related": [
+          "his-atuabo-gas-2014"
+        ]
+      }
     },
     {
       "id": "his-fcube-1996",
@@ -11002,7 +12785,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/fcube-1996/"
+      "url": "https://ghanacommons.org/history/fcube-1996/",
+      "linkedFrom": {
+        "related": [
+          "his-school-feeding-2005",
+          "his-education-act-2008"
+        ]
+      }
     },
     {
       "id": "his-meningitis-1997",
@@ -11055,7 +12844,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/meningitis-1997/"
+      "url": "https://ghanacommons.org/history/meningitis-1997/",
+      "linkedFrom": {
+        "related": [
+          "his-onchocerciasis-control-1974"
+        ]
+      }
     },
     {
       "id": "his-ghana-card-2017",
@@ -11138,7 +12932,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/land-act-2020/"
+      "url": "https://ghanacommons.org/history/land-act-2020/",
+      "linkedFrom": {
+        "related": [
+          "his-concessions-ordinance-1900"
+        ]
+      }
     },
     {
       "id": "his-industrial-relations-act-1958",
@@ -11233,7 +13032,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/tema-motorway-1965/"
+      "externalIds": {
+        "wikidata": "Q152056"
+      },
+      "url": "https://ghanacommons.org/history/tema-motorway-1965/",
+      "linkedFrom": {
+        "related": [
+          "his-tema-oil-refinery-1963"
+        ]
+      }
     },
     {
       "id": "his-ghana-television-1965",
@@ -11277,7 +13084,16 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/ghana-television-1965/"
+      "externalIds": {
+        "wikidata": "Q389754"
+      },
+      "url": "https://ghanacommons.org/history/ghana-television-1965/",
+      "linkedFrom": {
+        "related": [
+          "his-oau-summit-1965",
+          "his-station-zoy-1935"
+        ]
+      }
     },
     {
       "id": "his-unifil-1979",
@@ -11376,7 +13192,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/one-district-one-factory-2017/"
+      "url": "https://ghanacommons.org/history/one-district-one-factory-2017/",
+      "linkedFrom": {
+        "related": [
+          "his-planting-for-food-and-jobs-2017"
+        ]
+      }
     },
     {
       "id": "his-planting-for-food-and-jobs-2017",
@@ -11432,7 +13253,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/planting-for-food-and-jobs-2017/"
+      "url": "https://ghanacommons.org/history/planting-for-food-and-jobs-2017/",
+      "linkedFrom": {
+        "related": [
+          "his-one-district-one-factory-2017"
+        ]
+      }
     },
     {
       "id": "his-town-councils-ordinance-1894",
@@ -11483,7 +13309,12 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/history/town-councils-ordinance-1894/"
+      "url": "https://ghanacommons.org/history/town-councils-ordinance-1894/",
+      "linkedFrom": {
+        "related": [
+          "his-local-government-act-1993"
+        ]
+      }
     },
     {
       "id": "his-forest-bill-1911",
@@ -11524,7 +13355,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/forest-bill-1911/"
+      "url": "https://ghanacommons.org/history/forest-bill-1911/",
+      "linkedFrom": {
+        "related": [
+          "wri-annual-report-gold-coast-1931"
+        ]
+      }
     },
     {
       "id": "his-unmeer-2014",
@@ -11659,7 +13495,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/electoral-commission-1993/"
+      "url": "https://ghanacommons.org/history/electoral-commission-1993/",
+      "linkedFrom": {
+        "related": [
+          "his-ncce-1993",
+          "his-ayawaso-west-wuogon-2019"
+        ]
+      }
     },
     {
       "id": "his-divestiture-1988",
@@ -11705,7 +13547,12 @@
           "license": "No licence stated (a statute of the Republic of Ghana)."
         }
       ],
-      "url": "https://ghanacommons.org/history/divestiture-1988/"
+      "url": "https://ghanacommons.org/history/divestiture-1988/",
+      "linkedFrom": {
+        "related": [
+          "his-pamscad-1988"
+        ]
+      }
     },
     {
       "id": "his-queen-visit-1961",
@@ -11788,7 +13635,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/queen-visit-1961/"
+      "url": "https://ghanacommons.org/history/queen-visit-1961/",
+      "linkedFrom": {
+        "related": [
+          "his-break-with-britain-1965"
+        ]
+      }
     },
     {
       "id": "his-break-with-britain-1965",
@@ -11849,7 +13701,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/break-with-britain-1965/"
+      "url": "https://ghanacommons.org/history/break-with-britain-1965/",
+      "linkedFrom": {
+        "related": [
+          "his-oau-summit-1965"
+        ]
+      }
     },
     {
       "id": "his-occupy-flagstaff-house-2014",
@@ -11907,7 +13764,13 @@
           "license": "CC BY-ND 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/history/occupy-flagstaff-house-2014/"
+      "url": "https://ghanacommons.org/history/occupy-flagstaff-house-2014/",
+      "linkedFrom": {
+        "related": [
+          "his-occupy-julorbi-house-2023",
+          "his-gyeeda-2013"
+        ]
+      }
     },
     {
       "id": "his-sallah-case-1970",
@@ -11968,6 +13831,9 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
+      "externalIds": {
+        "wikidata": "Q123220804"
+      },
       "url": "https://ghanacommons.org/history/sallah-case-1970/"
     },
     {
@@ -12010,7 +13876,17 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/gold-coast-police-1894/"
+      "externalIds": {
+        "wikidata": "Q5555387"
+      },
+      "url": "https://ghanacommons.org/history/gold-coast-police-1894/",
+      "linkedFrom": {
+        "related": [
+          "lif-georgina-wood",
+          "kng-salaga-civil-war",
+          "his-gold-coast-regiment-first-world-war"
+        ]
+      }
     },
     {
       "id": "his-onchocerciasis-control-1974",
@@ -12103,7 +13979,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/ncce-1993/"
+      "externalIds": {
+        "wikidata": "Q16733904"
+      },
+      "url": "https://ghanacommons.org/history/ncce-1993/",
+      "linkedFrom": {
+        "related": [
+          "his-delta-force-2017"
+        ]
+      }
     },
     {
       "id": "his-ghana-togo-border",
@@ -12152,7 +14036,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/ghana-togo-border/"
+      "url": "https://ghanacommons.org/history/ghana-togo-border/",
+      "linkedFrom": {
+        "related": [
+          "his-coup-attempt-1983"
+        ]
+      }
     },
     {
       "id": "his-prince-of-wales-visit-1925",
@@ -12272,7 +14161,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/woyome-judgment-debt/"
+      "url": "https://ghanacommons.org/history/woyome-judgment-debt/",
+      "linkedFrom": {
+        "related": [
+          "his-special-prosecutor-2017",
+          "his-gyeeda-2013"
+        ]
+      }
     },
     {
       "id": "his-gyeeda-2013",
@@ -12430,7 +14325,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/delta-force-2017/"
+      "url": "https://ghanacommons.org/history/delta-force-2017/",
+      "linkedFrom": {
+        "related": [
+          "his-ayawaso-west-wuogon-2019"
+        ]
+      }
     },
     {
       "id": "his-ayawaso-west-wuogon-2019",
@@ -12481,7 +14381,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/history/ayawaso-west-wuogon-2019/"
+      "url": "https://ghanacommons.org/history/ayawaso-west-wuogon-2019/",
+      "linkedFrom": {
+        "related": [
+          "his-delta-force-2017"
+        ]
+      }
     },
     {
       "id": "his-imf-programme-2015",

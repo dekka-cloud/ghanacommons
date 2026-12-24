@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "games",
   "count": 42,
-  "generatedAt": "2026-12-23T23:28:35.565Z",
+  "generatedAt": "2026-12-24T01:31:50.227Z",
   "data": [
     {
       "id": "gam-oware",
@@ -140,7 +140,20 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/games/oware/"
+      "externalIds": {
+        "wikidata": "Q575620"
+      },
+      "url": "https://ghanacommons.org/games/oware/",
+      "linkedFrom": {
+        "related": [
+          "art-samai-awalete",
+          "cus-akan-oware",
+          "gam-dame",
+          "gam-ludo",
+          "gam-krodom",
+          "gam-achi"
+        ]
+      }
     },
     {
       "id": "gam-ampe",
@@ -271,7 +284,20 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/games/ampe/"
+      "externalIds": {
+        "wikidata": "Q4748078"
+      },
+      "url": "https://ghanacommons.org/games/ampe/",
+      "linkedFrom": {
+        "related": [
+          "rec-icaca-ghanaian-folk-games",
+          "rec-icaca-ghanaian-folk-games-2",
+          "rec-globaltimoto-ampe-short-and-tight",
+          "rec-commons-ampe",
+          "gam-mpeewa",
+          "gam-teele"
+        ]
+      }
     },
     {
       "id": "gam-pilolo",
@@ -332,7 +358,16 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/games/pilolo/"
+      "externalIds": {
+        "wikidata": "Q28130227"
+      },
+      "url": "https://ghanacommons.org/games/pilolo/",
+      "linkedFrom": {
+        "related": [
+          "gam-ahyehyeaba",
+          "gam-sibesibe"
+        ]
+      }
     },
     {
       "id": "gam-antoakyire",
@@ -427,7 +462,18 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/games/antoakyire/"
+      "externalIds": {
+        "wikidata": "Q142101977"
+      },
+      "url": "https://ghanacommons.org/games/antoakyire/",
+      "linkedFrom": {
+        "related": [
+          "gam-mepe-kwan-masen",
+          "gam-dae-de-megbe",
+          "wri-agyeman-akan-musical-games",
+          "wri-asare-aboagye-akan-folk-games"
+        ]
+      }
     },
     {
       "id": "gam-chaskele",
@@ -480,7 +526,17 @@
           "license": "No licence stated; credited to ICACA"
         }
       ],
-      "url": "https://ghanacommons.org/games/chaskele/"
+      "externalIds": {
+        "wikidata": "Q62030572"
+      },
+      "url": "https://ghanacommons.org/games/chaskele/",
+      "linkedFrom": {
+        "related": [
+          "rec-icaca-ghanaian-folk-games",
+          "rec-icaca-ghanaian-folk-games-2",
+          "gam-counters"
+        ]
+      }
     },
     {
       "id": "gam-alikoto",
@@ -522,7 +578,16 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/games/alikoto/"
+      "externalIds": {
+        "wikidata": "Q142101023"
+      },
+      "url": "https://ghanacommons.org/games/alikoto/",
+      "linkedFrom": {
+        "related": [
+          "gam-zanzama",
+          "gam-kpitinge"
+        ]
+      }
     },
     {
       "id": "gam-zanzama",
@@ -561,6 +626,9 @@
           "year": "2025"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q142101032"
+      },
       "url": "https://ghanacommons.org/games/zanzama/"
     },
     {
@@ -610,7 +678,14 @@
           "license": "No licence stated; credited to ICACA"
         }
       ],
-      "url": "https://ghanacommons.org/games/tumatu/"
+      "url": "https://ghanacommons.org/games/tumatu/",
+      "linkedFrom": {
+        "related": [
+          "rec-icaca-ghanaian-folk-games",
+          "rec-icaca-ghanaian-folk-games-2",
+          "gam-kurope"
+        ]
+      }
     },
     {
       "id": "gam-kurope",
@@ -659,7 +734,14 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/games/kurope/"
+      "url": "https://ghanacommons.org/games/kurope/",
+      "linkedFrom": {
+        "related": [
+          "gam-tumatu",
+          "gam-krodom",
+          "wri-asare-aboagye-akan-folk-games"
+        ]
+      }
     },
     {
       "id": "gam-dame",
@@ -719,7 +801,14 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/games/dame/"
+      "url": "https://ghanacommons.org/games/dame/",
+      "linkedFrom": {
+        "related": [
+          "gam-oware",
+          "gam-ludo",
+          "gam-achi"
+        ]
+      }
     },
     {
       "id": "gam-ludo",
@@ -767,7 +856,13 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/games/ludo/"
+      "url": "https://ghanacommons.org/games/ludo/",
+      "linkedFrom": {
+        "related": [
+          "gam-dame",
+          "gam-spar"
+        ]
+      }
     },
     {
       "id": "gam-spar",
@@ -807,7 +902,13 @@
           "year": "2012"
         }
       ],
-      "url": "https://ghanacommons.org/games/spar/"
+      "url": "https://ghanacommons.org/games/spar/",
+      "linkedFrom": {
+        "related": [
+          "gam-ludo",
+          "gam-lotto"
+        ]
+      }
     },
     {
       "id": "gam-lotto",
@@ -865,7 +966,12 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/games/lotto/"
+      "url": "https://ghanacommons.org/games/lotto/",
+      "linkedFrom": {
+        "related": [
+          "gam-spar"
+        ]
+      }
     },
     {
       "id": "gam-pempenaa",
@@ -930,7 +1036,13 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/games/pempenaa/"
+      "url": "https://ghanacommons.org/games/pempenaa/",
+      "linkedFrom": {
+        "related": [
+          "gam-dua-o-dua",
+          "wri-agyeman-akan-musical-games"
+        ]
+      }
     },
     {
       "id": "gam-mpeewa",
@@ -995,7 +1107,14 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/games/mpeewa/"
+      "url": "https://ghanacommons.org/games/mpeewa/",
+      "linkedFrom": {
+        "related": [
+          "gam-ampe",
+          "gam-ya-ye-ye",
+          "wri-asare-aboagye-akan-folk-games"
+        ]
+      }
     },
     {
       "id": "gam-teele",
@@ -1062,7 +1181,14 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/games/teele/"
+      "url": "https://ghanacommons.org/games/teele/",
+      "linkedFrom": {
+        "related": [
+          "gam-ampe",
+          "gam-hwehwe-mu-koyi-wo-dofo",
+          "wri-asare-aboagye-akan-folk-games"
+        ]
+      }
     },
     {
       "id": "gam-sansankroma",
@@ -1134,7 +1260,13 @@
           "year": "1986"
         }
       ],
-      "url": "https://ghanacommons.org/games/sansankroma/"
+      "url": "https://ghanacommons.org/games/sansankroma/",
+      "linkedFrom": {
+        "related": [
+          "gam-bankye-ma-akrakuro",
+          "wri-let-your-voice-be-heard"
+        ]
+      }
     },
     {
       "id": "gam-bankye-ma-akrakuro",
@@ -1180,7 +1312,13 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/games/bankye-ma-akrakuro/"
+      "url": "https://ghanacommons.org/games/bankye-ma-akrakuro/",
+      "linkedFrom": {
+        "related": [
+          "gam-sansankroma",
+          "gam-kyem-pe"
+        ]
+      }
     },
     {
       "id": "gam-ahyehyeaba",
@@ -1244,7 +1382,13 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/games/ahyehyeaba/"
+      "url": "https://ghanacommons.org/games/ahyehyeaba/",
+      "linkedFrom": {
+        "related": [
+          "gam-pilolo",
+          "gam-tug-of-war"
+        ]
+      }
     },
     {
       "id": "gam-karikokoo",
@@ -1310,7 +1454,13 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/games/karikokoo/"
+      "url": "https://ghanacommons.org/games/karikokoo/",
+      "linkedFrom": {
+        "related": [
+          "gam-tug-of-war",
+          "wri-asare-aboagye-akan-folk-games"
+        ]
+      }
     },
     {
       "id": "gam-mepe-kwan-masen",
@@ -1469,7 +1619,13 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/games/dua-o-dua/"
+      "url": "https://ghanacommons.org/games/dua-o-dua/",
+      "linkedFrom": {
+        "related": [
+          "gam-pempenaa",
+          "wri-agyeman-akan-musical-games"
+        ]
+      }
     },
     {
       "id": "gam-krodom",
@@ -1507,7 +1663,15 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/games/krodom/"
+      "url": "https://ghanacommons.org/games/krodom/",
+      "linkedFrom": {
+        "related": [
+          "gam-oware",
+          "gam-kurope",
+          "gam-tolovi",
+          "wri-asare-aboagye-akan-folk-games"
+        ]
+      }
     },
     {
       "id": "gam-kyem-pe",
@@ -1549,7 +1713,12 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/games/kyem-pe/"
+      "url": "https://ghanacommons.org/games/kyem-pe/",
+      "linkedFrom": {
+        "related": [
+          "wri-asare-aboagye-akan-folk-games"
+        ]
+      }
     },
     {
       "id": "gam-tug-of-war",
@@ -1614,7 +1783,17 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/games/tug-of-war/"
+      "url": "https://ghanacommons.org/games/tug-of-war/",
+      "linkedFrom": {
+        "related": [
+          "rec-commons-tug-of-war-park",
+          "gam-ahyehyeaba",
+          "gam-karikokoo",
+          "gam-cloth-parachute",
+          "gam-abongo",
+          "wri-asare-aboagye-akan-folk-games"
+        ]
+      }
     },
     {
       "id": "gam-adenkum",
@@ -1712,7 +1891,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/games/kye-kye-kule/"
+      "url": "https://ghanacommons.org/games/kye-kye-kule/",
+      "linkedFrom": {
+        "related": [
+          "flm-ghana-television",
+          "wri-let-your-voice-be-heard"
+        ]
+      }
     },
     {
       "id": "gam-ya-ye-ye",
@@ -1763,7 +1948,15 @@
           "year": "2002"
         }
       ],
-      "url": "https://ghanacommons.org/games/ya-ye-ye/"
+      "url": "https://ghanacommons.org/games/ya-ye-ye/",
+      "linkedFrom": {
+        "related": [
+          "gam-mpeewa",
+          "gam-kye-kye-kule",
+          "gam-amesi-wodzi-dzoda",
+          "wri-dzansi-singing-games"
+        ]
+      }
     },
     {
       "id": "gam-ka-asi-ati-asimake",
@@ -1834,7 +2027,13 @@
           "year": "2016"
         }
       ],
-      "url": "https://ghanacommons.org/games/ka-asi-ati-asimake/"
+      "url": "https://ghanacommons.org/games/ka-asi-ati-asimake/",
+      "linkedFrom": {
+        "related": [
+          "gam-sibesibe",
+          "wri-amlor-ewe-play-games"
+        ]
+      }
     },
     {
       "id": "gam-amesi-wodzi-dzoda",
@@ -1911,7 +2110,15 @@
           "year": "2002"
         }
       ],
-      "url": "https://ghanacommons.org/games/amesi-wodzi-dzoda/"
+      "url": "https://ghanacommons.org/games/amesi-wodzi-dzoda/",
+      "linkedFrom": {
+        "related": [
+          "gam-kye-kye-kule",
+          "gam-ya-ye-ye",
+          "wri-amlor-ewe-play-games",
+          "wri-dzansi-singing-games"
+        ]
+      }
     },
     {
       "id": "gam-devi-metsitsiwo",
@@ -1969,7 +2176,13 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/games/devi-metsitsiwo/"
+      "url": "https://ghanacommons.org/games/devi-metsitsiwo/",
+      "linkedFrom": {
+        "related": [
+          "wri-amlor-ewe-play-games",
+          "wri-yekple-ewe-play-games"
+        ]
+      }
     },
     {
       "id": "gam-sibesibe",
@@ -2025,7 +2238,14 @@
           "year": "2016"
         }
       ],
-      "url": "https://ghanacommons.org/games/sibesibe/"
+      "url": "https://ghanacommons.org/games/sibesibe/",
+      "linkedFrom": {
+        "related": [
+          "gam-pilolo",
+          "gam-ka-asi-ati-asimake",
+          "wri-amlor-ewe-play-games"
+        ]
+      }
     },
     {
       "id": "gam-dae-de-megbe",
@@ -2067,7 +2287,13 @@
           "year": "2016"
         }
       ],
-      "url": "https://ghanacommons.org/games/dae-de-megbe/"
+      "url": "https://ghanacommons.org/games/dae-de-megbe/",
+      "linkedFrom": {
+        "related": [
+          "gam-antoakyire",
+          "wri-amlor-ewe-play-games"
+        ]
+      }
     },
     {
       "id": "gam-adifofo",
@@ -2145,7 +2371,13 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/games/adifofo/"
+      "url": "https://ghanacommons.org/games/adifofo/",
+      "linkedFrom": {
+        "related": [
+          "gam-tolovi",
+          "wri-yekple-ewe-play-games"
+        ]
+      }
     },
     {
       "id": "gam-tolovi",
@@ -2195,7 +2427,14 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/games/tolovi/"
+      "url": "https://ghanacommons.org/games/tolovi/",
+      "linkedFrom": {
+        "related": [
+          "gam-krodom",
+          "gam-adifofo",
+          "wri-yekple-ewe-play-games"
+        ]
+      }
     },
     {
       "id": "gam-achi",
@@ -2296,7 +2535,15 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/games/counters/"
+      "externalIds": {
+        "wikidata": "Q142101980"
+      },
+      "url": "https://ghanacommons.org/games/counters/",
+      "linkedFrom": {
+        "related": [
+          "gam-chaskele"
+        ]
+      }
     },
     {
       "id": "gam-kpitinge",
@@ -2324,7 +2571,15 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/games/kpitinge/"
+      "externalIds": {
+        "wikidata": "Q142101983"
+      },
+      "url": "https://ghanacommons.org/games/kpitinge/",
+      "linkedFrom": {
+        "related": [
+          "gam-alikoto"
+        ]
+      }
     },
     {
       "id": "gam-abongo",
@@ -2354,7 +2609,12 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/games/abongo/"
+      "url": "https://ghanacommons.org/games/abongo/",
+      "linkedFrom": {
+        "related": [
+          "gam-dambe"
+        ]
+      }
     },
     {
       "id": "gam-dambe",
@@ -2401,7 +2661,12 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/games/dambe/"
+      "url": "https://ghanacommons.org/games/dambe/",
+      "linkedFrom": {
+        "related": [
+          "gam-abongo"
+        ]
+      }
     }
   ]
 }

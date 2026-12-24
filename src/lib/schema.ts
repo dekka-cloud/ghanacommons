@@ -1,4 +1,24 @@
 import { z } from "zod";
+import { EXTERNAL_IDS, PREDICATE_KEYS } from "./vocab";
+
+/** The same thing in other open datasets, by its identifier there. Every key is optional. */
+export const ExternalIdsSchema = z
+  .object({
+    wikidata: z.string().regex(EXTERNAL_IDS.wikidata.pattern, "a Wikidata item, such as Q117"),
+    iso639_3: z.string().regex(EXTERNAL_IDS.iso639_3.pattern, "a three-letter ISO 639-3 code"),
+    glottolog: z.string().regex(EXTERNAL_IDS.glottolog.pattern, "a Glottolog code, such as ewee1241"),
+    geonames: z.string().regex(EXTERNAL_IDS.geonames.pattern, "a GeoNames number"),
+    aat: z.string().regex(EXTERNAL_IDS.aat.pattern, "a Getty AAT number, such as 300014063"),
+    musicbrainz: z.string().regex(EXTERNAL_IDS.musicbrainz.pattern, "artist/<uuid> or release-group/<uuid>"),
+  })
+  .partial()
+  .strict();
+
+/** A typed link to another record. The predicates are listed in src/lib/vocab.ts. */
+export const RelationSchema = z.object({ predicate: z.enum(PREDICATE_KEYS), target: z.string() }).strict();
+
+/** The two fields every record may carry for linked data. */
+const linked = { externalIds: ExternalIdsSchema.optional(), relations: z.array(RelationSchema).optional() };
 
 export const SourceSchema = z.object({
   title: z.string(),
@@ -10,6 +30,7 @@ export const SourceSchema = z.object({
 
 export const RegionSchema = z.object({
   id: z.string(),
+  ...linked,
   catalogCode: z.string(),
   name: z.string(),
   capital: z.string(),
@@ -24,6 +45,7 @@ export const RegionSchema = z.object({
 
 export const PeopleSchema = z.object({
   id: z.string(),
+  ...linked,
   catalogCode: z.string(),
   name: z.string(),
   autonym: z.string().optional(),
@@ -46,6 +68,7 @@ export const PeopleSchema = z.object({
 
 export const NamingEntrySchema = z.object({
   id: z.string(),
+  ...linked,
   tradition: z.string().min(1),
   category: z.enum(["day", "birth-order", "twin", "circumstantial"]),
   trigger: z.string(),
@@ -62,6 +85,7 @@ export const NamingEntrySchema = z.object({
 
 export const ArtifactSchema = z.object({
   id: z.string(),
+  ...linked,
   catalogCode: z.string(),
   name: z.string(),
   localName: z.string().optional(),
@@ -91,6 +115,7 @@ export const ArtifactSchema = z.object({
 
 export const FestivalSchema = z.object({
   id: z.string(),
+  ...linked,
   catalogCode: z.string(),
   name: z.string(),
   phonetic: z.string().optional(),
@@ -115,6 +140,7 @@ export const RhythmTrackSchema = z.object({
 
 export const RhythmSchema = z.object({
   id: z.string(),
+  ...linked,
   catalogCode: z.string(),
   name: z.string(),
   phonetic: z.string().optional(),
@@ -133,6 +159,7 @@ export const RhythmSchema = z.object({
 
 export const ProverbSchema = z.object({
   id: z.string(),
+  ...linked,
   catalogCode: z.string(),
   language: z.string().min(1),
   original: z.string(),
@@ -149,6 +176,7 @@ export const ProverbSchema = z.object({
 
 export const FoodSchema = z.object({
   id: z.string(),
+  ...linked,
   catalogCode: z.string(),
   name: z.string(),
   localName: z.string().optional(),
@@ -164,6 +192,7 @@ export const FoodSchema = z.object({
 
 export const PlaceSchema = z.object({
   id: z.string(),
+  ...linked,
   catalogCode: z.string(),
   name: z.string(),
   town: z.string(),
@@ -192,6 +221,7 @@ export const PlaceSchema = z.object({
 
 export const DirectoryResourceSchema = z.object({
   id: z.string(),
+  ...linked,
   catalogCode: z.string(),
   name: z.string(),
   organization: z.string(),
@@ -213,6 +243,7 @@ export const DirectoryResourceSchema = z.object({
 
 export const WritingSchema = z.object({
   id: z.string(),
+  ...linked,
   catalogCode: z.string(),
   title: z.string(),
   author: z.string(),
@@ -235,6 +266,7 @@ export const WritingSchema = z.object({
 /** A tale, legend, praise poem or drum text. The full text is held only when its publication is out of copyright. */
 export const StorySchema = z.object({
   id: z.string(),
+  ...linked,
   title: z.string(),
   titleOriginal: z.string().optional(),
   language: z.string(),
@@ -259,6 +291,7 @@ export const StorySchema = z.object({
 /** Something to listen to or watch: a field recording, an old record, a newsreel, a speech. The file stays with its holder. */
 export const RecordingSchema = z.object({
   id: z.string(),
+  ...linked,
   title: z.string(),
   kind: z.string(),
   medium: z.enum(["audio", "video"]),
@@ -287,6 +320,7 @@ export const RecordingSchema = z.object({
 export const CUSTOM_STAGES = ["birth", "naming", "coming-of-age", "marriage", "chieftaincy", "death", "belief", "celebration", "everyday"] as const;
 export const CustomSchema = z.object({
   id: z.string(),
+  ...linked,
   catalogCode: z.string(),
   name: z.string(),
   otherNames: z.array(z.string()).default([]),
@@ -316,6 +350,7 @@ export const MarketDaySchema = z.object({
 /** A moment, title, athlete or team in Ghanaian sport. */
 export const SportSchema = z.object({
   id: z.string(),
+  ...linked,
   catalogCode: z.string(),
   name: z.string(),
   kind: z.enum(["Moment", "Person", "Team", "Title"]),
@@ -333,6 +368,7 @@ export const SportSchema = z.object({
 /** A station, vehicle, slogan, union or dated milestone of public transport. */
 export const TransportSchema = z.object({
   id: z.string(),
+  ...linked,
   catalogCode: z.string(),
   name: z.string(),
   kind: z.enum(["Station", "Vehicle", "Slogan", "Union", "Milestone"]),
@@ -375,6 +411,7 @@ export const TOPIC_PREFIX: Record<TopicKey, string> = { music: "mus-", film: "fl
 /** A genre, film, dance, game, life, kingdom, craft or living thing: one shape for the subject collections. */
 export const TopicSchema = z.object({
   id: z.string(),
+  ...linked,
   catalogCode: z.string(),
   name: z.string(),
   otherNames: z.array(z.string()).default([]),
@@ -396,6 +433,7 @@ export const TopicSchema = z.object({
 });
 
 export type Source = z.infer<typeof SourceSchema>;
+export type Relation = z.infer<typeof RelationSchema>;
 export type Region = z.infer<typeof RegionSchema>;
 export type People = z.infer<typeof PeopleSchema>;
 export type NamingEntry = z.infer<typeof NamingEntrySchema>;

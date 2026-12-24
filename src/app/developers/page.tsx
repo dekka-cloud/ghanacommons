@@ -5,8 +5,9 @@ import Link from "next/link";
 import { ApiExplorer, type Endpoint } from "@/components/ApiExplorer";
 import { CopyButton } from "@/components/CopyButton";
 import { JsonLd } from "@/components/parts";
-import { festivals } from "@/lib/data";
+import { allEntries, festivals, topics, writings } from "@/lib/data";
 import { collections, every, PREFIX, SITE, totalRecords } from "@/lib/site";
+import { PREDICATES, type ExternalIdKey, type Predicate } from "@/lib/vocab";
 
 export const metadata: Metadata = {
   title: "For developers",
@@ -59,6 +60,40 @@ const RECORD = JSON.stringify(
   2
 );
 
+// The linked-data examples are taken from the records themselves, so they stay true as the data changes.
+type WithIds = { id: string; name?: string; title?: string; externalIds?: Partial<Record<ExternalIdKey, string>> };
+const withIds: WithIds[] = [...allEntries.map((e) => e.raw as WithIds), ...writings];
+const ID_COUNT = withIds.filter((r) => r.externalIds?.wikidata).length;
+const ID_EXAMPLE = withIds.find((r) => r.externalIds?.wikidata && r.externalIds?.geonames) ?? withIds.find((r) => r.externalIds?.wikidata);
+const IDS = ID_EXAMPLE ? JSON.stringify({ id: ID_EXAMPLE.id, name: ID_EXAMPLE.name ?? ID_EXAMPLE.title, externalIds: ID_EXAMPLE.externalIds }, null, 2) : "";
+const REL_EXAMPLE = topics.music.find((r) => r.id === "mus-guitar-band-highlife") ?? allEntries.find((e) => e.relations.length)?.raw;
+const RELATIONS = REL_EXAMPLE ? JSON.stringify({ id: (REL_EXAMPLE as { id: string }).id, relations: (REL_EXAMPLE as { relations?: unknown[] }).relations }, null, 2) : "";
+const CONTEXT = `{
+  "@context": {
+    "name": "schema:name",
+    "summary": "schema:description",
+    "sources": { "@id": "schema:citation", ... },
+    "locatedIn": { "@id": "schema:containedInPlace", "@type": "@id" },
+    "practisedBy": { "@id": "crm:P14_carried_out_by", "@type": "@id" },
+    "broader": { "@id": "skos:broader", "@type": "@id" },
+    ...
+  }
+}`;
+/** A few lines of the dump about one record, and the dump's size, read from the file the build has just written. */
+const TRIPLES = (() => {
+  try {
+    const file = path.join(process.cwd(), "public", "api", "v1", "graph.nt");
+    const text = fs.readFileSync(file, "utf8");
+    const lines = text.split("\n");
+    const page = REL_EXAMPLE ? `<${SITE.url}/music/${(REL_EXAMPLE as { id: string }).id.replace(/^mus-/, "")}/>` : "";
+    const mine = lines.filter((l) => page && l.startsWith(page) && !l.includes("schema.org/description") && !l.includes("dc/terms/source")).slice(0, 6);
+    return { sample: mine.join("\n"), count: lines.filter(Boolean).length, mb: (fs.statSync(file).size / 1024 / 1024).toFixed(0) };
+  } catch {
+    return null;
+  }
+})();
+const USED_PREDICATES = Object.keys(PREDICATES) as Predicate[];
+
 const CREDIT = `Ghana Commons (${SITE.url.replace("https://", "")}), CC BY-SA 4.0`;
 
 const ENVELOPE: Array<[string, string]> = [
@@ -98,7 +133,7 @@ export default function Developers() {
           spatialCoverage: { "@type": "Place", name: "Ghana" },
           keywords: ["Ghana", "culture", "heritage", "history", "languages", "Adinkra", "kente", "day names", "festivals", "proverbs", "highlife", "place names", "open data", "linked data"],
           creator: { "@type": "Organization", name: "Dekka", url: "https://dekka.cloud" },
-          distribution: [{ "@type": "DataDownload", encodingFormat: "application/json", contentUrl: `${BASE}/all.json` }, { "@type": "DataDownload", name: "Every link between records", encodingFormat: "application/json", contentUrl: `${BASE}/graph.json` }, { "@type": "DataDownload", name: "Every record as text", encodingFormat: "text/plain", contentUrl: `${SITE.url}/llms-full.txt` }, ...collections.map((c) => ({ "@type": "DataDownload", name: c.title, encodingFormat: "application/json", contentUrl: `${BASE}/${c.api}.json` }))],
+          distribution: [{ "@type": "DataDownload", encodingFormat: "application/json", contentUrl: `${BASE}/all.json` }, { "@type": "DataDownload", name: "Every link between records", encodingFormat: "application/json", contentUrl: `${BASE}/graph.json` }, { "@type": "DataDownload", name: "Every record as text", encodingFormat: "text/plain", contentUrl: `${SITE.url}/llms-full.txt` }, { "@type": "DataDownload", name: "Every record and link as RDF", encodingFormat: "application/n-triples", contentUrl: `${BASE}/graph.nt` }, ...collections.map((c) => ({ "@type": "DataDownload", name: c.title, encodingFormat: "application/json", contentUrl: `${BASE}/${c.api}.json` }))],
         }}
       />
       <header className="wrap page-head">
@@ -184,6 +219,46 @@ export default function Developers() {
           </div>
         </section>
 
+        <section className="part split" aria-labelledby="linked">
+          <div className="a5 stack">
+            <h2 className="t-h3" id="linked">
+              Linked data
+            </h2>
+            <p className="t-body">
+              When a record is also in Wikidata, GeoNames, Glottolog, ISO 639-3, the Getty Art and Architecture Thesaurus or MusicBrainz, its <code className="inline">externalIds</code> give its identifier there. {ID_COUNT.toLocaleString("en-GB")} records have a Wikidata item. They were matched by a script, scripts/match-ids.ts, which gives a record an item only when the item&apos;s label or an alias is the record&apos;s name, the item is the same sort of thing, and Wikidata places it in Ghana or ties it to Ghana. A MusicBrainz identifier starts with <code className="inline">artist/</code> or <code className="inline">release-group/</code>.
+            </p>
+            <p className="t-body">
+              A link in <code className="inline">relatedIds</code> says only that two records are connected, while <code className="inline">relations</code> says how, with a predicate from the list below. The links that <code className="inline">regionIds</code> and <code className="inline">peopleIds</code> make are given predicates when the files are built, so a place is <code className="inline">locatedIn</code> its region, a person is <code className="inline">memberOf</code> their people and a custom is <code className="inline">practisedBy</code> its people. Each record in a collection file also lists under <code className="inline">linkedFrom</code> the records that link to it, grouped by predicate.
+            </p>
+            <p className="t-body">
+              Every collection file has a JSON-LD copy at the same address ending in <code className="inline">.jsonld</code>, in which each record&apos;s <code className="inline">@id</code> is the address of its page. <a className="link" href="/api/v1/context.jsonld"><code className="inline">/api/v1/context.jsonld</code></a> maps every field and predicate to schema.org, Dublin Core, SKOS or CIDOC-CRM, and fields with no term elsewhere fall back to this page.
+            </p>
+            <p className="t-body">
+              <a className="link" href="/api/v1/graph.nt"><code className="inline">/api/v1/graph.nt</code></a> holds the whole library as N-Triples{TRIPLES ? `, ${TRIPLES.count.toLocaleString("en-GB")} triples in ${TRIPLES.mb} MB,` : ""} with each record&apos;s type, name, summary, sources, identifiers elsewhere and typed links. Load it into any triple store to query the library with SPARQL.
+            </p>
+            <table className="dev-table">
+              <tbody>
+                {USED_PREDICATES.map((p) => (
+                  <tr key={p}>
+                    <th scope="row">
+                      <code>{p}</code>
+                    </th>
+                    <td>
+                      <code className="inline">{PREDICATES[p].curie}</code> {PREDICATES[p].about}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <div className="a7 stack">
+            {IDS ? <Code code={IDS} label="A record's identifiers in other datasets" /> : null}
+            {RELATIONS ? <Code code={RELATIONS} label="A record's typed links" /> : null}
+            <Code code={CONTEXT} label="Part of the JSON-LD context" />
+            {TRIPLES?.sample ? <Code code={TRIPLES.sample} label="Lines of the N-Triples dump" /> : null}
+          </div>
+        </section>
+
         <section className="part" aria-labelledby="recipes">
           <h2 className="t-h3" id="recipes" style={{ marginBottom: 20 }}>
             Three things to start from
@@ -250,7 +325,7 @@ export default function Developers() {
                       <code>/api/v1/graph.json</code>
                     </a>
                   </th>
-                  <td>Every record with its address, and every link between records as <code className="inline">[from, to, kind]</code>. Read a link backwards to find what points at a record.</td>
+                  <td>Every record with its address, and every link between records as <code className="inline">[from, to, kind, predicate]</code>. Read a link backwards to find what points at a record.</td>
                 </tr>
                 <tr>
                   <th scope="row">
