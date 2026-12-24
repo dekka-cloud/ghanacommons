@@ -12067,7 +12067,8 @@
       "lng-akyem",
       "kng-akuapem",
       "kng-peki",
-      "lng-klogbi"
+      "lng-klogbi",
+      "his-poll-tax-1852"
     ],
     "sources": [
       {
@@ -12076,6 +12077,12 @@
         "url": "https://archive.org/details/cu31924088422948",
         "license": "Public domain",
         "year": "1915"
+      }
+    ],
+    "relations": [
+      {
+        "predicate": "sameAs",
+        "target": "his-poll-tax-1852"
       }
     ]
   },
