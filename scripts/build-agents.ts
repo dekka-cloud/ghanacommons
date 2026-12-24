@@ -3,6 +3,7 @@
  *
  *   public/<collection>/<slug>.md   a Markdown copy of each record page, with its links both ways
  *   public/api/v1/graph.json        every record and every link between records
+ *   public/api/v1/graph.nt          the same graph as RDF, in N-Triples
  *   public/llms.txt                 a map of the site, after the convention at llmstxt.org
  *   public/llms-full.txt            every record in one file, with its address and summary
  *
@@ -12,6 +13,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { allEntries, directory, naming, writings, type UnifiedEntry } from "../src/lib/data";
 import { collectionFor, collections, hrefFor, PREFIX, SITE } from "../src/lib/site";
+import { libraryEdges, type Edge } from "../src/lib/links";
+import { EXTERNAL_IDS, NS, PREDICATES, type ExternalIds, type Predicate } from "../src/lib/vocab";
 
 const PUBLIC = path.join(process.cwd(), "public");
 const LICENCE = "https://creativecommons.org/licenses/by-sa/4.0/";
@@ -52,24 +55,16 @@ for (const n of naming) {
 }
 for (const d of directory) add({ ...d, title: d.name, summary: d.summary ?? "", regionIds: [], peopleIds: [], relatedIds: [], sources: [], raw: d } as never, "archives");
 
-// Links in both directions. A record links out through relatedIds, peopleIds and regionIds, and every link is also read backwards.
-type Edge = [string, string, "related" | "people" | "region"];
-const edges: Edge[] = [];
+// Links in both directions, each with its predicate (src/lib/links.ts). Every link is also read backwards.
+const { types } = libraryEdges();
+const edges: Edge[] = libraryEdges().edges.filter((e) => nodes.has(e[0]) && nodes.has(e[1]));
 const out = new Map<string, Edge[]>();
 const back = new Map<string, Edge[]>();
-for (const n of nodes.values()) {
-  const seen = new Set<string>();
-  const push = (to: string, kind: Edge[2]) => {
-    if (to === n.id || seen.has(to) || !nodes.has(to)) return;
-    seen.add(to);
-    const edge: Edge = [n.id, to, kind];
-    edges.push(edge);
-    out.set(n.id, [...(out.get(n.id) ?? []), edge]);
-    back.set(to, [...(back.get(to) ?? []), edge]);
-  };
-  n.relatedIds.forEach((x) => push(x, "related"));
-  n.peopleIds.forEach((x) => push(x, "people"));
-  n.regionIds.forEach((x) => push(x, "region"));
+for (const e of edges) {
+  if (!out.has(e[0])) out.set(e[0], []);
+  if (!back.has(e[1])) back.set(e[1], []);
+  out.get(e[0])!.push(e);
+  back.get(e[1])!.push(e);
 }
 
 const firstSentence = (s: string) => {
@@ -77,7 +72,8 @@ const firstSentence = (s: string) => {
   return (m ? m[0] : s.slice(0, 240)).trim();
 };
 const label = (key: string) => key.replace(/([a-z])([A-Z])/g, "$1 $2").replace(/^./, (c) => c.toUpperCase()).replace(/ ids$/i, "").toLowerCase().replace(/^./, (c) => c.toUpperCase());
-const SKIP = new Set(["id", "catalogCode", "name", "title", "summary", "sources", "relatedIds", "peopleIds", "regionIds", "svgMarkup", "access", "body", "tracks", "embedUrl", "canEmbed"]);
+const SKIP = new Set(["id", "catalogCode", "name", "title", "summary", "sources", "relatedIds", "peopleIds", "regionIds", "relations", "externalIds", "svgMarkup", "access", "body", "tracks", "embedUrl", "canEmbed"]);
+const ID_NAMES: Record<keyof typeof EXTERNAL_IDS, string> = { wikidata: "Wikidata", iso639_3: "ISO 639-3", glottolog: "Glottolog", geonames: "GeoNames", aat: "Getty AAT", musicbrainz: "MusicBrainz" };
 
 function linkLine(id: string): string {
   const t = nodes.get(id)!;
@@ -109,6 +105,8 @@ function markdown(n: Node): string {
   const peoples = n.peopleIds.map((id) => nodes.get(id)?.name).filter(Boolean);
   if (places.length) facts.push(`- Regions: ${places.join(", ")}`);
   if (peoples.length) facts.push(`- Peoples: ${peoples.join(", ")}`);
+  const ext = n.raw.externalIds as ExternalIds | undefined;
+  if (ext) facts.push(`- Elsewhere: ${(Object.keys(EXTERNAL_IDS) as Array<keyof typeof EXTERNAL_IDS>).filter((k) => ext[k]).map((k) => `${ID_NAMES[k]} ${ext[k]} (${EXTERNAL_IDS[k].page(ext[k]!)})`).join("; ")}`);
   if (facts.length) lines.push("## Facts", "", ...facts, "");
   lines.push(...long);
 
@@ -139,14 +137,44 @@ const graph = {
   project: "Ghana Commons",
   homepage: SITE.url,
   license: LICENCE,
-  about: "Every record and every link between records. An edge is [from, to, kind]: related links come from relatedIds, people and region links come from peopleIds and regionIds. Read an edge backwards to find what links to a record.",
+  about: "Every record and every link between records. An edge is [from, to, kind, predicate]. kind says which field the link comes from: relations, relatedIds (related), peopleIds (people) or regionIds (region). predicate says what the link means, and /api/v1/context.jsonld maps each predicate to schema.org, Dublin Core, SKOS or CIDOC-CRM. Read an edge backwards to find what links to a record.",
+  predicates: Object.fromEntries((Object.keys(PREDICATES) as Predicate[]).map((p) => [p, PREDICATES[p].iri])),
   generatedAt: new Date().toISOString(),
   count: { records: nodes.size, links: edges.length },
-  nodes: [...nodes.values()].map((n) => ({ id: n.id, name: plain(n.name), collection: n.collection, url: n.url, ...(n.page ? { markdown: n.url.replace(/\/$/, ".md") } : {}) })),
+  nodes: [...nodes.values()].map((n) => ({ id: n.id, name: plain(n.name), collection: n.collection, url: n.url, ...(n.page ? { markdown: n.url.replace(/\/$/, ".md") } : {}), ...(n.raw.externalIds ? { externalIds: n.raw.externalIds } : {}) })),
   edges,
 };
 fs.writeFileSync(path.join(PUBLIC, "api", "v1", "graph.json"), JSON.stringify(graph));
 console.log(`graph.json written: ${nodes.size} records, ${edges.length} links`);
+
+// graph.nt: the graph as RDF, one triple a line, for triple stores and SPARQL. A record's page address is its IRI.
+{
+  const iri = (u: string) => (/^[^\s<>"{}|^`\\]+$/.test(u) && /^https?:\/\//.test(u) ? `<${u}>` : null);
+  const lit = (s: string) => `"${s.replace(/\\/g, "\\\\").replace(/"/g, '\\"').replace(/\n/g, "\\n").replace(/\r/g, "\\r")}"`;
+  const RDF_TYPE = `<${NS.rdf}type>`;
+  const S = (t: string) => `<${NS.schema}${t}>`;
+  const lines: string[] = [];
+  const dump = `${SITE.url}/api/v1/graph.nt`;
+  lines.push(`<${dump}> ${RDF_TYPE} ${S("Dataset")} .`, `<${dump}> ${S("name")} ${lit("Ghana Commons")} .`, `<${dump}> <${NS.dcterms}license> <${LICENCE}> .`);
+  const collectionPage = (n: Node) => `${SITE.url}/${new URL(n.url).pathname.split("/")[1]}/`;
+  for (const n of nodes.values()) {
+    const me = `<${n.url}>`;
+    lines.push(`${me} ${RDF_TYPE} ${S(types.get(n.id) ?? "Thing")} .`);
+    lines.push(`${me} ${S("name")} ${lit(plain(n.name))} .`);
+    lines.push(`${me} ${S("identifier")} ${lit(n.id)} .`);
+    if (n.summary) lines.push(`${me} ${S("description")} ${lit(n.summary.replace(/\s+/g, " ").trim())} .`);
+    lines.push(`${me} ${S("isPartOf")} <${collectionPage(n)}> .`);
+    const ext = n.raw.externalIds as ExternalIds | undefined;
+    for (const k of Object.keys(EXTERNAL_IDS) as Array<keyof typeof EXTERNAL_IDS>) if (ext?.[k]) lines.push(`${me} ${k === "aat" ? `<${NS.skos}exactMatch>` : S("sameAs")} <${EXTERNAL_IDS[k].iri(ext[k]!)}> .`);
+    for (const [, to, , p] of out.get(n.id) ?? []) lines.push(`${me} <${PREDICATES[p].iri}> <${nodes.get(to)!.url}> .`);
+    for (const s of n.sources) {
+      const u = iri(s.url ?? "");
+      if (u) lines.push(`${me} <${NS.dcterms}source> ${u} .`);
+    }
+  }
+  fs.writeFileSync(path.join(PUBLIC, "api", "v1", "graph.nt"), `${lines.join("\n")}\n`);
+  console.log(`graph.nt written: ${lines.length.toLocaleString("en-US")} triples, ${(fs.statSync(path.join(PUBLIC, "api", "v1", "graph.nt")).size / 1024 / 1024).toFixed(1)} MB`);
+}
 
 // llms-full.txt: every record, grouped by collection.
 const order = [...collections.map((c) => c.key as string), "reading"];
@@ -186,7 +214,9 @@ The text and data are under CC BY-SA 4.0. Photographs and recordings each carry 
 ## Read everything
 
 - [Every record in one file](${SITE.url}/llms-full.txt): each record's name, address and summary, grouped by collection.
-- [Every link](${SITE.url}/api/v1/graph.json): every record with its address, and every link between records as [from, to, kind].
+- [Every link](${SITE.url}/api/v1/graph.json): every record with its address, and every link between records as [from, to, kind, predicate].
+- [Every link as RDF](${SITE.url}/api/v1/graph.nt): the same graph in N-Triples, with each record's page address as its IRI and its Wikidata, GeoNames, Glottolog and other identifiers as sameAs.
+- [JSON-LD context](${SITE.url}/api/v1/context.jsonld): what each field and each predicate means in schema.org, Dublin Core, SKOS and CIDOC-CRM. Each collection file also has a JSON-LD copy at the same address ending in .jsonld.
 - [Every record as JSON](${SITE.url}/api/v1/all.json): all the fields of every record, in one file.
 - [Index of the JSON files](${SITE.url}/api/v1/index.json): each collection with its count and address.
 - [Sitemap](${SITE.url}/sitemap.xml): every page.
@@ -201,7 +231,7 @@ These pages gather records from the collections above: ${views.map((c) => `[${c.
 
 ## How records link
 
-Each record has an \`id\` whose prefix names its collection: ${PREFIX.map(([p, key]) => `\`${p}\` ${titleOf.get(key) ?? key}`).join(", ")}. \`regionIds\` and \`peopleIds\` say where a record belongs and whose it is, and \`relatedIds\` points at records in any collection, including every record its text names. A record's page is at ${SITE.url}/<collection>/<id without its prefix>/, except names and archives, which sit on their collection's page under their id.
+Each record has an \`id\` whose prefix names its collection: ${PREFIX.map(([p, key]) => `\`${p}\` ${titleOf.get(key) ?? key}`).join(", ")}. \`regionIds\` and \`peopleIds\` say where a record belongs and whose it is, and \`relatedIds\` points at records in any collection, including every record its text names. Some records also carry \`relations\`, links with a predicate such as derivedFrom or partOf, and \`externalIds\`, the same thing in Wikidata, GeoNames, Glottolog, ISO 639-3, Getty AAT or MusicBrainz. A record's page is at ${SITE.url}/<collection>/<id without its prefix>/, except names and archives, which sit on their collection's page under their id.
 
 ## About
 
@@ -255,9 +285,24 @@ const openapi = {
       get: {
         operationId: "getGraph",
         summary: "Every record and every link between records",
-        description: "nodes lists every record with its id, name, collection, page url and Markdown url. edges lists every link as [from, to, kind], where kind is related, people or region. Read an edge backwards to find what links to a record.",
+        description: "nodes lists every record with its id, name, collection, page url, Markdown url and any external identifiers. edges lists every link as [from, to, kind, predicate]. kind is relations, related, people or region, after the field the link comes from, and predicate is what the link means; predicates maps each one to its IRI. Read an edge backwards to find what links to a record.",
         responses: { "200": { description: "The graph", content: { "application/json": { schema: { $ref: "#/components/schemas/Graph" } } } } },
       },
+    },
+    "/api/v1/{collection}.jsonld": {
+      get: {
+        operationId: "getCollectionLinkedData",
+        summary: "One collection as JSON-LD",
+        description: "The records of one collection under @graph, each with its page address as @id, a schema.org @type, sameAs links to Wikidata, GeoNames, Glottolog, ISO 639-3 and MusicBrainz where known, and its links to other records under their predicates. The context is /api/v1/context.jsonld.",
+        parameters: [{ name: "collection", in: "path", required: true, schema: { type: "string", enum: collectionKeys } }],
+        responses: { "200": { description: "The collection", content: { "application/ld+json": { schema: { type: "object" } } } } },
+      },
+    },
+    "/api/v1/context.jsonld": {
+      get: { operationId: "getContext", summary: "The JSON-LD context: each field and predicate mapped to schema.org, Dublin Core, SKOS or CIDOC-CRM", responses: { "200": { description: "The context", content: { "application/ld+json": { schema: { type: "object" } } } } } },
+    },
+    "/api/v1/graph.nt": {
+      get: { operationId: "getTriples", summary: "Every record and every link as RDF in N-Triples", description: "Each record's type, name, identifier, summary, collection, sources, external identifiers and typed links, one triple a line. Load it into any triple store to query the library with SPARQL.", responses: { "200": { description: "The triples", content: { "application/n-triples": { schema: { type: "string" } } } } } },
     },
     "/{collection}/{slug}.md": {
       get: {
@@ -298,6 +343,9 @@ const openapi = {
           regionIds: { type: "array", items: { type: "string" } },
           peopleIds: { type: "array", items: { type: "string" } },
           relatedIds: { type: "array", items: { type: "string" }, description: "Records in any collection that this one links to." },
+          relations: { type: "array", description: "Links with a predicate, such as derivedFrom or partOf.", items: { type: "object", properties: { predicate: { type: "string", enum: Object.keys(PREDICATES) }, target: { type: "string" } } } },
+          externalIds: { type: "object", description: "The same thing in other datasets.", properties: Object.fromEntries(Object.keys(EXTERNAL_IDS).map((k) => [k, { type: "string" }])) },
+          linkedFrom: { type: "object", description: "The records that link to this one, grouped by predicate.", additionalProperties: { type: "array", items: { type: "string" } } },
           sources: { type: "array", items: { type: "object", properties: { title: { type: "string" }, institution: { type: "string" }, url: { type: "string" }, license: { type: "string" }, year: { type: ["string", "number"] } } } },
         },
       },
@@ -305,7 +353,8 @@ const openapi = {
         type: "object",
         properties: {
           nodes: { type: "array", items: { type: "object", properties: { id: { type: "string" }, name: { type: "string" }, collection: { type: "string" }, url: { type: "string" }, markdown: { type: "string" } } } },
-          edges: { type: "array", items: { type: "array", prefixItems: [{ type: "string" }, { type: "string" }, { type: "string", enum: ["related", "people", "region"] }] } },
+          predicates: { type: "object", additionalProperties: { type: "string", format: "uri" } },
+          edges: { type: "array", items: { type: "array", prefixItems: [{ type: "string" }, { type: "string" }, { type: "string", enum: ["relations", "related", "people", "region"] }, { type: "string", enum: Object.keys(PREDICATES) }] } },
         },
       },
     },
@@ -320,7 +369,11 @@ const catalog = {
       anchor: `${SITE.url}/api/v1/`,
       "service-desc": [{ href: `${SITE.url}/openapi.json`, type: "application/vnd.oai.openapi+json" }],
       "service-doc": [{ href: `${SITE.url}/developers/`, type: "text/html" }, { href: `${SITE.url}/llms.txt`, type: "text/plain" }],
-      item: [`${SITE.url}/api/v1/index.json`, `${SITE.url}/api/v1/all.json`, `${SITE.url}/api/v1/graph.json`, ...collections.map((c) => `${SITE.url}/api/v1/${c.api}.json`)].map((href) => ({ href, type: "application/json" })),
+      item: [
+        ...[`${SITE.url}/api/v1/index.json`, `${SITE.url}/api/v1/all.json`, `${SITE.url}/api/v1/graph.json`, ...collections.map((c) => `${SITE.url}/api/v1/${c.api}.json`)].map((href) => ({ href, type: "application/json" })),
+        ...[`${SITE.url}/api/v1/context.jsonld`, ...collections.map((c) => `${SITE.url}/api/v1/${c.api}.jsonld`)].map((href) => ({ href, type: "application/ld+json" })),
+        { href: `${SITE.url}/api/v1/graph.nt`, type: "application/n-triples" },
+      ],
     },
   ],
 };

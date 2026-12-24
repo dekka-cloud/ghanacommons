@@ -34,3 +34,11 @@ tsconfig.tsbuildinfo
 /public/llms-full.txt
 /public/.well-known/
 /public/openapi.json
+
+# Caches kept between runs of scripts/match-ids.ts
+/.cache/
+
+# Linked-data copies of the API, written at build time by scripts/build-api.ts and scripts/build-agents.ts
+/public/api/v1/*.jsonld
+!/public/api/v1/context.jsonld
+/public/api/v1/graph.nt

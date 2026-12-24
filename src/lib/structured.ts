@@ -1,5 +1,6 @@
 import type { UnifiedEntry } from "./data";
 import { collectionFor, hrefFor, parseCoordinates, SITE } from "./site";
+import { externalIris, type ExternalIds } from "./vocab";
 
 /**
  * Structured data for a record page, as schema.org JSON-LD. The page is a WebPage whose main entity is the
@@ -9,7 +10,7 @@ import { collectionFor, hrefFor, parseCoordinates, SITE } from "./site";
 
 type Source = { title?: string; institution?: string; url?: string; license?: string; year?: string | number };
 
-const PLACE_TYPES = new Set(["Place", "City", "AdministrativeArea", "LandmarksOrHistoricalBuildings", "Park", "BodyOfWater", "Museum", "PlaceOfWorship"]);
+export const PLACE_TYPES = new Set(["Place", "City", "AdministrativeArea", "LandmarksOrHistoricalBuildings", "Park", "BodyOfWater", "Museum", "PlaceOfWorship"]);
 
 /** The schema.org type of a record, from its collection and its kind. */
 export function schemaType(e: UnifiedEntry): string {
@@ -78,7 +79,7 @@ function sameAs(sources: Source[], names: string[]): string[] {
 }
 
 export function recordLd(e: UnifiedEntry, opts: { name: string; description: string; url: string; collectionTitle: string; collectionUrl: string; image?: string; connected: UnifiedEntry[]; regions: Array<{ id: string; name: string }> }) {
-  const raw = e.raw as { otherNames?: string[]; coordinates?: string; era?: string; place?: string; date?: string; catalogCode?: string };
+  const raw = e.raw as { otherNames?: string[]; coordinates?: string; era?: string; place?: string; date?: string; catalogCode?: string; externalIds?: ExternalIds };
   const type = schemaType(e);
   const isPlace = PLACE_TYPES.has(type);
   const geo = raw.coordinates ? parseCoordinates(raw.coordinates) : null;
@@ -87,7 +88,8 @@ export function recordLd(e: UnifiedEntry, opts: { name: string; description: str
   const names = [opts.name, e.title, ...(raw.otherNames ?? [])];
   // Wikipedia titles a language or a people with the word after the name, as in "Ewe language" or "Ga people".
   const suffix = type === "Language" ? " language" : e.kind === "people" ? " people" : "";
-  const same = sameAs(sources, suffix ? [...names, ...names.map((n) => `${n}${suffix}`)] : names);
+  // The record's own identifiers in Wikidata, GeoNames, Glottolog and the rest come first, then any Wikipedia article it cites under its own name.
+  const same = [...new Set([...externalIris(raw.externalIds, "page"), ...sameAs(sources, suffix ? [...names, ...names.map((n) => `${n}${suffix}`)] : names)])];
   const thing: Record<string, unknown> = {
     "@type": type,
     // schema.org has no type for a people, so the record says it is an ethnic group in Wikidata's terms.
