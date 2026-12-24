@@ -221,6 +221,12 @@
       "kng-effutu",
       "lng-ghanaian-english"
     ],
+    "relations": [
+      {
+        "predicate": "derivedFrom",
+        "target": "mus-adaha"
+      }
+    ],
     "sources": [
       {
         "title": "Highlife music and dance",
@@ -329,6 +335,12 @@
       "pln-accra",
       "prs-uhuru-magazine",
       "kng-effutu"
+    ],
+    "relations": [
+      {
+        "predicate": "broader",
+        "target": "mus-highlife"
+      }
     ],
     "sources": [
       {
@@ -452,6 +464,16 @@
       "clo-bonsu",
       "kng-kwahu",
       "mus-kakaiku"
+    ],
+    "relations": [
+      {
+        "predicate": "broader",
+        "target": "mus-highlife"
+      },
+      {
+        "predicate": "derivedFrom",
+        "target": "mus-palm-wine"
+      }
     ],
     "sources": [
       {
@@ -959,6 +981,12 @@
       "wri-collins-burger-highlife-history",
       "mus-nana-acheampong"
     ],
+    "relations": [
+      {
+        "predicate": "broader",
+        "target": "mus-highlife"
+      }
+    ],
     "sources": [
       {
         "title": "Ham-Burger highlife: development of a new highlife style",
@@ -1178,6 +1206,12 @@
       "mus-obour",
       "mus-castro",
       "mus-tic"
+    ],
+    "relations": [
+      {
+        "predicate": "influencedBy",
+        "target": "mus-highlife"
+      }
     ],
     "sources": [
       {
@@ -1457,6 +1491,12 @@
       "pln-manhyia",
       "mus-yaw-tog",
       "pln-abuakwa"
+    ],
+    "relations": [
+      {
+        "predicate": "originatedIn",
+        "target": "pln-kumasi"
+      }
     ],
     "sources": [
       {
