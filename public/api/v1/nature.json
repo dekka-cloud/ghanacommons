@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "nature",
   "count": 256,
-  "generatedAt": "2026-12-23T23:28:35.582Z",
+  "generatedAt": "2026-12-24T01:31:50.263Z",
   "data": [
     {
       "id": "nat-abusua-animals",
@@ -130,7 +130,26 @@
           "url": "https://www.graphic.com.gh/features/features/totems-are-they-of-significance.html"
         }
       ],
-      "url": "https://ghanacommons.org/nature/abusua-animals/"
+      "url": "https://ghanacommons.org/nature/abusua-animals/",
+      "linkedFrom": {
+        "related": [
+          "nat-west-african-crocodile",
+          "nat-mona-monkey",
+          "nat-royal-python",
+          "nat-grey-parrot",
+          "nat-leopard",
+          "nat-african-buffalo",
+          "nat-hooded-vulture",
+          "nat-pied-crow",
+          "nat-fruit-bat",
+          "nat-tortoise",
+          "nat-asantemanso",
+          "nat-porcupine",
+          "nat-hawk",
+          "nat-dog",
+          "pln-barekese"
+        ]
+      }
     },
     {
       "id": "nat-west-african-crocodile",
@@ -254,7 +273,18 @@
           "url": "https://en.wikipedia.org/wiki/West_African_crocodile"
         }
       ],
-      "url": "https://ghanacommons.org/nature/west-african-crocodile/"
+      "url": "https://ghanacommons.org/nature/west-african-crocodile/",
+      "linkedFrom": {
+        "related": [
+          "nat-volta-river",
+          "nat-pra-river",
+          "nat-jaagbo-sacred-grove",
+          "nat-klusikya-sacred-grove",
+          "nat-bomfobiri-wildlife-sanctuary",
+          "nat-dwarf-crocodile",
+          "nat-slender-snouted-crocodile"
+        ]
+      }
     },
     {
       "id": "nat-hippopotamus",
@@ -339,7 +369,16 @@
           "url": "https://en.wikipedia.org/wiki/Common_hippopotamus"
         }
       ],
-      "url": "https://ghanacommons.org/nature/hippopotamus/"
+      "url": "https://ghanacommons.org/nature/hippopotamus/",
+      "linkedFrom": {
+        "related": [
+          "nat-elephant",
+          "nat-bui-national-park",
+          "nat-wechiau-hippo-sanctuary",
+          "nat-black-volta",
+          "nat-bui-reservoir"
+        ]
+      }
     },
     {
       "id": "nat-mona-monkey",
@@ -441,7 +480,18 @@
           "url": "https://archive.org/details/in.ernet.dli.2015.118693"
         }
       ],
-      "url": "https://ghanacommons.org/nature/mona-monkey/"
+      "url": "https://ghanacommons.org/nature/mona-monkey/",
+      "linkedFrom": {
+        "related": [
+          "nat-colobus-monkey",
+          "nat-digya-national-park",
+          "nat-kyabobo-national-park",
+          "nat-bobiri-forest-reserve",
+          "nat-white-naped-mangabey",
+          "nat-bomfobiri-wildlife-sanctuary",
+          "nat-lesser-spot-nosed-monkey"
+        ]
+      }
     },
     {
       "id": "nat-colobus-monkey",
@@ -538,7 +588,21 @@
           "url": "https://en.wikipedia.org/wiki/Kakum_National_Park"
         }
       ],
-      "url": "https://ghanacommons.org/nature/colobus-monkey/"
+      "url": "https://ghanacommons.org/nature/colobus-monkey/",
+      "linkedFrom": {
+        "related": [
+          "nat-mona-monkey",
+          "nat-kakum-national-park",
+          "nat-bui-national-park",
+          "nat-digya-national-park",
+          "nat-ankasa-conservation-area",
+          "nat-atewa-forest",
+          "nat-bia-national-park",
+          "nat-bobiri-forest-reserve",
+          "nat-olive-colobus",
+          "nat-waldrons-red-colobus"
+        ]
+      }
     },
     {
       "id": "nat-royal-python",
@@ -652,7 +716,20 @@
           "url": "https://en.wikipedia.org/wiki/Ball_python"
         }
       ],
-      "url": "https://ghanacommons.org/nature/royal-python/"
+      "url": "https://ghanacommons.org/nature/royal-python/",
+      "linkedFrom": {
+        "related": [
+          "sto-asante-how-the-sky-gods-stories-became-spider-stories",
+          "sto-asante-how-the-parrots-tail-became-red",
+          "sto-asante-how-the-aninie-ntoro-came-into-the-tribe",
+          "nat-abusua-animals",
+          "nat-grey-parrot",
+          "nat-shai-hills-resource-reserve",
+          "nat-klusikya-sacred-grove",
+          "nat-african-rock-python",
+          "nat-savannah-monitor"
+        ]
+      }
     },
     {
       "id": "nat-royal-antelope",
@@ -741,7 +818,14 @@
           "url": "https://archive.org/details/dictionaryofasan00chriuoft"
         }
       ],
-      "url": "https://ghanacommons.org/nature/royal-antelope/"
+      "url": "https://ghanacommons.org/nature/royal-antelope/",
+      "linkedFrom": {
+        "related": [
+          "nat-leopard",
+          "nat-maxwells-duiker",
+          "nat-black-duiker"
+        ]
+      }
     },
     {
       "id": "nat-grey-parrot",
@@ -829,7 +913,15 @@
           "url": "https://en.wikipedia.org/wiki/Grey_parrot"
         }
       ],
-      "url": "https://ghanacommons.org/nature/grey-parrot/"
+      "url": "https://ghanacommons.org/nature/grey-parrot/",
+      "linkedFrom": {
+        "related": [
+          "rec-xc-792625-grey-parrot-ntonso",
+          "rec-xc-697054-grey-parrot-legon",
+          "nat-abusua-animals",
+          "nat-kakum-national-park"
+        ]
+      }
     },
     {
       "id": "nat-leopard",
@@ -942,7 +1034,27 @@
           "url": "https://en.wikipedia.org/wiki/African_leopard"
         }
       ],
-      "url": "https://ghanacommons.org/nature/leopard/"
+      "url": "https://ghanacommons.org/nature/leopard/",
+      "linkedFrom": {
+        "related": [
+          "sto-asante-how-the-ram-got-the-name-odwanini",
+          "sto-asante-how-the-sky-gods-stories-became-spider-stories",
+          "nat-abusua-animals",
+          "nat-royal-antelope",
+          "nat-kakum-national-park",
+          "nat-digya-national-park",
+          "nat-ankasa-conservation-area",
+          "nat-bia-national-park",
+          "nat-pra-river",
+          "nat-avu-lagoon",
+          "nat-asantemanso",
+          "nat-lion",
+          "nat-mole-national-park",
+          "nat-camwood",
+          "nat-serval",
+          "clo-kyeretwie"
+        ]
+      }
     },
     {
       "id": "nat-african-buffalo",
@@ -1047,7 +1159,19 @@
           "url": "https://en.wikipedia.org/wiki/Kakum_National_Park"
         }
       ],
-      "url": "https://ghanacommons.org/nature/african-buffalo/"
+      "url": "https://ghanacommons.org/nature/african-buffalo/",
+      "linkedFrom": {
+        "related": [
+          "nat-abusua-animals",
+          "nat-digya-national-park",
+          "nat-kogyae-strict-nature-reserve",
+          "nat-bia-national-park",
+          "nat-kyabobo-national-park",
+          "nat-bobiri-forest-reserve",
+          "nat-mole-national-park",
+          "nat-kalakpa-resource-reserve"
+        ]
+      }
     },
     {
       "id": "nat-hooded-vulture",
@@ -1140,7 +1264,14 @@
           "url": "https://en.wikipedia.org/wiki/Hooded_vulture"
         }
       ],
-      "url": "https://ghanacommons.org/nature/hooded-vulture/"
+      "url": "https://ghanacommons.org/nature/hooded-vulture/",
+      "linkedFrom": {
+        "related": [
+          "nat-abusua-animals",
+          "nat-pied-crow",
+          "nat-spotted-hyena"
+        ]
+      }
     },
     {
       "id": "nat-pied-crow",
@@ -1230,7 +1361,15 @@
           "url": "https://en.wikipedia.org/wiki/Pied_crow"
         }
       ],
-      "url": "https://ghanacommons.org/nature/pied-crow/"
+      "url": "https://ghanacommons.org/nature/pied-crow/",
+      "linkedFrom": {
+        "related": [
+          "rec-xc-56590-pied-crow-winneba",
+          "rec-xc-400038-pied-crow-kakum",
+          "nat-abusua-animals",
+          "nat-hooded-vulture"
+        ]
+      }
     },
     {
       "id": "nat-fruit-bat",
@@ -1312,7 +1451,15 @@
           "url": "https://en.wikipedia.org/wiki/Straw-coloured_fruit_bat"
         }
       ],
-      "url": "https://ghanacommons.org/nature/fruit-bat/"
+      "url": "https://ghanacommons.org/nature/fruit-bat/",
+      "linkedFrom": {
+        "related": [
+          "nat-abusua-animals",
+          "nat-odum",
+          "nat-wli-falls",
+          "nat-kumasi-zoo"
+        ]
+      }
     },
     {
       "id": "nat-elephant",
@@ -1426,7 +1573,22 @@
           "url": "https://en.wikipedia.org/wiki/African_bush_elephant"
         }
       ],
-      "url": "https://ghanacommons.org/nature/elephant/"
+      "url": "https://ghanacommons.org/nature/elephant/",
+      "linkedFrom": {
+        "related": [
+          "art-adinkra-esono-anantam",
+          "nat-hippopotamus",
+          "nat-kakum-national-park",
+          "nat-bui-national-park",
+          "nat-digya-national-park",
+          "nat-ankasa-conservation-area",
+          "nat-bia-national-park",
+          "nat-kyabobo-national-park",
+          "nat-mole-national-park",
+          "nat-gbele-resource-reserve",
+          "nat-ayum-forest-reserve"
+        ]
+      }
     },
     {
       "id": "nat-tortoise",
@@ -1528,7 +1690,19 @@
           "url": "https://archive.org/details/dictionaryofasan00chriuoft"
         }
       ],
-      "url": "https://ghanacommons.org/nature/tortoise/"
+      "url": "https://ghanacommons.org/nature/tortoise/",
+      "linkedFrom": {
+        "related": [
+          "nat-abusua-animals",
+          "nat-kakum-national-park",
+          "nat-pra-river",
+          "nat-giant-african-snail",
+          "nat-housefly",
+          "nat-sea-turtles",
+          "clo-akyekyedee-akyi",
+          "clo-klogo"
+        ]
+      }
     },
     {
       "id": "nat-hornbill",
@@ -1614,7 +1788,14 @@
           "url": "https://xeno-canto.org/954825"
         }
       ],
-      "url": "https://ghanacommons.org/nature/hornbill/"
+      "url": "https://ghanacommons.org/nature/hornbill/",
+      "linkedFrom": {
+        "related": [
+          "rec-xc-48468-yellow-casqued-hornbill-kakum",
+          "rec-xc-954825-red-billed-hornbill-mole",
+          "nat-mole-national-park"
+        ]
+      }
     },
     {
       "id": "nat-cocoa-tree",
@@ -1719,7 +1900,31 @@
           "url": "https://archive.org/details/86804-cocoa-harvest"
         }
       ],
-      "url": "https://ghanacommons.org/nature/cocoa-tree/"
+      "url": "https://ghanacommons.org/nature/cocoa-tree/",
+      "linkedFrom": {
+        "related": [
+          "rec-1948-cadbury-cocoa-harvest",
+          "nat-kola-tree",
+          "nat-oil-palm",
+          "nat-plantain",
+          "nat-kakum-national-park",
+          "nat-bia-national-park",
+          "his-cocoa-boom",
+          "his-cocoa-hold-up-1937",
+          "his-cocoa-marketing-board-1947",
+          "his-cocoa-hold-up-1930",
+          "arc-cocoa-house-accra",
+          "mny-ghana-pound-notes-1958",
+          "mny-new-cedi-notes-1967",
+          "mny-cedi-notes-1972",
+          "mny-cedi-notes-1979",
+          "mny-five-hundred-cedis-1986",
+          "mny-thousand-cedis-1991",
+          "mny-new-cedi-coins-1967",
+          "mny-ghana-cedi-coins-2007",
+          "mny-gold-coast-pictorials-1948"
+        ]
+      }
     },
     {
       "id": "nat-odum",
@@ -1828,7 +2033,22 @@
           "url": "https://en.wikipedia.org/wiki/Milicia_excelsa"
         }
       ],
-      "url": "https://ghanacommons.org/nature/odum/"
+      "url": "https://ghanacommons.org/nature/odum/",
+      "linkedFrom": {
+        "related": [
+          "nat-silk-cotton-tree",
+          "nat-oil-palm",
+          "nat-kakum-national-park",
+          "nat-gua-koo-sacred-grove",
+          "nat-alstonia",
+          "nat-wawa",
+          "nat-african-mahogany",
+          "pln-krobo-odumase",
+          "pln-akumsa-domase",
+          "pln-akrodie",
+          "pln-odumase-sunyani"
+        ]
+      }
     },
     {
       "id": "nat-silk-cotton-tree",
@@ -1928,7 +2148,25 @@
           "url": "https://en.wikipedia.org/wiki/Ceiba_pentandra"
         }
       ],
-      "url": "https://ghanacommons.org/nature/silk-cotton-tree/"
+      "url": "https://ghanacommons.org/nature/silk-cotton-tree/",
+      "linkedFrom": {
+        "related": [
+          "food-kantong",
+          "mus-ephraim-amu",
+          "mus-ek-nyame",
+          "nat-hooded-vulture",
+          "nat-cocoa-tree",
+          "nat-odum",
+          "nat-baobab",
+          "nat-oil-palm",
+          "nat-kakum-national-park",
+          "nat-chameleon",
+          "nat-red-silk-cotton-tree",
+          "pln-nyakrom",
+          "pln-guabuliga",
+          "pln-kulungungu"
+        ]
+      }
     },
     {
       "id": "nat-baobab",
@@ -2029,7 +2267,20 @@
           "url": "https://en.wikipedia.org/wiki/Adansonia_digitata"
         }
       ],
-      "url": "https://ghanacommons.org/nature/baobab/"
+      "url": "https://ghanacommons.org/nature/baobab/",
+      "linkedFrom": {
+        "related": [
+          "crf-adinkra-printing",
+          "nat-silk-cotton-tree",
+          "nat-shea-tree",
+          "nat-dawadawa-tree",
+          "nat-kyabobo-national-park",
+          "pln-garinkuka",
+          "pln-tuzeaa",
+          "pln-terago",
+          "pln-yikpee"
+        ]
+      }
     },
     {
       "id": "nat-shea-tree",
@@ -2137,7 +2388,25 @@
           "url": "https://en.wikipedia.org/wiki/Shea_butter"
         }
       ],
-      "url": "https://ghanacommons.org/nature/shea-tree/"
+      "url": "https://ghanacommons.org/nature/shea-tree/",
+      "linkedFrom": {
+        "related": [
+          "food-shea-butter",
+          "nat-baobab",
+          "nat-dawadawa-tree",
+          "nat-kyabobo-national-park",
+          "nat-mole-national-park",
+          "nat-kpasogu-sacred-grove",
+          "nat-african-birch",
+          "nat-sweet-dattock",
+          "pln-kulungungu",
+          "pln-tandem",
+          "pln-kultamse",
+          "pln-taalipuo",
+          "pln-bincheratanga",
+          "pln-yemo-karaga"
+        ]
+      }
     },
     {
       "id": "nat-kola-tree",
@@ -2241,7 +2510,17 @@
           "url": "https://en.wikipedia.org/wiki/Cola_nitida"
         }
       ],
-      "url": "https://ghanacommons.org/nature/kola-tree/"
+      "url": "https://ghanacommons.org/nature/kola-tree/",
+      "linkedFrom": {
+        "related": [
+          "nat-chewing-sticks",
+          "nat-cola-boxiana",
+          "pln-srapukrom",
+          "pln-tadieso",
+          "pln-dumasua",
+          "mny-heritage-one-cedi"
+        ]
+      }
     },
     {
       "id": "nat-oil-palm",
@@ -2362,7 +2641,19 @@
           "url": "https://en.wikipedia.org/wiki/Cocoa_production_in_Ghana"
         }
       ],
-      "url": "https://ghanacommons.org/nature/oil-palm/"
+      "url": "https://ghanacommons.org/nature/oil-palm/",
+      "linkedFrom": {
+        "related": [
+          "nat-grey-parrot",
+          "nat-cocoa-tree",
+          "nat-odum",
+          "nat-raffia-palm",
+          "nat-giant-pouched-rat",
+          "nat-rattan",
+          "pln-kengen",
+          "pln-kwamoso"
+        ]
+      }
     },
     {
       "id": "nat-plantain",
@@ -2489,7 +2780,13 @@
           "url": "https://en.wikipedia.org/wiki/Cocoa_production_in_Ghana"
         }
       ],
-      "url": "https://ghanacommons.org/nature/plantain/"
+      "url": "https://ghanacommons.org/nature/plantain/",
+      "linkedFrom": {
+        "related": [
+          "nat-cocoa-tree",
+          "nat-banana"
+        ]
+      }
     },
     {
       "id": "nat-dawadawa-tree",
@@ -2592,7 +2889,18 @@
           "url": "https://en.wikipedia.org/wiki/Iru_(condiment)"
         }
       ],
-      "url": "https://ghanacommons.org/nature/dawadawa-tree/"
+      "url": "https://ghanacommons.org/nature/dawadawa-tree/",
+      "linkedFrom": {
+        "related": [
+          "food-dawadawa",
+          "nat-baobab",
+          "nat-shea-tree",
+          "nat-kogyae-strict-nature-reserve",
+          "nat-kyabobo-national-park",
+          "nat-kpasogu-sacred-grove",
+          "nat-sweet-dattock"
+        ]
+      }
     },
     {
       "id": "nat-kakum-national-park",
@@ -2714,7 +3022,36 @@
           "url": "https://www.wikidata.org/wiki/Q568693"
         }
       ],
-      "url": "https://ghanacommons.org/nature/kakum-national-park/"
+      "externalIds": {
+        "wikidata": "Q568693"
+      },
+      "url": "https://ghanacommons.org/nature/kakum-national-park/",
+      "linkedFrom": {
+        "related": [
+          "rec-xc-400038-pied-crow-kakum",
+          "rec-xc-48468-yellow-casqued-hornbill-kakum",
+          "rec-xc-kakum-black-casqued-hornbill",
+          "rec-xc-kakum-white-crested-hornbill",
+          "rec-xc-kakum-red-billed-dwarf-hornbill",
+          "rec-commons-kakum-drone-2022",
+          "rec-commons-kakum-drone-long-2022",
+          "nat-colobus-monkey",
+          "nat-royal-antelope",
+          "nat-grey-parrot",
+          "nat-african-buffalo",
+          "nat-elephant",
+          "nat-hornbill",
+          "nat-maxwells-duiker",
+          "nat-potto",
+          "nat-kakum-river",
+          "nat-assin-attandanso-reserve",
+          "nat-yellow-backed-duiker",
+          "nat-butterflies",
+          "dat-tourism-surveys",
+          "arc-kokrobitey-institute",
+          "wri-gss-inbound-overnight-visitors-2023"
+        ]
+      }
     },
     {
       "id": "nat-bui-national-park",
@@ -2805,7 +3142,33 @@
       ],
       "otherNames": [],
       "words": [],
-      "url": "https://ghanacommons.org/nature/bui-national-park/"
+      "externalIds": {
+        "wikidata": "Q1002702"
+      },
+      "url": "https://ghanacommons.org/nature/bui-national-park/",
+      "linkedFrom": {
+        "related": [
+          "plc-maluwe-mosque",
+          "rec-commons-bui-boat-ride-2025",
+          "rec-commons-bui-sunshine-mountain-2025",
+          "rec-commons-bui-lake-mountains-2025",
+          "rec-commons-bui-lake-inside-2025",
+          "nat-hippopotamus",
+          "nat-colobus-monkey",
+          "nat-wechiau-hippo-sanctuary",
+          "nat-waterbuck",
+          "nat-black-volta",
+          "nat-bui-reservoir",
+          "nat-kob",
+          "his-bui-dam",
+          "pln-lucene",
+          "pln-agbegikrom",
+          "pln-akanyakrom",
+          "pln-dokokyina",
+          "pln-bui",
+          "pln-ahomansia"
+        ]
+      }
     },
     {
       "id": "nat-digya-national-park",
@@ -2866,7 +3229,13 @@
       "peopleIds": [],
       "otherNames": [],
       "words": [],
-      "url": "https://ghanacommons.org/nature/digya-national-park/"
+      "url": "https://ghanacommons.org/nature/digya-national-park/",
+      "linkedFrom": {
+        "related": [
+          "nat-colobus-monkey",
+          "nat-daka-river"
+        ]
+      }
     },
     {
       "id": "nat-ankasa-conservation-area",
@@ -2924,7 +3293,26 @@
       "peopleIds": [],
       "words": [],
       "people": [],
-      "url": "https://ghanacommons.org/nature/ankasa-conservation-area/"
+      "externalIds": {
+        "wikidata": "Q4765996"
+      },
+      "url": "https://ghanacommons.org/nature/ankasa-conservation-area/",
+      "linkedFrom": {
+        "related": [
+          "rec-xc-ankasa-yellow-casqued-hornbill",
+          "rec-xc-ankasa-demidoffs-galago",
+          "rec-xc-ankasa-johannas-sunbird",
+          "nat-grey-parrot",
+          "nat-hornbill",
+          "nat-tree-pangolin",
+          "nat-bongo",
+          "nat-roloway-monkey",
+          "nat-chimpanzee",
+          "nat-honey-bee",
+          "nat-yellow-backed-duiker",
+          "nat-butterflies"
+        ]
+      }
     },
     {
       "id": "nat-shai-hills-resource-reserve",
@@ -2972,7 +3360,27 @@
       "otherNames": [],
       "words": [],
       "people": [],
-      "url": "https://ghanacommons.org/nature/shai-hills-resource-reserve/"
+      "externalIds": {
+        "wikidata": "Q1440461"
+      },
+      "url": "https://ghanacommons.org/nature/shai-hills-resource-reserve/",
+      "linkedFrom": {
+        "related": [
+          "plc-shai-hills",
+          "rec-xc-shai-hills-olive-baboon",
+          "rec-xc-shai-hills-reed-frog-1972",
+          "rec-xc-shai-hills-tree-frog-1972",
+          "rec-xc-shai-hills-splendid-sunbird-1975",
+          "kng-shai",
+          "kng-shai-expulsion-1892",
+          "nat-hartebeest",
+          "nat-kob",
+          "nat-oribi",
+          "nat-bushbuck",
+          "nat-rock-hyrax",
+          "nat-mongoose"
+        ]
+      }
     },
     {
       "id": "nat-kogyae-strict-nature-reserve",
@@ -3033,6 +3441,9 @@
       ],
       "words": [],
       "people": [],
+      "externalIds": {
+        "wikidata": "Q25064132"
+      },
       "url": "https://ghanacommons.org/nature/kogyae-strict-nature-reserve/"
     },
     {
@@ -3124,7 +3535,20 @@
           "url": "https://www.rewild.org/blog/atewa-forest-ghanas-life-source"
         }
       ],
-      "url": "https://ghanacommons.org/nature/atewa-forest/"
+      "externalIds": {
+        "wikidata": "Q754580"
+      },
+      "url": "https://ghanacommons.org/nature/atewa-forest/",
+      "linkedFrom": {
+        "related": [
+          "rec-xc-atewa-crested-malimbe",
+          "rec-xc-atewa-fire-footed-rope-squirrel",
+          "rec-xc-atewa-white-crested-hornbill",
+          "nat-hornbill",
+          "nat-densu-river",
+          "nat-birim-river"
+        ]
+      }
     },
     {
       "id": "nat-wechiau-hippo-sanctuary",
@@ -3202,7 +3626,18 @@
       ],
       "otherNames": [],
       "words": [],
-      "url": "https://ghanacommons.org/nature/wechiau-hippo-sanctuary/"
+      "externalIds": {
+        "wikidata": "Q28223342"
+      },
+      "url": "https://ghanacommons.org/nature/wechiau-hippo-sanctuary/",
+      "linkedFrom": {
+        "related": [
+          "kng-wechiau",
+          "nat-hippopotamus",
+          "nat-bui-national-park",
+          "nat-black-volta"
+        ]
+      }
     },
     {
       "id": "nat-bia-national-park",
@@ -3257,7 +3692,26 @@
       ],
       "words": [],
       "people": [],
-      "url": "https://ghanacommons.org/nature/bia-national-park/"
+      "externalIds": {
+        "wikidata": "Q855195"
+      },
+      "url": "https://ghanacommons.org/nature/bia-national-park/",
+      "linkedFrom": {
+        "related": [
+          "rec-xc-bia-copper-tailed-starling",
+          "rec-xc-bia-grey-longbill",
+          "nat-elephant",
+          "nat-tree-pangolin",
+          "nat-bongo",
+          "nat-roloway-monkey",
+          "nat-chimpanzee",
+          "nat-waldrons-red-colobus",
+          "nat-kokrodua",
+          "nat-bia-river",
+          "nat-honey-bee",
+          "pln-adjoafua"
+        ]
+      }
     },
     {
       "id": "nat-owabi-wildlife-sanctuary",
@@ -3301,7 +3755,17 @@
       "otherNames": [],
       "words": [],
       "people": [],
-      "url": "https://ghanacommons.org/nature/owabi-wildlife-sanctuary/"
+      "externalIds": {
+        "wikidata": "Q7114231"
+      },
+      "url": "https://ghanacommons.org/nature/owabi-wildlife-sanctuary/",
+      "linkedFrom": {
+        "related": [
+          "rec-xc-owabi-shrike-flycatcher",
+          "nat-ofin-river",
+          "nat-owabi-river"
+        ]
+      }
     },
     {
       "id": "nat-kyabobo-national-park",
@@ -3360,7 +3824,26 @@
         }
       ],
       "otherNames": [],
-      "url": "https://ghanacommons.org/nature/kyabobo-national-park/"
+      "url": "https://ghanacommons.org/nature/kyabobo-national-park/",
+      "linkedFrom": {
+        "related": [
+          "rec-commons-kyabobo-moss-2025",
+          "nat-kob",
+          "nat-kyabobo-gecko",
+          "nat-honey-bee",
+          "nat-dwarf-crocodile",
+          "nat-bushbuck",
+          "nat-rock-hyrax",
+          "nat-butterflies",
+          "pln-abrewankor",
+          "pln-nyambong",
+          "pln-keri",
+          "pln-kromase",
+          "pln-pawa",
+          "pln-gekrong",
+          "pln-mount-dzebobo"
+        ]
+      }
     },
     {
       "id": "nat-bobiri-forest-reserve",
@@ -3444,7 +3927,23 @@
           "url": "https://archive.org/details/aporee_73298_85653"
         }
       ],
-      "url": "https://ghanacommons.org/nature/bobiri-forest-reserve/"
+      "externalIds": {
+        "wikidata": "Q15201155"
+      },
+      "url": "https://ghanacommons.org/nature/bobiri-forest-reserve/",
+      "linkedFrom": {
+        "related": [
+          "rec-xc-bobiri-nut-colored-yellow-bat",
+          "rec-xc-bobiri-ashy-flycatcher",
+          "rec-aporee-bobiri-night-wildlife-2025",
+          "rec-aporee-bobiri-active-birds-2025",
+          "rec-aporee-bobiri-wildlife-anthrophonies-2025",
+          "rec-aporee-bobiri-tranquil-ambience-2026",
+          "rec-aporee-bobiri-cicadas-frogs-2026",
+          "nat-porcupine",
+          "nat-butterflies"
+        ]
+      }
     },
     {
       "id": "nat-volta-river",
@@ -3543,7 +4042,63 @@
           "url": "https://www.amacad.org/publication/daedalus/ghanas-akosombo-dam-volta-lake-fisheries-climate-change"
         }
       ],
-      "url": "https://ghanacommons.org/nature/volta-river/"
+      "externalIds": {
+        "wikidata": "Q192415",
+        "geonames": "2294237"
+      },
+      "url": "https://ghanacommons.org/nature/volta-river/",
+      "linkedFrom": {
+        "related": [
+          "ppl-akwamu",
+          "ppl-fodzoku",
+          "food-one-man-thousand",
+          "plc-fort-kongenstein",
+          "plc-anum-mission",
+          "plc-adomi-bridge",
+          "rec-1966-webuild-akosombo-hydroelectric-plant",
+          "rec-2013-vra-oral-history-akosombo-dam",
+          "rec-akosombo-dam-resettlements",
+          "rec-2022-black-volta-water-and-life",
+          "rec-2023-bbc-fuveme-sinking-villages",
+          "lif-louis-casely-hayford",
+          "lif-cornelius-odarquaye-quarcoopome",
+          "lif-mike-eghan",
+          "lif-george-tawia-odamtten",
+          "nat-west-african-crocodile",
+          "nat-hippopotamus",
+          "nat-royal-antelope",
+          "nat-bui-national-park",
+          "nat-wechiau-hippo-sanctuary",
+          "nat-lake-volta",
+          "nat-songor-lagoon",
+          "nat-african-manatee",
+          "nat-black-volta",
+          "nat-white-volta",
+          "nat-afram-river",
+          "nat-acheampong-weed",
+          "nat-red-volta",
+          "nat-kpong-reservoir",
+          "nat-volta-clam",
+          "nat-volta-catfish",
+          "dat-energy-statistics",
+          "his-akosombo-dam-1966",
+          "his-akosombo-spillage-2023",
+          "his-kpong-dam-1982",
+          "pln-akosombo",
+          "pln-aboadze",
+          "pln-dambai",
+          "pln-ehiamankyene",
+          "pln-asukawkaw",
+          "pln-dodi-island",
+          "arc-constantinos-doxiadis",
+          "arc-akosombo-township",
+          "mny-two-thousand-cedis-1994",
+          "mny-one-cedi-2007",
+          "mny-volta-river-project-stamps",
+          "mny-nkrumah-centenary-stamps",
+          "wri-horn-sleeping-sickness-volta"
+        ]
+      }
     },
     {
       "id": "nat-lake-volta",
@@ -3608,7 +4163,80 @@
           "url": "https://www.amacad.org/publication/daedalus/ghanas-akosombo-dam-volta-lake-fisheries-climate-change"
         }
       ],
-      "url": "https://ghanacommons.org/nature/lake-volta/"
+      "externalIds": {
+        "wikidata": "Q201679",
+        "geonames": "2294236"
+      },
+      "url": "https://ghanacommons.org/nature/lake-volta/",
+      "linkedFrom": {
+        "related": [
+          "ppl-kwahu",
+          "ppl-nkonya",
+          "ppl-krachi",
+          "ppl-nchumburu",
+          "ppl-dwang",
+          "ppl-prang",
+          "ppl-yeji",
+          "ppl-akpini",
+          "plc-kete-krachi",
+          "plc-akosombo-dam",
+          "plc-kpando-market",
+          "plc-dzemeni-market",
+          "plc-yeji-market",
+          "rec-1966-ap-ankrah-lake-volta",
+          "rec-1966-webuild-akosombo-hydroelectric-plant",
+          "rec-2013-vra-oral-history-akosombo-dam",
+          "rec-akosombo-dam-resettlements",
+          "rec-2020-makango-ferry-lake-volta",
+          "rec-2019-cnn-children-lake-volta-fishing",
+          "lif-letitia-obeng",
+          "kng-kwahu",
+          "nat-digya-national-park",
+          "nat-kogyae-strict-nature-reserve",
+          "nat-kyabobo-national-park",
+          "nat-volta-river",
+          "nat-african-manatee",
+          "nat-black-volta",
+          "nat-white-volta",
+          "nat-oti-river",
+          "nat-daka-river",
+          "nat-afram-river",
+          "nat-kpong-reservoir",
+          "nat-tilapia",
+          "nat-mo-river",
+          "nat-atakora-river",
+          "dat-hydrosheds",
+          "lng-kwahu",
+          "lng-nkonya",
+          "lng-chumburung",
+          "his-akosombo-dam-1966",
+          "his-western-togoland-2020",
+          "his-human-trafficking-act-2005",
+          "pln-dambai",
+          "pln-yeji",
+          "pln-yapei",
+          "pln-kafaba",
+          "pln-dentemanso",
+          "pln-ehiamankyene",
+          "pln-otiso",
+          "pln-ahinkro",
+          "pln-asukawkaw",
+          "pln-botoku",
+          "pln-tongor-kaira",
+          "pln-fantekope",
+          "pln-kitare",
+          "pln-gulubi",
+          "pln-akanyakrom",
+          "pln-mount-dzebobo",
+          "pln-dodi-island",
+          "arc-charles-polonyi",
+          "arc-labelle-prussin",
+          "arc-miles-danby",
+          "arc-akosombo-township",
+          "arc-volta-resettlement-houses",
+          "wri-ofori-volta-lake-markets"
+        ]
+      }
     },
     {
       "id": "nat-pra-river",
@@ -3726,7 +4354,30 @@
           "url": "https://en.wikipedia.org/wiki/Galamsey"
         }
       ],
-      "url": "https://ghanacommons.org/nature/pra-river/"
+      "externalIds": {
+        "wikidata": "Q139115",
+        "geonames": "2295868"
+      },
+      "url": "https://ghanacommons.org/nature/pra-river/",
+      "linkedFrom": {
+        "related": [
+          "plc-abetifi-bosumpra",
+          "rec-2021-citi-pra-river-galamsey",
+          "flm-grace-omaboe",
+          "flm-osofo-dadzie",
+          "flm-obra",
+          "kng-battle-of-katamanso",
+          "nat-abusua-animals",
+          "nat-mona-monkey",
+          "nat-leopard",
+          "nat-tortoise",
+          "nat-ankobra-river",
+          "nat-birim-river",
+          "nat-roloway-monkey",
+          "nat-ofin-river",
+          "nat-anum-river"
+        ]
+      }
     },
     {
       "id": "nat-ankobra-river",
@@ -3788,7 +4439,26 @@
           "url": "https://en.wikipedia.org/wiki/Galamsey"
         }
       ],
-      "url": "https://ghanacommons.org/nature/ankobra-river/"
+      "externalIds": {
+        "wikidata": "Q557411",
+        "geonames": "2304562"
+      },
+      "url": "https://ghanacommons.org/nature/ankobra-river/",
+      "linkedFrom": {
+        "related": [
+          "ppl-jwira-pepesa",
+          "plc-fort-st-anthony",
+          "rec-2025-ap-galamsey-ankobra",
+          "nat-tano-river",
+          "nat-anum-river",
+          "wrd-galamsey",
+          "pln-kikam",
+          "pln-sanwoma",
+          "pln-awolezo",
+          "pln-ajomoro-eshiem",
+          "pln-kwahu-plateau"
+        ]
+      }
     },
     {
       "id": "nat-densu-river",
@@ -3882,7 +4552,22 @@
           "url": "https://www.graphic.com.gh/news/general-news/galamsey-deadly-impact-on-densu-river-epa-demands-swift-solution.html"
         }
       ],
-      "url": "https://ghanacommons.org/nature/densu-river/"
+      "externalIds": {
+        "wikidata": "Q635220",
+        "geonames": "2301817"
+      },
+      "url": "https://ghanacommons.org/nature/densu-river/",
+      "linkedFrom": {
+        "related": [
+          "nat-atewa-forest",
+          "nat-birim-river",
+          "nat-sakumo-lagoon",
+          "nat-gua-koo-sacred-grove",
+          "nat-weija-reservoir",
+          "nat-mangrove-oyster",
+          "pln-adoagyiri"
+        ]
+      }
     },
     {
       "id": "nat-birim-river",
@@ -3938,7 +4623,20 @@
           "url": "https://www.graphic.com.gh/news/general-news/galamsey-deadly-impact-on-densu-river-epa-demands-swift-solution.html"
         }
       ],
-      "url": "https://ghanacommons.org/nature/birim-river/"
+      "externalIds": {
+        "wikidata": "Q865427",
+        "geonames": "2302992"
+      },
+      "url": "https://ghanacommons.org/nature/birim-river/",
+      "linkedFrom": {
+        "related": [
+          "ppl-akyem",
+          "rec-2018-gbc-birim-river-after-galamsey-ban",
+          "nat-atewa-forest",
+          "nat-pra-river",
+          "nat-densu-river"
+        ]
+      }
     },
     {
       "id": "nat-tano-river",
@@ -4018,7 +4716,24 @@
           "url": "https://archive.org/details/ashanti0000ratt"
         }
       ],
-      "url": "https://ghanacommons.org/nature/tano-river/"
+      "externalIds": {
+        "wikidata": "Q472715",
+        "geonames": "2294810"
+      },
+      "url": "https://ghanacommons.org/nature/tano-river/",
+      "linkedFrom": {
+        "related": [
+          "rec-1986-uw-atano-river-deities",
+          "gam-oware",
+          "kng-sefwi-wiawso",
+          "nat-ankobra-river",
+          "nat-african-manatee",
+          "nat-waldrons-red-colobus",
+          "nat-tano-nimri-forest-reserve",
+          "pln-kuntunso",
+          "pln-disueano"
+        ]
+      }
     },
     {
       "id": "nat-keta-lagoon",
@@ -4105,7 +4820,29 @@
           "url": "https://rsis.ramsar.org/RISapp/files/55364819/documents/GH567_mgt1508.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/nature/keta-lagoon/"
+      "externalIds": {
+        "wikidata": "Q16733712",
+        "geonames": "2299644"
+      },
+      "url": "https://ghanacommons.org/nature/keta-lagoon/",
+      "linkedFrom": {
+        "related": [
+          "ppl-ewe",
+          "ppl-afife",
+          "ppl-weta",
+          "rec-2025-france24-keta-fort-prinzenstein",
+          "rec-2005-verba-africana-headless-crabs",
+          "rec-2005-verba-africana-jealous-twins",
+          "dnc-atsia",
+          "nat-avu-lagoon",
+          "nat-the-sea",
+          "nat-sitatunga",
+          "pln-keta",
+          "pln-srogboe",
+          "pln-wheta",
+          "arc-ewe-compound"
+        ]
+      }
     },
     {
       "id": "nat-avu-lagoon",
@@ -4146,7 +4883,17 @@
           "url": "https://rsis.ramsar.org/RISapp/files/55364819/documents/GH567_mgt1508.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/nature/avu-lagoon/"
+      "externalIds": {
+        "wikidata": "Q24697105",
+        "geonames": "2303693"
+      },
+      "url": "https://ghanacommons.org/nature/avu-lagoon/",
+      "linkedFrom": {
+        "related": [
+          "nat-keta-lagoon",
+          "nat-sitatunga"
+        ]
+      }
     },
     {
       "id": "nat-sakumo-lagoon",
@@ -4219,7 +4966,16 @@
           "url": "https://archive.org/details/historyofgoldcoa00rein"
         }
       ],
-      "url": "https://ghanacommons.org/nature/sakumo-lagoon/"
+      "url": "https://ghanacommons.org/nature/sakumo-lagoon/",
+      "linkedFrom": {
+        "related": [
+          "fest-tema-kplejoo",
+          "rec-2018-gbc-sakumono-wetlands",
+          "nat-densu-river",
+          "nat-the-sea",
+          "his-plague-1908"
+        ]
+      }
     },
     {
       "id": "nat-songor-lagoon",
@@ -4292,7 +5048,21 @@
           "url": "https://archive.org/details/historyofgoldcoa00rein"
         }
       ],
-      "url": "https://ghanacommons.org/nature/songor-lagoon/"
+      "externalIds": {
+        "wikidata": "Q7561299"
+      },
+      "url": "https://ghanacommons.org/nature/songor-lagoon/",
+      "linkedFrom": {
+        "related": [
+          "rec-2013-radio-ada-songor-lagoon",
+          "rec-2021-joynews-salt-money-and-power",
+          "rec-2026-songor-salt-bonikope",
+          "flm-radio-ada",
+          "crf-ada-salt-winning",
+          "nat-volta-river",
+          "nat-sea-turtles"
+        ]
+      }
     },
     {
       "id": "nat-wli-falls",
@@ -4356,7 +5126,18 @@
           "url": "https://www.wikidata.org/wiki/Q15560122"
         }
       ],
-      "url": "https://ghanacommons.org/nature/wli-falls/"
+      "url": "https://ghanacommons.org/nature/wli-falls/",
+      "linkedFrom": {
+        "related": [
+          "rec-trek-sikaman-wli-falls",
+          "nat-tagbo-falls",
+          "nat-akaa-falls",
+          "pln-likpe-todome",
+          "pln-mount-afadja",
+          "pln-mount-aduadu",
+          "pln-agumatsa-range"
+        ]
+      }
     },
     {
       "id": "nat-tagbo-falls",
@@ -4387,7 +5168,19 @@
           "url": "https://en.wikipedia.org/wiki/Tagbo_Falls"
         }
       ],
-      "url": "https://ghanacommons.org/nature/tagbo-falls/"
+      "externalIds": {
+        "wikidata": "Q980134",
+        "geonames": "6942017"
+      },
+      "url": "https://ghanacommons.org/nature/tagbo-falls/",
+      "linkedFrom": {
+        "related": [
+          "fest-tsikeke-za",
+          "rec-2023-real-kente-tagbo-falls",
+          "rec-2012-tagbo-falls-video",
+          "nat-wli-falls"
+        ]
+      }
     },
     {
       "id": "nat-the-sea",
@@ -4496,7 +5289,29 @@
           "url": "https://archive.org/details/dictionaryofasan00chriuoft"
         }
       ],
-      "url": "https://ghanacommons.org/nature/the-sea/"
+      "url": "https://ghanacommons.org/nature/the-sea/",
+      "linkedFrom": {
+        "related": [
+          "sto-gold-coast-why-the-sea-turtle-beats-its-breast",
+          "rec-1958-nfb-family-of-ghana",
+          "rec-2025-france24-keta-fort-prinzenstein",
+          "rec-2023-bbc-fuveme-sinking-villages",
+          "rec-2025-dw-day-with-fisherman-nii-aryeetey",
+          "rec-2017-ga-fisherman-labadi",
+          "nat-volta-river",
+          "nat-pra-river",
+          "nat-ankobra-river",
+          "nat-densu-river",
+          "nat-tano-river",
+          "nat-keta-lagoon",
+          "nat-sakumo-lagoon",
+          "nat-songor-lagoon",
+          "nat-sea-turtles",
+          "nat-cape-three-points-marine-area",
+          "nat-sardinella",
+          "nat-whales-and-dolphins"
+        ]
+      }
     },
     {
       "id": "nat-asantemanso",
@@ -4552,7 +5367,34 @@
           "url": "https://fr.wikipedia.org/wiki/Asantemanso"
         }
       ],
-      "url": "https://ghanacommons.org/nature/asantemanso/"
+      "url": "https://ghanacommons.org/nature/asantemanso/",
+      "linkedFrom": {
+        "related": [
+          "ppl-juaben",
+          "ppl-essumeja",
+          "ppl-kokofu",
+          "ppl-nsuta",
+          "fest-nkyidwo",
+          "sto-asante-the-people-who-came-out-of-the-ground-at-asantemanso",
+          "rec-2024-essumejahene-asantemanso-rites",
+          "kng-asumegya",
+          "kng-bekwai",
+          "kng-juaben",
+          "kng-kokofu",
+          "kng-kumawu",
+          "kng-nsuta",
+          "kng-agogo",
+          "nat-abusua-animals",
+          "nat-leopard",
+          "nat-jachie-sacred-grove",
+          "his-kintampo-complex",
+          "pln-kumawu",
+          "pln-kokofu",
+          "pln-juaben",
+          "pln-asumegya",
+          "pln-asaman"
+        ]
+      }
     },
     {
       "id": "nat-jachie-sacred-grove",
@@ -4633,7 +5475,12 @@
           "url": "https://www.grocentre.is/static/gro/publication/743/document/Master%20Thesis%20Final%20Submission%20%20Dossah%202021.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/nature/gua-koo-sacred-grove/"
+      "url": "https://ghanacommons.org/nature/gua-koo-sacred-grove/",
+      "linkedFrom": {
+        "related": [
+          "nat-densu-river"
+        ]
+      }
     },
     {
       "id": "nat-jaagbo-sacred-grove",
@@ -4698,7 +5545,15 @@
           "url": "https://sacredland.org/jachie-jaagbo-groves-ghana-africa/"
         }
       ],
-      "url": "https://ghanacommons.org/nature/jaagbo-sacred-grove/"
+      "url": "https://ghanacommons.org/nature/jaagbo-sacred-grove/",
+      "linkedFrom": {
+        "related": [
+          "nat-klusikya-sacred-grove",
+          "nat-dakurgli-sacred-grove",
+          "nat-gazali-sacred-grove",
+          "nat-kpasogu-sacred-grove"
+        ]
+      }
     },
     {
       "id": "nat-klusikya-sacred-grove",
@@ -4748,7 +5603,14 @@
           "url": "https://www.openstreetmap.org/node/2279830566"
         }
       ],
-      "url": "https://ghanacommons.org/nature/klusikya-sacred-grove/"
+      "url": "https://ghanacommons.org/nature/klusikya-sacred-grove/",
+      "linkedFrom": {
+        "related": [
+          "nat-jaagbo-sacred-grove",
+          "nat-dakurgli-sacred-grove",
+          "nat-gazali-sacred-grove"
+        ]
+      }
     },
     {
       "id": "nat-porcupine",
@@ -4837,7 +5699,23 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/porcupine/"
+      "url": "https://ghanacommons.org/nature/porcupine/",
+      "linkedFrom": {
+        "related": [
+          "plc-baba-yara-stadium",
+          "sto-asante-how-the-hoe-came-to-ashanti",
+          "spt-2001-accra-stadium-disaster",
+          "spt-real-republikans",
+          "spt-robert-mensah",
+          "spt-1970-kotoko-african-champions",
+          "spt-1983-kotoko-african-champions",
+          "spt-malik-jabir",
+          "lif-asafu-adjaye",
+          "nat-grasscutter",
+          "clo-kotoko",
+          "pln-nkrankwanta"
+        ]
+      }
     },
     {
       "id": "nat-grasscutter",
@@ -4903,7 +5781,13 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/grasscutter/"
+      "url": "https://ghanacommons.org/nature/grasscutter/",
+      "linkedFrom": {
+        "related": [
+          "food-grasscutter",
+          "nat-giant-pouched-rat"
+        ]
+      }
     },
     {
       "id": "nat-tree-pangolin",
@@ -4958,7 +5842,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/nature/tree-pangolin/"
+      "url": "https://ghanacommons.org/nature/tree-pangolin/",
+      "linkedFrom": {
+        "related": [
+          "nat-bawdie-arboretum"
+        ]
+      }
     },
     {
       "id": "nat-maxwells-duiker",
@@ -5024,7 +5913,13 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/maxwells-duiker/"
+      "url": "https://ghanacommons.org/nature/maxwells-duiker/",
+      "linkedFrom": {
+        "related": [
+          "nat-black-duiker",
+          "nat-yellow-backed-duiker"
+        ]
+      }
     },
     {
       "id": "nat-giant-african-snail",
@@ -5155,7 +6050,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/nature/common-agama/"
+      "url": "https://ghanacommons.org/nature/common-agama/",
+      "linkedFrom": {
+        "related": [
+          "nat-chameleon"
+        ]
+      }
     },
     {
       "id": "nat-chameleon",
@@ -5220,7 +6120,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/nature/chameleon/"
+      "url": "https://ghanacommons.org/nature/chameleon/",
+      "linkedFrom": {
+        "related": [
+          "nat-common-agama"
+        ]
+      }
     },
     {
       "id": "nat-crab",
@@ -5270,7 +6175,12 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/nature/crab/"
+      "url": "https://ghanacommons.org/nature/crab/",
+      "linkedFrom": {
+        "related": [
+          "nat-otter"
+        ]
+      }
     },
     {
       "id": "nat-bongo",
@@ -5304,7 +6214,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/bongo/"
+      "url": "https://ghanacommons.org/nature/bongo/",
+      "linkedFrom": {
+        "related": [
+          "nat-sitatunga"
+        ]
+      }
     },
     {
       "id": "nat-sitatunga",
@@ -5347,7 +6262,12 @@
           "license": "No licence stated; credited to Ramsar Sites Information Service"
         }
       ],
-      "url": "https://ghanacommons.org/nature/sitatunga/"
+      "url": "https://ghanacommons.org/nature/sitatunga/",
+      "linkedFrom": {
+        "related": [
+          "nat-bongo"
+        ]
+      }
     },
     {
       "id": "nat-lion",
@@ -5422,7 +6342,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/nature/lion/"
+      "url": "https://ghanacommons.org/nature/lion/",
+      "linkedFrom": {
+        "related": [
+          "nat-african-civet",
+          "nat-mole-national-park",
+          "nat-serval"
+        ]
+      }
     },
     {
       "id": "nat-spotted-hyena",
@@ -5514,7 +6441,12 @@
           "license": "No licence stated; credited to IUCN"
         }
       ],
-      "url": "https://ghanacommons.org/nature/spotted-hyena/"
+      "url": "https://ghanacommons.org/nature/spotted-hyena/",
+      "linkedFrom": {
+        "related": [
+          "nat-mole-national-park"
+        ]
+      }
     },
     {
       "id": "nat-african-civet",
@@ -5588,7 +6520,12 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/african-civet/"
+      "url": "https://ghanacommons.org/nature/african-civet/",
+      "linkedFrom": {
+        "related": [
+          "nat-lion"
+        ]
+      }
     },
     {
       "id": "nat-honey-badger",
@@ -5705,7 +6642,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/roloway-monkey/"
+      "url": "https://ghanacommons.org/nature/roloway-monkey/",
+      "linkedFrom": {
+        "related": [
+          "nat-kakum-national-park",
+          "nat-ankasa-conservation-area",
+          "nat-bia-national-park",
+          "nat-white-naped-mangabey"
+        ]
+      }
     },
     {
       "id": "nat-white-naped-mangabey",
@@ -5737,7 +6682,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/white-naped-mangabey/"
+      "url": "https://ghanacommons.org/nature/white-naped-mangabey/",
+      "linkedFrom": {
+        "related": [
+          "nat-roloway-monkey"
+        ]
+      }
     },
     {
       "id": "nat-olive-colobus",
@@ -5781,7 +6731,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/nature/olive-colobus/"
+      "url": "https://ghanacommons.org/nature/olive-colobus/",
+      "linkedFrom": {
+        "related": [
+          "nat-waldrons-red-colobus"
+        ]
+      }
     },
     {
       "id": "nat-potto",
@@ -5880,7 +6835,38 @@
           "license": "No licence stated; credited to IUCN"
         }
       ],
-      "url": "https://ghanacommons.org/nature/mole-national-park/"
+      "url": "https://ghanacommons.org/nature/mole-national-park/",
+      "linkedFrom": {
+        "related": [
+          "rec-xc-954825-red-billed-hornbill-mole",
+          "nat-leopard",
+          "nat-elephant",
+          "nat-lion",
+          "nat-african-civet",
+          "nat-gbele-resource-reserve",
+          "nat-olive-baboon",
+          "nat-patas-monkey",
+          "nat-roan-antelope",
+          "nat-hartebeest",
+          "nat-waterbuck",
+          "nat-warthog",
+          "nat-aardvark",
+          "nat-papao",
+          "nat-african-birch",
+          "nat-kob",
+          "nat-kparia-falls",
+          "nat-polzen-falls",
+          "nat-honey-bee",
+          "nat-slender-snouted-crocodile",
+          "nat-oribi",
+          "nat-bushbuck",
+          "nat-carmine-bee-eater",
+          "nat-saddle-billed-stork",
+          "nat-serval",
+          "nat-mongoose",
+          "pln-mognori"
+        ]
+      }
     },
     {
       "id": "nat-gbele-resource-reserve",
@@ -5925,7 +6911,18 @@
           "license": "No licence stated; credited to IUCN"
         }
       ],
-      "url": "https://ghanacommons.org/nature/gbele-resource-reserve/"
+      "url": "https://ghanacommons.org/nature/gbele-resource-reserve/",
+      "linkedFrom": {
+        "related": [
+          "nat-olive-baboon",
+          "nat-patas-monkey",
+          "nat-roan-antelope",
+          "nat-hartebeest",
+          "nat-waterbuck",
+          "nat-warthog",
+          "nat-kulpawn-river"
+        ]
+      }
     },
     {
       "id": "nat-kalakpa-resource-reserve",
@@ -5965,7 +6962,13 @@
           "license": "No licence stated; credited to IUCN"
         }
       ],
-      "url": "https://ghanacommons.org/nature/kalakpa-resource-reserve/"
+      "url": "https://ghanacommons.org/nature/kalakpa-resource-reserve/",
+      "linkedFrom": {
+        "related": [
+          "nat-olive-baboon",
+          "pln-mount-adaklu"
+        ]
+      }
     },
     {
       "id": "nat-bomfobiri-wildlife-sanctuary",
@@ -6009,7 +7012,17 @@
           "license": "No licence stated; credited to IUCN"
         }
       ],
-      "url": "https://ghanacommons.org/nature/bomfobiri-wildlife-sanctuary/"
+      "externalIds": {
+        "wikidata": "Q891947"
+      },
+      "url": "https://ghanacommons.org/nature/bomfobiri-wildlife-sanctuary/",
+      "linkedFrom": {
+        "related": [
+          "nat-red-river-hog",
+          "nat-white-necked-rockfowl",
+          "nat-acheampong-weed"
+        ]
+      }
     },
     {
       "id": "nat-achimota-forest",
@@ -6046,6 +7059,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q112093154"
+      },
       "url": "https://ghanacommons.org/nature/achimota-forest/"
     },
     {
@@ -6077,7 +7093,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/krokosua-hills-forest-reserve/"
+      "externalIds": {
+        "wikidata": "Q6438811"
+      },
+      "url": "https://ghanacommons.org/nature/krokosua-hills-forest-reserve/",
+      "linkedFrom": {
+        "related": [
+          "nat-chimpanzee"
+        ]
+      }
     },
     {
       "id": "nat-chimpanzee",
@@ -6126,7 +7150,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/nature/chimpanzee/"
+      "url": "https://ghanacommons.org/nature/chimpanzee/",
+      "linkedFrom": {
+        "related": [
+          "nat-krokosua-hills-forest-reserve",
+          "nat-ayum-forest-reserve",
+          "nat-mamiri-forest-reserve",
+          "nat-tano-nimri-forest-reserve"
+        ]
+      }
     },
     {
       "id": "nat-waldrons-red-colobus",
@@ -6169,7 +7201,12 @@
           "license": "No licence stated; credited to IUCN"
         }
       ],
-      "url": "https://ghanacommons.org/nature/waldrons-red-colobus/"
+      "url": "https://ghanacommons.org/nature/waldrons-red-colobus/",
+      "linkedFrom": {
+        "related": [
+          "nat-bia-national-park"
+        ]
+      }
     },
     {
       "id": "nat-olive-baboon",
@@ -6230,7 +7267,13 @@
           "license": "No licence stated; credited to Ghana Wildlife Division"
         }
       ],
-      "url": "https://ghanacommons.org/nature/olive-baboon/"
+      "url": "https://ghanacommons.org/nature/olive-baboon/",
+      "linkedFrom": {
+        "related": [
+          "nat-patas-monkey",
+          "nat-african-ebony"
+        ]
+      }
     },
     {
       "id": "nat-patas-monkey",
@@ -6293,7 +7336,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/nature/patas-monkey/"
+      "url": "https://ghanacommons.org/nature/patas-monkey/",
+      "linkedFrom": {
+        "related": [
+          "nat-lesser-spot-nosed-monkey"
+        ]
+      }
     },
     {
       "id": "nat-lesser-spot-nosed-monkey",
@@ -6390,7 +7438,13 @@
           "license": "No licence stated; credited to IUCN"
         }
       ],
-      "url": "https://ghanacommons.org/nature/roan-antelope/"
+      "url": "https://ghanacommons.org/nature/roan-antelope/",
+      "linkedFrom": {
+        "related": [
+          "nat-gbele-resource-reserve",
+          "pln-challu"
+        ]
+      }
     },
     {
       "id": "nat-hartebeest",
@@ -6494,7 +7548,12 @@
           "license": "No licence stated; credited to IUCN"
         }
       ],
-      "url": "https://ghanacommons.org/nature/waterbuck/"
+      "url": "https://ghanacommons.org/nature/waterbuck/",
+      "linkedFrom": {
+        "related": [
+          "nat-kob"
+        ]
+      }
     },
     {
       "id": "nat-warthog",
@@ -6548,7 +7607,13 @@
           "license": "No licence stated; credited to Ghana Wildlife Division"
         }
       ],
-      "url": "https://ghanacommons.org/nature/warthog/"
+      "url": "https://ghanacommons.org/nature/warthog/",
+      "linkedFrom": {
+        "related": [
+          "sto-akan-lazy-anansi",
+          "nat-red-river-hog"
+        ]
+      }
     },
     {
       "id": "nat-red-river-hog",
@@ -6603,7 +7668,12 @@
           "license": "No licence stated; credited to IUCN"
         }
       ],
-      "url": "https://ghanacommons.org/nature/red-river-hog/"
+      "url": "https://ghanacommons.org/nature/red-river-hog/",
+      "linkedFrom": {
+        "related": [
+          "nat-warthog"
+        ]
+      }
     },
     {
       "id": "nat-aardvark",
@@ -6697,7 +7767,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/nature/black-duiker/"
+      "url": "https://ghanacommons.org/nature/black-duiker/",
+      "linkedFrom": {
+        "related": [
+          "nat-yellow-backed-duiker"
+        ]
+      }
     },
     {
       "id": "nat-alstonia",
@@ -6760,7 +7835,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/alstonia/"
+      "url": "https://ghanacommons.org/nature/alstonia/",
+      "linkedFrom": {
+        "related": [
+          "nat-cryptolepis",
+          "nat-rauvolfia"
+        ]
+      }
     },
     {
       "id": "nat-wawa",
@@ -6821,7 +7902,13 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/wawa/"
+      "url": "https://ghanacommons.org/nature/wawa/",
+      "linkedFrom": {
+        "related": [
+          "nat-african-mahogany",
+          "nat-ofram"
+        ]
+      }
     },
     {
       "id": "nat-african-mahogany",
@@ -6911,7 +7998,14 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/african-mahogany/"
+      "url": "https://ghanacommons.org/nature/african-mahogany/",
+      "linkedFrom": {
+        "related": [
+          "nat-kakum-national-park",
+          "nat-sapele",
+          "nat-african-grape"
+        ]
+      }
     },
     {
       "id": "nat-ofram",
@@ -6962,7 +8056,12 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/ofram/"
+      "url": "https://ghanacommons.org/nature/ofram/",
+      "linkedFrom": {
+        "related": [
+          "nat-emire"
+        ]
+      }
     },
     {
       "id": "nat-emire",
@@ -7012,7 +8111,12 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/emire/"
+      "url": "https://ghanacommons.org/nature/emire/",
+      "linkedFrom": {
+        "related": [
+          "nat-ofram"
+        ]
+      }
     },
     {
       "id": "nat-kokrodua",
@@ -7055,7 +8159,12 @@
           "license": "No licence stated; credited to IUCN"
         }
       ],
-      "url": "https://ghanacommons.org/nature/kokrodua/"
+      "url": "https://ghanacommons.org/nature/kokrodua/",
+      "linkedFrom": {
+        "related": [
+          "nat-bobiri-forest-reserve"
+        ]
+      }
     },
     {
       "id": "nat-griffonia",
@@ -7095,7 +8204,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/griffonia/"
+      "url": "https://ghanacommons.org/nature/griffonia/",
+      "linkedFrom": {
+        "related": [
+          "nat-chewing-sticks"
+        ]
+      }
     },
     {
       "id": "nat-cryptolepis",
@@ -7133,7 +8247,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/cryptolepis/"
+      "url": "https://ghanacommons.org/nature/cryptolepis/",
+      "linkedFrom": {
+        "related": [
+          "nat-akuamma",
+          "nat-rauvolfia"
+        ]
+      }
     },
     {
       "id": "nat-akuamma",
@@ -7256,7 +8376,18 @@
           "license": "CC BY-NC-ND 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/chewing-sticks/"
+      "url": "https://ghanacommons.org/nature/chewing-sticks/",
+      "linkedFrom": {
+        "related": [
+          "nat-griffonia",
+          "nat-papao",
+          "nat-ekki",
+          "nat-african-birch",
+          "nat-african-ebony",
+          "pln-tweapease",
+          "pln-badu"
+        ]
+      }
     },
     {
       "id": "nat-brimstone-tree",
@@ -7321,7 +8452,15 @@
           "license": "No licence stated; credited to Journal of Parasitology Research, via Europe PMC"
         }
       ],
-      "url": "https://ghanacommons.org/nature/brimstone-tree/"
+      "url": "https://ghanacommons.org/nature/brimstone-tree/",
+      "linkedFrom": {
+        "related": [
+          "nat-camwood",
+          "nat-gara-indigo",
+          "nat-african-grape",
+          "clo-adinkra-funeral-colours"
+        ]
+      }
     },
     {
       "id": "nat-camwood",
@@ -7372,7 +8511,14 @@
           "license": "CC BY-NC-ND 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/camwood/"
+      "url": "https://ghanacommons.org/nature/camwood/",
+      "linkedFrom": {
+        "related": [
+          "nat-brimstone-tree",
+          "nat-gara-indigo",
+          "nat-african-grape"
+        ]
+      }
     },
     {
       "id": "nat-rauvolfia",
@@ -7788,7 +8934,65 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/nature/spider/"
+      "url": "https://ghanacommons.org/nature/spider/",
+      "linkedFrom": {
+        "related": [
+          "art-adinkra-ananse-ntentan",
+          "sto-asante-how-wisdom-came-among-the-tribe",
+          "sto-asante-how-the-hoe-came-to-ashanti",
+          "sto-asante-how-the-cock-got-a-pointed-mouth",
+          "sto-asante-how-the-sky-gods-stories-became-spider-stories",
+          "sto-asante-how-children-were-first-whipped",
+          "sto-asante-how-ananses-hinder-part-became-big",
+          "sto-asante-why-evil-is-done-by-night-and-cases-heard-by-day",
+          "sto-asante-how-diseases-came-among-the-tribe",
+          "sto-asante-how-contradiction-came-among-the-tribe",
+          "sto-asante-why-the-cat-lies-on-a-cushion-and-the-dog-in-the-ashes",
+          "sto-asante-how-the-spider-got-a-bald-head",
+          "sto-asante-why-we-do-not-repeat-sleeping-mat-confidences",
+          "sto-asante-how-kwaku-ananse-got-aso-in-marriage",
+          "sto-asante-why-ananse-runs-on-the-surface-of-the-water",
+          "sto-asante-if-anyone-asks-you-to-help-with-work-help-him",
+          "sto-asante-how-the-elephants-went-to-the-long-grass-country",
+          "sto-asante-how-toothache-and-birds-came-into-the-tribe",
+          "sto-asante-how-the-elephants-bottom-became-small",
+          "sto-asante-how-spear-grass-came-into-the-tribe",
+          "sto-asante-how-ananse-went-up-on-the-rafters",
+          "sto-asante-how-the-cricket-got-his-teeth-burned",
+          "sto-asante-the-turaco-did-not-go-to-ananse-for-a-loan",
+          "sto-asante-ananse-went-in-search-of-a-fool",
+          "sto-asante-how-ananse-became-poor",
+          "sto-asante-you-are-as-wonderful-as-ananse",
+          "sto-asante-we-do-not-leave-an-elephant-to-throw-a-stone-at-a-wren",
+          "rec-2026-ekumfi-atwa-kodzi-part-3",
+          "rec-2021-ananse-why-the-vulture-is-on-the-middens",
+          "rec-2021-ananse-when-the-vulture-speaks-with-the-hyena",
+          "rec-2014-all-stories-belong-to-ananse",
+          "rec-2023-mta-tete-adankomasem",
+          "rec-2011-ambolley-kwaku-ananse",
+          "cus-akan-anansesem",
+          "cus-dagaaba-badere-senselma",
+          "mus-concert-party",
+          "mus-akwasi-ampofo-adjei",
+          "flm-no-tears-for-ananse",
+          "flm-azali",
+          "flm-sam-aryeetey",
+          "flm-grace-omaboe",
+          "flm-concert-party",
+          "flm-axim-trio",
+          "flm-kodzidan",
+          "flm-by-the-fireside",
+          "lif-efua-sutherland",
+          "lif-peggy-appiah",
+          "lif-mohammed-ben-abdallah",
+          "lif-yaw-asare",
+          "kng-aowin",
+          "nat-lantana",
+          "clo-ananse-ntentan-print",
+          "wri-sutherland-anansewa",
+          "wri-appiah-ananse-the-spider"
+        ]
+      }
     },
     {
       "id": "nat-domestic-fowl",
@@ -7837,7 +9041,14 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/nature/domestic-fowl/"
+      "url": "https://ghanacommons.org/nature/domestic-fowl/",
+      "linkedFrom": {
+        "related": [
+          "art-kente-akokobaatan",
+          "nat-hawk",
+          "nat-guinea-fowl"
+        ]
+      }
     },
     {
       "id": "nat-hawk",
@@ -7890,7 +9101,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/hawk/"
+      "url": "https://ghanacommons.org/nature/hawk/",
+      "linkedFrom": {
+        "related": [
+          "nat-domestic-fowl"
+        ]
+      }
     },
     {
       "id": "nat-dog",
@@ -7944,7 +9160,12 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/nature/dog/"
+      "url": "https://ghanacommons.org/nature/dog/",
+      "linkedFrom": {
+        "related": [
+          "nat-cat"
+        ]
+      }
     },
     {
       "id": "nat-cat",
@@ -7992,7 +9213,12 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/nature/cat/"
+      "url": "https://ghanacommons.org/nature/cat/",
+      "linkedFrom": {
+        "related": [
+          "nat-dog"
+        ]
+      }
     },
     {
       "id": "nat-djallonke-sheep",
@@ -8034,7 +9260,13 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/nature/djallonke-sheep/"
+      "url": "https://ghanacommons.org/nature/djallonke-sheep/",
+      "linkedFrom": {
+        "related": [
+          "nat-west-african-dwarf-goat",
+          "nat-cattle"
+        ]
+      }
     },
     {
       "id": "nat-west-african-dwarf-goat",
@@ -8082,7 +9314,13 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/nature/west-african-dwarf-goat/"
+      "url": "https://ghanacommons.org/nature/west-african-dwarf-goat/",
+      "linkedFrom": {
+        "related": [
+          "nat-djallonke-sheep",
+          "nat-cattle"
+        ]
+      }
     },
     {
       "id": "nat-housefly",
@@ -8119,7 +9357,13 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/nature/housefly/"
+      "url": "https://ghanacommons.org/nature/housefly/",
+      "linkedFrom": {
+        "related": [
+          "nat-ants",
+          "nat-tsetse-fly"
+        ]
+      }
     },
     {
       "id": "nat-ants",
@@ -8158,7 +9402,13 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/nature/ants/"
+      "url": "https://ghanacommons.org/nature/ants/",
+      "linkedFrom": {
+        "related": [
+          "sto-anlo-eyevi-the-borrowed-feathers-and-the-termites-gifts",
+          "nat-housefly"
+        ]
+      }
     },
     {
       "id": "nat-dakurgli-sacred-grove",
@@ -8211,7 +9461,17 @@
           "license": "No licence stated; credited to UNU Land Restoration Training Programme, Iceland (GRÓ)"
         }
       ],
-      "url": "https://ghanacommons.org/nature/dakurgli-sacred-grove/"
+      "url": "https://ghanacommons.org/nature/dakurgli-sacred-grove/",
+      "linkedFrom": {
+        "related": [
+          "nat-gazali-sacred-grove",
+          "nat-kpasogu-sacred-grove",
+          "nat-camels-foot",
+          "nat-black-plum",
+          "nat-teak",
+          "nat-sweet-dattock"
+        ]
+      }
     },
     {
       "id": "nat-gazali-sacred-grove",
@@ -8246,7 +9506,12 @@
           "license": "No licence stated; credited to UNU Land Restoration Training Programme, Iceland (GRÓ)"
         }
       ],
-      "url": "https://ghanacommons.org/nature/gazali-sacred-grove/"
+      "url": "https://ghanacommons.org/nature/gazali-sacred-grove/",
+      "linkedFrom": {
+        "related": [
+          "nat-dakurgli-sacred-grove"
+        ]
+      }
     },
     {
       "id": "nat-kpasogu-sacred-grove",
@@ -8282,7 +9547,14 @@
           "license": "No licence stated; credited to UNU Land Restoration Training Programme, Iceland (GRÓ)"
         }
       ],
-      "url": "https://ghanacommons.org/nature/kpasogu-sacred-grove/"
+      "url": "https://ghanacommons.org/nature/kpasogu-sacred-grove/",
+      "linkedFrom": {
+        "related": [
+          "nat-dakurgli-sacred-grove",
+          "nat-black-plum",
+          "nat-sweet-dattock"
+        ]
+      }
     },
     {
       "id": "nat-black-volta",
@@ -8322,7 +9594,67 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/black-volta/"
+      "externalIds": {
+        "wikidata": "Q1256528",
+        "geonames": "2353927"
+      },
+      "url": "https://ghanacommons.org/nature/black-volta/",
+      "linkedFrom": {
+        "related": [
+          "ppl-birifor-lobi",
+          "ppl-mo-deg",
+          "ppl-gyaman",
+          "fest-kaka",
+          "fest-kaafo",
+          "plc-kintampo-waterfalls",
+          "sto-gonja-ndewura-jakpa",
+          "sto-dagaaba-yeng-gang-naa-wiser-than-the-chief",
+          "rec-2022-black-volta-water-and-life",
+          "cus-birifor-shrines",
+          "mus-daughters-of-glorious-jesus",
+          "lif-ndewura-jakpa",
+          "kng-bono-manso",
+          "kng-buipe",
+          "kng-wala",
+          "kng-gyaman",
+          "kng-lawra",
+          "kng-nandom",
+          "kng-wechiau",
+          "kng-mo-longoro",
+          "nat-hippopotamus",
+          "nat-bui-national-park",
+          "nat-wechiau-hippo-sanctuary",
+          "nat-white-volta",
+          "nat-kulpawn-river",
+          "nat-bui-reservoir",
+          "nat-fuller-falls",
+          "nat-sisili-river",
+          "sch-lawra-senior-high-school",
+          "his-bui-dam",
+          "his-onchocerciasis-control-1974",
+          "pln-buipe",
+          "pln-nandom",
+          "pln-lucene",
+          "pln-agbelikame",
+          "pln-ntereso",
+          "pln-tainaboi",
+          "pln-babator",
+          "pln-carpenter",
+          "pln-agbegikrom",
+          "pln-zambo",
+          "pln-kokoligu",
+          "pln-mettoh",
+          "pln-gbaliwob",
+          "pln-new-longoro",
+          "pln-yefri",
+          "pln-akanyakrom",
+          "pln-dokokyina",
+          "pln-bui",
+          "pln-ahomansia",
+          "mny-dagaaba-cowries",
+          "wri-saako-birifor-belief-system"
+        ]
+      }
     },
     {
       "id": "nat-white-volta",
@@ -8362,7 +9694,30 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/white-volta/"
+      "externalIds": {
+        "wikidata": "Q1259188",
+        "geonames": "2294066"
+      },
+      "url": "https://ghanacommons.org/nature/white-volta/",
+      "linkedFrom": {
+        "related": [
+          "plc-daboya",
+          "plc-gingana-rock-art",
+          "plc-gambaga",
+          "sto-dagomba-the-one-eyed-giant-and-the-tindana",
+          "kng-mamprugu",
+          "kng-wasipe",
+          "crf-daboya",
+          "nat-black-volta",
+          "nat-oti-river",
+          "nat-red-volta",
+          "lng-tampulma",
+          "lng-mpra",
+          "lng-mpur",
+          "his-northern-floods-2007",
+          "pln-pwalugu"
+        ]
+      }
     },
     {
       "id": "nat-oti-river",
@@ -8423,7 +9778,21 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/oti-river/"
+      "externalIds": {
+        "wikidata": "Q252472",
+        "geonames": "2364593"
+      },
+      "url": "https://ghanacommons.org/nature/oti-river/",
+      "linkedFrom": {
+        "related": [
+          "ppl-nanumba",
+          "ppl-nawuri",
+          "ppl-chala",
+          "nat-white-volta",
+          "nat-daka-river",
+          "pln-otiso"
+        ]
+      }
     },
     {
       "id": "nat-daka-river",
@@ -8453,7 +9822,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/daka-river/"
+      "externalIds": {
+        "wikidata": "Q639246",
+        "geonames": "2302047"
+      },
+      "url": "https://ghanacommons.org/nature/daka-river/",
+      "linkedFrom": {
+        "related": [
+          "nat-oti-river",
+          "pln-gulubi",
+          "pln-kulkpeni"
+        ]
+      }
     },
     {
       "id": "nat-afram-river",
@@ -8489,7 +9869,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/afram-river/"
+      "externalIds": {
+        "wikidata": "Q383620",
+        "geonames": "2305668"
+      },
+      "url": "https://ghanacommons.org/nature/afram-river/",
+      "linkedFrom": {
+        "related": [
+          "pln-nkami"
+        ]
+      }
     },
     {
       "id": "nat-ofin-river",
@@ -8548,7 +9937,25 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/ofin-river/"
+      "externalIds": {
+        "wikidata": "Q2015865",
+        "geonames": "2296445"
+      },
+      "url": "https://ghanacommons.org/nature/ofin-river/",
+      "linkedFrom": {
+        "related": [
+          "ppl-denkyira",
+          "ppl-bekwai",
+          "kng-bekwai",
+          "kng-aowin",
+          "nat-anum-river",
+          "nat-gyimi-river",
+          "nat-sisan-river",
+          "pln-offinso",
+          "pln-jukwa",
+          "pln-dunkwa-on-offin"
+        ]
+      }
     },
     {
       "id": "nat-ayensu-river",
@@ -8581,6 +9988,10 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q20088983",
+        "geonames": "2303594"
+      },
       "url": "https://ghanacommons.org/nature/ayensu-river/"
     },
     {
@@ -8612,7 +10023,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/akaa-falls/"
+      "externalIds": {
+        "wikidata": "Q106954094"
+      },
+      "url": "https://ghanacommons.org/nature/akaa-falls/",
+      "linkedFrom": {
+        "related": [
+          "nat-asenema-falls"
+        ]
+      }
     },
     {
       "id": "nat-weija-reservoir",
@@ -8649,6 +10068,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q19975535"
+      },
       "url": "https://ghanacommons.org/nature/weija-reservoir/"
     },
     {
@@ -8728,7 +10150,13 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/sea-turtles/"
+      "url": "https://ghanacommons.org/nature/sea-turtles/",
+      "linkedFrom": {
+        "related": [
+          "nat-songor-lagoon",
+          "nat-cape-three-points-marine-area"
+        ]
+      }
     },
     {
       "id": "nat-white-necked-rockfowl",
@@ -8850,7 +10278,12 @@
           "license": "No licence stated; credited to IUCN"
         }
       ],
-      "url": "https://ghanacommons.org/nature/acheampong-weed/"
+      "url": "https://ghanacommons.org/nature/acheampong-weed/",
+      "linkedFrom": {
+        "related": [
+          "nat-bomfobiri-wildlife-sanctuary"
+        ]
+      }
     },
     {
       "id": "nat-papao",
@@ -9002,7 +10435,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/raffia-palm/"
+      "url": "https://ghanacommons.org/nature/raffia-palm/",
+      "linkedFrom": {
+        "related": [
+          "nat-rattan"
+        ]
+      }
     },
     {
       "id": "nat-african-birch",
@@ -9492,7 +10930,12 @@
           "license": "CC BY-NC-ND 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/paullinia/"
+      "url": "https://ghanacommons.org/nature/paullinia/",
+      "linkedFrom": {
+        "related": [
+          "food-abemduro"
+        ]
+      }
     },
     {
       "id": "nat-trema",
@@ -9580,7 +11023,16 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/red-volta/"
+      "externalIds": {
+        "wikidata": "Q2083328",
+        "geonames": "2353926"
+      },
+      "url": "https://ghanacommons.org/nature/red-volta/",
+      "linkedFrom": {
+        "related": [
+          "nat-white-volta"
+        ]
+      }
     },
     {
       "id": "nat-kulpawn-river",
@@ -9624,7 +11076,18 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/kulpawn-river/"
+      "externalIds": {
+        "wikidata": "Q1791542",
+        "geonames": "2298929"
+      },
+      "url": "https://ghanacommons.org/nature/kulpawn-river/",
+      "linkedFrom": {
+        "related": [
+          "kng-wala",
+          "nat-sisili-river",
+          "pln-kulkpong"
+        ]
+      }
     },
     {
       "id": "nat-sene-river",
@@ -9671,7 +11134,16 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/sene-river/"
+      "externalIds": {
+        "wikidata": "Q2271165",
+        "geonames": "2295435"
+      },
+      "url": "https://ghanacommons.org/nature/sene-river/",
+      "linkedFrom": {
+        "related": [
+          "ppl-dwang"
+        ]
+      }
     },
     {
       "id": "nat-kakum-river",
@@ -9701,7 +11173,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/kakum-river/"
+      "externalIds": {
+        "wikidata": "Q130537288"
+      },
+      "url": "https://ghanacommons.org/nature/kakum-river/",
+      "linkedFrom": {
+        "related": [
+          "nat-kakum-national-park"
+        ]
+      }
     },
     {
       "id": "nat-kpong-reservoir",
@@ -9737,7 +11217,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/kpong-reservoir/"
+      "externalIds": {
+        "wikidata": "Q6435738"
+      },
+      "url": "https://ghanacommons.org/nature/kpong-reservoir/",
+      "linkedFrom": {
+        "related": [
+          "ppl-fodzoku",
+          "lif-louis-casely-hayford",
+          "his-kpong-dam-1982",
+          "mny-nkrumah-centenary-stamps"
+        ]
+      }
     },
     {
       "id": "nat-bui-reservoir",
@@ -9785,7 +11276,18 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/bui-reservoir/"
+      "externalIds": {
+        "wikidata": "Q4986338",
+        "geonames": "8051343"
+      },
+      "url": "https://ghanacommons.org/nature/bui-reservoir/",
+      "linkedFrom": {
+        "related": [
+          "rec-commons-bui-boat-ride-2025",
+          "nat-bui-national-park",
+          "nat-black-volta"
+        ]
+      }
     },
     {
       "id": "nat-tono-reservoir",
@@ -9815,6 +11317,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q16734179"
+      },
       "url": "https://ghanacommons.org/nature/tono-reservoir/"
     },
     {
@@ -9849,6 +11354,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q18344049"
+      },
       "url": "https://ghanacommons.org/nature/kumasi-zoo/"
     },
     {
@@ -9921,7 +11429,13 @@
           "license": "All rights reserved; the site shares the collection for personal study and critical citation only. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/nature/guinea-fowl/"
+      "url": "https://ghanacommons.org/nature/guinea-fowl/",
+      "linkedFrom": {
+        "related": [
+          "fest-kpini-chugu",
+          "fest-guinea-fowl-bazaar"
+        ]
+      }
     },
     {
       "id": "nat-african-rock-python",
@@ -10053,7 +11567,12 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/savannah-monitor/"
+      "url": "https://ghanacommons.org/nature/savannah-monitor/",
+      "linkedFrom": {
+        "related": [
+          "nat-nile-monitor"
+        ]
+      }
     },
     {
       "id": "nat-nile-monitor",
@@ -10103,7 +11622,12 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/nile-monitor/"
+      "url": "https://ghanacommons.org/nature/nile-monitor/",
+      "linkedFrom": {
+        "related": [
+          "nat-savannah-monitor"
+        ]
+      }
     },
     {
       "id": "nat-gaboon-viper",
@@ -10143,7 +11667,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/nature/gaboon-viper/"
+      "url": "https://ghanacommons.org/nature/gaboon-viper/",
+      "linkedFrom": {
+        "related": [
+          "nat-puff-adder"
+        ]
+      }
     },
     {
       "id": "nat-puff-adder",
@@ -10193,7 +11722,12 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/puff-adder/"
+      "url": "https://ghanacommons.org/nature/puff-adder/",
+      "linkedFrom": {
+        "related": [
+          "nat-gaboon-viper"
+        ]
+      }
     },
     {
       "id": "nat-giant-pouched-rat",
@@ -10268,7 +11802,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/nature/giant-pouched-rat/"
+      "url": "https://ghanacommons.org/nature/giant-pouched-rat/",
+      "linkedFrom": {
+        "related": [
+          "food-giant-rat"
+        ]
+      }
     },
     {
       "id": "nat-kob",
@@ -10401,7 +11940,12 @@
           "license": "No licence stated on the page; credited to the PROTA Foundation"
         }
       ],
-      "url": "https://ghanacommons.org/nature/red-silk-cotton-tree/"
+      "url": "https://ghanacommons.org/nature/red-silk-cotton-tree/",
+      "linkedFrom": {
+        "related": [
+          "food-voom"
+        ]
+      }
     },
     {
       "id": "nat-makore",
@@ -10433,7 +11977,12 @@
           "license": "No licence stated on the page; credited to the PROTA Foundation"
         }
       ],
-      "url": "https://ghanacommons.org/nature/makore/"
+      "url": "https://ghanacommons.org/nature/makore/",
+      "linkedFrom": {
+        "related": [
+          "plc-big-tree-oda"
+        ]
+      }
     },
     {
       "id": "nat-mansonia",
@@ -10660,6 +12209,9 @@
           "license": "No licence stated; credited to IUCN"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q4808886"
+      },
       "url": "https://ghanacommons.org/nature/assin-attandanso-reserve/"
     },
     {
@@ -10697,7 +12249,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/cape-three-points-marine-area/"
+      "url": "https://ghanacommons.org/nature/cape-three-points-marine-area/",
+      "linkedFrom": {
+        "related": [
+          "nat-whales-and-dolphins",
+          "pln-cape-three-points"
+        ]
+      }
     },
     {
       "id": "nat-asubima-forest-reserve",
@@ -10723,6 +12281,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q4811840"
+      },
       "url": "https://ghanacommons.org/nature/asubima-forest-reserve/"
     },
     {
@@ -10753,7 +12314,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/ayum-forest-reserve/"
+      "externalIds": {
+        "wikidata": "Q4831793"
+      },
+      "url": "https://ghanacommons.org/nature/ayum-forest-reserve/",
+      "linkedFrom": {
+        "related": [
+          "nat-bonsam-bepo-forest-reserve"
+        ]
+      }
     },
     {
       "id": "nat-bonsam-bepo-forest-reserve",
@@ -10782,7 +12351,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/bonsam-bepo-forest-reserve/"
+      "externalIds": {
+        "wikidata": "Q4942582"
+      },
+      "url": "https://ghanacommons.org/nature/bonsam-bepo-forest-reserve/",
+      "linkedFrom": {
+        "related": [
+          "nat-ayum-forest-reserve"
+        ]
+      }
     },
     {
       "id": "nat-boin-tano-forest-reserve",
@@ -10808,6 +12385,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q4938384"
+      },
       "url": "https://ghanacommons.org/nature/boin-tano-forest-reserve/"
     },
     {
@@ -10832,6 +12412,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q5305984"
+      },
       "url": "https://ghanacommons.org/nature/draw-river-forest-reserve/"
     },
     {
@@ -10858,6 +12441,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q6745691"
+      },
       "url": "https://ghanacommons.org/nature/mamiri-forest-reserve/"
     },
     {
@@ -10887,6 +12473,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q16258632"
+      },
       "url": "https://ghanacommons.org/nature/tano-nimri-forest-reserve/"
     },
     {
@@ -10914,7 +12503,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/bawdie-arboretum/"
+      "url": "https://ghanacommons.org/nature/bawdie-arboretum/",
+      "linkedFrom": {
+        "related": [
+          "nat-cinnamon"
+        ]
+      }
     },
     {
       "id": "nat-asenema-falls",
@@ -10946,7 +12540,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/asenema-falls/"
+      "url": "https://ghanacommons.org/nature/asenema-falls/",
+      "linkedFrom": {
+        "related": [
+          "nat-obosomase-falls"
+        ]
+      }
     },
     {
       "id": "nat-obosomase-falls",
@@ -10976,7 +12575,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/obosomase-falls/"
+      "url": "https://ghanacommons.org/nature/obosomase-falls/",
+      "linkedFrom": {
+        "related": [
+          "nat-asenema-falls"
+        ]
+      }
     },
     {
       "id": "nat-fuller-falls",
@@ -11004,6 +12608,10 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q24696587",
+        "geonames": "2300849"
+      },
       "url": "https://ghanacommons.org/nature/fuller-falls/"
     },
     {
@@ -11032,7 +12640,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/kparia-falls/"
+      "url": "https://ghanacommons.org/nature/kparia-falls/",
+      "linkedFrom": {
+        "related": [
+          "nat-polzen-falls"
+        ]
+      }
     },
     {
       "id": "nat-polzen-falls",
@@ -11060,7 +12673,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/polzen-falls/"
+      "url": "https://ghanacommons.org/nature/polzen-falls/",
+      "linkedFrom": {
+        "related": [
+          "nat-kparia-falls"
+        ]
+      }
     },
     {
       "id": "nat-tsenku-falls",
@@ -11092,7 +12710,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/tsenku-falls/"
+      "url": "https://ghanacommons.org/nature/tsenku-falls/",
+      "linkedFrom": {
+        "related": [
+          "plc-dodowa-forest",
+          "nat-tilapia"
+        ]
+      }
     },
     {
       "id": "nat-mim-lake",
@@ -11119,6 +12743,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q108281059"
+      },
       "url": "https://ghanacommons.org/nature/mim-lake/"
     },
     {
@@ -11167,7 +12794,16 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/todzie-river/"
+      "externalIds": {
+        "wikidata": "Q1538610",
+        "geonames": "2294524"
+      },
+      "url": "https://ghanacommons.org/nature/todzie-river/",
+      "linkedFrom": {
+        "related": [
+          "nat-avu-lagoon"
+        ]
+      }
     },
     {
       "id": "nat-sisili-river",
@@ -11215,7 +12851,18 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/sisili-river/"
+      "externalIds": {
+        "wikidata": "Q1290767",
+        "geonames": "2355484"
+      },
+      "url": "https://ghanacommons.org/nature/sisili-river/",
+      "linkedFrom": {
+        "related": [
+          "nat-white-volta",
+          "nat-kulpawn-river",
+          "his-onchocerciasis-control-1974"
+        ]
+      }
     },
     {
       "id": "nat-subin-river",
@@ -11247,7 +12894,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/subin-river/"
+      "externalIds": {
+        "wikidata": "Q140004065"
+      },
+      "url": "https://ghanacommons.org/nature/subin-river/",
+      "linkedFrom": {
+        "related": [
+          "nat-aboabo-river",
+          "nat-wiwi-river",
+          "nat-sisan-river"
+        ]
+      }
     },
     {
       "id": "nat-aboabo-river",
@@ -11280,7 +12937,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/aboabo-river/"
+      "externalIds": {
+        "wikidata": "Q140009823"
+      },
+      "url": "https://ghanacommons.org/nature/aboabo-river/",
+      "linkedFrom": {
+        "related": [
+          "nat-subin-river",
+          "nat-wiwi-river",
+          "nat-sisan-river"
+        ]
+      }
     },
     {
       "id": "nat-wiwi-river",
@@ -11316,7 +12983,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/wiwi-river/"
+      "externalIds": {
+        "wikidata": "Q139997325"
+      },
+      "url": "https://ghanacommons.org/nature/wiwi-river/",
+      "linkedFrom": {
+        "related": [
+          "nat-subin-river",
+          "nat-aboabo-river",
+          "nat-sisan-river"
+        ]
+      }
     },
     {
       "id": "nat-owabi-river",
@@ -11346,7 +13023,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/owabi-river/"
+      "externalIds": {
+        "wikidata": "Q131155222"
+      },
+      "url": "https://ghanacommons.org/nature/owabi-river/",
+      "linkedFrom": {
+        "related": [
+          "nat-owabi-wildlife-sanctuary"
+        ]
+      }
     },
     {
       "id": "nat-bia-river",
@@ -11389,7 +13074,18 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/bia-river/"
+      "externalIds": {
+        "wikidata": "Q855203",
+        "geonames": "2597123"
+      },
+      "url": "https://ghanacommons.org/nature/bia-river/",
+      "linkedFrom": {
+        "related": [
+          "nat-bia-national-park",
+          "pln-sienkyem",
+          "pln-adjoafua"
+        ]
+      }
     },
     {
       "id": "nat-anum-river",
@@ -11431,7 +13127,16 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/anum-river/"
+      "externalIds": {
+        "wikidata": "Q612445",
+        "geonames": "2304503"
+      },
+      "url": "https://ghanacommons.org/nature/anum-river/",
+      "linkedFrom": {
+        "related": [
+          "nat-bobiri-forest-reserve"
+        ]
+      }
     },
     {
       "id": "nat-tilapia",
@@ -11492,7 +13197,13 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/tilapia/"
+      "url": "https://ghanacommons.org/nature/tilapia/",
+      "linkedFrom": {
+        "related": [
+          "nat-tsenku-falls",
+          "nat-african-catfish"
+        ]
+      }
     },
     {
       "id": "nat-sardinella",
@@ -11611,7 +13322,14 @@
           "license": "CC BY 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/volta-clam/"
+      "url": "https://ghanacommons.org/nature/volta-clam/",
+      "linkedFrom": {
+        "related": [
+          "food-volta-clam",
+          "nat-mangrove-oyster",
+          "nat-volta-catfish"
+        ]
+      }
     },
     {
       "id": "nat-mangrove-oyster",
@@ -11649,7 +13367,12 @@
           "license": "CC BY 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/mangrove-oyster/"
+      "url": "https://ghanacommons.org/nature/mangrove-oyster/",
+      "linkedFrom": {
+        "related": [
+          "nat-volta-clam"
+        ]
+      }
     },
     {
       "id": "nat-talbotiella-gentii",
@@ -11690,7 +13413,12 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/talbotiella-gentii/"
+      "url": "https://ghanacommons.org/nature/talbotiella-gentii/",
+      "linkedFrom": {
+        "related": [
+          "nat-cola-boxiana"
+        ]
+      }
     },
     {
       "id": "nat-cola-boxiana",
@@ -11716,7 +13444,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/cola-boxiana/"
+      "url": "https://ghanacommons.org/nature/cola-boxiana/",
+      "linkedFrom": {
+        "related": [
+          "nat-talbotiella-gentii"
+        ]
+      }
     },
     {
       "id": "nat-ghana-mole-rat",
@@ -11789,7 +13522,12 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/volta-catfish/"
+      "url": "https://ghanacommons.org/nature/volta-catfish/",
+      "linkedFrom": {
+        "related": [
+          "nat-african-catfish"
+        ]
+      }
     },
     {
       "id": "nat-hyperolius-bobirensis",
@@ -11939,6 +13677,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q117789949"
+      },
       "url": "https://ghanacommons.org/nature/bunso-arboretum/"
     },
     {
@@ -12037,7 +13778,12 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/horse/"
+      "url": "https://ghanacommons.org/nature/horse/",
+      "linkedFrom": {
+        "related": [
+          "nat-tsetse-fly"
+        ]
+      }
     },
     {
       "id": "nat-cattle",
@@ -12118,7 +13864,14 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/cattle/"
+      "url": "https://ghanacommons.org/nature/cattle/",
+      "linkedFrom": {
+        "related": [
+          "cus-krobo-customary-marriage",
+          "dnc-toko",
+          "nat-tsetse-fly"
+        ]
+      }
     },
     {
       "id": "nat-otter",
@@ -12202,7 +13955,12 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/nature/tsetse-fly/"
+      "url": "https://ghanacommons.org/nature/tsetse-fly/",
+      "linkedFrom": {
+        "related": [
+          "nat-horse"
+        ]
+      }
     },
     {
       "id": "nat-honey-bee",
@@ -12324,7 +14082,13 @@
           "license": "No licence stated; credited to UNU Land Restoration Training Programme, Iceland (GRÓ)"
         }
       ],
-      "url": "https://ghanacommons.org/nature/teak/"
+      "url": "https://ghanacommons.org/nature/teak/",
+      "linkedFrom": {
+        "related": [
+          "nat-spanish-cedar",
+          "nat-gmelina"
+        ]
+      }
     },
     {
       "id": "nat-drum-tree",
@@ -12397,7 +14161,12 @@
           "year": "1990"
         }
       ],
-      "url": "https://ghanacommons.org/nature/rattan/"
+      "url": "https://ghanacommons.org/nature/rattan/",
+      "linkedFrom": {
+        "related": [
+          "nat-bamboo"
+        ]
+      }
     },
     {
       "id": "nat-amisa-river",
@@ -12471,6 +14240,10 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q24698130",
+        "geonames": "2305483"
+      },
       "url": "https://ghanacommons.org/nature/agrumatue-river/"
     },
     {
@@ -12521,6 +14294,9 @@
           "license": "CC0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q4784670"
+      },
       "url": "https://ghanacommons.org/nature/mo-river/"
     },
     {
@@ -12554,6 +14330,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q96380051"
+      },
       "url": "https://ghanacommons.org/nature/gyimi-river/"
     },
     {
@@ -12605,7 +14384,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/sisan-river/"
+      "externalIds": {
+        "wikidata": "Q140045003"
+      },
+      "url": "https://ghanacommons.org/nature/sisan-river/",
+      "linkedFrom": {
+        "related": [
+          "nat-aboabo-river",
+          "nat-wiwi-river"
+        ]
+      }
     },
     {
       "id": "nat-atakora-river",
@@ -12638,6 +14426,10 @@
           "license": "CC0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q4784663",
+        "geonames": "2303919"
+      },
       "url": "https://ghanacommons.org/nature/atakora-river/"
     },
     {
@@ -12678,7 +14470,12 @@
           "license": "No licence stated; credited to IUCN"
         }
       ],
-      "url": "https://ghanacommons.org/nature/dwarf-crocodile/"
+      "url": "https://ghanacommons.org/nature/dwarf-crocodile/",
+      "linkedFrom": {
+        "related": [
+          "nat-slender-snouted-crocodile"
+        ]
+      }
     },
     {
       "id": "nat-slender-snouted-crocodile",
@@ -12717,7 +14514,12 @@
           "license": "No licence stated; credited to IUCN"
         }
       ],
-      "url": "https://ghanacommons.org/nature/slender-snouted-crocodile/"
+      "url": "https://ghanacommons.org/nature/slender-snouted-crocodile/",
+      "linkedFrom": {
+        "related": [
+          "nat-dwarf-crocodile"
+        ]
+      }
     },
     {
       "id": "nat-yellow-backed-duiker",
@@ -12962,7 +14764,12 @@
           "license": "No licence stated; credited to IUCN"
         }
       ],
-      "url": "https://ghanacommons.org/nature/carmine-bee-eater/"
+      "url": "https://ghanacommons.org/nature/carmine-bee-eater/",
+      "linkedFrom": {
+        "related": [
+          "nat-saddle-billed-stork"
+        ]
+      }
     },
     {
       "id": "nat-saddle-billed-stork",
@@ -13000,7 +14807,12 @@
           "license": "No licence stated; credited to IUCN"
         }
       ],
-      "url": "https://ghanacommons.org/nature/saddle-billed-stork/"
+      "url": "https://ghanacommons.org/nature/saddle-billed-stork/",
+      "linkedFrom": {
+        "related": [
+          "nat-carmine-bee-eater"
+        ]
+      }
     },
     {
       "id": "nat-butterflies",
@@ -13122,7 +14934,12 @@
           "license": "No licence stated on the page; credited to the PROTA Foundation"
         }
       ],
-      "url": "https://ghanacommons.org/nature/bamboo/"
+      "url": "https://ghanacommons.org/nature/bamboo/",
+      "linkedFrom": {
+        "related": [
+          "pln-mesomagor"
+        ]
+      }
     },
     {
       "id": "nat-spanish-cedar",
@@ -13153,7 +14970,12 @@
           "license": "No licence stated on the page; credited to the PROTA Foundation"
         }
       ],
-      "url": "https://ghanacommons.org/nature/spanish-cedar/"
+      "url": "https://ghanacommons.org/nature/spanish-cedar/",
+      "linkedFrom": {
+        "related": [
+          "nat-gmelina"
+        ]
+      }
     },
     {
       "id": "nat-gmelina",
@@ -13183,7 +15005,12 @@
           "license": "No licence stated on the page; credited to the PROTA Foundation"
         }
       ],
-      "url": "https://ghanacommons.org/nature/gmelina/"
+      "url": "https://ghanacommons.org/nature/gmelina/",
+      "linkedFrom": {
+        "related": [
+          "nat-spanish-cedar"
+        ]
+      }
     },
     {
       "id": "nat-african-nutmeg",
@@ -13239,7 +15066,12 @@
           "license": "No licence stated on the page; credited to the PROTA Foundation"
         }
       ],
-      "url": "https://ghanacommons.org/nature/speargrass/"
+      "url": "https://ghanacommons.org/nature/speargrass/",
+      "linkedFrom": {
+        "related": [
+          "pln-pulimakom"
+        ]
+      }
     },
     {
       "id": "nat-wrapping-leaves",
@@ -13337,7 +15169,13 @@
           "license": "No licence stated on the page; credited to the PROTA Foundation"
         }
       ],
-      "url": "https://ghanacommons.org/nature/african-ebony/"
+      "url": "https://ghanacommons.org/nature/african-ebony/",
+      "linkedFrom": {
+        "related": [
+          "food-ebony-fruit",
+          "pln-gia"
+        ]
+      }
     },
     {
       "id": "nat-okoubaka",
@@ -13534,7 +15372,12 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/nature/mango/"
+      "url": "https://ghanacommons.org/nature/mango/",
+      "linkedFrom": {
+        "related": [
+          "pln-amangoase"
+        ]
+      }
     },
     {
       "id": "nat-pawpaw",

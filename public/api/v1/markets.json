@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "markets",
   "count": 31,
-  "generatedAt": "2026-12-23T23:28:35.623Z",
+  "generatedAt": "2026-12-24T01:31:50.374Z",
   "data": [
     {
       "id": "plc-agbozume",
@@ -42,7 +42,17 @@
           "url": "https://agbozumekenteweavers.org/about-us/"
         }
       ],
-      "url": "https://ghanacommons.org/markets/agbozume/"
+      "url": "https://ghanacommons.org/markets/agbozume/",
+      "linkedFrom": {
+        "related": [
+          "plc-kpetoe",
+          "plc-tafi-abuife",
+          "plc-nogokpo",
+          "rec-2023-nfb-kente-unesco-nomination",
+          "crf-ewe-kente-weaving",
+          "crf-agbozume"
+        ]
+      }
     },
     {
       "id": "plc-makola-market",
@@ -74,7 +84,150 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/makola-market/"
+      "externalIds": {
+        "wikidata": "Q6739865"
+      },
+      "url": "https://ghanacommons.org/markets/makola-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-accra-central-station",
+          "plc-abossey-okai-mosque",
+          "plc-accra-general-post-office",
+          "plc-agbogbloshie-market",
+          "plc-kaneshie-market",
+          "plc-kantamanto-market",
+          "rec-1961-movietone-royal-tour-cuts-1",
+          "rec-1961-pathe-accra-acclaims-queen",
+          "spt-samuel-takyi",
+          "flm-kejetia-vs-makola",
+          "lif-jerry-rawlings",
+          "crf-wax-print-making",
+          "his-boycott-1948",
+          "his-makola-demolition-1979",
+          "wrd-kalabule",
+          "wrd-husband",
+          "wrd-kayayei",
+          "clo-akyekyedee-akyi",
+          "clo-akonfem",
+          "clo-efie-mmosea",
+          "clo-ahwedepo",
+          "clo-highlife-print",
+          "clo-bonsu",
+          "clo-gramophone",
+          "clo-sika-wo-ntaban",
+          "clo-se-wobeka-me-ho-asem",
+          "clo-nsubura",
+          "clo-akofena-print",
+          "clo-sitea-bekum-droba",
+          "clo-akuffo",
+          "clo-kotoko",
+          "clo-abc-print",
+          "clo-konko-ahaban",
+          "clo-owuo-atwedee",
+          "clo-ahenfie",
+          "clo-okwan-a-yereko",
+          "clo-krakas",
+          "clo-nyame-bekyere",
+          "clo-abofra-bo-nwa",
+          "clo-afe-bi-ye-asane",
+          "clo-kwadusa",
+          "clo-aniwa",
+          "clo-okunu-pa",
+          "clo-yaw-donkor",
+          "clo-ses-botlos",
+          "clo-dua-koro",
+          "clo-wadoe-nti",
+          "clo-obaatampa-wode-yen-gyaa-hwan",
+          "clo-ani-bere-print",
+          "clo-obiara-ba-nye",
+          "clo-salad",
+          "clo-ama-serwaa",
+          "clo-yeade-kesee",
+          "clo-mako-nyinaa",
+          "clo-se-asa",
+          "clo-ananse-ntentan-print",
+          "clo-odehyee-nsu",
+          "clo-odo-blade",
+          "clo-akoko-baatan-ne-ne-mma",
+          "clo-papaye-asa",
+          "clo-ahwene-pa-nkasa",
+          "clo-dee-onyame-aye",
+          "clo-obaa-pa",
+          "clo-senchi-bridge",
+          "clo-wafa-me-nwa",
+          "clo-abankaba",
+          "clo-aben-wo-ha",
+          "clo-awaree-nni-taem",
+          "clo-awuo-ye",
+          "clo-kumkum-bhagya",
+          "clo-wosere-kyere-me-kwa",
+          "clo-mede-me-se",
+          "clo-konkonsani-bebre",
+          "clo-aboa-bi-beka-wo",
+          "clo-wo-nsa-akyi",
+          "clo-obaatan-na-onim",
+          "clo-ketepa",
+          "clo-nsasawa",
+          "clo-meho-yefe",
+          "clo-enka-me-nhye",
+          "clo-woko-awaree-bisa",
+          "clo-nkrumah-pencil",
+          "clo-koforidua-flowers",
+          "clo-adukuro-mu-nsuo",
+          "clo-odehyee-kyiniie",
+          "clo-blocks",
+          "clo-nipa-tire",
+          "clo-huhuuhu",
+          "clo-achimota-print",
+          "clo-ada-asafotufiam-print",
+          "clo-mecca-print",
+          "clo-gbedzevo",
+          "clo-suklikpe",
+          "clo-gabati",
+          "clo-xexemeleve",
+          "clo-nutsumenyeaziwoklenao",
+          "clo-biaafeameta",
+          "clo-klogo",
+          "clo-hagla",
+          "clo-nutsunyuimakpode",
+          "clo-agbeno-xevi",
+          "clo-kplokowome",
+          "clo-yevuba",
+          "clo-ale-nku",
+          "clo-atrakpui",
+          "clo-ebunuto-nu",
+          "clo-deafeamekpo",
+          "clo-tro-gbo",
+          "clo-ginger",
+          "clo-makeva",
+          "clo-felicia",
+          "clo-angelina",
+          "clo-abobotolegome",
+          "clo-xevivo",
+          "clo-ewe-plain-cloths",
+          "clo-tsigavo",
+          "clo-vumedo",
+          "clo-abee-makola",
+          "clo-shito",
+          "clo-akpaki-ke-enaano",
+          "clo-mango-leaves",
+          "clo-ye-kasa-wu",
+          "clo-sanga-do",
+          "clo-koli",
+          "clo-ludu-dice",
+          "clo-lipstick",
+          "clo-city-hotel",
+          "clo-akosombo-kanea",
+          "clo-oboo-fa-dadee-fa",
+          "clo-fellow-ghanaians",
+          "clo-printex",
+          "clo-naming-wax-prints",
+          "clo-classic-and-contemporary-prints",
+          "pln-makola",
+          "mny-heritage-one-cedi",
+          "wri-hendriks-makola-market-queens"
+        ]
+      }
     },
     {
       "id": "plc-kotokuraba-market",
@@ -107,7 +260,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/kotokuraba-market/"
+      "externalIds": {
+        "wikidata": "Q111084782"
+      },
+      "url": "https://ghanacommons.org/markets/kotokuraba-market/",
+      "linkedFrom": {
+        "related": [
+          "trn-tantri-station",
+          "pln-cape-coast",
+          "wri-asante-helbrecht-market-redevelopment"
+        ]
+      }
     },
     {
       "id": "plc-takoradi-market-circle",
@@ -138,7 +301,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/takoradi-market-circle/"
+      "externalIds": {
+        "wikidata": "Q7678481"
+      },
+      "url": "https://ghanacommons.org/markets/takoradi-market-circle/",
+      "linkedFrom": {
+        "related": [
+          "plc-takoradi-harbour",
+          "trn-takoradi-market-circle-station",
+          "pln-takoradi",
+          "wri-asante-helbrecht-market-redevelopment"
+        ]
+      }
     },
     {
       "id": "plc-koforidua-bead-market",
@@ -178,7 +352,19 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/markets/koforidua-bead-market/"
+      "url": "https://ghanacommons.org/markets/koforidua-bead-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-jackson-park-koforidua",
+          "plc-agomanya-market",
+          "plc-boti-falls-umbrella-rock",
+          "trn-koforidua-station",
+          "crf-krobo-powder-glass-beads",
+          "clo-koli",
+          "pln-koforidua",
+          "wri-francis-where-beads-are-loved"
+        ]
+      }
     },
     {
       "id": "plc-agomanya-market",
@@ -222,7 +408,17 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/markets/agomanya-market/"
+      "url": "https://ghanacommons.org/markets/agomanya-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-koforidua-bead-market",
+          "plc-asesewa-market",
+          "rec-2025-traditional-bead-making-ghana",
+          "crf-krobo-powder-glass-beads",
+          "crf-odumase-krobo",
+          "wri-francis-where-beads-are-loved"
+        ]
+      }
     },
     {
       "id": "plc-kejetia-market",
@@ -270,7 +466,101 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/markets/kejetia-market/"
+      "externalIds": {
+        "wikidata": "Q6385318"
+      },
+      "url": "https://ghanacommons.org/markets/kejetia-market/",
+      "linkedFrom": {
+        "related": [
+          "rec-aodl-tailors-imam-kumasi",
+          "trn-kejetia-station",
+          "flm-kumawood",
+          "flm-kejetia-vs-makola",
+          "nat-chewing-sticks",
+          "clo-akyekyedee-akyi",
+          "clo-akonfem",
+          "clo-efie-mmosea",
+          "clo-ahwedepo",
+          "clo-highlife-print",
+          "clo-bonsu",
+          "clo-gramophone",
+          "clo-sika-wo-ntaban",
+          "clo-se-wobeka-me-ho-asem",
+          "clo-nsubura",
+          "clo-akofena-print",
+          "clo-sitea-bekum-droba",
+          "clo-akuffo",
+          "clo-kotoko",
+          "clo-abc-print",
+          "clo-konko-ahaban",
+          "clo-owuo-atwedee",
+          "clo-ahenfie",
+          "clo-okwan-a-yereko",
+          "clo-krakas",
+          "clo-nyame-bekyere",
+          "clo-abofra-bo-nwa",
+          "clo-afe-bi-ye-asane",
+          "clo-kwadusa",
+          "clo-aniwa",
+          "clo-okunu-pa",
+          "clo-yaw-donkor",
+          "clo-ses-botlos",
+          "clo-dua-koro",
+          "clo-wadoe-nti",
+          "clo-obaatampa-wode-yen-gyaa-hwan",
+          "clo-ani-bere-print",
+          "clo-obiara-ba-nye",
+          "clo-salad",
+          "clo-ama-serwaa",
+          "clo-yeade-kesee",
+          "clo-mako-nyinaa",
+          "clo-se-asa",
+          "clo-ananse-ntentan-print",
+          "clo-odehyee-nsu",
+          "clo-odo-blade",
+          "clo-akoko-baatan-ne-ne-mma",
+          "clo-papaye-asa",
+          "clo-ahwene-pa-nkasa",
+          "clo-dee-onyame-aye",
+          "clo-obaa-pa",
+          "clo-senchi-bridge",
+          "clo-wafa-me-nwa",
+          "clo-abankaba",
+          "clo-aben-wo-ha",
+          "clo-awaree-nni-taem",
+          "clo-awuo-ye",
+          "clo-kumkum-bhagya",
+          "clo-wosere-kyere-me-kwa",
+          "clo-mede-me-se",
+          "clo-konkonsani-bebre",
+          "clo-aboa-bi-beka-wo",
+          "clo-wo-nsa-akyi",
+          "clo-obaatan-na-onim",
+          "clo-ketepa",
+          "clo-nsasawa",
+          "clo-meho-yefe",
+          "clo-enka-me-nhye",
+          "clo-woko-awaree-bisa",
+          "clo-nkrumah-pencil",
+          "clo-koforidua-flowers",
+          "clo-adukuro-mu-nsuo",
+          "clo-odehyee-kyiniie",
+          "clo-blocks",
+          "clo-nipa-tire",
+          "clo-huhuuhu",
+          "clo-achimota-print",
+          "clo-ada-asafotufiam-print",
+          "clo-mecca-print",
+          "clo-naming-wax-prints",
+          "clo-classic-and-contemporary-prints",
+          "pln-kumasi",
+          "pln-kejetia",
+          "wri-clark-onions-are-my-husband",
+          "wri-clark-african-market-women",
+          "wri-clark-gender-fictions",
+          "wri-asante-helbrecht-market-redevelopment"
+        ]
+      }
     },
     {
       "id": "plc-techiman-market",
@@ -307,7 +597,16 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/techiman-market/"
+      "url": "https://ghanacommons.org/markets/techiman-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-kintampo-market",
+          "plc-ejura-market",
+          "trn-techiman-station",
+          "kng-techiman",
+          "pln-techiman"
+        ]
+      }
     },
     {
       "id": "plc-agbogbloshie-market",
@@ -367,7 +666,14 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/agbogbloshie-market/"
+      "url": "https://ghanacommons.org/markets/agbogbloshie-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-kaneshie-market",
+          "arc-dk-osseo-asare",
+          "wri-imoro-agbogbloshie-migrant-traders"
+        ]
+      }
     },
     {
       "id": "plc-kaneshie-market",
@@ -406,7 +712,30 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/kaneshie-market/"
+      "externalIds": {
+        "wikidata": "Q6362038"
+      },
+      "url": "https://ghanacommons.org/markets/kaneshie-market/",
+      "linkedFrom": {
+        "related": [
+          "trn-kaneshie-station",
+          "clo-ginger",
+          "clo-abee-makola",
+          "clo-shito",
+          "clo-akpaki-ke-enaano",
+          "clo-mango-leaves",
+          "clo-ye-kasa-wu",
+          "clo-sanga-do",
+          "clo-koli",
+          "clo-ludu-dice",
+          "clo-lipstick",
+          "clo-city-hotel",
+          "clo-akosombo-kanea",
+          "clo-oboo-fa-dadee-fa",
+          "clo-fellow-ghanaians",
+          "pln-kaneshie"
+        ]
+      }
     },
     {
       "id": "plc-kantamanto-market",
@@ -444,7 +773,14 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/kantamanto-market/"
+      "url": "https://ghanacommons.org/markets/kantamanto-market/",
+      "linkedFrom": {
+        "related": [
+          "crf-wax-print-making",
+          "wrd-broni-wawu",
+          "wrd-fos"
+        ]
+      }
     },
     {
       "id": "plc-tamale-central-market",
@@ -496,7 +832,20 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/markets/tamale-central-market/"
+      "externalIds": {
+        "wikidata": "Q109650300"
+      },
+      "url": "https://ghanacommons.org/markets/tamale-central-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-yendi-market",
+          "plc-savelugu-market",
+          "plc-bolgatanga-market",
+          "plc-tamale-central-mosque",
+          "trn-tamale-main-station",
+          "pln-tamale"
+        ]
+      }
     },
     {
       "id": "plc-yendi-market",
@@ -541,7 +890,15 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/yendi-market/"
+      "url": "https://ghanacommons.org/markets/yendi-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-tamale-central-market",
+          "plc-savelugu-market",
+          "kng-dagbon",
+          "pln-yendi"
+        ]
+      }
     },
     {
       "id": "plc-savelugu-market",
@@ -580,7 +937,15 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/savelugu-market/"
+      "url": "https://ghanacommons.org/markets/savelugu-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-tamale-central-market",
+          "lif-gariba-ii",
+          "kng-savelugu",
+          "pln-savelugu"
+        ]
+      }
     },
     {
       "id": "plc-bolgatanga-market",
@@ -642,7 +1007,24 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/bolgatanga-market/"
+      "externalIds": {
+        "wikidata": "Q116198653"
+      },
+      "url": "https://ghanacommons.org/markets/bolgatanga-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-bawku-market",
+          "plc-fumbisi-market",
+          "trn-bolgatanga-station",
+          "mus-kologo",
+          "kng-zuarungu",
+          "crf-bolga-basket-weaving",
+          "crf-northern-leatherwork",
+          "crf-bolgatanga",
+          "pln-bolgatanga",
+          "arc-bolgatanga-library"
+        ]
+      }
     },
     {
       "id": "plc-bawku-market",
@@ -687,7 +1069,13 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/bawku-market/"
+      "url": "https://ghanacommons.org/markets/bawku-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-bolgatanga-market",
+          "pln-bawku"
+        ]
+      }
     },
     {
       "id": "plc-fumbisi-market",
@@ -725,7 +1113,14 @@
           "license": "CC BY-IGO"
         }
       ],
-      "url": "https://ghanacommons.org/markets/fumbisi-market/"
+      "url": "https://ghanacommons.org/markets/fumbisi-market/",
+      "linkedFrom": {
+        "related": [
+          "lif-akantigsi-afoko",
+          "pln-senta",
+          "pln-fumbisi"
+        ]
+      }
     },
     {
       "id": "plc-nandom-market",
@@ -767,7 +1162,14 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/nandom-market/"
+      "url": "https://ghanacommons.org/markets/nandom-market/",
+      "linkedFrom": {
+        "related": [
+          "kng-nandom",
+          "pln-nandom",
+          "arc-dagaaba-flat-roof-house"
+        ]
+      }
     },
     {
       "id": "plc-ho-central-market",
@@ -818,7 +1220,18 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/ho-central-market/"
+      "url": "https://ghanacommons.org/markets/ho-central-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-kpando-market",
+          "plc-dzodze-market",
+          "plc-mafi-kumase-market",
+          "trn-ho-main-station",
+          "lif-togbe-afede-xiv",
+          "pln-ho",
+          "wri-asante-helbrecht-market-redevelopment"
+        ]
+      }
     },
     {
       "id": "plc-kpando-market",
@@ -867,7 +1280,14 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/kpando-market/"
+      "url": "https://ghanacommons.org/markets/kpando-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-ho-central-market",
+          "plc-dzemeni-market",
+          "pln-kpando"
+        ]
+      }
     },
     {
       "id": "plc-dzemeni-market",
@@ -910,7 +1330,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/markets/dzemeni-market/"
+      "url": "https://ghanacommons.org/markets/dzemeni-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-kpando-market",
+          "nat-cattle",
+          "pln-fantekope"
+        ]
+      }
     },
     {
       "id": "plc-dzodze-market",
@@ -955,7 +1382,13 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/dzodze-market/"
+      "url": "https://ghanacommons.org/markets/dzodze-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-ho-central-market",
+          "pln-dzodze"
+        ]
+      }
     },
     {
       "id": "plc-mafi-kumase-market",
@@ -1044,7 +1477,17 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/markets/yeji-market/"
+      "url": "https://ghanacommons.org/markets/yeji-market/",
+      "linkedFrom": {
+        "related": [
+          "rec-2020-makango-ferry-lake-volta",
+          "mus-abele",
+          "kng-yeji",
+          "nat-lake-volta",
+          "pln-yeji",
+          "wri-ofori-volta-lake-markets"
+        ]
+      }
     },
     {
       "id": "plc-kintampo-market",
@@ -1093,7 +1536,12 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/kintampo-market/"
+      "url": "https://ghanacommons.org/markets/kintampo-market/",
+      "linkedFrom": {
+        "related": [
+          "pln-kintampo"
+        ]
+      }
     },
     {
       "id": "plc-ejura-market",
@@ -1175,7 +1623,25 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/markets/asesewa-market/"
+      "url": "https://ghanacommons.org/markets/asesewa-market/",
+      "linkedFrom": {
+        "related": [
+          "clo-ginger",
+          "clo-abee-makola",
+          "clo-shito",
+          "clo-akpaki-ke-enaano",
+          "clo-mango-leaves",
+          "clo-ye-kasa-wu",
+          "clo-sanga-do",
+          "clo-koli",
+          "clo-ludu-dice",
+          "clo-lipstick",
+          "clo-city-hotel",
+          "clo-akosombo-kanea",
+          "clo-oboo-fa-dadee-fa",
+          "clo-fellow-ghanaians"
+        ]
+      }
     },
     {
       "id": "plc-mankessim-market",
@@ -1216,7 +1682,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/markets/mankessim-market/"
+      "url": "https://ghanacommons.org/markets/mankessim-market/",
+      "linkedFrom": {
+        "related": [
+          "kng-mankessim",
+          "pln-mankessim",
+          "wri-porter-gomoa-markets-gazetteer"
+        ]
+      }
     },
     {
       "id": "plc-osu-night-market",
@@ -1263,7 +1736,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/markets/osu-night-market/"
+      "url": "https://ghanacommons.org/markets/osu-night-market/",
+      "linkedFrom": {
+        "related": [
+          "pln-osu"
+        ]
+      }
     },
     {
       "id": "plc-madina-market",
@@ -1307,7 +1785,18 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/madina-market/"
+      "externalIds": {
+        "wikidata": "Q115571535"
+      },
+      "url": "https://ghanacommons.org/markets/madina-market/",
+      "linkedFrom": {
+        "related": [
+          "plc-nima-market",
+          "plc-madina-central-mosque",
+          "trn-madina-station",
+          "pln-madina"
+        ]
+      }
     },
     {
       "id": "plc-nima-market",
@@ -1344,7 +1833,18 @@
           "license": "ODbL 1.0"
         }
       ],
-      "url": "https://ghanacommons.org/markets/nima-market/"
+      "externalIds": {
+        "wikidata": "Q7037542"
+      },
+      "url": "https://ghanacommons.org/markets/nima-market/",
+      "linkedFrom": {
+        "related": [
+          "lng-tem",
+          "lng-hausa",
+          "his-aliens-compliance-order-1969",
+          "pln-nima"
+        ]
+      }
     }
   ]
 }

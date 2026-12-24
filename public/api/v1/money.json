@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "money",
   "count": 96,
-  "generatedAt": "2026-12-23T23:28:35.612Z",
+  "generatedAt": "2026-12-24T01:31:50.347Z",
   "data": [
     {
       "id": "mny-gold-dust",
@@ -96,7 +96,17 @@
           "license": "CC BY-NC 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/money/gold-dust/"
+      "url": "https://ghanacommons.org/money/gold-dust/",
+      "linkedFrom": {
+        "related": [
+          "mny-akan-gold-weights",
+          "mny-cowries",
+          "mny-manillas",
+          "mny-gold-coast-ackey",
+          "mny-pesewa",
+          "mny-goldbod-2025"
+        ]
+      }
     },
     {
       "id": "mny-akan-gold-weights",
@@ -191,7 +201,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/money/akan-gold-weights/"
+      "url": "https://ghanacommons.org/money/akan-gold-weights/",
+      "linkedFrom": {
+        "related": [
+          "mny-gold-dust",
+          "mny-gold-coast-ackey",
+          "mny-pesewa"
+        ]
+      }
     },
     {
       "id": "mny-cowries",
@@ -279,7 +296,17 @@
           "license": "CC0"
         }
       ],
-      "url": "https://ghanacommons.org/money/cowries/"
+      "url": "https://ghanacommons.org/money/cowries/",
+      "linkedFrom": {
+        "related": [
+          "mny-gold-dust",
+          "mny-dagaaba-cowries",
+          "mny-manillas",
+          "mny-first-cedi",
+          "mny-cedi-coins-1979-1984",
+          "mny-cedi-coins-1991-1997"
+        ]
+      }
     },
     {
       "id": "mny-dagaaba-cowries",
@@ -361,7 +388,14 @@
           "license": "CC BY-NC 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/money/dagaaba-cowries/"
+      "url": "https://ghanacommons.org/money/dagaaba-cowries/",
+      "linkedFrom": {
+        "related": [
+          "mny-cowries",
+          "mny-new-cedi",
+          "mny-1982-fifty-cedi-demonetisation"
+        ]
+      }
     },
     {
       "id": "mny-manillas",
@@ -474,7 +508,12 @@
           "license": "Public domain"
         }
       ],
-      "url": "https://ghanacommons.org/money/gold-coast-ackey/"
+      "url": "https://ghanacommons.org/money/gold-coast-ackey/",
+      "linkedFrom": {
+        "related": [
+          "mny-akan-gold-weights"
+        ]
+      }
     },
     {
       "id": "mny-british-west-african-pound",
@@ -526,7 +565,19 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/british-west-african-pound/"
+      "externalIds": {
+        "wikidata": "Q743823"
+      },
+      "url": "https://ghanacommons.org/money/british-west-african-pound/",
+      "linkedFrom": {
+        "related": [
+          "mny-ghana-pound",
+          "mny-bank-of-ghana-founded",
+          "mny-ghana-pound-notes-1958",
+          "mny-war-savings-stamps-1943",
+          "mny-bank-of-british-west-africa"
+        ]
+      }
     },
     {
       "id": "mny-ghana-pound",
@@ -586,7 +637,20 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/ghana-pound/"
+      "externalIds": {
+        "wikidata": "Q1508175"
+      },
+      "url": "https://ghanacommons.org/money/ghana-pound/",
+      "linkedFrom": {
+        "related": [
+          "mny-british-west-african-pound",
+          "mny-first-cedi",
+          "mny-bank-of-ghana-founded",
+          "mny-ghana-pound-notes-1958",
+          "mny-nkrumah-coins-1958",
+          "mny-republic-day-coin-1960"
+        ]
+      }
     },
     {
       "id": "mny-first-cedi",
@@ -649,7 +713,19 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/first-cedi/"
+      "url": "https://ghanacommons.org/money/first-cedi/",
+      "linkedFrom": {
+        "related": [
+          "mny-cowries",
+          "mny-ghana-pound",
+          "mny-new-cedi",
+          "mny-pesewa",
+          "mny-1967-change-of-notes",
+          "mny-first-cedi-notes-1965",
+          "mny-first-cedi-coins-1965",
+          "mny-oau-stamps-1964-1965"
+        ]
+      }
     },
     {
       "id": "mny-new-cedi",
@@ -707,7 +783,22 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/new-cedi/"
+      "url": "https://ghanacommons.org/money/new-cedi/",
+      "linkedFrom": {
+        "related": [
+          "mny-first-cedi",
+          "mny-ghana-cedi",
+          "mny-1967-change-of-notes",
+          "mny-1972-cedi-renamed",
+          "mny-1979-currency-exchange",
+          "mny-1982-fifty-cedi-demonetisation",
+          "mny-2007-redenomination",
+          "mny-new-cedi-notes-1967",
+          "mny-cedi-notes-1972",
+          "mny-new-cedi-coins-1967",
+          "mny-cedi-coins-1979-1984"
+        ]
+      }
     },
     {
       "id": "mny-ghana-cedi",
@@ -758,7 +849,16 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/ghana-cedi/"
+      "url": "https://ghanacommons.org/money/ghana-cedi/",
+      "linkedFrom": {
+        "related": [
+          "mny-ecedi",
+          "mny-2007-redenomination",
+          "mny-heritage-series",
+          "mny-ghana-cedi-notes-2007",
+          "mny-ghana-cedi-coins-2007"
+        ]
+      }
     },
     {
       "id": "mny-pesewa",
@@ -824,7 +924,21 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/pesewa/"
+      "externalIds": {
+        "wikidata": "Q134397947"
+      },
+      "url": "https://ghanacommons.org/money/pesewa/",
+      "linkedFrom": {
+        "related": [
+          "mny-gold-dust",
+          "mny-first-cedi",
+          "mny-ghana-cedi",
+          "mny-2007-redenomination",
+          "mny-first-cedi-coins-1965",
+          "mny-new-cedi-coins-1967",
+          "mny-ghana-cedi-coins-2007"
+        ]
+      }
     },
     {
       "id": "mny-ecedi",
@@ -861,7 +975,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/ecedi/"
+      "url": "https://ghanacommons.org/money/ecedi/",
+      "linkedFrom": {
+        "related": [
+          "mny-ghana-cedi"
+        ]
+      }
     },
     {
       "id": "mny-bank-of-ghana-founded",
@@ -916,7 +1035,21 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/bank-of-ghana-founded/"
+      "url": "https://ghanacommons.org/money/bank-of-ghana-founded/",
+      "linkedFrom": {
+        "related": [
+          "lif-g-k-agama",
+          "lif-theodore-obo-asare",
+          "his-ghana-stock-exchange-1990",
+          "his-petroleum-revenue-management-act-2011",
+          "mny-british-west-african-pound",
+          "mny-ghana-pound-notes-1958",
+          "mny-first-cedi-notes-1965",
+          "mny-ten-cedis-2007",
+          "mny-bank-of-british-west-africa",
+          "mny-goldbod-2025"
+        ]
+      }
     },
     {
       "id": "mny-1967-change-of-notes",
@@ -970,7 +1103,17 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/1967-change-of-notes/"
+      "url": "https://ghanacommons.org/money/1967-change-of-notes/",
+      "linkedFrom": {
+        "related": [
+          "mny-first-cedi",
+          "mny-new-cedi",
+          "mny-first-cedi-notes-1965",
+          "mny-new-cedi-notes-1967",
+          "mny-new-cedi-coins-1967",
+          "mny-revolution-stamps-1967"
+        ]
+      }
     },
     {
       "id": "mny-1972-cedi-renamed",
@@ -1024,7 +1167,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/1972-cedi-renamed/"
+      "url": "https://ghanacommons.org/money/1972-cedi-renamed/",
+      "linkedFrom": {
+        "related": [
+          "mny-new-cedi",
+          "mny-cedi-notes-1972"
+        ]
+      }
     },
     {
       "id": "mny-1979-currency-exchange",
@@ -1075,7 +1224,15 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/1979-currency-exchange/"
+      "url": "https://ghanacommons.org/money/1979-currency-exchange/",
+      "linkedFrom": {
+        "related": [
+          "mny-new-cedi",
+          "mny-1982-fifty-cedi-demonetisation",
+          "mny-cedi-notes-1972",
+          "mny-cedi-notes-1979"
+        ]
+      }
     },
     {
       "id": "mny-1982-fifty-cedi-demonetisation",
@@ -1128,7 +1285,15 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/1982-fifty-cedi-demonetisation/"
+      "url": "https://ghanacommons.org/money/1982-fifty-cedi-demonetisation/",
+      "linkedFrom": {
+        "related": [
+          "mny-dagaaba-cowries",
+          "mny-new-cedi",
+          "mny-1979-currency-exchange",
+          "mny-cedi-notes-1979"
+        ]
+      }
     },
     {
       "id": "mny-2007-redenomination",
@@ -1169,7 +1334,20 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/2007-redenomination/"
+      "url": "https://ghanacommons.org/money/2007-redenomination/",
+      "linkedFrom": {
+        "related": [
+          "his-debt-default-2022",
+          "mny-new-cedi",
+          "mny-ghana-cedi",
+          "mny-cedi-notes-1983-2003",
+          "mny-twenty-thousand-cedis-2002",
+          "mny-ghana-cedi-notes-2007",
+          "mny-cedi-coins-1991-1997",
+          "mny-ghana-cedi-coins-2007",
+          "mny-jubilee-stamps-2007"
+        ]
+      }
     },
     {
       "id": "mny-heritage-series",
@@ -1229,7 +1407,21 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/heritage-series/"
+      "url": "https://ghanacommons.org/money/heritage-series/",
+      "linkedFrom": {
+        "related": [
+          "mny-ghana-cedi",
+          "mny-heritage-one-cedi",
+          "mny-heritage-two-cedis",
+          "mny-heritage-five-cedis",
+          "mny-heritage-ten-cedis",
+          "mny-heritage-twenty-cedis",
+          "mny-heritage-fifty-cedis",
+          "mny-heritage-hundred-cedis",
+          "mny-heritage-two-hundred-cedis",
+          "mny-goldbod-2025"
+        ]
+      }
     },
     {
       "id": "mny-ghana-pound-notes-1958",
@@ -1280,7 +1472,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/ghana-pound-notes-1958/"
+      "url": "https://ghanacommons.org/money/ghana-pound-notes-1958/",
+      "linkedFrom": {
+        "related": [
+          "mny-ghana-pound",
+          "mny-ten-cedis-2007"
+        ]
+      }
     },
     {
       "id": "mny-first-cedi-notes-1965",
@@ -1338,7 +1536,15 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/first-cedi-notes-1965/"
+      "url": "https://ghanacommons.org/money/first-cedi-notes-1965/",
+      "linkedFrom": {
+        "related": [
+          "mny-first-cedi",
+          "mny-bank-of-ghana-founded",
+          "mny-ten-cedis-2007",
+          "mny-heritage-two-hundred-cedis"
+        ]
+      }
     },
     {
       "id": "mny-new-cedi-notes-1967",
@@ -1388,7 +1594,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/new-cedi-notes-1967/"
+      "url": "https://ghanacommons.org/money/new-cedi-notes-1967/",
+      "linkedFrom": {
+        "related": [
+          "mny-1967-change-of-notes"
+        ]
+      }
     },
     {
       "id": "mny-cedi-notes-1972",
@@ -1441,7 +1652,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/cedi-notes-1972/"
+      "url": "https://ghanacommons.org/money/cedi-notes-1972/",
+      "linkedFrom": {
+        "related": [
+          "mny-1972-cedi-renamed",
+          "mny-heritage-two-cedis"
+        ]
+      }
     },
     {
       "id": "mny-cedi-notes-1979",
@@ -1491,7 +1708,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/cedi-notes-1979/"
+      "url": "https://ghanacommons.org/money/cedi-notes-1979/",
+      "linkedFrom": {
+        "related": [
+          "mny-1979-currency-exchange"
+        ]
+      }
     },
     {
       "id": "mny-cedi-notes-1983-2003",
@@ -1543,7 +1765,21 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/cedi-notes-1983-2003/"
+      "url": "https://ghanacommons.org/money/cedi-notes-1983-2003/",
+      "linkedFrom": {
+        "related": [
+          "mny-1982-fifty-cedi-demonetisation",
+          "mny-ten-cedis-1984",
+          "mny-twenty-cedis-1986",
+          "mny-hundred-cedis-kisseih",
+          "mny-five-hundred-cedis-1986",
+          "mny-thousand-cedis-1991",
+          "mny-two-thousand-cedis-1994",
+          "mny-five-thousand-cedis-1994",
+          "mny-ten-thousand-cedis-2002",
+          "mny-twenty-thousand-cedis-2002"
+        ]
+      }
     },
     {
       "id": "mny-ten-cedis-1984",
@@ -1597,7 +1833,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/ten-cedis-1984/"
+      "url": "https://ghanacommons.org/money/ten-cedis-1984/",
+      "linkedFrom": {
+        "related": [
+          "mny-cedi-notes-1983-2003"
+        ]
+      }
     },
     {
       "id": "mny-twenty-cedis-1986",
@@ -1640,7 +1881,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/twenty-cedis-1986/"
+      "url": "https://ghanacommons.org/money/twenty-cedis-1986/",
+      "linkedFrom": {
+        "related": [
+          "mny-cedi-notes-1983-2003"
+        ]
+      }
     },
     {
       "id": "mny-hundred-cedis-kisseih",
@@ -1693,7 +1939,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/hundred-cedis-kisseih/"
+      "url": "https://ghanacommons.org/money/hundred-cedis-kisseih/",
+      "linkedFrom": {
+        "related": [
+          "mny-cedi-notes-1983-2003"
+        ]
+      }
     },
     {
       "id": "mny-five-hundred-cedis-1986",
@@ -1731,7 +1982,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/five-hundred-cedis-1986/"
+      "url": "https://ghanacommons.org/money/five-hundred-cedis-1986/",
+      "linkedFrom": {
+        "related": [
+          "mny-cedi-notes-1983-2003",
+          "mny-gye-nyame-stamps-1961"
+        ]
+      }
     },
     {
       "id": "mny-thousand-cedis-1991",
@@ -1767,7 +2024,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/thousand-cedis-1991/"
+      "url": "https://ghanacommons.org/money/thousand-cedis-1991/",
+      "linkedFrom": {
+        "related": [
+          "mny-cedi-notes-1983-2003"
+        ]
+      }
     },
     {
       "id": "mny-two-thousand-cedis-1994",
@@ -1805,7 +2067,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/two-thousand-cedis-1994/"
+      "url": "https://ghanacommons.org/money/two-thousand-cedis-1994/",
+      "linkedFrom": {
+        "related": [
+          "mny-cedi-notes-1983-2003",
+          "mny-ghana-cedi-coins-2007"
+        ]
+      }
     },
     {
       "id": "mny-five-thousand-cedis-1994",
@@ -1849,7 +2117,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/five-thousand-cedis-1994/"
+      "url": "https://ghanacommons.org/money/five-thousand-cedis-1994/",
+      "linkedFrom": {
+        "related": [
+          "mny-cedi-notes-1983-2003"
+        ]
+      }
     },
     {
       "id": "mny-ten-thousand-cedis-2002",
@@ -1910,7 +2183,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/ten-thousand-cedis-2002/"
+      "url": "https://ghanacommons.org/money/ten-thousand-cedis-2002/",
+      "linkedFrom": {
+        "related": [
+          "mny-cedi-notes-1983-2003",
+          "mny-ghana-cedi-notes-2007"
+        ]
+      }
     },
     {
       "id": "mny-twenty-thousand-cedis-2002",
@@ -1963,7 +2242,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/twenty-thousand-cedis-2002/"
+      "url": "https://ghanacommons.org/money/twenty-thousand-cedis-2002/",
+      "linkedFrom": {
+        "related": [
+          "mny-cedi-notes-1983-2003",
+          "mny-heritage-twenty-cedis"
+        ]
+      }
     },
     {
       "id": "mny-ghana-cedi-notes-2007",
@@ -2026,7 +2311,20 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/ghana-cedi-notes-2007/"
+      "url": "https://ghanacommons.org/money/ghana-cedi-notes-2007/",
+      "linkedFrom": {
+        "related": [
+          "mny-ghana-cedi",
+          "mny-2007-redenomination",
+          "mny-ten-thousand-cedis-2002",
+          "mny-one-cedi-2007",
+          "mny-five-cedis-2007",
+          "mny-ten-cedis-2007",
+          "mny-twenty-cedis-2007",
+          "mny-fifty-cedis-2007",
+          "mny-hundred-and-two-hundred-cedis-2019"
+        ]
+      }
     },
     {
       "id": "mny-one-cedi-2007",
@@ -2064,7 +2362,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/one-cedi-2007/"
+      "url": "https://ghanacommons.org/money/one-cedi-2007/",
+      "linkedFrom": {
+        "related": [
+          "mny-ghana-cedi-notes-2007",
+          "mny-volta-river-project-stamps"
+        ]
+      }
     },
     {
       "id": "mny-five-cedis-2007",
@@ -2101,7 +2405,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/five-cedis-2007/"
+      "url": "https://ghanacommons.org/money/five-cedis-2007/",
+      "linkedFrom": {
+        "related": [
+          "mny-ghana-cedi-notes-2007",
+          "mny-five-cedis-2017"
+        ]
+      }
     },
     {
       "id": "mny-ten-cedis-2007",
@@ -2139,7 +2449,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/ten-cedis-2007/"
+      "url": "https://ghanacommons.org/money/ten-cedis-2007/",
+      "linkedFrom": {
+        "related": [
+          "mny-bank-of-ghana-founded",
+          "mny-ghana-cedi-notes-2007"
+        ]
+      }
     },
     {
       "id": "mny-twenty-cedis-2007",
@@ -2170,7 +2486,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/twenty-cedis-2007/"
+      "url": "https://ghanacommons.org/money/twenty-cedis-2007/",
+      "linkedFrom": {
+        "related": [
+          "mny-ghana-cedi-notes-2007",
+          "mny-heritage-ten-cedis"
+        ]
+      }
     },
     {
       "id": "mny-fifty-cedis-2007",
@@ -2212,7 +2534,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/fifty-cedis-2007/"
+      "url": "https://ghanacommons.org/money/fifty-cedis-2007/",
+      "linkedFrom": {
+        "related": [
+          "mny-ghana-cedi-notes-2007"
+        ]
+      }
     },
     {
       "id": "mny-two-cedis-2010",
@@ -2266,7 +2593,14 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/two-cedis-2010/"
+      "url": "https://ghanacommons.org/money/two-cedis-2010/",
+      "linkedFrom": {
+        "related": [
+          "mny-heritage-two-hundred-cedis",
+          "mny-two-cedi-coin-2019",
+          "mny-nkrumah-centenary-stamps"
+        ]
+      }
     },
     {
       "id": "mny-five-cedis-2017",
@@ -2322,7 +2656,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/five-cedis-2017/"
+      "url": "https://ghanacommons.org/money/five-cedis-2017/",
+      "linkedFrom": {
+        "related": [
+          "mny-five-cedis-2007",
+          "mny-heritage-five-cedis"
+        ]
+      }
     },
     {
       "id": "mny-hundred-and-two-hundred-cedis-2019",
@@ -2371,7 +2711,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/hundred-and-two-hundred-cedis-2019/"
+      "url": "https://ghanacommons.org/money/hundred-and-two-hundred-cedis-2019/",
+      "linkedFrom": {
+        "related": [
+          "mny-heritage-fifty-cedis",
+          "mny-two-cedi-coin-2019"
+        ]
+      }
     },
     {
       "id": "mny-heritage-one-cedi",
@@ -2423,7 +2769,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/heritage-one-cedi/"
+      "url": "https://ghanacommons.org/money/heritage-one-cedi/",
+      "linkedFrom": {
+        "related": [
+          "mny-heritage-series",
+          "mny-bank-of-british-west-africa"
+        ]
+      }
     },
     {
       "id": "mny-heritage-two-cedis",
@@ -2465,7 +2817,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/heritage-two-cedis/"
+      "url": "https://ghanacommons.org/money/heritage-two-cedis/",
+      "linkedFrom": {
+        "related": [
+          "mny-heritage-series"
+        ]
+      }
     },
     {
       "id": "mny-heritage-five-cedis",
@@ -2511,7 +2868,14 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/heritage-five-cedis/"
+      "url": "https://ghanacommons.org/money/heritage-five-cedis/",
+      "linkedFrom": {
+        "related": [
+          "mny-heritage-series",
+          "mny-five-cedis-2007",
+          "mny-five-cedis-2017"
+        ]
+      }
     },
     {
       "id": "mny-heritage-ten-cedis",
@@ -2553,7 +2917,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/heritage-ten-cedis/"
+      "url": "https://ghanacommons.org/money/heritage-ten-cedis/",
+      "linkedFrom": {
+        "related": [
+          "mny-heritage-series",
+          "mny-twenty-cedis-2007"
+        ]
+      }
     },
     {
       "id": "mny-heritage-twenty-cedis",
@@ -2597,7 +2967,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/heritage-twenty-cedis/"
+      "url": "https://ghanacommons.org/money/heritage-twenty-cedis/",
+      "linkedFrom": {
+        "related": [
+          "mny-heritage-series",
+          "mny-twenty-thousand-cedis-2002"
+        ]
+      }
     },
     {
       "id": "mny-heritage-fifty-cedis",
@@ -2640,7 +3016,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/heritage-fifty-cedis/"
+      "url": "https://ghanacommons.org/money/heritage-fifty-cedis/",
+      "linkedFrom": {
+        "related": [
+          "mny-heritage-series",
+          "mny-hundred-and-two-hundred-cedis-2019"
+        ]
+      }
     },
     {
       "id": "mny-heritage-hundred-cedis",
@@ -2688,7 +3070,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/heritage-hundred-cedis/"
+      "url": "https://ghanacommons.org/money/heritage-hundred-cedis/",
+      "linkedFrom": {
+        "related": [
+          "mny-heritage-series"
+        ]
+      }
     },
     {
       "id": "mny-heritage-two-hundred-cedis",
@@ -2737,7 +3124,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/heritage-two-hundred-cedis/"
+      "url": "https://ghanacommons.org/money/heritage-two-hundred-cedis/",
+      "linkedFrom": {
+        "related": [
+          "mny-heritage-series"
+        ]
+      }
     },
     {
       "id": "mny-nkrumah-coins-1958",
@@ -2793,7 +3185,14 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/nkrumah-coins-1958/"
+      "url": "https://ghanacommons.org/money/nkrumah-coins-1958/",
+      "linkedFrom": {
+        "related": [
+          "mny-ghana-pound",
+          "mny-ten-shillings-1958",
+          "mny-first-cedi-coins-1965"
+        ]
+      }
     },
     {
       "id": "mny-ten-shillings-1958",
@@ -2833,7 +3232,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/ten-shillings-1958/"
+      "url": "https://ghanacommons.org/money/ten-shillings-1958/",
+      "linkedFrom": {
+        "related": [
+          "mny-nkrumah-coins-1958",
+          "mny-independence-stamps-1957"
+        ]
+      }
     },
     {
       "id": "mny-republic-day-coin-1960",
@@ -2872,7 +3277,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/republic-day-coin-1960/"
+      "url": "https://ghanacommons.org/money/republic-day-coin-1960/",
+      "linkedFrom": {
+        "related": [
+          "mny-republic-stamps-1960"
+        ]
+      }
     },
     {
       "id": "mny-first-cedi-coins-1965",
@@ -2923,7 +3333,14 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/first-cedi-coins-1965/"
+      "url": "https://ghanacommons.org/money/first-cedi-coins-1965/",
+      "linkedFrom": {
+        "related": [
+          "mny-first-cedi",
+          "mny-pesewa",
+          "mny-nkrumah-coins-1958"
+        ]
+      }
     },
     {
       "id": "mny-new-cedi-coins-1967",
@@ -2969,7 +3386,16 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/new-cedi-coins-1967/"
+      "url": "https://ghanacommons.org/money/new-cedi-coins-1967/",
+      "linkedFrom": {
+        "related": [
+          "mny-pesewa",
+          "mny-1967-change-of-notes",
+          "mny-new-cedi-notes-1967",
+          "mny-first-cedi-coins-1965",
+          "mny-cedi-coins-1979-1984"
+        ]
+      }
     },
     {
       "id": "mny-cedi-coins-1979-1984",
@@ -3020,7 +3446,14 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/cedi-coins-1979-1984/"
+      "url": "https://ghanacommons.org/money/cedi-coins-1979-1984/",
+      "linkedFrom": {
+        "related": [
+          "mny-cowries",
+          "mny-new-cedi-coins-1967",
+          "mny-cedi-coins-1991-1997"
+        ]
+      }
     },
     {
       "id": "mny-cedi-coins-1991-1997",
@@ -3051,7 +3484,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/cedi-coins-1991-1997/"
+      "url": "https://ghanacommons.org/money/cedi-coins-1991-1997/",
+      "linkedFrom": {
+        "related": [
+          "mny-cowries",
+          "mny-cedi-coins-1979-1984"
+        ]
+      }
     },
     {
       "id": "mny-ghana-cedi-coins-2007",
@@ -3104,7 +3543,16 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/ghana-cedi-coins-2007/"
+      "url": "https://ghanacommons.org/money/ghana-cedi-coins-2007/",
+      "linkedFrom": {
+        "related": [
+          "mny-ghana-cedi",
+          "mny-pesewa",
+          "mny-2007-redenomination",
+          "mny-two-thousand-cedis-1994",
+          "mny-two-cedi-coin-2019"
+        ]
+      }
     },
     {
       "id": "mny-two-cedi-coin-2019",
@@ -3138,7 +3586,14 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/two-cedi-coin-2019/"
+      "url": "https://ghanacommons.org/money/two-cedi-coin-2019/",
+      "linkedFrom": {
+        "related": [
+          "mny-two-cedis-2010",
+          "mny-hundred-and-two-hundred-cedis-2019",
+          "mny-ghana-cedi-coins-2007"
+        ]
+      }
     },
     {
       "id": "mny-gold-coast-post-1853",
@@ -3184,7 +3639,14 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/gold-coast-post-1853/"
+      "url": "https://ghanacommons.org/money/gold-coast-post-1853/",
+      "linkedFrom": {
+        "related": [
+          "mny-gold-coast-victoria-stamps-1875",
+          "mny-togo-occupation-overprints",
+          "mny-otumfuo-jubilee-stamps-2024"
+        ]
+      }
     },
     {
       "id": "mny-gold-coast-victoria-stamps-1875",
@@ -3227,7 +3689,14 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/gold-coast-victoria-stamps-1875/"
+      "url": "https://ghanacommons.org/money/gold-coast-victoria-stamps-1875/",
+      "linkedFrom": {
+        "related": [
+          "mny-gold-coast-post-1853",
+          "mny-judicial-revenue-stamps-1899",
+          "mny-togo-occupation-overprints"
+        ]
+      }
     },
     {
       "id": "mny-judicial-revenue-stamps-1899",
@@ -3252,7 +3721,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/judicial-revenue-stamps-1899/"
+      "url": "https://ghanacommons.org/money/judicial-revenue-stamps-1899/",
+      "linkedFrom": {
+        "related": [
+          "mny-gold-coast-victoria-stamps-1875"
+        ]
+      }
     },
     {
       "id": "mny-togo-occupation-overprints",
@@ -3338,7 +3812,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/gold-coast-pictorials-1948/"
+      "url": "https://ghanacommons.org/money/gold-coast-pictorials-1948/",
+      "linkedFrom": {
+        "related": [
+          "mny-independence-overprints-1957"
+        ]
+      }
     },
     {
       "id": "mny-independence-stamps-1957",
@@ -3387,7 +3866,15 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/independence-stamps-1957/"
+      "url": "https://ghanacommons.org/money/independence-stamps-1957/",
+      "linkedFrom": {
+        "related": [
+          "mny-ten-shillings-1958",
+          "mny-independence-overprints-1957",
+          "mny-stamp-agency-1957",
+          "mny-nkrumah-visit-overprints-1958"
+        ]
+      }
     },
     {
       "id": "mny-independence-overprints-1957",
@@ -3424,7 +3911,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/independence-overprints-1957/"
+      "url": "https://ghanacommons.org/money/independence-overprints-1957/",
+      "linkedFrom": {
+        "related": [
+          "mny-gold-coast-pictorials-1948",
+          "mny-independence-stamps-1957"
+        ]
+      }
     },
     {
       "id": "mny-stamp-agency-1957",
@@ -3478,7 +3971,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/stamp-agency-1957/"
+      "url": "https://ghanacommons.org/money/stamp-agency-1957/",
+      "linkedFrom": {
+        "related": [
+          "mny-independence-stamps-1957",
+          "mny-pop-stamps-1989"
+        ]
+      }
     },
     {
       "id": "mny-black-star-line-stamps-1957",
@@ -3503,7 +4002,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/black-star-line-stamps-1957/"
+      "url": "https://ghanacommons.org/money/black-star-line-stamps-1957/",
+      "linkedFrom": {
+        "related": [
+          "his-black-star-line-1957",
+          "mny-ghana-airways-stamps-1958"
+        ]
+      }
     },
     {
       "id": "mny-ghana-airways-stamps-1958",
@@ -3527,7 +4032,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/ghana-airways-stamps-1958/"
+      "url": "https://ghanacommons.org/money/ghana-airways-stamps-1958/",
+      "linkedFrom": {
+        "related": [
+          "mny-black-star-line-stamps-1957"
+        ]
+      }
     },
     {
       "id": "mny-african-states-conference-stamps-1958",
@@ -3555,7 +4065,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/african-states-conference-stamps-1958/"
+      "url": "https://ghanacommons.org/money/african-states-conference-stamps-1958/",
+      "linkedFrom": {
+        "related": [
+          "mny-lumumba-stamps-1962"
+        ]
+      }
     },
     {
       "id": "mny-nkrumah-visit-overprints-1958",
@@ -3655,7 +4170,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/second-anniversary-stamps-1959/"
+      "url": "https://ghanacommons.org/money/second-anniversary-stamps-1959/",
+      "linkedFrom": {
+        "related": [
+          "mny-gye-nyame-stamps-1961"
+        ]
+      }
     },
     {
       "id": "mny-gye-nyame-stamps-1961",
@@ -3682,7 +4202,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/gye-nyame-stamps-1961/"
+      "url": "https://ghanacommons.org/money/gye-nyame-stamps-1961/",
+      "linkedFrom": {
+        "related": [
+          "mny-second-anniversary-stamps-1959"
+        ]
+      }
     },
     {
       "id": "mny-republic-stamps-1960",
@@ -3712,7 +4237,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/republic-stamps-1960/"
+      "url": "https://ghanacommons.org/money/republic-stamps-1960/",
+      "linkedFrom": {
+        "related": [
+          "mny-republic-day-coin-1960"
+        ]
+      }
     },
     {
       "id": "mny-royal-visit-stamps",
@@ -3738,7 +4268,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/royal-visit-stamps/"
+      "url": "https://ghanacommons.org/money/royal-visit-stamps/",
+      "linkedFrom": {
+        "related": [
+          "his-queen-visit-1961"
+        ]
+      }
     },
     {
       "id": "mny-world-without-bomb-stamps-1962",
@@ -3897,7 +4432,14 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/oau-stamps-1964-1965/"
+      "url": "https://ghanacommons.org/money/oau-stamps-1964-1965/",
+      "linkedFrom": {
+        "related": [
+          "his-oau-1963",
+          "his-oau-summit-1965",
+          "mny-african-states-conference-stamps-1958"
+        ]
+      }
     },
     {
       "id": "mny-football-stamps-1959-1966",
@@ -3964,7 +4506,17 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/volta-river-project-stamps/"
+      "url": "https://ghanacommons.org/money/volta-river-project-stamps/",
+      "linkedFrom": {
+        "related": [
+          "mny-one-cedi-2007",
+          "mny-nkrumah-visit-overprints-1958",
+          "mny-lincoln-stamps-1959",
+          "mny-royal-visit-stamps",
+          "mny-tema-harbour-stamps-1962",
+          "mny-nkrumah-centenary-stamps"
+        ]
+      }
     },
     {
       "id": "mny-revolution-stamps-1967",
@@ -4039,7 +4591,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/pop-stamps-1989/"
+      "url": "https://ghanacommons.org/money/pop-stamps-1989/",
+      "linkedFrom": {
+        "related": [
+          "mny-stamp-agency-1957"
+        ]
+      }
     },
     {
       "id": "mny-festival-stamps-2006",
@@ -4133,7 +4690,14 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/nkrumah-centenary-stamps/"
+      "url": "https://ghanacommons.org/money/nkrumah-centenary-stamps/",
+      "linkedFrom": {
+        "related": [
+          "mny-two-cedis-2010",
+          "mny-gold-coast-post-1853",
+          "mny-volta-river-project-stamps"
+        ]
+      }
     },
     {
       "id": "mny-mills-stamps-2013",
@@ -4238,7 +4802,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/money/bank-of-british-west-africa/"
+      "url": "https://ghanacommons.org/money/bank-of-british-west-africa/",
+      "linkedFrom": {
+        "related": [
+          "mny-bank-of-ghana-founded"
+        ]
+      }
     },
     {
       "id": "mny-goldbod-2025",

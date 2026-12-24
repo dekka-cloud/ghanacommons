@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "film",
   "count": 166,
-  "generatedAt": "2026-12-23T23:28:35.556Z",
+  "generatedAt": "2026-12-24T01:31:50.218Z",
   "data": [
     {
       "id": "flm-gold-coast-film-unit",
@@ -94,7 +94,23 @@
           "url": "https://cinemaintransit.wordpress.com/cinemacollections-in-ghana/"
         }
       ],
-      "url": "https://ghanacommons.org/film/gold-coast-film-unit/"
+      "url": "https://ghanacommons.org/film/gold-coast-film-unit/",
+      "linkedFrom": {
+        "related": [
+          "rec-1957-sean-graham-freedom-for-ghana",
+          "flm-ghana-film-industry-corporation",
+          "flm-amenus-child",
+          "flm-boy-kumasenu",
+          "flm-mr-mensah-builds-a-house",
+          "flm-sean-graham",
+          "flm-sam-aryeetey",
+          "flm-palladium-cinema",
+          "flm-progress-in-kojokrom",
+          "flm-egbert-adjesu",
+          "wri-garritano-african-video-movies",
+          "wri-ghana-film-unit-catalogue-1958"
+        ]
+      }
     },
     {
       "id": "flm-ghana-film-industry-corporation",
@@ -207,7 +223,32 @@
           "url": "https://en.wikipedia.org/wiki/Sam_Aryeetey"
         }
       ],
-      "url": "https://ghanacommons.org/film/ghana-film-industry-corporation/"
+      "url": "https://ghanacommons.org/film/ghana-film-industry-corporation/",
+      "linkedFrom": {
+        "related": [
+          "rec-1965-gfic-hamile",
+          "mus-nana-ampadu",
+          "mus-bokoor-studio",
+          "mus-sikyi-highlife",
+          "flm-gold-coast-film-unit",
+          "flm-nafti",
+          "flm-ghallywood",
+          "flm-hamile",
+          "flm-no-tears-for-ananse",
+          "flm-i-told-you-so",
+          "flm-zinabu",
+          "flm-sam-aryeetey",
+          "flm-kwaw-ansah",
+          "flm-william-akuffo",
+          "flm-leila-djansi",
+          "flm-tv3",
+          "flm-egbert-adjesu",
+          "lif-kwaw-ansah",
+          "lif-francis-selormey",
+          "wri-garritano-african-video-movies",
+          "wri-gfic-films-we-have-produced"
+        ]
+      }
     },
     {
       "id": "flm-nafti",
@@ -287,7 +328,26 @@
           "url": "https://www.openstreetmap.org/node/2921809693"
         }
       ],
-      "url": "https://ghanacommons.org/film/nafti/"
+      "externalIds": {
+        "wikidata": "Q6972669"
+      },
+      "url": "https://ghanacommons.org/film/nafti/",
+      "linkedFrom": {
+        "related": [
+          "rec-2026-fourth-estate-nafti-concrete-monster",
+          "rec-2004-nafti-sankofa-david-yeboah",
+          "flm-keteke",
+          "flm-shirley-frimpong-manso",
+          "flm-things-we-do-for-love",
+          "flm-david-dontoh",
+          "flm-grace-nortey",
+          "flm-peter-sedufia",
+          "flm-juliet-asante",
+          "lif-margaret-ivy-amoakohene",
+          "sch-university-of-media-arts-and-communication",
+          "sch-national-film-and-television-institute"
+        ]
+      }
     },
     {
       "id": "flm-ghallywood",
@@ -343,7 +403,32 @@
           "url": "https://en.wikipedia.org/wiki/Cinema_of_Ghana"
         }
       ],
-      "url": "https://ghanacommons.org/film/ghallywood/"
+      "externalIds": {
+        "wikidata": "Q28223355"
+      },
+      "url": "https://ghanacommons.org/film/ghallywood/",
+      "linkedFrom": {
+        "related": [
+          "flm-kumawood",
+          "flm-venus-films",
+          "flm-zinabu",
+          "flm-william-akuffo",
+          "flm-socrate-safo",
+          "flm-kofi-yirenkyi",
+          "flm-shirley-frimpong-manso",
+          "flm-youtube-makers",
+          "flm-van-vicker",
+          "flm-majid-michel",
+          "flm-jackie-appiah",
+          "flm-yvonne-nelson",
+          "flm-nadia-buari",
+          "flm-heart-of-men",
+          "flm-princess-tyra",
+          "flm-diabolo",
+          "flm-matters-of-the-heart",
+          "flm-frank-rajah-arase"
+        ]
+      }
     },
     {
       "id": "flm-kumawood",
@@ -400,7 +485,27 @@
           "url": "https://www.africanews.com/2017/06/08/kumawood-the-thriving-movie-industry-in-ghana/"
         }
       ],
-      "url": "https://ghanacommons.org/film/kumawood/"
+      "externalIds": {
+        "wikidata": "Q60174599"
+      },
+      "url": "https://ghanacommons.org/film/kumawood/",
+      "linkedFrom": {
+        "related": [
+          "fest-black-star-film-festival",
+          "rec-2025-dr-likee-tears-of-love",
+          "flm-ghallywood",
+          "flm-socrate-safo",
+          "flm-agya-koo",
+          "flm-youtube-makers",
+          "flm-lil-win",
+          "flm-nana-ama-mcbrown",
+          "flm-joni-waka",
+          "flm-azonto-ghost",
+          "flm-a-country-called-ghana",
+          "flm-mercy-asiedu",
+          "wri-ohene-asah-confronting-nollywood"
+        ]
+      }
     },
     {
       "id": "flm-venus-films",
@@ -458,7 +563,23 @@
           "url": "https://www.myjoyonline.com/video-there-was-no-ghanaian-movie-market-when-i-started-abdul-salam/"
         }
       ],
-      "url": "https://ghanacommons.org/film/venus-films/"
+      "url": "https://ghanacommons.org/film/venus-films/",
+      "linkedFrom": {
+        "related": [
+          "rec-2007-venus-beyonce-presidents-daughter-1",
+          "rec-2017-joynews-mz-gee-abdul-salam-mumuni",
+          "flm-ghallywood",
+          "flm-socrate-safo",
+          "flm-van-vicker",
+          "flm-majid-michel",
+          "flm-jackie-appiah",
+          "flm-heart-of-men",
+          "flm-princess-tyra",
+          "flm-agony-of-christ",
+          "flm-frank-rajah-arase",
+          "flm-fred-nuamah"
+        ]
+      }
     },
     {
       "id": "flm-hand-painted-movie-posters",
@@ -600,7 +721,20 @@
           "license": "Public domain (Voice of America, US federal government)"
         }
       ],
-      "url": "https://ghanacommons.org/film/hand-painted-movie-posters/"
+      "url": "https://ghanacommons.org/film/hand-painted-movie-posters/",
+      "linkedFrom": {
+        "related": [
+          "rec-2014-afp-ghana-hand-painted-film-posters",
+          "rec-2011-chicago-movie-mojo-ghana-posters",
+          "rec-2019-short-wave-daniel-anum-jasper",
+          "flm-mark-anthony",
+          "flm-heavy-j",
+          "flm-stoger",
+          "flm-death-is-wonderful",
+          "flm-video-theatres",
+          "flm-diabolo"
+        ]
+      }
     },
     {
       "id": "flm-mark-anthony",
@@ -646,7 +780,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/film/mark-anthony/"
+      "url": "https://ghanacommons.org/film/mark-anthony/",
+      "linkedFrom": {
+        "related": [
+          "flm-hand-painted-movie-posters",
+          "flm-concert-party"
+        ]
+      }
     },
     {
       "id": "flm-heavy-j",
@@ -708,7 +848,16 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/film/heavy-j/"
+      "url": "https://ghanacommons.org/film/heavy-j/",
+      "linkedFrom": {
+        "related": [
+          "rec-2019-short-wave-daniel-anum-jasper",
+          "flm-hand-painted-movie-posters",
+          "flm-stoger",
+          "flm-video-theatres",
+          "crf-hand-painted-film-posters"
+        ]
+      }
     },
     {
       "id": "flm-stoger",
@@ -755,7 +904,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/film/stoger/"
+      "url": "https://ghanacommons.org/film/stoger/",
+      "linkedFrom": {
+        "related": [
+          "rec-2019-short-wave-daniel-anum-jasper",
+          "flm-hand-painted-movie-posters",
+          "flm-heavy-j",
+          "crf-hand-painted-film-posters"
+        ]
+      }
     },
     {
       "id": "flm-death-is-wonderful",
@@ -813,7 +970,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/film/death-is-wonderful/"
+      "url": "https://ghanacommons.org/film/death-is-wonderful/",
+      "linkedFrom": {
+        "related": [
+          "flm-hand-painted-movie-posters"
+        ]
+      }
     },
     {
       "id": "flm-amenus-child",
@@ -880,7 +1042,15 @@
           "url": "https://cinemaintransit.wordpress.com/ghana-films/"
         }
       ],
-      "url": "https://ghanacommons.org/film/amenus-child/"
+      "url": "https://ghanacommons.org/film/amenus-child/",
+      "linkedFrom": {
+        "related": [
+          "flm-gold-coast-film-unit",
+          "flm-sean-graham",
+          "wri-ghana-film-unit-catalogue-1958",
+          "wri-gfic-films-we-have-produced"
+        ]
+      }
     },
     {
       "id": "flm-boy-kumasenu",
@@ -969,7 +1139,18 @@
           "url": "https://cinemaintransit.wordpress.com/ghana-films/"
         }
       ],
-      "url": "https://ghanacommons.org/film/boy-kumasenu/"
+      "externalIds": {
+        "wikidata": "Q16733386"
+      },
+      "url": "https://ghanacommons.org/film/boy-kumasenu/",
+      "linkedFrom": {
+        "related": [
+          "mus-guy-warren",
+          "flm-gold-coast-film-unit",
+          "flm-sean-graham",
+          "flm-progress-in-kojokrom"
+        ]
+      }
     },
     {
       "id": "flm-mr-mensah-builds-a-house",
@@ -1032,7 +1213,15 @@
           "license": "No licence stated; scanned and uploaded by Jennifer Blaylock"
         }
       ],
-      "url": "https://ghanacommons.org/film/mr-mensah-builds-a-house/"
+      "url": "https://ghanacommons.org/film/mr-mensah-builds-a-house/",
+      "linkedFrom": {
+        "related": [
+          "flm-gold-coast-film-unit",
+          "flm-sean-graham",
+          "flm-sam-aryeetey",
+          "flm-progress-in-kojokrom"
+        ]
+      }
     },
     {
       "id": "flm-hamile",
@@ -1134,7 +1323,19 @@
           "license": "No licence stated; credited to the Ghana Film Industry Corporation"
         }
       ],
-      "url": "https://ghanacommons.org/film/hamile/"
+      "url": "https://ghanacommons.org/film/hamile/",
+      "linkedFrom": {
+        "related": [
+          "ppl-dagaaba",
+          "rec-1965-gfic-hamile",
+          "flm-ghana-film-industry-corporation",
+          "flm-sam-aryeetey",
+          "kng-lambussie",
+          "sch-st-francis-girls-senior-high-school",
+          "pln-kokoligu",
+          "wri-gfic-films-we-have-produced"
+        ]
+      }
     },
     {
       "id": "flm-no-tears-for-ananse",
@@ -1197,7 +1398,17 @@
           "url": "https://en.wikipedia.org/wiki/Sam_Aryeetey"
         }
       ],
-      "url": "https://ghanacommons.org/film/no-tears-for-ananse/"
+      "externalIds": {
+        "wikidata": "Q70413812"
+      },
+      "url": "https://ghanacommons.org/film/no-tears-for-ananse/",
+      "linkedFrom": {
+        "related": [
+          "flm-ghana-film-industry-corporation",
+          "flm-sam-aryeetey",
+          "wri-gfic-films-we-have-produced"
+        ]
+      }
     },
     {
       "id": "flm-i-told-you-so",
@@ -1263,7 +1474,25 @@
           "url": "https://cinemaintransit.wordpress.com/ghana-films/"
         }
       ],
-      "url": "https://ghanacommons.org/film/i-told-you-so/"
+      "externalIds": {
+        "wikidata": "Q59733624"
+      },
+      "url": "https://ghanacommons.org/film/i-told-you-so/",
+      "linkedFrom": {
+        "related": [
+          "rec-1970-i-told-you-so-bob-cole-song",
+          "rec-1970-i-told-you-so-wedding-scene",
+          "mus-nana-ampadu",
+          "mus-african-brothers",
+          "flm-ghana-film-industry-corporation",
+          "flm-kwaw-ansah",
+          "flm-bob-cole",
+          "flm-concert-party",
+          "flm-margaret-quainoo",
+          "flm-egbert-adjesu",
+          "wri-gfic-films-we-have-produced"
+        ]
+      }
     },
     {
       "id": "flm-love-brewed-in-the-african-pot",
@@ -1329,7 +1558,20 @@
           "url": "https://www.motcca.gov.gh/film/"
         }
       ],
-      "url": "https://ghanacommons.org/film/love-brewed-in-the-african-pot/"
+      "externalIds": {
+        "wikidata": "Q15353190"
+      },
+      "url": "https://ghanacommons.org/film/love-brewed-in-the-african-pot/",
+      "linkedFrom": {
+        "related": [
+          "rec-2026-kwaw-ansah-on-producing-his-films",
+          "rec-1980-love-brewed-clip",
+          "flm-heritage-africa",
+          "flm-kwaw-ansah",
+          "flm-tv-africa",
+          "lif-kwaw-ansah"
+        ]
+      }
     },
     {
       "id": "flm-kukurantumi",
@@ -1423,7 +1665,20 @@
           "url": "https://cinemaintransit.wordpress.com/ghana-films/"
         }
       ],
-      "url": "https://ghanacommons.org/film/kukurantumi/"
+      "externalIds": {
+        "wikidata": "Q65065537"
+      },
+      "url": "https://ghanacommons.org/film/kukurantumi/",
+      "linkedFrom": {
+        "related": [
+          "rec-1983-kukurantumi-david-dontoh-as-bob",
+          "rec-1983-kukurantumi-dontoh-girlfriend-scene",
+          "flm-juju",
+          "flm-king-ampaw",
+          "flm-david-dontoh",
+          "flm-no-time-to-die"
+        ]
+      }
     },
     {
       "id": "flm-heritage-africa",
@@ -1489,7 +1744,22 @@
           "url": "https://en.wikipedia.org/wiki/Kwaw_Ansah"
         }
       ],
-      "url": "https://ghanacommons.org/film/heritage-africa/"
+      "externalIds": {
+        "wikidata": "Q16641682"
+      },
+      "url": "https://ghanacommons.org/film/heritage-africa/",
+      "linkedFrom": {
+        "related": [
+          "rec-2026-kwaw-ansah-on-producing-his-films",
+          "rec-2009-heritage-africa-trailer",
+          "rec-2017-classics-in-the-park-kwaw-ansah",
+          "flm-love-brewed-in-the-african-pot",
+          "flm-kwaw-ansah",
+          "flm-tv-africa",
+          "flm-kofi-bucknor",
+          "lif-kwaw-ansah"
+        ]
+      }
     },
     {
       "id": "flm-juju",
@@ -1535,7 +1805,16 @@
           "url": "https://en.wikipedia.org/wiki/King_Ampaw"
         }
       ],
-      "url": "https://ghanacommons.org/film/juju/"
+      "url": "https://ghanacommons.org/film/juju/",
+      "linkedFrom": {
+        "related": [
+          "flm-kukurantumi",
+          "flm-king-ampaw",
+          "flm-grace-nortey",
+          "flm-no-time-to-die",
+          "wrd-juju"
+        ]
+      }
     },
     {
       "id": "flm-ama",
@@ -1595,7 +1874,17 @@
           "url": "https://bfi.org.uk/interviews/kwesi-owusu-ama-an-african-voyage-of-discovery"
         }
       ],
-      "url": "https://ghanacommons.org/film/ama/"
+      "externalIds": {
+        "wikidata": "Q25047870"
+      },
+      "url": "https://ghanacommons.org/film/ama/",
+      "linkedFrom": {
+        "related": [
+          "rec-2023-bfi-ama-q-and-a",
+          "rec-2023-ama-restored-trailer",
+          "lif-kwesi-owusu"
+        ]
+      }
     },
     {
       "id": "flm-zinabu",
@@ -1655,7 +1944,20 @@
           "url": "https://web.mit.edu/21f.853/africa-film/0740.html"
         }
       ],
-      "url": "https://ghanacommons.org/film/zinabu/"
+      "externalIds": {
+        "wikidata": "Q15917635"
+      },
+      "url": "https://ghanacommons.org/film/zinabu/",
+      "linkedFrom": {
+        "related": [
+          "spt-2026-commonwealth-games",
+          "spt-ghana-paralympics",
+          "flm-ghallywood",
+          "flm-william-akuffo",
+          "flm-kofi-yirenkyi",
+          "flm-video-theatres"
+        ]
+      }
     },
     {
       "id": "flm-the-burial-of-kojo",
@@ -1726,7 +2028,22 @@
           "url": "https://www.myjoyonline.com/peter-sedufias-keteke-sidechic-gang-to-hit-netflix/"
         }
       ],
-      "url": "https://ghanacommons.org/film/the-burial-of-kojo/"
+      "externalIds": {
+        "wikidata": "Q62646012"
+      },
+      "url": "https://ghanacommons.org/film/the-burial-of-kojo/",
+      "linkedFrom": {
+        "related": [
+          "rec-2018-burial-of-kojo-teaser",
+          "rec-2019-burial-of-kojo-array-teaser",
+          "rec-2019-burial-of-kojo-featurette",
+          "flm-azali",
+          "flm-keteke",
+          "flm-blitz-bazawule",
+          "flm-youtube-makers",
+          "flm-ama-k-abebrese"
+        ]
+      }
     },
     {
       "id": "flm-azali",
@@ -1791,7 +2108,18 @@
           "url": "https://en.wikipedia.org/wiki/Azali_(film)"
         }
       ],
-      "url": "https://ghanacommons.org/film/azali/"
+      "externalIds": {
+        "wikidata": "Q82492523"
+      },
+      "url": "https://ghanacommons.org/film/azali/",
+      "linkedFrom": {
+        "related": [
+          "rec-2024-azali-cinematography",
+          "flm-the-burial-of-kojo",
+          "flm-leila-djansi",
+          "flm-ama-k-abebrese"
+        ]
+      }
     },
     {
       "id": "flm-keteke",
@@ -1873,7 +2201,24 @@
           "url": "https://www.youtube.com/watch?v=eW_5DXdt-KA"
         }
       ],
-      "url": "https://ghanacommons.org/film/keteke/"
+      "externalIds": {
+        "wikidata": "Q58815247"
+      },
+      "url": "https://ghanacommons.org/film/keteke/",
+      "linkedFrom": {
+        "related": [
+          "rec-2017-keteke-full-film",
+          "rec-2026-return-of-makunse-trailer",
+          "flm-the-burial-of-kojo",
+          "flm-azali",
+          "flm-shirley-frimpong-manso",
+          "flm-youtube-makers",
+          "flm-lydia-forson",
+          "flm-sidechic-gang",
+          "flm-peter-sedufia",
+          "sch-national-film-and-television-institute"
+        ]
+      }
     },
     {
       "id": "flm-sean-graham",
@@ -1919,7 +2264,17 @@
           "url": "https://web.archive.org/web/2019/http://www.colonialfilm.org.uk/node/332"
         }
       ],
-      "url": "https://ghanacommons.org/film/sean-graham/"
+      "url": "https://ghanacommons.org/film/sean-graham/",
+      "linkedFrom": {
+        "related": [
+          "flm-gold-coast-film-unit",
+          "flm-amenus-child",
+          "flm-boy-kumasenu",
+          "flm-mr-mensah-builds-a-house",
+          "flm-sam-aryeetey",
+          "flm-progress-in-kojokrom"
+        ]
+      }
     },
     {
       "id": "flm-sam-aryeetey",
@@ -1976,7 +2331,20 @@
           "url": "https://cinemaintransit.wordpress.com/ghana-films/"
         }
       ],
-      "url": "https://ghanacommons.org/film/sam-aryeetey/"
+      "externalIds": {
+        "wikidata": "Q75360872"
+      },
+      "url": "https://ghanacommons.org/film/sam-aryeetey/",
+      "linkedFrom": {
+        "related": [
+          "flm-gold-coast-film-unit",
+          "flm-ghana-film-industry-corporation",
+          "flm-mr-mensah-builds-a-house",
+          "flm-hamile",
+          "flm-no-tears-for-ananse",
+          "flm-egbert-adjesu"
+        ]
+      }
     },
     {
       "id": "flm-kwaw-ansah",
@@ -2029,7 +2397,26 @@
           "url": "https://www.motcca.gov.gh/film/"
         }
       ],
-      "url": "https://ghanacommons.org/film/kwaw-ansah/"
+      "externalIds": {
+        "wikidata": "Q13847975"
+      },
+      "url": "https://ghanacommons.org/film/kwaw-ansah/",
+      "linkedFrom": {
+        "related": [
+          "rec-2026-kwaw-ansah-on-producing-his-films",
+          "rec-1980-love-brewed-clip",
+          "rec-2009-heritage-africa-trailer",
+          "rec-2017-classics-in-the-park-kwaw-ansah",
+          "rec-2026-hitz-kwaw-ansah-our-own-stories",
+          "rec-2022-wpgtv-kwaw-ansah-aseye-tamakloe",
+          "flm-ghana-film-industry-corporation",
+          "flm-i-told-you-so",
+          "flm-love-brewed-in-the-african-pot",
+          "flm-heritage-africa",
+          "flm-tv-africa",
+          "flm-kofi-bucknor"
+        ]
+      }
     },
     {
       "id": "flm-king-ampaw",
@@ -2079,7 +2466,24 @@
           "url": "https://en.wikipedia.org/wiki/King_Ampaw"
         }
       ],
-      "url": "https://ghanacommons.org/film/king-ampaw/"
+      "externalIds": {
+        "wikidata": "Q19667715"
+      },
+      "url": "https://ghanacommons.org/film/king-ampaw/",
+      "linkedFrom": {
+        "related": [
+          "rec-1983-kukurantumi-david-dontoh-as-bob",
+          "rec-1983-kukurantumi-dontoh-girlfriend-scene",
+          "rec-2006-no-time-to-die-segment",
+          "rec-2025-dff-griffith-they-call-it-love",
+          "flm-kukurantumi",
+          "flm-juju",
+          "flm-david-dontoh",
+          "flm-kofi-bucknor",
+          "flm-grace-nortey",
+          "flm-no-time-to-die"
+        ]
+      }
     },
     {
       "id": "flm-william-akuffo",
@@ -2144,7 +2548,16 @@
           "url": "https://web.mit.edu/21f.853/africa-film/0740.html"
         }
       ],
-      "url": "https://ghanacommons.org/film/william-akuffo/"
+      "url": "https://ghanacommons.org/film/william-akuffo/",
+      "linkedFrom": {
+        "related": [
+          "rec-2021-william-akuffo-diabolo-interview",
+          "flm-ghallywood",
+          "flm-zinabu",
+          "flm-socrate-safo",
+          "flm-video-theatres"
+        ]
+      }
     },
     {
       "id": "flm-socrate-safo",
@@ -2199,7 +2612,20 @@
           "url": "https://www.myjoyonline.com/entertainment/producer-abdul-salam-mumuni-escapes-fipag-ban-narrowly/"
         }
       ],
-      "url": "https://ghanacommons.org/film/socrate-safo/"
+      "externalIds": {
+        "wikidata": "Q87950228"
+      },
+      "url": "https://ghanacommons.org/film/socrate-safo/",
+      "linkedFrom": {
+        "related": [
+          "rec-2025-joynews-socrate-safo-1-on-1",
+          "rec-2024-max-tv-socrate-safo",
+          "flm-ghallywood",
+          "flm-kumawood",
+          "flm-venus-films",
+          "flm-william-akuffo"
+        ]
+      }
     },
     {
       "id": "flm-kofi-yirenkyi",
@@ -2260,7 +2686,15 @@
           "url": "https://www.akadimagazine.com/amp/sankofa-playwright-follows-in-grand-uncle-s-footsteps"
         }
       ],
-      "url": "https://ghanacommons.org/film/kofi-yirenkyi/"
+      "externalIds": {
+        "wikidata": "Q125545287"
+      },
+      "url": "https://ghanacommons.org/film/kofi-yirenkyi/",
+      "linkedFrom": {
+        "related": [
+          "flm-hamile"
+        ]
+      }
     },
     {
       "id": "flm-agya-koo",
@@ -2300,7 +2734,22 @@
           "url": "https://en.wikipedia.org/wiki/Agya_Koo"
         }
       ],
-      "url": "https://ghanacommons.org/film/agya-koo/"
+      "externalIds": {
+        "wikidata": "Q6425704"
+      },
+      "url": "https://ghanacommons.org/film/agya-koo/",
+      "linkedFrom": {
+        "related": [
+          "rec-2012-adom-tv-agya-koo-interview",
+          "rec-key-soap-agya-koo-yaw-labito",
+          "flm-kumawood",
+          "flm-key-soap-concert-party",
+          "flm-nana-ama-mcbrown",
+          "flm-joni-waka",
+          "flm-away-bus",
+          "flm-mercy-asiedu"
+        ]
+      }
     },
     {
       "id": "flm-shirley-frimpong-manso",
@@ -2365,7 +2814,32 @@
           "url": "https://www.myjoyonline.com/peter-sedufias-keteke-sidechic-gang-to-hit-netflix/"
         }
       ],
-      "url": "https://ghanacommons.org/film/shirley-frimpong-manso/"
+      "externalIds": {
+        "wikidata": "Q7498751"
+      },
+      "url": "https://ghanacommons.org/film/shirley-frimpong-manso/",
+      "linkedFrom": {
+        "related": [
+          "rec-2011-adams-apples-chapter-1",
+          "rec-2020-us-in-between",
+          "rec-2025-for-love-and-country",
+          "rec-2019-perfect-picture-ten-years-later-trailer",
+          "rec-2026-the-devils-work-episode-1",
+          "rec-2026-return-of-makunse-trailer",
+          "flm-ghallywood",
+          "flm-keteke",
+          "flm-youtube-makers",
+          "flm-joselyn-dumas",
+          "flm-lydia-forson",
+          "flm-perfect-picture",
+          "flm-a-sting-in-a-tale",
+          "flm-potomanto",
+          "flm-love-or-something-like-that",
+          "flm-adams-apples",
+          "sch-national-film-and-television-institute",
+          "sch-mfantsiman-girls-senior-high-school"
+        ]
+      }
     },
     {
       "id": "flm-leila-djansi",
@@ -2414,7 +2888,25 @@
           "url": "https://www.youtube.com/watch?v=QlcpZsUihLc"
         }
       ],
-      "url": "https://ghanacommons.org/film/leila-djansi/"
+      "externalIds": {
+        "wikidata": "Q6519862"
+      },
+      "url": "https://ghanacommons.org/film/leila-djansi/",
+      "linkedFrom": {
+        "related": [
+          "rec-2011-sinking-sands-full-film",
+          "rec-2016-like-cotton-twines-teaser",
+          "flm-youtube-makers",
+          "flm-akofa-edjeani-asiedu",
+          "flm-ama-k-abebrese",
+          "flm-ties-that-bind",
+          "flm-sinking-sands",
+          "flm-i-sing-of-a-well",
+          "flm-a-northern-affair",
+          "flm-like-cotton-twines",
+          "sch-mawuli-school"
+        ]
+      }
     },
     {
       "id": "flm-blitz-bazawule",
@@ -2450,7 +2942,19 @@
           "url": "https://en.wikipedia.org/wiki/Blitz_Bazawule"
         }
       ],
-      "url": "https://ghanacommons.org/film/blitz-bazawule/"
+      "externalIds": {
+        "wikidata": "Q4926959",
+        "musicbrainz": "artist/290dc7b2-a2f6-4b5b-92c7-f8cf875d057b"
+      },
+      "url": "https://ghanacommons.org/film/blitz-bazawule/",
+      "linkedFrom": {
+        "related": [
+          "rec-2018-burial-of-kojo-teaser",
+          "rec-2019-burial-of-kojo-featurette",
+          "flm-the-burial-of-kojo",
+          "sch-achimota-school"
+        ]
+      }
     },
     {
       "id": "flm-bob-cole",
@@ -2517,7 +3021,21 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/film/bob-cole/"
+      "url": "https://ghanacommons.org/film/bob-cole/",
+      "linkedFrom": {
+        "related": [
+          "rec-1970-i-told-you-so-bob-cole-song",
+          "rec-2015-gbc-remembering-bob-cole",
+          "rec-bob-cole-interview-george-williams",
+          "mus-nana-ampadu",
+          "mus-african-brothers",
+          "mus-king-onyina",
+          "mus-michael-amissah",
+          "flm-i-told-you-so",
+          "flm-concert-party",
+          "flm-axim-trio"
+        ]
+      }
     },
     {
       "id": "flm-grace-omaboe",
@@ -2578,7 +3096,22 @@
           "url": "https://eananse.com/launch-of-by-the-fireside/"
         }
       ],
-      "url": "https://ghanacommons.org/film/grace-omaboe/"
+      "externalIds": {
+        "wikidata": "Q17166406"
+      },
+      "url": "https://ghanacommons.org/film/grace-omaboe/",
+      "linkedFrom": {
+        "related": [
+          "rec-2015-gbc-obra-revival-agreement",
+          "mus-16-years",
+          "flm-ghana-television",
+          "flm-osofo-dadzie",
+          "flm-obra",
+          "flm-by-the-fireside",
+          "flm-david-dontoh",
+          "flm-matters-of-the-heart"
+        ]
+      }
     },
     {
       "id": "flm-video-theatres",
@@ -2628,7 +3161,18 @@
           "url": "https://www.myjoyonline.com/over-300-films-were-classified-during-my-tenure-socrate-safo/"
         }
       ],
-      "url": "https://ghanacommons.org/film/video-theatres/"
+      "url": "https://ghanacommons.org/film/video-theatres/",
+      "linkedFrom": {
+        "related": [
+          "flm-hand-painted-movie-posters",
+          "flm-zinabu",
+          "flm-william-akuffo",
+          "flm-socrate-safo",
+          "flm-kofi-yirenkyi",
+          "flm-diabolo",
+          "wrd-cine"
+        ]
+      }
     },
     {
       "id": "flm-palladium-cinema",
@@ -2712,7 +3256,17 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/film/palladium-cinema/"
+      "url": "https://ghanacommons.org/film/palladium-cinema/",
+      "linkedFrom": {
+        "related": [
+          "rec-2025-channelone-alfred-ocansey",
+          "flm-rex-cinema",
+          "flm-roxy-cinema",
+          "flm-concert-party",
+          "flm-station-zoy",
+          "prs-gold-coast-spectator"
+        ]
+      }
     },
     {
       "id": "flm-rex-cinema",
@@ -2788,7 +3342,20 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/film/rex-cinema/"
+      "externalIds": {
+        "wikidata": "Q33413770"
+      },
+      "url": "https://ghanacommons.org/film/rex-cinema/",
+      "linkedFrom": {
+        "related": [
+          "rec-2013-design233-save-the-rex",
+          "flm-ghallywood",
+          "flm-william-akuffo",
+          "flm-palladium-cinema",
+          "flm-roxy-cinema",
+          "flm-silverbird-cinemas"
+        ]
+      }
     },
     {
       "id": "flm-roxy-cinema",
@@ -2855,7 +3422,17 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/film/roxy-cinema/"
+      "externalIds": {
+        "wikidata": "Q33413778"
+      },
+      "url": "https://ghanacommons.org/film/roxy-cinema/",
+      "linkedFrom": {
+        "related": [
+          "flm-palladium-cinema",
+          "flm-rex-cinema",
+          "flm-silverbird-cinemas"
+        ]
+      }
     },
     {
       "id": "flm-silverbird-cinemas",
@@ -2932,7 +3509,21 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/film/silverbird-cinemas/"
+      "externalIds": {
+        "wikidata": "Q33413786"
+      },
+      "url": "https://ghanacommons.org/film/silverbird-cinemas/",
+      "linkedFrom": {
+        "related": [
+          "rec-2021-joynews-silverbird-cinema-story",
+          "rec-2019-edmund-armah-silverbird-accra-mall",
+          "flm-venus-films",
+          "flm-rex-cinema",
+          "flm-potomanto",
+          "flm-fix-us",
+          "flm-amakye-and-dede"
+        ]
+      }
     },
     {
       "id": "flm-concert-party",
@@ -3053,7 +3644,33 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/film/concert-party/"
+      "url": "https://ghanacommons.org/film/concert-party/",
+      "linkedFrom": {
+        "related": [
+          "rec-gbc-key-soap-concert-party-who-is-who",
+          "rec-gbc-key-soap-concert-party-nkomode",
+          "rec-key-soap-agya-koo-yaw-labito",
+          "rec-stageshakers-in-gold-coast-times-2",
+          "rec-stageshakers-old-time-show-1",
+          "rec-stageshakers-old-time-show-2",
+          "flm-kumawood",
+          "flm-hand-painted-movie-posters",
+          "flm-mark-anthony",
+          "flm-i-told-you-so",
+          "flm-agya-koo",
+          "flm-bob-cole",
+          "flm-video-theatres",
+          "flm-palladium-cinema",
+          "flm-axim-trio",
+          "flm-jaguar-jokers",
+          "flm-osofo-dadzie",
+          "flm-key-soap-concert-party",
+          "flm-david-dontoh",
+          "flm-margaret-quainoo",
+          "flm-mercy-asiedu",
+          "flm-egbert-adjesu"
+        ]
+      }
     },
     {
       "id": "flm-axim-trio",
@@ -3125,7 +3742,19 @@
           "license": "CC BY-ND 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/film/axim-trio/"
+      "externalIds": {
+        "wikidata": "Q142101960"
+      },
+      "url": "https://ghanacommons.org/film/axim-trio/",
+      "linkedFrom": {
+        "related": [
+          "rec-stageshakers-in-gold-coast-times-2",
+          "mus-concert-party",
+          "flm-bob-cole",
+          "flm-concert-party",
+          "flm-jaguar-jokers"
+        ]
+      }
     },
     {
       "id": "flm-jaguar-jokers",
@@ -3190,7 +3819,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/film/jaguar-jokers/"
+      "url": "https://ghanacommons.org/film/jaguar-jokers/",
+      "linkedFrom": {
+        "related": [
+          "rec-kwame-braun-stageshakers-old-time-show",
+          "rec-stageshakers-old-time-show-1",
+          "rec-stageshakers-old-time-show-2",
+          "mus-concert-party",
+          "flm-concert-party",
+          "flm-axim-trio"
+        ]
+      }
     },
     {
       "id": "flm-drama-studio",
@@ -3264,7 +3903,17 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/film/drama-studio/"
+      "url": "https://ghanacommons.org/film/drama-studio/",
+      "linkedFrom": {
+        "related": [
+          "rec-2012-abibigromma-marriage-of-anansewa",
+          "flm-kodzidan",
+          "flm-abibigromma",
+          "lif-efua-sutherland",
+          "lif-joe-de-graft",
+          "sch-university-of-ghana"
+        ]
+      }
     },
     {
       "id": "flm-kodzidan",
@@ -3326,7 +3975,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/film/kodzidan/"
+      "url": "https://ghanacommons.org/film/kodzidan/",
+      "linkedFrom": {
+        "related": [
+          "rec-2026-ekumfi-atwa-kodzi-part-3",
+          "rec-2017-nabs-ekumfi-atwia",
+          "flm-drama-studio"
+        ]
+      }
     },
     {
       "id": "flm-abibigromma",
@@ -3393,7 +4049,20 @@
           "license": "No licence stated; credited to the National Theatre of Ghana"
         }
       ],
-      "url": "https://ghanacommons.org/film/abibigromma/"
+      "url": "https://ghanacommons.org/film/abibigromma/",
+      "linkedFrom": {
+        "related": [
+          "rec-2012-abibigromma-marriage-of-anansewa",
+          "rec-2018-abibigromma-dilemma-of-a-ghost",
+          "rec-2021-abibigromma-bird-of-the-wayside",
+          "rec-2020-national-theatre-arrow-of-god",
+          "mus-kenneth-kafui",
+          "flm-drama-studio",
+          "lif-mohammed-ben-abdallah",
+          "lif-yaw-asare",
+          "sch-university-of-ghana"
+        ]
+      }
     },
     {
       "id": "flm-station-zoy",
@@ -3463,7 +4132,19 @@
           "url": "https://pure.uva.nl/ws/files/1120507/55453_06_hoofdstuk_1_p41_82.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/film/station-zoy/"
+      "url": "https://ghanacommons.org/film/station-zoy/",
+      "linkedFrom": {
+        "related": [
+          "rec-2017-gbc-82nd-anniversary",
+          "mus-guy-warren",
+          "flm-gbc",
+          "flm-ghana-television",
+          "lif-kofi-ghanaba",
+          "lif-asare-konadu",
+          "wri-gadzekpo-tuning-in-to-his-story",
+          "wri-karikari-independent-broadcasting-in-ghana"
+        ]
+      }
     },
     {
       "id": "flm-gbc",
@@ -3563,7 +4244,70 @@
           "url": "https://ghana.mom-gmr.org/en/media/detail/outlet/joy-fm/"
         }
       ],
-      "url": "https://ghanacommons.org/film/gbc/"
+      "url": "https://ghanacommons.org/film/gbc/",
+      "linkedFrom": {
+        "related": [
+          "plc-kotokuraba-market",
+          "rec-1989-gbc-audiovisual-library-fire",
+          "rec-1980-gbc-home-service-interval-signal",
+          "rec-1980-gbc-sign-off-national-anthem",
+          "rec-1987-gbc-radio-one-christmas-greeting",
+          "rec-1990-gbc-morning-sign-on",
+          "rec-2015-gbc-gtv-entertainment-throwback",
+          "rec-2017-gbc-82nd-anniversary",
+          "rec-2015-gbc-remembering-bob-cole",
+          "mus-kakraba-lobi",
+          "mus-kenneth-kafui",
+          "mus-gyimah-labi",
+          "mus-michael-amissah",
+          "flm-king-ampaw",
+          "flm-station-zoy",
+          "flm-ghana-television",
+          "flm-radio-eye",
+          "flm-joy-fm",
+          "flm-osofo-dadzie",
+          "flm-radio-savannah",
+          "flm-ura-radio",
+          "flm-radio-upper-west",
+          "flm-volta-star",
+          "flm-twin-city-radio",
+          "flm-garden-city-radio",
+          "flm-radio-central",
+          "flm-sunrise-fm",
+          "flm-radio-bar",
+          "flm-obonu-fm",
+          "flm-uniiq-fm",
+          "flm-radio-ada",
+          "flm-metro-tv",
+          "flm-inspector-bediako",
+          "flm-who-wants-to-be-rich",
+          "flm-kofi-adjorlolo",
+          "flm-grace-nortey",
+          "lif-theodosia-okoh",
+          "lif-frank-kobina-parkes",
+          "lif-pak-aboagye",
+          "lif-kobina-nketsia-v",
+          "lif-kayper-mensah",
+          "lif-kwame-karikari",
+          "lif-margaret-ivy-amoakohene",
+          "lif-amin-alhassan",
+          "lif-eva-lokko",
+          "lif-beattie-casely-hayford",
+          "lif-mike-eghan",
+          "lif-rex-quartey",
+          "lif-james-anquandah",
+          "lif-samuel-gyasi-obeng",
+          "sch-komenda-college-of-education",
+          "his-station-zoy-1935",
+          "dia-maya-angelou",
+          "prs-cameron-duodu",
+          "prs-national-communications-authority",
+          "wri-coester-highlife-unbound",
+          "wri-gadzekpo-tuning-in-to-his-story",
+          "wri-karikari-independent-broadcasting-in-ghana",
+          "wri-blaylock-audiovisual-artefacts"
+        ]
+      }
     },
     {
       "id": "flm-ghana-television",
@@ -3647,7 +4391,38 @@
           "url": "https://pure.uva.nl/ws/files/1120507/55453_06_hoofdstuk_1_p41_82.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/film/ghana-television/"
+      "externalIds": {
+        "wikidata": "Q389754"
+      },
+      "url": "https://ghanacommons.org/film/ghana-television/",
+      "linkedFrom": {
+        "related": [
+          "rec-2015-gbc-gtv-entertainment-throwback",
+          "rec-2016-gbc-obra-back-on-gtv",
+          "rec-taxi-driver-episode-1",
+          "rec-things-we-do-for-love-episode-1",
+          "flm-agya-koo",
+          "flm-grace-omaboe",
+          "flm-gbc",
+          "flm-tv3",
+          "flm-osofo-dadzie",
+          "flm-obra",
+          "flm-taxi-driver",
+          "flm-key-soap-concert-party",
+          "flm-things-we-do-for-love",
+          "flm-obonu-fm",
+          "flm-metro-tv",
+          "flm-inspector-bediako",
+          "flm-sun-city",
+          "flm-who-wants-to-be-rich",
+          "flm-by-the-fireside",
+          "lif-ayi-kwei-armah",
+          "lif-beattie-casely-hayford",
+          "his-ghana-television-1965",
+          "dia-shirley-graham-du-bois",
+          "dia-departures-of-1966"
+        ]
+      }
     },
     {
       "id": "flm-radio-eye",
@@ -3710,7 +4485,14 @@
           "url": "https://en.wikipedia.org/wiki/Charles_Wereko-Brobby"
         }
       ],
-      "url": "https://ghanacommons.org/film/radio-eye/"
+      "url": "https://ghanacommons.org/film/radio-eye/",
+      "linkedFrom": {
+        "related": [
+          "rec-2026-bra-emma-radio-eye",
+          "flm-radio-univers",
+          "flm-joy-fm"
+        ]
+      }
     },
     {
       "id": "flm-radio-univers",
@@ -3771,7 +4553,20 @@
           "url": "https://www.youtube.com/watch?v=wXsgllbKab8"
         }
       ],
-      "url": "https://ghanacommons.org/film/radio-univers/"
+      "externalIds": {
+        "wikidata": "Q117468327"
+      },
+      "url": "https://ghanacommons.org/film/radio-univers/",
+      "linkedFrom": {
+        "related": [
+          "rec-2026-ug-radio-univers",
+          "flm-radio-eye",
+          "flm-joy-fm",
+          "flm-uniiq-fm",
+          "sch-university-of-ghana",
+          "his-station-zoy-1935"
+        ]
+      }
     },
     {
       "id": "flm-joy-fm",
@@ -3842,7 +4637,31 @@
           "url": "https://myjoyonline.com/ivan-quashigah-opens-up-on-how-the-creation-of-things-we-do-for-love-began-on-joy-fm"
         }
       ],
-      "url": "https://ghanacommons.org/film/joy-fm/"
+      "externalIds": {
+        "wikidata": "Q6297121"
+      },
+      "url": "https://ghanacommons.org/film/joy-fm/",
+      "linkedFrom": {
+        "related": [
+          "rec-2020-joynews-first-super-morning-show-host",
+          "rec-2020-joynews-multimedia-at-25-pioneers",
+          "mus-kojo-antwi",
+          "flm-gbc",
+          "flm-radio-eye",
+          "flm-radio-univers",
+          "flm-radio-gold",
+          "flm-peace-fm",
+          "flm-things-we-do-for-love",
+          "flm-luv-fm",
+          "flm-nhyira-fm",
+          "flm-adom-fm",
+          "flm-multi-tv",
+          "lif-komla-dumor",
+          "lif-manasseh-azure-awuni",
+          "prs-kweku-baako",
+          "prs-kwaku-sakyi-addo"
+        ]
+      }
     },
     {
       "id": "flm-radio-gold",
@@ -3908,7 +4727,19 @@
           "url": "https://3news.com/featured/radio-gold-back-on-air-after-5-years/"
         }
       ],
-      "url": "https://ghanacommons.org/film/radio-gold/"
+      "externalIds": {
+        "wikidata": "Q28732582"
+      },
+      "url": "https://ghanacommons.org/film/radio-gold/",
+      "linkedFrom": {
+        "related": [
+          "rec-2019-joynews-radio-gold-shutdown",
+          "rec-2023-radio-gold-michael-adangba",
+          "flm-shirley-frimpong-manso",
+          "flm-peace-fm",
+          "lif-alhassan-sayibu-suhuyini"
+        ]
+      }
     },
     {
       "id": "flm-tv3",
@@ -3949,7 +4780,21 @@
           "url": "https://pure.uva.nl/ws/files/1120507/55453_06_hoofdstuk_1_p41_82.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/film/tv3/"
+      "externalIds": {
+        "wikidata": "Q7672104"
+      },
+      "url": "https://ghanacommons.org/film/tv3/",
+      "linkedFrom": {
+        "related": [
+          "rec-2022-tv3-at-25",
+          "flm-ghana-film-industry-corporation",
+          "flm-ghallywood",
+          "flm-ghana-television",
+          "flm-metro-tv",
+          "flm-efiewura",
+          "flm-van-vicker"
+        ]
+      }
     },
     {
       "id": "flm-peace-fm",
@@ -4010,7 +4855,19 @@
           "url": "https://www.youtube.com/watch?v=PkVvo1GUv4w"
         }
       ],
-      "url": "https://ghanacommons.org/film/peace-fm/"
+      "url": "https://ghanacommons.org/film/peace-fm/",
+      "linkedFrom": {
+        "related": [
+          "rec-2021-despite-sefa-kayi-journey-into-radio",
+          "rec-2026-peace-fm-kokrokoo-25-november",
+          "flm-radio-gold",
+          "flm-hello-fm",
+          "flm-okay-fm",
+          "flm-utv",
+          "flm-kofi-adjorlolo",
+          "prs-kweku-baako"
+        ]
+      }
     },
     {
       "id": "flm-an-african-city",
@@ -4075,7 +4932,17 @@
           "url": "https://en.wikipedia.org/wiki/Nicole_Amarteifio"
         }
       ],
-      "url": "https://ghanacommons.org/film/an-african-city/"
+      "externalIds": {
+        "wikidata": "Q16927598"
+      },
+      "url": "https://ghanacommons.org/film/an-african-city/",
+      "linkedFrom": {
+        "related": [
+          "rec-2014-an-african-city-the-return",
+          "rec-2014-an-african-city-sexual-real-estate",
+          "flm-youtube-makers"
+        ]
+      }
     },
     {
       "id": "flm-youtube-makers",
@@ -4177,7 +5044,22 @@
           "url": "https://content.ucpress.edu/chapters/13027.ch01.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/film/youtube-makers/"
+      "url": "https://ghanacommons.org/film/youtube-makers/",
+      "linkedFrom": {
+        "related": [
+          "rec-2014-an-african-city-the-return",
+          "rec-2017-keteke-full-film",
+          "rec-2011-sinking-sands-full-film",
+          "rec-2025-for-love-and-country",
+          "rec-2025-dr-likee-tears-of-love",
+          "rec-2018-adventures-of-kalybos-gob3",
+          "flm-kumawood",
+          "flm-the-burial-of-kojo",
+          "flm-keteke",
+          "flm-shirley-frimpong-manso",
+          "flm-an-african-city"
+        ]
+      }
     },
     {
       "id": "flm-osofo-dadzie",
@@ -4291,7 +5173,25 @@
           "url": "https://www.graphic.com.gh/entertainment/showbiz-news/in-celebration-of-grace-omaboe-most-talented-ghanaian-entertainer.html"
         }
       ],
-      "url": "https://ghanacommons.org/film/osofo-dadzie/"
+      "externalIds": {
+        "wikidata": "Q97187307"
+      },
+      "url": "https://ghanacommons.org/film/osofo-dadzie/",
+      "linkedFrom": {
+        "related": [
+          "rec-1989-gbc-audiovisual-library-fire",
+          "mus-concert-party",
+          "mus-nana-ampadu",
+          "mus-african-brothers",
+          "mus-woyaya",
+          "flm-grace-omaboe",
+          "flm-concert-party",
+          "flm-gbc",
+          "flm-ghana-television",
+          "flm-obra",
+          "flm-grace-nortey"
+        ]
+      }
     },
     {
       "id": "flm-obra",
@@ -4388,7 +5288,23 @@
           "url": "https://www.youtube.com/watch?v=Sk_Z6h3ZyjU"
         }
       ],
-      "url": "https://ghanacommons.org/film/obra/"
+      "externalIds": {
+        "wikidata": "Q97280096"
+      },
+      "url": "https://ghanacommons.org/film/obra/",
+      "linkedFrom": {
+        "related": [
+          "rec-2015-gbc-obra-revival-agreement",
+          "rec-2016-gbc-obra-back-on-gtv",
+          "flm-grace-omaboe",
+          "flm-concert-party",
+          "flm-ghana-television",
+          "flm-osofo-dadzie",
+          "flm-by-the-fireside",
+          "flm-david-dontoh",
+          "flm-grace-nortey"
+        ]
+      }
     },
     {
       "id": "flm-taxi-driver",
@@ -4462,7 +5378,20 @@
           "url": "https://www.youtube.com/watch?v=TwwUS6oBz30"
         }
       ],
-      "url": "https://ghanacommons.org/film/taxi-driver/"
+      "externalIds": {
+        "wikidata": "Q88324951"
+      },
+      "url": "https://ghanacommons.org/film/taxi-driver/",
+      "linkedFrom": {
+        "related": [
+          "rec-taxi-driver-episode-1",
+          "flm-ghana-television",
+          "flm-inspector-bediako",
+          "flm-home-sweet-home",
+          "flm-grace-nortey",
+          "flm-emmanuel-apea"
+        ]
+      }
     },
     {
       "id": "flm-key-soap-concert-party",
@@ -4534,7 +5463,24 @@
           "url": "https://www.youtube.com/watch?v=Rzuczpj38YE"
         }
       ],
-      "url": "https://ghanacommons.org/film/key-soap-concert-party/"
+      "externalIds": {
+        "wikidata": "Q72626735"
+      },
+      "url": "https://ghanacommons.org/film/key-soap-concert-party/",
+      "linkedFrom": {
+        "related": [
+          "rec-gbc-key-soap-concert-party-who-is-who",
+          "rec-gbc-key-soap-concert-party-nkomode",
+          "rec-key-soap-agya-koo-yaw-labito",
+          "flm-kumawood",
+          "flm-agya-koo",
+          "flm-concert-party",
+          "flm-ghana-television",
+          "flm-efiewura",
+          "flm-grace-nortey",
+          "flm-margaret-quainoo"
+        ]
+      }
     },
     {
       "id": "flm-things-we-do-for-love",
@@ -4619,7 +5565,21 @@
           "url": "https://www.youtube.com/watch?v=ebCes3K_s9A"
         }
       ],
-      "url": "https://ghanacommons.org/film/things-we-do-for-love/"
+      "externalIds": {
+        "wikidata": "Q7784400"
+      },
+      "url": "https://ghanacommons.org/film/things-we-do-for-love/",
+      "linkedFrom": {
+        "related": [
+          "rec-things-we-do-for-love-episode-1",
+          "flm-ghana-television",
+          "flm-joy-fm",
+          "flm-sun-city",
+          "flm-majid-michel",
+          "flm-jackie-appiah",
+          "flm-adjetey-anang"
+        ]
+      }
     },
     {
       "id": "flm-radio-savannah",
@@ -4705,7 +5665,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/film/radio-savannah/"
+      "externalIds": {
+        "wikidata": "Q7281033"
+      },
+      "url": "https://ghanacommons.org/film/radio-savannah/",
+      "linkedFrom": {
+        "related": [
+          "flm-ura-radio",
+          "flm-simli-radio"
+        ]
+      }
     },
     {
       "id": "flm-ura-radio",
@@ -4788,7 +5757,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/film/ura-radio/"
+      "externalIds": {
+        "wikidata": "Q7865589"
+      },
+      "url": "https://ghanacommons.org/film/ura-radio/",
+      "linkedFrom": {
+        "related": [
+          "mus-ayuune-sule",
+          "flm-radio-savannah",
+          "flm-radio-upper-west",
+          "flm-radio-gurune",
+          "flm-radio-builsa"
+        ]
+      }
     },
     {
       "id": "flm-radio-upper-west",
@@ -4851,7 +5832,16 @@
           "year": "2012"
         }
       ],
-      "url": "https://ghanacommons.org/film/radio-upper-west/"
+      "externalIds": {
+        "wikidata": "Q7281101"
+      },
+      "url": "https://ghanacommons.org/film/radio-upper-west/",
+      "linkedFrom": {
+        "related": [
+          "flm-ura-radio",
+          "flm-radio-progress"
+        ]
+      }
     },
     {
       "id": "flm-volta-star",
@@ -4933,7 +5923,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/film/volta-star/"
+      "url": "https://ghanacommons.org/film/volta-star/",
+      "linkedFrom": {
+        "related": [
+          "wri-waddington-onumah-ilo-textiles-ghana"
+        ]
+      }
     },
     {
       "id": "flm-twin-city-radio",
@@ -4997,7 +5992,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/film/twin-city-radio/"
+      "externalIds": {
+        "wikidata": "Q7858132"
+      },
+      "url": "https://ghanacommons.org/film/twin-city-radio/",
+      "linkedFrom": {
+        "related": [
+          "flm-ankobra-fm"
+        ]
+      }
     },
     {
       "id": "flm-garden-city-radio",
@@ -5047,7 +6050,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/film/garden-city-radio/"
+      "externalIds": {
+        "wikidata": "Q5522214"
+      },
+      "url": "https://ghanacommons.org/film/garden-city-radio/",
+      "linkedFrom": {
+        "related": [
+          "flm-luv-fm"
+        ]
+      }
     },
     {
       "id": "flm-radio-central",
@@ -5148,6 +6159,9 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
+      "externalIds": {
+        "wikidata": "Q7641083"
+      },
       "url": "https://ghanacommons.org/film/sunrise-fm/"
     },
     {
@@ -5202,7 +6216,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/film/radio-bar/"
+      "externalIds": {
+        "wikidata": "Q7280670"
+      },
+      "url": "https://ghanacommons.org/film/radio-bar/",
+      "linkedFrom": {
+        "related": [
+          "flm-sky-fm-sunyani"
+        ]
+      }
     },
     {
       "id": "flm-obonu-fm",
@@ -5255,7 +6277,16 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/film/obonu-fm/"
+      "externalIds": {
+        "wikidata": "Q7075285"
+      },
+      "url": "https://ghanacommons.org/film/obonu-fm/",
+      "linkedFrom": {
+        "related": [
+          "flm-gbc",
+          "flm-uniiq-fm"
+        ]
+      }
     },
     {
       "id": "flm-uniiq-fm",
@@ -5306,7 +6337,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/film/uniiq-fm/"
+      "externalIds": {
+        "wikidata": "Q7885177"
+      },
+      "url": "https://ghanacommons.org/film/uniiq-fm/",
+      "linkedFrom": {
+        "related": [
+          "flm-obonu-fm"
+        ]
+      }
     },
     {
       "id": "flm-radio-ada",
@@ -5377,7 +6416,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/film/radio-ada/"
+      "url": "https://ghanacommons.org/film/radio-ada/",
+      "linkedFrom": {
+        "related": [
+          "rec-2013-radio-ada-songor-lagoon",
+          "flm-radio-progress",
+          "flm-radio-peace",
+          "flm-royals-fm"
+        ]
+      }
     },
     {
       "id": "flm-radio-progress",
@@ -5432,7 +6479,16 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/film/radio-progress/"
+      "url": "https://ghanacommons.org/film/radio-progress/",
+      "linkedFrom": {
+        "related": [
+          "flm-radio-upper-west",
+          "flm-radio-ada",
+          "flm-radio-peace",
+          "flm-royals-fm",
+          "flm-simli-radio"
+        ]
+      }
     },
     {
       "id": "flm-radio-peace",
@@ -5469,7 +6525,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/film/radio-peace/"
+      "url": "https://ghanacommons.org/film/radio-peace/",
+      "linkedFrom": {
+        "related": [
+          "flm-radio-ada",
+          "flm-radio-progress"
+        ]
+      }
     },
     {
       "id": "flm-royals-fm",
@@ -5565,7 +6627,15 @@
           "year": "2002"
         }
       ],
-      "url": "https://ghanacommons.org/film/simli-radio/"
+      "externalIds": {
+        "wikidata": "Q116180282"
+      },
+      "url": "https://ghanacommons.org/film/simli-radio/",
+      "linkedFrom": {
+        "related": [
+          "flm-radio-ada"
+        ]
+      }
     },
     {
       "id": "flm-radio-gurune",
@@ -5716,7 +6786,18 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/film/luv-fm/"
+      "externalIds": {
+        "wikidata": "Q6706090"
+      },
+      "url": "https://ghanacommons.org/film/luv-fm/",
+      "linkedFrom": {
+        "related": [
+          "flm-garden-city-radio",
+          "flm-nhyira-fm",
+          "flm-adom-fm",
+          "flm-multi-tv"
+        ]
+      }
     },
     {
       "id": "flm-nhyira-fm",
@@ -5763,7 +6844,18 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/film/nhyira-fm/"
+      "externalIds": {
+        "wikidata": "Q7023396"
+      },
+      "url": "https://ghanacommons.org/film/nhyira-fm/",
+      "linkedFrom": {
+        "related": [
+          "flm-garden-city-radio",
+          "flm-luv-fm",
+          "flm-adom-fm",
+          "flm-multi-tv"
+        ]
+      }
     },
     {
       "id": "flm-adom-fm",
@@ -5812,7 +6904,20 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/film/adom-fm/"
+      "externalIds": {
+        "wikidata": "Q4684487"
+      },
+      "url": "https://ghanacommons.org/film/adom-fm/",
+      "linkedFrom": {
+        "related": [
+          "fest-black-art-street-festival",
+          "mus-gospel",
+          "flm-luv-fm",
+          "flm-nhyira-fm",
+          "flm-multi-tv",
+          "wri-carl-never-go-back"
+        ]
+      }
     },
     {
       "id": "flm-citi-fm",
@@ -5858,7 +6963,15 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/citi-fm/"
+      "externalIds": {
+        "wikidata": "Q20854899"
+      },
+      "url": "https://ghanacommons.org/film/citi-fm/",
+      "linkedFrom": {
+        "related": [
+          "lif-alhassan-sayibu-suhuyini"
+        ]
+      }
     },
     {
       "id": "flm-hello-fm",
@@ -5908,7 +7021,17 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/film/hello-fm/"
+      "externalIds": {
+        "wikidata": "Q104860709"
+      },
+      "url": "https://ghanacommons.org/film/hello-fm/",
+      "linkedFrom": {
+        "related": [
+          "flm-garden-city-radio",
+          "flm-okay-fm",
+          "flm-utv"
+        ]
+      }
     },
     {
       "id": "flm-okay-fm",
@@ -5964,7 +7087,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/film/okay-fm/"
+      "externalIds": {
+        "wikidata": "Q104860685"
+      },
+      "url": "https://ghanacommons.org/film/okay-fm/",
+      "linkedFrom": {
+        "related": [
+          "flm-hello-fm",
+          "flm-utv",
+          "flm-lil-win"
+        ]
+      }
     },
     {
       "id": "flm-sky-fm-sunyani",
@@ -6008,7 +7141,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/film/sky-fm-sunyani/"
+      "externalIds": {
+        "wikidata": "Q96405819"
+      },
+      "url": "https://ghanacommons.org/film/sky-fm-sunyani/",
+      "linkedFrom": {
+        "related": [
+          "flm-radio-bar"
+        ]
+      }
     },
     {
       "id": "flm-ankobra-fm",
@@ -6053,6 +7194,9 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
+      "externalIds": {
+        "wikidata": "Q39046109"
+      },
       "url": "https://ghanacommons.org/film/ankobra-fm/"
     },
     {
@@ -6104,7 +7248,18 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/metro-tv/"
+      "externalIds": {
+        "wikidata": "Q6824724"
+      },
+      "url": "https://ghanacommons.org/film/metro-tv/",
+      "linkedFrom": {
+        "related": [
+          "flm-tv3",
+          "flm-van-vicker",
+          "lif-alhassan-sayibu-suhuyini",
+          "his-occupy-julorbi-house-2023"
+        ]
+      }
     },
     {
       "id": "flm-tv-africa",
@@ -6146,7 +7301,16 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/tv-africa/"
+      "externalIds": {
+        "wikidata": "Q7672292"
+      },
+      "url": "https://ghanacommons.org/film/tv-africa/",
+      "linkedFrom": {
+        "related": [
+          "mus-abu-sadiq",
+          "flm-kwaw-ansah"
+        ]
+      }
     },
     {
       "id": "flm-utv",
@@ -6195,7 +7359,17 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/utv/"
+      "externalIds": {
+        "wikidata": "Q16734225"
+      },
+      "url": "https://ghanacommons.org/film/utv/",
+      "linkedFrom": {
+        "related": [
+          "flm-hello-fm",
+          "flm-okay-fm",
+          "flm-nana-ama-mcbrown"
+        ]
+      }
     },
     {
       "id": "flm-multi-tv",
@@ -6224,7 +7398,16 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/multi-tv/"
+      "externalIds": {
+        "wikidata": "Q16733882"
+      },
+      "url": "https://ghanacommons.org/film/multi-tv/",
+      "linkedFrom": {
+        "related": [
+          "flm-kumawood",
+          "flm-youtube-makers"
+        ]
+      }
     },
     {
       "id": "flm-inspector-bediako",
@@ -6361,7 +7544,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/film/efiewura/"
+      "externalIds": {
+        "wikidata": "Q59697625"
+      },
+      "url": "https://ghanacommons.org/film/efiewura/",
+      "linkedFrom": {
+        "related": [
+          "flm-margaret-quainoo"
+        ]
+      }
     },
     {
       "id": "flm-sun-city",
@@ -6425,7 +7616,16 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/sun-city/"
+      "externalIds": {
+        "wikidata": "Q98113872"
+      },
+      "url": "https://ghanacommons.org/film/sun-city/",
+      "linkedFrom": {
+        "related": [
+          "flm-van-vicker",
+          "flm-jackie-appiah"
+        ]
+      }
     },
     {
       "id": "flm-home-sweet-home",
@@ -6480,7 +7680,16 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/home-sweet-home/"
+      "externalIds": {
+        "wikidata": "Q60164663"
+      },
+      "url": "https://ghanacommons.org/film/home-sweet-home/",
+      "linkedFrom": {
+        "related": [
+          "flm-emmanuel-apea",
+          "flm-run-baby-run"
+        ]
+      }
     },
     {
       "id": "flm-who-wants-to-be-rich",
@@ -6512,6 +7721,9 @@
         }
       ],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q205153"
+      },
       "url": "https://ghanacommons.org/film/who-wants-to-be-rich/"
     },
     {
@@ -6563,6 +7775,9 @@
         }
       ],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q48797937"
+      },
       "url": "https://ghanacommons.org/film/kejetia-vs-makola/"
     },
     {
@@ -6615,7 +7830,13 @@
         }
       ],
       "regionIds": [],
-      "url": "https://ghanacommons.org/film/agoro/"
+      "url": "https://ghanacommons.org/film/agoro/",
+      "linkedFrom": {
+        "related": [
+          "flm-by-the-fireside",
+          "flm-david-dontoh"
+        ]
+      }
     },
     {
       "id": "flm-by-the-fireside",
@@ -6666,7 +7887,18 @@
         }
       ],
       "regionIds": [],
-      "url": "https://ghanacommons.org/film/by-the-fireside/"
+      "externalIds": {
+        "wikidata": "Q60794345"
+      },
+      "url": "https://ghanacommons.org/film/by-the-fireside/",
+      "linkedFrom": {
+        "related": [
+          "flm-grace-omaboe",
+          "flm-ghana-television",
+          "flm-agoro",
+          "flm-david-dontoh"
+        ]
+      }
     },
     {
       "id": "flm-david-dontoh",
@@ -6719,7 +7951,28 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/film/david-dontoh/"
+      "externalIds": {
+        "wikidata": "Q20966008"
+      },
+      "url": "https://ghanacommons.org/film/david-dontoh/",
+      "linkedFrom": {
+        "related": [
+          "rec-1983-kukurantumi-david-dontoh-as-bob",
+          "rec-1983-kukurantumi-dontoh-girlfriend-scene",
+          "spt-black-queens",
+          "flm-kukurantumi",
+          "flm-heritage-africa",
+          "flm-obra",
+          "flm-agoro",
+          "flm-by-the-fireside",
+          "flm-ties-that-bind",
+          "flm-like-cotton-twines",
+          "flm-somewhere-in-africa",
+          "flm-cursed-ones",
+          "flm-beasts-of-no-nation",
+          "flm-no-time-to-die"
+        ]
+      }
     },
     {
       "id": "flm-van-vicker",
@@ -6761,7 +8014,23 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/van-vicker/"
+      "externalIds": {
+        "wikidata": "Q3185896"
+      },
+      "url": "https://ghanacommons.org/film/van-vicker/",
+      "linkedFrom": {
+        "related": [
+          "flm-ghallywood",
+          "flm-venus-films",
+          "flm-metro-tv",
+          "flm-sun-city",
+          "flm-majid-michel",
+          "flm-jackie-appiah",
+          "flm-princess-tyra",
+          "flm-joni-waka",
+          "flm-frank-rajah-arase"
+        ]
+      }
     },
     {
       "id": "flm-majid-michel",
@@ -6807,7 +8076,26 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/majid-michel/"
+      "externalIds": {
+        "wikidata": "Q6737845"
+      },
+      "url": "https://ghanacommons.org/film/majid-michel/",
+      "linkedFrom": {
+        "related": [
+          "flm-ghallywood",
+          "flm-venus-films",
+          "flm-things-we-do-for-love",
+          "flm-van-vicker",
+          "flm-jackie-appiah",
+          "flm-heart-of-men",
+          "flm-a-sting-in-a-tale",
+          "flm-agony-of-christ",
+          "flm-somewhere-in-africa",
+          "flm-house-of-gold",
+          "flm-amakye-and-dede",
+          "flm-frank-rajah-arase"
+        ]
+      }
     },
     {
       "id": "flm-jackie-appiah",
@@ -6853,7 +8141,24 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/jackie-appiah/"
+      "externalIds": {
+        "wikidata": "Q13638782"
+      },
+      "url": "https://ghanacommons.org/film/jackie-appiah/",
+      "linkedFrom": {
+        "related": [
+          "flm-ghallywood",
+          "flm-venus-films",
+          "flm-shirley-frimpong-manso",
+          "flm-things-we-do-for-love",
+          "flm-van-vicker",
+          "flm-majid-michel",
+          "flm-heart-of-men",
+          "flm-perfect-picture",
+          "flm-princess-tyra",
+          "flm-frank-rajah-arase"
+        ]
+      }
     },
     {
       "id": "flm-yvonne-nelson",
@@ -6894,7 +8199,22 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/film/yvonne-nelson/"
+      "externalIds": {
+        "wikidata": "Q8062489"
+      },
+      "url": "https://ghanacommons.org/film/yvonne-nelson/",
+      "linkedFrom": {
+        "related": [
+          "flm-ghallywood",
+          "flm-venus-films",
+          "flm-heart-of-men",
+          "flm-princess-tyra",
+          "flm-house-of-gold",
+          "flm-fix-us",
+          "flm-frank-rajah-arase",
+          "his-dumsor-crisis"
+        ]
+      }
     },
     {
       "id": "flm-john-dumelo",
@@ -6937,7 +8257,27 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/film/john-dumelo/"
+      "externalIds": {
+        "wikidata": "Q16728694"
+      },
+      "url": "https://ghanacommons.org/film/john-dumelo/",
+      "linkedFrom": {
+        "related": [
+          "flm-ghallywood",
+          "flm-venus-films",
+          "flm-heart-of-men",
+          "flm-perfect-picture",
+          "flm-ties-that-bind",
+          "flm-a-northern-affair",
+          "flm-love-or-something-like-that",
+          "flm-adams-apples",
+          "flm-amakye-and-dede",
+          "flm-away-bus",
+          "flm-frank-rajah-arase",
+          "flm-fred-nuamah",
+          "his-occupy-julorbi-house-2023"
+        ]
+      }
     },
     {
       "id": "flm-nadia-buari",
@@ -6971,7 +8311,19 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/nadia-buari/"
+      "externalIds": {
+        "wikidata": "Q6957685"
+      },
+      "url": "https://ghanacommons.org/film/nadia-buari/",
+      "linkedFrom": {
+        "related": [
+          "flm-ghallywood",
+          "flm-venus-films",
+          "flm-heart-of-men",
+          "flm-agony-of-christ",
+          "flm-frank-rajah-arase"
+        ]
+      }
     },
     {
       "id": "flm-kofi-adjorlolo",
@@ -7027,7 +8379,22 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/film/kofi-adjorlolo/"
+      "externalIds": {
+        "wikidata": "Q57242330"
+      },
+      "url": "https://ghanacommons.org/film/kofi-adjorlolo/",
+      "linkedFrom": {
+        "related": [
+          "flm-heart-of-men",
+          "flm-ties-that-bind",
+          "flm-a-northern-affair",
+          "flm-princess-tyra",
+          "flm-agony-of-christ",
+          "flm-somewhere-in-africa",
+          "flm-ghana-must-go",
+          "flm-frank-rajah-arase"
+        ]
+      }
     },
     {
       "id": "flm-akofa-edjeani-asiedu",
@@ -7070,7 +8437,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/film/akofa-edjeani-asiedu/"
+      "externalIds": {
+        "wikidata": "Q57902440"
+      },
+      "url": "https://ghanacommons.org/film/akofa-edjeani-asiedu/",
+      "linkedFrom": {
+        "related": [
+          "flm-i-sing-of-a-well",
+          "flm-elmina",
+          "flm-cursed-ones",
+          "flm-gold-coast-lounge",
+          "flm-sidechic-gang"
+        ]
+      }
     },
     {
       "id": "flm-fred-amugi",
@@ -7117,7 +8496,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/film/fred-amugi/"
+      "externalIds": {
+        "wikidata": "Q58009028"
+      },
+      "url": "https://ghanacommons.org/film/fred-amugi/",
+      "linkedFrom": {
+        "related": [
+          "flm-bob-cole",
+          "flm-cursed-ones",
+          "flm-beasts-of-no-nation",
+          "flm-gold-coast-lounge"
+        ]
+      }
     },
     {
       "id": "flm-lil-win",
@@ -7166,7 +8556,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/film/lil-win/"
+      "externalIds": {
+        "wikidata": "Q28223439"
+      },
+      "url": "https://ghanacommons.org/film/lil-win/",
+      "linkedFrom": {
+        "related": [
+          "flm-kumawood",
+          "flm-okay-fm",
+          "flm-azonto-ghost",
+          "flm-a-country-called-ghana",
+          "flm-mercy-asiedu"
+        ]
+      }
     },
     {
       "id": "flm-nana-ama-mcbrown",
@@ -7208,7 +8610,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/film/nana-ama-mcbrown/"
+      "externalIds": {
+        "wikidata": "Q6962267"
+      },
+      "url": "https://ghanacommons.org/film/nana-ama-mcbrown/",
+      "linkedFrom": {
+        "related": [
+          "flm-utv",
+          "flm-sidechic-gang",
+          "flm-mercy-asiedu"
+        ]
+      }
     },
     {
       "id": "flm-joselyn-dumas",
@@ -7246,7 +8658,20 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/joselyn-dumas/"
+      "externalIds": {
+        "wikidata": "Q6280411"
+      },
+      "url": "https://ghanacommons.org/film/joselyn-dumas/",
+      "linkedFrom": {
+        "related": [
+          "flm-perfect-picture",
+          "flm-a-sting-in-a-tale",
+          "flm-a-northern-affair",
+          "flm-love-or-something-like-that",
+          "flm-silver-rain",
+          "flm-adams-apples"
+        ]
+      }
     },
     {
       "id": "flm-lydia-forson",
@@ -7284,7 +8709,20 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/film/lydia-forson/"
+      "externalIds": {
+        "wikidata": "Q6707618"
+      },
+      "url": "https://ghanacommons.org/film/lydia-forson/",
+      "linkedFrom": {
+        "related": [
+          "flm-keteke",
+          "flm-shirley-frimpong-manso",
+          "flm-perfect-picture",
+          "flm-a-sting-in-a-tale",
+          "flm-run-baby-run",
+          "flm-sidechic-gang"
+        ]
+      }
     },
     {
       "id": "flm-adjetey-anang",
@@ -7317,7 +8755,23 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/adjetey-anang/"
+      "externalIds": {
+        "wikidata": "Q16146343"
+      },
+      "url": "https://ghanacommons.org/film/adjetey-anang/",
+      "linkedFrom": {
+        "related": [
+          "flm-things-we-do-for-love",
+          "flm-perfect-picture",
+          "flm-a-sting-in-a-tale",
+          "flm-like-cotton-twines",
+          "flm-gold-coast-lounge",
+          "flm-sidechic-gang",
+          "flm-potomanto",
+          "flm-adams-apples",
+          "flm-away-bus"
+        ]
+      }
     },
     {
       "id": "flm-kofi-bucknor",
@@ -7359,7 +8813,20 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/kofi-bucknor/"
+      "externalIds": {
+        "wikidata": "Q30043198"
+      },
+      "url": "https://ghanacommons.org/film/kofi-bucknor/",
+      "linkedFrom": {
+        "related": [
+          "flm-heritage-africa",
+          "flm-emmanuel-apea",
+          "flm-run-baby-run",
+          "flm-elmina",
+          "flm-silver-rain",
+          "flm-no-time-to-die"
+        ]
+      }
     },
     {
       "id": "flm-ama-k-abebrese",
@@ -7399,7 +8866,21 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/ama-k-abebrese/"
+      "externalIds": {
+        "wikidata": "Q4738974"
+      },
+      "url": "https://ghanacommons.org/film/ama-k-abebrese/",
+      "linkedFrom": {
+        "related": [
+          "mus-paulina-oduro",
+          "flm-leila-djansi",
+          "flm-ties-that-bind",
+          "flm-sinking-sands",
+          "flm-elmina",
+          "flm-cursed-ones",
+          "flm-beasts-of-no-nation"
+        ]
+      }
     },
     {
       "id": "flm-grace-nortey",
@@ -7443,7 +8924,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/film/grace-nortey/"
+      "externalIds": {
+        "wikidata": "Q28870219"
+      },
+      "url": "https://ghanacommons.org/film/grace-nortey/",
+      "linkedFrom": {
+        "related": [
+          "flm-ties-that-bind",
+          "flm-sinking-sands",
+          "flm-beasts-of-no-nation",
+          "flm-matters-of-the-heart",
+          "flm-amakye-and-dede"
+        ]
+      }
     },
     {
       "id": "flm-margaret-quainoo",
@@ -7484,7 +8977,18 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/margaret-quainoo/"
+      "externalIds": {
+        "wikidata": "Q59640175"
+      },
+      "url": "https://ghanacommons.org/film/margaret-quainoo/",
+      "linkedFrom": {
+        "related": [
+          "flm-i-told-you-so",
+          "flm-key-soap-concert-party",
+          "flm-efiewura",
+          "flm-egbert-adjesu"
+        ]
+      }
     },
     {
       "id": "flm-emmanuel-apea",
@@ -7520,7 +9024,17 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/emmanuel-apea/"
+      "externalIds": {
+        "wikidata": "Q58008513"
+      },
+      "url": "https://ghanacommons.org/film/emmanuel-apea/",
+      "linkedFrom": {
+        "related": [
+          "flm-home-sweet-home",
+          "flm-run-baby-run",
+          "flm-elmina"
+        ]
+      }
     },
     {
       "id": "flm-heart-of-men",
@@ -7602,7 +9116,21 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/heart-of-men/"
+      "url": "https://ghanacommons.org/film/heart-of-men/",
+      "linkedFrom": {
+        "related": [
+          "flm-venus-films",
+          "flm-majid-michel",
+          "flm-jackie-appiah",
+          "flm-yvonne-nelson",
+          "flm-john-dumelo",
+          "flm-nadia-buari",
+          "flm-kofi-adjorlolo",
+          "flm-house-of-gold",
+          "flm-frank-rajah-arase",
+          "flm-fred-nuamah"
+        ]
+      }
     },
     {
       "id": "flm-perfect-picture",
@@ -7675,7 +9203,24 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/perfect-picture/"
+      "externalIds": {
+        "wikidata": "Q70758076"
+      },
+      "url": "https://ghanacommons.org/film/perfect-picture/",
+      "linkedFrom": {
+        "related": [
+          "rec-2019-perfect-picture-ten-years-later-trailer",
+          "mus-kwabena-kwabena",
+          "flm-shirley-frimpong-manso",
+          "flm-jackie-appiah",
+          "flm-john-dumelo",
+          "flm-joselyn-dumas",
+          "flm-lydia-forson",
+          "flm-adjetey-anang",
+          "flm-a-sting-in-a-tale",
+          "flm-adams-apples"
+        ]
+      }
     },
     {
       "id": "flm-a-sting-in-a-tale",
@@ -7736,7 +9281,20 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/a-sting-in-a-tale/"
+      "externalIds": {
+        "wikidata": "Q4659803"
+      },
+      "url": "https://ghanacommons.org/film/a-sting-in-a-tale/",
+      "linkedFrom": {
+        "related": [
+          "flm-shirley-frimpong-manso",
+          "flm-majid-michel",
+          "flm-joselyn-dumas",
+          "flm-lydia-forson",
+          "flm-adjetey-anang",
+          "flm-perfect-picture"
+        ]
+      }
     },
     {
       "id": "flm-ties-that-bind",
@@ -7795,7 +9353,20 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/ties-that-bind/"
+      "externalIds": {
+        "wikidata": "Q16734168"
+      },
+      "url": "https://ghanacommons.org/film/ties-that-bind/",
+      "linkedFrom": {
+        "related": [
+          "flm-leila-djansi",
+          "flm-john-dumelo",
+          "flm-kofi-adjorlolo",
+          "flm-ama-k-abebrese",
+          "flm-grace-nortey",
+          "flm-sinking-sands"
+        ]
+      }
     },
     {
       "id": "flm-sinking-sands",
@@ -7854,7 +9425,19 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/sinking-sands/"
+      "externalIds": {
+        "wikidata": "Q7524583"
+      },
+      "url": "https://ghanacommons.org/film/sinking-sands/",
+      "linkedFrom": {
+        "related": [
+          "flm-leila-djansi",
+          "flm-youtube-makers",
+          "flm-ama-k-abebrese",
+          "flm-grace-nortey",
+          "flm-ties-that-bind"
+        ]
+      }
     },
     {
       "id": "flm-i-sing-of-a-well",
@@ -7907,7 +9490,16 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/i-sing-of-a-well/"
+      "externalIds": {
+        "wikidata": "Q18795332"
+      },
+      "url": "https://ghanacommons.org/film/i-sing-of-a-well/",
+      "linkedFrom": {
+        "related": [
+          "flm-leila-djansi",
+          "flm-akofa-edjeani-asiedu"
+        ]
+      }
     },
     {
       "id": "flm-a-northern-affair",
@@ -7965,7 +9557,17 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/a-northern-affair/"
+      "externalIds": {
+        "wikidata": "Q16733948"
+      },
+      "url": "https://ghanacommons.org/film/a-northern-affair/",
+      "linkedFrom": {
+        "related": [
+          "flm-john-dumelo",
+          "flm-kofi-adjorlolo",
+          "flm-joselyn-dumas"
+        ]
+      }
     },
     {
       "id": "flm-like-cotton-twines",
@@ -8017,7 +9619,17 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/like-cotton-twines/"
+      "externalIds": {
+        "wikidata": "Q73346521"
+      },
+      "url": "https://ghanacommons.org/film/like-cotton-twines/",
+      "linkedFrom": {
+        "related": [
+          "flm-leila-djansi",
+          "flm-david-dontoh",
+          "flm-adjetey-anang"
+        ]
+      }
     },
     {
       "id": "flm-run-baby-run",
@@ -8071,7 +9683,18 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/run-baby-run/"
+      "externalIds": {
+        "wikidata": "Q7379496"
+      },
+      "url": "https://ghanacommons.org/film/run-baby-run/",
+      "linkedFrom": {
+        "related": [
+          "flm-home-sweet-home",
+          "flm-lydia-forson",
+          "flm-kofi-bucknor",
+          "flm-emmanuel-apea"
+        ]
+      }
     },
     {
       "id": "flm-elmina",
@@ -8132,7 +9755,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/film/elmina/"
+      "externalIds": {
+        "wikidata": "Q70402738"
+      },
+      "url": "https://ghanacommons.org/film/elmina/",
+      "linkedFrom": {
+        "related": [
+          "flm-akofa-edjeani-asiedu",
+          "flm-kofi-bucknor",
+          "flm-ama-k-abebrese",
+          "flm-emmanuel-apea"
+        ]
+      }
     },
     {
       "id": "flm-princess-tyra",
@@ -8199,7 +9833,19 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/princess-tyra/"
+      "externalIds": {
+        "wikidata": "Q16734028"
+      },
+      "url": "https://ghanacommons.org/film/princess-tyra/",
+      "linkedFrom": {
+        "related": [
+          "flm-van-vicker",
+          "flm-jackie-appiah",
+          "flm-yvonne-nelson",
+          "flm-kofi-adjorlolo",
+          "flm-frank-rajah-arase"
+        ]
+      }
     },
     {
       "id": "flm-agony-of-christ",
@@ -8259,7 +9905,19 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/agony-of-christ/"
+      "externalIds": {
+        "wikidata": "Q58492803"
+      },
+      "url": "https://ghanacommons.org/film/agony-of-christ/",
+      "linkedFrom": {
+        "related": [
+          "flm-majid-michel",
+          "flm-nadia-buari",
+          "flm-kofi-adjorlolo",
+          "flm-diabolo",
+          "flm-frank-rajah-arase"
+        ]
+      }
     },
     {
       "id": "flm-somewhere-in-africa",
@@ -8318,7 +9976,18 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/somewhere-in-africa/"
+      "externalIds": {
+        "wikidata": "Q16734107"
+      },
+      "url": "https://ghanacommons.org/film/somewhere-in-africa/",
+      "linkedFrom": {
+        "related": [
+          "flm-david-dontoh",
+          "flm-majid-michel",
+          "flm-kofi-adjorlolo",
+          "flm-frank-rajah-arase"
+        ]
+      }
     },
     {
       "id": "flm-cursed-ones",
@@ -8389,7 +10058,17 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/cursed-ones/"
+      "url": "https://ghanacommons.org/film/cursed-ones/",
+      "linkedFrom": {
+        "related": [
+          "flm-david-dontoh",
+          "flm-akofa-edjeani-asiedu",
+          "flm-fred-amugi",
+          "flm-ama-k-abebrese",
+          "flm-witches-of-gambaga",
+          "flm-nana-obiri-yeboah"
+        ]
+      }
     },
     {
       "id": "flm-beasts-of-no-nation",
@@ -8465,7 +10144,16 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/beasts-of-no-nation/"
+      "url": "https://ghanacommons.org/film/beasts-of-no-nation/",
+      "linkedFrom": {
+        "related": [
+          "flm-david-dontoh",
+          "flm-fred-amugi",
+          "flm-ama-k-abebrese",
+          "flm-grace-nortey",
+          "flm-abraham-attah"
+        ]
+      }
     },
     {
       "id": "flm-gold-coast-lounge",
@@ -8529,7 +10217,17 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/gold-coast-lounge/"
+      "externalIds": {
+        "wikidata": "Q105614969"
+      },
+      "url": "https://ghanacommons.org/film/gold-coast-lounge/",
+      "linkedFrom": {
+        "related": [
+          "flm-akofa-edjeani-asiedu",
+          "flm-fred-amugi",
+          "flm-adjetey-anang"
+        ]
+      }
     },
     {
       "id": "flm-sidechic-gang",
@@ -8588,7 +10286,21 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/sidechic-gang/"
+      "externalIds": {
+        "wikidata": "Q58928171"
+      },
+      "url": "https://ghanacommons.org/film/sidechic-gang/",
+      "linkedFrom": {
+        "related": [
+          "flm-keteke",
+          "flm-youtube-makers",
+          "flm-akofa-edjeani-asiedu",
+          "flm-nana-ama-mcbrown",
+          "flm-lydia-forson",
+          "flm-adjetey-anang",
+          "flm-peter-sedufia"
+        ]
+      }
     },
     {
       "id": "flm-potomanto",
@@ -8639,7 +10351,16 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/potomanto/"
+      "externalIds": {
+        "wikidata": "Q18170276"
+      },
+      "url": "https://ghanacommons.org/film/potomanto/",
+      "linkedFrom": {
+        "related": [
+          "flm-shirley-frimpong-manso",
+          "flm-adjetey-anang"
+        ]
+      }
     },
     {
       "id": "flm-love-or-something-like-that",
@@ -8694,7 +10415,16 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/love-or-something-like-that/"
+      "externalIds": {
+        "wikidata": "Q28114637"
+      },
+      "url": "https://ghanacommons.org/film/love-or-something-like-that/",
+      "linkedFrom": {
+        "related": [
+          "flm-john-dumelo",
+          "flm-joselyn-dumas"
+        ]
+      }
     },
     {
       "id": "flm-silver-rain",
@@ -8749,7 +10479,17 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/silver-rain/"
+      "externalIds": {
+        "wikidata": "Q58815104"
+      },
+      "url": "https://ghanacommons.org/film/silver-rain/",
+      "linkedFrom": {
+        "related": [
+          "flm-joselyn-dumas",
+          "flm-kofi-bucknor",
+          "flm-juliet-asante"
+        ]
+      }
     },
     {
       "id": "flm-progress-in-kojokrom",
@@ -8797,7 +10537,13 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/progress-in-kojokrom/"
+      "url": "https://ghanacommons.org/film/progress-in-kojokrom/",
+      "linkedFrom": {
+        "related": [
+          "flm-gold-coast-film-unit",
+          "flm-sean-graham"
+        ]
+      }
     },
     {
       "id": "flm-diabolo",
@@ -8849,7 +10595,18 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/diabolo/"
+      "externalIds": {
+        "wikidata": "Q58815239"
+      },
+      "url": "https://ghanacommons.org/film/diabolo/",
+      "linkedFrom": {
+        "related": [
+          "rec-2021-william-akuffo-diabolo-interview",
+          "flm-william-akuffo",
+          "flm-agony-of-christ",
+          "flm-matters-of-the-heart"
+        ]
+      }
     },
     {
       "id": "flm-matters-of-the-heart",
@@ -8911,7 +10668,17 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/matters-of-the-heart/"
+      "externalIds": {
+        "wikidata": "Q58815172"
+      },
+      "url": "https://ghanacommons.org/film/matters-of-the-heart/",
+      "linkedFrom": {
+        "related": [
+          "flm-grace-nortey",
+          "flm-diabolo",
+          "flm-fred-nuamah"
+        ]
+      }
     },
     {
       "id": "flm-no-time-to-die",
@@ -8976,7 +10743,18 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/no-time-to-die/"
+      "externalIds": {
+        "wikidata": "Q6043672"
+      },
+      "url": "https://ghanacommons.org/film/no-time-to-die/",
+      "linkedFrom": {
+        "related": [
+          "rec-2006-no-time-to-die-segment",
+          "flm-king-ampaw",
+          "flm-david-dontoh",
+          "flm-kofi-bucknor"
+        ]
+      }
     },
     {
       "id": "flm-witches-of-gambaga",
@@ -9017,7 +10795,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/film/witches-of-gambaga/"
+      "externalIds": {
+        "wikidata": "Q71610589"
+      },
+      "url": "https://ghanacommons.org/film/witches-of-gambaga/",
+      "linkedFrom": {
+        "related": [
+          "plc-gambaga",
+          "flm-cursed-ones",
+          "lif-yaba-badoe"
+        ]
+      }
     },
     {
       "id": "flm-adams-apples",
@@ -9084,7 +10872,17 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/adams-apples/"
+      "externalIds": {
+        "wikidata": "Q18350165"
+      },
+      "url": "https://ghanacommons.org/film/adams-apples/",
+      "linkedFrom": {
+        "related": [
+          "flm-shirley-frimpong-manso",
+          "flm-youtube-makers",
+          "flm-joselyn-dumas"
+        ]
+      }
     },
     {
       "id": "flm-house-of-gold",
@@ -9140,7 +10938,16 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/house-of-gold/"
+      "externalIds": {
+        "wikidata": "Q18170073"
+      },
+      "url": "https://ghanacommons.org/film/house-of-gold/",
+      "linkedFrom": {
+        "related": [
+          "flm-yvonne-nelson",
+          "flm-fix-us"
+        ]
+      }
     },
     {
       "id": "flm-fix-us",
@@ -9190,7 +10997,16 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/fix-us/"
+      "externalIds": {
+        "wikidata": "Q105846504"
+      },
+      "url": "https://ghanacommons.org/film/fix-us/",
+      "linkedFrom": {
+        "related": [
+          "flm-yvonne-nelson",
+          "flm-house-of-gold"
+        ]
+      }
     },
     {
       "id": "flm-ghana-must-go",
@@ -9238,7 +11054,18 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/ghana-must-go/"
+      "externalIds": {
+        "wikidata": "Q28453283"
+      },
+      "url": "https://ghanacommons.org/film/ghana-must-go/",
+      "linkedFrom": {
+        "related": [
+          "flm-kofi-adjorlolo",
+          "flm-frank-rajah-arase",
+          "dia-ghana-must-go",
+          "dia-ghanaians-in-nigeria"
+        ]
+      }
     },
     {
       "id": "flm-joni-waka",
@@ -9290,7 +11117,15 @@
         }
       ],
       "regionIds": [],
-      "url": "https://ghanacommons.org/film/joni-waka/"
+      "externalIds": {
+        "wikidata": "Q70586370"
+      },
+      "url": "https://ghanacommons.org/film/joni-waka/",
+      "linkedFrom": {
+        "related": [
+          "flm-van-vicker"
+        ]
+      }
     },
     {
       "id": "flm-azonto-ghost",
@@ -9343,7 +11178,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/film/azonto-ghost/"
+      "externalIds": {
+        "wikidata": "Q59725613"
+      },
+      "url": "https://ghanacommons.org/film/azonto-ghost/",
+      "linkedFrom": {
+        "related": [
+          "flm-lil-win"
+        ]
+      }
     },
     {
       "id": "flm-amakye-and-dede",
@@ -9403,7 +11246,19 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/amakye-and-dede/"
+      "externalIds": {
+        "wikidata": "Q59725603"
+      },
+      "url": "https://ghanacommons.org/film/amakye-and-dede/",
+      "linkedFrom": {
+        "related": [
+          "flm-john-dumelo",
+          "flm-lil-win",
+          "flm-grace-nortey",
+          "flm-away-bus",
+          "flm-fred-nuamah"
+        ]
+      }
     },
     {
       "id": "flm-away-bus",
@@ -9451,7 +11306,18 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/away-bus/"
+      "externalIds": {
+        "wikidata": "Q70578746"
+      },
+      "url": "https://ghanacommons.org/film/away-bus/",
+      "linkedFrom": {
+        "related": [
+          "flm-agya-koo",
+          "flm-john-dumelo",
+          "flm-amakye-and-dede",
+          "flm-peter-sedufia"
+        ]
+      }
     },
     {
       "id": "flm-a-country-called-ghana",
@@ -9502,7 +11368,15 @@
         }
       ],
       "regionIds": [],
-      "url": "https://ghanacommons.org/film/a-country-called-ghana/"
+      "externalIds": {
+        "wikidata": "Q125463610"
+      },
+      "url": "https://ghanacommons.org/film/a-country-called-ghana/",
+      "linkedFrom": {
+        "related": [
+          "flm-lil-win"
+        ]
+      }
     },
     {
       "id": "flm-frank-rajah-arase",
@@ -9547,7 +11421,17 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/frank-rajah-arase/"
+      "url": "https://ghanacommons.org/film/frank-rajah-arase/",
+      "linkedFrom": {
+        "related": [
+          "flm-majid-michel",
+          "flm-heart-of-men",
+          "flm-princess-tyra",
+          "flm-agony-of-christ",
+          "flm-somewhere-in-africa",
+          "flm-ghana-must-go"
+        ]
+      }
     },
     {
       "id": "flm-fred-nuamah",
@@ -9586,7 +11470,18 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/fred-nuamah/"
+      "externalIds": {
+        "wikidata": "Q72840854"
+      },
+      "url": "https://ghanacommons.org/film/fred-nuamah/",
+      "linkedFrom": {
+        "related": [
+          "flm-john-dumelo",
+          "flm-heart-of-men",
+          "flm-matters-of-the-heart",
+          "flm-amakye-and-dede"
+        ]
+      }
     },
     {
       "id": "flm-peter-sedufia",
@@ -9634,7 +11529,20 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/peter-sedufia/"
+      "externalIds": {
+        "wikidata": "Q109771783"
+      },
+      "url": "https://ghanacommons.org/film/peter-sedufia/",
+      "linkedFrom": {
+        "related": [
+          "rec-2026-return-of-makunse-trailer",
+          "flm-keteke",
+          "flm-shirley-frimpong-manso",
+          "flm-sidechic-gang",
+          "flm-away-bus",
+          "sch-national-film-and-television-institute"
+        ]
+      }
     },
     {
       "id": "flm-nana-obiri-yeboah",
@@ -9666,7 +11574,15 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/nana-obiri-yeboah/"
+      "externalIds": {
+        "wikidata": "Q23416150"
+      },
+      "url": "https://ghanacommons.org/film/nana-obiri-yeboah/",
+      "linkedFrom": {
+        "related": [
+          "flm-cursed-ones"
+        ]
+      }
     },
     {
       "id": "flm-mercy-asiedu",
@@ -9700,7 +11616,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/film/mercy-asiedu/"
+      "url": "https://ghanacommons.org/film/mercy-asiedu/",
+      "linkedFrom": {
+        "related": [
+          "flm-nana-ama-mcbrown"
+        ]
+      }
     },
     {
       "id": "flm-juliet-asante",
@@ -9735,7 +11656,16 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/juliet-asante/"
+      "externalIds": {
+        "wikidata": "Q18589332"
+      },
+      "url": "https://ghanacommons.org/film/juliet-asante/",
+      "linkedFrom": {
+        "related": [
+          "fest-black-star-film-festival",
+          "flm-silver-rain"
+        ]
+      }
     },
     {
       "id": "flm-egbert-adjesu",
@@ -9769,7 +11699,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/film/egbert-adjesu/"
+      "externalIds": {
+        "wikidata": "Q99976100"
+      },
+      "url": "https://ghanacommons.org/film/egbert-adjesu/",
+      "linkedFrom": {
+        "related": [
+          "flm-i-told-you-so",
+          "flm-bob-cole",
+          "flm-margaret-quainoo"
+        ]
+      }
     },
     {
       "id": "flm-abraham-attah",
@@ -9798,7 +11738,15 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/film/abraham-attah/"
+      "externalIds": {
+        "wikidata": "Q21004892"
+      },
+      "url": "https://ghanacommons.org/film/abraham-attah/",
+      "linkedFrom": {
+        "related": [
+          "flm-beasts-of-no-nation"
+        ]
+      }
     }
   ]
 }

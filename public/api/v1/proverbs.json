@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "proverbs",
   "count": 1180,
-  "generatedAt": "2026-12-23T23:28:35.493Z",
+  "generatedAt": "2026-12-24T01:31:50.083Z",
   "data": [
     {
       "id": "prv-twi-woforo-dua",
@@ -40,7 +40,17 @@
           "year": "1879"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-woforo-dua/"
+      "url": "https://ghanacommons.org/proverbs/twi-woforo-dua/",
+      "linkedFrom": {
+        "related": [
+          "art-okyeame-poma",
+          "prv-ga-tso-kpakpaa",
+          "rec-2024-adom-proverb-woforo-dua-pa",
+          "lng-akan",
+          "lng-asante-twi",
+          "lng-akuapem-twi"
+        ]
+      }
     },
     {
       "id": "prv-twi-funtunfunefu",
@@ -73,7 +83,16 @@
           "url": "https://ghanaiansymbols.org/"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-funtunfunefu/"
+      "url": "https://ghanacommons.org/proverbs/twi-funtunfunefu/",
+      "linkedFrom": {
+        "related": [
+          "art-goldweight-sankofa",
+          "nat-west-african-crocodile",
+          "lng-akan",
+          "lng-asante-twi",
+          "wri-appiah-bu-me-be"
+        ]
+      }
     },
     {
       "id": "prv-twi-ti-koro",
@@ -107,7 +126,13 @@
           "year": "1879"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-ti-koro/"
+      "url": "https://ghanacommons.org/proverbs/twi-ti-koro/",
+      "linkedFrom": {
+        "related": [
+          "rec-2025-kwabo-tikoro-nko-agyina",
+          "lng-akan"
+        ]
+      }
     },
     {
       "id": "prv-ga-nine-kome",
@@ -140,7 +165,12 @@
           "url": "https://www.accraarchive.com/"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/ga-nine-kome/"
+      "url": "https://ghanacommons.org/proverbs/ga-nine-kome/",
+      "linkedFrom": {
+        "related": [
+          "lng-ga"
+        ]
+      }
     },
     {
       "id": "prv-ga-nu-ni-aho",
@@ -172,7 +202,12 @@
           "url": "https://www.accraarchive.com/"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/ga-nu-ni-aho/"
+      "url": "https://ghanacommons.org/proverbs/ga-nu-ni-aho/",
+      "linkedFrom": {
+        "related": [
+          "lng-ga"
+        ]
+      }
     },
     {
       "id": "prv-ewe-ati-deka",
@@ -205,7 +240,12 @@
           "url": "https://ghanaiansymbols.org/"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/ewe-ati-deka/"
+      "url": "https://ghanacommons.org/proverbs/ewe-ati-deka/",
+      "linkedFrom": {
+        "related": [
+          "lng-ewe"
+        ]
+      }
     },
     {
       "id": "prv-ewe-nunyala",
@@ -238,7 +278,14 @@
           "url": "https://ghanaiansymbols.org/"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/ewe-nunyala/"
+      "url": "https://ghanacommons.org/proverbs/ewe-nunyala/",
+      "linkedFrom": {
+        "related": [
+          "rec-ep-church-nunya-adidoe",
+          "nat-baobab",
+          "lng-ewe"
+        ]
+      }
     },
     {
       "id": "prv-dag-suglo",
@@ -271,7 +318,12 @@
           "url": "https://github.com/GhanaNLP"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/dag-suglo/"
+      "url": "https://ghanacommons.org/proverbs/dag-suglo/",
+      "linkedFrom": {
+        "related": [
+          "lng-dagbani"
+        ]
+      }
     },
     {
       "id": "prv-dag-bimbili",
@@ -304,7 +356,13 @@
           "url": "https://github.com/GhanaNLP"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/dag-bimbili/"
+      "url": "https://ghanacommons.org/proverbs/dag-bimbili/",
+      "linkedFrom": {
+        "related": [
+          "prv-kkb-kingambik",
+          "lng-dagbani"
+        ]
+      }
     },
     {
       "id": "prv-fante-aboter",
@@ -336,7 +394,12 @@
           "url": "https://ghanaiansymbols.org/"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/fante-aboter/"
+      "url": "https://ghanacommons.org/proverbs/fante-aboter/",
+      "linkedFrom": {
+        "related": [
+          "lng-fante"
+        ]
+      }
     },
     {
       "id": "prv-gur-naba",
@@ -369,7 +432,12 @@
           "url": "https://github.com/GhanaNLP"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/gur-naba/"
+      "url": "https://ghanacommons.org/proverbs/gur-naba/",
+      "linkedFrom": {
+        "related": [
+          "lng-farefare"
+        ]
+      }
     },
     {
       "id": "prv-dgm-ogbetee",
@@ -403,7 +471,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/dgm-ogbetee/"
+      "url": "https://ghanacommons.org/proverbs/dgm-ogbetee/",
+      "linkedFrom": {
+        "related": [
+          "lng-dangme"
+        ]
+      }
     },
     {
       "id": "prv-dgm-do-ne-be-nuulo",
@@ -436,7 +509,13 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/dgm-do-ne-be-nuulo/"
+      "url": "https://ghanacommons.org/proverbs/dgm-do-ne-be-nuulo/",
+      "linkedFrom": {
+        "related": [
+          "prv-gon-lor",
+          "lng-dangme"
+        ]
+      }
     },
     {
       "id": "prv-dgm-kungwo-bi-peli",
@@ -470,7 +549,13 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/dgm-kungwo-bi-peli/"
+      "url": "https://ghanacommons.org/proverbs/dgm-kungwo-bi-peli/",
+      "linkedFrom": {
+        "related": [
+          "nat-baobab",
+          "lng-dangme"
+        ]
+      }
     },
     {
       "id": "prv-dgm-lohwe-kpotoo",
@@ -503,7 +588,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/dgm-lohwe-kpotoo/"
+      "url": "https://ghanacommons.org/proverbs/dgm-lohwe-kpotoo/",
+      "linkedFrom": {
+        "related": [
+          "lng-dangme"
+        ]
+      }
     },
     {
       "id": "prv-dgm-madaa-tso",
@@ -537,7 +627,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/dgm-madaa-tso/"
+      "url": "https://ghanacommons.org/proverbs/dgm-madaa-tso/",
+      "linkedFrom": {
+        "related": [
+          "nat-plantain"
+        ]
+      }
     },
     {
       "id": "prv-dgm-gbe-bi",
@@ -905,7 +1000,12 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/kkb-unaabu/"
+      "url": "https://ghanacommons.org/proverbs/kkb-unaabu/",
+      "linkedFrom": {
+        "related": [
+          "lng-konkomba"
+        ]
+      }
     },
     {
       "id": "prv-kkb-uwaa-mmoon",
@@ -938,7 +1038,12 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/kkb-uwaa-mmoon/"
+      "url": "https://ghanacommons.org/proverbs/kkb-uwaa-mmoon/",
+      "linkedFrom": {
+        "related": [
+          "lng-konkomba"
+        ]
+      }
     },
     {
       "id": "prv-kkb-bi-jin-dor",
@@ -971,7 +1076,12 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/kkb-bi-jin-dor/"
+      "url": "https://ghanacommons.org/proverbs/kkb-bi-jin-dor/",
+      "linkedFrom": {
+        "related": [
+          "lng-konkomba"
+        ]
+      }
     },
     {
       "id": "prv-kkb-kingambik",
@@ -1103,7 +1213,12 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/nze-enrinli-bile/"
+      "url": "https://ghanacommons.org/proverbs/nze-enrinli-bile/",
+      "linkedFrom": {
+        "related": [
+          "lng-nzema"
+        ]
+      }
     },
     {
       "id": "prv-nze-nrenyia-kposa",
@@ -1136,7 +1251,12 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/nze-nrenyia-kposa/"
+      "url": "https://ghanacommons.org/proverbs/nze-nrenyia-kposa/",
+      "linkedFrom": {
+        "related": [
+          "lng-nzema"
+        ]
+      }
     },
     {
       "id": "prv-nze-ede-eleka-ko",
@@ -1168,7 +1288,12 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/nze-ede-eleka-ko/"
+      "url": "https://ghanacommons.org/proverbs/nze-ede-eleka-ko/",
+      "linkedFrom": {
+        "related": [
+          "lng-nzema"
+        ]
+      }
     },
     {
       "id": "prv-nze-asele-ngyenle",
@@ -1200,7 +1325,12 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/nze-asele-ngyenle/"
+      "url": "https://ghanacommons.org/proverbs/nze-asele-ngyenle/",
+      "linkedFrom": {
+        "related": [
+          "lng-nzema"
+        ]
+      }
     },
     {
       "id": "prv-nze-e-sa-anzi",
@@ -1492,7 +1622,12 @@
           "url": "https://mampruli.com/proverb/xp-5/"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/mam-asaasi/"
+      "url": "https://ghanacommons.org/proverbs/mam-asaasi/",
+      "linkedFrom": {
+        "related": [
+          "lng-mampruli"
+        ]
+      }
     },
     {
       "id": "prv-mam-biyaariga",
@@ -1524,7 +1659,12 @@
           "url": "https://mampruli.com/proverb/xp-7/"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/mam-biyaariga/"
+      "url": "https://ghanacommons.org/proverbs/mam-biyaariga/",
+      "linkedFrom": {
+        "related": [
+          "lng-mampruli"
+        ]
+      }
     },
     {
       "id": "prv-mam-kyi-ni-buuri",
@@ -1556,7 +1696,12 @@
           "url": "https://mampruli.com/proverb/xp-9/"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/mam-kyi-ni-buuri/"
+      "url": "https://ghanacommons.org/proverbs/mam-kyi-ni-buuri/",
+      "linkedFrom": {
+        "related": [
+          "lng-mampruli"
+        ]
+      }
     },
     {
       "id": "prv-mam-zum-ni-koligu",
@@ -1588,7 +1733,12 @@
           "url": "https://mampruli.com/proverb/xp-10/"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/mam-zum-ni-koligu/"
+      "url": "https://ghanacommons.org/proverbs/mam-zum-ni-koligu/",
+      "linkedFrom": {
+        "related": [
+          "lng-mampruli"
+        ]
+      }
     },
     {
       "id": "prv-mam-wuntanga",
@@ -1809,7 +1959,12 @@
           "url": "https://mampruli.com/proverb/xp-163/"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/mam-kpaangu/"
+      "url": "https://ghanacommons.org/proverbs/mam-kpaangu/",
+      "linkedFrom": {
+        "related": [
+          "nat-guinea-fowl"
+        ]
+      }
     },
     {
       "id": "prv-mam-zi-kpaabu",
@@ -1873,7 +2028,12 @@
           "url": "https://mampruli.com/proverb/xp-15/"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/dag-alizama-suma/"
+      "url": "https://ghanacommons.org/proverbs/dag-alizama-suma/",
+      "linkedFrom": {
+        "related": [
+          "lng-dagbani"
+        ]
+      }
     },
     {
       "id": "prv-dag-nandi-nyaanga",
@@ -1904,7 +2064,12 @@
           "url": "https://mampruli.com/proverb/xp-20/"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/dag-nandi-nyaanga/"
+      "url": "https://ghanacommons.org/proverbs/dag-nandi-nyaanga/",
+      "linkedFrom": {
+        "related": [
+          "lng-dagbani"
+        ]
+      }
     },
     {
       "id": "prv-dag-sambani-nonga",
@@ -1937,7 +2102,12 @@
           "url": "https://mampruli.com/proverb/xp-27/"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/dag-sambani-nonga/"
+      "url": "https://ghanacommons.org/proverbs/dag-sambani-nonga/",
+      "linkedFrom": {
+        "related": [
+          "prv-kus-piisne-saad"
+        ]
+      }
     },
     {
       "id": "prv-dag-nuzaa-nudirigu",
@@ -1970,7 +2140,14 @@
           "url": "https://mampruli.com/proverb/xp-28/"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/dag-nuzaa-nudirigu/"
+      "url": "https://ghanacommons.org/proverbs/dag-nuzaa-nudirigu/",
+      "linkedFrom": {
+        "related": [
+          "prv-kus-atiunga",
+          "prv-dga-goo-dolong",
+          "prv-gon-bana-jisa"
+        ]
+      }
     },
     {
       "id": "prv-dag-yelimangli",
@@ -2034,7 +2211,13 @@
           "url": "https://mampruli.com/proverb/xp-80/"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/dag-janga-zori/"
+      "url": "https://ghanacommons.org/proverbs/dag-janga-zori/",
+      "linkedFrom": {
+        "related": [
+          "prv-kus-nwaang",
+          "nat-mona-monkey"
+        ]
+      }
     },
     {
       "id": "prv-dag-ngun-zi-bua",
@@ -2103,7 +2286,12 @@
           "year": "2016"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/dag-bulaa-gbali/"
+      "url": "https://ghanacommons.org/proverbs/dag-bulaa-gbali/",
+      "linkedFrom": {
+        "related": [
+          "prv-kus-buribig"
+        ]
+      }
     },
     {
       "id": "prv-dag-bua-kurugu-mia",
@@ -2136,7 +2324,12 @@
           "url": "https://mampruli.com/proverb/xp-118/"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/dag-bua-kurugu-mia/"
+      "url": "https://ghanacommons.org/proverbs/dag-bua-kurugu-mia/",
+      "linkedFrom": {
+        "related": [
+          "prv-kus-bunyaang"
+        ]
+      }
     },
     {
       "id": "prv-dag-noombila",
@@ -2263,7 +2456,13 @@
           "url": "https://mampruli.com/proverb/xp-27/"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/kus-piisne-saad/"
+      "url": "https://ghanacommons.org/proverbs/kus-piisne-saad/",
+      "linkedFrom": {
+        "related": [
+          "prv-dag-sambani-nonga",
+          "lng-kusaal"
+        ]
+      }
     },
     {
       "id": "prv-kus-atiunga",
@@ -2294,7 +2493,13 @@
           "url": "https://mampruli.com/proverb/xp-28/"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/kus-atiunga/"
+      "url": "https://ghanacommons.org/proverbs/kus-atiunga/",
+      "linkedFrom": {
+        "related": [
+          "prv-dag-nuzaa-nudirigu",
+          "lng-kusaal"
+        ]
+      }
     },
     {
       "id": "prv-kus-nwaang",
@@ -2325,7 +2530,13 @@
           "url": "https://mampruli.com/proverb/xp-80/"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/kus-nwaang/"
+      "url": "https://ghanacommons.org/proverbs/kus-nwaang/",
+      "linkedFrom": {
+        "related": [
+          "prv-dag-janga-zori",
+          "lng-kusaal"
+        ]
+      }
     },
     {
       "id": "prv-kus-ma-yir",
@@ -2363,7 +2574,15 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/kus-ma-yir/"
+      "url": "https://ghanacommons.org/proverbs/kus-ma-yir/",
+      "linkedFrom": {
+        "related": [
+          "prv-dga-goo-toglo",
+          "prv-bul-gala-ngisi",
+          "prv-ga-bekunine",
+          "lng-kusaal"
+        ]
+      }
     },
     {
       "id": "prv-kus-bunyaang",
@@ -2395,7 +2614,13 @@
           "url": "https://mampruli.com/proverb/xp-118/"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/kus-bunyaang/"
+      "url": "https://ghanacommons.org/proverbs/kus-bunyaang/",
+      "linkedFrom": {
+        "related": [
+          "prv-dag-bua-kurugu-mia",
+          "lng-kusaal"
+        ]
+      }
     },
     {
       "id": "prv-kus-zinzaung",
@@ -2426,7 +2651,12 @@
           "url": "https://mampruli.com/proverb/xp-158/"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/kus-zinzaung/"
+      "url": "https://ghanacommons.org/proverbs/kus-zinzaung/",
+      "linkedFrom": {
+        "related": [
+          "nat-fruit-bat"
+        ]
+      }
     },
     {
       "id": "prv-kas-nabeinnu",
@@ -2458,7 +2688,13 @@
           "year": "2016"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/kas-nabeinnu/"
+      "url": "https://ghanacommons.org/proverbs/kas-nabeinnu/",
+      "linkedFrom": {
+        "related": [
+          "prv-bul-nanbeung",
+          "lng-kasem"
+        ]
+      }
     },
     {
       "id": "prv-kas-lunlungu",
@@ -2490,7 +2726,12 @@
           "year": "2016"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/kas-lunlungu/"
+      "url": "https://ghanacommons.org/proverbs/kas-lunlungu/",
+      "linkedFrom": {
+        "related": [
+          "lng-kasem"
+        ]
+      }
     },
     {
       "id": "prv-kas-kandwa",
@@ -2523,7 +2764,12 @@
           "year": "2016"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/kas-kandwa/"
+      "url": "https://ghanacommons.org/proverbs/kas-kandwa/",
+      "linkedFrom": {
+        "related": [
+          "lng-kasem"
+        ]
+      }
     },
     {
       "id": "prv-gur-atoto-daana",
@@ -2555,7 +2801,12 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/gur-atoto-daana/"
+      "url": "https://ghanacommons.org/proverbs/gur-atoto-daana/",
+      "linkedFrom": {
+        "related": [
+          "lng-farefare"
+        ]
+      }
     },
     {
       "id": "prv-gur-fum-mina",
@@ -2587,7 +2838,13 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/gur-fum-mina/"
+      "url": "https://ghanacommons.org/proverbs/gur-fum-mina/",
+      "linkedFrom": {
+        "related": [
+          "prv-dga-kannyiri",
+          "lng-farefare"
+        ]
+      }
     },
     {
       "id": "prv-gur-putiira",
@@ -2619,7 +2876,12 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/gur-putiira/"
+      "url": "https://ghanacommons.org/proverbs/gur-putiira/",
+      "linkedFrom": {
+        "related": [
+          "lng-farefare"
+        ]
+      }
     },
     {
       "id": "prv-gur-koma-zoa",
@@ -2651,7 +2913,13 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/gur-koma-zoa/"
+      "url": "https://ghanacommons.org/proverbs/gur-koma-zoa/",
+      "linkedFrom": {
+        "related": [
+          "prv-bul-biik-chala",
+          "prv-gon-kebia-keshile"
+        ]
+      }
     },
     {
       "id": "prv-gur-asagireka",
@@ -2779,7 +3047,13 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/gur-yeefo-bunga/"
+      "url": "https://ghanacommons.org/proverbs/gur-yeefo-bunga/",
+      "linkedFrom": {
+        "related": [
+          "prv-dga-wiri-bongo",
+          "prv-bul-wusimi"
+        ]
+      }
     },
     {
       "id": "prv-gur-bukiinga",
@@ -2810,7 +3084,12 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/gur-bukiinga/"
+      "url": "https://ghanacommons.org/proverbs/gur-bukiinga/",
+      "linkedFrom": {
+        "related": [
+          "prv-gon-kebolpo"
+        ]
+      }
     },
     {
       "id": "prv-gur-saa-pogeyinga",
@@ -2842,7 +3121,12 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/gur-saa-pogeyinga/"
+      "url": "https://ghanacommons.org/proverbs/gur-saa-pogeyinga/",
+      "linkedFrom": {
+        "related": [
+          "prv-bul-ngmoruk"
+        ]
+      }
     },
     {
       "id": "prv-gur-yine-sane",
@@ -2939,7 +3223,13 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/dga-kannyiri/"
+      "url": "https://ghanacommons.org/proverbs/dga-kannyiri/",
+      "linkedFrom": {
+        "related": [
+          "prv-gur-fum-mina",
+          "lng-dagaare"
+        ]
+      }
     },
     {
       "id": "prv-dga-tenzee",
@@ -2972,7 +3262,12 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/dga-tenzee/"
+      "url": "https://ghanacommons.org/proverbs/dga-tenzee/",
+      "linkedFrom": {
+        "related": [
+          "lng-dagaare"
+        ]
+      }
     },
     {
       "id": "prv-dga-wiri-bongo",
@@ -3005,7 +3300,14 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/dga-wiri-bongo/"
+      "url": "https://ghanacommons.org/proverbs/dga-wiri-bongo/",
+      "linkedFrom": {
+        "related": [
+          "prv-gur-yeefo-bunga",
+          "prv-bul-wusimi",
+          "lng-dagaare"
+        ]
+      }
     },
     {
       "id": "prv-dga-nubiri-koo",
@@ -3038,7 +3340,12 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/dga-nubiri-koo/"
+      "url": "https://ghanacommons.org/proverbs/dga-nubiri-koo/",
+      "linkedFrom": {
+        "related": [
+          "lng-dagaare"
+        ]
+      }
     },
     {
       "id": "prv-dga-saana-di",
@@ -3104,7 +3411,14 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/dga-goo-toglo/"
+      "url": "https://ghanacommons.org/proverbs/dga-goo-toglo/",
+      "linkedFrom": {
+        "related": [
+          "prv-kus-ma-yir",
+          "prv-bul-gala-ngisi",
+          "prv-ga-bekunine"
+        ]
+      }
     },
     {
       "id": "prv-dga-nyeraa",
@@ -3235,7 +3549,13 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/dga-goo-dolong/"
+      "url": "https://ghanacommons.org/proverbs/dga-goo-dolong/",
+      "linkedFrom": {
+        "related": [
+          "prv-dag-nuzaa-nudirigu",
+          "prv-gon-bana-jisa"
+        ]
+      }
     },
     {
       "id": "prv-dga-baare-ayi",
@@ -3366,7 +3686,12 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/dga-kuri-pege/"
+      "url": "https://ghanacommons.org/proverbs/dga-kuri-pege/",
+      "linkedFrom": {
+        "related": [
+          "nat-tortoise"
+        ]
+      }
     },
     {
       "id": "prv-dga-naao-pennoo",
@@ -3430,7 +3755,12 @@
           "url": "https://villageboyimpressions.blogspot.com/p/proverbs.html"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/bul-kum-tiimua/"
+      "url": "https://ghanacommons.org/proverbs/bul-kum-tiimua/",
+      "linkedFrom": {
+        "related": [
+          "lng-buli"
+        ]
+      }
     },
     {
       "id": "prv-bul-waaung-yeng",
@@ -3462,7 +3792,12 @@
           "url": "https://villageboyimpressions.blogspot.com/p/proverbs.html"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/bul-waaung-yeng/"
+      "url": "https://ghanacommons.org/proverbs/bul-waaung-yeng/",
+      "linkedFrom": {
+        "related": [
+          "lng-buli"
+        ]
+      }
     },
     {
       "id": "prv-bul-biik-chala",
@@ -3496,7 +3831,14 @@
           "url": "https://villageboyimpressions.blogspot.com/p/proverbs.html"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/bul-biik-chala/"
+      "url": "https://ghanacommons.org/proverbs/bul-biik-chala/",
+      "linkedFrom": {
+        "related": [
+          "prv-gon-kebia-keshile",
+          "prv-nze-kakula-nriandi",
+          "lng-buli"
+        ]
+      }
     },
     {
       "id": "prv-bul-gala-ngisi",
@@ -3536,7 +3878,13 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/bul-gala-ngisi/"
+      "url": "https://ghanacommons.org/proverbs/bul-gala-ngisi/",
+      "linkedFrom": {
+        "related": [
+          "prv-ga-bekunine",
+          "lng-buli"
+        ]
+      }
     },
     {
       "id": "prv-bul-bumbobrim",
@@ -3845,7 +4193,13 @@
           "year": "2000"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/kas-naao-bwolo/"
+      "url": "https://ghanacommons.org/proverbs/kas-naao-bwolo/",
+      "linkedFrom": {
+        "related": [
+          "prv-kas-chworo-kazogo",
+          "prv-twi-esie-kegya"
+        ]
+      }
     },
     {
       "id": "prv-kas-chworo-kazogo",
@@ -3944,7 +4298,12 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/gon-kono-ashe/"
+      "url": "https://ghanacommons.org/proverbs/gon-kono-ashe/",
+      "linkedFrom": {
+        "related": [
+          "lng-gonja"
+        ]
+      }
     },
     {
       "id": "prv-gon-kengeldibi",
@@ -3977,7 +4336,12 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/gon-kengeldibi/"
+      "url": "https://ghanacommons.org/proverbs/gon-kengeldibi/",
+      "linkedFrom": {
+        "related": [
+          "lng-gonja"
+        ]
+      }
     },
     {
       "id": "prv-gon-gbange-konwule",
@@ -4010,7 +4374,12 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/gon-gbange-konwule/"
+      "url": "https://ghanacommons.org/proverbs/gon-gbange-konwule/",
+      "linkedFrom": {
+        "related": [
+          "lng-gonja"
+        ]
+      }
     },
     {
       "id": "prv-gon-kebolpo",
@@ -4043,7 +4412,12 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/gon-kebolpo/"
+      "url": "https://ghanacommons.org/proverbs/gon-kebolpo/",
+      "linkedFrom": {
+        "related": [
+          "lng-gonja"
+        ]
+      }
     },
     {
       "id": "prv-gon-karma",
@@ -4111,7 +4485,12 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/gon-kebia-keshile/"
+      "url": "https://ghanacommons.org/proverbs/gon-kebia-keshile/",
+      "linkedFrom": {
+        "related": [
+          "prv-bul-biik-chala"
+        ]
+      }
     },
     {
       "id": "prv-gon-kagbini",
@@ -4245,7 +4624,12 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/gon-kakoshibi/"
+      "url": "https://ghanacommons.org/proverbs/gon-kakoshibi/",
+      "linkedFrom": {
+        "related": [
+          "prv-ga-wuo-bi"
+        ]
+      }
     },
     {
       "id": "prv-gon-koshi",
@@ -4506,7 +4890,13 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/ewe-agble/"
+      "url": "https://ghanacommons.org/proverbs/ewe-agble/",
+      "linkedFrom": {
+        "related": [
+          "prv-ewe-ha-ngdi",
+          "lng-ewe"
+        ]
+      }
     },
     {
       "id": "prv-ewe-ha-ngdi",
@@ -4539,7 +4929,12 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/ewe-ha-ngdi/"
+      "url": "https://ghanacommons.org/proverbs/ewe-ha-ngdi/",
+      "linkedFrom": {
+        "related": [
+          "lng-ewe"
+        ]
+      }
     },
     {
       "id": "prv-ewe-togbewo",
@@ -4770,7 +5165,12 @@
           "year": "1916"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/ewe-abobogo/"
+      "url": "https://ghanacommons.org/proverbs/ewe-abobogo/",
+      "linkedFrom": {
+        "related": [
+          "nat-tortoise"
+        ]
+      }
     },
     {
       "id": "prv-ewe-yeveu",
@@ -4930,7 +5330,12 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-ehia-wo-nwu/"
+      "url": "https://ghanacommons.org/proverbs/twi-ehia-wo-nwu/",
+      "linkedFrom": {
+        "related": [
+          "lng-akan"
+        ]
+      }
     },
     {
       "id": "prv-twi-ehia-buroni",
@@ -5035,7 +5440,12 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-ohia-adwenedwene/"
+      "url": "https://ghanacommons.org/proverbs/twi-ohia-adwenedwene/",
+      "linkedFrom": {
+        "related": [
+          "rec-kakaiku-ohia-ma-adwendwen"
+        ]
+      }
     },
     {
       "id": "prv-twi-odehyee-akoa",
@@ -5108,7 +5518,12 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-opete-bini/"
+      "url": "https://ghanacommons.org/proverbs/twi-opete-bini/",
+      "linkedFrom": {
+        "related": [
+          "nat-hooded-vulture"
+        ]
+      }
     },
     {
       "id": "prv-twi-ohiani-gyaaseni",
@@ -5344,7 +5759,13 @@
           "year": "2000"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-esie-kegya/"
+      "url": "https://ghanacommons.org/proverbs/twi-esie-kegya/",
+      "linkedFrom": {
+        "related": [
+          "rec-2024-kasadwumfo-esie-ne-kagya",
+          "rec-2026-osahene-asoreba-esie-ne-kagya"
+        ]
+      }
     },
     {
       "id": "prv-ga-abiii-wo",
@@ -5377,7 +5798,12 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/ga-abiii-wo/"
+      "url": "https://ghanacommons.org/proverbs/ga-abiii-wo/",
+      "linkedFrom": {
+        "related": [
+          "lng-ga"
+        ]
+      }
     },
     {
       "id": "prv-ga-okropong",
@@ -5410,7 +5836,12 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/ga-okropong/"
+      "url": "https://ghanacommons.org/proverbs/ga-okropong/",
+      "linkedFrom": {
+        "related": [
+          "lng-ga"
+        ]
+      }
     },
     {
       "id": "prv-ga-afi",
@@ -5443,7 +5874,12 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/ga-afi/"
+      "url": "https://ghanacommons.org/proverbs/ga-afi/",
+      "linkedFrom": {
+        "related": [
+          "rec-2024-adane-best-afi-efeee-ngmotse"
+        ]
+      }
     },
     {
       "id": "prv-ga-baa-bi",
@@ -5476,7 +5912,13 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/ga-baa-bi/"
+      "url": "https://ghanacommons.org/proverbs/ga-baa-bi/",
+      "linkedFrom": {
+        "related": [
+          "prv-ga-ngoo",
+          "nat-west-african-crocodile"
+        ]
+      }
     },
     {
       "id": "prv-ga-ngoo",
@@ -5510,7 +5952,12 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/ga-ngoo/"
+      "url": "https://ghanacommons.org/proverbs/ga-ngoo/",
+      "linkedFrom": {
+        "related": [
+          "nat-the-sea"
+        ]
+      }
     },
     {
       "id": "prv-ga-julo",
@@ -5609,7 +6056,12 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/ga-bi-ni-kee/"
+      "url": "https://ghanacommons.org/proverbs/ga-bi-ni-kee/",
+      "linkedFrom": {
+        "related": [
+          "prv-ga-gbeke-gbeo"
+        ]
+      }
     },
     {
       "id": "prv-ga-gbeke-gbeo",
@@ -5882,7 +6334,12 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/ga-okai-koi/"
+      "url": "https://ghanacommons.org/proverbs/ga-okai-koi/",
+      "linkedFrom": {
+        "related": [
+          "lif-dode-akabi"
+        ]
+      }
     },
     {
       "id": "prv-ga-mo-ni-akpe",
@@ -5948,7 +6405,12 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/ga-wuo-bi/"
+      "url": "https://ghanacommons.org/proverbs/ga-wuo-bi/",
+      "linkedFrom": {
+        "related": [
+          "prv-gon-kakoshibi"
+        ]
+      }
     },
     {
       "id": "prv-ga-alagba-te",
@@ -6048,7 +6510,13 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/fan-nkura/"
+      "url": "https://ghanacommons.org/proverbs/fan-nkura/",
+      "linkedFrom": {
+        "related": [
+          "prv-fan-nyansa",
+          "lng-fante"
+        ]
+      }
     },
     {
       "id": "prv-fan-dua-kor",
@@ -6082,7 +6550,14 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/fan-dua-kor/"
+      "url": "https://ghanacommons.org/proverbs/fan-dua-kor/",
+      "linkedFrom": {
+        "related": [
+          "prv-fan-pardze",
+          "rec-2026-kwaku-acheampong-dua-koro-gye-mframa",
+          "lng-fante"
+        ]
+      }
     },
     {
       "id": "prv-fan-efir",
@@ -6116,7 +6591,12 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/fan-efir/"
+      "url": "https://ghanacommons.org/proverbs/fan-efir/",
+      "linkedFrom": {
+        "related": [
+          "lng-fante"
+        ]
+      }
     },
     {
       "id": "prv-fan-nyansa",
@@ -6219,7 +6699,12 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/fan-atwe/"
+      "url": "https://ghanacommons.org/proverbs/fan-atwe/",
+      "linkedFrom": {
+        "related": [
+          "rec-2024-adom-proverb-atwe-mmienu-nam"
+        ]
+      }
     },
     {
       "id": "prv-fan-nyin-annwen",
@@ -6287,7 +6772,12 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/fan-pardze/"
+      "url": "https://ghanacommons.org/proverbs/fan-pardze/",
+      "linkedFrom": {
+        "related": [
+          "cus-akan-advice-to-couple"
+        ]
+      }
     },
     {
       "id": "prv-fan-akokober",
@@ -6660,7 +7150,14 @@
           "year": "1916"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-onankanini/"
+      "url": "https://ghanacommons.org/proverbs/twi-onankanini/",
+      "linkedFrom": {
+        "related": [
+          "nat-royal-python",
+          "nat-hornbill",
+          "nat-african-rock-python"
+        ]
+      }
     },
     {
       "id": "prv-twi-owo-nka",
@@ -6860,7 +7357,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/bul-teng-yalima/"
+      "url": "https://ghanacommons.org/proverbs/bul-teng-yalima/",
+      "linkedFrom": {
+        "related": [
+          "prv-dag-ting-wogha"
+        ]
+      }
     },
     {
       "id": "prv-bul-da-yeng-chala",
@@ -7091,7 +7593,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/bul-dua-pok-kpagi/"
+      "url": "https://ghanacommons.org/proverbs/bul-dua-pok-kpagi/",
+      "linkedFrom": {
+        "related": [
+          "prv-dag-doli-makpema"
+        ]
+      }
     },
     {
       "id": "prv-bul-niwoboa-ngoa-de",
@@ -7322,7 +7829,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/bul-bandunung/"
+      "url": "https://ghanacommons.org/proverbs/bul-bandunung/",
+      "linkedFrom": {
+        "related": [
+          "nat-hornbill"
+        ]
+      }
     },
     {
       "id": "prv-bul-kaldoa-chengdoa",
@@ -7586,7 +8098,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/bul-pein-voorika/"
+      "url": "https://ghanacommons.org/proverbs/bul-pein-voorika/",
+      "linkedFrom": {
+        "related": [
+          "prv-dag-piem-ngoobu"
+        ]
+      }
     },
     {
       "id": "prv-bul-cham-zuk",
@@ -7619,7 +8136,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/bul-cham-zuk/"
+      "url": "https://ghanacommons.org/proverbs/bul-cham-zuk/",
+      "linkedFrom": {
+        "related": [
+          "prv-nze-aduoba",
+          "nat-shea-tree"
+        ]
+      }
     },
     {
       "id": "prv-bul-kilima-kilima",
@@ -8048,7 +8571,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/bul-ngauk-noi/"
+      "url": "https://ghanacommons.org/proverbs/bul-ngauk-noi/",
+      "linkedFrom": {
+        "related": [
+          "nat-west-african-crocodile"
+        ]
+      }
     },
     {
       "id": "prv-bul-nichaanoa-zabuura",
@@ -8081,7 +8609,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/bul-nichaanoa-zabuura/"
+      "url": "https://ghanacommons.org/proverbs/bul-nichaanoa-zabuura/",
+      "linkedFrom": {
+        "related": [
+          "prv-dag-sana-kabira"
+        ]
+      }
     },
     {
       "id": "prv-bul-goom-ma-kpiya",
@@ -8444,7 +8977,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/bul-tain-won/"
+      "url": "https://ghanacommons.org/proverbs/bul-tain-won/",
+      "linkedFrom": {
+        "related": [
+          "prv-dag-saazughu-jambong"
+        ]
+      }
     },
     {
       "id": "prv-bul-nisa-noiya",
@@ -9378,7 +9916,12 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/nze-azule-kakyevole/"
+      "url": "https://ghanacommons.org/proverbs/nze-azule-kakyevole/",
+      "linkedFrom": {
+        "related": [
+          "nat-the-sea"
+        ]
+      }
     },
     {
       "id": "prv-nze-bizavole",
@@ -9787,7 +10330,12 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/nze-besea-betenle/"
+      "url": "https://ghanacommons.org/proverbs/nze-besea-betenle/",
+      "linkedFrom": {
+        "related": [
+          "nat-oil-palm"
+        ]
+      }
     },
     {
       "id": "prv-nze-me-kunlu",
@@ -10536,7 +11084,12 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/nze-nane-duale/"
+      "url": "https://ghanacommons.org/proverbs/nze-nane-duale/",
+      "linkedFrom": {
+        "related": [
+          "prv-dag-binsheghu-zuli"
+        ]
+      }
     },
     {
       "id": "prv-nze-akole-abebe",
@@ -10978,7 +11531,12 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/nze-kenlamo-gye/"
+      "url": "https://ghanacommons.org/proverbs/nze-kenlamo-gye/",
+      "linkedFrom": {
+        "related": [
+          "nat-kola-tree"
+        ]
+      }
     },
     {
       "id": "prv-nze-kakula-elue",
@@ -12833,7 +13391,12 @@
           "license": "All rights reserved; the site shares the collection for personal study and critical citation only. Cited as a source; the translation and meaning are in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/dag-kpaambila/"
+      "url": "https://ghanacommons.org/proverbs/dag-kpaambila/",
+      "linkedFrom": {
+        "related": [
+          "nat-guinea-fowl"
+        ]
+      }
     },
     {
       "id": "prv-dag-bin-viela",
@@ -12899,7 +13462,12 @@
           "license": "All rights reserved; the site shares the collection for personal study and critical citation only. Cited as a source; the translation and meaning are in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/dag-pi-tama/"
+      "url": "https://ghanacommons.org/proverbs/dag-pi-tama/",
+      "linkedFrom": {
+        "related": [
+          "nat-shea-tree"
+        ]
+      }
     },
     {
       "id": "prv-dag-nahu-baghiri",
@@ -13465,7 +14033,13 @@
           "license": "All rights reserved; the site shares the collection for personal study and critical citation only. Cited as a source; the translation and meaning are in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/dag-zong-bia/"
+      "url": "https://ghanacommons.org/proverbs/dag-zong-bia/",
+      "linkedFrom": {
+        "related": [
+          "nat-fruit-bat",
+          "nat-shea-tree"
+        ]
+      }
     },
     {
       "id": "prv-dag-zing-nyebiga",
@@ -14356,7 +14930,12 @@
           "license": "All rights reserved; the site shares the collection for personal study and critical citation only. Cited as a source; the translation and meaning are in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/kus-fenug-baa/"
+      "url": "https://ghanacommons.org/proverbs/kus-fenug-baa/",
+      "linkedFrom": {
+        "related": [
+          "prv-dag-yum-baa"
+        ]
+      }
     },
     {
       "id": "prv-kus-tampiing-siinde",
@@ -14488,7 +15067,12 @@
           "year": "2003"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/chu-oko-se/"
+      "url": "https://ghanacommons.org/proverbs/chu-oko-se/",
+      "linkedFrom": {
+        "related": [
+          "lng-chumburung"
+        ]
+      }
     },
     {
       "id": "prv-chu-deekreeke",
@@ -14524,7 +15108,12 @@
           "year": "2003"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/chu-deekreeke/"
+      "url": "https://ghanacommons.org/proverbs/chu-deekreeke/",
+      "linkedFrom": {
+        "related": [
+          "lng-chumburung"
+        ]
+      }
     },
     {
       "id": "prv-chu-kibengting",
@@ -14560,7 +15149,12 @@
           "year": "2003"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/chu-kibengting/"
+      "url": "https://ghanacommons.org/proverbs/chu-kibengting/",
+      "linkedFrom": {
+        "related": [
+          "lng-chumburung"
+        ]
+      }
     },
     {
       "id": "prv-chu-kano-mang",
@@ -17176,7 +17770,12 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-abotere-awaree/"
+      "url": "https://ghanacommons.org/proverbs/twi-abotere-awaree/",
+      "linkedFrom": {
+        "related": [
+          "cus-akan-advice-to-couple"
+        ]
+      }
     },
     {
       "id": "prv-twi-ne-gya-ho",
@@ -17278,7 +17877,12 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-dee-obre/"
+      "url": "https://ghanacommons.org/proverbs/twi-dee-obre/",
+      "linkedFrom": {
+        "related": [
+          "rec-2021-legon-palmwine-band-dee-obre-na-odie"
+        ]
+      }
     },
     {
       "id": "prv-twi-ohohoo-kuro",
@@ -17380,7 +17984,12 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-aponkyerenne/"
+      "url": "https://ghanacommons.org/proverbs/twi-aponkyerenne/",
+      "linkedFrom": {
+        "related": [
+          "rec-2018-kokooto-nsuo-taa-aponkyerenne"
+        ]
+      }
     },
     {
       "id": "prv-twi-ebra-oko",
@@ -17447,7 +18056,12 @@
           "year": "2008"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/lgb-ebitsi-kloyi/"
+      "url": "https://ghanacommons.org/proverbs/lgb-ebitsi-kloyi/",
+      "linkedFrom": {
+        "related": [
+          "lng-logba"
+        ]
+      }
     },
     {
       "id": "prv-lgb-ubi-otso-avu",
@@ -17480,7 +18094,12 @@
           "year": "2008"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/lgb-ubi-otso-avu/"
+      "url": "https://ghanacommons.org/proverbs/lgb-ubi-otso-avu/",
+      "linkedFrom": {
+        "related": [
+          "lng-logba"
+        ]
+      }
     },
     {
       "id": "prv-lgb-adzi-odo",
@@ -17513,7 +18132,12 @@
           "year": "2008"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/lgb-adzi-odo/"
+      "url": "https://ghanacommons.org/proverbs/lgb-adzi-odo/",
+      "linkedFrom": {
+        "related": [
+          "lng-logba"
+        ]
+      }
     },
     {
       "id": "prv-lgb-umenta-ama",
@@ -18174,7 +18798,12 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/kra-okyeminapu/"
+      "url": "https://ghanacommons.org/proverbs/kra-okyeminapu/",
+      "linkedFrom": {
+        "related": [
+          "lng-krache"
+        ]
+      }
     },
     {
       "id": "prv-kra-dikpa-nso",
@@ -18208,7 +18837,12 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/kra-dikpa-nso/"
+      "url": "https://ghanacommons.org/proverbs/kra-dikpa-nso/",
+      "linkedFrom": {
+        "related": [
+          "lng-krache"
+        ]
+      }
     },
     {
       "id": "prv-kra-abibte",
@@ -18242,7 +18876,12 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/kra-abibte/"
+      "url": "https://ghanacommons.org/proverbs/kra-abibte/",
+      "linkedFrom": {
+        "related": [
+          "lng-krache"
+        ]
+      }
     },
     {
       "id": "prv-kra-nyinkpusa",
@@ -18514,7 +19153,12 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/kra-kikpureki/"
+      "url": "https://ghanacommons.org/proverbs/kra-kikpureki/",
+      "linkedFrom": {
+        "related": [
+          "nat-hooded-vulture"
+        ]
+      }
     },
     {
       "id": "prv-kra-kebugyi",
@@ -18650,7 +19294,12 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/kra-kyang-kpukpu/"
+      "url": "https://ghanacommons.org/proverbs/kra-kyang-kpukpu/",
+      "linkedFrom": {
+        "related": [
+          "nat-guinea-fowl"
+        ]
+      }
     },
     {
       "id": "prv-kra-kikyawu-nyimbiri",
@@ -19194,7 +19843,12 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/kra-tikori/"
+      "url": "https://ghanacommons.org/proverbs/kra-tikori/",
+      "linkedFrom": {
+        "related": [
+          "nat-hornbill"
+        ]
+      }
     },
     {
       "id": "prv-kra-kigyawu-anyisi",
@@ -20928,7 +21582,12 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/gon-kusol-puwi/"
+      "url": "https://ghanacommons.org/proverbs/gon-kusol-puwi/",
+      "linkedFrom": {
+        "related": [
+          "nat-elephant"
+        ]
+      }
     },
     {
       "id": "prv-gon-kuwu-ji",
@@ -21370,7 +22029,12 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/gon-kusobuni-ajita/"
+      "url": "https://ghanacommons.org/proverbs/gon-kusobuni-ajita/",
+      "linkedFrom": {
+        "related": [
+          "nat-hooded-vulture"
+        ]
+      }
     },
     {
       "id": "prv-gon-ketirbu",
@@ -21642,7 +22306,12 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/wal-koong-puo-gbee/"
+      "url": "https://ghanacommons.org/proverbs/wal-koong-puo-gbee/",
+      "linkedFrom": {
+        "related": [
+          "lng-wali"
+        ]
+      }
     },
     {
       "id": "prv-dga-tee-gong",
@@ -21880,7 +22549,12 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/wal-baa-daana/"
+      "url": "https://ghanacommons.org/proverbs/wal-baa-daana/",
+      "linkedFrom": {
+        "related": [
+          "lng-wali"
+        ]
+      }
     },
     {
       "id": "prv-ewe-ge-adaba",
@@ -22115,7 +22789,12 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/ga-shuo-yeee/"
+      "url": "https://ghanacommons.org/proverbs/ga-shuo-yeee/",
+      "linkedFrom": {
+        "related": [
+          "nat-elephant"
+        ]
+      }
     },
     {
       "id": "prv-ga-mo-kane",
@@ -22535,7 +23214,12 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/ga-shuo-see/"
+      "url": "https://ghanacommons.org/proverbs/ga-shuo-see/",
+      "linkedFrom": {
+        "related": [
+          "nat-elephant"
+        ]
+      }
     },
     {
       "id": "prv-ga-mo-kome-wuo",
@@ -23095,7 +23779,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-wo-na-wu/"
+      "url": "https://ghanacommons.org/proverbs/twi-wo-na-wu/",
+      "linkedFrom": {
+        "related": [
+          "rec-2026-osahene-asoreba-wo-na-wu"
+        ]
+      }
     },
     {
       "id": "prv-twi-mma-mmaa-abusua",
@@ -23265,7 +23954,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-abusua-bone/"
+      "url": "https://ghanacommons.org/proverbs/twi-abusua-bone/",
+      "linkedFrom": {
+        "related": [
+          "rec-2024-city-boys-band-abusua-bone-mu-ye-tena"
+        ]
+      }
     },
     {
       "id": "prv-twi-abusua-pe-adee",
@@ -23333,7 +24027,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-eka-pae/"
+      "url": "https://ghanacommons.org/proverbs/twi-eka-pae/",
+      "linkedFrom": {
+        "related": [
+          "rec-2022-ja-adofo-eka-pae-abusua"
+        ]
+      }
     },
     {
       "id": "prv-twi-wowo-sika-abusua-ka",
@@ -23503,7 +24202,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-abusua-do-funu/"
+      "url": "https://ghanacommons.org/proverbs/twi-abusua-do-funu/",
+      "linkedFrom": {
+        "related": [
+          "rec-2024-ashanti-brothers-abusua-do-funu"
+        ]
+      }
     },
     {
       "id": "prv-twi-abusuapanin-kom",
@@ -23639,7 +24343,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-abusua-ye-dom/"
+      "url": "https://ghanacommons.org/proverbs/twi-abusua-ye-dom/",
+      "linkedFrom": {
+        "related": [
+          "nat-abusua-animals"
+        ]
+      }
     },
     {
       "id": "prv-twi-abusua-ahokyere",
@@ -23707,7 +24416,13 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-abusua-kwaee/"
+      "url": "https://ghanacommons.org/proverbs/twi-abusua-kwaee/",
+      "linkedFrom": {
+        "related": [
+          "rec-2026-osahene-asoreba-abusua-te-se-kwaee",
+          "clo-dua-koro"
+        ]
+      }
     },
     {
       "id": "prv-twi-abusua-nhwiren",
@@ -23945,7 +24660,13 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-abusua-asafo/"
+      "url": "https://ghanacommons.org/proverbs/twi-abusua-asafo/",
+      "linkedFrom": {
+        "related": [
+          "rec-nana-ampadu-abusua-nnye-asafo",
+          "clo-abusua-ye-dom"
+        ]
+      }
     },
     {
       "id": "prv-twi-abusua-twene",
@@ -24287,7 +25008,12 @@
           "year": "1916"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-obi-nnim-obi-kyere/"
+      "url": "https://ghanacommons.org/proverbs/twi-obi-nnim-obi-kyere/",
+      "linkedFrom": {
+        "related": [
+          "rec-2024-adom-proverb-obi-nnim-obi-kyere"
+        ]
+      }
     },
     {
       "id": "prv-twi-adekyee-mu-asem",
@@ -24322,7 +25048,12 @@
           "year": "1916"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-adekyee-mu-asem/"
+      "url": "https://ghanacommons.org/proverbs/twi-adekyee-mu-asem/",
+      "linkedFrom": {
+        "related": [
+          "rec-2026-elizabeth-fokuoh-obiara-nnim-adekyee-mu-asem"
+        ]
+      }
     },
     {
       "id": "prv-twi-obi-mpe-obi-yiye",
@@ -24392,7 +25123,12 @@
           "year": "1916"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-firaw/"
+      "url": "https://ghanacommons.org/proverbs/twi-firaw/",
+      "linkedFrom": {
+        "related": [
+          "nat-volta-river"
+        ]
+      }
     },
     {
       "id": "prv-twi-obesoa-wo",
@@ -25127,7 +25863,12 @@
           "year": "1916"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-aware-foforo/"
+      "url": "https://ghanacommons.org/proverbs/twi-aware-foforo/",
+      "linkedFrom": {
+        "related": [
+          "cus-akan-advice-to-couple"
+        ]
+      }
     },
     {
       "id": "prv-twi-ba-bone",
@@ -25687,7 +26428,12 @@
           "year": "1916"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-aburokyiri-po/"
+      "url": "https://ghanacommons.org/proverbs/twi-aburokyiri-po/",
+      "linkedFrom": {
+        "related": [
+          "nat-the-sea"
+        ]
+      }
     },
     {
       "id": "prv-twi-mpoano",
@@ -26387,7 +27133,12 @@
           "year": "1916"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-suro-nea-oben/"
+      "url": "https://ghanacommons.org/proverbs/twi-suro-nea-oben/",
+      "linkedFrom": {
+        "related": [
+          "rec-2023-nana-ampadu-suro-nea-oben-wo"
+        ]
+      }
     },
     {
       "id": "prv-twi-kon-tia",
@@ -26492,7 +27243,12 @@
           "year": "1916"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-nnimmo/"
+      "url": "https://ghanacommons.org/proverbs/twi-nnimmo/",
+      "linkedFrom": {
+        "related": [
+          "nat-royal-python"
+        ]
+      }
     },
     {
       "id": "prv-twi-guamsem",
@@ -26842,7 +27598,12 @@
           "year": "1916"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-otan-aduru/"
+      "url": "https://ghanacommons.org/proverbs/twi-otan-aduru/",
+      "linkedFrom": {
+        "related": [
+          "rec-kwadwo-seidu-band-otan-nni-aduro"
+        ]
+      }
     },
     {
       "id": "prv-twi-wotan-wo-ni",
@@ -27227,7 +27988,12 @@
           "year": "1916"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-okwasea-fufu/"
+      "url": "https://ghanacommons.org/proverbs/twi-okwasea-fufu/",
+      "linkedFrom": {
+        "related": [
+          "nat-plantain"
+        ]
+      }
     },
     {
       "id": "prv-twi-wuresisi-kwasea",
@@ -27332,7 +28098,13 @@
           "year": "1916"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-nyansa-nye-sika/"
+      "url": "https://ghanacommons.org/proverbs/twi-nyansa-nye-sika/",
+      "linkedFrom": {
+        "related": [
+          "clo-sika-wo-ntaban",
+          "mny-gold-dust"
+        ]
+      }
     },
     {
       "id": "prv-twi-pesewa-pereguan",
@@ -27367,7 +28139,14 @@
           "year": "1916"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-pesewa-pereguan/"
+      "url": "https://ghanacommons.org/proverbs/twi-pesewa-pereguan/",
+      "linkedFrom": {
+        "related": [
+          "mny-gold-dust",
+          "mny-akan-gold-weights",
+          "mny-pesewa"
+        ]
+      }
     },
     {
       "id": "prv-twi-anyansafo-banu-goru",
@@ -27674,7 +28453,12 @@
           "year": "1915"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/ewe-abladzo-loho/"
+      "url": "https://ghanacommons.org/proverbs/ewe-abladzo-loho/",
+      "linkedFrom": {
+        "related": [
+          "nat-plantain"
+        ]
+      }
     },
     {
       "id": "prv-ewe-abobo-ade",
@@ -27773,7 +28557,12 @@
           "year": "1915"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/ewe-ade-kli-kpe/"
+      "url": "https://ghanacommons.org/proverbs/ewe-ade-kli-kpe/",
+      "linkedFrom": {
+        "related": [
+          "nat-tortoise"
+        ]
+      }
     },
     {
       "id": "prv-ewe-ade-ge-mi-dzi",
@@ -28598,7 +29387,12 @@
           "year": "1915"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/ewe-afi-no-ami/"
+      "url": "https://ghanacommons.org/proverbs/ewe-afi-no-ami/",
+      "linkedFrom": {
+        "related": [
+          "nat-oil-palm"
+        ]
+      }
     },
     {
       "id": "prv-ewe-afisi-abo-didi",
@@ -28862,7 +29656,13 @@
           "year": "1915"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/ewe-agama-ku/"
+      "url": "https://ghanacommons.org/proverbs/ewe-agama-ku/",
+      "linkedFrom": {
+        "related": [
+          "nat-silk-cotton-tree",
+          "nat-chameleon"
+        ]
+      }
     },
     {
       "id": "prv-ewe-agatsa-do-tsi",
@@ -29555,7 +30355,12 @@
           "year": "1915"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/ewe-aguto-loglo/"
+      "url": "https://ghanacommons.org/proverbs/ewe-aguto-loglo/",
+      "linkedFrom": {
+        "related": [
+          "nat-fruit-bat"
+        ]
+      }
     },
     {
       "id": "prv-ewe-ahaha-dilaa",
@@ -30314,7 +31119,12 @@
           "year": "1915"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/ewe-amea-de-ahakpa/"
+      "url": "https://ghanacommons.org/proverbs/ewe-amea-de-ahakpa/",
+      "linkedFrom": {
+        "related": [
+          "nat-oil-palm"
+        ]
+      }
     },
     {
       "id": "prv-ewe-amea-de-dzo-gbo",
@@ -32173,7 +32983,12 @@
           "year": "2014"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/kus-wenaaf/"
+      "url": "https://ghanacommons.org/proverbs/kus-wenaaf/",
+      "linkedFrom": {
+        "related": [
+          "nat-african-buffalo"
+        ]
+      }
     },
     {
       "id": "prv-kus-a-tak",
@@ -32813,7 +33628,12 @@
           "year": "2014"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/kus-zutook-daan/"
+      "url": "https://ghanacommons.org/proverbs/kus-zutook-daan/",
+      "linkedFrom": {
+        "related": [
+          "nat-shea-tree"
+        ]
+      }
     },
     {
       "id": "prv-kus-yuum-moe",
@@ -33101,7 +33921,12 @@
           "year": "2014"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/kus-kpiini-ayi/"
+      "url": "https://ghanacommons.org/proverbs/kus-kpiini-ayi/",
+      "linkedFrom": {
+        "related": [
+          "nat-guinea-fowl"
+        ]
+      }
     },
     {
       "id": "prv-kus-wed-kum",
@@ -33933,7 +34758,12 @@
           "year": "2014"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/kus-bames/"
+      "url": "https://ghanacommons.org/proverbs/kus-bames/",
+      "linkedFrom": {
+        "related": [
+          "nat-west-african-crocodile"
+        ]
+      }
     },
     {
       "id": "prv-kus-basim-buus",
@@ -34605,7 +35435,12 @@
           "year": "2014"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/kus-waang-zuut/"
+      "url": "https://ghanacommons.org/proverbs/kus-waang-zuut/",
+      "linkedFrom": {
+        "related": [
+          "nat-mona-monkey"
+        ]
+      }
     },
     {
       "id": "prv-kus-nobil-eerik",
@@ -37555,7 +38390,12 @@
           "year": "1865"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/ga-bai-enyo/"
+      "url": "https://ghanacommons.org/proverbs/ga-bai-enyo/",
+      "linkedFrom": {
+        "related": [
+          "nat-west-african-crocodile"
+        ]
+      }
     },
     {
       "id": "prv-ga-sasabonsam",
@@ -37627,7 +38467,13 @@
           "year": "1865"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/ga-mantsebii/"
+      "url": "https://ghanacommons.org/proverbs/ga-mantsebii/",
+      "linkedFrom": {
+        "related": [
+          "cus-ga-mantse-and-wulomo",
+          "wri-odotei-ga-external-influences"
+        ]
+      }
     },
     {
       "id": "prv-ga-alomte-nyon",
@@ -37987,7 +38833,12 @@
           "year": "1865"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/ga-sadso-abono/"
+      "url": "https://ghanacommons.org/proverbs/ga-sadso-abono/",
+      "linkedFrom": {
+        "related": [
+          "nat-baobab"
+        ]
+      }
     },
     {
       "id": "prv-ga-oda-musunko",
@@ -38563,7 +39414,12 @@
           "year": "1865"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/ga-sio-tamii/"
+      "url": "https://ghanacommons.org/proverbs/ga-sio-tamii/",
+      "linkedFrom": {
+        "related": [
+          "nat-elephant"
+        ]
+      }
     },
     {
       "id": "prv-ga-dsu-kome",
@@ -39178,7 +40034,12 @@
           "year": "1915"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/ewe-ame-deka-atiglinyi/"
+      "url": "https://ghanacommons.org/proverbs/ewe-ame-deka-atiglinyi/",
+      "linkedFrom": {
+        "related": [
+          "nat-elephant"
+        ]
+      }
     },
     {
       "id": "prv-ewe-ame-du-nu",
@@ -39712,7 +40573,12 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/proverbs/twi-afotuo-nsohwe/"
+      "url": "https://ghanacommons.org/proverbs/twi-afotuo-nsohwe/",
+      "linkedFrom": {
+        "related": [
+          "prv-twi-akola-sika-opanyin"
+        ]
+      }
     },
     {
       "id": "prv-twi-akola-sika-opanyin",

@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "transport",
   "count": 93,
-  "generatedAt": "2026-12-23T23:28:35.549Z",
+  "generatedAt": "2026-12-24T01:31:50.200Z",
   "data": [
     {
       "id": "trn-kejetia-station",
@@ -50,7 +50,17 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/transport/kejetia-station/"
+      "url": "https://ghanacommons.org/transport/kejetia-station/",
+      "linkedFrom": {
+        "related": [
+          "trn-wa-kejetia-station",
+          "trn-truck-and-wheelbarrow",
+          "nat-chewing-sticks",
+          "nat-kumasi-zoo",
+          "wrd-lorry",
+          "pln-kejetia"
+        ]
+      }
     },
     {
       "id": "trn-neoplan-station",
@@ -102,7 +112,14 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/transport/neoplan-station/"
+      "url": "https://ghanacommons.org/transport/neoplan-station/",
+      "linkedFrom": {
+        "related": [
+          "trn-circle-odawna-station",
+          "trn-protoa",
+          "wri-stasik-bus-station-hustle"
+        ]
+      }
     },
     {
       "id": "trn-kaneshie-station",
@@ -174,7 +191,13 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/transport/kaneshie-station/"
+      "url": "https://ghanacommons.org/transport/kaneshie-station/",
+      "linkedFrom": {
+        "related": [
+          "lif-ka-busia",
+          "pln-kaneshie"
+        ]
+      }
     },
     {
       "id": "trn-tudu-station",
@@ -227,7 +250,13 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/transport/tudu-station/"
+      "url": "https://ghanacommons.org/transport/tudu-station/",
+      "linkedFrom": {
+        "related": [
+          "trn-tudu-drivers-association",
+          "pln-tudu"
+        ]
+      }
     },
     {
       "id": "trn-tema-station-accra",
@@ -328,7 +357,14 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/transport/circle-odawna-station/"
+      "url": "https://ghanacommons.org/transport/circle-odawna-station/",
+      "linkedFrom": {
+        "related": [
+          "trn-aayalolo-bus",
+          "pln-kwame-nkrumah-circle",
+          "arc-kwame-nkrumah-interchange"
+        ]
+      }
     },
     {
       "id": "trn-madina-station",
@@ -382,7 +418,12 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/transport/madina-station/"
+      "url": "https://ghanacommons.org/transport/madina-station/",
+      "linkedFrom": {
+        "related": [
+          "pln-madina"
+        ]
+      }
     },
     {
       "id": "trn-ashaiman-station",
@@ -421,7 +462,14 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/transport/ashaiman-station/"
+      "url": "https://ghanacommons.org/transport/ashaiman-station/",
+      "linkedFrom": {
+        "related": [
+          "trn-gcta-cooperative",
+          "trn-amptocc",
+          "pln-ashaiman"
+        ]
+      }
     },
     {
       "id": "trn-takoradi-market-circle-station",
@@ -476,7 +524,12 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/transport/takoradi-market-circle-station/"
+      "url": "https://ghanacommons.org/transport/takoradi-market-circle-station/",
+      "linkedFrom": {
+        "related": [
+          "pln-takoradi"
+        ]
+      }
     },
     {
       "id": "trn-tantri-station",
@@ -521,7 +574,12 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/transport/tantri-station/"
+      "url": "https://ghanacommons.org/transport/tantri-station/",
+      "linkedFrom": {
+        "related": [
+          "trn-1929-first-lorry-parks"
+        ]
+      }
     },
     {
       "id": "trn-koforidua-station",
@@ -565,7 +623,14 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/transport/koforidua-station/"
+      "url": "https://ghanacommons.org/transport/koforidua-station/",
+      "linkedFrom": {
+        "related": [
+          "trn-gcta-cooperative",
+          "trn-1929-first-lorry-parks",
+          "pln-koforidua"
+        ]
+      }
     },
     {
       "id": "trn-nkawkaw-station",
@@ -613,7 +678,12 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/transport/nkawkaw-station/"
+      "url": "https://ghanacommons.org/transport/nkawkaw-station/",
+      "linkedFrom": {
+        "related": [
+          "pln-nkawkaw"
+        ]
+      }
     },
     {
       "id": "trn-techiman-station",
@@ -651,7 +721,13 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/transport/techiman-station/"
+      "url": "https://ghanacommons.org/transport/techiman-station/",
+      "linkedFrom": {
+        "related": [
+          "trn-truck-and-wheelbarrow",
+          "pln-techiman"
+        ]
+      }
     },
     {
       "id": "trn-tamale-main-station",
@@ -694,7 +770,12 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/transport/tamale-main-station/"
+      "url": "https://ghanacommons.org/transport/tamale-main-station/",
+      "linkedFrom": {
+        "related": [
+          "pln-tamale"
+        ]
+      }
     },
     {
       "id": "trn-bolgatanga-station",
@@ -735,7 +816,13 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/transport/bolgatanga-station/"
+      "url": "https://ghanacommons.org/transport/bolgatanga-station/",
+      "linkedFrom": {
+        "related": [
+          "crf-bolgatanga",
+          "pln-bolgatanga"
+        ]
+      }
     },
     {
       "id": "trn-wa-kejetia-station",
@@ -789,7 +876,12 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/transport/wa-kejetia-station/"
+      "url": "https://ghanacommons.org/transport/wa-kejetia-station/",
+      "linkedFrom": {
+        "related": [
+          "pln-wa"
+        ]
+      }
     },
     {
       "id": "trn-ho-main-station",
@@ -826,7 +918,13 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/transport/ho-main-station/"
+      "url": "https://ghanacommons.org/transport/ho-main-station/",
+      "linkedFrom": {
+        "related": [
+          "trn-protoa",
+          "pln-ho"
+        ]
+      }
     },
     {
       "id": "trn-mammy-wagon",
@@ -885,7 +983,16 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/transport/mammy-wagon/"
+      "url": "https://ghanacommons.org/transport/mammy-wagon/",
+      "linkedFrom": {
+        "related": [
+          "trn-la-drivers-union-por-por",
+          "trn-slogan-wages-of-sin-is-death",
+          "wrd-trotro",
+          "wrd-lorry",
+          "wrd-mammy-wagon"
+        ]
+      }
     },
     {
       "id": "trn-trotro",
@@ -946,7 +1053,20 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/transport/trotro/"
+      "url": "https://ghanacommons.org/transport/trotro/",
+      "linkedFrom": {
+        "related": [
+          "trn-1940-pirate-lorries-labadi",
+          "trn-1990s-second-hand-vans",
+          "flm-agya-koo",
+          "flm-mercy-asiedu",
+          "wrd-trotro",
+          "wrd-mate",
+          "wrd-ewomu",
+          "wri-hart-ghana-on-the-go",
+          "wri-asafo-adjei-sekondi-vehicle-landscape"
+        ]
+      }
     },
     {
       "id": "trn-metro-mass-bus",
@@ -985,7 +1105,12 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/transport/metro-mass-bus/"
+      "url": "https://ghanacommons.org/transport/metro-mass-bus/",
+      "linkedFrom": {
+        "related": [
+          "trn-2003-metro-mass-transit"
+        ]
+      }
     },
     {
       "id": "trn-aayalolo-bus",
@@ -1078,7 +1203,16 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/transport/okada/"
+      "url": "https://ghanacommons.org/transport/okada/",
+      "linkedFrom": {
+        "related": [
+          "trn-tudu-station",
+          "trn-pragya",
+          "trn-okada-riders-associations",
+          "trn-2012-okada-ban",
+          "trn-2025-okada-legalised"
+        ]
+      }
     },
     {
       "id": "trn-pragya",
@@ -1131,7 +1265,15 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/transport/pragya/"
+      "url": "https://ghanacommons.org/transport/pragya/",
+      "linkedFrom": {
+        "related": [
+          "trn-wa-kejetia-station",
+          "trn-aboboyaa",
+          "trn-2012-okada-ban",
+          "trn-2025-okada-legalised"
+        ]
+      }
     },
     {
       "id": "trn-aboboyaa",
@@ -1172,7 +1314,12 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/transport/aboboyaa/"
+      "url": "https://ghanacommons.org/transport/aboboyaa/",
+      "linkedFrom": {
+        "related": [
+          "trn-pragya"
+        ]
+      }
     },
     {
       "id": "trn-truck-and-wheelbarrow",
@@ -1211,7 +1358,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/transport/truck-and-wheelbarrow/"
+      "url": "https://ghanacommons.org/transport/truck-and-wheelbarrow/",
+      "linkedFrom": {
+        "related": [
+          "trn-techiman-station"
+        ]
+      }
     },
     {
       "id": "trn-gprtu",
@@ -1252,7 +1404,19 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/transport/gprtu/"
+      "url": "https://ghanacommons.org/transport/gprtu/",
+      "linkedFrom": {
+        "related": [
+          "trn-neoplan-station",
+          "trn-ashaiman-station",
+          "trn-bolgatanga-station",
+          "trn-wa-kejetia-station",
+          "trn-amptocc",
+          "trn-gold-coast-motor-union",
+          "trn-1967-gprtu-founded",
+          "wrd-trotro"
+        ]
+      }
     },
     {
       "id": "trn-protoa",
@@ -1292,7 +1456,13 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/transport/protoa/"
+      "url": "https://ghanacommons.org/transport/protoa/",
+      "linkedFrom": {
+        "related": [
+          "trn-neoplan-station",
+          "trn-ho-main-station"
+        ]
+      }
     },
     {
       "id": "trn-gcta-cooperative",
@@ -1329,7 +1499,15 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/transport/gcta-cooperative/"
+      "url": "https://ghanacommons.org/transport/gcta-cooperative/",
+      "linkedFrom": {
+        "related": [
+          "trn-ashaiman-station",
+          "trn-koforidua-station",
+          "trn-amptocc",
+          "trn-1958-bookmen-banned"
+        ]
+      }
     },
     {
       "id": "trn-gtpcwu",
@@ -1382,7 +1560,12 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/transport/amptocc/"
+      "url": "https://ghanacommons.org/transport/amptocc/",
+      "linkedFrom": {
+        "related": [
+          "trn-ashaiman-station"
+        ]
+      }
     },
     {
       "id": "trn-mtua",
@@ -1441,7 +1624,16 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/transport/gold-coast-motor-union/"
+      "url": "https://ghanacommons.org/transport/gold-coast-motor-union/",
+      "linkedFrom": {
+        "related": [
+          "trn-gprtu",
+          "trn-mtua",
+          "trn-1958-bookmen-banned",
+          "trn-1967-gprtu-founded",
+          "wri-lawani-gprtu-history"
+        ]
+      }
     },
     {
       "id": "trn-tudu-drivers-association",
@@ -1469,7 +1661,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/transport/tudu-drivers-association/"
+      "url": "https://ghanacommons.org/transport/tudu-drivers-association/",
+      "linkedFrom": {
+        "related": [
+          "trn-tudu-station"
+        ]
+      }
     },
     {
       "id": "trn-la-drivers-union-por-por",
@@ -1515,7 +1712,15 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/transport/la-drivers-union-por-por/"
+      "url": "https://ghanacommons.org/transport/la-drivers-union-por-por/",
+      "linkedFrom": {
+        "related": [
+          "trn-mammy-wagon",
+          "trn-slogan-mv-labadi",
+          "pln-la",
+          "wri-feld-por-por-liner-notes"
+        ]
+      }
     },
     {
       "id": "trn-okada-riders-associations",
@@ -1549,7 +1754,13 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/transport/okada-riders-associations/"
+      "url": "https://ghanacommons.org/transport/okada-riders-associations/",
+      "linkedFrom": {
+        "related": [
+          "trn-okada",
+          "trn-2026-road-traffic-regulations"
+        ]
+      }
     },
     {
       "id": "trn-1902-first-motor-car",
@@ -1663,7 +1874,14 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/transport/1929-first-lorry-parks/"
+      "url": "https://ghanacommons.org/transport/1929-first-lorry-parks/",
+      "linkedFrom": {
+        "related": [
+          "trn-tantri-station",
+          "trn-koforidua-station",
+          "wrd-lorry"
+        ]
+      }
     },
     {
       "id": "trn-1934-motor-traffic-ordinance",
@@ -1687,7 +1905,12 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/transport/1934-motor-traffic-ordinance/"
+      "url": "https://ghanacommons.org/transport/1934-motor-traffic-ordinance/",
+      "linkedFrom": {
+        "related": [
+          "trn-1937-drivers-strike"
+        ]
+      }
     },
     {
       "id": "trn-1937-drivers-strike",
@@ -1726,7 +1949,12 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/transport/1937-drivers-strike/"
+      "url": "https://ghanacommons.org/transport/1937-drivers-strike/",
+      "linkedFrom": {
+        "related": [
+          "trn-1934-motor-traffic-ordinance"
+        ]
+      }
     },
     {
       "id": "trn-1940-pirate-lorries-labadi",
@@ -1787,7 +2015,13 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/transport/1958-bookmen-banned/"
+      "url": "https://ghanacommons.org/transport/1958-bookmen-banned/",
+      "linkedFrom": {
+        "related": [
+          "trn-gold-coast-motor-union",
+          "wrd-bookman"
+        ]
+      }
     },
     {
       "id": "trn-1960-field-lorry-slogans",
@@ -1872,7 +2106,12 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/transport/1967-gprtu-founded/"
+      "url": "https://ghanacommons.org/transport/1967-gprtu-founded/",
+      "linkedFrom": {
+        "related": [
+          "trn-gprtu"
+        ]
+      }
     },
     {
       "id": "trn-1990s-second-hand-vans",
@@ -1903,7 +2142,12 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/transport/1990s-second-hand-vans/"
+      "url": "https://ghanacommons.org/transport/1990s-second-hand-vans/",
+      "linkedFrom": {
+        "related": [
+          "trn-trotro"
+        ]
+      }
     },
     {
       "id": "trn-2003-metro-mass-transit",
@@ -1948,7 +2192,12 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/transport/2003-metro-mass-transit/"
+      "url": "https://ghanacommons.org/transport/2003-metro-mass-transit/",
+      "linkedFrom": {
+        "related": [
+          "trn-metro-mass-bus"
+        ]
+      }
     },
     {
       "id": "trn-2012-okada-ban",
@@ -1973,7 +2222,13 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/transport/2012-okada-ban/"
+      "url": "https://ghanacommons.org/transport/2012-okada-ban/",
+      "linkedFrom": {
+        "related": [
+          "trn-okada",
+          "trn-2025-okada-legalised"
+        ]
+      }
     },
     {
       "id": "trn-2025-okada-legalised",
@@ -2013,7 +2268,15 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/transport/2025-okada-legalised/"
+      "url": "https://ghanacommons.org/transport/2025-okada-legalised/",
+      "linkedFrom": {
+        "related": [
+          "trn-okada",
+          "trn-pragya",
+          "trn-2012-okada-ban",
+          "trn-2026-road-traffic-regulations"
+        ]
+      }
     },
     {
       "id": "trn-2026-road-traffic-regulations",
@@ -2044,7 +2307,13 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/transport/2026-road-traffic-regulations/"
+      "url": "https://ghanacommons.org/transport/2026-road-traffic-regulations/",
+      "linkedFrom": {
+        "related": [
+          "trn-okada-riders-associations",
+          "trn-2025-okada-legalised"
+        ]
+      }
     },
     {
       "id": "trn-slogan-onyame-bekyere",
@@ -2077,7 +2346,12 @@
         }
       ],
       "year": "1985",
-      "url": "https://ghanacommons.org/transport/slogan-onyame-bekyere/"
+      "url": "https://ghanacommons.org/transport/slogan-onyame-bekyere/",
+      "linkedFrom": {
+        "related": [
+          "lif-nana-ampadu"
+        ]
+      }
     },
     {
       "id": "trn-slogan-otan-nni-aduru",
@@ -2173,7 +2447,12 @@
         }
       ],
       "year": "1985",
-      "url": "https://ghanacommons.org/transport/slogan-odo-ye-owu/"
+      "url": "https://ghanacommons.org/transport/slogan-odo-ye-owu/",
+      "linkedFrom": {
+        "related": [
+          "lif-nana-ampadu"
+        ]
+      }
     },
     {
       "id": "trn-slogan-sea-never-dry",
@@ -2411,7 +2690,13 @@
         }
       ],
       "year": "1985",
-      "url": "https://ghanacommons.org/transport/slogan-enye-sei-ara/"
+      "url": "https://ghanacommons.org/transport/slogan-enye-sei-ara/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-no-condition-is-permanent",
+          "lif-nana-ampadu"
+        ]
+      }
     },
     {
       "id": "trn-slogan-sika-nti",
@@ -2443,7 +2728,12 @@
         }
       ],
       "year": "1985",
-      "url": "https://ghanacommons.org/transport/slogan-sika-nti/"
+      "url": "https://ghanacommons.org/transport/slogan-sika-nti/",
+      "linkedFrom": {
+        "related": [
+          "lif-nana-ampadu"
+        ]
+      }
     },
     {
       "id": "trn-slogan-onyame-nnae",
@@ -2538,7 +2828,12 @@
           "year": "2009"
         }
       ],
-      "url": "https://ghanacommons.org/transport/slogan-anyway/"
+      "url": "https://ghanacommons.org/transport/slogan-anyway/",
+      "linkedFrom": {
+        "related": [
+          "trn-nkawkaw-station"
+        ]
+      }
     },
     {
       "id": "trn-slogan-observers-are-worried",
@@ -3225,7 +3520,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/transport/slogan-god-dey/"
+      "url": "https://ghanacommons.org/transport/slogan-god-dey/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-vote-for-god"
+        ]
+      }
     },
     {
       "id": "trn-slogan-accra-stay-by-plan",
@@ -3443,7 +3743,12 @@
           "year": "2007"
         }
       ],
-      "url": "https://ghanacommons.org/transport/slogan-modin-sane/"
+      "url": "https://ghanacommons.org/transport/slogan-modin-sane/",
+      "linkedFrom": {
+        "related": [
+          "wrd-modin-sane"
+        ]
+      }
     },
     {
       "id": "trn-slogan-no-condition-is-permanent",

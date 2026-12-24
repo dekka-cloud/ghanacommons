@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "architecture",
   "count": 118,
-  "generatedAt": "2026-12-23T23:28:35.611Z",
+  "generatedAt": "2026-12-24T01:31:50.343Z",
   "data": [
     {
       "id": "arc-theodore-clerk",
@@ -82,7 +82,24 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/theodore-clerk/"
+      "externalIds": {
+        "wikidata": "Q29178029"
+      },
+      "url": "https://ghanacommons.org/architecture/theodore-clerk/",
+      "linkedFrom": {
+        "related": [
+          "lif-nicholas-timothy-clerk",
+          "lif-carl-henry-clerk",
+          "kng-tema",
+          "arc-victor-adegbite",
+          "arc-dwk-dawson",
+          "arc-constantinos-doxiadis",
+          "arc-tema-new-town",
+          "arc-tema-community-one",
+          "arc-ghana-institute-of-architects",
+          "arc-c-annan-vanderpuye"
+        ]
+      }
     },
     {
       "id": "arc-john-owusu-addo",
@@ -170,7 +187,27 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/john-owusu-addo/"
+      "url": "https://ghanacommons.org/architecture/john-owusu-addo/",
+      "linkedFrom": {
+        "related": [
+          "arc-daniel-kpodo-tay",
+          "arc-samuel-opare-larbi",
+          "arc-kenneth-scott",
+          "arc-miro-marasovic",
+          "arc-niksa-ciko",
+          "arc-max-bond",
+          "arc-hannah-schreckenbach",
+          "arc-cedi-house",
+          "arc-korle-bu-hospital",
+          "arc-knust-campus",
+          "arc-unity-hall-knust",
+          "arc-africa-hall-knust",
+          "arc-knust-senior-staff-club",
+          "arc-ghana-institute-of-architects",
+          "arc-akan-compound-house",
+          "arc-tropical-modernism"
+        ]
+      }
     },
     {
       "id": "arc-victor-adegbite",
@@ -247,7 +284,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/victor-adegbite/"
+      "url": "https://ghanacommons.org/architecture/victor-adegbite/",
+      "linkedFrom": {
+        "related": [
+          "arc-chyrosz-and-rymaszewski",
+          "arc-charles-polonyi",
+          "arc-wojczynski-and-druzynski",
+          "arc-international-trade-fair-accra",
+          "arc-job-600",
+          "arc-flagstaff-house-housing",
+          "arc-ghana-institute-of-architects",
+          "arc-socialist-modernism-ghana"
+        ]
+      }
     },
     {
       "id": "arc-daniel-kpodo-tay",
@@ -303,7 +352,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/daniel-kpodo-tay/"
+      "url": "https://ghanacommons.org/architecture/daniel-kpodo-tay/",
+      "linkedFrom": {
+        "related": [
+          "arc-tropical-modernism"
+        ]
+      }
     },
     {
       "id": "arc-samuel-opare-larbi",
@@ -351,7 +405,15 @@
           "license": "CC BY-ND 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/samuel-opare-larbi/"
+      "url": "https://ghanacommons.org/architecture/samuel-opare-larbi/",
+      "linkedFrom": {
+        "related": [
+          "arc-john-owusu-addo",
+          "arc-daniel-kpodo-tay",
+          "arc-cedi-house",
+          "arc-tropical-modernism"
+        ]
+      }
     },
     {
       "id": "arc-peter-turkson",
@@ -404,7 +466,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/peter-turkson/"
+      "externalIds": {
+        "wikidata": "Q546121"
+      },
+      "url": "https://ghanacommons.org/architecture/peter-turkson/",
+      "linkedFrom": {
+        "related": [
+          "arc-john-buckman",
+          "arc-nickson-and-borys",
+          "arc-international-trade-fair-accra",
+          "arc-ghana-institute-of-architects"
+        ]
+      }
     },
     {
       "id": "arc-john-buckman",
@@ -436,7 +509,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/john-buckman/"
+      "url": "https://ghanacommons.org/architecture/john-buckman/",
+      "linkedFrom": {
+        "related": [
+          "arc-adisadel-college-buildings",
+          "arc-ghana-institute-of-architects",
+          "prs-gold-coast-leader"
+        ]
+      }
     },
     {
       "id": "arc-dwk-dawson",
@@ -476,7 +556,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/dwk-dawson/"
+      "url": "https://ghanacommons.org/architecture/dwk-dawson/",
+      "linkedFrom": {
+        "related": [
+          "arc-ghana-institute-of-architects"
+        ]
+      }
     },
     {
       "id": "arc-don-arthur",
@@ -525,7 +610,16 @@
           "license": "CC BY-ND 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/don-arthur/"
+      "externalIds": {
+        "wikidata": "Q136228757"
+      },
+      "url": "https://ghanacommons.org/architecture/don-arthur/",
+      "linkedFrom": {
+        "related": [
+          "plc-nkrumah-memorial-park",
+          "mny-heritage-two-hundred-cedis"
+        ]
+      }
     },
     {
       "id": "arc-chyrosz-and-rymaszewski",
@@ -570,7 +664,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/chyrosz-and-rymaszewski/"
+      "url": "https://ghanacommons.org/architecture/chyrosz-and-rymaszewski/",
+      "linkedFrom": {
+        "related": [
+          "arc-victor-adegbite",
+          "arc-international-trade-fair-accra",
+          "arc-socialist-modernism-ghana"
+        ]
+      }
     },
     {
       "id": "arc-charles-polonyi",
@@ -626,7 +727,15 @@
           "license": "Licence not stated on the copy read; credited to the authors and publisher."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/charles-polonyi/"
+      "url": "https://ghanacommons.org/architecture/charles-polonyi/",
+      "linkedFrom": {
+        "related": [
+          "arc-victor-adegbite",
+          "arc-flagstaff-house-housing",
+          "arc-volta-resettlement-houses",
+          "arc-socialist-modernism-ghana"
+        ]
+      }
     },
     {
       "id": "arc-maxwell-fry",
@@ -687,7 +796,26 @@
           "license": "CC BY 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/maxwell-fry/"
+      "url": "https://ghanacommons.org/architecture/maxwell-fry/",
+      "linkedFrom": {
+        "related": [
+          "sch-wesley-girls-senior-high-school",
+          "sch-adisadel-college",
+          "sch-prempeh-college",
+          "arc-jane-drew",
+          "arc-drake-and-lasdun",
+          "arc-alfred-alcock",
+          "arc-accra-community-centre",
+          "arc-cooperative-bank-accra",
+          "arc-wesley-girls-campus",
+          "arc-mfantsipim-school-buildings",
+          "arc-adisadel-college-buildings",
+          "arc-west-african-building-research-station",
+          "arc-tropical-modernism",
+          "arc-komfo-anokye-hospital",
+          "arc-nana-biamah-ofosu"
+        ]
+      }
     },
     {
       "id": "arc-jane-drew",
@@ -745,7 +873,24 @@
           "license": "CC BY 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/jane-drew/"
+      "url": "https://ghanacommons.org/architecture/jane-drew/",
+      "linkedFrom": {
+        "related": [
+          "sch-wesley-girls-senior-high-school",
+          "sch-adisadel-college",
+          "sch-prempeh-college",
+          "arc-maxwell-fry",
+          "arc-accra-community-centre",
+          "arc-cooperative-bank-accra",
+          "arc-wesley-girls-campus",
+          "arc-adisadel-college-buildings",
+          "arc-tema-community-one",
+          "arc-akan-compound-house",
+          "arc-tropical-modernism",
+          "arc-komfo-anokye-hospital",
+          "arc-nana-biamah-ofosu"
+        ]
+      }
     },
     {
       "id": "arc-james-cubitt",
@@ -805,7 +950,16 @@
           "license": "CC BY-ND 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/james-cubitt/"
+      "url": "https://ghanacommons.org/architecture/james-cubitt/",
+      "linkedFrom": {
+        "related": [
+          "arc-kenneth-scott",
+          "arc-idc-headquarters-accra",
+          "arc-knust-campus",
+          "arc-knust-engineering-workshops",
+          "arc-tropical-modernism"
+        ]
+      }
     },
     {
       "id": "arc-kenneth-scott",
@@ -869,7 +1023,17 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/kenneth-scott/"
+      "url": "https://ghanacommons.org/architecture/kenneth-scott/",
+      "linkedFrom": {
+        "related": [
+          "arc-john-owusu-addo",
+          "arc-james-cubitt",
+          "arc-idc-headquarters-accra",
+          "arc-easmon-house",
+          "arc-kenneth-scott-house",
+          "arc-korle-bu-hospital"
+        ]
+      }
     },
     {
       "id": "arc-harry-weese",
@@ -905,7 +1069,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/harry-weese/"
+      "url": "https://ghanacommons.org/architecture/harry-weese/",
+      "linkedFrom": {
+        "related": [
+          "arc-us-embassy-accra-1958"
+        ]
+      }
     },
     {
       "id": "arc-drake-and-lasdun",
@@ -959,7 +1128,14 @@
           "license": "CC BY 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/drake-and-lasdun/"
+      "url": "https://ghanacommons.org/architecture/drake-and-lasdun/",
+      "linkedFrom": {
+        "related": [
+          "arc-cooperative-bank-accra",
+          "arc-mfantsipim-school-buildings",
+          "arc-tema-community-one"
+        ]
+      }
     },
     {
       "id": "arc-nickson-and-borys",
@@ -1011,7 +1187,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/nickson-and-borys/"
+      "url": "https://ghanacommons.org/architecture/nickson-and-borys/",
+      "linkedFrom": {
+        "related": [
+          "arc-accra-central-library"
+        ]
+      }
     },
     {
       "id": "arc-miro-marasovic",
@@ -1059,7 +1240,17 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/miro-marasovic/"
+      "url": "https://ghanacommons.org/architecture/miro-marasovic/",
+      "linkedFrom": {
+        "related": [
+          "arc-john-owusu-addo",
+          "arc-niksa-ciko",
+          "arc-knust-campus",
+          "arc-unity-hall-knust",
+          "arc-knust-senior-staff-club",
+          "arc-socialist-modernism-ghana"
+        ]
+      }
     },
     {
       "id": "arc-niksa-ciko",
@@ -1108,7 +1299,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/niksa-ciko/"
+      "url": "https://ghanacommons.org/architecture/niksa-ciko/",
+      "linkedFrom": {
+        "related": [
+          "arc-john-owusu-addo",
+          "arc-miro-marasovic",
+          "arc-africa-hall-knust",
+          "arc-knust-senior-staff-club"
+        ]
+      }
     },
     {
       "id": "arc-max-bond",
@@ -1162,7 +1361,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/max-bond/"
+      "url": "https://ghanacommons.org/architecture/max-bond/",
+      "linkedFrom": {
+        "related": [
+          "arc-bolgatanga-library",
+          "arc-gurunsi-compound"
+        ]
+      }
     },
     {
       "id": "arc-constantinos-doxiadis",
@@ -1219,7 +1424,13 @@
           "license": "No licence stated; credited to the Volta River Authority."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/constantinos-doxiadis/"
+      "url": "https://ghanacommons.org/architecture/constantinos-doxiadis/",
+      "linkedFrom": {
+        "related": [
+          "arc-tema-new-town",
+          "arc-akosombo-township"
+        ]
+      }
     },
     {
       "id": "arc-wojczynski-and-druzynski",
@@ -1249,7 +1460,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/wojczynski-and-druzynski/"
+      "url": "https://ghanacommons.org/architecture/wojczynski-and-druzynski/",
+      "linkedFrom": {
+        "related": [
+          "arc-victor-adegbite",
+          "arc-job-600",
+          "arc-socialist-modernism-ghana"
+        ]
+      }
     },
     {
       "id": "arc-alfred-alcock",
@@ -1287,7 +1505,15 @@
           "license": "CC BY 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/alfred-alcock/"
+      "url": "https://ghanacommons.org/architecture/alfred-alcock/",
+      "linkedFrom": {
+        "related": [
+          "arc-tema-new-town",
+          "arc-west-african-building-research-station",
+          "arc-colonial-bungalow",
+          "arc-swish-and-landcrete"
+        ]
+      }
     },
     {
       "id": "arc-labelle-prussin",
@@ -1320,7 +1546,16 @@
         }
       ],
       "body": [],
-      "url": "https://ghanacommons.org/architecture/labelle-prussin/"
+      "url": "https://ghanacommons.org/architecture/labelle-prussin/",
+      "linkedFrom": {
+        "related": [
+          "pln-larabanga",
+          "arc-miles-danby",
+          "arc-volta-resettlement-houses",
+          "arc-sudano-sahelian-mosques",
+          "arc-dagomba-round-compound"
+        ]
+      }
     },
     {
       "id": "arc-hannah-schreckenbach",
@@ -1355,7 +1590,12 @@
         }
       ],
       "body": [],
-      "url": "https://ghanacommons.org/architecture/hannah-schreckenbach/"
+      "url": "https://ghanacommons.org/architecture/hannah-schreckenbach/",
+      "linkedFrom": {
+        "related": [
+          "wri-kyei-no-time-to-die"
+        ]
+      }
     },
     {
       "id": "arc-miles-danby",
@@ -1392,7 +1632,12 @@
         }
       ],
       "body": [],
-      "url": "https://ghanacommons.org/architecture/miles-danby/"
+      "url": "https://ghanacommons.org/architecture/miles-danby/",
+      "linkedFrom": {
+        "related": [
+          "arc-volta-resettlement-houses"
+        ]
+      }
     },
     {
       "id": "arc-walter-hedges",
@@ -1458,7 +1703,13 @@
         }
       ],
       "body": [],
-      "url": "https://ghanacommons.org/architecture/ag-paton/"
+      "url": "https://ghanacommons.org/architecture/ag-paton/",
+      "linkedFrom": {
+        "related": [
+          "arc-ambassador-hotel",
+          "arc-komfo-anokye-hospital"
+        ]
+      }
     },
     {
       "id": "arc-lesley-lokko",
@@ -1507,7 +1758,18 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/lesley-lokko/"
+      "externalIds": {
+        "wikidata": "Q4963456"
+      },
+      "url": "https://ghanacommons.org/architecture/lesley-lokko/",
+      "linkedFrom": {
+        "related": [
+          "arc-mae-ling-lokko",
+          "arc-elsie-owusu",
+          "arc-juergen-strohmayer",
+          "arc-surf-ghana-collective"
+        ]
+      }
     },
     {
       "id": "arc-mae-ling-lokko",
@@ -1551,7 +1813,17 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/mae-ling-lokko/"
+      "externalIds": {
+        "wikidata": "Q126278090"
+      },
+      "url": "https://ghanacommons.org/architecture/mae-ling-lokko/",
+      "linkedFrom": {
+        "related": [
+          "arc-lesley-lokko",
+          "arc-alero-olympio",
+          "arc-kiosk-and-container-shop"
+        ]
+      }
     },
     {
       "id": "arc-elsie-owusu",
@@ -1585,6 +1857,9 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
+      "externalIds": {
+        "wikidata": "Q22231170"
+      },
       "url": "https://ghanacommons.org/architecture/elsie-owusu/"
     },
     {
@@ -1629,7 +1904,17 @@
           "license": "CC BY-ND 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/alero-olympio/"
+      "externalIds": {
+        "wikidata": "Q112278766"
+      },
+      "url": "https://ghanacommons.org/architecture/alero-olympio/",
+      "linkedFrom": {
+        "related": [
+          "arc-mae-ling-lokko",
+          "arc-swish-and-landcrete",
+          "arc-kokrobitey-institute"
+        ]
+      }
     },
     {
       "id": "arc-joe-osae-addo",
@@ -1676,7 +1961,17 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/joe-osae-addo/"
+      "externalIds": {
+        "wikidata": "Q112709092"
+      },
+      "url": "https://ghanacommons.org/architecture/joe-osae-addo/",
+      "linkedFrom": {
+        "related": [
+          "arc-david-adjaye",
+          "arc-swish-and-landcrete",
+          "arc-kiosk-and-container-shop"
+        ]
+      }
     },
     {
       "id": "arc-juergen-strohmayer",
@@ -1727,7 +2022,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/juergen-strohmayer/"
+      "url": "https://ghanacommons.org/architecture/juergen-strohmayer/",
+      "linkedFrom": {
+        "related": [
+          "arc-lesley-lokko",
+          "arc-swish-and-landcrete",
+          "arc-nzema-stilt-houses",
+          "arc-surf-ghana-collective"
+        ]
+      }
     },
     {
       "id": "arc-nana-akua-oppong-birmeh",
@@ -1752,6 +2055,9 @@
         }
       ],
       "body": [],
+      "externalIds": {
+        "wikidata": "Q41767831"
+      },
       "url": "https://ghanacommons.org/architecture/nana-akua-oppong-birmeh/"
     },
     {
@@ -1783,6 +2089,9 @@
         }
       ],
       "body": [],
+      "externalIds": {
+        "wikidata": "Q104054581"
+      },
       "url": "https://ghanacommons.org/architecture/gizella-tetteh-agbotui/"
     },
     {
@@ -1825,7 +2134,18 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/david-adjaye/"
+      "externalIds": {
+        "wikidata": "Q1173530"
+      },
+      "url": "https://ghanacommons.org/architecture/david-adjaye/",
+      "linkedFrom": {
+        "related": [
+          "arc-international-trade-fair-accra",
+          "arc-bank-square",
+          "arc-national-cathedral-ghana",
+          "arc-hive-earth"
+        ]
+      }
     },
     {
       "id": "arc-austen-harrison",
@@ -1862,7 +2182,12 @@
         }
       ],
       "body": [],
-      "url": "https://ghanacommons.org/architecture/austen-harrison/"
+      "url": "https://ghanacommons.org/architecture/austen-harrison/",
+      "linkedFrom": {
+        "related": [
+          "arc-legon-campus"
+        ]
+      }
     },
     {
       "id": "arc-accra-community-centre",
@@ -1911,7 +2236,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/accra-community-centre/"
+      "url": "https://ghanacommons.org/architecture/accra-community-centre/",
+      "linkedFrom": {
+        "related": [
+          "lif-hannah-kudjoe",
+          "arc-maxwell-fry",
+          "arc-supreme-court-accra"
+        ]
+      }
     },
     {
       "id": "arc-accra-central-library",
@@ -1959,7 +2291,17 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/accra-central-library/"
+      "externalIds": {
+        "wikidata": "Q134954492"
+      },
+      "url": "https://ghanacommons.org/architecture/accra-central-library/",
+      "linkedFrom": {
+        "related": [
+          "rec-1962-pathe-british-science-display-1",
+          "arc-nickson-and-borys",
+          "arc-tropical-modernism"
+        ]
+      }
     },
     {
       "id": "arc-us-embassy-accra-1958",
@@ -1992,7 +2334,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/us-embassy-accra-1958/"
+      "url": "https://ghanacommons.org/architecture/us-embassy-accra-1958/",
+      "linkedFrom": {
+        "related": [
+          "arc-harry-weese"
+        ]
+      }
     },
     {
       "id": "arc-idc-headquarters-accra",
@@ -2025,7 +2372,13 @@
         }
       ],
       "body": [],
-      "url": "https://ghanacommons.org/architecture/idc-headquarters-accra/"
+      "url": "https://ghanacommons.org/architecture/idc-headquarters-accra/",
+      "linkedFrom": {
+        "related": [
+          "arc-james-cubitt",
+          "arc-cooperative-bank-accra"
+        ]
+      }
     },
     {
       "id": "arc-cooperative-bank-accra",
@@ -2055,7 +2408,13 @@
         }
       ],
       "body": [],
-      "url": "https://ghanacommons.org/architecture/cooperative-bank-accra/"
+      "url": "https://ghanacommons.org/architecture/cooperative-bank-accra/",
+      "linkedFrom": {
+        "related": [
+          "arc-drake-and-lasdun",
+          "arc-idc-headquarters-accra"
+        ]
+      }
     },
     {
       "id": "arc-easmon-house",
@@ -2095,7 +2454,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/easmon-house/"
+      "url": "https://ghanacommons.org/architecture/easmon-house/",
+      "linkedFrom": {
+        "related": [
+          "arc-kenneth-scott",
+          "arc-kenneth-scott-house"
+        ]
+      }
     },
     {
       "id": "arc-kenneth-scott-house",
@@ -2123,7 +2488,12 @@
         }
       ],
       "body": [],
-      "url": "https://ghanacommons.org/architecture/kenneth-scott-house/"
+      "url": "https://ghanacommons.org/architecture/kenneth-scott-house/",
+      "linkedFrom": {
+        "related": [
+          "arc-kenneth-scott"
+        ]
+      }
     },
     {
       "id": "arc-christiansborg-housing-estate",
@@ -2158,7 +2528,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/christiansborg-housing-estate/"
+      "url": "https://ghanacommons.org/architecture/christiansborg-housing-estate/",
+      "linkedFrom": {
+        "related": [
+          "arc-akan-compound-house"
+        ]
+      }
     },
     {
       "id": "arc-international-trade-fair-accra",
@@ -2231,7 +2606,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/international-trade-fair-accra/"
+      "url": "https://ghanacommons.org/architecture/international-trade-fair-accra/",
+      "linkedFrom": {
+        "related": [
+          "arc-victor-adegbite",
+          "arc-chyrosz-and-rymaszewski",
+          "arc-socialist-modernism-ghana"
+        ]
+      }
     },
     {
       "id": "arc-job-600",
@@ -2288,7 +2670,20 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/job-600/"
+      "externalIds": {
+        "wikidata": "Q16733687"
+      },
+      "url": "https://ghanacommons.org/architecture/job-600/",
+      "linkedFrom": {
+        "related": [
+          "his-oau-summit-1965",
+          "arc-victor-adegbite",
+          "arc-wojczynski-and-druzynski",
+          "arc-socialist-modernism-ghana",
+          "arc-old-parliament-house-accra",
+          "arc-aicc"
+        ]
+      }
     },
     {
       "id": "arc-flagstaff-house-housing",
@@ -2333,7 +2728,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/flagstaff-house-housing/"
+      "url": "https://ghanacommons.org/architecture/flagstaff-house-housing/",
+      "linkedFrom": {
+        "related": [
+          "lif-k-b-asante",
+          "arc-victor-adegbite",
+          "arc-charles-polonyi",
+          "arc-jubilee-house"
+        ]
+      }
     },
     {
       "id": "arc-jubilee-house",
@@ -2367,7 +2770,31 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/jubilee-house/"
+      "externalIds": {
+        "wikidata": "Q5579594"
+      },
+      "url": "https://ghanacommons.org/architecture/jubilee-house/",
+      "linkedFrom": {
+        "related": [
+          "mus-gold-coast-regiment-band",
+          "sch-catholic-university-college-of-ghana",
+          "sch-methodist-university-college-ghana",
+          "sch-pentecost-university",
+          "sch-christian-service-university",
+          "his-first-republic",
+          "his-one-party-state-1964",
+          "his-counter-coup-1967",
+          "his-occupy-julorbi-house-2023",
+          "his-occupy-flagstaff-house-2014",
+          "his-ayawaso-west-wuogon-2019",
+          "arc-victor-adegbite",
+          "arc-flagstaff-house-housing",
+          "mny-five-cedis-2017",
+          "mny-hundred-and-two-hundred-cedis-2019",
+          "mny-heritage-fifty-cedis",
+          "dia-stevie-wonder"
+        ]
+      }
     },
     {
       "id": "arc-cedi-house",
@@ -2409,7 +2836,17 @@
         }
       ],
       "body": [],
-      "url": "https://ghanacommons.org/architecture/cedi-house/"
+      "externalIds": {
+        "wikidata": "Q19978581"
+      },
+      "url": "https://ghanacommons.org/architecture/cedi-house/",
+      "linkedFrom": {
+        "related": [
+          "his-ghana-stock-exchange-1990",
+          "arc-john-owusu-addo",
+          "arc-samuel-opare-larbi"
+        ]
+      }
     },
     {
       "id": "arc-cocoa-house-accra",
@@ -2438,7 +2875,12 @@
         }
       ],
       "body": [],
-      "url": "https://ghanacommons.org/architecture/cocoa-house-accra/"
+      "url": "https://ghanacommons.org/architecture/cocoa-house-accra/",
+      "linkedFrom": {
+        "related": [
+          "lif-saka-acquaye"
+        ]
+      }
     },
     {
       "id": "arc-bank-square",
@@ -2484,7 +2926,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/bank-square/"
+      "url": "https://ghanacommons.org/architecture/bank-square/",
+      "linkedFrom": {
+        "related": [
+          "arc-david-adjaye",
+          "arc-villagio-vista"
+        ]
+      }
     },
     {
       "id": "arc-ridge-hospital",
@@ -2522,7 +2970,19 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/ridge-hospital/"
+      "url": "https://ghanacommons.org/architecture/ridge-hospital/",
+      "linkedFrom": {
+        "related": [
+          "mus-kakraba-lobi",
+          "lif-felix-konotey-ahulu",
+          "lif-peter-anim",
+          "lif-archie-casely-hayford",
+          "lif-james-mckeown",
+          "lif-ruby-yayra-goka",
+          "arc-korle-bu-hospital",
+          "arc-colonial-bungalow"
+        ]
+      }
     },
     {
       "id": "arc-korle-bu-hospital",
@@ -2573,7 +3033,29 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/korle-bu-hospital/"
+      "externalIds": {
+        "wikidata": "Q6432357"
+      },
+      "url": "https://ghanacommons.org/architecture/korle-bu-hospital/",
+      "linkedFrom": {
+        "related": [
+          "rec-2020-ap-rawlings-dies",
+          "mus-ramblers",
+          "lif-felix-konotey-ahulu",
+          "lif-alex-quaison-sackey",
+          "lif-philip-edward-archer",
+          "lif-kwabena-frimpong-boateng",
+          "lif-emmanuel-kobla-bensah",
+          "lif-abubakari-sumani",
+          "lif-afua-hesse",
+          "lif-emmanuel-quaye-archampong",
+          "sch-korle-bu-nurses-training-college",
+          "pln-korle-bu",
+          "arc-kenneth-scott",
+          "arc-ridge-hospital",
+          "arc-komfo-anokye-hospital"
+        ]
+      }
     },
     {
       "id": "arc-knust-campus",
@@ -2631,7 +3113,20 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/knust-campus/"
+      "url": "https://ghanacommons.org/architecture/knust-campus/",
+      "linkedFrom": {
+        "related": [
+          "arc-james-cubitt",
+          "arc-miro-marasovic",
+          "arc-knust-engineering-workshops",
+          "arc-knust-great-hall",
+          "arc-unity-hall-knust",
+          "arc-africa-hall-knust",
+          "arc-knust-senior-staff-club",
+          "arc-tropical-modernism",
+          "arc-nana-biamah-ofosu"
+        ]
+      }
     },
     {
       "id": "arc-knust-engineering-workshops",
@@ -2672,7 +3167,13 @@
           "license": "Open access; licence not stated on the copy read. Credited to the author and journal."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/knust-engineering-workshops/"
+      "url": "https://ghanacommons.org/architecture/knust-engineering-workshops/",
+      "linkedFrom": {
+        "related": [
+          "arc-james-cubitt",
+          "arc-knust-campus"
+        ]
+      }
     },
     {
       "id": "arc-knust-great-hall",
@@ -2710,7 +3211,12 @@
           "license": "CC BY 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/knust-great-hall/"
+      "url": "https://ghanacommons.org/architecture/knust-great-hall/",
+      "linkedFrom": {
+        "related": [
+          "arc-knust-campus"
+        ]
+      }
     },
     {
       "id": "arc-unity-hall-knust",
@@ -2771,7 +3277,17 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/unity-hall-knust/"
+      "url": "https://ghanacommons.org/architecture/unity-hall-knust/",
+      "linkedFrom": {
+        "related": [
+          "lif-reginald-ansa-asamoah",
+          "arc-john-owusu-addo",
+          "arc-miro-marasovic",
+          "arc-knust-campus",
+          "arc-africa-hall-knust",
+          "arc-socialist-modernism-ghana"
+        ]
+      }
     },
     {
       "id": "arc-africa-hall-knust",
@@ -2807,7 +3323,14 @@
         }
       ],
       "body": [],
-      "url": "https://ghanacommons.org/architecture/africa-hall-knust/"
+      "url": "https://ghanacommons.org/architecture/africa-hall-knust/",
+      "linkedFrom": {
+        "related": [
+          "arc-niksa-ciko",
+          "arc-knust-campus",
+          "arc-unity-hall-knust"
+        ]
+      }
     },
     {
       "id": "arc-knust-senior-staff-club",
@@ -2843,7 +3366,18 @@
         }
       ],
       "body": [],
-      "url": "https://ghanacommons.org/architecture/knust-senior-staff-club/"
+      "externalIds": {
+        "wikidata": "Q140694553"
+      },
+      "url": "https://ghanacommons.org/architecture/knust-senior-staff-club/",
+      "linkedFrom": {
+        "related": [
+          "arc-john-owusu-addo",
+          "arc-miro-marasovic",
+          "arc-niksa-ciko",
+          "arc-knust-campus"
+        ]
+      }
     },
     {
       "id": "arc-legon-campus",
@@ -2897,7 +3431,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/legon-campus/"
+      "url": "https://ghanacommons.org/architecture/legon-campus/",
+      "linkedFrom": {
+        "related": [
+          "arc-austen-harrison",
+          "arc-ghana-institute-of-architects"
+        ]
+      }
     },
     {
       "id": "arc-wesley-girls-campus",
@@ -2936,7 +3476,14 @@
         }
       ],
       "body": [],
-      "url": "https://ghanacommons.org/architecture/wesley-girls-campus/"
+      "url": "https://ghanacommons.org/architecture/wesley-girls-campus/",
+      "linkedFrom": {
+        "related": [
+          "arc-maxwell-fry",
+          "arc-jane-drew",
+          "arc-tropical-modernism"
+        ]
+      }
     },
     {
       "id": "arc-mfantsipim-school-buildings",
@@ -2971,7 +3518,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/mfantsipim-school-buildings/"
+      "url": "https://ghanacommons.org/architecture/mfantsipim-school-buildings/",
+      "linkedFrom": {
+        "related": [
+          "arc-drake-and-lasdun"
+        ]
+      }
     },
     {
       "id": "arc-adisadel-college-buildings",
@@ -3019,7 +3571,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/adisadel-college-buildings/"
+      "url": "https://ghanacommons.org/architecture/adisadel-college-buildings/",
+      "linkedFrom": {
+        "related": [
+          "arc-maxwell-fry"
+        ]
+      }
     },
     {
       "id": "arc-tema-new-town",
@@ -3082,7 +3639,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/tema-new-town/"
+      "url": "https://ghanacommons.org/architecture/tema-new-town/",
+      "linkedFrom": {
+        "related": [
+          "his-tema-oil-refinery-1963",
+          "his-tema-motorway-1965",
+          "arc-theodore-clerk",
+          "arc-constantinos-doxiadis",
+          "arc-alfred-alcock",
+          "arc-tema-community-one"
+        ]
+      }
     },
     {
       "id": "arc-tema-community-one",
@@ -3114,7 +3681,18 @@
           "license": "CC BY 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/tema-community-one/"
+      "externalIds": {
+        "wikidata": "Q25101285"
+      },
+      "url": "https://ghanacommons.org/architecture/tema-community-one/",
+      "linkedFrom": {
+        "related": [
+          "arc-jane-drew",
+          "arc-drake-and-lasdun",
+          "arc-tema-new-town",
+          "arc-colonial-bungalow"
+        ]
+      }
     },
     {
       "id": "arc-akosombo-township",
@@ -3162,7 +3740,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/akosombo-township/"
+      "url": "https://ghanacommons.org/architecture/akosombo-township/",
+      "linkedFrom": {
+        "related": [
+          "arc-constantinos-doxiadis",
+          "arc-volta-resettlement-houses"
+        ]
+      }
     },
     {
       "id": "arc-volta-resettlement-houses",
@@ -3214,7 +3798,22 @@
           "license": "CC BY 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/volta-resettlement-houses/"
+      "url": "https://ghanacommons.org/architecture/volta-resettlement-houses/",
+      "linkedFrom": {
+        "related": [
+          "pln-botoku",
+          "pln-tongor-kaira",
+          "pln-kitare",
+          "pln-gulubi",
+          "arc-samuel-opare-larbi",
+          "arc-peter-turkson",
+          "arc-charles-polonyi",
+          "arc-labelle-prussin",
+          "arc-miles-danby",
+          "arc-akosombo-township",
+          "arc-akan-compound-house"
+        ]
+      }
     },
     {
       "id": "arc-west-african-building-research-station",
@@ -3253,7 +3852,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/west-african-building-research-station/"
+      "url": "https://ghanacommons.org/architecture/west-african-building-research-station/",
+      "linkedFrom": {
+        "related": [
+          "arc-maxwell-fry",
+          "arc-alfred-alcock",
+          "arc-colonial-bungalow",
+          "arc-swish-and-landcrete"
+        ]
+      }
     },
     {
       "id": "arc-bolgatanga-library",
@@ -3300,7 +3907,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/bolgatanga-library/"
+      "externalIds": {
+        "wikidata": "Q122725844"
+      },
+      "url": "https://ghanacommons.org/architecture/bolgatanga-library/",
+      "linkedFrom": {
+        "related": [
+          "arc-max-bond",
+          "arc-gurunsi-compound",
+          "dia-max-bond"
+        ]
+      }
     },
     {
       "id": "arc-ghana-institute-of-architects",
@@ -3352,7 +3969,23 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/ghana-institute-of-architects/"
+      "url": "https://ghanacommons.org/architecture/ghana-institute-of-architects/",
+      "linkedFrom": {
+        "related": [
+          "arc-theodore-clerk",
+          "arc-victor-adegbite",
+          "arc-daniel-kpodo-tay",
+          "arc-samuel-opare-larbi",
+          "arc-peter-turkson",
+          "arc-john-buckman",
+          "arc-dwk-dawson",
+          "arc-don-arthur",
+          "arc-kenneth-scott",
+          "arc-nana-akua-oppong-birmeh",
+          "arc-gizella-tetteh-agbotui",
+          "arc-sutherland-and-sutherland"
+        ]
+      }
     },
     {
       "id": "arc-asante-traditional-building",
@@ -3423,7 +4056,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/asante-traditional-building/"
+      "externalIds": {
+        "wikidata": "Q98690335"
+      },
+      "url": "https://ghanacommons.org/architecture/asante-traditional-building/",
+      "linkedFrom": {
+        "related": [
+          "arc-akan-compound-house"
+        ]
+      }
     },
     {
       "id": "arc-sudano-sahelian-mosques",
@@ -3490,7 +4131,12 @@
           "license": "CC BY 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/sudano-sahelian-mosques/"
+      "url": "https://ghanacommons.org/architecture/sudano-sahelian-mosques/",
+      "linkedFrom": {
+        "related": [
+          "arc-labelle-prussin"
+        ]
+      }
     },
     {
       "id": "arc-gurunsi-compound",
@@ -3569,7 +4215,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/gurunsi-compound/"
+      "url": "https://ghanacommons.org/architecture/gurunsi-compound/",
+      "linkedFrom": {
+        "related": [
+          "arc-bolgatanga-library"
+        ]
+      }
     },
     {
       "id": "arc-dagomba-round-compound",
@@ -3612,7 +4263,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/dagomba-round-compound/"
+      "url": "https://ghanacommons.org/architecture/dagomba-round-compound/",
+      "linkedFrom": {
+        "related": [
+          "arc-labelle-prussin",
+          "arc-dagaaba-flat-roof-house",
+          "arc-swish-and-landcrete"
+        ]
+      }
     },
     {
       "id": "arc-dagaaba-flat-roof-house",
@@ -3678,7 +4336,13 @@
           "license": "CC BY 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/dagaaba-flat-roof-house/"
+      "url": "https://ghanacommons.org/architecture/dagaaba-flat-roof-house/",
+      "linkedFrom": {
+        "related": [
+          "arc-dagomba-round-compound",
+          "arc-swish-and-landcrete"
+        ]
+      }
     },
     {
       "id": "arc-akan-compound-house",
@@ -3751,7 +4415,18 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/akan-compound-house/"
+      "url": "https://ghanacommons.org/architecture/akan-compound-house/",
+      "linkedFrom": {
+        "related": [
+          "arc-john-owusu-addo",
+          "arc-christiansborg-housing-estate",
+          "arc-asante-traditional-building",
+          "arc-ga-family-house",
+          "arc-kokrobitey-institute",
+          "arc-nana-biamah-ofosu",
+          "arc-kuukuwa-manful"
+        ]
+      }
     },
     {
       "id": "arc-ga-family-house",
@@ -3818,7 +4493,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/ga-family-house/"
+      "url": "https://ghanacommons.org/architecture/ga-family-house/",
+      "linkedFrom": {
+        "related": [
+          "arc-christiansborg-housing-estate",
+          "arc-akan-compound-house",
+          "arc-basel-mission-houses"
+        ]
+      }
     },
     {
       "id": "arc-tabom-afro-brazilian-house",
@@ -3862,7 +4544,13 @@
           "license": "Copyright University of Florida Board of Trustees; free to download for personal use. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/tabom-afro-brazilian-house/"
+      "url": "https://ghanacommons.org/architecture/tabom-afro-brazilian-house/",
+      "linkedFrom": {
+        "related": [
+          "arc-fante-merchant-house",
+          "arc-afropean-architecture"
+        ]
+      }
     },
     {
       "id": "arc-fante-merchant-house",
@@ -3926,7 +4614,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/fante-merchant-house/"
+      "url": "https://ghanacommons.org/architecture/fante-merchant-house/",
+      "linkedFrom": {
+        "related": [
+          "arc-tabom-afro-brazilian-house",
+          "arc-afropean-architecture",
+          "arc-russell-house-anomabo",
+          "arc-posuban"
+        ]
+      }
     },
     {
       "id": "arc-afropean-architecture",
@@ -3969,7 +4665,17 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/afropean-architecture/"
+      "url": "https://ghanacommons.org/architecture/afropean-architecture/",
+      "linkedFrom": {
+        "related": [
+          "arc-tabom-afro-brazilian-house",
+          "arc-fante-merchant-house",
+          "arc-franklin-house-jamestown",
+          "arc-c-annan-vanderpuye",
+          "arc-nat-nuno-amarteifio",
+          "arc-kuukuwa-manful"
+        ]
+      }
     },
     {
       "id": "arc-basel-mission-houses",
@@ -4026,7 +4732,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/basel-mission-houses/"
+      "url": "https://ghanacommons.org/architecture/basel-mission-houses/",
+      "linkedFrom": {
+        "related": [
+          "arc-ga-family-house",
+          "arc-david-asante-house"
+        ]
+      }
     },
     {
       "id": "arc-colonial-bungalow",
@@ -4073,7 +4785,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/colonial-bungalow/"
+      "url": "https://ghanacommons.org/architecture/colonial-bungalow/",
+      "linkedFrom": {
+        "related": [
+          "arc-ridge-hospital",
+          "arc-west-african-building-research-station"
+        ]
+      }
     },
     {
       "id": "arc-colonial-civic-classical",
@@ -4114,7 +4832,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/colonial-civic-classical/"
+      "url": "https://ghanacommons.org/architecture/colonial-civic-classical/",
+      "linkedFrom": {
+        "related": [
+          "arc-supreme-court-accra",
+          "arc-old-parliament-house-accra"
+        ]
+      }
     },
     {
       "id": "arc-swish-and-landcrete",
@@ -4195,7 +4919,22 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/swish-and-landcrete/"
+      "url": "https://ghanacommons.org/architecture/swish-and-landcrete/",
+      "linkedFrom": {
+        "related": [
+          "lng-delo",
+          "pln-brewaniase",
+          "arc-alfred-alcock",
+          "arc-hannah-schreckenbach",
+          "arc-alero-olympio",
+          "arc-joe-osae-addo",
+          "arc-west-african-building-research-station",
+          "arc-dagomba-round-compound",
+          "arc-kokrobitey-institute",
+          "arc-hive-earth",
+          "arc-abetenim-arts-village"
+        ]
+      }
     },
     {
       "id": "arc-nzema-stilt-houses",
@@ -4255,7 +4994,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/nzema-stilt-houses/"
+      "url": "https://ghanacommons.org/architecture/nzema-stilt-houses/",
+      "linkedFrom": {
+        "related": [
+          "arc-juergen-strohmayer",
+          "arc-surf-ghana-collective"
+        ]
+      }
     },
     {
       "id": "arc-kiosk-and-container-shop",
@@ -4318,7 +5063,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/kiosk-and-container-shop/"
+      "url": "https://ghanacommons.org/architecture/kiosk-and-container-shop/",
+      "linkedFrom": {
+        "related": [
+          "arc-mae-ling-lokko",
+          "arc-joe-osae-addo",
+          "arc-dk-osseo-asare"
+        ]
+      }
     },
     {
       "id": "arc-tropical-modernism",
@@ -4382,7 +5134,39 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/tropical-modernism/"
+      "url": "https://ghanacommons.org/architecture/tropical-modernism/",
+      "linkedFrom": {
+        "related": [
+          "arc-john-owusu-addo",
+          "arc-daniel-kpodo-tay",
+          "arc-samuel-opare-larbi",
+          "arc-maxwell-fry",
+          "arc-jane-drew",
+          "arc-james-cubitt",
+          "arc-kenneth-scott",
+          "arc-harry-weese",
+          "arc-drake-and-lasdun",
+          "arc-nickson-and-borys",
+          "arc-max-bond",
+          "arc-lesley-lokko",
+          "arc-accra-community-centre",
+          "arc-accra-central-library",
+          "arc-us-embassy-accra-1958",
+          "arc-idc-headquarters-accra",
+          "arc-easmon-house",
+          "arc-christiansborg-housing-estate",
+          "arc-cedi-house",
+          "arc-knust-engineering-workshops",
+          "arc-knust-great-hall",
+          "arc-unity-hall-knust",
+          "arc-wesley-girls-campus",
+          "arc-mfantsipim-school-buildings",
+          "arc-socialist-modernism-ghana",
+          "arc-ambassador-hotel",
+          "arc-komfo-anokye-hospital",
+          "arc-nana-biamah-ofosu"
+        ]
+      }
     },
     {
       "id": "arc-socialist-modernism-ghana",
@@ -4443,7 +5227,19 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/socialist-modernism-ghana/"
+      "url": "https://ghanacommons.org/architecture/socialist-modernism-ghana/",
+      "linkedFrom": {
+        "related": [
+          "arc-chyrosz-and-rymaszewski",
+          "arc-charles-polonyi",
+          "arc-miro-marasovic",
+          "arc-wojczynski-and-druzynski",
+          "arc-international-trade-fair-accra",
+          "arc-job-600",
+          "arc-flagstaff-house-housing",
+          "arc-tropical-modernism"
+        ]
+      }
     },
     {
       "id": "arc-supreme-court-accra",
@@ -4493,7 +5289,18 @@
           "license": "CC BY 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/supreme-court-accra/"
+      "externalIds": {
+        "wikidata": "Q116918942"
+      },
+      "url": "https://ghanacommons.org/architecture/supreme-court-accra/",
+      "linkedFrom": {
+        "related": [
+          "his-supreme-court-ordinance-1876",
+          "arc-accra-central-library",
+          "arc-colonial-civic-classical",
+          "arc-old-parliament-house-accra"
+        ]
+      }
     },
     {
       "id": "arc-old-parliament-house-accra",
@@ -4533,7 +5340,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/old-parliament-house-accra/"
+      "url": "https://ghanacommons.org/architecture/old-parliament-house-accra/",
+      "linkedFrom": {
+        "related": [
+          "his-chraj-1993",
+          "arc-supreme-court-accra"
+        ]
+      }
     },
     {
       "id": "arc-russell-house-anomabo",
@@ -4588,7 +5401,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/russell-house-anomabo/"
+      "url": "https://ghanacommons.org/architecture/russell-house-anomabo/",
+      "linkedFrom": {
+        "related": [
+          "arc-fante-merchant-house"
+        ]
+      }
     },
     {
       "id": "arc-franklin-house-jamestown",
@@ -4665,7 +5483,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/david-asante-house/"
+      "url": "https://ghanacommons.org/architecture/david-asante-house/",
+      "linkedFrom": {
+        "related": [
+          "arc-basel-mission-houses"
+        ]
+      }
     },
     {
       "id": "arc-kokrobitey-institute",
@@ -4706,7 +5529,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/kokrobitey-institute/"
+      "url": "https://ghanacommons.org/architecture/kokrobitey-institute/",
+      "linkedFrom": {
+        "related": [
+          "arc-alero-olympio"
+        ]
+      }
     },
     {
       "id": "arc-national-cathedral-ghana",
@@ -4750,7 +5578,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/architecture/national-cathedral-ghana/"
+      "externalIds": {
+        "wikidata": "Q55624730"
+      },
+      "url": "https://ghanacommons.org/architecture/national-cathedral-ghana/",
+      "linkedFrom": {
+        "related": [
+          "arc-david-adjaye"
+        ]
+      }
     },
     {
       "id": "arc-villagio-vista",
@@ -4778,7 +5614,16 @@
         }
       ],
       "body": [],
-      "url": "https://ghanacommons.org/architecture/villagio-vista/"
+      "externalIds": {
+        "wikidata": "Q124619191"
+      },
+      "url": "https://ghanacommons.org/architecture/villagio-vista/",
+      "linkedFrom": {
+        "related": [
+          "arc-bank-square",
+          "arc-one-airport-square"
+        ]
+      }
     },
     {
       "id": "arc-one-airport-square",
@@ -4804,7 +5649,16 @@
         }
       ],
       "body": [],
-      "url": "https://ghanacommons.org/architecture/one-airport-square/"
+      "externalIds": {
+        "wikidata": "Q116991048"
+      },
+      "url": "https://ghanacommons.org/architecture/one-airport-square/",
+      "linkedFrom": {
+        "related": [
+          "arc-villagio-vista",
+          "arc-kotoka-terminal-3"
+        ]
+      }
     },
     {
       "id": "arc-kotoka-terminal-3",
@@ -4830,7 +5684,12 @@
         }
       ],
       "body": [],
-      "url": "https://ghanacommons.org/architecture/kotoka-terminal-3/"
+      "url": "https://ghanacommons.org/architecture/kotoka-terminal-3/",
+      "linkedFrom": {
+        "related": [
+          "arc-one-airport-square"
+        ]
+      }
     },
     {
       "id": "arc-ambassador-hotel",
@@ -4872,7 +5731,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/ambassador-hotel/"
+      "externalIds": {
+        "wikidata": "Q107034750"
+      },
+      "url": "https://ghanacommons.org/architecture/ambassador-hotel/",
+      "linkedFrom": {
+        "related": [
+          "arc-ag-paton"
+        ]
+      }
     },
     {
       "id": "arc-surf-ghana-collective",
@@ -4958,7 +5825,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/dk-osseo-asare/"
+      "url": "https://ghanacommons.org/architecture/dk-osseo-asare/",
+      "linkedFrom": {
+        "related": [
+          "arc-kiosk-and-container-shop",
+          "arc-ashesi-campus"
+        ]
+      }
     },
     {
       "id": "arc-c-annan-vanderpuye",
@@ -4993,7 +5866,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/c-annan-vanderpuye/"
+      "url": "https://ghanacommons.org/architecture/c-annan-vanderpuye/",
+      "linkedFrom": {
+        "related": [
+          "arc-kuukuwa-manful"
+        ]
+      }
     },
     {
       "id": "arc-nat-nuno-amarteifio",
@@ -5093,7 +5971,29 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/komfo-anokye-hospital/"
+      "externalIds": {
+        "wikidata": "Q6428308"
+      },
+      "url": "https://ghanacommons.org/architecture/komfo-anokye-hospital/",
+      "linkedFrom": {
+        "related": [
+          "plc-okomfo-anokye-sword",
+          "rec-1961-pathe-ghana-greets-the-queen-2",
+          "mus-k-frimpong",
+          "mus-dr-k-gyasi",
+          "mus-akwaboah-snr",
+          "lif-okomfo-anokye",
+          "lif-matilda-clerk",
+          "lif-koo-nimo",
+          "lif-kwabena-frimpong-boateng",
+          "lif-kwaku-ohene-frempong",
+          "lif-jacob-plange-rhule",
+          "lif-ruby-yayra-goka",
+          "sch-kumasi-nurses-and-midwifery-training-school",
+          "arc-ag-paton",
+          "mny-first-cedi-notes-1965"
+        ]
+      }
     },
     {
       "id": "arc-posuban",
@@ -5150,7 +6050,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/posuban/"
+      "externalIds": {
+        "wikidata": "Q142101237"
+      },
+      "url": "https://ghanacommons.org/architecture/posuban/",
+      "linkedFrom": {
+        "related": [
+          "plc-elmina-posuban"
+        ]
+      }
     },
     {
       "id": "arc-ewe-compound",
@@ -5310,7 +6218,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/hive-earth/"
+      "url": "https://ghanacommons.org/architecture/hive-earth/",
+      "linkedFrom": {
+        "related": [
+          "arc-abetenim-arts-village"
+        ]
+      }
     },
     {
       "id": "arc-abetenim-arts-village",
@@ -5342,7 +6255,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/abetenim-arts-village/"
+      "url": "https://ghanacommons.org/architecture/abetenim-arts-village/",
+      "linkedFrom": {
+        "related": [
+          "arc-hive-earth"
+        ]
+      }
     },
     {
       "id": "arc-ashesi-campus",
@@ -5371,7 +6289,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/ashesi-campus/"
+      "url": "https://ghanacommons.org/architecture/ashesi-campus/",
+      "linkedFrom": {
+        "related": [
+          "arc-sutherland-and-sutherland"
+        ]
+      }
     },
     {
       "id": "arc-aicc",
@@ -5411,7 +6334,24 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/aicc/"
+      "externalIds": {
+        "wikidata": "Q4672821"
+      },
+      "url": "https://ghanacommons.org/architecture/aicc/",
+      "linkedFrom": {
+        "related": [
+          "fest-rapperholic",
+          "fest-bhim-concert",
+          "fest-ghana-music-awards",
+          "mus-obrafour",
+          "mus-king-promise",
+          "mus-pae-mu-ka",
+          "flm-bob-cole",
+          "lif-kofi-annan",
+          "lif-naa-polku-konkuu-chiiri",
+          "dia-diaspora-citizenship"
+        ]
+      }
     },
     {
       "id": "arc-kwame-nkrumah-interchange",
@@ -5448,6 +6388,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q16733745"
+      },
       "url": "https://ghanacommons.org/architecture/kwame-nkrumah-interchange/"
     },
     {
@@ -5532,7 +6475,20 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/kuukuwa-manful/"
+      "url": "https://ghanacommons.org/architecture/kuukuwa-manful/",
+      "linkedFrom": {
+        "related": [
+          "arc-john-owusu-addo",
+          "arc-daniel-kpodo-tay",
+          "arc-dwk-dawson",
+          "arc-james-cubitt",
+          "arc-unity-hall-knust",
+          "arc-akan-compound-house",
+          "arc-afropean-architecture",
+          "arc-tropical-modernism",
+          "arc-c-annan-vanderpuye"
+        ]
+      }
     },
     {
       "id": "arc-sutherland-and-sutherland",
@@ -5568,7 +6524,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/architecture/sutherland-and-sutherland/"
+      "url": "https://ghanacommons.org/architecture/sutherland-and-sutherland/",
+      "linkedFrom": {
+        "related": [
+          "arc-ashesi-campus"
+        ]
+      }
     }
   ]
 }

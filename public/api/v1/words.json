@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "words",
   "count": 241,
-  "generatedAt": "2026-12-23T23:28:35.600Z",
+  "generatedAt": "2026-12-24T01:31:50.306Z",
   "data": [
     {
       "id": "wrd-chale",
@@ -73,7 +73,22 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/words/chale/"
+      "url": "https://ghanacommons.org/words/chale/",
+      "linkedFrom": {
+        "related": [
+          "wrd-julie",
+          "wrd-charley-wote",
+          "wrd-ei",
+          "wrd-abi",
+          "wrd-wahala",
+          "wrd-comot",
+          "wrd-abeg",
+          "wrd-barb",
+          "wrd-chairman",
+          "wrd-abokyi",
+          "wrd-chock"
+        ]
+      }
     },
     {
       "id": "wrd-julie",
@@ -94,7 +109,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/julie/"
+      "url": "https://ghanacommons.org/words/julie/",
+      "linkedFrom": {
+        "related": [
+          "wrd-chale"
+        ]
+      }
     },
     {
       "id": "wrd-charley-wote",
@@ -156,7 +176,12 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/words/charley-wote/"
+      "url": "https://ghanacommons.org/words/charley-wote/",
+      "linkedFrom": {
+        "related": [
+          "wrd-chale"
+        ]
+      }
     },
     {
       "id": "wrd-akwaaba",
@@ -215,7 +240,16 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/words/akwaaba/"
+      "url": "https://ghanacommons.org/words/akwaaba/",
+      "linkedFrom": {
+        "related": [
+          "wrd-you-are-welcome",
+          "wrd-medaase",
+          "wrd-greet",
+          "wrd-ete-sen",
+          "wrd-stranger"
+        ]
+      }
     },
     {
       "id": "wrd-you-are-welcome",
@@ -250,7 +284,14 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/words/you-are-welcome/"
+      "url": "https://ghanacommons.org/words/you-are-welcome/",
+      "linkedFrom": {
+        "related": [
+          "wrd-akwaaba",
+          "wrd-you-are-invited",
+          "wrd-stranger"
+        ]
+      }
     },
     {
       "id": "wrd-im-coming",
@@ -290,7 +331,13 @@
         "lng-ghanaian-english",
         "pln-accra"
       ],
-      "url": "https://ghanacommons.org/words/im-coming/"
+      "url": "https://ghanacommons.org/words/im-coming/",
+      "linkedFrom": {
+        "related": [
+          "wrd-beg-for-the-road",
+          "wrd-sharp-sharp"
+        ]
+      }
     },
     {
       "id": "wrd-ei",
@@ -333,7 +380,17 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/ei/"
+      "url": "https://ghanacommons.org/words/ei/",
+      "linkedFrom": {
+        "related": [
+          "wrd-aba",
+          "wrd-kai",
+          "wrd-kabako",
+          "wrd-adjei",
+          "wrd-hmmm",
+          "wrd-saa"
+        ]
+      }
     },
     {
       "id": "wrd-abi",
@@ -378,7 +435,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/words/abi/"
+      "url": "https://ghanacommons.org/words/abi/",
+      "linkedFrom": {
+        "related": [
+          "wrd-comot"
+        ]
+      }
     },
     {
       "id": "wrd-abrokyire",
@@ -433,7 +495,16 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/words/abrokyire/"
+      "url": "https://ghanacommons.org/words/abrokyire/",
+      "linkedFrom": {
+        "related": [
+          "wrd-obroni",
+          "wrd-burger",
+          "wrd-been-to",
+          "wrd-ghana-must-go",
+          "wrd-babylon"
+        ]
+      }
     },
     {
       "id": "wrd-obroni",
@@ -509,7 +580,15 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/obroni/"
+      "url": "https://ghanacommons.org/words/obroni/",
+      "linkedFrom": {
+        "related": [
+          "wrd-abrokyire",
+          "wrd-obibini",
+          "wrd-broni-wawu",
+          "wrd-kwasi-broni"
+        ]
+      }
     },
     {
       "id": "wrd-obibini",
@@ -551,7 +630,12 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/words/obibini/"
+      "url": "https://ghanacommons.org/words/obibini/",
+      "linkedFrom": {
+        "related": [
+          "wrd-obroni"
+        ]
+      }
     },
     {
       "id": "wrd-broni-wawu",
@@ -607,7 +691,13 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/words/broni-wawu/"
+      "url": "https://ghanacommons.org/words/broni-wawu/",
+      "linkedFrom": {
+        "related": [
+          "wrd-obroni",
+          "wrd-fos"
+        ]
+      }
     },
     {
       "id": "wrd-kwasi-broni",
@@ -647,7 +737,13 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/kwasi-broni/"
+      "url": "https://ghanacommons.org/words/kwasi-broni/",
+      "linkedFrom": {
+        "related": [
+          "wrd-obroni",
+          "wrd-day-name"
+        ]
+      }
     },
     {
       "id": "wrd-dumsor",
@@ -715,7 +811,17 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/words/dumsor/"
+      "externalIds": {
+        "wikidata": "Q21072643"
+      },
+      "url": "https://ghanacommons.org/words/dumsor/",
+      "linkedFrom": {
+        "related": [
+          "his-dumsor-crisis",
+          "wrd-light",
+          "wrd-off"
+        ]
+      }
     },
     {
       "id": "wrd-light",
@@ -742,7 +848,13 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/light/"
+      "url": "https://ghanacommons.org/words/light/",
+      "linkedFrom": {
+        "related": [
+          "wrd-dumsor",
+          "wrd-off"
+        ]
+      }
     },
     {
       "id": "wrd-trotro",
@@ -808,7 +920,18 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/words/trotro/"
+      "url": "https://ghanacommons.org/words/trotro/",
+      "linkedFrom": {
+        "related": [
+          "wrd-mate",
+          "wrd-ewomu",
+          "wrd-climb",
+          "wrd-dropping",
+          "wrd-lorry",
+          "wrd-mammy-wagon",
+          "wrd-one-man-one-seat"
+        ]
+      }
     },
     {
       "id": "wrd-mate",
@@ -846,7 +969,16 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/words/mate/"
+      "url": "https://ghanacommons.org/words/mate/",
+      "linkedFrom": {
+        "related": [
+          "wrd-trotro",
+          "wrd-ewomu",
+          "wrd-lorry",
+          "wrd-bookman",
+          "wrd-balance"
+        ]
+      }
     },
     {
       "id": "wrd-ewomu",
@@ -881,7 +1013,13 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/words/ewomu/"
+      "url": "https://ghanacommons.org/words/ewomu/",
+      "linkedFrom": {
+        "related": [
+          "wrd-trotro",
+          "wrd-mate"
+        ]
+      }
     },
     {
       "id": "wrd-chop",
@@ -938,7 +1076,20 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/words/chop/"
+      "url": "https://ghanacommons.org/words/chop/",
+      "linkedFrom": {
+        "related": [
+          "wrd-chop-bar",
+          "wrd-chop-money",
+          "wrd-chop-box",
+          "wrd-small-chops",
+          "wrd-chop-chop",
+          "wrd-cho",
+          "wrd-you-are-invited",
+          "wrd-chop-time",
+          "wrd-how-muchee-you-chop"
+        ]
+      }
     },
     {
       "id": "wrd-chop-bar",
@@ -983,7 +1134,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/words/chop-bar/"
+      "url": "https://ghanacommons.org/words/chop-bar/",
+      "linkedFrom": {
+        "related": [
+          "wrd-chop"
+        ]
+      }
     },
     {
       "id": "wrd-chop-money",
@@ -1017,7 +1173,14 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/words/chop-money/"
+      "url": "https://ghanacommons.org/words/chop-money/",
+      "linkedFrom": {
+        "related": [
+          "wrd-chop",
+          "wrd-chop-box",
+          "wrd-moon-die"
+        ]
+      }
     },
     {
       "id": "wrd-chop-box",
@@ -1043,7 +1206,13 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/chop-box/"
+      "url": "https://ghanacommons.org/words/chop-box/",
+      "linkedFrom": {
+        "related": [
+          "wrd-chop",
+          "wrd-chop-money"
+        ]
+      }
     },
     {
       "id": "wrd-small-chops",
@@ -1068,7 +1237,13 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/small-chops/"
+      "url": "https://ghanacommons.org/words/small-chops/",
+      "linkedFrom": {
+        "related": [
+          "wrd-chop",
+          "wrd-function"
+        ]
+      }
     },
     {
       "id": "wrd-chop-chop",
@@ -1105,7 +1280,13 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/words/chop-chop/"
+      "url": "https://ghanacommons.org/words/chop-chop/",
+      "linkedFrom": {
+        "related": [
+          "wrd-chop",
+          "wrd-kalabule"
+        ]
+      }
     },
     {
       "id": "wrd-wahala",
@@ -1162,7 +1343,14 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/words/wahala/"
+      "url": "https://ghanacommons.org/words/wahala/",
+      "linkedFrom": {
+        "related": [
+          "wrd-palaver",
+          "wrd-kabako",
+          "wrd-eye-asem"
+        ]
+      }
     },
     {
       "id": "wrd-palaver",
@@ -1214,7 +1402,15 @@
           "year": "1992"
         }
       ],
-      "url": "https://ghanacommons.org/words/palaver/"
+      "url": "https://ghanacommons.org/words/palaver/",
+      "linkedFrom": {
+        "related": [
+          "wrd-wahala",
+          "wrd-dash",
+          "wrd-sabi",
+          "wrd-pikin"
+        ]
+      }
     },
     {
       "id": "wrd-dash",
@@ -1254,7 +1450,14 @@
           "year": "1992"
         }
       ],
-      "url": "https://ghanacommons.org/words/dash/"
+      "url": "https://ghanacommons.org/words/dash/",
+      "linkedFrom": {
+        "related": [
+          "wrd-palaver",
+          "wrd-sabi",
+          "wrd-pikin"
+        ]
+      }
     },
     {
       "id": "wrd-sabi",
@@ -1319,7 +1522,15 @@
           "year": "2013"
         }
       ],
-      "url": "https://ghanacommons.org/words/sabi/"
+      "url": "https://ghanacommons.org/words/sabi/",
+      "linkedFrom": {
+        "related": [
+          "wrd-palaver",
+          "wrd-dash",
+          "wrd-pikin",
+          "wrd-sef"
+        ]
+      }
     },
     {
       "id": "wrd-pikin",
@@ -1377,7 +1588,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/words/pikin/"
+      "url": "https://ghanacommons.org/words/pikin/",
+      "linkedFrom": {
+        "related": [
+          "wrd-palaver",
+          "wrd-dash",
+          "wrd-sabi"
+        ]
+      }
     },
     {
       "id": "wrd-comot",
@@ -1472,7 +1690,13 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/words/abeg/"
+      "url": "https://ghanacommons.org/words/abeg/",
+      "linkedFrom": {
+        "related": [
+          "wrd-please",
+          "wrd-jot"
+        ]
+      }
     },
     {
       "id": "wrd-sef",
@@ -1526,7 +1750,14 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/words/sef/"
+      "url": "https://ghanacommons.org/words/sef/",
+      "linkedFrom": {
+        "related": [
+          "wrd-sabi",
+          "wrd-plas",
+          "wrd-koraa"
+        ]
+      }
     },
     {
       "id": "wrd-plas",
@@ -1615,7 +1846,15 @@
           "year": "1992"
         }
       ],
-      "url": "https://ghanacommons.org/words/dey/"
+      "url": "https://ghanacommons.org/words/dey/",
+      "linkedFrom": {
+        "related": [
+          "wrd-go-pidgin",
+          "wrd-fit",
+          "wrd-how-be",
+          "wrd-mek"
+        ]
+      }
     },
     {
       "id": "wrd-go-pidgin",
@@ -1656,7 +1895,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/words/go-pidgin/"
+      "url": "https://ghanacommons.org/words/go-pidgin/",
+      "linkedFrom": {
+        "related": [
+          "wrd-dey",
+          "wrd-fit",
+          "wrd-mek"
+        ]
+      }
     },
     {
       "id": "wrd-fit",
@@ -1688,7 +1934,14 @@
           "year": "2013"
         }
       ],
-      "url": "https://ghanacommons.org/words/fit/"
+      "url": "https://ghanacommons.org/words/fit/",
+      "linkedFrom": {
+        "related": [
+          "wrd-dey",
+          "wrd-go-pidgin",
+          "wrd-mek"
+        ]
+      }
     },
     {
       "id": "wrd-barb",
@@ -1728,7 +1981,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/words/barb/"
+      "url": "https://ghanacommons.org/words/barb/",
+      "linkedFrom": {
+        "related": [
+          "wrd-tease",
+          "wrd-hot"
+        ]
+      }
     },
     {
       "id": "wrd-gbeke",
@@ -1778,7 +2037,14 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/words/gbeke/"
+      "url": "https://ghanacommons.org/words/gbeke/",
+      "linkedFrom": {
+        "related": [
+          "wrd-gbele",
+          "wrd-jie",
+          "wrd-cho"
+        ]
+      }
     },
     {
       "id": "wrd-gbele",
@@ -1810,7 +2076,13 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/words/gbele/"
+      "url": "https://ghanacommons.org/words/gbele/",
+      "linkedFrom": {
+        "related": [
+          "wrd-gbeke",
+          "wrd-jie"
+        ]
+      }
     },
     {
       "id": "wrd-jie",
@@ -1852,7 +2124,13 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/words/jie/"
+      "url": "https://ghanacommons.org/words/jie/",
+      "linkedFrom": {
+        "related": [
+          "wrd-gbeke",
+          "wrd-gbele"
+        ]
+      }
     },
     {
       "id": "wrd-cho",
@@ -1894,7 +2172,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/words/cho/"
+      "url": "https://ghanacommons.org/words/cho/",
+      "linkedFrom": {
+        "related": [
+          "wrd-gbeke"
+        ]
+      }
     },
     {
       "id": "wrd-waa",
@@ -1916,7 +2199,15 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/words/waa/"
+      "url": "https://ghanacommons.org/words/waa/",
+      "linkedFrom": {
+        "related": [
+          "wrd-paa",
+          "wrd-koraa",
+          "wrd-big-big",
+          "wrd-chao"
+        ]
+      }
     },
     {
       "id": "wrd-paa",
@@ -1966,7 +2257,15 @@
           "year": "2002"
         }
       ],
-      "url": "https://ghanacommons.org/words/paa/"
+      "url": "https://ghanacommons.org/words/paa/",
+      "linkedFrom": {
+        "related": [
+          "wrd-waa",
+          "wrd-koraa",
+          "wrd-medaase",
+          "wrd-papaapa"
+        ]
+      }
     },
     {
       "id": "wrd-koraa",
@@ -2017,7 +2316,14 @@
           "year": "2002"
         }
       ],
-      "url": "https://ghanacommons.org/words/koraa/"
+      "url": "https://ghanacommons.org/words/koraa/",
+      "linkedFrom": {
+        "related": [
+          "wrd-sef",
+          "wrd-waa",
+          "wrd-paa"
+        ]
+      }
     },
     {
       "id": "wrd-medaase",
@@ -2063,7 +2369,15 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/words/medaase/"
+      "url": "https://ghanacommons.org/words/medaase/",
+      "linkedFrom": {
+        "related": [
+          "wrd-akwaaba",
+          "wrd-paa",
+          "wrd-ete-sen",
+          "wrd-ayekoo"
+        ]
+      }
     },
     {
       "id": "wrd-aba",
@@ -2099,7 +2413,13 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/aba/"
+      "url": "https://ghanacommons.org/words/aba/",
+      "linkedFrom": {
+        "related": [
+          "wrd-ei",
+          "wrd-kai"
+        ]
+      }
     },
     {
       "id": "wrd-kalabule",
@@ -2148,7 +2468,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/words/kalabule/"
+      "url": "https://ghanacommons.org/words/kalabule/",
+      "linkedFrom": {
+        "related": [
+          "wrd-chop-chop",
+          "wrd-galamsey",
+          "wrd-control-price",
+          "wrd-yentua"
+        ]
+      }
     },
     {
       "id": "wrd-galamsey",
@@ -2217,7 +2545,18 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/galamsey/"
+      "externalIds": {
+        "wikidata": "Q5517922"
+      },
+      "url": "https://ghanacommons.org/words/galamsey/",
+      "linkedFrom": {
+        "related": [
+          "his-galamsey",
+          "wrd-kalabule",
+          "wrd-galamseyer",
+          "wrd-sand-winning"
+        ]
+      }
     },
     {
       "id": "wrd-galamseyer",
@@ -2252,7 +2591,12 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/words/galamseyer/"
+      "url": "https://ghanacommons.org/words/galamseyer/",
+      "linkedFrom": {
+        "related": [
+          "wrd-galamsey"
+        ]
+      }
     },
     {
       "id": "wrd-sakawa",
@@ -2346,7 +2690,17 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/words/burger/"
+      "url": "https://ghanacommons.org/words/burger/",
+      "linkedFrom": {
+        "related": [
+          "wrd-abrokyire",
+          "wrd-been-to",
+          "wrd-bluff",
+          "wrd-detty-december",
+          "wrd-ghana-must-go",
+          "wrd-hiplife-word"
+        ]
+      }
     },
     {
       "id": "wrd-been-to",
@@ -2376,7 +2730,13 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/been-to/"
+      "url": "https://ghanacommons.org/words/been-to/",
+      "linkedFrom": {
+        "related": [
+          "wrd-abrokyire",
+          "wrd-burger"
+        ]
+      }
     },
     {
       "id": "wrd-chairman",
@@ -2409,7 +2769,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/words/chairman/"
+      "url": "https://ghanacommons.org/words/chairman/",
+      "linkedFrom": {
+        "related": [
+          "wrd-boss",
+          "wrd-big-man"
+        ]
+      }
     },
     {
       "id": "wrd-boss",
@@ -2451,7 +2817,16 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/words/boss/"
+      "url": "https://ghanacommons.org/words/boss/",
+      "linkedFrom": {
+        "related": [
+          "wrd-chairman",
+          "wrd-master",
+          "wrd-big-man",
+          "wrd-joking-relations",
+          "wrd-oga"
+        ]
+      }
     },
     {
       "id": "wrd-aunty",
@@ -2485,7 +2860,15 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/words/aunty/"
+      "url": "https://ghanacommons.org/words/aunty/",
+      "linkedFrom": {
+        "related": [
+          "wrd-uncle",
+          "wrd-maame",
+          "wrd-brother",
+          "wrd-reduce"
+        ]
+      }
     },
     {
       "id": "wrd-uncle",
@@ -2520,7 +2903,13 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/uncle/"
+      "url": "https://ghanacommons.org/words/uncle/",
+      "linkedFrom": {
+        "related": [
+          "wrd-aunty",
+          "wrd-old-lady"
+        ]
+      }
     },
     {
       "id": "wrd-maame",
@@ -2555,7 +2944,13 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/maame/"
+      "url": "https://ghanacommons.org/words/maame/",
+      "linkedFrom": {
+        "related": [
+          "wrd-aunty",
+          "wrd-old-lady"
+        ]
+      }
     },
     {
       "id": "wrd-old-lady",
@@ -2580,7 +2975,13 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/old-lady/"
+      "url": "https://ghanacommons.org/words/old-lady/",
+      "linkedFrom": {
+        "related": [
+          "wrd-uncle",
+          "wrd-maame"
+        ]
+      }
     },
     {
       "id": "wrd-master",
@@ -2602,7 +3003,14 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/master/"
+      "url": "https://ghanacommons.org/words/master/",
+      "linkedFrom": {
+        "related": [
+          "wrd-boss",
+          "wrd-senior",
+          "wrd-oga"
+        ]
+      }
     },
     {
       "id": "wrd-senior",
@@ -2625,7 +3033,13 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/senior/"
+      "url": "https://ghanacommons.org/words/senior/",
+      "linkedFrom": {
+        "related": [
+          "wrd-master",
+          "wrd-brother"
+        ]
+      }
     },
     {
       "id": "wrd-brother",
@@ -2651,7 +3065,13 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/brother/"
+      "url": "https://ghanacommons.org/words/brother/",
+      "linkedFrom": {
+        "related": [
+          "wrd-aunty",
+          "wrd-senior"
+        ]
+      }
     },
     {
       "id": "wrd-big-man",
@@ -2676,7 +3096,13 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/big-man/"
+      "url": "https://ghanacommons.org/words/big-man/",
+      "linkedFrom": {
+        "related": [
+          "wrd-boss",
+          "wrd-oga"
+        ]
+      }
     },
     {
       "id": "wrd-osofo",
@@ -2739,7 +3165,14 @@
           "year": "2012"
         }
       ],
-      "url": "https://ghanacommons.org/words/please/"
+      "url": "https://ghanacommons.org/words/please/",
+      "linkedFrom": {
+        "related": [
+          "wrd-abeg",
+          "wrd-sssst",
+          "wrd-excuse-me-to-say"
+        ]
+      }
     },
     {
       "id": "wrd-greet",
@@ -2774,7 +3207,15 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/words/greet/"
+      "url": "https://ghanacommons.org/words/greet/",
+      "linkedFrom": {
+        "related": [
+          "wrd-ete-sen",
+          "wrd-beg-for-the-road",
+          "wrd-see-ourselves",
+          "wrd-funeral"
+        ]
+      }
     },
     {
       "id": "wrd-ete-sen",
@@ -2836,7 +3277,14 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/words/ete-sen/"
+      "url": "https://ghanacommons.org/words/ete-sen/",
+      "linkedFrom": {
+        "related": [
+          "wrd-medaase",
+          "wrd-greet",
+          "wrd-how-be"
+        ]
+      }
     },
     {
       "id": "wrd-beg-for-the-road",
@@ -2861,7 +3309,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/beg-for-the-road/"
+      "url": "https://ghanacommons.org/words/beg-for-the-road/",
+      "linkedFrom": {
+        "related": [
+          "wrd-see-ourselves"
+        ]
+      }
     },
     {
       "id": "wrd-see-ourselves",
@@ -2907,7 +3360,13 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/take-time/"
+      "url": "https://ghanacommons.org/words/take-time/",
+      "linkedFrom": {
+        "related": [
+          "wrd-small-small",
+          "wrd-kyee"
+        ]
+      }
     },
     {
       "id": "wrd-you-are-invited",
@@ -3027,7 +3486,12 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/words/outdooring/"
+      "url": "https://ghanacommons.org/words/outdooring/",
+      "linkedFrom": {
+        "related": [
+          "wrd-function"
+        ]
+      }
     },
     {
       "id": "wrd-day-name",
@@ -3053,7 +3517,13 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/day-name/"
+      "url": "https://ghanacommons.org/words/day-name/",
+      "linkedFrom": {
+        "related": [
+          "wrd-kwasi-broni",
+          "wrd-four-eyes"
+        ]
+      }
     },
     {
       "id": "wrd-function",
@@ -3076,7 +3546,13 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/function/"
+      "url": "https://ghanacommons.org/words/function/",
+      "linkedFrom": {
+        "related": [
+          "wrd-small-chops",
+          "wrd-make-cheers"
+        ]
+      }
     },
     {
       "id": "wrd-funeral",
@@ -3108,7 +3584,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/funeral/"
+      "url": "https://ghanacommons.org/words/funeral/",
+      "linkedFrom": {
+        "related": [
+          "wrd-function"
+        ]
+      }
     },
     {
       "id": "wrd-stranger",
@@ -3196,7 +3677,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/branch/"
+      "url": "https://ghanacommons.org/words/branch/",
+      "linkedFrom": {
+        "related": [
+          "wrd-curve"
+        ]
+      }
     },
     {
       "id": "wrd-curve",
@@ -3220,7 +3706,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/curve/"
+      "url": "https://ghanacommons.org/words/curve/",
+      "linkedFrom": {
+        "related": [
+          "wrd-branch"
+        ]
+      }
     },
     {
       "id": "wrd-climb",
@@ -3246,7 +3737,13 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/climb/"
+      "url": "https://ghanacommons.org/words/climb/",
+      "linkedFrom": {
+        "related": [
+          "wrd-dropping",
+          "wrd-pick"
+        ]
+      }
     },
     {
       "id": "wrd-dropping",
@@ -3280,7 +3777,13 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/words/dropping/"
+      "url": "https://ghanacommons.org/words/dropping/",
+      "linkedFrom": {
+        "related": [
+          "wrd-climb",
+          "wrd-sssst"
+        ]
+      }
     },
     {
       "id": "wrd-pick",
@@ -3440,7 +3943,16 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/words/small-small/"
+      "url": "https://ghanacommons.org/words/small-small/",
+      "linkedFrom": {
+        "related": [
+          "wrd-take-time",
+          "wrd-sharp-sharp",
+          "wrd-big-big",
+          "wrd-kakra",
+          "wrd-chock"
+        ]
+      }
     },
     {
       "id": "wrd-sharp-sharp",
@@ -3467,7 +3979,13 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/sharp-sharp/"
+      "url": "https://ghanacommons.org/words/sharp-sharp/",
+      "linkedFrom": {
+        "related": [
+          "wrd-small-small",
+          "wrd-one-time"
+        ]
+      }
     },
     {
       "id": "wrd-one-time",
@@ -3488,7 +4006,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/one-time/"
+      "url": "https://ghanacommons.org/words/one-time/",
+      "linkedFrom": {
+        "related": [
+          "wrd-sharp-sharp"
+        ]
+      }
     },
     {
       "id": "wrd-big-big",
@@ -3525,7 +4048,12 @@
           "year": "2015"
         }
       ],
-      "url": "https://ghanacommons.org/words/big-big/"
+      "url": "https://ghanacommons.org/words/big-big/",
+      "linkedFrom": {
+        "related": [
+          "wrd-small-small"
+        ]
+      }
     },
     {
       "id": "wrd-as-for",
@@ -3577,7 +4105,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/vex/"
+      "url": "https://ghanacommons.org/words/vex/",
+      "linkedFrom": {
+        "related": [
+          "wrd-humbug"
+        ]
+      }
     },
     {
       "id": "wrd-humbug",
@@ -3598,7 +4131,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/humbug/"
+      "url": "https://ghanacommons.org/words/humbug/",
+      "linkedFrom": {
+        "related": [
+          "wrd-vex"
+        ]
+      }
     },
     {
       "id": "wrd-bluff",
@@ -3651,7 +4189,13 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/words/chew/"
+      "url": "https://ghanacommons.org/words/chew/",
+      "linkedFrom": {
+        "related": [
+          "wrd-booklong",
+          "wrd-past-questions"
+        ]
+      }
     },
     {
       "id": "wrd-booklong",
@@ -3683,7 +4227,12 @@
           "year": "2015"
         }
       ],
-      "url": "https://ghanacommons.org/words/booklong/"
+      "url": "https://ghanacommons.org/words/booklong/",
+      "linkedFrom": {
+        "related": [
+          "wrd-chew"
+        ]
+      }
     },
     {
       "id": "wrd-condemn",
@@ -3706,7 +4255,12 @@
       "relatedIds": [
         "lng-ghanaian-english"
       ],
-      "url": "https://ghanacommons.org/words/condemn/"
+      "url": "https://ghanacommons.org/words/condemn/",
+      "linkedFrom": {
+        "related": [
+          "wrd-nkyenkyema"
+        ]
+      }
     },
     {
       "id": "wrd-vulcaniser",
@@ -3730,7 +4284,12 @@
       "relatedIds": [
         "lng-ghanaian-english"
       ],
-      "url": "https://ghanacommons.org/words/vulcaniser/"
+      "url": "https://ghanacommons.org/words/vulcaniser/",
+      "linkedFrom": {
+        "related": [
+          "wrd-magazine"
+        ]
+      }
     },
     {
       "id": "wrd-chemical-seller",
@@ -3759,7 +4318,12 @@
       "relatedIds": [
         "lng-ghanaian-english"
       ],
-      "url": "https://ghanacommons.org/words/chemical-seller/"
+      "url": "https://ghanacommons.org/words/chemical-seller/",
+      "linkedFrom": {
+        "related": [
+          "wrd-tupaya"
+        ]
+      }
     },
     {
       "id": "wrd-comm-centre",
@@ -3857,7 +4421,18 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/words/lorry/"
+      "url": "https://ghanacommons.org/words/lorry/",
+      "linkedFrom": {
+        "related": [
+          "wrd-bookman",
+          "wrd-mammy-wagon",
+          "wrd-one-man-one-seat",
+          "wrd-articulator",
+          "pln-nyamennae",
+          "pln-mesrenyame",
+          "pln-aquai-allah"
+        ]
+      }
     },
     {
       "id": "wrd-bookman",
@@ -3883,7 +4458,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/bookman/"
+      "url": "https://ghanacommons.org/words/bookman/",
+      "linkedFrom": {
+        "related": [
+          "wrd-mate"
+        ]
+      }
     },
     {
       "id": "wrd-mammy-wagon",
@@ -4014,7 +4594,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/balance/"
+      "url": "https://ghanacommons.org/words/balance/",
+      "linkedFrom": {
+        "related": [
+          "wrd-reduce"
+        ]
+      }
     },
     {
       "id": "wrd-reduce",
@@ -4040,7 +4625,14 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/reduce/"
+      "url": "https://ghanacommons.org/words/reduce/",
+      "linkedFrom": {
+        "related": [
+          "wrd-balance",
+          "wrd-husband",
+          "wrd-olonka"
+        ]
+      }
     },
     {
       "id": "wrd-husband",
@@ -4062,7 +4654,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/husband/"
+      "url": "https://ghanacommons.org/words/husband/",
+      "linkedFrom": {
+        "related": [
+          "wrd-reduce"
+        ]
+      }
     },
     {
       "id": "wrd-cedi",
@@ -4248,7 +4845,13 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/chamber-and-hall/"
+      "url": "https://ghanacommons.org/words/chamber-and-hall/",
+      "linkedFrom": {
+        "related": [
+          "wrd-compound-house",
+          "wrd-boys-quarters"
+        ]
+      }
     },
     {
       "id": "wrd-compound-house",
@@ -4278,7 +4881,13 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/compound-house/"
+      "url": "https://ghanacommons.org/words/compound-house/",
+      "linkedFrom": {
+        "related": [
+          "wrd-chamber-and-hall",
+          "wrd-boys-quarters"
+        ]
+      }
     },
     {
       "id": "wrd-boys-quarters",
@@ -4312,7 +4921,13 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/boys-quarters/"
+      "url": "https://ghanacommons.org/words/boys-quarters/",
+      "linkedFrom": {
+        "related": [
+          "wrd-chamber-and-hall",
+          "wrd-compound-house"
+        ]
+      }
     },
     {
       "id": "wrd-coalpot",
@@ -4397,7 +5012,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/pomade/"
+      "url": "https://ghanacommons.org/words/pomade/",
+      "linkedFrom": {
+        "related": [
+          "wrd-maggi"
+        ]
+      }
     },
     {
       "id": "wrd-maggi",
@@ -4421,7 +5041,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/maggi/"
+      "url": "https://ghanacommons.org/words/maggi/",
+      "linkedFrom": {
+        "related": [
+          "wrd-pomade"
+        ]
+      }
     },
     {
       "id": "wrd-head-pad",
@@ -4446,7 +5071,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/head-pad/"
+      "url": "https://ghanacommons.org/words/head-pad/",
+      "linkedFrom": {
+        "related": [
+          "wrd-kayayei"
+        ]
+      }
     },
     {
       "id": "wrd-cutlass",
@@ -4542,7 +5172,14 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/words/swallow/"
+      "url": "https://ghanacommons.org/words/swallow/",
+      "linkedFrom": {
+        "related": [
+          "wrd-soup",
+          "wrd-fufu-word",
+          "wrd-banku-word"
+        ]
+      }
     },
     {
       "id": "wrd-soup",
@@ -4566,7 +5203,13 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/soup/"
+      "url": "https://ghanacommons.org/words/soup/",
+      "linkedFrom": {
+        "related": [
+          "wrd-swallow",
+          "wrd-light-soup-word"
+        ]
+      }
     },
     {
       "id": "wrd-face-the-wall",
@@ -4816,7 +5459,12 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/words/goro-boys/"
+      "url": "https://ghanacommons.org/words/goro-boys/",
+      "linkedFrom": {
+        "related": [
+          "wrd-protocol"
+        ]
+      }
     },
     {
       "id": "wrd-protocol",
@@ -4837,7 +5485,13 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/words/protocol/"
+      "url": "https://ghanacommons.org/words/protocol/",
+      "linkedFrom": {
+        "related": [
+          "wrd-goro-boys",
+          "wrd-aban"
+        ]
+      }
     },
     {
       "id": "wrd-momo",
@@ -4988,7 +5642,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/words/magazine/"
+      "url": "https://ghanacommons.org/words/magazine/",
+      "linkedFrom": {
+        "related": [
+          "wrd-nkyenkyema"
+        ]
+      }
     },
     {
       "id": "wrd-mobisquad",
@@ -5118,7 +5777,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/words/kayayei/"
+      "externalIds": {
+        "wikidata": "Q6380354"
+      },
+      "url": "https://ghanacommons.org/words/kayayei/",
+      "linkedFrom": {
+        "related": [
+          "wrd-head-pad",
+          "wrd-borla"
+        ]
+      }
     },
     {
       "id": "wrd-zongo",
@@ -5269,7 +5937,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/konkonsa/"
+      "url": "https://ghanacommons.org/words/konkonsa/",
+      "linkedFrom": {
+        "related": [
+          "wrd-dzi-wo-fie-asem"
+        ]
+      }
     },
     {
       "id": "wrd-basabasa",
@@ -5403,7 +6076,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/wanzam/"
+      "url": "https://ghanacommons.org/words/wanzam/",
+      "linkedFrom": {
+        "related": [
+          "wrd-sakora"
+        ]
+      }
     },
     {
       "id": "wrd-sakora",
@@ -5442,7 +6120,13 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/words/sakora/"
+      "url": "https://ghanacommons.org/words/sakora/",
+      "linkedFrom": {
+        "related": [
+          "wrd-wanzam",
+          "wrd-rastah"
+        ]
+      }
     },
     {
       "id": "wrd-juju",
@@ -5477,7 +6161,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/words/juju/"
+      "url": "https://ghanacommons.org/words/juju/",
+      "linkedFrom": {
+        "related": [
+          "wrd-four-eyes"
+        ]
+      }
     },
     {
       "id": "wrd-oga",
@@ -5587,7 +6276,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/words/kai/"
+      "url": "https://ghanacommons.org/words/kai/",
+      "linkedFrom": {
+        "related": [
+          "wrd-how"
+        ]
+      }
     },
     {
       "id": "wrd-kabako",
@@ -5680,7 +6374,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/unless-god/"
+      "url": "https://ghanacommons.org/words/unless-god/",
+      "linkedFrom": {
+        "related": [
+          "wrd-onyame"
+        ]
+      }
     },
     {
       "id": "wrd-onyame",
@@ -5711,7 +6410,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/onyame/"
+      "url": "https://ghanacommons.org/words/onyame/",
+      "linkedFrom": {
+        "related": [
+          "wrd-unless-god"
+        ]
+      }
     },
     {
       "id": "wrd-sorry",
@@ -5778,7 +6482,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/yoo/"
+      "url": "https://ghanacommons.org/words/yoo/",
+      "linkedFrom": {
+        "related": [
+          "wrd-ibi-so"
+        ]
+      }
     },
     {
       "id": "wrd-ibi-so",
@@ -5803,7 +6512,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/ibi-so/"
+      "url": "https://ghanacommons.org/words/ibi-so/",
+      "linkedFrom": {
+        "related": [
+          "wrd-yoo"
+        ]
+      }
     },
     {
       "id": "wrd-adjei",
@@ -5900,7 +6614,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/modin-sane/"
+      "url": "https://ghanacommons.org/words/modin-sane/",
+      "linkedFrom": {
+        "related": [
+          "wrd-four-eyes"
+        ]
+      }
     },
     {
       "id": "wrd-cho-boi",
@@ -6015,7 +6734,14 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/words/eye-asem/"
+      "url": "https://ghanacommons.org/words/eye-asem/",
+      "linkedFrom": {
+        "related": [
+          "wrd-ibi-so",
+          "wrd-hmmm",
+          "wrd-dzi-wo-fie-asem"
+        ]
+      }
     },
     {
       "id": "wrd-dzi-wo-fie-asem",
@@ -6062,7 +6788,14 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/words/dzi-wo-fie-asem/"
+      "url": "https://ghanacommons.org/words/dzi-wo-fie-asem/",
+      "linkedFrom": {
+        "related": [
+          "wrd-konkonsa",
+          "wrd-eye-asem",
+          "wrd-yentua"
+        ]
+      }
     },
     {
       "id": "wrd-yentua",
@@ -6163,7 +6896,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/enstool/"
+      "url": "https://ghanacommons.org/words/enstool/",
+      "linkedFrom": {
+        "related": [
+          "wrd-enskin"
+        ]
+      }
     },
     {
       "id": "wrd-enskin",
@@ -6212,7 +6950,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/enskin/"
+      "url": "https://ghanacommons.org/words/enskin/",
+      "linkedFrom": {
+        "related": [
+          "wrd-enstool"
+        ]
+      }
     },
     {
       "id": "wrd-ghana-must-go",
@@ -6301,6 +7044,9 @@
       "relatedIds": [
         "lng-ghanaian-english"
       ],
+      "externalIds": {
+        "wikidata": "Q88800622"
+      },
       "url": "https://ghanacommons.org/words/veronica-bucket/"
     },
     {
@@ -6416,7 +7162,13 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/four-eyes/"
+      "url": "https://ghanacommons.org/words/four-eyes/",
+      "linkedFrom": {
+        "related": [
+          "wrd-juju",
+          "wrd-modin-sane"
+        ]
+      }
     },
     {
       "id": "wrd-cine",
@@ -6491,7 +7243,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/up-and-down/"
+      "url": "https://ghanacommons.org/words/up-and-down/",
+      "linkedFrom": {
+        "related": [
+          "wrd-kaba"
+        ]
+      }
     },
     {
       "id": "wrd-kaba",
@@ -6522,7 +7279,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/kaba/"
+      "url": "https://ghanacommons.org/words/kaba/",
+      "linkedFrom": {
+        "related": [
+          "wrd-up-and-down"
+        ]
+      }
     },
     {
       "id": "wrd-skirt-and-blouse",
@@ -6593,7 +7355,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/simpa/"
+      "url": "https://ghanacommons.org/words/simpa/",
+      "linkedFrom": {
+        "related": [
+          "mus-yakubu-gowan"
+        ]
+      }
     },
     {
       "id": "wrd-make-cheers",
@@ -6826,7 +7593,12 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/words/belle/"
+      "url": "https://ghanacommons.org/words/belle/",
+      "linkedFrom": {
+        "related": [
+          "wrd-flash"
+        ]
+      }
     },
     {
       "id": "wrd-figa",
@@ -7051,7 +7823,12 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/words/flash/"
+      "url": "https://ghanacommons.org/words/flash/",
+      "linkedFrom": {
+        "related": [
+          "wrd-belle"
+        ]
+      }
     },
     {
       "id": "wrd-chempe",
@@ -7187,7 +7964,12 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/words/awam/"
+      "url": "https://ghanacommons.org/words/awam/",
+      "linkedFrom": {
+        "related": [
+          "wrd-azaa"
+        ]
+      }
     },
     {
       "id": "wrd-azaa",
@@ -7208,7 +7990,12 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/words/azaa/"
+      "url": "https://ghanacommons.org/words/azaa/",
+      "linkedFrom": {
+        "related": [
+          "wrd-awam"
+        ]
+      }
     },
     {
       "id": "wrd-babylon",
@@ -7470,7 +8257,12 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/words/fufu-word/"
+      "url": "https://ghanacommons.org/words/fufu-word/",
+      "linkedFrom": {
+        "related": [
+          "wrd-kenkey-word"
+        ]
+      }
     },
     {
       "id": "wrd-kenkey-word",
@@ -7497,7 +8289,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/words/kenkey-word/"
+      "url": "https://ghanacommons.org/words/kenkey-word/",
+      "linkedFrom": {
+        "related": [
+          "wrd-fufu-word",
+          "wrd-banku-word"
+        ]
+      }
     },
     {
       "id": "wrd-banku-word",
@@ -7521,7 +8319,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/words/banku-word/"
+      "url": "https://ghanacommons.org/words/banku-word/",
+      "linkedFrom": {
+        "related": [
+          "wrd-kenkey-word"
+        ]
+      }
     },
     {
       "id": "wrd-ampesi-word",
@@ -7577,7 +8380,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/light-soup-word/"
+      "url": "https://ghanacommons.org/words/light-soup-word/",
+      "linkedFrom": {
+        "related": [
+          "wrd-ampesi-word"
+        ]
+      }
     },
     {
       "id": "wrd-kente-word",
@@ -7661,7 +8469,12 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/words/kpanlogo-word/"
+      "url": "https://ghanacommons.org/words/kpanlogo-word/",
+      "linkedFrom": {
+        "related": [
+          "wrd-azonto-word"
+        ]
+      }
     },
     {
       "id": "wrd-azonto-word",
@@ -7687,7 +8500,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/words/azonto-word/"
+      "url": "https://ghanacommons.org/words/azonto-word/",
+      "linkedFrom": {
+        "related": [
+          "wrd-kpanlogo-word"
+        ]
+      }
     },
     {
       "id": "wrd-hiplife-word",

@@ -9,7 +9,9 @@ The text and data are under CC BY-SA 4.0. Photographs and recordings each carry 
 ## Read everything
 
 - [Every record in one file](https://ghanacommons.org/llms-full.txt): each record's name, address and summary, grouped by collection.
-- [Every link](https://ghanacommons.org/api/v1/graph.json): every record with its address, and every link between records as [from, to, kind].
+- [Every link](https://ghanacommons.org/api/v1/graph.json): every record with its address, and every link between records as [from, to, kind, predicate].
+- [Every link as RDF](https://ghanacommons.org/api/v1/graph.nt): the same graph in N-Triples, with each record's page address as its IRI and its Wikidata, GeoNames, Glottolog and other identifiers as sameAs.
+- [JSON-LD context](https://ghanacommons.org/api/v1/context.jsonld): what each field and each predicate means in schema.org, Dublin Core, SKOS and CIDOC-CRM. Each collection file also has a JSON-LD copy at the same address ending in .jsonld.
 - [Every record as JSON](https://ghanacommons.org/api/v1/all.json): all the fields of every record, in one file.
 - [Index of the JSON files](https://ghanacommons.org/api/v1/index.json): each collection with its count and address.
 - [Sitemap](https://ghanacommons.org/sitemap.xml): every page.
@@ -58,7 +60,7 @@ These pages gather records from the collections above: [Symbols](https://ghanaco
 
 ## How records link
 
-Each record has an `id` whose prefix names its collection: `reg-` Regions, `ppl-` Peoples, `art-` Objects, `fest-` Festivals, `rhy-` Rhythms, `prv-` Proverbs, `food-` Food, `plc-` Places, `nam-` Names, `dir-` Archives, `wri-` Reading, `sto-` Stories, `rec-` Recordings, `cus-` Customs, `spt-` Sport, `trn-` Transport, `mus-` Music, `flm-` Film and radio, `dnc-` Dance, `gam-` Games, `lif-` Lives, `kng-` Kingdoms, `crf-` Crafts, `nat-` Nature, `dat-` Data, `sch-` Schools, `lng-` Languages, `his-` History, `wrd-` Words, `clo-` Cloth, `pln-` Place names, `arc-` Architecture, `mny-` Stamps and money, `dia-` Diaspora, `prs-` Newspapers. `regionIds` and `peopleIds` say where a record belongs and whose it is, and `relatedIds` points at records in any collection, including every record its text names. A record's page is at https://ghanacommons.org/<collection>/<id without its prefix>/, except names and archives, which sit on their collection's page under their id.
+Each record has an `id` whose prefix names its collection: `reg-` Regions, `ppl-` Peoples, `art-` Objects, `fest-` Festivals, `rhy-` Rhythms, `prv-` Proverbs, `food-` Food, `plc-` Places, `nam-` Names, `dir-` Archives, `wri-` Reading, `sto-` Stories, `rec-` Recordings, `cus-` Customs, `spt-` Sport, `trn-` Transport, `mus-` Music, `flm-` Film and radio, `dnc-` Dance, `gam-` Games, `lif-` Lives, `kng-` Kingdoms, `crf-` Crafts, `nat-` Nature, `dat-` Data, `sch-` Schools, `lng-` Languages, `his-` History, `wrd-` Words, `clo-` Cloth, `pln-` Place names, `arc-` Architecture, `mny-` Stamps and money, `dia-` Diaspora, `prs-` Newspapers. `regionIds` and `peopleIds` say where a record belongs and whose it is, and `relatedIds` points at records in any collection, including every record its text names. Some records also carry `relations`, links with a predicate such as derivedFrom or partOf, and `externalIds`, the same thing in Wikidata, GeoNames, Glottolog, ISO 639-3, Getty AAT or MusicBrainz. A record's page is at https://ghanacommons.org/<collection>/<id without its prefix>/, except names and archives, which sit on their collection's page under their id.
 
 ## About
 

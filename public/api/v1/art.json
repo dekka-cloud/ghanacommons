@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "art",
   "count": 57,
-  "generatedAt": "2026-12-23T23:28:35.623Z",
+  "generatedAt": "2026-12-24T01:31:50.375Z",
   "data": [
     {
       "id": "plc-gallery-1957",
@@ -54,7 +54,17 @@
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
       ],
-      "url": "https://ghanacommons.org/places/gallery-1957/"
+      "externalIds": {
+        "wikidata": "Q106609823"
+      },
+      "url": "https://ghanacommons.org/places/gallery-1957/",
+      "linkedFrom": {
+        "related": [
+          "lif-yaa-asantewaa",
+          "lif-james-barnor",
+          "dia-ekow-eshun"
+        ]
+      }
     },
     {
       "id": "plc-nubuke-foundation",
@@ -119,7 +129,18 @@
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
       ],
-      "url": "https://ghanacommons.org/places/nubuke-foundation/"
+      "externalIds": {
+        "wikidata": "Q39061164"
+      },
+      "url": "https://ghanacommons.org/places/nubuke-foundation/",
+      "linkedFrom": {
+        "related": [
+          "fest-knust-end-of-year-exhibition",
+          "lif-kofi-setordji",
+          "arc-juergen-strohmayer",
+          "wri-oduro-frimpong-dis-no-be-art"
+        ]
+      }
     },
     {
       "id": "plc-artists-alliance-gallery",
@@ -168,7 +189,16 @@
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
       ],
-      "url": "https://ghanacommons.org/places/artists-alliance-gallery/"
+      "externalIds": {
+        "wikidata": "Q110950469"
+      },
+      "url": "https://ghanacommons.org/places/artists-alliance-gallery/",
+      "linkedFrom": {
+        "related": [
+          "lif-kofi-annan",
+          "lif-ablade-glover"
+        ]
+      }
     },
     {
       "id": "plc-dikan-center",
@@ -263,7 +293,17 @@
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
       ],
-      "url": "https://ghanacommons.org/places/scca-tamale/"
+      "externalIds": {
+        "wikidata": "Q98399090"
+      },
+      "url": "https://ghanacommons.org/places/scca-tamale/",
+      "linkedFrom": {
+        "related": [
+          "plc-red-clay-studio",
+          "rec-louisiana-ibrahim-mahama-2021",
+          "lif-ibrahim-mahama"
+        ]
+      }
     },
     {
       "id": "plc-red-clay-studio",
@@ -324,7 +364,15 @@
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
       ],
-      "url": "https://ghanacommons.org/places/red-clay-studio/"
+      "externalIds": {
+        "wikidata": "Q116982152"
+      },
+      "url": "https://ghanacommons.org/places/red-clay-studio/",
+      "linkedFrom": {
+        "related": [
+          "lif-ibrahim-mahama"
+        ]
+      }
     },
     {
       "id": "plc-nkrumah-volini",
@@ -437,7 +485,16 @@
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
       ],
-      "url": "https://ghanacommons.org/places/knust-faculty-of-art/"
+      "url": "https://ghanacommons.org/places/knust-faculty-of-art/",
+      "linkedFrom": {
+        "related": [
+          "lif-vincent-kofi",
+          "lif-ablade-glover",
+          "lif-el-anatsui",
+          "sch-kwame-nkrumah-university-of-science-and-technology",
+          "arc-knust-campus"
+        ]
+      }
     },
     {
       "id": "plc-kane-kwei-workshop",
@@ -471,7 +528,23 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/places/kane-kwei-workshop/"
+      "externalIds": {
+        "wikidata": "Q2474271"
+      },
+      "url": "https://ghanacommons.org/places/kane-kwei-workshop/",
+      "linkedFrom": {
+        "related": [
+          "cus-ga-yala",
+          "mus-guy-warren",
+          "lif-seth-kane-kwei",
+          "crf-figurative-coffins",
+          "crf-teshie",
+          "crf-kane-kwei-carpentry-workshop",
+          "crf-eric-adjetey-anang",
+          "wri-tschumi-concealed-art",
+          "wri-bonetti-abebu-adekai"
+        ]
+      }
     },
     {
       "id": "plc-mankessim-posuban",
@@ -510,7 +583,21 @@
           "url": "https://visitghana.app/attractions/mankessim-posuban-shrines"
         }
       ],
-      "url": "https://ghanacommons.org/places/mankessim-posuban/"
+      "url": "https://ghanacommons.org/places/mankessim-posuban/",
+      "linkedFrom": {
+        "related": [
+          "plc-elmina-posuban",
+          "plc-nananom-mpow",
+          "plc-anomabu-posuban",
+          "plc-mankessim-market",
+          "kng-fante-confederacy",
+          "kng-asafo",
+          "kng-mankessim",
+          "nat-amisa-river",
+          "pln-mankessim",
+          "arc-posuban"
+        ]
+      }
     },
     {
       "id": "plc-jilik-rock-paintings",
@@ -537,7 +624,14 @@
           "url": "https://northeastghana.com/tanfiok-naamaa-rock-paintings-jilik-ghana/"
         }
       ],
-      "url": "https://ghanacommons.org/places/jilik-rock-paintings/"
+      "url": "https://ghanacommons.org/places/jilik-rock-paintings/",
+      "linkedFrom": {
+        "related": [
+          "plc-gingana-rock-art",
+          "plc-kpatiritinga-rock-art",
+          "nat-west-african-crocodile"
+        ]
+      }
     },
     {
       "id": "plc-kpatiritinga-rock-art",
@@ -570,7 +664,15 @@
           "url": "https://northeastghana.com/kpatiritinga-rock-art-granaries/"
         }
       ],
-      "url": "https://ghanacommons.org/places/kpatiritinga-rock-art/"
+      "url": "https://ghanacommons.org/places/kpatiritinga-rock-art/",
+      "linkedFrom": {
+        "related": [
+          "plc-gingana-rock-art",
+          "plc-jilik-rock-paintings",
+          "nat-horse",
+          "pln-kpatiritinga"
+        ]
+      }
     },
     {
       "id": "fest-chale-wote",
@@ -615,7 +717,21 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/festivals/chale-wote/"
+      "externalIds": {
+        "wikidata": "Q16267966"
+      },
+      "url": "https://ghanacommons.org/festivals/chale-wote/",
+      "linkedFrom": {
+        "related": [
+          "fest-tsadidi-street-art",
+          "fest-black-art-street-festival",
+          "fest-black-star-film-festival",
+          "wrd-chale",
+          "wrd-charley-wote",
+          "pln-jamestown",
+          "wri-gartner-shiny-shabomen"
+        ]
+      }
     },
     {
       "id": "fest-knust-end-of-year-exhibition",
@@ -689,7 +805,12 @@
           "year": "2016"
         }
       ],
-      "url": "https://ghanacommons.org/festivals/knust-end-of-year-exhibition/"
+      "url": "https://ghanacommons.org/festivals/knust-end-of-year-exhibition/",
+      "linkedFrom": {
+        "related": [
+          "lif-ama-ata-aidoo"
+        ]
+      }
     },
     {
       "id": "fest-tsadidi-street-art",
@@ -756,6 +877,9 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
+      "externalIds": {
+        "wikidata": "Q130542599"
+      },
       "url": "https://ghanacommons.org/festivals/tsadidi-street-art/"
     },
     {
@@ -823,7 +947,15 @@
         "Asafo and textile research",
         "Public exhibitions and publications"
       ],
-      "location": "Accra and Wa, Ghana"
+      "location": "Accra and Wa, Ghana",
+      "linkedFrom": {
+        "related": [
+          "fest-knust-end-of-year-exhibition",
+          "plc-nubuke-foundation",
+          "lif-kofi-setordji",
+          "wri-oduro-frimpong-dis-no-be-art"
+        ]
+      }
     },
     {
       "id": "dir-nubuke-google-arts-culture",
@@ -842,7 +974,12 @@
         "Hand-painted film posters",
         "James Barnor photographs"
       ],
-      "location": "Accra / Online"
+      "location": "Accra / Online",
+      "linkedFrom": {
+        "related": [
+          "lif-james-barnor"
+        ]
+      }
     },
     {
       "id": "dir-scca-tamale",
@@ -861,7 +998,15 @@
         "Archives planned at Red Clay",
         "Exhibitions in Tamale"
       ],
-      "location": "Tamale, Ghana"
+      "location": "Tamale, Ghana",
+      "linkedFrom": {
+        "related": [
+          "plc-scca-tamale",
+          "plc-red-clay-studio",
+          "plc-nkrumah-volini",
+          "lif-ibrahim-mahama"
+        ]
+      }
     },
     {
       "id": "dir-nmafa-el-anatsui",
@@ -880,7 +1025,13 @@
         "Exhibition histories and references",
         "Catalogue text under CC0"
       ],
-      "location": "Washington, D.C. / Online"
+      "location": "Washington, D.C. / Online",
+      "linkedFrom": {
+        "related": [
+          "rec-art21-el-anatsui-studio-process-2011",
+          "lif-el-anatsui"
+        ]
+      }
     },
     {
       "id": "dir-venice-ghana-pavilion",
@@ -899,7 +1050,16 @@
         "Black Star, 2022",
         "Curated by Nana Oforiatta Ayim"
       ],
-      "location": "Venice / Online"
+      "location": "Venice / Online",
+      "linkedFrom": {
+        "related": [
+          "lif-el-anatsui",
+          "lif-et-mensah",
+          "lif-godfried-donkor",
+          "arc-dk-osseo-asare",
+          "dia-john-akomfrah"
+        ]
+      }
     },
     {
       "id": "dir-wikidata-ghanaian-artists",
@@ -937,7 +1097,12 @@
         "Sign painters and the Kumasi school",
         "Annotated entries"
       ],
-      "location": "Washington, D.C. / Online"
+      "location": "Washington, D.C. / Online",
+      "linkedFrom": {
+        "related": [
+          "lif-ablade-glover"
+        ]
+      }
     },
     {
       "id": "dir-ashesi-african-popular-culture",
@@ -956,7 +1121,12 @@
         "Shop signs and obituary posters",
         "Teaching and exhibitions in Accra"
       ],
-      "location": "Ashesi University, Ghana"
+      "location": "Ashesi University, Ghana",
+      "linkedFrom": {
+        "related": [
+          "flm-hand-painted-movie-posters"
+        ]
+      }
     },
     {
       "id": "dir-autograph-barnor",
@@ -975,7 +1145,13 @@
         "First large solo exhibition in 2010",
         "Free to view"
       ],
-      "location": "London / Online"
+      "location": "London / Online",
+      "linkedFrom": {
+        "related": [
+          "lif-james-barnor",
+          "prs-drum-ghana"
+        ]
+      }
     },
     {
       "id": "dir-swopa-sirigu",
@@ -995,7 +1171,13 @@
         "About 400 women artists",
         "Pottery and basketry"
       ],
-      "location": "Sirigu, Upper East Region"
+      "location": "Sirigu, Upper East Region",
+      "linkedFrom": {
+        "related": [
+          "crf-sirigu-wall-painting",
+          "crf-swopa"
+        ]
+      }
     },
     {
       "id": "dir-nubuke-movie-ads",
@@ -1014,7 +1196,12 @@
         "Sign-painting workshops named",
         "Viewable online"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "flm-hand-painted-movie-posters"
+        ]
+      }
     },
     {
       "id": "dir-usc-ghana-movie-posters",
@@ -1033,7 +1220,15 @@
         "1980s and 1990s",
         "14 boxes"
       ],
-      "location": "Los Angeles, United States"
+      "location": "Los Angeles, United States",
+      "linkedFrom": {
+        "related": [
+          "flm-hand-painted-movie-posters",
+          "flm-video-theatres",
+          "crf-hand-painted-film-posters",
+          "wri-oduro-frimpong-dis-no-be-art"
+        ]
+      }
     },
     {
       "id": "dir-qagoma-ghana-movie-posters",
@@ -1052,7 +1247,13 @@
         "Hollywood and Nigerian films",
         "Images withheld for copyright"
       ],
-      "location": "Brisbane, Australia"
+      "location": "Brisbane, Australia",
+      "linkedFrom": {
+        "related": [
+          "flm-hand-painted-movie-posters",
+          "crf-hand-painted-film-posters"
+        ]
+      }
     },
     {
       "id": "dir-bowers-ghana-movie-posters",
@@ -1071,7 +1272,13 @@
         "Named painters",
         "Flour-sack canvases"
       ],
-      "location": "Santa Ana, United States"
+      "location": "Santa Ana, United States",
+      "linkedFrom": {
+        "related": [
+          "flm-hand-painted-movie-posters",
+          "crf-hand-painted-film-posters"
+        ]
+      }
     },
     {
       "id": "dir-escalette-ghana-movie-posters",
@@ -1090,7 +1297,13 @@
         "Coastal and Kumasi styles",
         "Painters named"
       ],
-      "location": "Orange, California, United States"
+      "location": "Orange, California, United States",
+      "linkedFrom": {
+        "related": [
+          "flm-hand-painted-movie-posters",
+          "crf-hand-painted-film-posters"
+        ]
+      }
     },
     {
       "id": "dir-nmafa-ga-coffins",
@@ -1110,7 +1323,14 @@
         "Paa Joe, spotted elephant coffin (2010-9-1), CC0",
         "Samuel Narh Nartey, Nokia phone coffin, 2007 (2009-3-1)"
       ],
-      "location": "Washington, D.C. / Online"
+      "location": "Washington, D.C. / Online",
+      "linkedFrom": {
+        "related": [
+          "cus-ga-yala",
+          "crf-figurative-coffins",
+          "nat-elephant"
+        ]
+      }
     },
     {
       "id": "dir-british-museum-ga-coffins",
@@ -1130,7 +1350,14 @@
         "Af2006,12.1 to 6: coffins and models by Daniel Oblie, 2006",
         "Records name the maker, workshop and place"
       ],
-      "location": "London / Online"
+      "location": "London / Online",
+      "linkedFrom": {
+        "related": [
+          "crf-figurative-coffins",
+          "crf-kane-kwei-carpentry-workshop",
+          "crf-paa-joe"
+        ]
+      }
     },
     {
       "id": "dir-kassel-paa-joe-coffins",
@@ -1150,7 +1377,14 @@
         "Shown in the exhibition By public bus to the afterlife",
         "Short history of Ga figurative coffins and their makers"
       ],
-      "location": "Kassel / Online"
+      "location": "Kassel / Online",
+      "linkedFrom": {
+        "related": [
+          "cus-ga-yala",
+          "crf-figurative-coffins",
+          "crf-paa-joe"
+        ]
+      }
     },
     {
       "id": "dir-powerhouse-kane-kwei-coffins",
@@ -1170,7 +1404,14 @@
         "Curator's notes on Ga coffins and funerals",
         "Text CC BY-NC-ND 4.0"
       ],
-      "location": "Sydney / Online"
+      "location": "Sydney / Online",
+      "linkedFrom": {
+        "related": [
+          "lif-seth-kane-kwei",
+          "crf-figurative-coffins",
+          "crf-kane-kwei-carpentry-workshop"
+        ]
+      }
     },
     {
       "id": "dir-commons-fantasy-coffins",
@@ -1190,7 +1431,12 @@
         "Coffins in the making",
         "Free licences, file by file"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "crf-figurative-coffins"
+        ]
+      }
     },
     {
       "id": "dir-commons-afrofuture-chale-wote",
@@ -1271,7 +1517,13 @@
           "institution": "Open Library",
           "url": "https://openlibrary.org/works/OL7380172W"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-kofi-antubam",
+          "wri-hagan-akan-colour-symbolism"
+        ]
+      }
     },
     {
       "id": "wri-kwami-kumasi-realism",
@@ -1315,7 +1567,12 @@
           "url": "https://en.wikipedia.org/wiki/Atta_Kwami",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-atta-kwami"
+        ]
+      }
     },
     {
       "id": "wri-seidou-silent-ruptures",
@@ -1445,7 +1702,12 @@
           "url": "https://en.wikipedia.org/wiki/El_Anatsui",
           "license": "CC BY-SA 4.0"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-el-anatsui"
+        ]
+      }
     },
     {
       "id": "wri-anatsui-when-i-last-wrote",
@@ -1473,7 +1735,12 @@
           "url": "https://archive.org/details/elanatsuiwhenila0000anat",
           "year": "2010"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "lif-el-anatsui"
+        ]
+      }
     },
     {
       "id": "wri-asante-kumasi-urban-arts",
@@ -1582,7 +1849,15 @@
           "url": "https://regulatschumi.ch/regula/wp-content/uploads/2017/06/Dissertation.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-ga-yala",
+          "lif-seth-kane-kwei",
+          "crf-figurative-coffins",
+          "crf-ataa-oko"
+        ]
+      }
     },
     {
       "id": "wri-bonetti-abebu-adekai",
@@ -1619,7 +1894,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2016"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "cus-ga-yala",
+          "lif-seth-kane-kwei",
+          "crf-figurative-coffins"
+        ]
+      }
     },
     {
       "id": "rec-clark-el-anatsui-2011",
@@ -1660,7 +1942,13 @@
           "year": "2011"
         }
       ],
-      "url": "https://ghanacommons.org/recordings/clark-el-anatsui-2011/"
+      "url": "https://ghanacommons.org/recordings/clark-el-anatsui-2011/",
+      "linkedFrom": {
+        "related": [
+          "rec-art21-el-anatsui-studio-process-2011",
+          "lif-el-anatsui"
+        ]
+      }
     },
     {
       "id": "rec-met-el-anatsui-between-earth-and-heaven",
@@ -1698,7 +1986,12 @@
           "license": "The Metropolitan Museum of Art. All rights reserved; free to play on the museum's website."
         }
       ],
-      "url": "https://ghanacommons.org/recordings/met-el-anatsui-between-earth-and-heaven/"
+      "url": "https://ghanacommons.org/recordings/met-el-anatsui-between-earth-and-heaven/",
+      "linkedFrom": {
+        "related": [
+          "lif-el-anatsui"
+        ]
+      }
     },
     {
       "id": "rec-bass-museum-el-anatsui-2014",
@@ -1747,7 +2040,12 @@
           "year": "2014"
         }
       ],
-      "url": "https://ghanacommons.org/recordings/bass-museum-el-anatsui-2014/"
+      "url": "https://ghanacommons.org/recordings/bass-museum-el-anatsui-2014/",
+      "linkedFrom": {
+        "related": [
+          "lif-el-anatsui"
+        ]
+      }
     },
     {
       "id": "rec-vernissagetv-behind-the-red-moon-2023",
@@ -1789,7 +2087,12 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/recordings/vernissagetv-behind-the-red-moon-2023/"
+      "url": "https://ghanacommons.org/recordings/vernissagetv-behind-the-red-moon-2023/",
+      "linkedFrom": {
+        "related": [
+          "lif-el-anatsui"
+        ]
+      }
     },
     {
       "id": "rec-louisiana-ibrahim-mahama-2021",
@@ -1833,7 +2136,12 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/recordings/louisiana-ibrahim-mahama-2021/"
+      "url": "https://ghanacommons.org/recordings/louisiana-ibrahim-mahama-2021/",
+      "linkedFrom": {
+        "related": [
+          "lif-ibrahim-mahama"
+        ]
+      }
     },
     {
       "id": "rec-brighton-serge-clottey-2018",
@@ -1963,7 +2271,14 @@
         "lng-french",
         "pln-accra"
       ],
-      "url": "https://ghanacommons.org/recordings/1994-ina-coffins-to-order/"
+      "url": "https://ghanacommons.org/recordings/1994-ina-coffins-to-order/",
+      "linkedFrom": {
+        "related": [
+          "cus-ga-yala",
+          "crf-figurative-coffins",
+          "wri-tschumi-concealed-art"
+        ]
+      }
     }
   ]
 }

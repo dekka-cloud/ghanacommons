@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "cloth",
   "count": 171,
-  "generatedAt": "2026-12-23T23:28:35.602Z",
+  "generatedAt": "2026-12-24T01:31:50.321Z",
   "data": [
     {
       "id": "clo-sika-futuro",
@@ -199,7 +199,12 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/wofro-dua-pa-a/"
+      "url": "https://ghanacommons.org/cloth/wofro-dua-pa-a/",
+      "linkedFrom": {
+        "related": [
+          "rec-2024-adom-proverb-woforo-dua-pa"
+        ]
+      }
     },
     {
       "id": "clo-kyeretwie",
@@ -254,7 +259,12 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/kyeretwie/"
+      "url": "https://ghanacommons.org/cloth/kyeretwie/",
+      "linkedFrom": {
+        "related": [
+          "lif-osei-tutu-ii"
+        ]
+      }
     },
     {
       "id": "clo-akyempem",
@@ -340,7 +350,13 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/nyankonton/"
+      "url": "https://ghanacommons.org/cloth/nyankonton/",
+      "linkedFrom": {
+        "related": [
+          "mus-kontihene",
+          "clo-kontonkrowi-adinkra"
+        ]
+      }
     },
     {
       "id": "clo-asasia",
@@ -387,7 +403,13 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/asasia/"
+      "url": "https://ghanacommons.org/cloth/asasia/",
+      "linkedFrom": {
+        "related": [
+          "clo-ahwepan",
+          "clo-faprenu"
+        ]
+      }
     },
     {
       "id": "clo-ahwepan",
@@ -439,7 +461,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/ahwepan/"
+      "url": "https://ghanacommons.org/cloth/ahwepan/",
+      "linkedFrom": {
+        "related": [
+          "clo-asasia",
+          "clo-topreko"
+        ]
+      }
     },
     {
       "id": "clo-topreko",
@@ -484,7 +512,13 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/topreko/"
+      "url": "https://ghanacommons.org/cloth/topreko/",
+      "linkedFrom": {
+        "related": [
+          "clo-asasia",
+          "clo-ahwepan"
+        ]
+      }
     },
     {
       "id": "clo-faprenu",
@@ -529,7 +563,14 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/faprenu/"
+      "url": "https://ghanacommons.org/cloth/faprenu/",
+      "linkedFrom": {
+        "related": [
+          "clo-asasia",
+          "clo-ahwepan",
+          "clo-adwini-si-adwini-so"
+        ]
+      }
     },
     {
       "id": "clo-adwini-si-adwini-so",
@@ -582,7 +623,12 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/cloth/adwini-si-adwini-so/"
+      "url": "https://ghanacommons.org/cloth/adwini-si-adwini-so/",
+      "linkedFrom": {
+        "related": [
+          "clo-faprenu"
+        ]
+      }
     },
     {
       "id": "clo-mmeeda",
@@ -847,7 +893,12 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/cloth/obi-te-obi-so/"
+      "url": "https://ghanacommons.org/cloth/obi-te-obi-so/",
+      "linkedFrom": {
+        "related": [
+          "clo-mmaa-ma"
+        ]
+      }
     },
     {
       "id": "clo-mmaa-ma",
@@ -885,7 +936,12 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/cloth/mmaa-ma/"
+      "url": "https://ghanacommons.org/cloth/mmaa-ma/",
+      "linkedFrom": {
+        "related": [
+          "clo-obi-te-obi-so"
+        ]
+      }
     },
     {
       "id": "clo-nkyimkyim-adwenasa",
@@ -991,7 +1047,13 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/kente-colour-classes/"
+      "url": "https://ghanacommons.org/cloth/kente-colour-classes/",
+      "linkedFrom": {
+        "related": [
+          "clo-kente-colours",
+          "clo-funeral-kente"
+        ]
+      }
     },
     {
       "id": "clo-kente-colours",
@@ -1036,7 +1098,14 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/cloth/kente-colours/"
+      "url": "https://ghanacommons.org/cloth/kente-colours/",
+      "linkedFrom": {
+        "related": [
+          "wrd-kente-word",
+          "clo-kente-colour-classes",
+          "arc-villagio-vista"
+        ]
+      }
     },
     {
       "id": "clo-funeral-kente",
@@ -1154,7 +1223,12 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/cloth/adinkra-funeral-colours/"
+      "url": "https://ghanacommons.org/cloth/adinkra-funeral-colours/",
+      "linkedFrom": {
+        "related": [
+          "clo-kwasiada-adinkra"
+        ]
+      }
     },
     {
       "id": "clo-kwasiada-adinkra",
@@ -1207,7 +1281,12 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/kwasiada-adinkra/"
+      "url": "https://ghanacommons.org/cloth/kwasiada-adinkra/",
+      "linkedFrom": {
+        "related": [
+          "clo-makoma-mu-tofe"
+        ]
+      }
     },
     {
       "id": "clo-ohene-ko-hia",
@@ -1350,7 +1429,12 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/cloth/kontonkrowi-adinkra/"
+      "url": "https://ghanacommons.org/cloth/kontonkrowi-adinkra/",
+      "linkedFrom": {
+        "related": [
+          "clo-nyankonton"
+        ]
+      }
     },
     {
       "id": "clo-bowdich-adinkra-cloth",
@@ -1400,7 +1484,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/bowdich-adinkra-cloth/"
+      "url": "https://ghanacommons.org/cloth/bowdich-adinkra-cloth/",
+      "linkedFrom": {
+        "related": [
+          "clo-leiden-adinkra-cloth"
+        ]
+      }
     },
     {
       "id": "clo-leiden-adinkra-cloth",
@@ -1552,7 +1641,13 @@
           "year": "2015"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/yensichi/"
+      "url": "https://ghanacommons.org/cloth/yensichi/",
+      "linkedFrom": {
+        "related": [
+          "clo-bingmaa",
+          "clo-sandan-yibu"
+        ]
+      }
     },
     {
       "id": "clo-bingmaa",
@@ -1615,7 +1710,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/bingmaa/"
+      "url": "https://ghanacommons.org/cloth/bingmaa/",
+      "linkedFrom": {
+        "related": [
+          "clo-yensichi",
+          "clo-kpakoto"
+        ]
+      }
     },
     {
       "id": "clo-kpakoto",
@@ -1681,7 +1782,13 @@
           "year": "2015"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/kpakoto/"
+      "url": "https://ghanacommons.org/cloth/kpakoto/",
+      "linkedFrom": {
+        "related": [
+          "clo-bingmaa",
+          "clo-yebili"
+        ]
+      }
     },
     {
       "id": "clo-yebili",
@@ -1740,7 +1847,12 @@
           "year": "2015"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/yebili/"
+      "url": "https://ghanacommons.org/cloth/yebili/",
+      "linkedFrom": {
+        "related": [
+          "clo-kpakoto"
+        ]
+      }
     },
     {
       "id": "clo-balmaasu",
@@ -1790,7 +1902,12 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/balmaasu/"
+      "url": "https://ghanacommons.org/cloth/balmaasu/",
+      "linkedFrom": {
+        "related": [
+          "clo-kpankobga"
+        ]
+      }
     },
     {
       "id": "clo-gbagno",
@@ -2000,7 +2117,12 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/zalabiya/"
+      "url": "https://ghanacommons.org/cloth/zalabiya/",
+      "linkedFrom": {
+        "related": [
+          "clo-zaba"
+        ]
+      }
     },
     {
       "id": "clo-zaba",
@@ -2040,7 +2162,12 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/zaba/"
+      "url": "https://ghanacommons.org/cloth/zaba/",
+      "linkedFrom": {
+        "related": [
+          "clo-zalabiya"
+        ]
+      }
     },
     {
       "id": "clo-kurugu",
@@ -2088,7 +2215,14 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/kurugu/"
+      "url": "https://ghanacommons.org/cloth/kurugu/",
+      "linkedFrom": {
+        "related": [
+          "sto-builsa-akana-the-blacksmith-and-the-name-of-kanjaga",
+          "clo-ginjamlani",
+          "pln-kanjarga"
+        ]
+      }
     },
     {
       "id": "clo-ginjamlani",
@@ -2140,7 +2274,13 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/ginjamlani/"
+      "url": "https://ghanacommons.org/cloth/ginjamlani/",
+      "linkedFrom": {
+        "related": [
+          "clo-kurugu",
+          "clo-tobalagi"
+        ]
+      }
     },
     {
       "id": "clo-tobalagi",
@@ -2179,7 +2319,12 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/tobalagi/"
+      "url": "https://ghanacommons.org/cloth/tobalagi/",
+      "linkedFrom": {
+        "related": [
+          "clo-kurugu"
+        ]
+      }
     },
     {
       "id": "clo-zupligu",
@@ -2250,7 +2395,12 @@
           "year": "2015"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/zupligu/"
+      "url": "https://ghanacommons.org/cloth/zupligu/",
+      "linkedFrom": {
+        "related": [
+          "clo-molfe"
+        ]
+      }
     },
     {
       "id": "clo-molfe",
@@ -2296,7 +2446,12 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/molfe/"
+      "url": "https://ghanacommons.org/cloth/molfe/",
+      "linkedFrom": {
+        "related": [
+          "clo-zupligu"
+        ]
+      }
     },
     {
       "id": "clo-kpankobga",
@@ -2349,7 +2504,13 @@
           "year": "2015"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/kpankobga/"
+      "url": "https://ghanacommons.org/cloth/kpankobga/",
+      "linkedFrom": {
+        "related": [
+          "clo-balmaasu",
+          "clo-akonfem"
+        ]
+      }
     },
     {
       "id": "clo-independence-smock",
@@ -2445,7 +2606,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/singbinwura/"
+      "url": "https://ghanacommons.org/cloth/singbinwura/",
+      "linkedFrom": {
+        "related": [
+          "clo-kanyiti-wale"
+        ]
+      }
     },
     {
       "id": "clo-angelina-fugu",
@@ -2491,7 +2657,12 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/angelina-fugu/"
+      "url": "https://ghanacommons.org/cloth/angelina-fugu/",
+      "linkedFrom": {
+        "related": [
+          "clo-angelina"
+        ]
+      }
     },
     {
       "id": "clo-ketalampe",
@@ -2534,7 +2705,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/ketalampe/"
+      "url": "https://ghanacommons.org/cloth/ketalampe/",
+      "linkedFrom": {
+        "related": [
+          "clo-kanyiti-wale"
+        ]
+      }
     },
     {
       "id": "clo-bu-wulonso",
@@ -2578,7 +2754,13 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/bu-wulonso/"
+      "url": "https://ghanacommons.org/cloth/bu-wulonso/",
+      "linkedFrom": {
+        "related": [
+          "clo-kanyiti-wale",
+          "clo-boolonso"
+        ]
+      }
     },
     {
       "id": "clo-kanyiti-wale",
@@ -2722,7 +2904,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/boolonso/"
+      "url": "https://ghanacommons.org/cloth/boolonso/",
+      "linkedFrom": {
+        "related": [
+          "clo-bu-wulonso"
+        ]
+      }
     },
     {
       "id": "clo-akyekyedee-akyi",
@@ -2809,7 +2996,14 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/akyekyedee-akyi/"
+      "url": "https://ghanacommons.org/cloth/akyekyedee-akyi/",
+      "linkedFrom": {
+        "related": [
+          "clo-abofra-bo-nwa",
+          "clo-nsasawa",
+          "clo-klogo"
+        ]
+      }
     },
     {
       "id": "clo-akonfem",
@@ -2956,7 +3150,13 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/efie-mmosea/"
+      "url": "https://ghanacommons.org/cloth/efie-mmosea/",
+      "linkedFrom": {
+        "related": [
+          "clo-aboa-bi-beka-wo",
+          "wri-ampa-korsah-fabric-names"
+        ]
+      }
     },
     {
       "id": "clo-ahwedepo",
@@ -3201,7 +3401,31 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/bonsu/"
+      "url": "https://ghanacommons.org/cloth/bonsu/",
+      "linkedFrom": {
+        "related": [
+          "fest-okofo-amantuo-dompoase",
+          "mus-palm-wine",
+          "mus-guitar-band-highlife",
+          "mus-efe-grace",
+          "lif-konadu-yaadom",
+          "lif-osei-bonsu",
+          "lif-badu-bonsu-ii",
+          "lif-osei-bonsu-carver",
+          "lif-adoma-akosua",
+          "kng-battle-of-nsamankow",
+          "kng-ahanta",
+          "kng-gyaman-war-1818",
+          "kng-kumase-dwaben-war-1832",
+          "sch-kadjebi-asato-senior-high-school",
+          "his-ghanasat-1-2017",
+          "clo-nsasawa",
+          "clo-meho-yefe",
+          "pln-badu",
+          "mny-otumfuo-jubilee-stamps-2024",
+          "dia-ghanaians-in-hamburg"
+        ]
+      }
     },
     {
       "id": "clo-gramophone",
@@ -3287,7 +3511,13 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/gramophone/"
+      "url": "https://ghanacommons.org/cloth/gramophone/",
+      "linkedFrom": {
+        "related": [
+          "clo-gabati",
+          "clo-tsigavo"
+        ]
+      }
     },
     {
       "id": "clo-sika-wo-ntaban",
@@ -3374,7 +3604,16 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/cloth/sika-wo-ntaban/"
+      "externalIds": {
+        "wikidata": "Q117184141"
+      },
+      "url": "https://ghanacommons.org/cloth/sika-wo-ntaban/",
+      "linkedFrom": {
+        "related": [
+          "clo-nsasawa",
+          "clo-naming-wax-prints"
+        ]
+      }
     },
     {
       "id": "clo-se-wobeka-me-ho-asem",
@@ -3527,7 +3766,13 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/nsubura/"
+      "url": "https://ghanacommons.org/cloth/nsubura/",
+      "linkedFrom": {
+        "related": [
+          "clo-classic-and-contemporary-prints",
+          "wri-ampa-korsah-fabric-names"
+        ]
+      }
     },
     {
       "id": "clo-akofena-print",
@@ -3617,7 +3862,12 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/akofena-print/"
+      "url": "https://ghanacommons.org/cloth/akofena-print/",
+      "linkedFrom": {
+        "related": [
+          "clo-tsigavo"
+        ]
+      }
     },
     {
       "id": "clo-sitea-bekum-droba",
@@ -3708,7 +3958,34 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/akuffo/"
+      "url": "https://ghanacommons.org/cloth/akuffo/",
+      "linkedFrom": {
+        "related": [
+          "rec-tutu-ayowa-brass-bowl",
+          "rec-tutu-dwuma",
+          "rec-tutu-nana-tepire",
+          "rec-tutu-krobon-tree",
+          "rec-tutu-mawerehene",
+          "rec-tutu-nana-boafo-asiedu",
+          "rec-tutu-mmabaahemea",
+          "rec-tutu-queen-mother-palace",
+          "rec-tutu-gyaasehene-palace",
+          "rec-tutu-ankobeahene-palace",
+          "rec-tutu-chiefs-palace",
+          "rec-tutu-afirim-bone-healing",
+          "rec-tutu-ampofo-herbal-centre",
+          "flm-zinabu",
+          "flm-william-akuffo",
+          "lif-jerry-rawlings",
+          "lif-nana-oparebea",
+          "lif-roger-joseph-felli",
+          "kng-akuapem",
+          "sch-aburi-girls-senior-high-school",
+          "his-nrc-smc-years",
+          "his-june-4-1979",
+          "his-palace-coup-1978"
+        ]
+      }
     },
     {
       "id": "clo-kotoko",
@@ -3833,7 +4110,12 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/cloth/abc-print/"
+      "url": "https://ghanacommons.org/cloth/abc-print/",
+      "linkedFrom": {
+        "related": [
+          "clo-naming-wax-prints"
+        ]
+      }
     },
     {
       "id": "clo-konko-ahaban",
@@ -3940,7 +4222,13 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/owuo-atwedee/"
+      "url": "https://ghanacommons.org/cloth/owuo-atwedee/",
+      "linkedFrom": {
+        "related": [
+          "art-adinkra-owuo-atwedee",
+          "clo-atrakpui"
+        ]
+      }
     },
     {
       "id": "clo-ahenfie",
@@ -4085,7 +4373,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/krakas/"
+      "url": "https://ghanacommons.org/cloth/krakas/",
+      "linkedFrom": {
+        "related": [
+          "clo-salad"
+        ]
+      }
     },
     {
       "id": "clo-nyame-bekyere",
@@ -4135,7 +4428,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/nyame-bekyere/"
+      "url": "https://ghanacommons.org/cloth/nyame-bekyere/",
+      "linkedFrom": {
+        "related": [
+          "clo-dee-onyame-aye"
+        ]
+      }
     },
     {
       "id": "clo-abofra-bo-nwa",
@@ -4202,7 +4500,12 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/abofra-bo-nwa/"
+      "url": "https://ghanacommons.org/cloth/abofra-bo-nwa/",
+      "linkedFrom": {
+        "related": [
+          "clo-wafa-me-nwa"
+        ]
+      }
     },
     {
       "id": "clo-afe-bi-ye-asane",
@@ -4432,7 +4735,13 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/aniwa/"
+      "url": "https://ghanacommons.org/cloth/aniwa/",
+      "linkedFrom": {
+        "related": [
+          "clo-ale-nku",
+          "wri-boateng-print-fabric-names-akan"
+        ]
+      }
     },
     {
       "id": "clo-okunu-pa",
@@ -4508,7 +4817,13 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/okunu-pa/"
+      "url": "https://ghanacommons.org/cloth/okunu-pa/",
+      "linkedFrom": {
+        "related": [
+          "clo-obaa-pa",
+          "clo-nutsunyuimakpode"
+        ]
+      }
     },
     {
       "id": "clo-yaw-donkor",
@@ -4570,7 +4885,12 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/yaw-donkor/"
+      "url": "https://ghanacommons.org/cloth/yaw-donkor/",
+      "linkedFrom": {
+        "related": [
+          "wri-ampa-korsah-fabric-names"
+        ]
+      }
     },
     {
       "id": "clo-ses-botlos",
@@ -4689,7 +5009,12 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/dua-koro/"
+      "url": "https://ghanacommons.org/cloth/dua-koro/",
+      "linkedFrom": {
+        "related": [
+          "clo-nsasawa"
+        ]
+      }
     },
     {
       "id": "clo-wadoe-nti",
@@ -4868,7 +5193,12 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/ani-bere-print/"
+      "url": "https://ghanacommons.org/cloth/ani-bere-print/",
+      "linkedFrom": {
+        "related": [
+          "clo-classic-and-contemporary-prints"
+        ]
+      }
     },
     {
       "id": "clo-obiara-ba-nye",
@@ -5022,7 +5352,13 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/ama-serwaa/"
+      "url": "https://ghanacommons.org/cloth/ama-serwaa/",
+      "linkedFrom": {
+        "related": [
+          "lif-afia-kobi-serwaa-ampem",
+          "wri-ampa-korsah-fabric-names"
+        ]
+      }
     },
     {
       "id": "clo-yeade-kesee",
@@ -5117,7 +5453,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/mako-nyinaa/"
+      "url": "https://ghanacommons.org/cloth/mako-nyinaa/",
+      "linkedFrom": {
+        "related": [
+          "clo-shito"
+        ]
+      }
     },
     {
       "id": "clo-se-asa",
@@ -5224,7 +5565,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/ananse-ntentan-print/"
+      "url": "https://ghanacommons.org/cloth/ananse-ntentan-print/",
+      "linkedFrom": {
+        "related": [
+          "art-adinkra-ananse-ntentan"
+        ]
+      }
     },
     {
       "id": "clo-odehyee-nsu",
@@ -5317,7 +5663,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/odehyee-nsu/"
+      "url": "https://ghanacommons.org/cloth/odehyee-nsu/",
+      "linkedFrom": {
+        "related": [
+          "clo-hagla"
+        ]
+      }
     },
     {
       "id": "clo-odo-blade",
@@ -5414,7 +5765,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/akoko-baatan-ne-ne-mma/"
+      "url": "https://ghanacommons.org/cloth/akoko-baatan-ne-ne-mma/",
+      "linkedFrom": {
+        "related": [
+          "clo-obaatan-na-onim"
+        ]
+      }
     },
     {
       "id": "clo-papaye-asa",
@@ -5554,7 +5910,15 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/ahwene-pa-nkasa/"
+      "externalIds": {
+        "wikidata": "Q117075154"
+      },
+      "url": "https://ghanacommons.org/cloth/ahwene-pa-nkasa/",
+      "linkedFrom": {
+        "related": [
+          "clo-koli"
+        ]
+      }
     },
     {
       "id": "clo-dee-onyame-aye",
@@ -5602,7 +5966,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/dee-onyame-aye/"
+      "url": "https://ghanacommons.org/cloth/dee-onyame-aye/",
+      "linkedFrom": {
+        "related": [
+          "clo-nyame-bekyere"
+        ]
+      }
     },
     {
       "id": "clo-obaa-pa",
@@ -5672,7 +6041,13 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/obaa-pa/"
+      "url": "https://ghanacommons.org/cloth/obaa-pa/",
+      "linkedFrom": {
+        "related": [
+          "clo-okunu-pa",
+          "clo-awaree-nni-taem"
+        ]
+      }
     },
     {
       "id": "clo-senchi-bridge",
@@ -5731,7 +6106,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/senchi-bridge/"
+      "url": "https://ghanacommons.org/cloth/senchi-bridge/",
+      "linkedFrom": {
+        "related": [
+          "clo-lipstick"
+        ]
+      }
     },
     {
       "id": "clo-wafa-me-nwa",
@@ -5799,7 +6179,13 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/wafa-me-nwa/"
+      "url": "https://ghanacommons.org/cloth/wafa-me-nwa/",
+      "linkedFrom": {
+        "related": [
+          "clo-abofra-bo-nwa",
+          "wri-smith-ayavoro-cross-cultural-textiles"
+        ]
+      }
     },
     {
       "id": "clo-abankaba",
@@ -5940,7 +6326,14 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/awaree-nni-taem/"
+      "url": "https://ghanacommons.org/cloth/awaree-nni-taem/",
+      "linkedFrom": {
+        "related": [
+          "clo-obaa-pa",
+          "clo-woko-awaree-bisa",
+          "clo-classic-and-contemporary-prints"
+        ]
+      }
     },
     {
       "id": "clo-awuo-ye",
@@ -5983,7 +6376,12 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/awuo-ye/"
+      "url": "https://ghanacommons.org/cloth/awuo-ye/",
+      "linkedFrom": {
+        "related": [
+          "clo-mango-leaves"
+        ]
+      }
     },
     {
       "id": "clo-kumkum-bhagya",
@@ -6026,7 +6424,12 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/kumkum-bhagya/"
+      "url": "https://ghanacommons.org/cloth/kumkum-bhagya/",
+      "linkedFrom": {
+        "related": [
+          "clo-classic-and-contemporary-prints"
+        ]
+      }
     },
     {
       "id": "clo-wosere-kyere-me-kwa",
@@ -6073,7 +6476,12 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/wosere-kyere-me-kwa/"
+      "url": "https://ghanacommons.org/cloth/wosere-kyere-me-kwa/",
+      "linkedFrom": {
+        "related": [
+          "clo-konkonsani-bebre"
+        ]
+      }
     },
     {
       "id": "clo-mede-me-se",
@@ -6179,7 +6587,13 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/konkonsani-bebre/"
+      "url": "https://ghanacommons.org/cloth/konkonsani-bebre/",
+      "linkedFrom": {
+        "related": [
+          "clo-wosere-kyere-me-kwa",
+          "clo-huhuuhu"
+        ]
+      }
     },
     {
       "id": "clo-aboa-bi-beka-wo",
@@ -6363,7 +6777,12 @@
           "license": "No licence stated. Credited to the holder; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/cloth/obaatan-na-onim/"
+      "url": "https://ghanacommons.org/cloth/obaatan-na-onim/",
+      "linkedFrom": {
+        "related": [
+          "clo-akoko-baatan-ne-ne-mma"
+        ]
+      }
     },
     {
       "id": "clo-ketepa",
@@ -6412,7 +6831,12 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/ketepa/"
+      "url": "https://ghanacommons.org/cloth/ketepa/",
+      "linkedFrom": {
+        "related": [
+          "clo-classic-and-contemporary-prints"
+        ]
+      }
     },
     {
       "id": "clo-nsasawa",
@@ -6463,7 +6887,16 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/nsasawa/"
+      "url": "https://ghanacommons.org/cloth/nsasawa/",
+      "linkedFrom": {
+        "related": [
+          "clo-akyekyedee-akyi",
+          "clo-bonsu",
+          "clo-sika-wo-ntaban",
+          "clo-dua-koro",
+          "clo-felicia"
+        ]
+      }
     },
     {
       "id": "clo-meho-yefe",
@@ -6620,7 +7053,13 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/woko-awaree-bisa/"
+      "url": "https://ghanacommons.org/cloth/woko-awaree-bisa/",
+      "linkedFrom": {
+        "related": [
+          "clo-awaree-nni-taem",
+          "clo-biaafeameta"
+        ]
+      }
     },
     {
       "id": "clo-nkrumah-pencil",
@@ -6703,7 +7142,12 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/nkrumah-pencil/"
+      "url": "https://ghanacommons.org/cloth/nkrumah-pencil/",
+      "linkedFrom": {
+        "related": [
+          "clo-lipstick"
+        ]
+      }
     },
     {
       "id": "clo-koforidua-flowers",
@@ -6757,7 +7201,12 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/koforidua-flowers/"
+      "url": "https://ghanacommons.org/cloth/koforidua-flowers/",
+      "linkedFrom": {
+        "related": [
+          "clo-lipstick"
+        ]
+      }
     },
     {
       "id": "clo-adukuro-mu-nsuo",
@@ -7155,7 +7604,13 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/gbedzevo/"
+      "url": "https://ghanacommons.org/cloth/gbedzevo/",
+      "linkedFrom": {
+        "related": [
+          "clo-xexemeleve",
+          "clo-makeva"
+        ]
+      }
     },
     {
       "id": "clo-suklikpe",
@@ -7249,7 +7704,14 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/gabati/"
+      "url": "https://ghanacommons.org/cloth/gabati/",
+      "linkedFrom": {
+        "related": [
+          "clo-hagla",
+          "clo-yevuba",
+          "clo-tsigavo"
+        ]
+      }
     },
     {
       "id": "clo-xexemeleve",
@@ -7295,7 +7757,13 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/xexemeleve/"
+      "url": "https://ghanacommons.org/cloth/xexemeleve/",
+      "linkedFrom": {
+        "related": [
+          "clo-gbedzevo",
+          "clo-makeva"
+        ]
+      }
     },
     {
       "id": "clo-nutsumenyeaziwoklenao",
@@ -7370,7 +7838,12 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/nutsumenyeaziwoklenao/"
+      "url": "https://ghanacommons.org/cloth/nutsumenyeaziwoklenao/",
+      "linkedFrom": {
+        "related": [
+          "clo-biaafeameta"
+        ]
+      }
     },
     {
       "id": "clo-biaafeameta",
@@ -7418,7 +7891,14 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/biaafeameta/"
+      "url": "https://ghanacommons.org/cloth/biaafeameta/",
+      "linkedFrom": {
+        "related": [
+          "clo-woko-awaree-bisa",
+          "clo-nutsumenyeaziwoklenao",
+          "clo-deafeamekpo"
+        ]
+      }
     },
     {
       "id": "clo-klogo",
@@ -7463,7 +7943,12 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/klogo/"
+      "url": "https://ghanacommons.org/cloth/klogo/",
+      "linkedFrom": {
+        "related": [
+          "clo-akyekyedee-akyi"
+        ]
+      }
     },
     {
       "id": "clo-hagla",
@@ -7517,7 +8002,14 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/hagla/"
+      "url": "https://ghanacommons.org/cloth/hagla/",
+      "linkedFrom": {
+        "related": [
+          "clo-odehyee-nsu",
+          "clo-gabati",
+          "clo-tsigavo"
+        ]
+      }
     },
     {
       "id": "clo-nutsunyuimakpode",
@@ -7658,7 +8150,12 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/kplokowome/"
+      "url": "https://ghanacommons.org/cloth/kplokowome/",
+      "linkedFrom": {
+        "related": [
+          "clo-abee-makola"
+        ]
+      }
     },
     {
       "id": "clo-yevuba",
@@ -7702,7 +8199,12 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/yevuba/"
+      "url": "https://ghanacommons.org/cloth/yevuba/",
+      "linkedFrom": {
+        "related": [
+          "clo-gabati"
+        ]
+      }
     },
     {
       "id": "clo-ale-nku",
@@ -7754,7 +8256,12 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/ale-nku/"
+      "url": "https://ghanacommons.org/cloth/ale-nku/",
+      "linkedFrom": {
+        "related": [
+          "clo-aniwa"
+        ]
+      }
     },
     {
       "id": "clo-atrakpui",
@@ -7800,7 +8307,12 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/atrakpui/"
+      "url": "https://ghanacommons.org/cloth/atrakpui/",
+      "linkedFrom": {
+        "related": [
+          "clo-owuo-atwedee"
+        ]
+      }
     },
     {
       "id": "clo-ebunuto-nu",
@@ -7887,7 +8399,12 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/deafeamekpo/"
+      "url": "https://ghanacommons.org/cloth/deafeamekpo/",
+      "linkedFrom": {
+        "related": [
+          "clo-biaafeameta"
+        ]
+      }
     },
     {
       "id": "clo-tro-gbo",
@@ -8046,7 +8563,13 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/makeva/"
+      "url": "https://ghanacommons.org/cloth/makeva/",
+      "linkedFrom": {
+        "related": [
+          "clo-felicia",
+          "clo-angelina"
+        ]
+      }
     },
     {
       "id": "clo-felicia",
@@ -8107,7 +8630,17 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/felicia/"
+      "url": "https://ghanacommons.org/cloth/felicia/",
+      "linkedFrom": {
+        "related": [
+          "rec-2002-ap-bono-accra-school",
+          "mus-newlove-annan",
+          "lif-felicia-abban",
+          "clo-nsasawa",
+          "clo-makeva",
+          "clo-angelina"
+        ]
+      }
     },
     {
       "id": "clo-angelina",
@@ -8169,7 +8702,14 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/angelina/"
+      "url": "https://ghanacommons.org/cloth/angelina/",
+      "linkedFrom": {
+        "related": [
+          "clo-angelina-fugu",
+          "clo-makeva",
+          "clo-felicia"
+        ]
+      }
     },
     {
       "id": "clo-abobotolegome",
@@ -8213,7 +8753,12 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/abobotolegome/"
+      "url": "https://ghanacommons.org/cloth/abobotolegome/",
+      "linkedFrom": {
+        "related": [
+          "clo-xevivo"
+        ]
+      }
     },
     {
       "id": "clo-xevivo",
@@ -8263,7 +8808,14 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/xevivo/"
+      "url": "https://ghanacommons.org/cloth/xevivo/",
+      "linkedFrom": {
+        "related": [
+          "clo-agbeno-xevi",
+          "clo-abobotolegome",
+          "clo-ewe-plain-cloths"
+        ]
+      }
     },
     {
       "id": "clo-ewe-plain-cloths",
@@ -8319,7 +8871,12 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/ewe-plain-cloths/"
+      "url": "https://ghanacommons.org/cloth/ewe-plain-cloths/",
+      "linkedFrom": {
+        "related": [
+          "clo-xevivo"
+        ]
+      }
     },
     {
       "id": "clo-tsigavo",
@@ -8373,7 +8930,12 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/tsigavo/"
+      "url": "https://ghanacommons.org/cloth/tsigavo/",
+      "linkedFrom": {
+        "related": [
+          "clo-gabati"
+        ]
+      }
     },
     {
       "id": "clo-vumedo",
@@ -8503,7 +9065,12 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/abee-makola/"
+      "url": "https://ghanacommons.org/cloth/abee-makola/",
+      "linkedFrom": {
+        "related": [
+          "clo-kplokowome"
+        ]
+      }
     },
     {
       "id": "clo-shito",
@@ -8560,7 +9127,12 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/shito/"
+      "url": "https://ghanacommons.org/cloth/shito/",
+      "linkedFrom": {
+        "related": [
+          "clo-mako-nyinaa"
+        ]
+      }
     },
     {
       "id": "clo-akpaki-ke-enaano",
@@ -8669,7 +9241,12 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/mango-leaves/"
+      "url": "https://ghanacommons.org/cloth/mango-leaves/",
+      "linkedFrom": {
+        "related": [
+          "clo-awuo-ye"
+        ]
+      }
     },
     {
       "id": "clo-ye-kasa-wu",
@@ -8854,7 +9431,12 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/ludu-dice/"
+      "url": "https://ghanacommons.org/cloth/ludu-dice/",
+      "linkedFrom": {
+        "related": [
+          "clo-lipstick"
+        ]
+      }
     },
     {
       "id": "clo-lipstick",
@@ -8951,7 +9533,12 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/city-hotel/"
+      "url": "https://ghanacommons.org/cloth/city-hotel/",
+      "linkedFrom": {
+        "related": [
+          "clo-lipstick"
+        ]
+      }
     },
     {
       "id": "clo-akosombo-kanea",
@@ -9153,7 +9740,13 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/printex/"
+      "url": "https://ghanacommons.org/cloth/printex/",
+      "linkedFrom": {
+        "related": [
+          "crf-wax-print-making",
+          "wri-waddington-onumah-ilo-textiles-ghana"
+        ]
+      }
     },
     {
       "id": "clo-naming-wax-prints",
@@ -9223,7 +9816,13 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/naming-wax-prints/"
+      "url": "https://ghanacommons.org/cloth/naming-wax-prints/",
+      "linkedFrom": {
+        "related": [
+          "wrd-kaba",
+          "clo-classic-and-contemporary-prints"
+        ]
+      }
     },
     {
       "id": "clo-classic-and-contemporary-prints",
@@ -9278,7 +9877,13 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/classic-and-contemporary-prints/"
+      "url": "https://ghanacommons.org/cloth/classic-and-contemporary-prints/",
+      "linkedFrom": {
+        "related": [
+          "clo-printex",
+          "clo-naming-wax-prints"
+        ]
+      }
     }
   ]
 }

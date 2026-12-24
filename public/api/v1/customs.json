@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "customs",
   "count": 194,
-  "generatedAt": "2026-12-23T23:28:35.545Z",
+  "generatedAt": "2026-12-24T01:31:50.189Z",
   "data": [
     {
       "id": "cus-akan-abadinto",
@@ -99,7 +99,14 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/customs/akan-abadinto/"
+      "url": "https://ghanacommons.org/customs/akan-abadinto/",
+      "linkedFrom": {
+        "related": [
+          "lng-akan",
+          "wrd-outdooring",
+          "wrd-day-name"
+        ]
+      }
     },
     {
       "id": "cus-fante-mother-thanksgiving",
@@ -208,7 +215,13 @@
           "year": "1887"
         }
       ],
-      "url": "https://ghanacommons.org/customs/fante-twins-kottor-krabah/"
+      "url": "https://ghanacommons.org/customs/fante-twins-kottor-krabah/",
+      "linkedFrom": {
+        "related": [
+          "nat-silk-cotton-tree",
+          "lng-fante"
+        ]
+      }
     },
     {
       "id": "cus-asante-bragoro",
@@ -267,7 +280,15 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/customs/asante-bragoro/"
+      "externalIds": {
+        "wikidata": "Q112180356"
+      },
+      "url": "https://ghanacommons.org/customs/asante-bragoro/",
+      "linkedFrom": {
+        "related": [
+          "lif-konadu-yiadom-iii"
+        ]
+      }
     },
     {
       "id": "cus-asante-kyiribra",
@@ -419,7 +440,12 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ga-kpodziemo/"
+      "url": "https://ghanacommons.org/customs/ga-kpodziemo/",
+      "linkedFrom": {
+        "related": [
+          "wrd-outdooring"
+        ]
+      }
     },
     {
       "id": "cus-ga-twin-rites",
@@ -481,7 +507,12 @@
           "year": "1983"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ga-twin-rites/"
+      "url": "https://ghanacommons.org/customs/ga-twin-rites/",
+      "linkedFrom": {
+        "related": [
+          "lng-ga"
+        ]
+      }
     },
     {
       "id": "cus-tema-otufo",
@@ -519,7 +550,14 @@
           "year": "2004"
         }
       ],
-      "url": "https://ghanacommons.org/customs/tema-otufo/"
+      "url": "https://ghanacommons.org/customs/tema-otufo/",
+      "linkedFrom": {
+        "related": [
+          "his-tema-harbour-1961",
+          "pln-tema",
+          "arc-tema-new-town"
+        ]
+      }
     },
     {
       "id": "cus-krobo-dipo",
@@ -586,7 +624,19 @@
           "year": "2004"
         }
       ],
-      "url": "https://ghanacommons.org/customs/krobo-dipo/"
+      "externalIds": {
+        "wikidata": "Q5280019"
+      },
+      "url": "https://ghanacommons.org/customs/krobo-dipo/",
+      "linkedFrom": {
+        "related": [
+          "cus-krobo-customary-marriage",
+          "dnc-klama",
+          "kng-krobo",
+          "kng-konor",
+          "pln-krobo-odumase"
+        ]
+      }
     },
     {
       "id": "cus-efutu-eighth-day-naming",
@@ -621,7 +671,17 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/customs/efutu-eighth-day-naming/"
+      "url": "https://ghanacommons.org/customs/efutu-eighth-day-naming/",
+      "linkedFrom": {
+        "related": [
+          "lng-awutu",
+          "wrd-outdooring",
+          "pln-winneba",
+          "pln-ateitu",
+          "pln-gyahadze",
+          "pln-gyangyanadze"
+        ]
+      }
     },
     {
       "id": "cus-efutu-ndae",
@@ -816,7 +876,14 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ewe-birth-naming/"
+      "url": "https://ghanacommons.org/customs/ewe-birth-naming/",
+      "linkedFrom": {
+        "related": [
+          "lng-ewe",
+          "lng-ho-ewe",
+          "wrd-outdooring"
+        ]
+      }
     },
     {
       "id": "cus-ewe-venovi-rites",
@@ -862,7 +929,12 @@
           "year": "1906"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ewe-venovi-rites/"
+      "url": "https://ghanacommons.org/customs/ewe-venovi-rites/",
+      "linkedFrom": {
+        "related": [
+          "lng-ho-ewe"
+        ]
+      }
     },
     {
       "id": "cus-dodome-tugbewowo",
@@ -950,7 +1022,13 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/customs/klikor-godedegome/"
+      "url": "https://ghanacommons.org/customs/klikor-godedegome/",
+      "linkedFrom": {
+        "related": [
+          "kng-klikor",
+          "pln-klikor"
+        ]
+      }
     },
     {
       "id": "cus-avatime-kusakoko",
@@ -997,7 +1075,13 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/customs/avatime-kusakoko/"
+      "url": "https://ghanacommons.org/customs/avatime-kusakoko/",
+      "linkedFrom": {
+        "related": [
+          "kng-avatime",
+          "lng-avatime"
+        ]
+      }
     },
     {
       "id": "cus-avatime-otu",
@@ -1029,7 +1113,13 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/customs/avatime-otu/"
+      "url": "https://ghanacommons.org/customs/avatime-otu/",
+      "linkedFrom": {
+        "related": [
+          "kng-avatime",
+          "lng-avatime"
+        ]
+      }
     },
     {
       "id": "cus-logba-puberty-rite",
@@ -1062,7 +1152,12 @@
           "year": "2014"
         }
       ],
-      "url": "https://ghanacommons.org/customs/logba-puberty-rite/"
+      "url": "https://ghanacommons.org/customs/logba-puberty-rite/",
+      "linkedFrom": {
+        "related": [
+          "lng-logba"
+        ]
+      }
     },
     {
       "id": "cus-oti-okuoku",
@@ -1258,7 +1353,12 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/customs/dagomba-naming/"
+      "url": "https://ghanacommons.org/customs/dagomba-naming/",
+      "linkedFrom": {
+        "related": [
+          "lng-dagbani"
+        ]
+      }
     },
     {
       "id": "cus-dagomba-facial-marks",
@@ -1344,7 +1444,12 @@
           "year": "2004"
         }
       ],
-      "url": "https://ghanacommons.org/customs/dagomba-girl-fostering/"
+      "url": "https://ghanacommons.org/customs/dagomba-girl-fostering/",
+      "linkedFrom": {
+        "related": [
+          "nat-kola-tree"
+        ]
+      }
     },
     {
       "id": "cus-zongo-muslim-naming",
@@ -1395,7 +1500,16 @@
           "year": "2015"
         }
       ],
-      "url": "https://ghanacommons.org/customs/zongo-muslim-naming/"
+      "url": "https://ghanacommons.org/customs/zongo-muslim-naming/",
+      "linkedFrom": {
+        "related": [
+          "kng-sarkin-zongo",
+          "lng-hausa",
+          "lng-arabic",
+          "lng-ajami",
+          "wrd-zongo"
+        ]
+      }
     },
     {
       "id": "cus-kasena-ling-puga",
@@ -1477,7 +1591,12 @@
           "year": "1920"
         }
       ],
-      "url": "https://ghanacommons.org/customs/kasena-seem/"
+      "url": "https://ghanacommons.org/customs/kasena-seem/",
+      "linkedFrom": {
+        "related": [
+          "nat-guinea-fowl"
+        ]
+      }
     },
     {
       "id": "cus-kasena-ting-daro",
@@ -1587,7 +1706,12 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/customs/kasena-nankana-chuchuru/"
+      "url": "https://ghanacommons.org/customs/kasena-nankana-chuchuru/",
+      "linkedFrom": {
+        "related": [
+          "wrd-spirit-child"
+        ]
+      }
     },
     {
       "id": "cus-bulsa-pobsika",
@@ -1684,7 +1808,12 @@
           "license": "No licence stated. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/customs/bulsa-birth/"
+      "url": "https://ghanacommons.org/customs/bulsa-birth/",
+      "linkedFrom": {
+        "related": [
+          "nat-shea-tree"
+        ]
+      }
     },
     {
       "id": "cus-bulsa-segrika",
@@ -1734,7 +1863,12 @@
           "license": "No licence stated. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/customs/bulsa-segrika/"
+      "url": "https://ghanacommons.org/customs/bulsa-segrika/",
+      "linkedFrom": {
+        "related": [
+          "lng-buli"
+        ]
+      }
     },
     {
       "id": "cus-bulsa-twins",
@@ -1776,7 +1910,12 @@
           "license": "No licence stated. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/customs/bulsa-twins/"
+      "url": "https://ghanacommons.org/customs/bulsa-twins/",
+      "linkedFrom": {
+        "related": [
+          "lng-buli"
+        ]
+      }
     },
     {
       "id": "cus-bulsa-new-moon-child",
@@ -1844,7 +1983,12 @@
           "year": "1932"
         }
       ],
-      "url": "https://ghanacommons.org/customs/kusasi-birth/"
+      "url": "https://ghanacommons.org/customs/kusasi-birth/",
+      "linkedFrom": {
+        "related": [
+          "nat-dawadawa-tree"
+        ]
+      }
     },
     {
       "id": "cus-kusasi-naming",
@@ -1881,7 +2025,12 @@
           "year": "1932"
         }
       ],
-      "url": "https://ghanacommons.org/customs/kusasi-naming/"
+      "url": "https://ghanacommons.org/customs/kusasi-naming/",
+      "linkedFrom": {
+        "related": [
+          "lng-kusaal"
+        ]
+      }
     },
     {
       "id": "cus-dagaaba-ba-baropua",
@@ -1922,7 +2071,12 @@
           "year": "1932"
         }
       ],
-      "url": "https://ghanacommons.org/customs/dagaaba-ba-baropua/"
+      "url": "https://ghanacommons.org/customs/dagaaba-ba-baropua/",
+      "linkedFrom": {
+        "related": [
+          "nat-guinea-fowl"
+        ]
+      }
     },
     {
       "id": "cus-dagaaba-birth",
@@ -1989,7 +2143,13 @@
           "year": "1932"
         }
       ],
-      "url": "https://ghanacommons.org/customs/dagaaba-child-stealing/"
+      "url": "https://ghanacommons.org/customs/dagaaba-child-stealing/",
+      "linkedFrom": {
+        "related": [
+          "nat-shea-tree",
+          "nat-dawadawa-tree"
+        ]
+      }
     },
     {
       "id": "cus-dagaaba-segera-naming",
@@ -2024,7 +2184,12 @@
           "year": "1932"
         }
       ],
-      "url": "https://ghanacommons.org/customs/dagaaba-segera-naming/"
+      "url": "https://ghanacommons.org/customs/dagaaba-segera-naming/",
+      "linkedFrom": {
+        "related": [
+          "lng-dagaare"
+        ]
+      }
     },
     {
       "id": "cus-sissala-pregnancy-water",
@@ -2062,7 +2227,13 @@
           "year": "1932"
         }
       ],
-      "url": "https://ghanacommons.org/customs/sissala-pregnancy-water/"
+      "url": "https://ghanacommons.org/customs/sissala-pregnancy-water/",
+      "linkedFrom": {
+        "related": [
+          "nat-dawadawa-tree",
+          "nat-guinea-fowl"
+        ]
+      }
     },
     {
       "id": "cus-sissala-roof-rite",
@@ -2139,7 +2310,12 @@
           "year": "1932"
         }
       ],
-      "url": "https://ghanacommons.org/customs/lobi-sixth-day-outing/"
+      "url": "https://ghanacommons.org/customs/lobi-sixth-day-outing/",
+      "linkedFrom": {
+        "related": [
+          "lng-lobi"
+        ]
+      }
     },
     {
       "id": "cus-konkomba-birth-naming",
@@ -2194,7 +2370,12 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/customs/konkomba-birth-naming/"
+      "url": "https://ghanacommons.org/customs/konkomba-birth-naming/",
+      "linkedFrom": {
+        "related": [
+          "lng-konkomba"
+        ]
+      }
     },
     {
       "id": "cus-konkomba-coming-of-age",
@@ -2311,7 +2492,13 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/customs/akan-bronya/"
+      "url": "https://ghanacommons.org/customs/akan-bronya/",
+      "linkedFrom": {
+        "related": [
+          "cus-nankani-christmas",
+          "cus-akan-oware"
+        ]
+      }
     },
     {
       "id": "cus-nankani-christmas",
@@ -2404,7 +2591,14 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/customs/watch-night/"
+      "url": "https://ghanacommons.org/customs/watch-night/",
+      "linkedFrom": {
+        "related": [
+          "cus-charismatic-prayer-meetings",
+          "cus-fante-ebibindwom",
+          "wri-agyei-crossing-the-year"
+        ]
+      }
     },
     {
       "id": "cus-hausa-zongo-sallah",
@@ -2490,7 +2684,19 @@
           "year": "2016"
         }
       ],
-      "url": "https://ghanacommons.org/customs/hausa-zongo-sallah/"
+      "url": "https://ghanacommons.org/customs/hausa-zongo-sallah/",
+      "linkedFrom": {
+        "related": [
+          "rec-aodl-eid-parade-kumasi-2011",
+          "rec-aodl-alternative-eid-kumasi-2011",
+          "cus-hausa-zongo-madandala",
+          "cus-ghana-ramadan",
+          "lif-osman-sharubutu",
+          "kng-sarkin-zongo",
+          "nat-horse",
+          "wrd-zongo"
+        ]
+      }
     },
     {
       "id": "cus-hausa-zongo-madandala",
@@ -2523,7 +2729,13 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/customs/hausa-zongo-madandala/"
+      "url": "https://ghanacommons.org/customs/hausa-zongo-madandala/",
+      "linkedFrom": {
+        "related": [
+          "cus-hausa-zongo-sallah",
+          "wrd-zongo"
+        ]
+      }
     },
     {
       "id": "cus-independence-day-parade",
@@ -2583,7 +2795,22 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/customs/independence-day-parade/"
+      "url": "https://ghanacommons.org/customs/independence-day-parade/",
+      "linkedFrom": {
+        "related": [
+          "cus-republic-day",
+          "cus-founders-day",
+          "cus-cadet-corps",
+          "mus-gold-coast-regiment-band",
+          "lif-kwame-nkrumah",
+          "lif-jerry-rawlings",
+          "his-independence-day",
+          "arc-tema-community-one",
+          "wri-lentz-ghana-national-days",
+          "wri-lentz-performing-the-nation",
+          "wri-lentz-schmitz-ghana-at-60-upper-west"
+        ]
+      }
     },
     {
       "id": "cus-republic-day",
@@ -2618,7 +2845,26 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/customs/republic-day/"
+      "externalIds": {
+        "wikidata": "Q111750104"
+      },
+      "url": "https://ghanacommons.org/customs/republic-day/",
+      "linkedFrom": {
+        "related": [
+          "cus-independence-day-parade",
+          "cus-founders-day",
+          "mus-guy-warren",
+          "lif-kwame-nkrumah",
+          "lif-kofi-antubam",
+          "lif-kofi-ghanaba",
+          "lif-theresa-kufuor",
+          "his-republic-1960",
+          "his-occupy-flagstaff-house-2014",
+          "mny-republic-stamps-1960",
+          "prs-ghana-news-agency",
+          "wri-lentz-ghana-national-days"
+        ]
+      }
     },
     {
       "id": "cus-founders-day",
@@ -2653,7 +2899,25 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/customs/founders-day/"
+      "url": "https://ghanacommons.org/customs/founders-day/",
+      "linkedFrom": {
+        "related": [
+          "rec-2023-mfantsipim-story",
+          "cus-independence-day-parade",
+          "cus-republic-day",
+          "lif-kwame-nkrumah",
+          "lif-ako-adjei",
+          "lif-edward-akufo-addo",
+          "lif-william-ofori-atta",
+          "lif-obetsebi-lamptey",
+          "lif-john-atta-mills",
+          "his-first-republic",
+          "his-occupy-julorbi-house-2023",
+          "mny-republic-stamps-1960",
+          "wri-lentz-ghana-national-days",
+          "wri-guggisberg-founder-of-achimota-1945"
+        ]
+      }
     },
     {
       "id": "cus-church-harvest",
@@ -2713,7 +2977,12 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/customs/church-harvest/"
+      "url": "https://ghanacommons.org/customs/church-harvest/",
+      "linkedFrom": {
+        "related": [
+          "wri-shaibu-church-fundraising"
+        ]
+      }
     },
     {
       "id": "cus-akan-awoda",
@@ -2785,7 +3054,13 @@
           "year": "2002"
         }
       ],
-      "url": "https://ghanacommons.org/customs/akan-awoda/"
+      "url": "https://ghanacommons.org/customs/akan-awoda/",
+      "linkedFrom": {
+        "related": [
+          "cus-ewe-amesi-wodzi-dzoda",
+          "wri-agyeman-akan-musical-games"
+        ]
+      }
     },
     {
       "id": "cus-ewe-amesi-wodzi-dzoda",
@@ -2838,7 +3113,15 @@
           "year": "2002"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ewe-amesi-wodzi-dzoda/"
+      "url": "https://ghanacommons.org/customs/ewe-amesi-wodzi-dzoda/",
+      "linkedFrom": {
+        "related": [
+          "cus-akan-awoda",
+          "cus-ewe-devi-metsitsiwo",
+          "gam-amesi-wodzi-dzoda",
+          "wri-amlor-ewe-play-games"
+        ]
+      }
     },
     {
       "id": "cus-akan-oware",
@@ -2935,7 +3218,18 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/customs/akan-oware/"
+      "externalIds": {
+        "wikidata": "Q575620"
+      },
+      "url": "https://ghanacommons.org/customs/akan-oware/",
+      "linkedFrom": {
+        "related": [
+          "cus-akan-bronya",
+          "cus-akan-dame",
+          "gam-oware",
+          "wri-mariwah-akan-games"
+        ]
+      }
     },
     {
       "id": "cus-akan-ampe",
@@ -2994,7 +3288,17 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/customs/akan-ampe/"
+      "url": "https://ghanacommons.org/customs/akan-ampe/",
+      "linkedFrom": {
+        "related": [
+          "cus-akan-antoakyire",
+          "cus-akan-teele",
+          "cus-chaskele",
+          "gam-ampe",
+          "wri-mariwah-akan-games",
+          "wri-owusu-alikoto"
+        ]
+      }
     },
     {
       "id": "cus-akan-antoakyire",
@@ -3061,7 +3365,20 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/customs/akan-antoakyire/"
+      "externalIds": {
+        "wikidata": "Q142101977"
+      },
+      "url": "https://ghanacommons.org/customs/akan-antoakyire/",
+      "linkedFrom": {
+        "related": [
+          "cus-akan-ampe",
+          "cus-ewe-dae-de-megbe",
+          "cus-akan-sansankroma",
+          "cus-akan-dua-o-dua",
+          "gam-antoakyire",
+          "wri-agyeman-akan-musical-games"
+        ]
+      }
     },
     {
       "id": "cus-ewe-dae-de-megbe",
@@ -3096,7 +3413,15 @@
           "year": "2016"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ewe-dae-de-megbe/"
+      "url": "https://ghanacommons.org/customs/ewe-dae-de-megbe/",
+      "linkedFrom": {
+        "related": [
+          "cus-akan-antoakyire",
+          "gam-antoakyire",
+          "gam-dae-de-megbe",
+          "wri-amlor-ewe-play-games"
+        ]
+      }
     },
     {
       "id": "cus-akan-sansankroma",
@@ -3159,7 +3484,14 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/customs/akan-sansankroma/"
+      "url": "https://ghanacommons.org/customs/akan-sansankroma/",
+      "linkedFrom": {
+        "related": [
+          "cus-akan-ahyehyeaba",
+          "gam-sansankroma",
+          "wri-mariwah-akan-games"
+        ]
+      }
     },
     {
       "id": "cus-akan-dame",
@@ -3201,7 +3533,14 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/customs/akan-dame/"
+      "url": "https://ghanacommons.org/customs/akan-dame/",
+      "linkedFrom": {
+        "related": [
+          "cus-akan-oware",
+          "gam-dame",
+          "wri-mariwah-akan-games"
+        ]
+      }
     },
     {
       "id": "cus-akan-teele",
@@ -3244,7 +3583,15 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/customs/akan-teele/"
+      "url": "https://ghanacommons.org/customs/akan-teele/",
+      "linkedFrom": {
+        "related": [
+          "cus-akan-ampe",
+          "cus-akan-adenkum",
+          "gam-teele",
+          "wri-mariwah-akan-games"
+        ]
+      }
     },
     {
       "id": "cus-akan-adenkum",
@@ -3286,7 +3633,13 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/customs/akan-adenkum/"
+      "url": "https://ghanacommons.org/customs/akan-adenkum/",
+      "linkedFrom": {
+        "related": [
+          "gam-adenkum",
+          "wri-mariwah-akan-games"
+        ]
+      }
     },
     {
       "id": "cus-akan-ahyehyeaba",
@@ -3331,7 +3684,13 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/customs/akan-ahyehyeaba/"
+      "url": "https://ghanacommons.org/customs/akan-ahyehyeaba/",
+      "linkedFrom": {
+        "related": [
+          "gam-ahyehyeaba",
+          "wri-mariwah-akan-games"
+        ]
+      }
     },
     {
       "id": "cus-akan-dua-o-dua",
@@ -3373,7 +3732,13 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/customs/akan-dua-o-dua/"
+      "url": "https://ghanacommons.org/customs/akan-dua-o-dua/",
+      "linkedFrom": {
+        "related": [
+          "gam-dua-o-dua",
+          "wri-agyeman-akan-musical-games"
+        ]
+      }
     },
     {
       "id": "cus-ewe-ka-asi-atiasimake",
@@ -3418,7 +3783,14 @@
           "year": "2016"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ewe-ka-asi-atiasimake/"
+      "url": "https://ghanacommons.org/customs/ewe-ka-asi-atiasimake/",
+      "linkedFrom": {
+        "related": [
+          "cus-ewe-sibesibe",
+          "gam-ka-asi-ati-asimake",
+          "wri-amlor-ewe-play-games"
+        ]
+      }
     },
     {
       "id": "cus-ewe-sibesibe",
@@ -3464,7 +3836,15 @@
           "year": "2016"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ewe-sibesibe/"
+      "url": "https://ghanacommons.org/customs/ewe-sibesibe/",
+      "linkedFrom": {
+        "related": [
+          "cus-ewe-ka-asi-atiasimake",
+          "cus-ga-pilolo",
+          "gam-sibesibe",
+          "wri-amlor-ewe-play-games"
+        ]
+      }
     },
     {
       "id": "cus-ewe-devi-metsitsiwo",
@@ -3504,7 +3884,14 @@
           "year": "2016"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ewe-devi-metsitsiwo/"
+      "url": "https://ghanacommons.org/customs/ewe-devi-metsitsiwo/",
+      "linkedFrom": {
+        "related": [
+          "cus-ewe-gbotokrolo",
+          "gam-devi-metsitsiwo",
+          "wri-amlor-ewe-play-games"
+        ]
+      }
     },
     {
       "id": "cus-ewe-gbotokrolo",
@@ -3551,7 +3938,12 @@
           "year": "2016"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ewe-gbotokrolo/"
+      "url": "https://ghanacommons.org/customs/ewe-gbotokrolo/",
+      "linkedFrom": {
+        "related": [
+          "wri-amlor-ewe-play-games"
+        ]
+      }
     },
     {
       "id": "cus-ga-pilolo",
@@ -3600,7 +3992,19 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ga-pilolo/"
+      "externalIds": {
+        "wikidata": "Q28130227"
+      },
+      "url": "https://ghanacommons.org/customs/ga-pilolo/",
+      "linkedFrom": {
+        "related": [
+          "cus-ewe-sibesibe",
+          "cus-ga-alikoto",
+          "cus-chaskele",
+          "gam-pilolo",
+          "wri-owusu-alikoto"
+        ]
+      }
     },
     {
       "id": "cus-ga-alikoto",
@@ -3638,7 +4042,17 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ga-alikoto/"
+      "externalIds": {
+        "wikidata": "Q142101023"
+      },
+      "url": "https://ghanacommons.org/customs/ga-alikoto/",
+      "linkedFrom": {
+        "related": [
+          "cus-ga-pilolo",
+          "gam-alikoto",
+          "wri-owusu-alikoto"
+        ]
+      }
     },
     {
       "id": "cus-chaskele",
@@ -3685,7 +4099,15 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/customs/chaskele/"
+      "externalIds": {
+        "wikidata": "Q62030572"
+      },
+      "url": "https://ghanacommons.org/customs/chaskele/",
+      "linkedFrom": {
+        "related": [
+          "gam-chaskele"
+        ]
+      }
     },
     {
       "id": "cus-akan-anansesem",
@@ -3756,7 +4178,41 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/customs/akan-anansesem/"
+      "url": "https://ghanacommons.org/customs/akan-anansesem/",
+      "linkedFrom": {
+        "related": [
+          "rec-2026-ekumfi-atwa-kodzi-part-3",
+          "rec-librivox-barker-01-how-we-got-the-name-spider-tales",
+          "rec-librivox-barker-02-how-wisdom-became-the-property-of-the-hu",
+          "rec-librivox-barker-03-anansi-and-nothing",
+          "rec-librivox-barker-04-thunder-and-anansi",
+          "rec-librivox-barker-06-tit-for-tat",
+          "rec-librivox-barker-11-anansi-and-the-blind-fisherman",
+          "rec-librivox-barker-17-honourable-minu",
+          "rec-2021-ananse-why-the-vulture-is-on-the-middens",
+          "rec-2021-ananse-when-the-vulture-speaks-with-the-hyena",
+          "rec-2014-all-stories-belong-to-ananse",
+          "rec-2012-nana-ampadu-hunter-with-two-wives",
+          "rec-2023-mta-tete-adankomasem",
+          "rec-2011-ambolley-kwaku-ananse",
+          "rec-librivox-barker-05-why-the-lizard-continually-moves-his",
+          "rec-librivox-barker-07-why-white-ants-always-harm-man-s",
+          "rec-librivox-barker-08-the-squirrel-and-the-spider",
+          "rec-librivox-barker-09-why-we-see-ants-carrying-bundles-as-big",
+          "rec-librivox-barker-10-why-spiders-are-always-found-in-the",
+          "rec-librivox-barker-13-the-grinding-stone-that-ground-flour-by",
+          "rec-librivox-barker-16-how-beasts-and-serpents-first-came-into",
+          "rec-librivox-barker-18-why-the-moon-and-the-stars-receive",
+          "rec-librivox-barker-30-to-lose-an-elephant-for-the-sake-of-a",
+          "cus-ewedome-glitoto",
+          "cus-dagaaba-badere-senselma",
+          "flm-no-tears-for-ananse",
+          "lif-efua-sutherland",
+          "nat-spider",
+          "clo-ananse-ntentan-print",
+          "wri-mireku-gyimah-akan-folktale"
+        ]
+      }
     },
     {
       "id": "cus-ewedome-glitoto",
@@ -3823,7 +4279,19 @@
           "license": "Licence not stated in the copy read. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/customs/ewedome-glitoto/"
+      "url": "https://ghanacommons.org/customs/ewedome-glitoto/",
+      "linkedFrom": {
+        "related": [
+          "rec-2005-verba-africana-headless-crabs",
+          "rec-2005-verba-africana-jealous-twins",
+          "rec-2015-loc-ewe-storytellers",
+          "rec-2023-ewe-storytelling-sessions",
+          "cus-akan-anansesem",
+          "cus-ewe-amanie",
+          "wri-gbagbo-elder-ewe-dome-storytelling",
+          "wri-agawu-communal-ethos"
+        ]
+      }
     },
     {
       "id": "cus-ewe-amanie",
@@ -3865,7 +4333,13 @@
           "license": "Licence not stated in the copy read. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/customs/ewe-amanie/"
+      "url": "https://ghanacommons.org/customs/ewe-amanie/",
+      "linkedFrom": {
+        "related": [
+          "cus-ewedome-glitoto",
+          "wri-agawu-communal-ethos"
+        ]
+      }
     },
     {
       "id": "cus-dagomba-salinli",
@@ -3933,7 +4407,13 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/customs/dagomba-salinli/"
+      "url": "https://ghanacommons.org/customs/dagomba-salinli/",
+      "linkedFrom": {
+        "related": [
+          "cus-dagaaba-badere-senselma",
+          "wri-abu-dagbamba-folktales"
+        ]
+      }
     },
     {
       "id": "cus-dagaaba-badere-senselma",
@@ -3987,7 +4467,14 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/customs/dagaaba-badere-senselma/"
+      "url": "https://ghanacommons.org/customs/dagaaba-badere-senselma/",
+      "linkedFrom": {
+        "related": [
+          "cus-akan-anansesem",
+          "cus-dagomba-salinli",
+          "wri-angsongna-badere-trickster"
+        ]
+      }
     },
     {
       "id": "cus-dagaaba-pito-drinking",
@@ -4051,7 +4538,15 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/customs/dagaaba-pito-drinking/"
+      "url": "https://ghanacommons.org/customs/dagaaba-pito-drinking/",
+      "linkedFrom": {
+        "related": [
+          "cus-dagaaba-frafra-joking",
+          "cus-gold-coast-palm-wine-sharing",
+          "pln-daazio",
+          "wri-lobnibe-drinking-pito"
+        ]
+      }
     },
     {
       "id": "cus-dagaaba-frafra-joking",
@@ -4099,7 +4594,14 @@
           "year": "2000"
         }
       ],
-      "url": "https://ghanacommons.org/customs/dagaaba-frafra-joking/"
+      "url": "https://ghanacommons.org/customs/dagaaba-frafra-joking/",
+      "linkedFrom": {
+        "related": [
+          "cus-dagaaba-pito-drinking",
+          "wrd-joking-relations",
+          "wri-wegru-dagaaba-frafra-joking"
+        ]
+      }
     },
     {
       "id": "cus-shs-homo-night",
@@ -4157,7 +4659,17 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/customs/shs-homo-night/"
+      "url": "https://ghanacommons.org/customs/shs-homo-night/",
+      "linkedFrom": {
+        "related": [
+          "cus-cadet-corps",
+          "cus-nsmq",
+          "sch-mfantsipim-school",
+          "wrd-chop-box",
+          "wrd-senior",
+          "wri-botchway-homoing"
+        ]
+      }
     },
     {
       "id": "cus-cadet-corps",
@@ -4200,7 +4712,19 @@
           "license": "No licence stated. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/customs/cadet-corps/"
+      "url": "https://ghanacommons.org/customs/cadet-corps/",
+      "linkedFrom": {
+        "related": [
+          "cus-shs-homo-night",
+          "sch-achimota-school",
+          "sch-accra-academy",
+          "sch-mfantsipim-school",
+          "sch-wesley-girls-senior-high-school",
+          "sch-adisadel-college",
+          "sch-st-augustines-college",
+          "sch-ghana-senior-high-technical-school"
+        ]
+      }
     },
     {
       "id": "cus-nsmq",
@@ -4245,7 +4769,31 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/customs/nsmq/"
+      "url": "https://ghanacommons.org/customs/nsmq/",
+      "linkedFrom": {
+        "related": [
+          "rec-2023-nsmq-grand-finale",
+          "lif-marian-ewurama-addy",
+          "lif-elsie-effah-kaufmann",
+          "lif-eureka-emefa-adomako",
+          "sch-presbyterian-boys-senior-high-school",
+          "sch-st-thomas-aquinas-senior-high-school",
+          "sch-aburi-girls-senior-high-school",
+          "sch-krobo-girls-senior-high-school",
+          "sch-pope-john-senior-high-school-and-minor-seminary",
+          "sch-mfantsipim-school",
+          "sch-adisadel-college",
+          "sch-st-augustines-college",
+          "sch-ghana-senior-high-technical-school",
+          "sch-prempeh-college",
+          "sch-keta-senior-high-technical-school",
+          "sch-kpando-senior-high-school",
+          "sch-tamale-senior-high-school",
+          "sch-tamale-islamic-science-senior-high-school",
+          "sch-walewale-senior-high-technical-school",
+          "sch-nalerigu-senior-high-school"
+        ]
+      }
     },
     {
       "id": "cus-gold-coast-palm-wine-sharing",
@@ -4298,7 +4846,13 @@
           "year": "2014"
         }
       ],
-      "url": "https://ghanacommons.org/customs/gold-coast-palm-wine-sharing/"
+      "url": "https://ghanacommons.org/customs/gold-coast-palm-wine-sharing/",
+      "linkedFrom": {
+        "related": [
+          "nat-oil-palm",
+          "wri-akyeampong-ntewusu-rum-gin-maize"
+        ]
+      }
     },
     {
       "id": "cus-akan-ayie",
@@ -4407,7 +4961,25 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/customs/akan-ayie/"
+      "url": "https://ghanacommons.org/customs/akan-ayie/",
+      "linkedFrom": {
+        "related": [
+          "rec-adowa-funeral-group-2020",
+          "cus-asante-kuna",
+          "cus-kwahu-funeral",
+          "dnc-adowa",
+          "dnc-dancing-pallbearers",
+          "wrd-greet",
+          "wrd-funeral",
+          "clo-funeral-kente",
+          "clo-adinkra-funeral-colours",
+          "clo-wadoe-nti",
+          "clo-obaatampa-wode-yen-gyaa-hwan",
+          "clo-ama-serwaa",
+          "clo-se-asa",
+          "clo-mede-me-se"
+        ]
+      }
     },
     {
       "id": "cus-asante-kuna",
@@ -4462,7 +5034,14 @@
           "year": "1992"
         }
       ],
-      "url": "https://ghanacommons.org/customs/asante-kuna/"
+      "url": "https://ghanacommons.org/customs/asante-kuna/",
+      "linkedFrom": {
+        "related": [
+          "cus-akan-ayie",
+          "cus-asante-kuna-awadie",
+          "nat-brimstone-tree"
+        ]
+      }
     },
     {
       "id": "cus-kwahu-funeral",
@@ -4517,7 +5096,14 @@
           "year": "2000"
         }
       ],
-      "url": "https://ghanacommons.org/customs/kwahu-funeral/"
+      "url": "https://ghanacommons.org/customs/kwahu-funeral/",
+      "linkedFrom": {
+        "related": [
+          "cus-akan-ayie",
+          "dnc-adowa",
+          "wrd-funeral"
+        ]
+      }
     },
     {
       "id": "cus-ga-yala",
@@ -4589,7 +5175,12 @@
           "license": "Record text; image CC0"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ga-yala/"
+      "url": "https://ghanacommons.org/customs/ga-yala/",
+      "linkedFrom": {
+        "related": [
+          "lif-seth-kane-kwei"
+        ]
+      }
     },
     {
       "id": "cus-anlo-funeral",
@@ -4667,7 +5258,15 @@
           "license": "Open access"
         }
       ],
-      "url": "https://ghanacommons.org/customs/anlo-funeral/"
+      "url": "https://ghanacommons.org/customs/anlo-funeral/",
+      "linkedFrom": {
+        "related": [
+          "cus-anlo-ahowowo",
+          "dnc-agbadza",
+          "kng-anlo",
+          "wrd-funeral"
+        ]
+      }
     },
     {
       "id": "cus-anlo-ahowowo",
@@ -4727,7 +5326,12 @@
           "year": "1989"
         }
       ],
-      "url": "https://ghanacommons.org/customs/anlo-ahowowo/"
+      "url": "https://ghanacommons.org/customs/anlo-ahowowo/",
+      "linkedFrom": {
+        "related": [
+          "cus-anlo-funeral"
+        ]
+      }
     },
     {
       "id": "cus-dagomba-funeral",
@@ -4791,7 +5395,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/customs/dagomba-funeral/"
+      "url": "https://ghanacommons.org/customs/dagomba-funeral/",
+      "linkedFrom": {
+        "related": [
+          "rec-2019-joynews-yaa-naa-andani-funeral",
+          "wrd-funeral",
+          "clo-gbagno"
+        ]
+      }
     },
     {
       "id": "cus-sisaala-funeral",
@@ -4926,7 +5537,13 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/customs/dagaaba-funeral/"
+      "url": "https://ghanacommons.org/customs/dagaaba-funeral/",
+      "linkedFrom": {
+        "related": [
+          "rec-aubeuf-dagara-gyil-funeral-hiineteng-2015",
+          "mus-gyil"
+        ]
+      }
     },
     {
       "id": "cus-builsa-funeral",
@@ -4978,7 +5595,12 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/customs/builsa-funeral/"
+      "url": "https://ghanacommons.org/customs/builsa-funeral/",
+      "linkedFrom": {
+        "related": [
+          "kng-sandema"
+        ]
+      }
     },
     {
       "id": "cus-frafra-funeral",
@@ -5160,7 +5782,20 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/customs/mamprusi-gambaga-sanctuary/"
+      "url": "https://ghanacommons.org/customs/mamprusi-gambaga-sanctuary/",
+      "linkedFrom": {
+        "related": [
+          "cus-akan-bayie",
+          "flm-cursed-ones",
+          "flm-witches-of-gambaga",
+          "lif-yaba-badoe",
+          "lif-lordina-mahama",
+          "kng-mamprugu",
+          "wri-riedel-sanctuaries-witch-hunt",
+          "wri-amnesty-branded-for-life",
+          "wri-ncce-witchcraft-human-rights"
+        ]
+      }
     },
     {
       "id": "cus-konkomba-gnani-tindang",
@@ -5218,7 +5853,13 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/customs/konkomba-gnani-tindang/"
+      "url": "https://ghanacommons.org/customs/konkomba-gnani-tindang/",
+      "linkedFrom": {
+        "related": [
+          "wri-riedel-sanctuaries-witch-hunt",
+          "wri-amnesty-branded-for-life"
+        ]
+      }
     },
     {
       "id": "cus-nanumba-kukuo-sanctuary",
@@ -5262,7 +5903,13 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/customs/nanumba-kukuo-sanctuary/"
+      "url": "https://ghanacommons.org/customs/nanumba-kukuo-sanctuary/",
+      "linkedFrom": {
+        "related": [
+          "wri-riedel-sanctuaries-witch-hunt",
+          "wri-amnesty-branded-for-life"
+        ]
+      }
     },
     {
       "id": "cus-dagomba-kpatinga-sanctuary",
@@ -5306,7 +5953,13 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/customs/dagomba-kpatinga-sanctuary/"
+      "url": "https://ghanacommons.org/customs/dagomba-kpatinga-sanctuary/",
+      "linkedFrom": {
+        "related": [
+          "wri-riedel-sanctuaries-witch-hunt",
+          "wri-amnesty-branded-for-life"
+        ]
+      }
     },
     {
       "id": "cus-talensi-tonnaab",
@@ -5377,7 +6030,15 @@
           "year": "2009"
         }
       ],
-      "url": "https://ghanacommons.org/customs/talensi-tonnaab/"
+      "externalIds": {
+        "wikidata": "Q16734176"
+      },
+      "url": "https://ghanacommons.org/customs/talensi-tonnaab/",
+      "linkedFrom": {
+        "related": [
+          "wri-dawson-shrines-in-africa"
+        ]
+      }
     },
     {
       "id": "cus-akan-nana-tongo",
@@ -5440,7 +6101,13 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/customs/akan-nana-tongo/"
+      "url": "https://ghanacommons.org/customs/akan-nana-tongo/",
+      "linkedFrom": {
+        "related": [
+          "mus-folk-music-of-ghana",
+          "lif-jb-danquah"
+        ]
+      }
     },
     {
       "id": "cus-konkomba-utindaan",
@@ -5512,7 +6179,15 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/customs/konkomba-utindaan/"
+      "url": "https://ghanacommons.org/customs/konkomba-utindaan/",
+      "linkedFrom": {
+        "related": [
+          "kng-konkomba-nanumba-war",
+          "nat-baobab",
+          "pln-chagbani",
+          "wri-dawson-shrines-in-africa"
+        ]
+      }
     },
     {
       "id": "cus-kasena-paga-crocodiles",
@@ -5565,7 +6240,13 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/customs/kasena-paga-crocodiles/"
+      "url": "https://ghanacommons.org/customs/kasena-paga-crocodiles/",
+      "linkedFrom": {
+        "related": [
+          "kng-paga",
+          "nat-west-african-crocodile"
+        ]
+      }
     },
     {
       "id": "cus-sissala-nyibivian-crocodiles",
@@ -5597,7 +6278,13 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/customs/sissala-nyibivian-crocodiles/"
+      "url": "https://ghanacommons.org/customs/sissala-nyibivian-crocodiles/",
+      "linkedFrom": {
+        "related": [
+          "kng-tumu",
+          "nat-west-african-crocodile"
+        ]
+      }
     },
     {
       "id": "cus-nankani-tingani",
@@ -5926,7 +6613,14 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/customs/dagaaba-tengan/"
+      "url": "https://ghanacommons.org/customs/dagaaba-tengan/",
+      "linkedFrom": {
+        "related": [
+          "cus-birifor-shrines",
+          "arc-dagaaba-flat-roof-house",
+          "wri-dawson-shrines-in-africa"
+        ]
+      }
     },
     {
       "id": "cus-sissala-tebuo",
@@ -6044,7 +6738,15 @@
           "year": "1999"
         }
       ],
-      "url": "https://ghanacommons.org/customs/anlo-mawu-trowo/"
+      "url": "https://ghanacommons.org/customs/anlo-mawu-trowo/",
+      "linkedFrom": {
+        "related": [
+          "kng-anlo",
+          "nat-keta-lagoon",
+          "wri-nukunya-afa-divination",
+          "wri-wright-ewe-religion-klikor"
+        ]
+      }
     },
     {
       "id": "cus-anlo-afa",
@@ -6107,7 +6809,14 @@
           "year": "1969"
         }
       ],
-      "url": "https://ghanacommons.org/customs/anlo-afa/"
+      "url": "https://ghanacommons.org/customs/anlo-afa/",
+      "linkedFrom": {
+        "related": [
+          "rec-agbadza-11",
+          "dnc-afa",
+          "wri-nukunya-afa-divination"
+        ]
+      }
     },
     {
       "id": "cus-ewe-yewe",
@@ -6175,7 +6884,14 @@
           "license": "No licence stated. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/customs/ewe-yewe/"
+      "url": "https://ghanacommons.org/customs/ewe-yewe/",
+      "linkedFrom": {
+        "related": [
+          "mus-ageshe",
+          "pln-nogokpo",
+          "wri-wright-ewe-religion-klikor"
+        ]
+      }
     },
     {
       "id": "cus-ewe-mami-water",
@@ -6216,7 +6932,13 @@
           "year": "1999"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ewe-mami-water/"
+      "url": "https://ghanacommons.org/customs/ewe-mami-water/",
+      "linkedFrom": {
+        "related": [
+          "nat-the-sea",
+          "wri-wright-ewe-religion-klikor"
+        ]
+      }
     },
     {
       "id": "cus-ewe-brekete",
@@ -6324,7 +7046,14 @@
           "year": "2015"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ewe-trokosi/"
+      "url": "https://ghanacommons.org/customs/ewe-trokosi/",
+      "linkedFrom": {
+        "related": [
+          "lif-juliana-dogbadzi",
+          "wri-gedzi-trokosi-culture-law",
+          "wri-asomah-trokosi-rights"
+        ]
+      }
     },
     {
       "id": "cus-ga-wulomo-jemawoji",
@@ -6395,7 +7124,13 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ga-wulomo-jemawoji/"
+      "url": "https://ghanacommons.org/customs/ga-wulomo-jemawoji/",
+      "linkedFrom": {
+        "related": [
+          "kng-ga-state",
+          "wri-odotei-external-influences-ga"
+        ]
+      }
     },
     {
       "id": "cus-ga-ban-on-drumming",
@@ -6447,7 +7182,13 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ga-ban-on-drumming/"
+      "url": "https://ghanacommons.org/customs/ga-ban-on-drumming/",
+      "linkedFrom": {
+        "related": [
+          "kng-ga-state",
+          "wri-goshadze-noise-silence-makes"
+        ]
+      }
     },
     {
       "id": "cus-asante-onyame",
@@ -6525,7 +7266,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/customs/asante-onyame/"
+      "url": "https://ghanacommons.org/customs/asante-onyame/",
+      "linkedFrom": {
+        "related": [
+          "cus-ghana-libation",
+          "cus-asante-asase-yaa-thursday",
+          "lif-jb-danquah"
+        ]
+      }
     },
     {
       "id": "cus-asante-abosom",
@@ -6599,7 +7347,21 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/customs/asante-abosom/"
+      "url": "https://ghanacommons.org/customs/asante-abosom/",
+      "linkedFrom": {
+        "related": [
+          "plc-antoa-nyamaa",
+          "plc-lake-bosomtwe",
+          "cus-ghana-libation",
+          "cus-asante-okomfo-healing-day",
+          "dnc-akom",
+          "nat-odum",
+          "nat-silk-cotton-tree",
+          "nat-pra-river",
+          "nat-tano-river",
+          "wri-nrenzah-indigenous-priesthood"
+        ]
+      }
     },
     {
       "id": "cus-bono-tano",
@@ -6659,7 +7421,14 @@
           "year": "1923"
         }
       ],
-      "url": "https://ghanacommons.org/customs/bono-tano/"
+      "url": "https://ghanacommons.org/customs/bono-tano/",
+      "linkedFrom": {
+        "related": [
+          "kng-sunyani",
+          "nat-tano-river",
+          "pln-kuntunso"
+        ]
+      }
     },
     {
       "id": "cus-asante-ntoro",
@@ -6714,7 +7483,17 @@
           "year": "1923"
         }
       ],
-      "url": "https://ghanacommons.org/customs/asante-ntoro/"
+      "url": "https://ghanacommons.org/customs/asante-ntoro/",
+      "linkedFrom": {
+        "related": [
+          "nat-abusua-animals",
+          "nat-west-african-crocodile",
+          "nat-mona-monkey",
+          "nat-royal-python",
+          "nat-leopard",
+          "nat-tortoise"
+        ]
+      }
     },
     {
       "id": "cus-akan-bayie",
@@ -6771,7 +7550,14 @@
           "year": "2002"
         }
       ],
-      "url": "https://ghanacommons.org/customs/akan-bayie/"
+      "url": "https://ghanacommons.org/customs/akan-bayie/",
+      "linkedFrom": {
+        "related": [
+          "cus-fante-tigare",
+          "cus-pentecostal-deliverance",
+          "wri-onyinah-akan-witchcraft"
+        ]
+      }
     },
     {
       "id": "cus-fante-tigare",
@@ -6818,7 +7604,14 @@
           "year": "2002"
         }
       ],
-      "url": "https://ghanacommons.org/customs/fante-tigare/"
+      "url": "https://ghanacommons.org/customs/fante-tigare/",
+      "linkedFrom": {
+        "related": [
+          "lif-nana-oparebea",
+          "pln-kwamoso",
+          "wri-onyinah-akan-witchcraft"
+        ]
+      }
     },
     {
       "id": "cus-larteh-akonnedi",
@@ -6881,7 +7674,18 @@
           "year": "2014"
         }
       ],
-      "url": "https://ghanacommons.org/customs/larteh-akonnedi/"
+      "url": "https://ghanacommons.org/customs/larteh-akonnedi/",
+      "linkedFrom": {
+        "related": [
+          "plc-akonnedi-shrine",
+          "cus-fante-tigare",
+          "cus-akan-traditional-healers",
+          "cus-krachi-dente",
+          "dnc-akom",
+          "lif-nana-oparebea",
+          "lng-larteh"
+        ]
+      }
     },
     {
       "id": "cus-akan-traditional-healers",
@@ -6929,7 +7733,13 @@
           "license": "No licence stated. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/customs/akan-traditional-healers/"
+      "url": "https://ghanacommons.org/customs/akan-traditional-healers/",
+      "linkedFrom": {
+        "related": [
+          "cus-asante-okomfo-healing-day",
+          "lif-nana-oparebea"
+        ]
+      }
     },
     {
       "id": "cus-krobo-kodaa-kpami",
@@ -6994,7 +7804,12 @@
           "year": "2008"
         }
       ],
-      "url": "https://ghanacommons.org/customs/krobo-kodaa-kpami/"
+      "url": "https://ghanacommons.org/customs/krobo-kodaa-kpami/",
+      "linkedFrom": {
+        "related": [
+          "wri-ossom-batsa-krobo-ritual"
+        ]
+      }
     },
     {
       "id": "cus-dagomba-diviners",
@@ -7055,7 +7870,12 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/customs/dagomba-diviners/"
+      "url": "https://ghanacommons.org/customs/dagomba-diviners/",
+      "linkedFrom": {
+        "related": [
+          "wri-abukari-dagomba-divination"
+        ]
+      }
     },
     {
       "id": "cus-birifor-shrines",
@@ -7124,7 +7944,13 @@
           "year": "2014"
         }
       ],
-      "url": "https://ghanacommons.org/customs/birifor-shrines/"
+      "url": "https://ghanacommons.org/customs/birifor-shrines/",
+      "linkedFrom": {
+        "related": [
+          "nat-wechiau-hippo-sanctuary",
+          "wri-saako-birifor-belief-system"
+        ]
+      }
     },
     {
       "id": "cus-krachi-dente",
@@ -7183,7 +8009,17 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/customs/krachi-dente/"
+      "url": "https://ghanacommons.org/customs/krachi-dente/",
+      "linkedFrom": {
+        "related": [
+          "cus-larteh-akonnedi",
+          "kng-krachi",
+          "nat-lake-volta",
+          "lng-krache",
+          "pln-dentemanso",
+          "wri-ntewusu-german-kete-krachi"
+        ]
+      }
     },
     {
       "id": "cus-asante-tiri-nsa",
@@ -7260,7 +8096,12 @@
           "year": "1929"
         }
       ],
-      "url": "https://ghanacommons.org/customs/asante-tiri-nsa/"
+      "url": "https://ghanacommons.org/customs/asante-tiri-nsa/",
+      "linkedFrom": {
+        "related": [
+          "cus-akan-advice-to-couple"
+        ]
+      }
     },
     {
       "id": "cus-asante-kuna-awadie",
@@ -7367,7 +8208,12 @@
           "year": "1985"
         }
       ],
-      "url": "https://ghanacommons.org/customs/asante-abusua-inheritance/"
+      "url": "https://ghanacommons.org/customs/asante-abusua-inheritance/",
+      "linkedFrom": {
+        "related": [
+          "nat-abusua-animals"
+        ]
+      }
     },
     {
       "id": "cus-asante-enstoolment",
@@ -7428,7 +8274,20 @@
           "year": "1929"
         }
       ],
-      "url": "https://ghanacommons.org/customs/asante-enstoolment/"
+      "url": "https://ghanacommons.org/customs/asante-enstoolment/",
+      "linkedFrom": {
+        "related": [
+          "rec-1999-graphic-osei-tutu-enstoolment",
+          "rec-2026-manhyia-asantehemaa-enstoolment-announced",
+          "dnc-kete",
+          "kng-asante",
+          "kng-stool",
+          "kng-ohemmaa",
+          "kng-kingmakers",
+          "crf-stool-carving",
+          "wrd-enstool"
+        ]
+      }
     },
     {
       "id": "cus-asante-ntam-oath",
@@ -7481,7 +8340,15 @@
           "year": "1929"
         }
       ],
-      "url": "https://ghanacommons.org/customs/asante-ntam-oath/"
+      "url": "https://ghanacommons.org/customs/asante-ntam-oath/",
+      "linkedFrom": {
+        "related": [
+          "ppl-nsuta",
+          "rec-2026-manhyia-okyeame-kofi-nti-destooled",
+          "kng-asante",
+          "kng-nsuta"
+        ]
+      }
     },
     {
       "id": "cus-asante-destoolment",
@@ -7525,7 +8392,16 @@
           "year": "2008"
         }
       ],
-      "url": "https://ghanacommons.org/customs/asante-destoolment/"
+      "url": "https://ghanacommons.org/customs/asante-destoolment/",
+      "linkedFrom": {
+        "related": [
+          "rec-2026-manhyia-okyeame-kofi-nti-destooled",
+          "kng-asante",
+          "kng-stool",
+          "kng-destoolment",
+          "wrd-enstool"
+        ]
+      }
     },
     {
       "id": "cus-fante-tsir-nsa",
@@ -7594,7 +8470,13 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/customs/fante-tsir-nsa/"
+      "url": "https://ghanacommons.org/customs/fante-tsir-nsa/",
+      "linkedFrom": {
+        "related": [
+          "lif-mensah-sarbah",
+          "wrd-knocking"
+        ]
+      }
     },
     {
       "id": "cus-akyem-kotoku-installation",
@@ -7653,7 +8535,12 @@
           "year": "1948"
         }
       ],
-      "url": "https://ghanacommons.org/customs/akyem-kotoku-installation/"
+      "url": "https://ghanacommons.org/customs/akyem-kotoku-installation/",
+      "linkedFrom": {
+        "related": [
+          "kng-akyem-abuakwa"
+        ]
+      }
     },
     {
       "id": "cus-akyem-abuakwa-okyenhene-nomination",
@@ -7687,7 +8574,16 @@
           "year": "1976"
         }
       ],
-      "url": "https://ghanacommons.org/customs/akyem-abuakwa-okyenhene-nomination/"
+      "url": "https://ghanacommons.org/customs/akyem-abuakwa-okyenhene-nomination/",
+      "linkedFrom": {
+        "related": [
+          "kng-akyem-abuakwa",
+          "kng-ohemmaa",
+          "kng-destoolment",
+          "kng-kingmakers",
+          "nat-atewa-forest"
+        ]
+      }
     },
     {
       "id": "cus-ga-mantse-and-wulomo",
@@ -7738,7 +8634,15 @@
           "year": "1991"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ga-mantse-and-wulomo/"
+      "url": "https://ghanacommons.org/customs/ga-mantse-and-wulomo/",
+      "linkedFrom": {
+        "related": [
+          "rec-2015-tv3-new-ga-mantse",
+          "mus-wulomei",
+          "kng-ga-state",
+          "kng-nungua"
+        ]
+      }
     },
     {
       "id": "cus-krobo-customary-marriage",
@@ -7813,7 +8717,15 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/customs/krobo-customary-marriage/"
+      "url": "https://ghanacommons.org/customs/krobo-customary-marriage/",
+      "linkedFrom": {
+        "related": [
+          "kng-krobo",
+          "lng-dangme",
+          "lng-klogbi",
+          "clo-ye-kasa-wu"
+        ]
+      }
     },
     {
       "id": "cus-manya-krobo-queen-mothers",
@@ -7866,7 +8778,16 @@
           "year": "2011"
         }
       ],
-      "url": "https://ghanacommons.org/customs/manya-krobo-queen-mothers/"
+      "url": "https://ghanacommons.org/customs/manya-krobo-queen-mothers/",
+      "linkedFrom": {
+        "related": [
+          "kng-krobo",
+          "kng-ohemmaa",
+          "kng-konor",
+          "lng-klogbi",
+          "wri-brown-manya-krobo-queen-mothers"
+        ]
+      }
     },
     {
       "id": "cus-anlo-marriage",
@@ -7943,7 +8864,13 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/customs/anlo-marriage/"
+      "url": "https://ghanacommons.org/customs/anlo-marriage/",
+      "linkedFrom": {
+        "related": [
+          "kng-anlo",
+          "lng-anlo-ewe"
+        ]
+      }
     },
     {
       "id": "cus-asogli-ho-marriage",
@@ -7983,7 +8910,12 @@
           "year": "1906"
         }
       ],
-      "url": "https://ghanacommons.org/customs/asogli-ho-marriage/"
+      "url": "https://ghanacommons.org/customs/asogli-ho-marriage/",
+      "linkedFrom": {
+        "related": [
+          "kng-asogli"
+        ]
+      }
     },
     {
       "id": "cus-asogli-ho-king-installation",
@@ -8030,7 +8962,14 @@
           "year": "1906"
         }
       ],
-      "url": "https://ghanacommons.org/customs/asogli-ho-king-installation/"
+      "url": "https://ghanacommons.org/customs/asogli-ho-king-installation/",
+      "linkedFrom": {
+        "related": [
+          "kng-asogli",
+          "nat-horse",
+          "pln-ho"
+        ]
+      }
     },
     {
       "id": "cus-talensi-marriage",
@@ -8183,7 +9122,12 @@
           "year": "1932"
         }
       ],
-      "url": "https://ghanacommons.org/customs/kusasi-sul/"
+      "url": "https://ghanacommons.org/customs/kusasi-sul/",
+      "linkedFrom": {
+        "related": [
+          "kng-bawku"
+        ]
+      }
     },
     {
       "id": "cus-dagaaba-po-kyerebo",
@@ -8246,7 +9190,12 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/customs/dagaaba-po-kyerebo/"
+      "url": "https://ghanacommons.org/customs/dagaaba-po-kyerebo/",
+      "linkedFrom": {
+        "related": [
+          "nat-cattle"
+        ]
+      }
     },
     {
       "id": "cus-dagaaba-dual-inheritance",
@@ -8368,7 +9317,12 @@
           "year": "1932"
         }
       ],
-      "url": "https://ghanacommons.org/customs/mamprusi-marriage/"
+      "url": "https://ghanacommons.org/customs/mamprusi-marriage/",
+      "linkedFrom": {
+        "related": [
+          "nat-kola-tree"
+        ]
+      }
     },
     {
       "id": "cus-sissala-marriage",
@@ -8411,7 +9365,12 @@
           "year": "1932"
         }
       ],
-      "url": "https://ghanacommons.org/customs/sissala-marriage/"
+      "url": "https://ghanacommons.org/customs/sissala-marriage/",
+      "linkedFrom": {
+        "related": [
+          "nat-kola-tree"
+        ]
+      }
     },
     {
       "id": "cus-builsa-nansiung-lika",
@@ -8571,7 +9530,13 @@
           "year": "2015"
         }
       ],
-      "url": "https://ghanacommons.org/customs/konkomba-exchange-marriage/"
+      "url": "https://ghanacommons.org/customs/konkomba-exchange-marriage/",
+      "linkedFrom": {
+        "related": [
+          "food-nngaan-lisamboln",
+          "wri-ncce-cultural-practices-women"
+        ]
+      }
     },
     {
       "id": "cus-bimoba-marriage",
@@ -8601,7 +9566,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/customs/bimoba-marriage/"
+      "url": "https://ghanacommons.org/customs/bimoba-marriage/",
+      "linkedFrom": {
+        "related": [
+          "kng-bunkpurugu"
+        ]
+      }
     },
     {
       "id": "cus-kasena-fera-marriage",
@@ -8661,7 +9631,12 @@
           "year": "1920"
         }
       ],
-      "url": "https://ghanacommons.org/customs/kasena-fera-marriage/"
+      "url": "https://ghanacommons.org/customs/kasena-fera-marriage/",
+      "linkedFrom": {
+        "related": [
+          "nat-shea-tree"
+        ]
+      }
     },
     {
       "id": "cus-birifor-lobi-cross-cousin-marriage",
@@ -8777,7 +9752,15 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/customs/mamprusi-nayiri-enskinment/"
+      "url": "https://ghanacommons.org/customs/mamprusi-nayiri-enskinment/",
+      "linkedFrom": {
+        "related": [
+          "lif-naa-gbewaa",
+          "kng-mamprugu",
+          "kng-skin",
+          "wrd-enskin"
+        ]
+      }
     },
     {
       "id": "cus-dagomba-ya-na-enskinment",
@@ -8857,7 +9840,18 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/customs/dagomba-ya-na-enskinment/"
+      "url": "https://ghanacommons.org/customs/dagomba-ya-na-enskinment/",
+      "linkedFrom": {
+        "related": [
+          "rec-2019-joynews-ya-na-investiture",
+          "lif-naa-gbewaa",
+          "kng-dagbon",
+          "kng-skin",
+          "kng-kingmakers",
+          "kng-yendi-elders",
+          "wrd-enskin"
+        ]
+      }
     },
     {
       "id": "cus-dagomba-gbong-lana-regency",
@@ -8905,7 +9899,14 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/customs/dagomba-gbong-lana-regency/"
+      "url": "https://ghanacommons.org/customs/dagomba-gbong-lana-regency/",
+      "linkedFrom": {
+        "related": [
+          "kng-dagbon",
+          "kng-yendi-crisis",
+          "kng-yendi-elders"
+        ]
+      }
     },
     {
       "id": "cus-nanumba-zuu-regency",
@@ -8952,7 +9953,12 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/customs/nanumba-zuu-regency/"
+      "url": "https://ghanacommons.org/customs/nanumba-zuu-regency/",
+      "linkedFrom": {
+        "related": [
+          "kng-nanun"
+        ]
+      }
     },
     {
       "id": "cus-gonja-yagbonwura-rotation",
@@ -9022,7 +10028,21 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/customs/gonja-yagbonwura-rotation/"
+      "url": "https://ghanacommons.org/customs/gonja-yagbonwura-rotation/",
+      "linkedFrom": {
+        "related": [
+          "rec-2023-citi-yagbonwura-outdoored",
+          "lif-ndewura-jakpa",
+          "kng-gonja",
+          "kng-bole",
+          "kng-buipe",
+          "kng-skin",
+          "kng-kpembe",
+          "kng-wasipe",
+          "kng-tuluwe",
+          "kng-kusawgu"
+        ]
+      }
     },
     {
       "id": "cus-wala-wa-na-gates",
@@ -9069,7 +10089,13 @@
           "year": "2018"
         }
       ],
-      "url": "https://ghanacommons.org/customs/wala-wa-na-gates/"
+      "url": "https://ghanacommons.org/customs/wala-wa-na-gates/",
+      "linkedFrom": {
+        "related": [
+          "rec-2021-joynews-wa-naa-palace",
+          "kng-wala"
+        ]
+      }
     },
     {
       "id": "cus-ghana-knocking-today",
@@ -9096,7 +10122,12 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ghana-knocking-today/"
+      "url": "https://ghanacommons.org/customs/ghana-knocking-today/",
+      "linkedFrom": {
+        "related": [
+          "wrd-knocking"
+        ]
+      }
     },
     {
       "id": "cus-efutu-parallel-marriage",
@@ -9214,7 +10245,15 @@
           "year": "2008"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ghana-chieftaincy-act/"
+      "url": "https://ghanacommons.org/customs/ghana-chieftaincy-act/",
+      "linkedFrom": {
+        "related": [
+          "rec-2020-joynews-house-of-chiefs-election",
+          "kng-national-house-of-chiefs",
+          "kng-constitution-1992-chieftaincy",
+          "kng-destoolment"
+        ]
+      }
     },
     {
       "id": "cus-ghana-libation",
@@ -9301,7 +10340,17 @@
           "year": "2008"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ghana-libation/"
+      "url": "https://ghanacommons.org/customs/ghana-libation/",
+      "linkedFrom": {
+        "related": [
+          "cus-asante-asase-yaa-thursday",
+          "cus-afrikania-sunday-service",
+          "lif-john-atta-mills",
+          "kng-okyeame",
+          "nat-oil-palm",
+          "wri-kallinen-independence-day-libation"
+        ]
+      }
     },
     {
       "id": "cus-asante-asase-yaa-thursday",
@@ -9370,7 +10419,18 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/customs/asante-asase-yaa-thursday/"
+      "url": "https://ghanacommons.org/customs/asante-asase-yaa-thursday/",
+      "linkedFrom": {
+        "related": [
+          "art-adinkra-asase-ye-duru",
+          "plc-lake-bosomtwe",
+          "cus-asante-onyame",
+          "cus-ghana-libation",
+          "lif-osei-tutu",
+          "lif-okomfo-anokye",
+          "nat-plantain"
+        ]
+      }
     },
     {
       "id": "cus-asante-okomfo-healing-day",
@@ -9429,7 +10489,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/customs/asante-okomfo-healing-day/"
+      "url": "https://ghanacommons.org/customs/asante-okomfo-healing-day/",
+      "linkedFrom": {
+        "related": [
+          "wri-wilson-ashanti-healing-drumming"
+        ]
+      }
     },
     {
       "id": "cus-afrikania-sunday-service",
@@ -9494,7 +10559,13 @@
           "year": "2008"
         }
       ],
-      "url": "https://ghanacommons.org/customs/afrikania-sunday-service/"
+      "url": "https://ghanacommons.org/customs/afrikania-sunday-service/",
+      "linkedFrom": {
+        "related": [
+          "cus-ghana-libation",
+          "wri-de-witte-spirit-media"
+        ]
+      }
     },
     {
       "id": "cus-charismatic-prayer-meetings",
@@ -9554,7 +10625,13 @@
           "year": "2014"
         }
       ],
-      "url": "https://ghanacommons.org/customs/charismatic-prayer-meetings/"
+      "url": "https://ghanacommons.org/customs/charismatic-prayer-meetings/",
+      "linkedFrom": {
+        "related": [
+          "cus-pentecostal-deliverance",
+          "wri-asamoah-gyadu-african-charismatics"
+        ]
+      }
     },
     {
       "id": "cus-pentecostal-deliverance",
@@ -9626,7 +10703,16 @@
           "year": "2002"
         }
       ],
-      "url": "https://ghanacommons.org/customs/pentecostal-deliverance/"
+      "url": "https://ghanacommons.org/customs/pentecostal-deliverance/",
+      "linkedFrom": {
+        "related": [
+          "cus-charismatic-prayer-meetings",
+          "cus-prayer-camps",
+          "lif-j-kwabena-asamoah-gyadu",
+          "wri-onyinah-deliverance-ajps",
+          "wri-asamoah-gyadu-african-charismatics"
+        ]
+      }
     },
     {
       "id": "cus-prayer-camps",
@@ -9705,7 +10791,15 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/customs/prayer-camps/"
+      "url": "https://ghanacommons.org/customs/prayer-camps/",
+      "linkedFrom": {
+        "related": [
+          "rec-atwea-prayer-songs-2025",
+          "cus-pentecostal-deliverance",
+          "wri-benyah-prayer-camps",
+          "wri-hrw-like-a-death-sentence"
+        ]
+      }
     },
     {
       "id": "cus-fante-ebibindwom",
@@ -9771,7 +10865,14 @@
           "year": "1981"
         }
       ],
-      "url": "https://ghanacommons.org/customs/fante-ebibindwom/"
+      "url": "https://ghanacommons.org/customs/fante-ebibindwom/",
+      "linkedFrom": {
+        "related": [
+          "mus-choral-music",
+          "prs-gold-coast-methodist-times",
+          "wri-essamuah-wesleyan-theology"
+        ]
+      }
     },
     {
       "id": "cus-mdcc-peace-festival",
@@ -9847,7 +10948,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/customs/mdcc-peace-festival/"
+      "url": "https://ghanacommons.org/customs/mdcc-peace-festival/",
+      "linkedFrom": {
+        "related": [
+          "mus-gospel",
+          "wri-amo-nyampong-hannah-barnes"
+        ]
+      }
     },
     {
       "id": "cus-ghana-ramadan",
@@ -9928,7 +11035,14 @@
           "license": "For educational use only."
         }
       ],
-      "url": "https://ghanacommons.org/customs/ghana-ramadan/"
+      "url": "https://ghanacommons.org/customs/ghana-ramadan/",
+      "linkedFrom": {
+        "related": [
+          "rec-aodl-ramadan-class-bantama-2009",
+          "rec-aodl-eid-parade-kumasi-2011",
+          "cus-ghana-jumuah"
+        ]
+      }
     },
     {
       "id": "cus-ghana-jumuah",
@@ -10011,7 +11125,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ghana-jumuah/"
+      "url": "https://ghanacommons.org/customs/ghana-jumuah/",
+      "linkedFrom": {
+        "related": [
+          "plc-abossey-okai-mosque",
+          "plc-madina-central-mosque",
+          "rec-aodl-tailors-imam-kumasi",
+          "rec-aodl-ramadan-class-bantama-2009",
+          "rec-aodl-alternative-eid-kumasi-2011",
+          "lif-osman-sharubutu"
+        ]
+      }
     },
     {
       "id": "cus-tijaniyya-wazifa-hailala",
@@ -10077,7 +11201,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/customs/tijaniyya-wazifa-hailala/"
+      "url": "https://ghanacommons.org/customs/tijaniyya-wazifa-hailala/",
+      "linkedFrom": {
+        "related": [
+          "lif-afa-ajura",
+          "wri-firdaws-zakaria-tijaniyya"
+        ]
+      }
     },
     {
       "id": "cus-ahmadiyya-jalsa-salana",
@@ -10146,7 +11276,12 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ahmadiyya-jalsa-salana/"
+      "url": "https://ghanacommons.org/customs/ahmadiyya-jalsa-salana/",
+      "linkedFrom": {
+        "related": [
+          "sch-potsin-ti-ahmadiya-senior-high-school"
+        ]
+      }
     },
     {
       "id": "cus-ghana-hajj",
@@ -10217,7 +11352,12 @@
           "year": "2011"
         }
       ],
-      "url": "https://ghanacommons.org/customs/ghana-hajj/"
+      "url": "https://ghanacommons.org/customs/ghana-hajj/",
+      "linkedFrom": {
+        "related": [
+          "rec-aodl-hajj-pageant-kumasi-2011"
+        ]
+      }
     },
     {
       "id": "cus-iskcon-kirtan-medie",
@@ -10279,7 +11419,12 @@
           "year": "2009"
         }
       ],
-      "url": "https://ghanacommons.org/customs/iskcon-kirtan-medie/"
+      "url": "https://ghanacommons.org/customs/iskcon-kirtan-medie/",
+      "linkedFrom": {
+        "related": [
+          "wri-wuaku-krishna-rituals"
+        ]
+      }
     },
     {
       "id": "cus-akan-advice-to-couple",
@@ -10339,7 +11484,13 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/customs/akan-advice-to-couple/"
+      "url": "https://ghanacommons.org/customs/akan-advice-to-couple/",
+      "linkedFrom": {
+        "related": [
+          "cus-asante-tiri-nsa",
+          "cus-akan-nsiesie"
+        ]
+      }
     },
     {
       "id": "cus-akan-nsiesie",

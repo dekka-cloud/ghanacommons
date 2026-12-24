@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "directory",
   "count": 299,
-  "generatedAt": "2026-12-23T23:28:35.510Z",
+  "generatedAt": "2026-12-24T01:31:50.121Z",
   "data": [
     {
       "id": "dir-ghanaiansymbols",
@@ -45,7 +45,16 @@
         "Essays on Ga names in colonial records",
         "Funded by British Library EAP and Arcadia"
       ],
-      "location": "Accra / Online"
+      "location": "Accra / Online",
+      "linkedFrom": {
+        "related": [
+          "arc-ga-family-house",
+          "arc-afropean-architecture",
+          "arc-franklin-house-jamestown",
+          "arc-c-annan-vanderpuye",
+          "arc-kuukuwa-manful"
+        ]
+      }
     },
     {
       "id": "dir-sihene",
@@ -87,7 +96,14 @@
         "Field tapes from across Ghana",
         "Partner to Manhyia Archives at IAS"
       ],
-      "location": "Legon, Accra"
+      "location": "Legon, Accra",
+      "linkedFrom": {
+        "related": [
+          "mus-choral-music",
+          "mus-ephraim-amu",
+          "lif-kwabena-nketia"
+        ]
+      }
     },
     {
       "id": "dir-bl-eap-ghana",
@@ -188,7 +204,13 @@
         "Regional percussion and vocal recordings",
         "Full field-note metadata"
       ],
-      "location": "Providence / Online"
+      "location": "Providence / Online",
+      "linkedFrom": {
+        "related": [
+          "mus-koo-nimo",
+          "mus-kakraba-lobi"
+        ]
+      }
     },
     {
       "id": "dir-cdil-music",
@@ -227,7 +249,13 @@
         "30+ Ghanaian languages",
         "Maintained by Ghanaian researchers"
       ],
-      "location": "Accra / GitHub"
+      "location": "Accra / GitHub",
+      "linkedFrom": {
+        "related": [
+          "lng-ghanaian-language-orthographies",
+          "wri-yakpo-indigenization-ghanaian-pidgin"
+        ]
+      }
     },
     {
       "id": "dir-gmmb",
@@ -246,7 +274,32 @@
         "Coastal fort histories from Beyin to Keta",
         "UNESCO tentative-list records"
       ],
-      "location": "Accra, Ghana"
+      "location": "Accra, Ghana",
+      "linkedFrom": {
+        "related": [
+          "plc-kumasi-fort",
+          "plc-wuriyanga-mosque",
+          "plc-kintampo",
+          "plc-national-museum",
+          "plc-museum-science-technology",
+          "plc-holy-trinity-cathedral-accra",
+          "plc-castle-brew",
+          "plc-kpatiritinga-rock-art",
+          "flm-kwaw-ansah",
+          "lif-john-konny",
+          "lif-grace-kwami",
+          "lif-kobina-nketsia-v",
+          "lif-nana-amba-eyiaba-i",
+          "kng-wala",
+          "kng-gwollu",
+          "crf-blacksmithing",
+          "pln-kpatiritinga",
+          "arc-asante-traditional-building",
+          "arc-sudano-sahelian-mosques",
+          "wri-lawrence-trade-castles",
+          "wri-acquaah-smock-aesthetics"
+        ]
+      }
     },
     {
       "id": "dir-aci-ccra",
@@ -267,7 +320,16 @@
         "Historical Gold Coast manuscripts",
         "Searchable digital objects"
       ],
-      "location": "Akropong-Akuapem, Ghana"
+      "location": "Akropong-Akuapem, Ghana",
+      "linkedFrom": {
+        "related": [
+          "lng-akan",
+          "lng-akuapem-twi",
+          "prs-christian-messenger",
+          "prs-bureau-of-ghana-languages",
+          "prs-presbyterian-book-depot"
+        ]
+      }
     },
     {
       "id": "dir-nubuke",
@@ -287,7 +349,15 @@
         "Asafo and textile research",
         "Public exhibitions and publications"
       ],
-      "location": "Accra and Wa, Ghana"
+      "location": "Accra and Wa, Ghana",
+      "linkedFrom": {
+        "related": [
+          "fest-knust-end-of-year-exhibition",
+          "plc-nubuke-foundation",
+          "lif-kofi-setordji",
+          "wri-oduro-frimpong-dis-no-be-art"
+        ]
+      }
     },
     {
       "id": "dir-kente-registry",
@@ -306,7 +376,12 @@
         "Master weaver records",
         "Weave structure notes"
       ],
-      "location": "Ghana / Online"
+      "location": "Ghana / Online",
+      "linkedFrom": {
+        "related": [
+          "crf-asante-kente-weaving"
+        ]
+      }
     },
     {
       "id": "dir-christaller",
@@ -345,7 +420,14 @@
         "Reconstructs damma, taku, and pereguan units",
         "Open PDF"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "crf-akan-goldweights",
+          "mny-gold-dust",
+          "mny-akan-gold-weights"
+        ]
+      }
     },
     {
       "id": "dir-aodl",
@@ -523,7 +605,12 @@
         "Shrines of the lagoon, the sea and war",
         "Photographs, paintings and letters"
       ],
-      "location": "Accra / Online"
+      "location": "Accra / Online",
+      "linkedFrom": {
+        "related": [
+          "nat-sakumo-lagoon"
+        ]
+      }
     },
     {
       "id": "dir-eap078-bagr-narratives",
@@ -562,7 +649,13 @@
         "Survey of the paper archive",
         "73 archives to view online"
       ],
-      "location": "Takoradi / Online"
+      "location": "Takoradi / Online",
+      "linkedFrom": {
+        "related": [
+          "his-western-railway-1903",
+          "his-strike-1961"
+        ]
+      }
     },
     {
       "id": "dir-eap1119-lands-commission",
@@ -638,7 +731,12 @@
         "Land rights and boundary records",
         "Studio at Fort Apollonia Museum"
       ],
-      "location": "Beyin, Western Region / Online"
+      "location": "Beyin, Western Region / Online",
+      "linkedFrom": {
+        "related": [
+          "kng-nzema"
+        ]
+      }
     },
     {
       "id": "dir-basel-mission-archives",
@@ -658,7 +756,16 @@
         "6,700 maps, sketches and plans",
         "Photographs of Akropong from the 1880s"
       ],
-      "location": "Basel / Online"
+      "location": "Basel / Online",
+      "linkedFrom": {
+        "related": [
+          "plc-abetifi-mission",
+          "arc-basel-mission-houses",
+          "dia-west-indian-missionaries-1843",
+          "prs-christian-messenger",
+          "prs-presbyterian-book-depot"
+        ]
+      }
     },
     {
       "id": "dir-impa-usc",
@@ -754,7 +861,13 @@
         "Daily Graphic and Drum magazine",
         "Ghana's first colour laboratory"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lif-james-barnor",
+          "prs-drum-ghana"
+        ]
+      }
     },
     {
       "id": "dir-autograph-barnor",
@@ -773,7 +886,13 @@
         "First large solo exhibition in 2010",
         "Free to view"
       ],
-      "location": "London / Online"
+      "location": "London / Online",
+      "linkedFrom": {
+        "related": [
+          "lif-james-barnor",
+          "prs-drum-ghana"
+        ]
+      }
     },
     {
       "id": "dir-bapmaf",
@@ -792,7 +911,17 @@
         "Popular and traditional music",
         "Collection begun in the late 1960s"
       ],
-      "location": "Accra, Ghana"
+      "location": "Accra, Ghana",
+      "linkedFrom": {
+        "related": [
+          "rec-koo-nimo-osabarima-lp",
+          "mus-highlife",
+          "mus-bokoor-studio",
+          "lif-et-mensah",
+          "lif-koo-nimo",
+          "wri-collins-entertainment-venues"
+        ]
+      }
     },
     {
       "id": "dir-gbc-gram-library",
@@ -811,7 +940,16 @@
         "About 56,000 records by 1978",
         "Digitisation begun in 2008"
       ],
-      "location": "Broadcasting House, Accra"
+      "location": "Broadcasting House, Accra",
+      "linkedFrom": {
+        "related": [
+          "flm-gbc",
+          "wri-coester-highlife-unbound",
+          "wri-gadzekpo-tuning-in-to-his-story",
+          "wri-karikari-independent-broadcasting-in-ghana",
+          "wri-blaylock-audiovisual-artefacts"
+        ]
+      }
     },
     {
       "id": "dir-drummers-testament",
@@ -832,7 +970,14 @@
         "Chapters on drumming, dances and funerals",
         "Seven named co-authors"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "mus-alhaji-ibrahim-abdulai",
+          "mus-master-drummers-of-dagbon",
+          "lng-dagbani"
+        ]
+      }
     },
     {
       "id": "dir-dagomba-dance-drumming",
@@ -851,7 +996,48 @@
         "History of each piece in Alhaji's words",
         "Notation for the luŋa and guŋ-gɔŋ parts"
       ],
-      "location": "Medford, Massachusetts / Online"
+      "location": "Medford, Massachusetts / Online",
+      "linkedFrom": {
+        "related": [
+          "rec-takai-dagbon-2022",
+          "rec-ddd-naawuni-mali-kpam-pam",
+          "rec-ddd-jebo",
+          "rec-ddd-nagbiegu",
+          "rec-ddd-zim-taai-kulga",
+          "rec-ddd-zambalantong",
+          "rec-ddd-suligu",
+          "rec-ddd-nantoo-nimdi",
+          "rec-ddd-nakohi-waa",
+          "rec-ddd-jerigu-n-dari-o-salima",
+          "rec-ddd-jenkuno",
+          "rec-ddd-dikala",
+          "rec-ddd-dogu-tuli",
+          "rec-ddd-dogu-mangli",
+          "rec-ddd-dambobugo",
+          "rec-ddd-sangmari-gong",
+          "rec-ddd-naani-goo",
+          "rec-ddd-damba-sochendi",
+          "rec-ddd-damba-mangli",
+          "rec-ddd-takai",
+          "rec-ddd-nyagboli-takai",
+          "rec-ddd-tanchili-gong",
+          "rec-ddd-nunda-nyuli",
+          "rec-ddd-kondaliya",
+          "rec-ddd-ayiko",
+          "rec-ddd-tora",
+          "rec-ddd-nyagboli-tora",
+          "rec-ddd-naa-daa",
+          "rec-ddd-baamaaya",
+          "rec-ddd-maze",
+          "rec-ddd-nyagboli-baamaaya",
+          "dnc-bamaya",
+          "dnc-takai",
+          "dnc-damba",
+          "dnc-tora",
+          "dnc-nagbiegu",
+          "dnc-nakohi-waa"
+        ]
+      }
     },
     {
       "id": "dir-locke-agbadza",
@@ -870,7 +1056,12 @@
         "Materials for each song",
         "Also covers Yewevu and Dagomba music"
       ],
-      "location": "Medford, Massachusetts / Online"
+      "location": "Medford, Massachusetts / Online",
+      "linkedFrom": {
+        "related": [
+          "dnc-agbadza"
+        ]
+      }
     },
     {
       "id": "dir-vetter-anomabu",
@@ -890,7 +1081,12 @@
         "Audio and video from Anomabu",
         "Fante groups and their occasions"
       ],
-      "location": "Grinnell, Iowa / Online"
+      "location": "Grinnell, Iowa / Online",
+      "linkedFrom": {
+        "related": [
+          "cus-fante-tigare"
+        ]
+      }
     },
     {
       "id": "dir-ladzekpo-foundation-course",
@@ -910,7 +1106,12 @@
         "Sacred and secular dance-drumming",
         "Recordings of Ladzekpo's ensemble"
       ],
-      "location": "Berkeley / Online"
+      "location": "Berkeley / Online",
+      "linkedFrom": {
+        "related": [
+          "mus-kobla-ladzekpo"
+        ]
+      }
     },
     {
       "id": "dir-folkways-ghana",
@@ -929,7 +1130,15 @@
         "Ewe, Dagomba, Asante and Ga recordings",
         "Liner notes for each album"
       ],
-      "location": "Washington, D.C. / Online"
+      "location": "Washington, D.C. / Online",
+      "linkedFrom": {
+        "related": [
+          "rec-folkways-youth-gonje-group-praise",
+          "rec-folkways-asanteman-kuo-durbar-1997",
+          "trn-la-drivers-union-por-por",
+          "wri-feld-por-por-liner-notes"
+        ]
+      }
     },
     {
       "id": "dir-african-music-journal",
@@ -968,7 +1177,14 @@
         "Adzogbo, Akom and the Akan suite",
         "Choreography by Mawere Opoku"
       ],
-      "location": "Legon, Accra"
+      "location": "Legon, Accra",
+      "linkedFrom": {
+        "related": [
+          "mus-kakraba-lobi",
+          "mus-abraham-adzenyah",
+          "dnc-adzogbo"
+        ]
+      }
     },
     {
       "id": "dir-commons-music-of-ghana",
@@ -1027,7 +1243,12 @@
         "Clean drawings of each symbol",
         "Free for personal and non-profit use"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "crf-adinkra-printing"
+        ]
+      }
     },
     {
       "id": "dir-commons-adinkra",
@@ -1047,7 +1268,12 @@
         "106 symbols sorted by name",
         "Free licences for reuse"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "crf-adinkra-printing"
+        ]
+      }
     },
     {
       "id": "dir-commons-kente",
@@ -1066,7 +1292,12 @@
         "Free licences for reuse",
         "Open to new uploads"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "crf-asante-kente-weaving"
+        ]
+      }
     },
     {
       "id": "dir-commons-asafo-flags",
@@ -1086,7 +1317,14 @@
         "Fante company flags",
         "Free licences for reuse"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "rec-2021-hearst-asafo-flags",
+          "dnc-asafo",
+          "kng-asafo"
+        ]
+      }
     },
     {
       "id": "dir-brooklyn-asafo-flag",
@@ -1162,7 +1400,13 @@
         "Free image downloads",
         "No permission needed for open-access images"
       ],
-      "location": "New Haven / Online"
+      "location": "New Haven / Online",
+      "linkedFrom": {
+        "related": [
+          "crf-akan-goldweights",
+          "mny-akan-gold-weights"
+        ]
+      }
     },
     {
       "id": "dir-british-museum-ghana",
@@ -1240,7 +1484,12 @@
         "Views of the fort from the 1640s and 1742",
         "Portrait of Jacobus Capitein"
       ],
-      "location": "Amsterdam / Online"
+      "location": "Amsterdam / Online",
+      "linkedFrom": {
+        "related": [
+          "lif-jacobus-capitein"
+        ]
+      }
     },
     {
       "id": "dir-colonial-collections-datahub",
@@ -1337,7 +1586,12 @@
         "Gold Coast report for 1929 to 1930",
         "Free to read and download"
       ],
-      "location": "San Francisco / Online"
+      "location": "San Francisco / Online",
+      "linkedFrom": {
+        "related": [
+          "his-british-gold-coast"
+        ]
+      }
     },
     {
       "id": "dir-wikisource-ghana",
@@ -1434,7 +1688,12 @@
         "Highlife inscribed in 2025",
         "Nomination files and reports"
       ],
-      "location": "Paris / Online"
+      "location": "Paris / Online",
+      "linkedFrom": {
+        "related": [
+          "rec-2023-nfb-kente-unesco-nomination"
+        ]
+      }
     },
     {
       "id": "dir-slave-voyages",
@@ -1453,7 +1712,12 @@
         "Results can be downloaded",
         "Records revised as research continues"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "his-atlantic-slave-trade"
+        ]
+      }
     },
     {
       "id": "dir-zamani-forts",
@@ -1529,7 +1793,13 @@
         "Photographs from 1982 to 2019",
         "Free online exhibit"
       ],
-      "location": "Banda, west central Ghana / Online"
+      "location": "Banda, west central Ghana / Online",
+      "linkedFrom": {
+        "related": [
+          "kng-banda",
+          "nat-bui-national-park"
+        ]
+      }
     },
     {
       "id": "dir-ghana-place-names",
@@ -1549,7 +1819,372 @@
         "Coastal, northern and river names",
         "Readers can send in names"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "pln-la",
+          "pln-ada-foah",
+          "pln-shiashie",
+          "pln-legon",
+          "pln-ayawaso",
+          "pln-dodowa",
+          "pln-abelenkpe",
+          "pln-kumawu",
+          "pln-asafo-kumasi",
+          "pln-asokwa",
+          "pln-kwadaso",
+          "pln-ayigya",
+          "pln-bonwire",
+          "pln-ahwiaa",
+          "pln-agogo",
+          "pln-effiduase-ashanti",
+          "pln-dompoase-adansi",
+          "pln-juaso",
+          "pln-asawase",
+          "pln-obo-kwahu",
+          "pln-apirede",
+          "pln-anyinam",
+          "pln-donkorkrom",
+          "pln-akim-swedru",
+          "pln-nkurakan",
+          "pln-cape-coast",
+          "pln-eguafo",
+          "pln-dunkwa-on-offin",
+          "pln-assin-manso",
+          "pln-asebu",
+          "pln-abakrampa",
+          "pln-gomoa-fetteh",
+          "pln-tarkwa",
+          "pln-aboadze",
+          "pln-sefwi-wiawso",
+          "pln-bibiani",
+          "pln-elluokrom",
+          "pln-aflao",
+          "pln-klikor",
+          "pln-akatsi",
+          "pln-wli-afegame",
+          "pln-juapong",
+          "pln-kpetoe",
+          "pln-dambai",
+          "pln-lolobi-hunyeasem",
+          "pln-tuobodom",
+          "pln-atebubu",
+          "pln-yeji",
+          "pln-fiapre",
+          "pln-drobo",
+          "pln-bimbilla",
+          "pln-savelugu",
+          "pln-chamba",
+          "pln-damongo",
+          "pln-paga",
+          "pln-sirigu",
+          "pln-tongo",
+          "pln-bawku",
+          "pln-garu",
+          "pln-lawra",
+          "pln-jirapa",
+          "pln-wechiau",
+          "pln-nadowli",
+          "pln-kejetia",
+          "pln-makola",
+          "pln-dentemanso",
+          "pln-akpafu-odomi",
+          "pln-abrewankor",
+          "pln-ehiamankyene",
+          "pln-otiso",
+          "pln-okadjakrom",
+          "pln-nyambong",
+          "pln-asuboe",
+          "pln-dzolu",
+          "pln-bowiri-kyirahin",
+          "pln-ahinkro",
+          "pln-santrokofi-gbodome",
+          "pln-keri",
+          "pln-abohire",
+          "pln-akpafu-todzi",
+          "pln-tapa-amanya",
+          "pln-kromase",
+          "pln-brewaniase",
+          "pln-pawa",
+          "pln-bodada",
+          "pln-likpe-mate",
+          "pln-gekrong",
+          "pln-likpe-todome",
+          "pln-bumbula",
+          "pln-zongo-macheri",
+          "pln-odumase-adele",
+          "pln-asukawkaw",
+          "pln-old-ayoma",
+          "pln-dakrupe",
+          "pln-kanakulai",
+          "pln-mankarigu",
+          "pln-mognori",
+          "pln-lucene",
+          "pln-abrumase",
+          "pln-yipala",
+          "pln-agbelikame",
+          "pln-bambalayuro",
+          "pln-grupe",
+          "pln-mankuma",
+          "pln-tamankala",
+          "pln-butei",
+          "pln-masaka",
+          "pln-ntereso",
+          "pln-tainaboi",
+          "pln-babator",
+          "pln-lingbinsi",
+          "pln-silimanchu",
+          "pln-sisipe",
+          "pln-talkpa",
+          "pln-carpenter",
+          "pln-nakwabi",
+          "pln-agbegikrom",
+          "pln-kusawgu",
+          "pln-banda-nkwanta",
+          "pln-soalepe",
+          "pln-garinkuka",
+          "pln-yikpabongu",
+          "pln-zangbiyiri",
+          "pln-boaterigu",
+          "pln-karimenga",
+          "pln-guabuliga",
+          "pln-jakpa",
+          "pln-tunni",
+          "pln-kpasenkpe",
+          "pln-ziniya",
+          "pln-kolinvai",
+          "pln-adaaribia",
+          "pln-langbina",
+          "pln-tichirigitaba",
+          "pln-kpatiritinga",
+          "pln-gbankoni",
+          "pln-chirifoyiri",
+          "pln-mozio",
+          "pln-senta",
+          "pln-daazio",
+          "pln-sumniboma",
+          "pln-namiyili",
+          "pln-temaa",
+          "pln-dagbiriboari",
+          "pln-tianoba",
+          "pln-nangruma",
+          "pln-tuzeaa",
+          "pln-tintariga",
+          "pln-widnaba",
+          "pln-zawse",
+          "pln-gowrie",
+          "pln-pungu",
+          "pln-sakote",
+          "pln-kulungungu",
+          "pln-pulimakom",
+          "pln-pwalugu",
+          "pln-vea",
+          "pln-doninga",
+          "pln-zandoya",
+          "pln-tandem",
+          "pln-terago",
+          "pln-tilli",
+          "pln-kalijiisa",
+          "pln-widana",
+          "pln-kanjarga",
+          "pln-bachongsa",
+          "pln-sapeliga",
+          "pln-wiesi",
+          "pln-gaani",
+          "pln-gbedembilisi",
+          "pln-chiana",
+          "pln-kultamse",
+          "pln-gia",
+          "pln-siniensi",
+          "pln-fumbisi",
+          "pln-kadema",
+          "pln-brifo",
+          "pln-yikpee",
+          "pln-zambo",
+          "pln-kokoligu",
+          "pln-tantuo",
+          "pln-tantuosi",
+          "pln-kwapun",
+          "pln-mettoh",
+          "pln-banwon",
+          "pln-dolibizon",
+          "pln-taalipuo",
+          "pln-tokali",
+          "pln-gbaliwob",
+          "pln-kulkpong",
+          "pln-bayeba-tiging",
+          "pln-babile",
+          "pln-pina",
+          "pln-daffiama",
+          "pln-bulenga",
+          "pln-sankana",
+          "pln-wotumu",
+          "pln-baazu",
+          "pln-bugubelle",
+          "pln-challu",
+          "pln-fielmuo",
+          "pln-agyina",
+          "pln-sabule",
+          "pln-donkro-nkwanta",
+          "pln-dwankrom",
+          "pln-kuntunso",
+          "pln-chiripo",
+          "pln-nyomoase",
+          "pln-new-longoro",
+          "pln-zabrama",
+          "pln-chopbaase",
+          "pln-kojo-boffour",
+          "pln-srapukrom",
+          "pln-broahoho",
+          "pln-amangoase",
+          "pln-bianhyew",
+          "pln-bredi",
+          "pln-mmaampehia",
+          "pln-yefri",
+          "pln-tadieso",
+          "pln-manso",
+          "pln-dromankese",
+          "pln-akumsa-domase",
+          "pln-bolga-village",
+          "pln-sienkyem",
+          "pln-sikafrebogya",
+          "pln-akokobenomnsu",
+          "pln-akrodie",
+          "pln-twabidi",
+          "pln-mehame",
+          "pln-mehame-nkwanta",
+          "pln-buokrukruwa",
+          "pln-asumura",
+          "pln-tweapease",
+          "pln-kwadwo-addaikrom",
+          "pln-mpamase",
+          "pln-atudorobesa",
+          "pln-bediako",
+          "pln-baafikrom",
+          "pln-kojina",
+          "pln-kramokrom",
+          "pln-adupri",
+          "pln-abokyia",
+          "pln-humjibre",
+          "pln-bokaso",
+          "pln-karlo",
+          "pln-adjoafua",
+          "pln-nyamennae",
+          "pln-debiso",
+          "pln-mesrenyame",
+          "pln-boinzan",
+          "pln-ohiayeanisa",
+          "pln-topman",
+          "pln-aquai-allah",
+          "pln-kwamebikrom",
+          "pln-benomsuo",
+          "pln-fahiakobo",
+          "pln-disueano",
+          "pln-yakasi",
+          "pln-goviefe-kowu",
+          "pln-goviefe-agordome",
+          "pln-ve-golokuati",
+          "pln-agbedrafor",
+          "pln-srogboe",
+          "pln-hodzoga",
+          "pln-matse-tsife",
+          "pln-biakpa",
+          "pln-alavanyo-dzogbedze",
+          "pln-anlo-afiadenyigba",
+          "pln-wheta",
+          "pln-adina",
+          "pln-hedzranawo",
+          "pln-sovie",
+          "pln-botoku",
+          "pln-toh-kpalime",
+          "pln-kpalime-duga",
+          "pln-tongor-kaira",
+          "pln-penyi",
+          "pln-dafor",
+          "pln-nogokpo",
+          "pln-mepe",
+          "pln-agave",
+          "pln-tokokoe-abudi",
+          "pln-avenorpedo",
+          "pln-fantekope",
+          "pln-ziope",
+          "pln-balai",
+          "pln-bolni",
+          "pln-pusuga",
+          "pln-demonaayili",
+          "pln-duuni",
+          "pln-dalanyili",
+          "pln-bincheratanga",
+          "pln-kabonwule",
+          "pln-kitare",
+          "pln-gulubi",
+          "pln-chagbani",
+          "pln-sanguli",
+          "pln-sanguyili",
+          "pln-kuntumbiyili",
+          "pln-kulkpeni",
+          "pln-dinyogo",
+          "pln-nakundugu",
+          "pln-yemo-karaga",
+          "pln-duko",
+          "pln-kukpaligu",
+          "pln-buguya",
+          "pln-akanyakrom",
+          "pln-dokokyina",
+          "pln-nkrankwanta",
+          "pln-asikasu",
+          "pln-jankufa",
+          "pln-ahyiayem",
+          "pln-odumase-sunyani",
+          "pln-dumasua",
+          "pln-badu",
+          "pln-seikwa",
+          "pln-nsawkaw",
+          "pln-bui",
+          "pln-namasa",
+          "pln-ahomansia",
+          "pln-nyamefie",
+          "pln-akatakyi",
+          "pln-asanta",
+          "pln-kikam",
+          "pln-asemko",
+          "pln-sanwoma",
+          "pln-kengen",
+          "pln-adum-banso",
+          "pln-apewosika",
+          "pln-awolezo",
+          "pln-tamso",
+          "pln-awudua",
+          "pln-anlomatuope",
+          "pln-akonu",
+          "pln-ajomoro-eshiem",
+          "pln-mesomagor",
+          "pln-awutu-bereku",
+          "pln-ateitu",
+          "pln-gyahadze",
+          "pln-gyangyanadze",
+          "pln-ekrawfo",
+          "pln-obidan",
+          "pln-kwamoso",
+          "pln-kotokuom",
+          "pln-nkami",
+          "pln-adoagyiri",
+          "pln-sakyikrom",
+          "pln-mofram",
+          "pln-kankan",
+          "pln-ahinsan",
+          "pln-dunyankwanta",
+          "pln-bompata",
+          "pln-abuakwa",
+          "pln-nkawie",
+          "pln-asaman",
+          "pln-brodekwano",
+          "mny-gold-coast-pictorials-1948",
+          "mny-tema-harbour-stamps-1962",
+          "mny-volta-river-project-stamps",
+          "mny-revolution-stamps-1967"
+        ]
+      }
     },
     {
       "id": "dir-ghalii",
@@ -1607,7 +2242,12 @@
         "Speeches as head of state",
         "Free to read"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lif-kwame-nkrumah"
+        ]
+      }
     },
     {
       "id": "dir-ugspace-heritage",
@@ -1646,7 +2286,12 @@
         "Conference proceedings and lectures",
         "Free downloads"
       ],
-      "location": "Kumasi, Ghana"
+      "location": "Kumasi, Ghana",
+      "linkedFrom": {
+        "related": [
+          "plc-knust-faculty-of-art"
+        ]
+      }
     },
     {
       "id": "dir-ucc-ir",
@@ -1725,7 +2370,12 @@
         "Open access since 2013",
         "All branches of linguistics"
       ],
-      "location": "Ghana / Online"
+      "location": "Ghana / Online",
+      "linkedFrom": {
+        "related": [
+          "lif-florence-dolphyne"
+        ]
+      }
     },
     {
       "id": "dir-contemporary-journal-african-studies",
@@ -1746,7 +2396,13 @@
         "New research in African studies",
         "Back issues online"
       ],
-      "location": "Legon, Accra / Online"
+      "location": "Legon, Accra / Online",
+      "linkedFrom": {
+        "related": [
+          "lif-akosua-adomako-ampofo",
+          "wri-quarcoo-codeswitching-hiplife"
+        ]
+      }
     },
     {
       "id": "dir-dagbani-dictionary",
@@ -1765,7 +2421,13 @@
         "Search by word or part of speech",
         "Updated in 2024"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-dagbani",
+          "pln-kukpaligu"
+        ]
+      }
     },
     {
       "id": "dir-buli-dictionary",
@@ -1784,7 +2446,12 @@
         "English index of 7,548 words",
         "Published in 2021"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-buli"
+        ]
+      }
     },
     {
       "id": "dir-mampruli-dictionary",
@@ -1803,7 +2470,15 @@
         "117 idioms",
         "Updated in 2026"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-mampruli",
+          "pln-yagaba",
+          "pln-ziniya",
+          "pln-chirifoyiri"
+        ]
+      }
     },
     {
       "id": "dir-kusaal-dictionary",
@@ -1822,7 +2497,12 @@
         "New orthography with ɩ and ʋ",
         "Browse by letter"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-kusaal"
+        ]
+      }
     },
     {
       "id": "dir-gurene-dictionary",
@@ -1841,7 +2521,12 @@
         "Search in either language",
         "Filter by part of speech"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-farefare"
+        ]
+      }
     },
     {
       "id": "dir-kasem-dictionary",
@@ -1860,7 +2545,12 @@
         "1,863 nouns",
         "Sister dictionary in French"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-kasem"
+        ]
+      }
     },
     {
       "id": "dir-sisaala-dictionary",
@@ -1879,7 +2569,12 @@
         "Sisaala as spoken at Tumu",
         "110 idioms"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-tumulung-sisaala"
+        ]
+      }
     },
     {
       "id": "dir-gonja-dictionary",
@@ -1898,7 +2593,12 @@
         "Compiled by Jeanette Zwart",
         "Search in Gonja or English"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-gonja"
+        ]
+      }
     },
     {
       "id": "dir-vagla-dictionary",
@@ -1917,7 +2617,14 @@
         "English index of 3,504 words",
         "Published in 2024"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-vagla",
+          "pln-grupe",
+          "pln-nakwabi"
+        ]
+      }
     },
     {
       "id": "dir-tampulma-dictionary",
@@ -1936,7 +2643,13 @@
         "Arranged by subject as well",
         "Updated in 2026"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-tampulma",
+          "pln-mankarigu"
+        ]
+      }
     },
     {
       "id": "dir-hanga-dictionary",
@@ -1955,7 +2668,13 @@
         "Special letters on screen",
         "Free to use"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "ppl-hanga",
+          "lng-hanga"
+        ]
+      }
     },
     {
       "id": "dir-nawuri-dictionary",
@@ -1974,7 +2693,13 @@
         "Published in 2023",
         "Written in phonetic script"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "kng-kpandai",
+          "lng-nawuri"
+        ]
+      }
     },
     {
       "id": "dir-gikyode-dictionary",
@@ -1993,7 +2718,12 @@
         "Language of the Nkwanta area",
         "Published in 2020"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-gikyode"
+        ]
+      }
     },
     {
       "id": "dir-adele-dictionary",
@@ -2012,7 +2742,13 @@
         "One of the Ghana-Togo Mountain languages",
         "Published by GILLBT"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-adele",
+          "pln-odumase-adele"
+        ]
+      }
     },
     {
       "id": "dir-tuwuli-dictionary",
@@ -2031,7 +2767,12 @@
         "Language of Bowiri",
         "Published by GILLBT"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-tuwuli"
+        ]
+      }
     },
     {
       "id": "dir-selee-dictionary",
@@ -2050,7 +2791,12 @@
         "Introduction and foreword",
         "Published by GILLBT"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-selee"
+        ]
+      }
     },
     {
       "id": "dir-dagaare-dictionary-zenodo",
@@ -2069,7 +2815,12 @@
         "Grammar sketch by Adams Bodomo",
         "Free PDF download"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-dagaare"
+        ]
+      }
     },
     {
       "id": "dir-gawiemo",
@@ -2088,7 +2839,12 @@
         "Ga names and borrowed words",
         "Suggestions under CC BY-SA 4.0"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-ga"
+        ]
+      }
     },
     {
       "id": "dir-glottolog-ghana",
@@ -2126,7 +2882,12 @@
         "Offices in Accra and Tamale",
         "Publisher of local-language dictionaries"
       ],
-      "location": "Accra and Tamale, Ghana"
+      "location": "Accra and Tamale, Ghana",
+      "linkedFrom": {
+        "related": [
+          "lng-ghanaian-language-orthographies"
+        ]
+      }
     },
     {
       "id": "dir-twi-bible-youversion",
@@ -2145,7 +2906,12 @@
         "Read online or download",
         "Bible Society of Ghana editions"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-akan"
+        ]
+      }
     },
     {
       "id": "dir-wikipedia-dagbani",
@@ -2183,7 +2949,12 @@
         "Modern written Twi",
         "Free to reuse"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "rec-akwantuo-twi-spoken-2020"
+        ]
+      }
     },
     {
       "id": "dir-wikipedia-fante",
@@ -2431,7 +3202,12 @@
         "Ewe and bilingual dictionaries",
         "CC0 licence"
       ],
-      "location": "Online / GitHub"
+      "location": "Online / GitHub",
+      "linkedFrom": {
+        "related": [
+          "lng-ewe"
+        ]
+      }
     },
     {
       "id": "dir-ghana-statistical-service",
@@ -2450,7 +3226,66 @@
         "Reports to download",
         "Calendar of releases"
       ],
-      "location": "Accra / Online"
+      "location": "Accra / Online",
+      "linkedFrom": {
+        "related": [
+          "lif-en-omaboe",
+          "dat-census-gold-coast-1891-1931",
+          "dat-census-1970",
+          "dat-census-1984",
+          "dat-census-2000",
+          "dat-census-2010",
+          "dat-census-2021",
+          "dat-census-agriculture-2017",
+          "dat-national-industrial-census-2003",
+          "dat-ghana-fertility-survey-1979",
+          "dat-dhs-1988",
+          "dat-dhs-1993",
+          "dat-dhs-1998",
+          "dat-dhs-2003",
+          "dat-dhs-2008",
+          "dat-dhs-2014",
+          "dat-dhs-2022",
+          "dat-maternal-health-survey-2007",
+          "dat-maternal-health-survey-2017",
+          "dat-malaria-indicator-survey",
+          "dat-mics-2006",
+          "dat-mics-2011",
+          "dat-mics-2017",
+          "dat-glss-1",
+          "dat-glss-2",
+          "dat-glss-3",
+          "dat-glss-4",
+          "dat-glss-5",
+          "dat-glss-6",
+          "dat-glss-7",
+          "dat-ahies",
+          "dat-cwiq",
+          "dat-quarterly-labour-force-survey",
+          "dat-ibes",
+          "dat-ibes-2024",
+          "dat-time-use-survey-2009",
+          "dat-child-labour-survey-2001",
+          "dat-transport-surveys",
+          "dat-tourism-surveys",
+          "dat-governance-series-2025",
+          "dat-cpi-inflation",
+          "dat-gdp-national-accounts",
+          "dat-immigration-arrivals",
+          "dat-trade-data-2022",
+          "dat-population-projections",
+          "dat-geoboundaries",
+          "dat-cod-ab-ghana",
+          "dat-gss-district-shapefiles",
+          "dat-gss-statsbank",
+          "dat-gss-nada",
+          "dat-ipums-ghana",
+          "dat-dhs-program",
+          "dat-gss-website",
+          "dat-ghana-sdg-platform",
+          "his-censuses"
+        ]
+      }
     },
     {
       "id": "dir-census-2021-statsbank",
@@ -2470,7 +3305,14 @@
         "StatsBank of over 350 million statistics",
         "Projections to 2050"
       ],
-      "location": "Accra / Online"
+      "location": "Accra / Online",
+      "linkedFrom": {
+        "related": [
+          "dat-census-2021",
+          "dat-gss-statsbank",
+          "wri-gss-2021-census-vol-3c"
+        ]
+      }
     },
     {
       "id": "dir-ghana-open-data",
@@ -2489,7 +3331,26 @@
         "22 ministries and agencies",
         "Ghana Open Data License"
       ],
-      "location": "Accra / Online"
+      "location": "Accra / Online",
+      "linkedFrom": {
+        "related": [
+          "dat-election-results-ec",
+          "dat-fiscal-data",
+          "dat-mmda-composite-budgets",
+          "dat-crop-production-estimates",
+          "dat-health-facilities-ghs",
+          "dat-emis-basic-education",
+          "dat-road-crashes",
+          "dat-immigration-arrivals",
+          "dat-licensed-hotels",
+          "dat-public-procurement",
+          "dat-business-registration",
+          "dat-trade-data-2022",
+          "dat-population-projections",
+          "dat-gss-district-shapefiles",
+          "dat-data-gov-gh"
+        ]
+      }
     },
     {
       "id": "dir-osm-ghana",
@@ -2508,7 +3369,12 @@
         "Training in open-source GIS",
         "Open map data"
       ],
-      "location": "Ghana / Online"
+      "location": "Ghana / Online",
+      "linkedFrom": {
+        "related": [
+          "dat-osm-ghana"
+        ]
+      }
     },
     {
       "id": "dir-hdx-ghana",
@@ -2527,7 +3393,12 @@
         "Subnational rainfall data",
         "Free downloads"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "dat-hdx-ghana"
+        ]
+      }
     },
     {
       "id": "dir-national-commission-on-culture",
@@ -2547,7 +3418,38 @@
         "Pages for all 16 regions",
         "Beads and leatherwork"
       ],
-      "location": "Accra / Online"
+      "location": "Accra / Online",
+      "linkedFrom": {
+        "related": [
+          "ppl-akposo",
+          "ppl-kabre",
+          "ppl-battor",
+          "ppl-sokpoe",
+          "ppl-tsrukpe",
+          "fest-adeakwasi-dea",
+          "fest-malader",
+          "fest-kabrabi-yam",
+          "fest-sonkor",
+          "fest-lissi",
+          "fest-odwira-mpohor",
+          "fest-bagre",
+          "fest-mennya-me-ho",
+          "rec-kpatsa-national-commission-on-culture",
+          "rec-gota-national-commission-on-culture",
+          "mus-aben-wo-ha",
+          "mus-kwaa-mensah",
+          "mus-akwasi-ampofo-adjei",
+          "mus-national-symphony-orchestra",
+          "flm-socrate-safo",
+          "flm-abibigromma",
+          "lif-kwame-arhin",
+          "lif-efo-kodjo-mawugbe",
+          "lif-mohammed-ben-abdallah",
+          "lif-yaw-asare",
+          "lng-ghanaian-language-orthographies",
+          "prs-bureau-of-ghana-languages"
+        ]
+      }
     },
     {
       "id": "dir-scca-tamale",
@@ -2566,7 +3468,15 @@
         "Archives planned at Red Clay",
         "Exhibitions in Tamale"
       ],
-      "location": "Tamale, Ghana"
+      "location": "Tamale, Ghana",
+      "linkedFrom": {
+        "related": [
+          "plc-scca-tamale",
+          "plc-red-clay-studio",
+          "plc-nkrumah-volini",
+          "lif-ibrahim-mahama"
+        ]
+      }
     },
     {
       "id": "dir-tna-co96-gold-coast-correspondence",
@@ -2585,7 +3495,13 @@
         "Governors' despatches to London",
         "Registers in CO 326 and CO 343"
       ],
-      "location": "Kew, London / Online"
+      "location": "Kew, London / Online",
+      "linkedFrom": {
+        "related": [
+          "his-british-gold-coast",
+          "his-watson-report-1948"
+        ]
+      }
     },
     {
       "id": "dir-tna-co98-gold-coast-sessional-papers",
@@ -2722,7 +3638,12 @@
         "Regional archives in seven towns",
         "Records of the colonial government"
       ],
-      "location": "Accra, Ghana"
+      "location": "Accra, Ghana",
+      "linkedFrom": {
+        "related": [
+          "wri-gbc-wired-broadcasting"
+        ]
+      }
     },
     {
       "id": "dir-manhyia-palace-museum",
@@ -2742,7 +3663,15 @@
         "Asante gold from 1874",
         "Open every day"
       ],
-      "location": "Kumasi, Ghana"
+      "location": "Kumasi, Ghana",
+      "linkedFrom": {
+        "related": [
+          "cus-asante-enstoolment",
+          "lif-prempeh-i",
+          "kng-return-of-prempeh",
+          "his-asante-regalia-return-2024"
+        ]
+      }
     },
     {
       "id": "dir-du-bois-centre",
@@ -2761,7 +3690,12 @@
         "Opened on 22 June 1985",
         "Museum and library"
       ],
-      "location": "Accra, Ghana"
+      "location": "Accra, Ghana",
+      "linkedFrom": {
+        "related": [
+          "dia-web-du-bois"
+        ]
+      }
     },
     {
       "id": "dir-howard-nkrumah-papers",
@@ -2780,7 +3714,12 @@
         "Years in Conakry, 1966 to 1971",
         "Finding aid online"
       ],
-      "location": "Washington, DC / Online"
+      "location": "Washington, DC / Online",
+      "linkedFrom": {
+        "related": [
+          "lif-kwame-nkrumah"
+        ]
+      }
     },
     {
       "id": "dir-nypl-nkrumah-guide",
@@ -2799,7 +3738,12 @@
         "Photographs and recordings",
         "Archives held elsewhere"
       ],
-      "location": "New York / Online"
+      "location": "New York / Online",
+      "linkedFrom": {
+        "related": [
+          "lif-kwame-nkrumah"
+        ]
+      }
     },
     {
       "id": "dir-credo-du-bois-ghana",
@@ -2818,7 +3762,13 @@
         "Independence invitation of 1957",
         "Scans free to view"
       ],
-      "location": "Amherst, Massachusetts / Online"
+      "location": "Amherst, Massachusetts / Online",
+      "linkedFrom": {
+        "related": [
+          "lif-kwame-nkrumah",
+          "dia-web-du-bois"
+        ]
+      }
     },
     {
       "id": "dir-ano-cultural-encyclopaedia",
@@ -2858,7 +3808,13 @@
         "Text and audio",
         "Thirteen Ghanaian languages"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "prs-junior-graphic",
+          "prs-sub-saharan-publishers"
+        ]
+      }
     },
     {
       "id": "dir-elar-sekpele",
@@ -2916,7 +3872,12 @@
         "Kecheibi and Kunda",
         "Collection 0331"
       ],
-      "location": "Oti Region / Online"
+      "location": "Oti Region / Online",
+      "linkedFrom": {
+        "related": [
+          "lng-animere"
+        ]
+      }
     },
     {
       "id": "dir-elar-effutu",
@@ -2955,7 +3916,13 @@
         "Seven Avatime villages",
         "Collection 0136"
       ],
-      "location": "Volta Region / Online"
+      "location": "Volta Region / Online",
+      "linkedFrom": {
+        "related": [
+          "kng-avatime",
+          "lng-avatime"
+        ]
+      }
     },
     {
       "id": "dir-elar-gurene-oral-genres",
@@ -2976,7 +3943,12 @@
         "Marriage, funeral and enskinment",
         "Collection 0156"
       ],
-      "location": "Bolgatanga, Upper East / Online"
+      "location": "Bolgatanga, Upper East / Online",
+      "linkedFrom": {
+        "related": [
+          "kng-bolgatanga"
+        ]
+      }
     },
     {
       "id": "dir-elar-bogong-chala",
@@ -3015,7 +3987,12 @@
         "Amankwa, Afram Plains",
         "Dictionary included"
       ],
-      "location": "Eastern Region / Online"
+      "location": "Eastern Region / Online",
+      "linkedFrom": {
+        "related": [
+          "lng-nkami"
+        ]
+      }
     },
     {
       "id": "dir-elar-dwang-fishing",
@@ -3035,7 +4012,12 @@
         "Kwame Danso and Lessi",
         "Collection 0343"
       ],
-      "location": "Bono East Region / Online"
+      "location": "Bono East Region / Online",
+      "linkedFrom": {
+        "related": [
+          "lng-dwang"
+        ]
+      }
     },
     {
       "id": "dir-elar-ikpana-plants",
@@ -3054,7 +4036,12 @@
         "Logba Traditional Area",
         "Medicinal knowledge protected"
       ],
-      "location": "Volta Region / Online"
+      "location": "Volta Region / Online",
+      "linkedFrom": {
+        "related": [
+          "lng-logba"
+        ]
+      }
     },
     {
       "id": "dir-elar-musical-surrogates",
@@ -3093,7 +4080,12 @@
         "Nanabin, Central Region",
         "Collection 0875"
       ],
-      "location": "Central Region / Online"
+      "location": "Central Region / Online",
+      "linkedFrom": {
+        "related": [
+          "lng-nanabin-sign-language"
+        ]
+      }
     },
     {
       "id": "dir-bimoba-dictionary",
@@ -3112,7 +4104,12 @@
         "Bunkpurugu area",
         "Updated in 2024"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-bimoba"
+        ]
+      }
     },
     {
       "id": "dir-chumburung-dictionary",
@@ -3131,7 +4128,13 @@
         "Published in 2023",
         "Sene, East Gonja and Krachi"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "food-nchumuru-yam-foods",
+          "lng-chumburung"
+        ]
+      }
     },
     {
       "id": "dir-deg-dictionary",
@@ -3150,7 +4153,12 @@
         "Kintampo and Bole",
         "Published in 2023"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-deg"
+        ]
+      }
     },
     {
       "id": "dir-koma-dictionary",
@@ -3169,7 +4177,15 @@
         "Yikpabongo and Nangruma",
         "About 3,800 speakers"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-konni",
+          "pln-yikpabongu",
+          "pln-tantuosi",
+          "pln-bayeba-tiging"
+        ]
+      }
     },
     {
       "id": "dir-likpakpaanl-dictionary",
@@ -3188,7 +4204,12 @@
         "English and French definitions",
         "Published in 2015"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-konkomba"
+        ]
+      }
     },
     {
       "id": "dir-nafaanra-dictionary",
@@ -3207,7 +4228,12 @@
         "Banda area",
         "Published in 2018"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-nafaanra"
+        ]
+      }
     },
     {
       "id": "dir-nkonya-dictionary",
@@ -3226,7 +4252,14 @@
         "Browse by meaning",
         "Updated in 2026"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "kng-nkonya",
+          "lng-nkonya",
+          "pln-bumbula"
+        ]
+      }
     },
     {
       "id": "dir-waalii-dictionary",
@@ -3245,7 +4278,12 @@
         "Language of Wa",
         "Published in 2017"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-wali"
+        ]
+      }
     },
     {
       "id": "dir-national-museum-accra",
@@ -3306,7 +4344,13 @@
         "Slave trade galleries",
         "Goldweights and clan staffs"
       ],
-      "location": "Cape Coast, Central Region"
+      "location": "Cape Coast, Central Region",
+      "linkedFrom": {
+        "related": [
+          "flm-kwaw-ansah",
+          "prs-royal-gold-coast-gazette"
+        ]
+      }
     },
     {
       "id": "dir-upper-east-regional-museum",
@@ -3483,7 +4527,14 @@
         "Recorded 1972 to 1976",
         "Six boxes"
       ],
-      "location": "Los Angeles / Online"
+      "location": "Los Angeles / Online",
+      "linkedFrom": {
+        "related": [
+          "mus-gonje",
+          "mus-music-of-the-dagomba",
+          "mus-traditional-womens-music"
+        ]
+      }
     },
     {
       "id": "dir-mckay-photographs",
@@ -3561,7 +4612,33 @@
         "Living Standards Surveys",
         "Public-use data files"
       ],
-      "location": "Accra / Online"
+      "location": "Accra / Online",
+      "linkedFrom": {
+        "related": [
+          "dat-census-1960",
+          "dat-census-2000",
+          "dat-census-2021",
+          "dat-mics-2006",
+          "dat-glss-1",
+          "dat-glss-2",
+          "dat-glss-3",
+          "dat-glss-4",
+          "dat-glss-5",
+          "dat-glss-6",
+          "dat-glss-7",
+          "dat-ahies",
+          "dat-cwiq",
+          "dat-quarterly-labour-force-survey",
+          "dat-ibes",
+          "dat-ibes-2024",
+          "dat-time-use-survey-2009",
+          "dat-child-labour-survey-2001",
+          "dat-transport-surveys",
+          "dat-annual-schools-census",
+          "dat-gss-nada",
+          "wri-gss-2021-census-vol-3c"
+        ]
+      }
     },
     {
       "id": "dir-afrobarometer-ghana",
@@ -3580,7 +4657,12 @@
         "Interviews in six languages",
         "Data files to download"
       ],
-      "location": "Accra / Online"
+      "location": "Accra / Online",
+      "linkedFrom": {
+        "related": [
+          "dat-afrobarometer"
+        ]
+      }
     },
     {
       "id": "dir-dhs-ghana",
@@ -3599,7 +4681,19 @@
         "Maternal health and malaria surveys",
         "Free after registration"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "dat-dhs-1988",
+          "dat-dhs-1993",
+          "dat-dhs-1998",
+          "dat-dhs-2003",
+          "dat-dhs-2008",
+          "dat-dhs-2014",
+          "dat-dhs-2022",
+          "dat-dhs-program"
+        ]
+      }
     },
     {
       "id": "dir-ipums-ghana",
@@ -3619,7 +4713,13 @@
         "Ten per cent samples",
         "Free after registration"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "dat-census-1984",
+          "dat-ipums-ghana"
+        ]
+      }
     },
     {
       "id": "dir-ghana-socioeconomic-panel",
@@ -3638,7 +4738,12 @@
         "Run by ISSER at Legon",
         "Open survey data"
       ],
-      "location": "Accra / Online"
+      "location": "Accra / Online",
+      "linkedFrom": {
+        "related": [
+          "dat-gsps"
+        ]
+      }
     },
     {
       "id": "dir-waxal-speech",
@@ -3733,7 +4838,12 @@
         "CC BY-SA licence",
         "USFM and USX files"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-akuapem-twi"
+        ]
+      }
     },
     {
       "id": "dir-open-bible-ewe",
@@ -3752,7 +4862,12 @@
         "CC BY-SA licence",
         "USFM and USX files"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "prs-mia-holo"
+        ]
+      }
     },
     {
       "id": "dir-bible-ga",
@@ -3771,7 +4886,12 @@
         "Bible Society of Ghana",
         "Read free online"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-ga"
+        ]
+      }
     },
     {
       "id": "dir-buluk-bulsa",
@@ -3792,7 +4912,22 @@
         "Bulsa history and customs",
         "Sandema and Fumbisi"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "kng-sandema",
+          "pln-doninga",
+          "pln-tandem",
+          "pln-kalijiisa",
+          "pln-kanjarga",
+          "pln-bachongsa",
+          "pln-wiesi",
+          "pln-gbedembilisi",
+          "pln-siniensi",
+          "pln-fumbisi",
+          "pln-kadema"
+        ]
+      }
     },
     {
       "id": "dir-dagbani-wikimedians",
@@ -3831,7 +4966,12 @@
         "Odumasi and Somanya",
         "Krobo beads"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "crf-krobo-powder-glass-beads"
+        ]
+      }
     },
     {
       "id": "dir-research-review-ias",
@@ -3891,7 +5031,17 @@
         "Poetry, fiction and drama",
         "Open spreadsheet"
       ],
-      "location": "Online / Zenodo"
+      "location": "Online / Zenodo",
+      "linkedFrom": {
+        "related": [
+          "lif-efua-sutherland",
+          "lif-ayi-kwei-armah",
+          "lif-kofi-awoonor",
+          "lif-kwesi-brew",
+          "prs-okyeame-magazine",
+          "wri-awoonor-messages"
+        ]
+      }
     },
     {
       "id": "dir-abibisem-journal",
@@ -4046,7 +5196,13 @@
         "About 400 women artists",
         "Pottery and basketry"
       ],
-      "location": "Sirigu, Upper East Region"
+      "location": "Sirigu, Upper East Region",
+      "linkedFrom": {
+        "related": [
+          "crf-sirigu-wall-painting",
+          "crf-swopa"
+        ]
+      }
     },
     {
       "id": "dir-world-bank-microdata-ghana",
@@ -4065,7 +5221,14 @@
         "Census samples from 1984",
         "Full documentation"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "dat-mics-accra-2010",
+          "dat-enterprise-surveys",
+          "dat-world-bank-microdata"
+        ]
+      }
     },
     {
       "id": "dir-wikipedia-ga",
@@ -4199,7 +5362,12 @@
         "Sea god dance at Teshie",
         "Wartime Accra, 1943 to 1944"
       ],
-      "location": "Suitland, Maryland / Online"
+      "location": "Suitland, Maryland / Online",
+      "linkedFrom": {
+        "related": [
+          "lif-ofori-atta-i"
+        ]
+      }
     },
     {
       "id": "dir-mandla-akan-dictionary",
@@ -4218,7 +5386,12 @@
         "Audio for words",
         "Open data"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-akan"
+        ]
+      }
     },
     {
       "id": "dir-ewe-world-dictionary",
@@ -4238,7 +5411,12 @@
         "Notes on Ewe letters",
         "Ewe proverbs"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-ewe"
+        ]
+      }
     },
     {
       "id": "dir-osofo-dadzie-salvage",
@@ -4257,7 +5435,16 @@
         "Fire at GBC in 1988",
         "Interviews with the cast"
       ],
-      "location": "Accra / Online"
+      "location": "Accra / Online",
+      "linkedFrom": {
+        "related": [
+          "rec-1989-gbc-audiovisual-library-fire",
+          "mus-woyaya",
+          "flm-gbc",
+          "flm-osofo-dadzie",
+          "wri-blaylock-audiovisual-artefacts"
+        ]
+      }
     },
     {
       "id": "dir-gramophone-records-museum",
@@ -4276,7 +5463,17 @@
         "Jacob Sam's Yaa Amponsah, 1928",
         "Founded in Cape Coast in 1994"
       ],
-      "location": "Cape Coast, Ghana"
+      "location": "Cape Coast, Ghana",
+      "linkedFrom": {
+        "related": [
+          "mus-palm-wine",
+          "mus-highlife",
+          "mus-sweet-talks",
+          "mus-yaa-amponsah",
+          "wri-sarpong-highlife-music",
+          "wri-braddock-yaa-amponsah"
+        ]
+      }
     },
     {
       "id": "dir-museum-science-technology",
@@ -4295,7 +5492,12 @@
         "A stone from the Moon",
         "Library and school visits"
       ],
-      "location": "Liberia Road, Accra"
+      "location": "Liberia Road, Accra",
+      "linkedFrom": {
+        "related": [
+          "arc-daniel-kpodo-tay"
+        ]
+      }
     },
     {
       "id": "dir-ussher-fort-museum",
@@ -4372,7 +5574,13 @@
         "Three Kumasi workshops",
         "Regalia and life-cycle ornaments"
       ],
-      "location": "Kumasi / Online"
+      "location": "Kumasi / Online",
+      "linkedFrom": {
+        "related": [
+          "rec-2020-gold-and-silver-forging-kumasi",
+          "crf-asante-goldsmithing"
+        ]
+      }
     },
     {
       "id": "dir-emkp-nzulezo-stilts",
@@ -4391,7 +5599,12 @@
         "Amanzule wetlands",
         "On the UNESCO tentative list since 2001"
       ],
-      "location": "Nzulezo, Western Region / Online"
+      "location": "Nzulezo, Western Region / Online",
+      "linkedFrom": {
+        "related": [
+          "arc-nzema-stilt-houses"
+        ]
+      }
     },
     {
       "id": "dir-emkp-banda-technologies",
@@ -4411,7 +5624,12 @@
         "Fish traps on the Black Volta",
         "Earth-walled houses"
       ],
-      "location": "Banda, Bono Region / Online"
+      "location": "Banda, Bono Region / Online",
+      "linkedFrom": {
+        "related": [
+          "nat-bui-national-park"
+        ]
+      }
     },
     {
       "id": "dir-meap-central-film-library",
@@ -4430,7 +5648,12 @@
         "VHS, Super VHS and Betacam",
         "Led from NAFTI"
       ],
-      "location": "Accra / Online"
+      "location": "Accra / Online",
+      "linkedFrom": {
+        "related": [
+          "flm-nafti"
+        ]
+      }
     },
     {
       "id": "dir-swedish-africa-company-calendar",
@@ -4488,7 +5711,12 @@
         "1833 to 1998",
         "Some papers in Akan"
       ],
-      "location": "London, United Kingdom"
+      "location": "London, United Kingdom",
+      "linkedFrom": {
+        "related": [
+          "prs-methodist-book-depot"
+        ]
+      }
     },
     {
       "id": "dir-gold-coast-leader",
@@ -4507,7 +5735,13 @@
         "Read and search online",
         "1902 to 1929"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lif-casely-hayford",
+          "prs-gold-coast-leader"
+        ]
+      }
     },
     {
       "id": "dir-usc-ghana-movie-posters",
@@ -4526,7 +5760,15 @@
         "1980s and 1990s",
         "14 boxes"
       ],
-      "location": "Los Angeles, United States"
+      "location": "Los Angeles, United States",
+      "linkedFrom": {
+        "related": [
+          "flm-hand-painted-movie-posters",
+          "flm-video-theatres",
+          "crf-hand-painted-film-posters",
+          "wri-oduro-frimpong-dis-no-be-art"
+        ]
+      }
     },
     {
       "id": "dir-ug-highlife-archive",
@@ -4545,7 +5787,13 @@
         "John Collins collection",
         "At Legon"
       ],
-      "location": "Legon, Accra"
+      "location": "Legon, Accra",
+      "linkedFrom": {
+        "related": [
+          "mus-highlife",
+          "wri-owusu-poku-kwakye-highlife-1970s"
+        ]
+      }
     },
     {
       "id": "dir-george-padmore-library",
@@ -4564,7 +5812,12 @@
         "Ridge, Accra",
         "Open on weekdays"
       ],
-      "location": "Ridge, Accra"
+      "location": "Ridge, Accra",
+      "linkedFrom": {
+        "related": [
+          "dia-george-padmore"
+        ]
+      }
     },
     {
       "id": "dir-ghla-digital-library",
@@ -4641,7 +5894,12 @@
         "Dedicated to Kwame Nkrumah",
         "Opened in 2010"
       ],
-      "location": "Beyin, Western Region"
+      "location": "Beyin, Western Region",
+      "linkedFrom": {
+        "related": [
+          "kng-nzema"
+        ]
+      }
     },
     {
       "id": "dir-photo-archives-northern-ghana",
@@ -4700,7 +5958,12 @@
         "Kings from Naa Nyagsi",
         "Folk tales with audio"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "kng-dagbon"
+        ]
+      }
     },
     {
       "id": "dir-accra-trotro-gtfs-2015",
@@ -4720,7 +5983,18 @@
         "Routes named by GPRTU branch",
         "CC BY 4.0"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "trn-kaneshie-station",
+          "trn-tema-station-accra",
+          "trn-circle-odawna-station",
+          "trn-madina-station",
+          "trn-trotro",
+          "dat-transport-surveys",
+          "dat-road-crashes"
+        ]
+      }
     },
     {
       "id": "dir-ama-trotro-gtfs-osm",
@@ -4739,7 +6013,13 @@
         "Mapped in OpenStreetMap in 2017",
         "Open Database Licence"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "trn-circle-odawna-station",
+          "dat-osm-ghana"
+        ]
+      }
     },
     {
       "id": "dir-osm-trotro-route-relations",
@@ -4758,7 +6038,12 @@
         "About 100 union branches named",
         "Open Database Licence"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "dat-osm-ghana"
+        ]
+      }
     },
     {
       "id": "dir-kumasi-trotro-gtfs",
@@ -4777,7 +6062,12 @@
         "From a 2019 survey",
         "No licence stated"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "trn-kejetia-station"
+        ]
+      }
     },
     {
       "id": "dir-gss-transport-surveys",
@@ -4796,7 +6086,14 @@
         "Waiting times and fares",
         "Free after registering"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "dat-transport-surveys",
+          "wri-gss-national-transport-household-survey-2007",
+          "wri-gss-transport-household-survey-2012"
+        ]
+      }
     },
     {
       "id": "dir-gesma-soundscapes",
@@ -4834,7 +6131,12 @@
         "119 taxi photographs nearby",
         "Licence on each file"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "trn-trotro"
+        ]
+      }
     },
     {
       "id": "dir-ghana-on-the-go-blog",
@@ -4873,7 +6175,13 @@
         "GUMAP mapping, 2020 to 2022",
         "No licence stated"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "trn-trotro",
+          "trn-pragya"
+        ]
+      }
     },
     {
       "id": "dir-langlois-highlife-repertoire",
@@ -4892,7 +6200,26 @@
         "Essays on highlife venues and bands",
         "In English and French"
       ],
-      "location": "Cape Coast, Ghana (online)"
+      "location": "Cape Coast, Ghana (online)",
+      "linkedFrom": {
+        "related": [
+          "mus-palm-wine",
+          "mus-highlife",
+          "mus-guitar-band-highlife",
+          "mus-kwame-asare",
+          "mus-et-mensah",
+          "mus-king-bruce",
+          "mus-nana-ampadu",
+          "mus-ck-mann",
+          "mus-ramblers",
+          "mus-african-brothers",
+          "mus-sweet-talks",
+          "mus-wulomei",
+          "dnc-highlife-dancing",
+          "lif-et-mensah",
+          "wri-sarpong-highlife-music"
+        ]
+      }
     },
     {
       "id": "dir-commons-afrofuture-chale-wote",
@@ -4932,7 +6259,14 @@
         "Paa Joe, spotted elephant coffin (2010-9-1), CC0",
         "Samuel Narh Nartey, Nokia phone coffin, 2007 (2009-3-1)"
       ],
-      "location": "Washington, D.C. / Online"
+      "location": "Washington, D.C. / Online",
+      "linkedFrom": {
+        "related": [
+          "cus-ga-yala",
+          "crf-figurative-coffins",
+          "nat-elephant"
+        ]
+      }
     },
     {
       "id": "dir-british-museum-ga-coffins",
@@ -4952,7 +6286,14 @@
         "Af2006,12.1 to 6: coffins and models by Daniel Oblie, 2006",
         "Records name the maker, workshop and place"
       ],
-      "location": "London / Online"
+      "location": "London / Online",
+      "linkedFrom": {
+        "related": [
+          "crf-figurative-coffins",
+          "crf-kane-kwei-carpentry-workshop",
+          "crf-paa-joe"
+        ]
+      }
     },
     {
       "id": "dir-kassel-paa-joe-coffins",
@@ -4972,7 +6313,14 @@
         "Shown in the exhibition By public bus to the afterlife",
         "Short history of Ga figurative coffins and their makers"
       ],
-      "location": "Kassel / Online"
+      "location": "Kassel / Online",
+      "linkedFrom": {
+        "related": [
+          "cus-ga-yala",
+          "crf-figurative-coffins",
+          "crf-paa-joe"
+        ]
+      }
     },
     {
       "id": "dir-powerhouse-kane-kwei-coffins",
@@ -4992,7 +6340,14 @@
         "Curator's notes on Ga coffins and funerals",
         "Text CC BY-NC-ND 4.0"
       ],
-      "location": "Sydney / Online"
+      "location": "Sydney / Online",
+      "linkedFrom": {
+        "related": [
+          "lif-seth-kane-kwei",
+          "crf-figurative-coffins",
+          "crf-kane-kwei-carpentry-workshop"
+        ]
+      }
     },
     {
       "id": "dir-commons-funerals-ghana",
@@ -5032,7 +6387,12 @@
         "Coffins in the making",
         "Free licences, file by file"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "crf-figurative-coffins"
+        ]
+      }
     },
     {
       "id": "dir-van-der-geest-papers",
@@ -5090,7 +6450,12 @@
         "93 markets with coordinates",
         "CC BY-IGO"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "dat-hdx-ghana"
+        ]
+      }
     },
     {
       "id": "dir-worldbank-rtfp-ghana",
@@ -5109,7 +6474,12 @@
         "Updated monthly",
         "Open data access"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "dat-world-bank-microdata"
+        ]
+      }
     },
     {
       "id": "dir-srid-commodity-prices",
@@ -5128,7 +6498,14 @@
         "Selected markets nationwide",
         "CSV download"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "dat-census-agriculture-2017",
+          "dat-agricultural-production-survey-2013",
+          "dat-crop-production-estimates"
+        ]
+      }
     },
     {
       "id": "dir-mofa-district-profiles",
@@ -5167,7 +6544,14 @@
         "Updated exports",
         "ODbL"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "dat-osm-ghana",
+          "dat-hotosm-exports",
+          "dat-hdx-ghana"
+        ]
+      }
     },
     {
       "id": "dir-marketday-gh",
@@ -5226,7 +6610,12 @@
         "Coded grammar and sound features",
         "CC BY 4.0"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-ghanaian-pidgin"
+        ]
+      }
     },
     {
       "id": "dir-wikipedia-ghanaian-pidgin",
@@ -5245,7 +6634,12 @@
         "Written Ghanaian Pidgin",
         "Free to reuse"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-ghanaian-pidgin"
+        ]
+      }
     },
     {
       "id": "dir-international-football-results",
@@ -5283,7 +6677,14 @@
         "Interviews with pioneer producers",
         "Titles such as Zinabu and Diabolo"
       ],
-      "location": "Accra, Kumasi and Takoradi / Online"
+      "location": "Accra, Kumasi and Takoradi / Online",
+      "linkedFrom": {
+        "related": [
+          "flm-nafti",
+          "flm-socrate-safo",
+          "flm-video-theatres"
+        ]
+      }
     },
     {
       "id": "dir-isd-central-film-library",
@@ -5302,7 +6703,15 @@
         "VHS, Super VHS and Betacam",
         "Copies shared with GBC"
       ],
-      "location": "Accra"
+      "location": "Accra",
+      "linkedFrom": {
+        "related": [
+          "flm-gold-coast-film-unit",
+          "flm-ghana-film-industry-corporation",
+          "flm-nafti",
+          "prs-gold-coast-weekly-review"
+        ]
+      }
     },
     {
       "id": "dir-blaylock-ghana-films",
@@ -5321,7 +6730,13 @@
         "ISD, TV3, GBC and National Museum",
         "Counts of surviving tapes"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "flm-gold-coast-film-unit",
+          "flm-ghana-film-industry-corporation"
+        ]
+      }
     },
     {
       "id": "dir-ashesi-african-popular-culture",
@@ -5340,7 +6755,12 @@
         "Shop signs and obituary posters",
         "Teaching and exhibitions in Accra"
       ],
-      "location": "Ashesi University, Ghana"
+      "location": "Ashesi University, Ghana",
+      "linkedFrom": {
+        "related": [
+          "flm-hand-painted-movie-posters"
+        ]
+      }
     },
     {
       "id": "dir-ga-mashie-boxing-heritage",
@@ -5378,7 +6798,13 @@
         "Hollywood and Nigerian films",
         "Images withheld for copyright"
       ],
-      "location": "Brisbane, Australia"
+      "location": "Brisbane, Australia",
+      "linkedFrom": {
+        "related": [
+          "flm-hand-painted-movie-posters",
+          "crf-hand-painted-film-posters"
+        ]
+      }
     },
     {
       "id": "dir-bowers-ghana-movie-posters",
@@ -5397,7 +6823,13 @@
         "Named painters",
         "Flour-sack canvases"
       ],
-      "location": "Santa Ana, United States"
+      "location": "Santa Ana, United States",
+      "linkedFrom": {
+        "related": [
+          "flm-hand-painted-movie-posters",
+          "crf-hand-painted-film-posters"
+        ]
+      }
     },
     {
       "id": "dir-escalette-ghana-movie-posters",
@@ -5416,7 +6848,13 @@
         "Coastal and Kumasi styles",
         "Painters named"
       ],
-      "location": "Orange, California, United States"
+      "location": "Orange, California, United States",
+      "linkedFrom": {
+        "related": [
+          "flm-hand-painted-movie-posters",
+          "crf-hand-painted-film-posters"
+        ]
+      }
     },
     {
       "id": "dir-nubuke-movie-ads",
@@ -5435,7 +6873,12 @@
         "Sign-painting workshops named",
         "Viewable online"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "flm-hand-painted-movie-posters"
+        ]
+      }
     },
     {
       "id": "dir-nubuke-google-arts-culture",
@@ -5454,7 +6897,12 @@
         "Hand-painted film posters",
         "James Barnor photographs"
       ],
-      "location": "Accra / Online"
+      "location": "Accra / Online",
+      "linkedFrom": {
+        "related": [
+          "lif-james-barnor"
+        ]
+      }
     },
     {
       "id": "dir-nmafa-el-anatsui",
@@ -5473,7 +6921,13 @@
         "Exhibition histories and references",
         "Catalogue text under CC0"
       ],
-      "location": "Washington, D.C. / Online"
+      "location": "Washington, D.C. / Online",
+      "linkedFrom": {
+        "related": [
+          "rec-art21-el-anatsui-studio-process-2011",
+          "lif-el-anatsui"
+        ]
+      }
     },
     {
       "id": "dir-gmdp-ucc",
@@ -5511,7 +6965,12 @@
         "Sign painters and the Kumasi school",
         "Annotated entries"
       ],
-      "location": "Washington, D.C. / Online"
+      "location": "Washington, D.C. / Online",
+      "linkedFrom": {
+        "related": [
+          "lif-ablade-glover"
+        ]
+      }
     },
     {
       "id": "dir-venice-ghana-pavilion",
@@ -5530,7 +6989,16 @@
         "Black Star, 2022",
         "Curated by Nana Oforiatta Ayim"
       ],
-      "location": "Venice / Online"
+      "location": "Venice / Online",
+      "linkedFrom": {
+        "related": [
+          "lif-el-anatsui",
+          "lif-et-mensah",
+          "lif-godfried-donkor",
+          "arc-dk-osseo-asare",
+          "dia-john-akomfrah"
+        ]
+      }
     },
     {
       "id": "dir-wikidata-ghanaian-artists",
@@ -5568,7 +7036,12 @@
         "Every step of bead making on film",
         "Free licences for reuse"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "crf-krobo-powder-glass-beads"
+        ]
+      }
     },
     {
       "id": "dir-commons-ghanaian-smocks",
@@ -5587,7 +7060,12 @@
         "Free licences for reuse",
         "Open to new uploads"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "crf-smock-weaving"
+        ]
+      }
     },
     {
       "id": "dir-commons-hair-fashion-ghana",
@@ -5625,7 +7103,13 @@
         "Transcripts for every clip",
         "John Picton on wax print"
       ],
-      "location": "Milton Keynes / Online"
+      "location": "Milton Keynes / Online",
+      "linkedFrom": {
+        "related": [
+          "crf-asante-kente-weaving",
+          "crf-adinkra-printing"
+        ]
+      }
     },
     {
       "id": "dir-trc-leiden-vlisco",
@@ -5644,7 +7128,13 @@
         "Selvedge marks and design numbers",
         "History of wax print in West Africa"
       ],
-      "location": "Leiden / Online"
+      "location": "Leiden / Online",
+      "linkedFrom": {
+        "related": [
+          "crf-wax-print-making",
+          "clo-naming-wax-prints"
+        ]
+      }
     },
     {
       "id": "dir-weltmuseum-wien-ghana-signs",
@@ -5682,7 +7172,12 @@
         "Free public-domain image downloads",
         "Asante wrappers from one bequest"
       ],
-      "location": "Princeton / Online"
+      "location": "Princeton / Online",
+      "linkedFrom": {
+        "related": [
+          "crf-asante-kente-weaving"
+        ]
+      }
     },
     {
       "id": "dir-dacb",
@@ -5701,7 +7196,17 @@
         "Journal of African Christian Biography, free to download",
         "Site text under CC BY 4.0; the journal under CC BY-NC 4.0"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lif-jacobus-capitein",
+          "lif-philip-quaque",
+          "lif-mensah-sarbah",
+          "lif-attoh-ahuma",
+          "lif-peter-anim",
+          "sch-mfantsipim-school"
+        ]
+      }
     },
     {
       "id": "dir-aodl-public-face-islam-kumasi",
@@ -5760,7 +7265,12 @@
         "Dibit fiddle and siyareg rattle from Tengzug",
         "Stories in Gurune from Bolgatanga"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "lng-farefare"
+        ]
+      }
     },
     {
       "id": "dir-ghana-dance-ensemble",
@@ -5780,7 +7290,46 @@
         "Directed by Mawere Opoku, then Nii Yartey, then Nene Narh Hargoe",
         "Parent of the National Dance Company"
       ],
-      "location": "Legon, Accra"
+      "location": "Legon, Accra",
+      "linkedFrom": {
+        "related": [
+          "plc-national-theatre",
+          "rec-ghana-dance-ensemble-music-week-2014",
+          "rec-kete-ghana-dance-ensemble-2024",
+          "rec-kpanlogo-ghana-dance-ensemble",
+          "rec-agbekor-ghana-dance-ensemble-2025",
+          "mus-kakraba-lobi",
+          "mus-alfred-ladzekpo",
+          "mus-gideon-alorwoyie",
+          "mus-abraham-adzenyah",
+          "dnc-adowa",
+          "dnc-kete",
+          "dnc-fontomfrom",
+          "dnc-sikyi",
+          "dnc-sanga",
+          "dnc-akom",
+          "dnc-kolomashie",
+          "dnc-kpanlogo",
+          "dnc-kple",
+          "dnc-kpatsa",
+          "dnc-ayika",
+          "dnc-atsiagbekor",
+          "dnc-gahu",
+          "dnc-borborbor",
+          "dnc-gota",
+          "dnc-adzogbo",
+          "dnc-bamaya",
+          "dnc-takai",
+          "dnc-tora",
+          "dnc-bawa",
+          "dnc-sebire",
+          "dnc-nagila",
+          "dnc-kundum",
+          "dnc-atsia",
+          "lif-kwabena-nketia",
+          "lif-mawere-opoku"
+        ]
+      }
     },
     {
       "id": "dir-grinnell-anomabu-musicking",

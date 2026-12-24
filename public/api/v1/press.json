@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "press",
   "count": 106,
-  "generatedAt": "2026-12-23T23:28:35.615Z",
+  "generatedAt": "2026-12-24T01:31:50.355Z",
   "data": [
     {
       "id": "prs-royal-gold-coast-gazette",
@@ -76,7 +76,16 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/royal-gold-coast-gazette/"
+      "externalIds": {
+        "wikidata": "Q16734053"
+      },
+      "url": "https://ghanacommons.org/press/royal-gold-coast-gazette/",
+      "linkedFrom": {
+        "related": [
+          "prs-accra-herald",
+          "prs-gold-coast-government-gazette"
+        ]
+      }
     },
     {
       "id": "prs-accra-herald",
@@ -153,7 +162,17 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/accra-herald/"
+      "externalIds": {
+        "wikidata": "Q104887324"
+      },
+      "url": "https://ghanacommons.org/press/accra-herald/",
+      "linkedFrom": {
+        "related": [
+          "lif-edmund-bannerman",
+          "prs-royal-gold-coast-gazette",
+          "prs-gold-coast-times-1874"
+        ]
+      }
     },
     {
       "id": "prs-gold-coast-times-1874",
@@ -208,7 +227,19 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/gold-coast-times-1874/"
+      "externalIds": {
+        "wikidata": "Q107362833"
+      },
+      "url": "https://ghanacommons.org/press/gold-coast-times-1874/",
+      "linkedFrom": {
+        "related": [
+          "rec-stageshakers-in-gold-coast-times-2",
+          "lif-paa-grant",
+          "lif-mercy-ffoulkes-crabbe",
+          "prs-accra-herald",
+          "prs-western-echo"
+        ]
+      }
     },
     {
       "id": "prs-western-echo",
@@ -275,7 +306,20 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/western-echo/"
+      "externalIds": {
+        "wikidata": "Q108559200"
+      },
+      "url": "https://ghanacommons.org/press/western-echo/",
+      "linkedFrom": {
+        "related": [
+          "lif-casely-hayford",
+          "prs-gold-coast-times-1874",
+          "prs-gold-coast-echo",
+          "prs-gold-coast-people",
+          "prs-gold-coast-aborigines",
+          "prs-timothy-laing"
+        ]
+      }
     },
     {
       "id": "prs-gold-coast-echo",
@@ -319,7 +363,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/gold-coast-echo/"
+      "url": "https://ghanacommons.org/press/gold-coast-echo/",
+      "linkedFrom": {
+        "related": [
+          "lif-casely-hayford",
+          "prs-western-echo",
+          "prs-gold-coast-chronicle-1890"
+        ]
+      }
     },
     {
       "id": "prs-gold-coast-methodist-times",
@@ -382,7 +433,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/gold-coast-methodist-times/"
+      "url": "https://ghanacommons.org/press/gold-coast-methodist-times/",
+      "linkedFrom": {
+        "related": [
+          "lif-attoh-ahuma",
+          "prs-gold-coast-aborigines",
+          "prs-methodist-book-depot"
+        ]
+      }
     },
     {
       "id": "prs-gold-coast-chronicle-1890",
@@ -446,7 +504,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/gold-coast-chronicle-1890/"
+      "url": "https://ghanacommons.org/press/gold-coast-chronicle-1890/",
+      "linkedFrom": {
+        "related": [
+          "lif-casely-hayford",
+          "lif-john-van-der-puije",
+          "prs-gold-coast-echo",
+          "prs-timothy-laing"
+        ]
+      }
     },
     {
       "id": "prs-gold-coast-people",
@@ -497,7 +563,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/gold-coast-people/"
+      "url": "https://ghanacommons.org/press/gold-coast-people/",
+      "linkedFrom": {
+        "related": [
+          "prs-gold-coast-aborigines"
+        ]
+      }
     },
     {
       "id": "prs-gold-coast-independent-1895",
@@ -550,7 +621,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/gold-coast-independent-1895/"
+      "url": "https://ghanacommons.org/press/gold-coast-independent-1895/",
+      "linkedFrom": {
+        "related": [
+          "prs-gold-coast-independent-1918",
+          "prs-newspaper-registration-ordinances"
+        ]
+      }
     },
     {
       "id": "prs-gold-coast-express",
@@ -590,7 +667,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/gold-coast-express/"
+      "url": "https://ghanacommons.org/press/gold-coast-express/",
+      "linkedFrom": {
+        "related": [
+          "lif-eric-kwame-heymann",
+          "prs-timothy-laing",
+          "prs-times-of-west-africa"
+        ]
+      }
     },
     {
       "id": "prs-gold-coast-aborigines",
@@ -645,7 +729,16 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/gold-coast-aborigines/"
+      "url": "https://ghanacommons.org/press/gold-coast-aborigines/",
+      "linkedFrom": {
+        "related": [
+          "lif-ernest-james-hayford",
+          "his-arps-founded",
+          "prs-gold-coast-methodist-times",
+          "prs-gold-coast-people",
+          "prs-gold-coast-nation"
+        ]
+      }
     },
     {
       "id": "prs-gold-coast-leader",
@@ -712,7 +805,20 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/gold-coast-leader/"
+      "externalIds": {
+        "wikidata": "Q106684295"
+      },
+      "url": "https://ghanacommons.org/press/gold-coast-leader/",
+      "linkedFrom": {
+        "related": [
+          "lif-casely-hayford",
+          "lif-bankole-awoonor-renner",
+          "prs-gold-coast-times-1874",
+          "prs-gold-coast-echo",
+          "prs-gold-coast-advocate",
+          "prs-newspaper-registration-ordinances"
+        ]
+      }
     },
     {
       "id": "prs-gold-coast-advocate",
@@ -753,7 +859,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/gold-coast-advocate/"
+      "url": "https://ghanacommons.org/press/gold-coast-advocate/",
+      "linkedFrom": {
+        "related": [
+          "prs-vox-populi"
+        ]
+      }
     },
     {
       "id": "prs-gold-coast-nation",
@@ -797,7 +908,16 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/gold-coast-nation/"
+      "url": "https://ghanacommons.org/press/gold-coast-nation/",
+      "linkedFrom": {
+        "related": [
+          "mus-gaddiel-acquaah",
+          "lif-attoh-ahuma",
+          "his-legislative-council-1916",
+          "prs-gold-coast-methodist-times",
+          "prs-gold-coast-aborigines"
+        ]
+      }
     },
     {
       "id": "prs-eastern-star",
@@ -841,7 +961,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/eastern-star/"
+      "url": "https://ghanacommons.org/press/eastern-star/",
+      "linkedFrom": {
+        "related": [
+          "prs-timothy-laing"
+        ]
+      }
     },
     {
       "id": "prs-vox-populi",
@@ -892,7 +1017,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/vox-populi/"
+      "url": "https://ghanacommons.org/press/vox-populi/",
+      "linkedFrom": {
+        "related": [
+          "prs-gold-coast-advocate",
+          "prs-timothy-laing"
+        ]
+      }
     },
     {
       "id": "prs-gold-coast-independent-1918",
@@ -973,7 +1104,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/gold-coast-independent-1918/"
+      "url": "https://ghanacommons.org/press/gold-coast-independent-1918/",
+      "linkedFrom": {
+        "related": [
+          "lif-frederick-nanka-bruce",
+          "prs-gold-coast-independent-1895",
+          "prs-spectator-daily",
+          "prs-martin-therson-cofie"
+        ]
+      }
     },
     {
       "id": "prs-gold-coast-government-gazette",
@@ -1015,7 +1154,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/gold-coast-government-gazette/"
+      "url": "https://ghanacommons.org/press/gold-coast-government-gazette/",
+      "linkedFrom": {
+        "related": [
+          "prs-royal-gold-coast-gazette",
+          "prs-ghana-publishing-corporation"
+        ]
+      }
     },
     {
       "id": "prs-gold-coast-spectator",
@@ -1075,7 +1220,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/gold-coast-spectator/"
+      "url": "https://ghanacommons.org/press/gold-coast-spectator/",
+      "linkedFrom": {
+        "related": [
+          "prs-african-morning-post",
+          "prs-spectator-daily",
+          "prs-weekly-spectator"
+        ]
+      }
     },
     {
       "id": "prs-timothy-laing",
@@ -1124,7 +1276,17 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/timothy-laing/"
+      "url": "https://ghanacommons.org/press/timothy-laing/",
+      "linkedFrom": {
+        "related": [
+          "lif-john-van-der-puije",
+          "prs-western-echo",
+          "prs-gold-coast-chronicle-1890",
+          "prs-gold-coast-express",
+          "prs-eastern-star",
+          "prs-vox-populi"
+        ]
+      }
     },
     {
       "id": "prs-times-of-west-africa",
@@ -1193,7 +1355,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/times-of-west-africa/"
+      "url": "https://ghanacommons.org/press/times-of-west-africa/",
+      "linkedFrom": {
+        "related": [
+          "lif-jb-danquah",
+          "lif-mabel-dove",
+          "prs-gold-coast-express"
+        ]
+      }
     },
     {
       "id": "prs-african-morning-post",
@@ -1287,7 +1456,18 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/african-morning-post/"
+      "url": "https://ghanacommons.org/press/african-morning-post/",
+      "linkedFrom": {
+        "related": [
+          "lif-mabel-dove",
+          "lif-ako-adjei",
+          "prs-gold-coast-spectator",
+          "prs-times-of-west-africa",
+          "prs-spectator-daily",
+          "prs-amansuon",
+          "prs-sedition-trials-1936"
+        ]
+      }
     },
     {
       "id": "prs-spectator-daily",
@@ -1353,7 +1533,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/spectator-daily/"
+      "url": "https://ghanacommons.org/press/spectator-daily/",
+      "linkedFrom": {
+        "related": [
+          "lif-kofi-ghanaba",
+          "prs-gold-coast-independent-1918",
+          "prs-gold-coast-spectator",
+          "prs-african-morning-post"
+        ]
+      }
     },
     {
       "id": "prs-ashanti-pioneer",
@@ -1473,7 +1661,24 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/ashanti-pioneer/"
+      "externalIds": {
+        "wikidata": "Q125936197"
+      },
+      "url": "https://ghanacommons.org/press/ashanti-pioneer/",
+      "linkedFrom": {
+        "related": [
+          "lif-krobo-edusei",
+          "sch-prempeh-college",
+          "prs-ashanti-times",
+          "prs-legon-observer",
+          "prs-bankole-timothy",
+          "prs-john-tsiboe",
+          "prs-nancy-tsiboe",
+          "prs-kwame-kesse-adu",
+          "prs-gij-opens-1959",
+          "prs-pioneer-closure-1962"
+        ]
+      }
     },
     {
       "id": "prs-gold-coast-weekly-review",
@@ -1514,7 +1719,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/gold-coast-weekly-review/"
+      "url": "https://ghanacommons.org/press/gold-coast-weekly-review/",
+      "linkedFrom": {
+        "related": [
+          "prs-lahabali-tsunu"
+        ]
+      }
     },
     {
       "id": "prs-catholic-standard",
@@ -1582,7 +1792,17 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/catholic-standard/"
+      "externalIds": {
+        "wikidata": "Q125936198"
+      },
+      "url": "https://ghanacommons.org/press/catholic-standard/",
+      "linkedFrom": {
+        "related": [
+          "lif-kwesi-yankah",
+          "sch-st-charles-minor-seminary-senior-high-school",
+          "prs-free-press"
+        ]
+      }
     },
     {
       "id": "prs-accra-evening-news",
@@ -1656,7 +1876,25 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/accra-evening-news/"
+      "externalIds": {
+        "wikidata": "Q16157952"
+      },
+      "url": "https://ghanacommons.org/press/accra-evening-news/",
+      "linkedFrom": {
+        "related": [
+          "lif-mabel-dove",
+          "lif-komla-gbedemah",
+          "lif-akua-asabea-ayisi",
+          "lif-eric-kwame-heymann",
+          "his-motion-of-destiny-1953",
+          "dia-george-padmore",
+          "dia-julian-mayfield",
+          "prs-times-of-west-africa",
+          "prs-morning-telegraph",
+          "prs-guinea-press",
+          "prs-the-spark"
+        ]
+      }
     },
     {
       "id": "prs-morning-telegraph",
@@ -1724,7 +1962,16 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/morning-telegraph/"
+      "url": "https://ghanacommons.org/press/morning-telegraph/",
+      "linkedFrom": {
+        "related": [
+          "lif-kofi-baako",
+          "prs-gold-coast-independent-1918",
+          "prs-african-morning-post",
+          "prs-spectator-daily",
+          "prs-accra-evening-news"
+        ]
+      }
     },
     {
       "id": "prs-ashanti-times",
@@ -1787,7 +2034,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/ashanti-times/"
+      "url": "https://ghanacommons.org/press/ashanti-times/",
+      "linkedFrom": {
+        "related": [
+          "prs-daily-graphic",
+          "prs-martin-therson-cofie"
+        ]
+      }
     },
     {
       "id": "prs-daily-graphic",
@@ -1922,7 +2175,50 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/daily-graphic/"
+      "externalIds": {
+        "wikidata": "Q2410669"
+      },
+      "url": "https://ghanacommons.org/press/daily-graphic/",
+      "linkedFrom": {
+        "related": [
+          "plc-busia-mausoleum",
+          "plc-nogokpo",
+          "rec-1999-graphic-osei-tutu-enstoolment",
+          "trn-nkawkaw-station",
+          "mus-asakaa",
+          "mus-ebi-te-yie",
+          "mus-star-hotel",
+          "mus-tip-toe-gardens",
+          "mus-weekend-in-havana",
+          "flm-palladium-cinema",
+          "lif-florence-dolphyne",
+          "lif-osman-sharubutu",
+          "lif-theodosia-okoh",
+          "lif-james-barnor",
+          "lif-kofi-ghanaba",
+          "lif-k-b-asante",
+          "crf-ada-salt-winning",
+          "dat-ibes-2024",
+          "sch-university-of-ghana",
+          "sch-african-university-college-of-communications",
+          "sch-prempeh-college",
+          "pln-sekondi",
+          "prs-gold-coast-independent-1918",
+          "prs-ashanti-times",
+          "prs-the-mirror",
+          "prs-ghanaian-times",
+          "prs-graphic-communications-group",
+          "prs-junior-graphic",
+          "prs-talking-drums",
+          "prs-ghanaian-chronicle",
+          "prs-elizabeth-ohene",
+          "prs-cameron-duodu",
+          "prs-kojo-yankah",
+          "prs-bankole-timothy",
+          "prs-martin-therson-cofie",
+          "prs-uhuru-magazine"
+        ]
+      }
     },
     {
       "id": "prs-the-mirror",
@@ -1999,7 +2295,24 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/press/the-mirror/"
+      "externalIds": {
+        "wikidata": "Q125936190"
+      },
+      "url": "https://ghanacommons.org/press/the-mirror/",
+      "linkedFrom": {
+        "related": [
+          "mus-all-for-you",
+          "mus-lido",
+          "lif-kwesi-yankah",
+          "lif-margaret-safo",
+          "pln-mataheko",
+          "prs-daily-graphic",
+          "prs-graphic-communications-group",
+          "prs-cameron-duodu",
+          "prs-ajoa-yeboah-afari",
+          "prs-martin-therson-cofie"
+        ]
+      }
     },
     {
       "id": "prs-the-statesman",
@@ -2064,7 +2377,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/the-statesman/"
+      "externalIds": {
+        "wikidata": "Q125936201"
+      },
+      "url": "https://ghanacommons.org/press/the-statesman/",
+      "linkedFrom": {
+        "related": [
+          "prs-daily-guide"
+        ]
+      }
     },
     {
       "id": "prs-guinea-press",
@@ -2132,7 +2453,18 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/guinea-press/"
+      "url": "https://ghanacommons.org/press/guinea-press/",
+      "linkedFrom": {
+        "related": [
+          "lif-felicia-abban",
+          "lif-frank-baffoe",
+          "prs-accra-evening-news",
+          "prs-ghanaian-times",
+          "prs-weekly-spectator",
+          "prs-the-spark",
+          "prs-ghana-news-agency"
+        ]
+      }
     },
     {
       "id": "prs-ghanaian-times",
@@ -2188,7 +2520,22 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/ghanaian-times/"
+      "url": "https://ghanacommons.org/press/ghanaian-times/",
+      "linkedFrom": {
+        "related": [
+          "mus-kojo-antwi",
+          "sch-business-senior-high-school-tamale",
+          "sch-navrongo-senior-high-school",
+          "wrd-trotro",
+          "dia-maya-angelou",
+          "dia-julian-mayfield",
+          "dia-malcolm-x-in-ghana",
+          "prs-accra-evening-news",
+          "prs-guinea-press",
+          "prs-weekly-spectator",
+          "prs-ajoa-yeboah-afari"
+        ]
+      }
     },
     {
       "id": "prs-weekly-spectator",
@@ -2237,7 +2584,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/weekly-spectator/"
+      "url": "https://ghanacommons.org/press/weekly-spectator/",
+      "linkedFrom": {
+        "related": [
+          "prs-guinea-press",
+          "prs-ghanaian-times"
+        ]
+      }
     },
     {
       "id": "prs-the-spark",
@@ -2294,7 +2647,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/the-spark/"
+      "url": "https://ghanacommons.org/press/the-spark/",
+      "linkedFrom": {
+        "related": [
+          "dia-julian-mayfield",
+          "prs-guinea-press",
+          "prs-kwesi-pratt",
+          "prs-kofi-batsa"
+        ]
+      }
     },
     {
       "id": "prs-graphic-communications-group",
@@ -2365,7 +2726,21 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/graphic-communications-group/"
+      "url": "https://ghanacommons.org/press/graphic-communications-group/",
+      "linkedFrom": {
+        "related": [
+          "lif-kwame-karikari",
+          "lif-margaret-safo",
+          "lif-nana-amba-eyiaba-i",
+          "prs-daily-graphic",
+          "prs-the-mirror",
+          "prs-junior-graphic",
+          "prs-graphic-sports",
+          "prs-graphic-showbiz",
+          "prs-graphic-nsempa",
+          "prs-business-and-financial-times"
+        ]
+      }
     },
     {
       "id": "prs-junior-graphic",
@@ -2421,7 +2796,16 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/junior-graphic/"
+      "externalIds": {
+        "wikidata": "Q125936188"
+      },
+      "url": "https://ghanacommons.org/press/junior-graphic/",
+      "linkedFrom": {
+        "related": [
+          "prs-graphic-communications-group",
+          "prs-gifty-afenyi-dadzie"
+        ]
+      }
     },
     {
       "id": "prs-graphic-sports",
@@ -2472,7 +2856,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/graphic-sports/"
+      "url": "https://ghanacommons.org/press/graphic-sports/",
+      "linkedFrom": {
+        "related": [
+          "prs-graphic-communications-group"
+        ]
+      }
     },
     {
       "id": "prs-graphic-showbiz",
@@ -2524,7 +2913,29 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/graphic-showbiz/"
+      "externalIds": {
+        "wikidata": "Q125936213"
+      },
+      "url": "https://ghanacommons.org/press/graphic-showbiz/",
+      "linkedFrom": {
+        "related": [
+          "rec-daddy-lumba-aben-wo-ha-2021",
+          "mus-daddy-lumba",
+          "mus-sherifa-gunu",
+          "gam-oware",
+          "gam-pilolo",
+          "gam-antoakyire",
+          "gam-chaskele",
+          "gam-alikoto",
+          "gam-zanzama",
+          "gam-tumatu",
+          "gam-ludo",
+          "gam-pempenaa",
+          "gam-counters",
+          "gam-kpitinge",
+          "prs-graphic-communications-group"
+        ]
+      }
     },
     {
       "id": "prs-graphic-nsempa",
@@ -2583,7 +2994,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/graphic-nsempa/"
+      "url": "https://ghanacommons.org/press/graphic-nsempa/",
+      "linkedFrom": {
+        "related": [
+          "prs-graphic-communications-group",
+          "prs-nkwantabisa"
+        ]
+      }
     },
     {
       "id": "prs-christian-messenger",
@@ -2662,7 +3079,18 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/christian-messenger/"
+      "externalIds": {
+        "wikidata": "Q48800876"
+      },
+      "url": "https://ghanacommons.org/press/christian-messenger/",
+      "linkedFrom": {
+        "related": [
+          "lif-johann-gottlieb-christaller",
+          "lif-carl-henry-clerk",
+          "lif-gottlieb-ababio-adom",
+          "prs-presbyterian-book-depot"
+        ]
+      }
     },
     {
       "id": "prs-drum-ghana",
@@ -2739,7 +3167,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/press/drum-ghana/"
+      "url": "https://ghanacommons.org/press/drum-ghana/",
+      "linkedFrom": {
+        "related": [
+          "prs-cameron-duodu"
+        ]
+      }
     },
     {
       "id": "prs-okyeame-magazine",
@@ -2813,7 +3246,38 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/press/okyeame-magazine/"
+      "externalIds": {
+        "wikidata": "Q7082792"
+      },
+      "url": "https://ghanacommons.org/press/okyeame-magazine/",
+      "linkedFrom": {
+        "related": [
+          "rec-tutu-ayowa-brass-bowl",
+          "rec-tutu-dwuma",
+          "rec-tutu-nana-tepire",
+          "rec-tutu-krobon-tree",
+          "rec-tutu-mawerehene",
+          "rec-tutu-nana-boafo-asiedu",
+          "rec-tutu-mmabaahemea",
+          "rec-tutu-queen-mother-palace",
+          "rec-tutu-gyaasehene-palace",
+          "rec-tutu-ankobeahene-palace",
+          "rec-tutu-chiefs-palace",
+          "rec-tutu-afirim-bone-healing",
+          "rec-tutu-ampofo-herbal-centre",
+          "flm-kodzidan",
+          "lif-efua-sutherland",
+          "lif-ayi-kwei-armah",
+          "lif-kofi-awoonor",
+          "lif-akua-asabea-ayisi",
+          "lif-kwesi-brew",
+          "lif-kwesi-yankah",
+          "kng-okyeame",
+          "kng-anum",
+          "dia-robert-and-sara-lee",
+          "wri-quarcoo-codeswitching-hiplife"
+        ]
+      }
     },
     {
       "id": "prs-legon-observer",
@@ -2866,7 +3330,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/press/legon-observer/"
+      "url": "https://ghanacommons.org/press/legon-observer/",
+      "linkedFrom": {
+        "related": [
+          "lif-kwame-arhin",
+          "lif-adali-mortty",
+          "prs-pioneer-closure-1962",
+          "prs-newspaper-licensing-act-1963"
+        ]
+      }
     },
     {
       "id": "prs-talking-drums",
@@ -2907,7 +3379,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/press/talking-drums/"
+      "url": "https://ghanacommons.org/press/talking-drums/",
+      "linkedFrom": {
+        "related": [
+          "mus-hiplife",
+          "prs-elizabeth-ohene",
+          "wri-clark-ghana-hip-hop"
+        ]
+      }
     },
     {
       "id": "prs-free-press",
@@ -3016,7 +3495,25 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/free-press/"
+      "externalIds": {
+        "wikidata": "Q125936180"
+      },
+      "url": "https://ghanacommons.org/press/free-press/",
+      "linkedFrom": {
+        "related": [
+          "prs-catholic-standard",
+          "prs-the-statesman",
+          "prs-talking-drums",
+          "prs-the-independent",
+          "prs-ghanaian-chronicle",
+          "prs-daily-guide",
+          "prs-public-agenda",
+          "prs-kabral-blay-amihere",
+          "prs-kweku-baako",
+          "prs-pndc-law-211",
+          "prs-criminal-libel-repeal-2001"
+        ]
+      }
     },
     {
       "id": "prs-the-independent",
@@ -3080,7 +3577,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/the-independent/"
+      "url": "https://ghanacommons.org/press/the-independent/",
+      "linkedFrom": {
+        "related": [
+          "prs-public-agenda",
+          "prs-kabral-blay-amihere",
+          "prs-pndc-law-211"
+        ]
+      }
     },
     {
       "id": "prs-ghanaian-chronicle",
@@ -3163,7 +3667,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/press/ghanaian-chronicle/"
+      "externalIds": {
+        "wikidata": "Q7736248"
+      },
+      "url": "https://ghanacommons.org/press/ghanaian-chronicle/",
+      "linkedFrom": {
+        "related": [
+          "mus-16-years",
+          "prs-public-agenda",
+          "prs-kwaku-sakyi-addo",
+          "prs-national-media-commission",
+          "prs-criminal-libel-repeal-2001"
+        ]
+      }
     },
     {
       "id": "prs-daily-guide",
@@ -3231,7 +3747,17 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/daily-guide/"
+      "externalIds": {
+        "wikidata": "Q16248537"
+      },
+      "url": "https://ghanacommons.org/press/daily-guide/",
+      "linkedFrom": {
+        "related": [
+          "flm-rex-cinema",
+          "lif-hanna-louisa-bissiw",
+          "prs-the-statesman"
+        ]
+      }
     },
     {
       "id": "prs-business-and-financial-times",
@@ -3287,6 +3813,9 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
+      "externalIds": {
+        "wikidata": "Q59505566"
+      },
       "url": "https://ghanacommons.org/press/business-and-financial-times/"
     },
     {
@@ -3334,6 +3863,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q125936196"
+      },
       "url": "https://ghanacommons.org/press/public-agenda/"
     },
     {
@@ -3396,7 +3928,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/mia-holo/"
+      "url": "https://ghanacommons.org/press/mia-holo/",
+      "linkedFrom": {
+        "related": [
+          "prs-nutifafa-na-mi",
+          "prs-kpodoga"
+        ]
+      }
     },
     {
       "id": "prs-nutifafa-na-mi",
@@ -3458,7 +3996,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/nutifafa-na-mi/"
+      "url": "https://ghanacommons.org/press/nutifafa-na-mi/",
+      "linkedFrom": {
+        "related": [
+          "prs-mia-holo"
+        ]
+      }
     },
     {
       "id": "prs-amansuon",
@@ -3548,7 +4091,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/amansuon/"
+      "url": "https://ghanacommons.org/press/amansuon/",
+      "linkedFrom": {
+        "related": [
+          "prs-african-morning-post",
+          "prs-nkwantabisa"
+        ]
+      }
     },
     {
       "id": "prs-nkwantabisa",
@@ -3635,7 +4184,18 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/nkwantabisa/"
+      "url": "https://ghanacommons.org/press/nkwantabisa/",
+      "linkedFrom": {
+        "related": [
+          "kng-maclean-treaty-1831",
+          "prs-graphic-nsempa",
+          "prs-amansuon",
+          "prs-lahabali-tsunu",
+          "prs-labaare",
+          "prs-kpodoga",
+          "prs-bureau-of-ghana-languages"
+        ]
+      }
     },
     {
       "id": "prs-lahabali-tsunu",
@@ -3689,7 +4249,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/lahabali-tsunu/"
+      "url": "https://ghanacommons.org/press/lahabali-tsunu/",
+      "linkedFrom": {
+        "related": [
+          "prs-nkwantabisa",
+          "prs-labaare",
+          "prs-bureau-of-ghana-languages"
+        ]
+      }
     },
     {
       "id": "prs-labaare",
@@ -3741,7 +4308,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/press/labaare/"
+      "url": "https://ghanacommons.org/press/labaare/",
+      "linkedFrom": {
+        "related": [
+          "prs-nkwantabisa",
+          "prs-lahabali-tsunu",
+          "prs-bureau-of-ghana-languages"
+        ]
+      }
     },
     {
       "id": "prs-kpodoga",
@@ -3822,7 +4396,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/kpodoga/"
+      "url": "https://ghanacommons.org/press/kpodoga/",
+      "linkedFrom": {
+        "related": [
+          "prs-mia-holo",
+          "prs-nutifafa-na-mi",
+          "prs-wonsuom"
+        ]
+      }
     },
     {
       "id": "prs-wonsuom",
@@ -3889,7 +4470,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/wonsuom/"
+      "url": "https://ghanacommons.org/press/wonsuom/",
+      "linkedFrom": {
+        "related": [
+          "prs-kpodoga"
+        ]
+      }
     },
     {
       "id": "prs-bureau-of-ghana-languages",
@@ -3969,7 +4555,22 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/bureau-of-ghana-languages/"
+      "externalIds": {
+        "wikidata": "Q4998375"
+      },
+      "url": "https://ghanacommons.org/press/bureau-of-ghana-languages/",
+      "linkedFrom": {
+        "related": [
+          "lif-pak-aboagye",
+          "lng-ahanta",
+          "lng-ghanaian-language-orthographies",
+          "prs-gold-coast-weekly-review",
+          "prs-graphic-nsempa",
+          "prs-nkwantabisa",
+          "prs-lahabali-tsunu",
+          "prs-labaare"
+        ]
+      }
     },
     {
       "id": "prs-presbyterian-book-depot",
@@ -4037,7 +4638,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/presbyterian-book-depot/"
+      "url": "https://ghanacommons.org/press/presbyterian-book-depot/",
+      "linkedFrom": {
+        "related": [
+          "prs-christian-messenger",
+          "prs-methodist-book-depot",
+          "prs-asempa-publishers",
+          "wri-debrunner-witchcraft"
+        ]
+      }
     },
     {
       "id": "prs-methodist-book-depot",
@@ -4107,7 +4716,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/methodist-book-depot/"
+      "url": "https://ghanacommons.org/press/methodist-book-depot/",
+      "linkedFrom": {
+        "related": [
+          "prs-gold-coast-methodist-times",
+          "prs-presbyterian-book-depot"
+        ]
+      }
     },
     {
       "id": "prs-ghana-publishing-corporation",
@@ -4176,7 +4791,16 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/ghana-publishing-corporation/"
+      "url": "https://ghanacommons.org/press/ghana-publishing-corporation/",
+      "linkedFrom": {
+        "related": [
+          "prs-gold-coast-government-gazette",
+          "prs-sedco-publishing",
+          "prs-ghana-publishers-association",
+          "wri-opoku-festivals-of-ghana",
+          "wri-graham-history-of-education-ghana"
+        ]
+      }
     },
     {
       "id": "prs-ghana-universities-press",
@@ -4241,7 +4865,16 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/ghana-universities-press/"
+      "externalIds": {
+        "wikidata": "Q134971199"
+      },
+      "url": "https://ghanacommons.org/press/ghana-universities-press/",
+      "linkedFrom": {
+        "related": [
+          "prs-woeli-publishing-services",
+          "prs-ghana-publishers-association"
+        ]
+      }
     },
     {
       "id": "prs-afram-publications",
@@ -4315,7 +4948,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/afram-publications/"
+      "url": "https://ghanacommons.org/press/afram-publications/",
+      "linkedFrom": {
+        "related": [
+          "lif-efua-sutherland",
+          "prs-sub-saharan-publishers",
+          "prs-ghana-publishers-association"
+        ]
+      }
     },
     {
       "id": "prs-asempa-publishers",
@@ -4360,6 +5000,9 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
+      "externalIds": {
+        "wikidata": "Q130667780"
+      },
       "url": "https://ghanacommons.org/press/asempa-publishers/"
     },
     {
@@ -4424,7 +5067,16 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/sedco-publishing/"
+      "externalIds": {
+        "wikidata": "Q135655805"
+      },
+      "url": "https://ghanacommons.org/press/sedco-publishing/",
+      "linkedFrom": {
+        "related": [
+          "prs-ghana-publishing-corporation",
+          "prs-ghana-publishers-association"
+        ]
+      }
     },
     {
       "id": "prs-sub-saharan-publishers",
@@ -4486,7 +5138,17 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/sub-saharan-publishers/"
+      "externalIds": {
+        "wikidata": "Q112875913"
+      },
+      "url": "https://ghanacommons.org/press/sub-saharan-publishers/",
+      "linkedFrom": {
+        "related": [
+          "lif-meshack-asare",
+          "prs-ghana-publishers-association",
+          "wri-obeng-eighteenpence"
+        ]
+      }
     },
     {
       "id": "prs-woeli-publishing-services",
@@ -4533,7 +5195,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/woeli-publishing-services/"
+      "url": "https://ghanacommons.org/press/woeli-publishing-services/",
+      "linkedFrom": {
+        "related": [
+          "prs-ghana-universities-press"
+        ]
+      }
     },
     {
       "id": "prs-smartline-publishers",
@@ -4584,7 +5251,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/smartline-publishers/"
+      "externalIds": {
+        "wikidata": "Q141513059"
+      },
+      "url": "https://ghanacommons.org/press/smartline-publishers/",
+      "linkedFrom": {
+        "related": [
+          "prs-ghana-publishers-association"
+        ]
+      }
     },
     {
       "id": "prs-anowuo-educational-publications",
@@ -4730,7 +5405,21 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/ghana-publishers-association/"
+      "url": "https://ghanacommons.org/press/ghana-publishers-association/",
+      "linkedFrom": {
+        "related": [
+          "prs-methodist-book-depot",
+          "prs-ghana-publishing-corporation",
+          "prs-ghana-universities-press",
+          "prs-afram-publications",
+          "prs-asempa-publishers",
+          "prs-sedco-publishing",
+          "prs-sub-saharan-publishers",
+          "prs-woeli-publishing-services",
+          "prs-smartline-publishers",
+          "prs-anowuo-educational-publications"
+        ]
+      }
     },
     {
       "id": "prs-elizabeth-ohene",
@@ -4773,7 +5462,22 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/press/elizabeth-ohene/"
+      "externalIds": {
+        "wikidata": "Q1331133"
+      },
+      "url": "https://ghanacommons.org/press/elizabeth-ohene/",
+      "linkedFrom": {
+        "related": [
+          "sch-mawuli-school",
+          "wrd-dumsor",
+          "wrd-kalabule",
+          "wrd-galamsey",
+          "wrd-galamseyer",
+          "prs-daily-graphic",
+          "prs-talking-drums",
+          "prs-world-press-freedom-day-2018"
+        ]
+      }
     },
     {
       "id": "prs-kabral-blay-amihere",
@@ -4834,7 +5538,21 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/press/kabral-blay-amihere/"
+      "externalIds": {
+        "wikidata": "Q22277091"
+      },
+      "url": "https://ghanacommons.org/press/kabral-blay-amihere/",
+      "linkedFrom": {
+        "related": [
+          "prs-free-press",
+          "prs-the-independent",
+          "prs-gifty-afenyi-dadzie",
+          "prs-ghana-journalists-association",
+          "prs-gij-opens-1959",
+          "prs-pndc-law-211",
+          "prs-national-media-commission"
+        ]
+      }
     },
     {
       "id": "prs-ben-ephson",
@@ -4873,7 +5591,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/press/ben-ephson/"
+      "externalIds": {
+        "wikidata": "Q64929806"
+      },
+      "url": "https://ghanacommons.org/press/ben-ephson/",
+      "linkedFrom": {
+        "related": [
+          "flm-radio-gold"
+        ]
+      }
     },
     {
       "id": "prs-kweku-baako",
@@ -4929,7 +5655,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/press/kweku-baako/"
+      "externalIds": {
+        "wikidata": "Q6450303"
+      },
+      "url": "https://ghanacommons.org/press/kweku-baako/",
+      "linkedFrom": {
+        "related": [
+          "prs-free-press",
+          "prs-anas-aremeyaw-anas"
+        ]
+      }
     },
     {
       "id": "prs-anas-aremeyaw-anas",
@@ -4972,7 +5707,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/press/anas-aremeyaw-anas/"
+      "externalIds": {
+        "wikidata": "Q4751775"
+      },
+      "url": "https://ghanacommons.org/press/anas-aremeyaw-anas/",
+      "linkedFrom": {
+        "related": [
+          "spt-2018-number-12-expose",
+          "prs-kweku-baako",
+          "prs-ahmed-suale-killing-2019"
+        ]
+      }
     },
     {
       "id": "prs-cameron-duodu",
@@ -5018,7 +5763,20 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/cameron-duodu/"
+      "externalIds": {
+        "wikidata": "Q16104654"
+      },
+      "url": "https://ghanacommons.org/press/cameron-duodu/",
+      "linkedFrom": {
+        "related": [
+          "lif-mike-eghan",
+          "wrd-please",
+          "prs-daily-graphic",
+          "prs-the-mirror",
+          "prs-drum-ghana",
+          "wri-duodu-gab-boys"
+        ]
+      }
     },
     {
       "id": "prs-kwesi-pratt",
@@ -5052,6 +5810,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q60458372"
+      },
       "url": "https://ghanacommons.org/press/kwesi-pratt/"
     },
     {
@@ -5094,7 +5855,18 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/ajoa-yeboah-afari/"
+      "externalIds": {
+        "wikidata": "Q137179629"
+      },
+      "url": "https://ghanacommons.org/press/ajoa-yeboah-afari/",
+      "linkedFrom": {
+        "related": [
+          "mus-kwaisey-pee",
+          "prs-the-mirror",
+          "prs-ghanaian-times",
+          "prs-ghana-journalists-association"
+        ]
+      }
     },
     {
       "id": "prs-gifty-afenyi-dadzie",
@@ -5149,7 +5921,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/gifty-afenyi-dadzie/"
+      "externalIds": {
+        "wikidata": "Q26465830"
+      },
+      "url": "https://ghanacommons.org/press/gifty-afenyi-dadzie/",
+      "linkedFrom": {
+        "related": [
+          "prs-ghana-journalists-association"
+        ]
+      }
     },
     {
       "id": "prs-kojo-yankah",
@@ -5196,7 +5976,20 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/kojo-yankah/"
+      "externalIds": {
+        "wikidata": "Q6426502"
+      },
+      "url": "https://ghanacommons.org/press/kojo-yankah/",
+      "linkedFrom": {
+        "related": [
+          "flm-inspector-bediako",
+          "sch-african-university-college-of-communications",
+          "dia-pan-african-heritage-museum",
+          "prs-daily-graphic",
+          "prs-gij-opens-1959",
+          "prs-uhuru-magazine"
+        ]
+      }
     },
     {
       "id": "prs-kwaku-sakyi-addo",
@@ -5230,7 +6023,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/press/kwaku-sakyi-addo/"
+      "externalIds": {
+        "wikidata": "Q6450034"
+      },
+      "url": "https://ghanacommons.org/press/kwaku-sakyi-addo/",
+      "linkedFrom": {
+        "related": [
+          "flm-joy-fm",
+          "prs-ghanaian-chronicle",
+          "prs-national-communications-authority"
+        ]
+      }
     },
     {
       "id": "prs-audrey-gadzekpo",
@@ -5270,7 +6073,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/press/audrey-gadzekpo/"
+      "externalIds": {
+        "wikidata": "Q108256446"
+      },
+      "url": "https://ghanacommons.org/press/audrey-gadzekpo/",
+      "linkedFrom": {
+        "related": [
+          "lif-mabel-dove",
+          "prs-national-media-commission",
+          "prs-right-to-information-act-2019"
+        ]
+      }
     },
     {
       "id": "prs-bankole-timothy",
@@ -5312,7 +6125,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/bankole-timothy/"
+      "url": "https://ghanacommons.org/press/bankole-timothy/",
+      "linkedFrom": {
+        "related": [
+          "prs-daily-graphic"
+        ]
+      }
     },
     {
       "id": "prs-kofi-batsa",
@@ -5354,7 +6172,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/kofi-batsa/"
+      "externalIds": {
+        "wikidata": "Q19975599"
+      },
+      "url": "https://ghanacommons.org/press/kofi-batsa/",
+      "linkedFrom": {
+        "related": [
+          "prs-the-spark"
+        ]
+      }
     },
     {
       "id": "prs-john-tsiboe",
@@ -5394,7 +6220,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/press/john-tsiboe/"
+      "url": "https://ghanacommons.org/press/john-tsiboe/",
+      "linkedFrom": {
+        "related": [
+          "prs-ashanti-pioneer",
+          "prs-nancy-tsiboe"
+        ]
+      }
     },
     {
       "id": "prs-nancy-tsiboe",
@@ -5435,7 +6267,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/press/nancy-tsiboe/"
+      "url": "https://ghanacommons.org/press/nancy-tsiboe/",
+      "linkedFrom": {
+        "related": [
+          "prs-ashanti-pioneer",
+          "prs-john-tsiboe"
+        ]
+      }
     },
     {
       "id": "prs-kwame-kesse-adu",
@@ -5495,7 +6333,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/kwame-kesse-adu/"
+      "url": "https://ghanacommons.org/press/kwame-kesse-adu/",
+      "linkedFrom": {
+        "related": [
+          "prs-ashanti-pioneer",
+          "prs-pioneer-closure-1962"
+        ]
+      }
     },
     {
       "id": "prs-martin-therson-cofie",
@@ -5546,7 +6390,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/martin-therson-cofie/"
+      "url": "https://ghanacommons.org/press/martin-therson-cofie/",
+      "linkedFrom": {
+        "related": [
+          "prs-gold-coast-independent-1918",
+          "prs-ashanti-times",
+          "prs-daily-graphic",
+          "prs-the-mirror"
+        ]
+      }
     },
     {
       "id": "prs-newspaper-registration-ordinances",
@@ -5600,7 +6452,16 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/newspaper-registration-ordinances/"
+      "url": "https://ghanacommons.org/press/newspaper-registration-ordinances/",
+      "linkedFrom": {
+        "related": [
+          "prs-gold-coast-independent-1895",
+          "prs-gold-coast-leader",
+          "prs-sedition-trials-1936",
+          "prs-newspaper-licensing-act-1963",
+          "prs-criminal-libel-repeal-2001"
+        ]
+      }
     },
     {
       "id": "prs-sedition-trials-1936",
@@ -5664,7 +6525,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/press/sedition-trials-1936/"
+      "url": "https://ghanacommons.org/press/sedition-trials-1936/",
+      "linkedFrom": {
+        "related": [
+          "lif-bankole-awoonor-renner",
+          "lif-desmond-buckle",
+          "his-gold-coast-youth-conference",
+          "his-delegations-1934",
+          "prs-african-morning-post",
+          "prs-newspaper-registration-ordinances",
+          "prs-criminal-libel-repeal-2001"
+        ]
+      }
     },
     {
       "id": "prs-ghana-journalists-association",
@@ -5731,7 +6603,24 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/ghana-journalists-association/"
+      "externalIds": {
+        "wikidata": "Q5555367"
+      },
+      "url": "https://ghanacommons.org/press/ghana-journalists-association/",
+      "linkedFrom": {
+        "related": [
+          "flm-sky-fm-sunyani",
+          "flm-metro-tv",
+          "lif-akoto-ampaw",
+          "his-occupy-julorbi-house-2023",
+          "prs-graphic-sports",
+          "prs-kabral-blay-amihere",
+          "prs-ben-ephson",
+          "prs-kweku-baako",
+          "prs-ajoa-yeboah-afari",
+          "prs-gifty-afenyi-dadzie"
+        ]
+      }
     },
     {
       "id": "prs-ghana-news-agency",
@@ -5782,7 +6671,38 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/ghana-news-agency/"
+      "externalIds": {
+        "wikidata": "Q5555373"
+      },
+      "url": "https://ghanacommons.org/press/ghana-news-agency/",
+      "linkedFrom": {
+        "related": [
+          "fest-nangod-naab-goug",
+          "fest-buwaala-kelwie",
+          "fest-brebi-yam",
+          "plc-accra-general-post-office",
+          "cus-mdcc-peace-festival",
+          "flm-roxy-cinema",
+          "lif-nii-kwabena-bonne",
+          "lif-asare-konadu",
+          "lif-margaret-ivy-amoakohene",
+          "lif-senyuiedzorm-awusi-adadevoh",
+          "lif-john-akologu-tia",
+          "lif-amin-alhassan",
+          "kng-denkyira",
+          "nat-densu-river",
+          "nat-birim-river",
+          "nat-acheampong-weed",
+          "sch-christian-service-university",
+          "sch-akropong-school-for-the-blind",
+          "sch-opoku-ware-school",
+          "sch-kintampo-senior-high-school",
+          "sch-business-senior-high-school-tamale",
+          "sch-islamic-senior-high-school-wa",
+          "dia-pan-african-heritage-museum",
+          "prs-gold-coast-weekly-review"
+        ]
+      }
     },
     {
       "id": "prs-gij-opens-1959",
@@ -5849,7 +6769,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/press/gij-opens-1959/"
+      "url": "https://ghanacommons.org/press/gij-opens-1959/",
+      "linkedFrom": {
+        "related": [
+          "prs-kabral-blay-amihere",
+          "prs-kojo-yankah",
+          "prs-ghana-journalists-association",
+          "prs-ghana-news-agency"
+        ]
+      }
     },
     {
       "id": "prs-pioneer-closure-1962",
@@ -5928,7 +6856,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/press/pioneer-closure-1962/"
+      "url": "https://ghanacommons.org/press/pioneer-closure-1962/",
+      "linkedFrom": {
+        "related": [
+          "prs-ashanti-pioneer",
+          "prs-kwame-kesse-adu",
+          "prs-newspaper-licensing-act-1963"
+        ]
+      }
     },
     {
       "id": "prs-newspaper-licensing-act-1963",
@@ -6007,7 +6942,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/press/newspaper-licensing-act-1963/"
+      "url": "https://ghanacommons.org/press/newspaper-licensing-act-1963/",
+      "linkedFrom": {
+        "related": [
+          "prs-legon-observer",
+          "prs-newspaper-registration-ordinances",
+          "prs-pioneer-closure-1962",
+          "prs-pndc-law-211"
+        ]
+      }
     },
     {
       "id": "prs-pndc-law-211",
@@ -6060,7 +7003,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/pndc-law-211/"
+      "url": "https://ghanacommons.org/press/pndc-law-211/",
+      "linkedFrom": {
+        "related": [
+          "prs-the-independent",
+          "prs-newspaper-licensing-act-1963"
+        ]
+      }
     },
     {
       "id": "prs-national-media-commission",
@@ -6123,7 +7072,23 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/national-media-commission/"
+      "externalIds": {
+        "wikidata": "Q7070242"
+      },
+      "url": "https://ghanacommons.org/press/national-media-commission/",
+      "linkedFrom": {
+        "related": [
+          "lif-margaret-ivy-amoakohene",
+          "lif-rex-quartey",
+          "prs-ghanaian-chronicle",
+          "prs-kabral-blay-amihere",
+          "prs-audrey-gadzekpo",
+          "prs-ghana-journalists-association",
+          "prs-national-communications-authority",
+          "prs-right-to-information-act-2019",
+          "prs-world-press-freedom-day-2018"
+        ]
+      }
     },
     {
       "id": "prs-national-communications-authority",
@@ -6169,7 +7134,36 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/press/national-communications-authority/"
+      "externalIds": {
+        "wikidata": "Q6971716"
+      },
+      "url": "https://ghanacommons.org/press/national-communications-authority/",
+      "linkedFrom": {
+        "related": [
+          "flm-radio-gold",
+          "flm-radio-upper-west",
+          "flm-volta-star",
+          "flm-twin-city-radio",
+          "flm-garden-city-radio",
+          "flm-radio-central",
+          "flm-sunrise-fm",
+          "flm-radio-bar",
+          "flm-uniiq-fm",
+          "flm-radio-ada",
+          "flm-royals-fm",
+          "flm-simli-radio",
+          "flm-radio-builsa",
+          "flm-luv-fm",
+          "flm-nhyira-fm",
+          "flm-adom-fm",
+          "flm-citi-fm",
+          "flm-hello-fm",
+          "flm-sky-fm-sunyani",
+          "flm-ankobra-fm",
+          "prs-kwaku-sakyi-addo",
+          "prs-national-media-commission"
+        ]
+      }
     },
     {
       "id": "prs-criminal-libel-repeal-2001",
@@ -6258,7 +7252,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/criminal-libel-repeal-2001/"
+      "url": "https://ghanacommons.org/press/criminal-libel-repeal-2001/",
+      "linkedFrom": {
+        "related": [
+          "prs-free-press"
+        ]
+      }
     },
     {
       "id": "prs-right-to-information-act-2019",
@@ -6295,7 +7294,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/press/right-to-information-act-2019/"
+      "url": "https://ghanacommons.org/press/right-to-information-act-2019/",
+      "linkedFrom": {
+        "related": [
+          "prs-audrey-gadzekpo"
+        ]
+      }
     },
     {
       "id": "prs-world-press-freedom-day-2018",
@@ -6335,7 +7339,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/press/world-press-freedom-day-2018/"
+      "url": "https://ghanacommons.org/press/world-press-freedom-day-2018/",
+      "linkedFrom": {
+        "related": [
+          "prs-ahmed-suale-killing-2019"
+        ]
+      }
     },
     {
       "id": "prs-ahmed-suale-killing-2019",
@@ -6389,7 +7398,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/press/ahmed-suale-killing-2019/"
+      "url": "https://ghanacommons.org/press/ahmed-suale-killing-2019/",
+      "linkedFrom": {
+        "related": [
+          "prs-anas-aremeyaw-anas",
+          "prs-world-press-freedom-day-2018"
+        ]
+      }
     },
     {
       "id": "prs-uhuru-magazine",
@@ -6428,7 +7443,18 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/press/uhuru-magazine/"
+      "url": "https://ghanacommons.org/press/uhuru-magazine/",
+      "linkedFrom": {
+        "related": [
+          "mus-dance-band-highlife",
+          "mus-pat-thomas",
+          "mus-ebo-taylor",
+          "mus-broadway-dance-band",
+          "mus-alfred-ladzekpo",
+          "flm-kofi-adjorlolo",
+          "prs-kojo-yankah"
+        ]
+      }
     }
   ]
 }

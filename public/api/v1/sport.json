@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "sport",
   "count": 196,
-  "generatedAt": "2026-12-23T23:28:35.548Z",
+  "generatedAt": "2026-12-24T01:31:50.196Z",
   "data": [
     {
       "id": "spt-2010-uruguay-quarter-final",
@@ -76,7 +76,21 @@
           "license": "FIFA. All rights reserved; free to watch on FIFA's official YouTube channel."
         }
       ],
-      "url": "https://ghanacommons.org/sport/2010-uruguay-quarter-final/"
+      "url": "https://ghanacommons.org/sport/2010-uruguay-quarter-final/",
+      "linkedFrom": {
+        "related": [
+          "spt-2010-ghana-usa-round-of-16",
+          "spt-black-stars",
+          "spt-asamoah-gyan",
+          "spt-2022-world-cup",
+          "spt-milovan-rajevac",
+          "spt-sulley-muntari",
+          "spt-john-mensah",
+          "spt-richard-kingson",
+          "spt-kevin-prince-boateng",
+          "spt-dominic-adiyiah"
+        ]
+      }
     },
     {
       "id": "spt-2010-ghana-usa-round-of-16",
@@ -114,7 +128,13 @@
           "license": "FIFA. All rights reserved; free to watch on FIFA's official YouTube channel."
         }
       ],
-      "url": "https://ghanacommons.org/sport/2010-ghana-usa-round-of-16/"
+      "url": "https://ghanacommons.org/sport/2010-ghana-usa-round-of-16/",
+      "linkedFrom": {
+        "related": [
+          "spt-2010-uruguay-quarter-final",
+          "spt-milovan-rajevac"
+        ]
+      }
     },
     {
       "id": "spt-2006-world-cup-debut",
@@ -154,7 +174,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/2006-world-cup-debut/"
+      "url": "https://ghanacommons.org/sport/2006-world-cup-debut/",
+      "linkedFrom": {
+        "related": [
+          "spt-2006-czech-republic-ghana",
+          "spt-stephen-appiah",
+          "spt-ratomir-dujkovic",
+          "spt-samuel-kuffour",
+          "spt-richard-kingson"
+        ]
+      }
     },
     {
       "id": "spt-2006-czech-republic-ghana",
@@ -191,7 +220,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/2006-czech-republic-ghana/"
+      "url": "https://ghanacommons.org/sport/2006-czech-republic-ghana/",
+      "linkedFrom": {
+        "related": [
+          "spt-2006-world-cup-debut",
+          "spt-asamoah-gyan",
+          "spt-ratomir-dujkovic"
+        ]
+      }
     },
     {
       "id": "spt-1962-real-madrid-in-accra",
@@ -260,7 +296,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/2001-accra-stadium-disaster/"
+      "externalIds": {
+        "wikidata": "Q1907538"
+      },
+      "url": "https://ghanacommons.org/sport/2001-accra-stadium-disaster/",
+      "linkedFrom": {
+        "related": [
+          "his-fourth-republic",
+          "his-accra-flood-and-fire-2015"
+        ]
+      }
     },
     {
       "id": "spt-1975-dk-poison-world-title",
@@ -286,7 +331,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/1975-dk-poison-world-title/"
+      "url": "https://ghanacommons.org/sport/1975-dk-poison-world-title/",
+      "linkedFrom": {
+        "related": [
+          "spt-dk-poison"
+        ]
+      }
     },
     {
       "id": "spt-1976-poison-lopez-accra",
@@ -321,7 +371,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/1976-poison-lopez-accra/"
+      "url": "https://ghanacommons.org/sport/1976-poison-lopez-accra/",
+      "linkedFrom": {
+        "related": [
+          "spt-dk-poison"
+        ]
+      }
     },
     {
       "id": "spt-1999-quartey-de-la-hoya",
@@ -354,7 +409,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/1999-quartey-de-la-hoya/"
+      "url": "https://ghanacommons.org/sport/1999-quartey-de-la-hoya/",
+      "linkedFrom": {
+        "related": [
+          "spt-ike-quartey"
+        ]
+      }
     },
     {
       "id": "spt-afcon-1963",
@@ -405,7 +465,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/afcon-1963/"
+      "url": "https://ghanacommons.org/sport/afcon-1963/",
+      "linkedFrom": {
+        "related": [
+          "spt-black-stars",
+          "spt-ck-gyamfi",
+          "spt-edward-acquah",
+          "spt-charles-addo-odametey",
+          "lif-ohene-djan",
+          "mny-football-stamps-1959-1966"
+        ]
+      }
     },
     {
       "id": "spt-afcon-1965",
@@ -452,7 +522,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/afcon-1965/"
+      "url": "https://ghanacommons.org/sport/afcon-1965/",
+      "linkedFrom": {
+        "related": [
+          "spt-black-stars",
+          "spt-ck-gyamfi",
+          "spt-1968-afcon-final",
+          "spt-jones-attuquayefio",
+          "spt-osei-kofi",
+          "spt-charles-addo-odametey",
+          "lif-ohene-djan",
+          "mny-football-stamps-1959-1966"
+        ]
+      }
     },
     {
       "id": "spt-afcon-1978",
@@ -498,7 +580,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/afcon-1978/"
+      "url": "https://ghanacommons.org/sport/afcon-1978/",
+      "linkedFrom": {
+        "related": [
+          "spt-black-stars",
+          "spt-karim-abdul-razak",
+          "spt-2000-afcon-co-hosts",
+          "spt-fred-osam-duodu",
+          "spt-mohammed-polo",
+          "spt-george-alhassan"
+        ]
+      }
     },
     {
       "id": "spt-afcon-1982",
@@ -540,7 +632,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/afcon-1982/"
+      "url": "https://ghanacommons.org/sport/afcon-1982/",
+      "linkedFrom": {
+        "related": [
+          "spt-black-stars",
+          "spt-ck-gyamfi",
+          "spt-kwesi-appiah",
+          "spt-opoku-afriyie",
+          "spt-opoku-nti",
+          "spt-george-alhassan"
+        ]
+      }
     },
     {
       "id": "spt-1991-u17-world-title",
@@ -578,7 +680,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/1991-u17-world-title/"
+      "url": "https://ghanacommons.org/sport/1991-u17-world-title/",
+      "linkedFrom": {
+        "related": [
+          "spt-black-starlets",
+          "spt-nii-lamptey",
+          "spt-1993-u17-final",
+          "spt-otto-pfister",
+          "spt-mohammed-gargo",
+          "spt-yaw-preko"
+        ]
+      }
     },
     {
       "id": "spt-1995-u17-world-title",
@@ -610,7 +722,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/1995-u17-world-title/"
+      "url": "https://ghanacommons.org/sport/1995-u17-world-title/",
+      "linkedFrom": {
+        "related": [
+          "spt-black-starlets",
+          "spt-1997-u17-final",
+          "spt-sam-arday"
+        ]
+      }
     },
     {
       "id": "spt-2009-u20-world-title",
@@ -645,7 +764,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/2009-u20-world-title/"
+      "url": "https://ghanacommons.org/sport/2009-u20-world-title/",
+      "linkedFrom": {
+        "related": [
+          "spt-black-satellites",
+          "spt-2001-u20-final",
+          "spt-sellas-tetteh",
+          "spt-andre-ayew",
+          "spt-emmanuel-agyemang-badu",
+          "spt-dominic-adiyiah"
+        ]
+      }
     },
     {
       "id": "spt-1992-olympic-football-bronze",
@@ -682,7 +811,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/1992-olympic-football-bronze/"
+      "url": "https://ghanacommons.org/sport/1992-olympic-football-bronze/",
+      "linkedFrom": {
+        "related": [
+          "spt-black-meteors",
+          "spt-sam-arday",
+          "spt-samuel-kuffour",
+          "spt-ghana-olympic-committee",
+          "spt-mohammed-gargo",
+          "spt-yaw-preko"
+        ]
+      }
     },
     {
       "id": "spt-black-stars",
@@ -710,7 +849,62 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/black-stars/"
+      "externalIds": {
+        "wikidata": "Q172014"
+      },
+      "url": "https://ghanacommons.org/sport/black-stars/",
+      "linkedFrom": {
+        "related": [
+          "rec-2010-ap-black-stars-return",
+          "rec-kakalika-black-stars-camp-2026",
+          "spt-2010-uruguay-quarter-final",
+          "spt-2010-ghana-usa-round-of-16",
+          "spt-2006-world-cup-debut",
+          "spt-1962-real-madrid-in-accra",
+          "spt-afcon-1963",
+          "spt-afcon-1965",
+          "spt-afcon-1978",
+          "spt-afcon-1982",
+          "spt-1992-olympic-football-bronze",
+          "spt-asamoah-gyan",
+          "spt-abedi-pele",
+          "spt-michael-essien",
+          "spt-real-republikans",
+          "spt-1968-afcon-final",
+          "spt-1970-afcon-final",
+          "spt-1992-afcon-final",
+          "spt-2000-afcon-co-hosts",
+          "spt-2008-afcon-ghana",
+          "spt-2010-afcon-final",
+          "spt-2015-afcon-final",
+          "spt-2014-world-cup",
+          "spt-2022-world-cup",
+          "spt-black-meteors",
+          "spt-fred-osam-duodu",
+          "spt-sam-arday",
+          "spt-ratomir-dujkovic",
+          "spt-milovan-rajevac",
+          "spt-kwesi-appiah",
+          "spt-otto-addo",
+          "spt-otto-pfister",
+          "spt-2026-world-cup",
+          "spt-anthony-baffoe",
+          "spt-john-mensah",
+          "spt-jordan-ayew",
+          "spt-thomas-partey",
+          "spt-charles-addo-odametey",
+          "spt-black-galaxies",
+          "spt-kwasi-owusu",
+          "spt-black-sharks",
+          "mus-wiyaala",
+          "mus-kofi-kinaata",
+          "dnc-kakalika",
+          "lif-ohene-djan",
+          "lif-senyuiedzorm-awusi-adadevoh",
+          "mny-football-stamps-1959-1966",
+          "dia-marcus-garvey"
+        ]
+      }
     },
     {
       "id": "spt-black-queens",
@@ -736,7 +930,27 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/black-queens/"
+      "externalIds": {
+        "wikidata": "Q938177"
+      },
+      "url": "https://ghanacommons.org/sport/black-queens/",
+      "linkedFrom": {
+        "related": [
+          "spt-hasaacas-ladies",
+          "spt-black-princesses",
+          "spt-ghana-women-under-17",
+          "spt-2018-wafcon-ghana",
+          "spt-mercy-tagoe-quarcoo",
+          "spt-alberta-sackey",
+          "spt-adjoa-bayor",
+          "spt-elizabeth-addo",
+          "spt-1999-womens-world-cup",
+          "spt-portia-boakye",
+          "spt-janet-egyir",
+          "spt-florence-okoe",
+          "spt-2024-wafcon-bronze"
+        ]
+      }
     },
     {
       "id": "spt-black-starlets",
@@ -759,7 +973,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/black-starlets/"
+      "url": "https://ghanacommons.org/sport/black-starlets/",
+      "linkedFrom": {
+        "related": [
+          "spt-1991-u17-world-title",
+          "spt-1995-u17-world-title",
+          "spt-nii-lamptey",
+          "spt-1993-u17-final",
+          "spt-1997-u17-final",
+          "spt-sam-arday"
+        ]
+      }
     },
     {
       "id": "spt-black-satellites",
@@ -781,7 +1005,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/black-satellites/"
+      "url": "https://ghanacommons.org/sport/black-satellites/",
+      "linkedFrom": {
+        "related": [
+          "rec-2015-fifa-andre-ayew-u20-2009",
+          "spt-2009-u20-world-title",
+          "spt-1993-u20-final",
+          "spt-2001-u20-final",
+          "spt-sellas-tetteh"
+        ]
+      }
     },
     {
       "id": "spt-asante-kotoko",
@@ -818,7 +1051,38 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/asante-kotoko/"
+      "url": "https://ghanacommons.org/sport/asante-kotoko/",
+      "linkedFrom": {
+        "related": [
+          "plc-accra-sports-stadium",
+          "plc-baba-yara-stadium",
+          "spt-2001-accra-stadium-disaster",
+          "spt-hearts-of-oak",
+          "spt-tony-yeboah",
+          "spt-karim-abdul-razak",
+          "spt-baba-yara",
+          "spt-bofoakwa-tano",
+          "spt-real-republikans",
+          "spt-ghana-premier-league",
+          "spt-ghana-fa-cup",
+          "spt-kwesi-appiah",
+          "spt-wilberforce-mfum",
+          "spt-osei-kofi",
+          "spt-robert-mensah",
+          "spt-ibrahim-sunday",
+          "spt-opoku-afriyie",
+          "spt-opoku-nti",
+          "spt-1970-kotoko-african-champions",
+          "spt-1983-kotoko-african-champions",
+          "spt-malik-jabir",
+          "spt-emmanuel-agyemang-badu",
+          "lif-pv-obeng",
+          "nat-porcupine",
+          "sch-anglican-senior-high-school-kumasi",
+          "wrd-phobian",
+          "clo-kotoko"
+        ]
+      }
     },
     {
       "id": "spt-hearts-of-oak",
@@ -846,7 +1110,26 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/hearts-of-oak/"
+      "url": "https://ghanacommons.org/sport/hearts-of-oak/",
+      "linkedFrom": {
+        "related": [
+          "spt-2001-accra-stadium-disaster",
+          "spt-asante-kotoko",
+          "spt-stephen-appiah",
+          "spt-accra-great-olympics",
+          "spt-ebusua-dwarfs",
+          "spt-wafa",
+          "spt-real-republikans",
+          "spt-ghana-premier-league",
+          "spt-ghana-fa-cup",
+          "spt-jones-attuquayefio",
+          "spt-opoku-afriyie",
+          "spt-mohammed-polo",
+          "spt-charles-addo-odametey",
+          "spt-2000-hearts-champions-league",
+          "wrd-phobian"
+        ]
+      }
     },
     {
       "id": "spt-asamoah-gyan",
@@ -879,7 +1162,23 @@
           "license": "FIFA. All rights reserved; free to watch on FIFA's official YouTube channel."
         }
       ],
-      "url": "https://ghanacommons.org/sport/asamoah-gyan/"
+      "externalIds": {
+        "wikidata": "Q222746"
+      },
+      "url": "https://ghanacommons.org/sport/asamoah-gyan/",
+      "linkedFrom": {
+        "related": [
+          "rec-2010-fifa-ghana-usa-extended",
+          "spt-2010-uruguay-quarter-final",
+          "spt-2010-ghana-usa-round-of-16",
+          "spt-2006-czech-republic-ghana",
+          "spt-2008-afcon-ghana",
+          "spt-2014-world-cup",
+          "mus-castro",
+          "dnc-kakalika",
+          "sch-accra-academy"
+        ]
+      }
     },
     {
       "id": "spt-abedi-pele",
@@ -906,7 +1205,19 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/abedi-pele/"
+      "externalIds": {
+        "wikidata": "Q336916"
+      },
+      "url": "https://ghanacommons.org/sport/abedi-pele/",
+      "linkedFrom": {
+        "related": [
+          "spt-1992-afcon-final",
+          "spt-opoku-nti",
+          "spt-andre-ayew",
+          "spt-jordan-ayew",
+          "sch-ghana-senior-high-school-tamale"
+        ]
+      }
     },
     {
       "id": "spt-tony-yeboah",
@@ -933,6 +1244,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q379603"
+      },
       "url": "https://ghanacommons.org/sport/tony-yeboah/"
     },
     {
@@ -958,7 +1272,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/michael-essien/"
+      "externalIds": {
+        "wikidata": "Q969520"
+      },
+      "url": "https://ghanacommons.org/sport/michael-essien/",
+      "linkedFrom": {
+        "related": [
+          "rec-2019-fifa-essien-national-team",
+          "sch-st-augustines-college"
+        ]
+      }
     },
     {
       "id": "spt-stephen-appiah",
@@ -982,7 +1305,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/stephen-appiah/"
+      "externalIds": {
+        "wikidata": "Q211151"
+      },
+      "url": "https://ghanacommons.org/sport/stephen-appiah/",
+      "linkedFrom": {
+        "related": [
+          "spt-2006-world-cup-debut"
+        ]
+      }
     },
     {
       "id": "spt-nii-lamptey",
@@ -1007,7 +1338,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/nii-lamptey/"
+      "externalIds": {
+        "wikidata": "Q1343594"
+      },
+      "url": "https://ghanacommons.org/sport/nii-lamptey/",
+      "linkedFrom": {
+        "related": [
+          "rec-1991-fifa-u17-final-ghana-spain",
+          "spt-1991-u17-world-title",
+          "spt-otto-pfister"
+        ]
+      }
     },
     {
       "id": "spt-karim-abdul-razak",
@@ -1034,7 +1375,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/karim-abdul-razak/"
+      "externalIds": {
+        "wikidata": "Q317439"
+      },
+      "url": "https://ghanacommons.org/sport/karim-abdul-razak/",
+      "linkedFrom": {
+        "related": [
+          "spt-afcon-1978"
+        ]
+      }
     },
     {
       "id": "spt-baba-yara",
@@ -1065,7 +1414,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/baba-yara/"
+      "externalIds": {
+        "wikidata": "Q797540"
+      },
+      "url": "https://ghanacommons.org/sport/baba-yara/",
+      "linkedFrom": {
+        "related": [
+          "plc-baba-yara-stadium",
+          "spt-asante-kotoko",
+          "spt-real-republikans",
+          "spt-2008-afcon-ghana"
+        ]
+      }
     },
     {
       "id": "spt-ck-gyamfi",
@@ -1093,7 +1453,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/ck-gyamfi/"
+      "externalIds": {
+        "wikidata": "Q2959538"
+      },
+      "url": "https://ghanacommons.org/sport/ck-gyamfi/",
+      "linkedFrom": {
+        "related": [
+          "spt-afcon-1963",
+          "spt-afcon-1965",
+          "spt-afcon-1982",
+          "lif-ohene-djan"
+        ]
+      }
     },
     {
       "id": "spt-azumah-nelson",
@@ -1118,7 +1489,21 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/azumah-nelson/"
+      "externalIds": {
+        "wikidata": "Q173873"
+      },
+      "url": "https://ghanacommons.org/sport/azumah-nelson/",
+      "linkedFrom": {
+        "related": [
+          "plc-bukom-boxing-arena",
+          "rec-2022-familysearch-azumah-nelson",
+          "spt-ike-quartey",
+          "spt-alfred-kotey",
+          "spt-1982-nelson-sanchez",
+          "spt-1984-nelson-gomez",
+          "wri-botchway-boxing-is-no-cakewalk"
+        ]
+      }
     },
     {
       "id": "spt-ike-quartey",
@@ -1149,7 +1534,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/ike-quartey/"
+      "externalIds": {
+        "wikidata": "Q722436"
+      },
+      "url": "https://ghanacommons.org/sport/ike-quartey/",
+      "linkedFrom": {
+        "related": [
+          "plc-bukom-boxing-arena",
+          "spt-1999-quartey-de-la-hoya",
+          "spt-clement-quartey"
+        ]
+      }
     },
     {
       "id": "spt-dk-poison",
@@ -1180,7 +1575,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/dk-poison/"
+      "externalIds": {
+        "wikidata": "Q5236121"
+      },
+      "url": "https://ghanacommons.org/sport/dk-poison/",
+      "linkedFrom": {
+        "related": [
+          "plc-bukom-boxing-arena",
+          "spt-1975-dk-poison-world-title",
+          "spt-1976-poison-lopez-accra",
+          "spt-alfred-kotey"
+        ]
+      }
     },
     {
       "id": "spt-roy-ankrah",
@@ -1208,7 +1614,20 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/roy-ankrah/"
+      "externalIds": {
+        "wikidata": "Q16013356"
+      },
+      "url": "https://ghanacommons.org/sport/roy-ankrah/",
+      "linkedFrom": {
+        "related": [
+          "rec-1951-pathe-ankrah-beats-clayton",
+          "rec-1951-movietone-ankrah-mcgovern",
+          "rec-1952-movietone-ankrah-clayton",
+          "rec-1952-movietone-famechon-ankrah",
+          "rec-1954-pathe-kelly-takes-ankrahs-title",
+          "lif-james-barnor"
+        ]
+      }
     },
     {
       "id": "spt-clement-quartey",
@@ -1240,7 +1659,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/clement-quartey/"
+      "externalIds": {
+        "wikidata": "Q729049"
+      },
+      "url": "https://ghanacommons.org/sport/clement-quartey/",
+      "linkedFrom": {
+        "related": [
+          "spt-ike-quartey",
+          "spt-ghana-olympic-committee",
+          "spt-1962-commonwealth-games",
+          "lif-ohene-djan"
+        ]
+      }
     },
     {
       "id": "spt-eddie-blay",
@@ -1261,7 +1691,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/eddie-blay/"
+      "externalIds": {
+        "wikidata": "Q329649"
+      },
+      "url": "https://ghanacommons.org/sport/eddie-blay/",
+      "linkedFrom": {
+        "related": [
+          "spt-ghana-olympic-committee",
+          "spt-1962-commonwealth-games"
+        ]
+      }
     },
     {
       "id": "spt-prince-amartey",
@@ -1282,7 +1721,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/prince-amartey/"
+      "externalIds": {
+        "wikidata": "Q1488764"
+      },
+      "url": "https://ghanacommons.org/sport/prince-amartey/",
+      "linkedFrom": {
+        "related": [
+          "spt-ghana-olympic-committee"
+        ]
+      }
     },
     {
       "id": "spt-samuel-takyi",
@@ -1313,7 +1760,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/samuel-takyi/"
+      "externalIds": {
+        "wikidata": "Q107675127"
+      },
+      "url": "https://ghanacommons.org/sport/samuel-takyi/",
+      "linkedFrom": {
+        "related": [
+          "spt-ghana-olympic-committee",
+          "spt-2023-african-games-ghana-golds"
+        ]
+      }
     },
     {
       "id": "spt-joshua-clottey",
@@ -1334,7 +1790,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/joshua-clottey/"
+      "externalIds": {
+        "wikidata": "Q1396183"
+      },
+      "url": "https://ghanacommons.org/sport/joshua-clottey/",
+      "linkedFrom": {
+        "related": [
+          "plc-bukom-boxing-arena"
+        ]
+      }
     },
     {
       "id": "spt-alice-annum",
@@ -1359,7 +1823,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/alice-annum/"
+      "externalIds": {
+        "wikidata": "Q4725715"
+      },
+      "url": "https://ghanacommons.org/sport/alice-annum/",
+      "linkedFrom": {
+        "related": [
+          "sch-accra-girls-senior-high-school"
+        ]
+      }
     },
     {
       "id": "spt-margaret-simpson",
@@ -1380,6 +1852,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q450933"
+      },
       "url": "https://ghanacommons.org/sport/margaret-simpson/"
     },
     {
@@ -1419,7 +1894,19 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/accra-great-olympics/"
+      "url": "https://ghanacommons.org/sport/accra-great-olympics/",
+      "linkedFrom": {
+        "related": [
+          "spt-jones-attuquayefio",
+          "spt-mohammed-polo",
+          "spt-george-alhassan",
+          "spt-yaw-preko",
+          "spt-laryea-kingston",
+          "spt-emmanuel-agyemang-badu",
+          "spt-emmanuel-clottey",
+          "lif-nii-kojo-ababio-v"
+        ]
+      }
     },
     {
       "id": "spt-real-tamale-united",
@@ -1451,7 +1938,17 @@
       "relatedIds": [
         "lif-aliu-mahama"
       ],
-      "url": "https://ghanacommons.org/sport/real-tamale-united/"
+      "externalIds": {
+        "wikidata": "Q2134745"
+      },
+      "url": "https://ghanacommons.org/sport/real-tamale-united/",
+      "linkedFrom": {
+        "related": [
+          "spt-abedi-pele",
+          "spt-2008-afcon-ghana",
+          "lif-aliu-mahama"
+        ]
+      }
     },
     {
       "id": "spt-ashanti-gold",
@@ -1479,7 +1976,12 @@
         "kng-asante",
         "pln-obuasi"
       ],
-      "url": "https://ghanacommons.org/sport/ashanti-gold/"
+      "url": "https://ghanacommons.org/sport/ashanti-gold/",
+      "linkedFrom": {
+        "related": [
+          "lif-peggy-appiah"
+        ]
+      }
     },
     {
       "id": "spt-hasaacas-ladies",
@@ -1522,7 +2024,18 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/hasaacas-ladies/"
+      "externalIds": {
+        "wikidata": "Q106465700"
+      },
+      "url": "https://ghanacommons.org/sport/hasaacas-ladies/",
+      "linkedFrom": {
+        "related": [
+          "spt-sekondi-hasaacas",
+          "spt-ampem-darkoa-ladies",
+          "spt-ghana-womens-premier-league",
+          "spt-janet-egyir"
+        ]
+      }
     },
     {
       "id": "spt-medeama",
@@ -1558,7 +2071,12 @@
       "relatedIds": [
         "pln-tarkwa"
       ],
-      "url": "https://ghanacommons.org/sport/medeama/"
+      "url": "https://ghanacommons.org/sport/medeama/",
+      "linkedFrom": {
+        "related": [
+          "spt-yaw-preko"
+        ]
+      }
     },
     {
       "id": "spt-aduana-fc",
@@ -1600,7 +2118,12 @@
       "relatedIds": [
         "kng-dormaa"
       ],
-      "url": "https://ghanacommons.org/sport/aduana-fc/"
+      "url": "https://ghanacommons.org/sport/aduana-fc/",
+      "linkedFrom": {
+        "related": [
+          "spt-bechem-united"
+        ]
+      }
     },
     {
       "id": "spt-dreams-fc",
@@ -1637,6 +2160,9 @@
         }
       ],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q19577036"
+      },
       "url": "https://ghanacommons.org/sport/dreams-fc/"
     },
     {
@@ -1707,6 +2233,9 @@
         }
       ],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q813584"
+      },
       "url": "https://ghanacommons.org/sport/bechem-united/"
     },
     {
@@ -1741,7 +2270,13 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/sekondi-eleven-wise/"
+      "url": "https://ghanacommons.org/sport/sekondi-eleven-wise/",
+      "linkedFrom": {
+        "related": [
+          "spt-real-republikans",
+          "spt-edward-acquah"
+        ]
+      }
     },
     {
       "id": "spt-king-faisal",
@@ -1776,7 +2311,15 @@
       "relatedIds": [
         "pln-kumasi"
       ],
-      "url": "https://ghanacommons.org/sport/king-faisal/"
+      "externalIds": {
+        "wikidata": "Q617049"
+      },
+      "url": "https://ghanacommons.org/sport/king-faisal/",
+      "linkedFrom": {
+        "related": [
+          "spt-dreams-fc"
+        ]
+      }
     },
     {
       "id": "spt-sekondi-hasaacas",
@@ -1804,7 +2347,13 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/sekondi-hasaacas/"
+      "url": "https://ghanacommons.org/sport/sekondi-hasaacas/",
+      "linkedFrom": {
+        "related": [
+          "spt-hasaacas-ladies",
+          "mus-medikal"
+        ]
+      }
     },
     {
       "id": "spt-ebusua-dwarfs",
@@ -1871,7 +2420,17 @@
         "pln-dansoman",
         "pln-accra"
       ],
-      "url": "https://ghanacommons.org/sport/liberty-professionals/"
+      "url": "https://ghanacommons.org/sport/liberty-professionals/",
+      "linkedFrom": {
+        "related": [
+          "rec-2019-fifa-essien-national-team",
+          "spt-asamoah-gyan",
+          "spt-michael-essien",
+          "spt-sulley-muntari",
+          "spt-kwadwo-asamoah",
+          "lif-carl-christian-reindorf"
+        ]
+      }
     },
     {
       "id": "spt-legon-cities",
@@ -1910,7 +2469,13 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/legon-cities/"
+      "url": "https://ghanacommons.org/sport/legon-cities/",
+      "linkedFrom": {
+        "related": [
+          "spt-sekondi-hasaacas",
+          "spt-2018-number-12-expose"
+        ]
+      }
     },
     {
       "id": "spt-heart-of-lions",
@@ -1936,7 +2501,12 @@
       "relatedIds": [
         "kng-akpini"
       ],
-      "url": "https://ghanacommons.org/sport/heart-of-lions/"
+      "url": "https://ghanacommons.org/sport/heart-of-lions/",
+      "linkedFrom": {
+        "related": [
+          "spt-dominic-adiyiah"
+        ]
+      }
     },
     {
       "id": "spt-bofoakwa-tano",
@@ -1963,7 +2533,15 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/bofoakwa-tano/"
+      "externalIds": {
+        "wikidata": "Q4937288"
+      },
+      "url": "https://ghanacommons.org/sport/bofoakwa-tano/",
+      "linkedFrom": {
+        "related": [
+          "spt-kwasi-owusu"
+        ]
+      }
     },
     {
       "id": "spt-wafa",
@@ -1997,7 +2575,16 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/wafa/"
+      "externalIds": {
+        "wikidata": "Q128571836"
+      },
+      "url": "https://ghanacommons.org/sport/wafa/",
+      "linkedFrom": {
+        "related": [
+          "spt-christian-atsu",
+          "spt-dominic-adiyiah"
+        ]
+      }
     },
     {
       "id": "spt-right-to-dream",
@@ -2029,7 +2616,15 @@
       "relatedIds": [
         "pln-accra"
       ],
-      "url": "https://ghanacommons.org/sport/right-to-dream/"
+      "externalIds": {
+        "wikidata": "Q7333660"
+      },
+      "url": "https://ghanacommons.org/sport/right-to-dream/",
+      "linkedFrom": {
+        "related": [
+          "spt-mohammed-kudus"
+        ]
+      }
     },
     {
       "id": "spt-ampem-darkoa-ladies",
@@ -2062,7 +2657,15 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/ampem-darkoa-ladies/"
+      "externalIds": {
+        "wikidata": "Q106806955"
+      },
+      "url": "https://ghanacommons.org/sport/ampem-darkoa-ladies/",
+      "linkedFrom": {
+        "related": [
+          "spt-ghana-womens-premier-league"
+        ]
+      }
     },
     {
       "id": "spt-real-republikans",
@@ -2122,7 +2725,15 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/real-republikans/"
+      "url": "https://ghanacommons.org/sport/real-republikans/",
+      "linkedFrom": {
+        "related": [
+          "spt-sekondi-eleven-wise",
+          "spt-ghana-fa-cup",
+          "spt-edward-acquah",
+          "spt-charles-addo-odametey"
+        ]
+      }
     },
     {
       "id": "spt-1968-afcon-final",
@@ -2161,7 +2772,16 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/1968-afcon-final/"
+      "url": "https://ghanacommons.org/sport/1968-afcon-final/",
+      "linkedFrom": {
+        "related": [
+          "spt-1970-afcon-final",
+          "spt-wilberforce-mfum",
+          "spt-osei-kofi",
+          "spt-robert-mensah",
+          "spt-charles-addo-odametey"
+        ]
+      }
     },
     {
       "id": "spt-1970-afcon-final",
@@ -2201,7 +2821,14 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/1970-afcon-final/"
+      "url": "https://ghanacommons.org/sport/1970-afcon-final/",
+      "linkedFrom": {
+        "related": [
+          "spt-ibrahim-sunday",
+          "spt-malik-jabir",
+          "spt-kwasi-owusu"
+        ]
+      }
     },
     {
       "id": "spt-1992-afcon-final",
@@ -2237,7 +2864,14 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/1992-afcon-final/"
+      "url": "https://ghanacommons.org/sport/1992-afcon-final/",
+      "linkedFrom": {
+        "related": [
+          "spt-2015-afcon-final",
+          "spt-otto-pfister",
+          "spt-opoku-nti"
+        ]
+      }
     },
     {
       "id": "spt-2000-afcon-co-hosts",
@@ -2277,7 +2911,12 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/2000-afcon-co-hosts/"
+      "url": "https://ghanacommons.org/sport/2000-afcon-co-hosts/",
+      "linkedFrom": {
+        "related": [
+          "spt-kwame-ayew"
+        ]
+      }
     },
     {
       "id": "spt-2008-afcon-ghana",
@@ -2334,7 +2973,13 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/2008-afcon-ghana/"
+      "url": "https://ghanacommons.org/sport/2008-afcon-ghana/",
+      "linkedFrom": {
+        "related": [
+          "spt-sulley-muntari",
+          "his-woyome-judgment-debt"
+        ]
+      }
     },
     {
       "id": "spt-2010-afcon-final",
@@ -2368,7 +3013,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/2010-afcon-final/"
+      "url": "https://ghanacommons.org/sport/2010-afcon-final/",
+      "linkedFrom": {
+        "related": [
+          "spt-milovan-rajevac",
+          "spt-richard-kingson"
+        ]
+      }
     },
     {
       "id": "spt-2015-afcon-final",
@@ -2420,7 +3071,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/2015-afcon-final/"
+      "url": "https://ghanacommons.org/sport/2015-afcon-final/",
+      "linkedFrom": {
+        "related": [
+          "spt-christian-atsu",
+          "spt-emmanuel-agyemang-badu"
+        ]
+      }
     },
     {
       "id": "spt-2014-world-cup",
@@ -2470,7 +3127,17 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/2014-world-cup/"
+      "url": "https://ghanacommons.org/sport/2014-world-cup/",
+      "linkedFrom": {
+        "related": [
+          "spt-kwesi-appiah",
+          "spt-sulley-muntari",
+          "spt-kevin-prince-boateng",
+          "spt-andre-ayew",
+          "spt-kwadwo-asamoah",
+          "spt-christian-atsu"
+        ]
+      }
     },
     {
       "id": "spt-2022-world-cup",
@@ -2523,7 +3190,14 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/2022-world-cup/"
+      "url": "https://ghanacommons.org/sport/2022-world-cup/",
+      "linkedFrom": {
+        "related": [
+          "spt-otto-addo",
+          "spt-andre-ayew",
+          "spt-mohammed-kudus"
+        ]
+      }
     },
     {
       "id": "spt-1993-u20-final",
@@ -2553,7 +3227,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/1993-u20-final/"
+      "url": "https://ghanacommons.org/sport/1993-u20-final/",
+      "linkedFrom": {
+        "related": [
+          "spt-2001-u20-final",
+          "spt-fred-osam-duodu"
+        ]
+      }
     },
     {
       "id": "spt-2001-u20-final",
@@ -2670,7 +3350,15 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/black-princesses/"
+      "externalIds": {
+        "wikidata": "Q16734195"
+      },
+      "url": "https://ghanacommons.org/sport/black-princesses/",
+      "linkedFrom": {
+        "related": [
+          "spt-ghana-women-under-17"
+        ]
+      }
     },
     {
       "id": "spt-ghana-women-under-17",
@@ -2695,7 +3383,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/ghana-women-under-17/"
+      "url": "https://ghanacommons.org/sport/ghana-women-under-17/",
+      "linkedFrom": {
+        "related": [
+          "spt-2012-u17-women-bronze"
+        ]
+      }
     },
     {
       "id": "spt-2012-u17-women-bronze",
@@ -2737,7 +3430,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/2012-u17-women-bronze/"
+      "url": "https://ghanacommons.org/sport/2012-u17-women-bronze/",
+      "linkedFrom": {
+        "related": [
+          "spt-ghana-women-under-17"
+        ]
+      }
     },
     {
       "id": "spt-2018-wafcon-ghana",
@@ -2781,7 +3479,13 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/2018-wafcon-ghana/"
+      "url": "https://ghanacommons.org/sport/2018-wafcon-ghana/",
+      "linkedFrom": {
+        "related": [
+          "spt-elizabeth-addo",
+          "spt-portia-boakye"
+        ]
+      }
     },
     {
       "id": "spt-black-meteors",
@@ -2805,7 +3509,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/black-meteors/"
+      "url": "https://ghanacommons.org/sport/black-meteors/",
+      "linkedFrom": {
+        "related": [
+          "spt-sam-arday",
+          "spt-kwesi-appiah"
+        ]
+      }
     },
     {
       "id": "spt-ghana-premier-league",
@@ -2830,7 +3540,16 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/ghana-premier-league/"
+      "externalIds": {
+        "wikidata": "Q794251"
+      },
+      "url": "https://ghanacommons.org/sport/ghana-premier-league/",
+      "linkedFrom": {
+        "related": [
+          "spt-black-galaxies",
+          "spt-2018-number-12-expose"
+        ]
+      }
     },
     {
       "id": "spt-ghana-fa-cup",
@@ -2881,7 +3600,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/ghana-womens-premier-league/"
+      "url": "https://ghanacommons.org/sport/ghana-womens-premier-league/",
+      "linkedFrom": {
+        "related": [
+          "spt-hasaacas-ladies"
+        ]
+      }
     },
     {
       "id": "spt-fred-osam-duodu",
@@ -2907,6 +3631,9 @@
       ],
       "regionIds": [],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q3086929"
+      },
       "url": "https://ghanacommons.org/sport/fred-osam-duodu/"
     },
     {
@@ -2935,7 +3662,15 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/sam-arday/"
+      "externalIds": {
+        "wikidata": "Q3784530"
+      },
+      "url": "https://ghanacommons.org/sport/sam-arday/",
+      "linkedFrom": {
+        "related": [
+          "spt-1992-olympic-football-bronze"
+        ]
+      }
     },
     {
       "id": "spt-ratomir-dujkovic",
@@ -2994,7 +3729,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/milovan-rajevac/"
+      "url": "https://ghanacommons.org/sport/milovan-rajevac/",
+      "linkedFrom": {
+        "related": [
+          "rec-2010-fifa-uruguay-ghana-full-match"
+        ]
+      }
     },
     {
       "id": "spt-kwesi-appiah",
@@ -3027,6 +3767,9 @@
         }
       ],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q28705"
+      },
       "url": "https://ghanacommons.org/sport/kwesi-appiah/"
     },
     {
@@ -3054,7 +3797,16 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/jones-attuquayefio/"
+      "externalIds": {
+        "wikidata": "Q5056166"
+      },
+      "url": "https://ghanacommons.org/sport/jones-attuquayefio/",
+      "linkedFrom": {
+        "related": [
+          "spt-accra-great-olympics",
+          "spt-2000-hearts-champions-league"
+        ]
+      }
     },
     {
       "id": "spt-sellas-tetteh",
@@ -3083,6 +3835,9 @@
         }
       ],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q1355531"
+      },
       "url": "https://ghanacommons.org/sport/sellas-tetteh/"
     },
     {
@@ -3110,7 +3865,15 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/otto-addo/"
+      "externalIds": {
+        "wikidata": "Q472293"
+      },
+      "url": "https://ghanacommons.org/sport/otto-addo/",
+      "linkedFrom": {
+        "related": [
+          "spt-2026-world-cup"
+        ]
+      }
     },
     {
       "id": "spt-mercy-tagoe-quarcoo",
@@ -3134,7 +3897,16 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/mercy-tagoe-quarcoo/"
+      "externalIds": {
+        "wikidata": "Q1315957"
+      },
+      "url": "https://ghanacommons.org/sport/mercy-tagoe-quarcoo/",
+      "linkedFrom": {
+        "related": [
+          "spt-1999-womens-world-cup",
+          "spt-janet-egyir"
+        ]
+      }
     },
     {
       "id": "spt-otto-pfister",
@@ -3169,7 +3941,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/otto-pfister/"
+      "url": "https://ghanacommons.org/sport/otto-pfister/",
+      "linkedFrom": {
+        "related": [
+          "spt-1992-afcon-final",
+          "spt-mohammed-gargo"
+        ]
+      }
     },
     {
       "id": "spt-2026-world-cup",
@@ -3219,7 +3997,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/2026-world-cup/"
+      "url": "https://ghanacommons.org/sport/2026-world-cup/",
+      "linkedFrom": {
+        "related": [
+          "spt-otto-addo",
+          "spt-jordan-ayew"
+        ]
+      }
     },
     {
       "id": "spt-edward-acquah",
@@ -3253,7 +4037,16 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/edward-acquah/"
+      "externalIds": {
+        "wikidata": "Q1291505"
+      },
+      "url": "https://ghanacommons.org/sport/edward-acquah/",
+      "linkedFrom": {
+        "related": [
+          "spt-afcon-1963",
+          "spt-sekondi-eleven-wise"
+        ]
+      }
     },
     {
       "id": "spt-wilberforce-mfum",
@@ -3278,7 +4071,15 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/wilberforce-mfum/"
+      "externalIds": {
+        "wikidata": "Q3568087"
+      },
+      "url": "https://ghanacommons.org/sport/wilberforce-mfum/",
+      "linkedFrom": {
+        "related": [
+          "spt-1968-afcon-final"
+        ]
+      }
     },
     {
       "id": "spt-osei-kofi",
@@ -3304,7 +4105,18 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/osei-kofi/"
+      "externalIds": {
+        "wikidata": "Q3357204"
+      },
+      "url": "https://ghanacommons.org/sport/osei-kofi/",
+      "linkedFrom": {
+        "related": [
+          "fest-akwasidae-tuntum-kenyasi",
+          "rec-2015-bbc-witness-black-stars-1965",
+          "spt-afcon-1965",
+          "spt-1968-afcon-final"
+        ]
+      }
     },
     {
       "id": "spt-robert-mensah",
@@ -3331,7 +4143,17 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/robert-mensah/"
+      "externalIds": {
+        "wikidata": "Q530838"
+      },
+      "url": "https://ghanacommons.org/sport/robert-mensah/",
+      "linkedFrom": {
+        "related": [
+          "spt-1970-kotoko-african-champions",
+          "sch-st-hubert-seminary-senior-high-school",
+          "sch-st-james-seminary-senior-high-school"
+        ]
+      }
     },
     {
       "id": "spt-ibrahim-sunday",
@@ -3361,7 +4183,15 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/ibrahim-sunday/"
+      "externalIds": {
+        "wikidata": "Q1656024"
+      },
+      "url": "https://ghanacommons.org/sport/ibrahim-sunday/",
+      "linkedFrom": {
+        "related": [
+          "spt-1970-kotoko-african-champions"
+        ]
+      }
     },
     {
       "id": "spt-opoku-afriyie",
@@ -3388,7 +4218,15 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/opoku-afriyie/"
+      "externalIds": {
+        "wikidata": "Q3354340"
+      },
+      "url": "https://ghanacommons.org/sport/opoku-afriyie/",
+      "linkedFrom": {
+        "related": [
+          "spt-afcon-1978"
+        ]
+      }
     },
     {
       "id": "spt-mohammed-polo",
@@ -3414,6 +4252,9 @@
       ],
       "regionIds": [],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q6892876"
+      },
       "url": "https://ghanacommons.org/sport/mohammed-polo/"
     },
     {
@@ -3445,7 +4286,15 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/opoku-nti/"
+      "externalIds": {
+        "wikidata": "Q931521"
+      },
+      "url": "https://ghanacommons.org/sport/opoku-nti/",
+      "linkedFrom": {
+        "related": [
+          "spt-1983-kotoko-african-champions"
+        ]
+      }
     },
     {
       "id": "spt-anthony-baffoe",
@@ -3469,6 +4318,9 @@
       ],
       "regionIds": [],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q95309"
+      },
       "url": "https://ghanacommons.org/sport/anthony-baffoe/"
     },
     {
@@ -3494,6 +4346,9 @@
       ],
       "regionIds": [],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q951342"
+      },
       "url": "https://ghanacommons.org/sport/samuel-kuffour/"
     },
     {
@@ -3521,7 +4376,18 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/sulley-muntari/"
+      "externalIds": {
+        "wikidata": "Q193768"
+      },
+      "url": "https://ghanacommons.org/sport/sulley-muntari/",
+      "linkedFrom": {
+        "related": [
+          "rec-2010-fifa-uruguay-ghana-extended",
+          "spt-2006-czech-republic-ghana",
+          "spt-2008-afcon-ghana",
+          "spt-2014-world-cup"
+        ]
+      }
     },
     {
       "id": "spt-john-mensah",
@@ -3550,7 +4416,16 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/john-mensah/"
+      "externalIds": {
+        "wikidata": "Q310730"
+      },
+      "url": "https://ghanacommons.org/sport/john-mensah/",
+      "linkedFrom": {
+        "related": [
+          "rec-2010-fifa-uruguay-ghana-shootout",
+          "spt-2010-uruguay-quarter-final"
+        ]
+      }
     },
     {
       "id": "spt-richard-kingson",
@@ -3582,7 +4457,15 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/richard-kingson/"
+      "externalIds": {
+        "wikidata": "Q217097"
+      },
+      "url": "https://ghanacommons.org/sport/richard-kingson/",
+      "linkedFrom": {
+        "related": [
+          "spt-laryea-kingston"
+        ]
+      }
     },
     {
       "id": "spt-kevin-prince-boateng",
@@ -3607,7 +4490,20 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/kevin-prince-boateng/"
+      "externalIds": {
+        "wikidata": "Q151034",
+        "musicbrainz": "artist/031c5714-f7d5-4a67-bb11-f0f55eaea967"
+      },
+      "url": "https://ghanacommons.org/sport/kevin-prince-boateng/",
+      "linkedFrom": {
+        "related": [
+          "rec-2010-fifa-uruguay-ghana-full-match",
+          "rec-2010-fifa-ghana-usa-extended",
+          "spt-2010-ghana-usa-round-of-16",
+          "spt-2014-world-cup",
+          "mus-aben-wo-ha"
+        ]
+      }
     },
     {
       "id": "spt-andre-ayew",
@@ -3644,7 +4540,18 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/andre-ayew/"
+      "externalIds": {
+        "wikidata": "Q516921"
+      },
+      "url": "https://ghanacommons.org/sport/andre-ayew/",
+      "linkedFrom": {
+        "related": [
+          "rec-2015-fifa-andre-ayew-u20-2009",
+          "spt-2014-world-cup",
+          "spt-2022-world-cup",
+          "spt-jordan-ayew"
+        ]
+      }
     },
     {
       "id": "spt-jordan-ayew",
@@ -3680,7 +4587,15 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/jordan-ayew/"
+      "externalIds": {
+        "wikidata": "Q367861"
+      },
+      "url": "https://ghanacommons.org/sport/jordan-ayew/",
+      "linkedFrom": {
+        "related": [
+          "spt-andre-ayew"
+        ]
+      }
     },
     {
       "id": "spt-thomas-partey",
@@ -3710,7 +4625,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/thomas-partey/"
+      "externalIds": {
+        "wikidata": "Q15963873"
+      },
+      "url": "https://ghanacommons.org/sport/thomas-partey/",
+      "linkedFrom": {
+        "related": [
+          "mus-aben-wo-ha"
+        ]
+      }
     },
     {
       "id": "spt-mohammed-kudus",
@@ -3735,7 +4658,15 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/mohammed-kudus/"
+      "externalIds": {
+        "wikidata": "Q56877051"
+      },
+      "url": "https://ghanacommons.org/sport/mohammed-kudus/",
+      "linkedFrom": {
+        "related": [
+          "spt-2022-world-cup"
+        ]
+      }
     },
     {
       "id": "spt-kwadwo-asamoah",
@@ -3764,7 +4695,15 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/kwadwo-asamoah/"
+      "externalIds": {
+        "wikidata": "Q298466"
+      },
+      "url": "https://ghanacommons.org/sport/kwadwo-asamoah/",
+      "linkedFrom": {
+        "related": [
+          "rec-2010-fifa-uruguay-ghana-full-match"
+        ]
+      }
     },
     {
       "id": "spt-alberta-sackey",
@@ -3788,7 +4727,15 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/alberta-sackey/"
+      "externalIds": {
+        "wikidata": "Q20641423"
+      },
+      "url": "https://ghanacommons.org/sport/alberta-sackey/",
+      "linkedFrom": {
+        "related": [
+          "spt-1999-womens-world-cup"
+        ]
+      }
     },
     {
       "id": "spt-adjoa-bayor",
@@ -3813,7 +4760,15 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/adjoa-bayor/"
+      "externalIds": {
+        "wikidata": "Q773532"
+      },
+      "url": "https://ghanacommons.org/sport/adjoa-bayor/",
+      "linkedFrom": {
+        "related": [
+          "spt-1999-womens-world-cup"
+        ]
+      }
     },
     {
       "id": "spt-elizabeth-addo",
@@ -3840,6 +4795,9 @@
       ],
       "regionIds": [],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q26251339"
+      },
       "url": "https://ghanacommons.org/sport/elizabeth-addo/"
     },
     {
@@ -3867,6 +4825,9 @@
       "relatedIds": [
         "kng-mampong"
       ],
+      "externalIds": {
+        "wikidata": "Q107829"
+      },
       "url": "https://ghanacommons.org/sport/gerald-asamoah/"
     },
     {
@@ -3905,7 +4866,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/christian-atsu/"
+      "externalIds": {
+        "wikidata": "Q919182"
+      },
+      "url": "https://ghanacommons.org/sport/christian-atsu/",
+      "linkedFrom": {
+        "related": [
+          "spt-2015-afcon-final"
+        ]
+      }
     },
     {
       "id": "spt-marcel-desailly",
@@ -3933,6 +4902,9 @@
         "pln-accra",
         "lng-french"
       ],
+      "externalIds": {
+        "wikidata": "Q193625"
+      },
       "url": "https://ghanacommons.org/sport/marcel-desailly/"
     },
     {
@@ -3960,7 +4932,15 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/kwame-ayew/"
+      "externalIds": {
+        "wikidata": "Q950088"
+      },
+      "url": "https://ghanacommons.org/sport/kwame-ayew/",
+      "linkedFrom": {
+        "related": [
+          "lif-michael-dei-anang"
+        ]
+      }
     },
     {
       "id": "spt-charles-addo-odametey",
@@ -3989,6 +4969,9 @@
       ],
       "regionIds": [],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q5074979"
+      },
       "url": "https://ghanacommons.org/sport/charles-addo-odametey/"
     },
     {
@@ -4038,7 +5021,15 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/1970-kotoko-african-champions/"
+      "url": "https://ghanacommons.org/sport/1970-kotoko-african-champions/",
+      "linkedFrom": {
+        "related": [
+          "spt-robert-mensah",
+          "spt-ibrahim-sunday",
+          "spt-1983-kotoko-african-champions",
+          "spt-malik-jabir"
+        ]
+      }
     },
     {
       "id": "spt-1983-kotoko-african-champions",
@@ -4186,7 +5177,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/1952-gold-coast-olympic-debut/"
+      "url": "https://ghanacommons.org/sport/1952-gold-coast-olympic-debut/",
+      "linkedFrom": {
+        "related": [
+          "spt-ghana-olympic-committee"
+        ]
+      }
     },
     {
       "id": "spt-ghana-olympic-committee",
@@ -4221,7 +5217,17 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/ghana-olympic-committee/"
+      "externalIds": {
+        "wikidata": "Q3684429"
+      },
+      "url": "https://ghanacommons.org/sport/ghana-olympic-committee/",
+      "linkedFrom": {
+        "related": [
+          "spt-1952-gold-coast-olympic-debut",
+          "spt-ghana-commonwealth-games",
+          "spt-kwame-nkrumah-acheampong"
+        ]
+      }
     },
     {
       "id": "spt-national-sports-authority",
@@ -4299,7 +5305,13 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/1962-commonwealth-games/"
+      "url": "https://ghanacommons.org/sport/1962-commonwealth-games/",
+      "linkedFrom": {
+        "related": [
+          "spt-ghana-commonwealth-games",
+          "spt-michael-ahey"
+        ]
+      }
     },
     {
       "id": "spt-ghana-commonwealth-games",
@@ -4324,7 +5336,15 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/ghana-commonwealth-games/"
+      "url": "https://ghanacommons.org/sport/ghana-commonwealth-games/",
+      "linkedFrom": {
+        "related": [
+          "spt-1962-commonwealth-games",
+          "spt-2006-commonwealth-games",
+          "spt-2022-commonwealth-games",
+          "spt-2026-commonwealth-games"
+        ]
+      }
     },
     {
       "id": "spt-2006-commonwealth-games",
@@ -4363,7 +5383,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/2006-commonwealth-games/"
+      "url": "https://ghanacommons.org/sport/2006-commonwealth-games/",
+      "linkedFrom": {
+        "related": [
+          "spt-ignisious-gaisah"
+        ]
+      }
     },
     {
       "id": "spt-2022-commonwealth-games",
@@ -4413,7 +5438,14 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/2022-commonwealth-games/"
+      "url": "https://ghanacommons.org/sport/2022-commonwealth-games/",
+      "linkedFrom": {
+        "related": [
+          "spt-joseph-amoah",
+          "spt-deborah-acquah",
+          "spt-joseph-commey"
+        ]
+      }
     },
     {
       "id": "spt-2026-commonwealth-games",
@@ -4449,7 +5481,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/2026-commonwealth-games/"
+      "url": "https://ghanacommons.org/sport/2026-commonwealth-games/",
+      "linkedFrom": {
+        "related": [
+          "spt-ghana-paralympics"
+        ]
+      }
     },
     {
       "id": "spt-2023-african-games",
@@ -4494,7 +5531,14 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/2023-african-games/"
+      "url": "https://ghanacommons.org/sport/2023-african-games/",
+      "linkedFrom": {
+        "related": [
+          "spt-2023-african-games-ghana-golds",
+          "spt-abeiku-jackson",
+          "spt-ghana-mens-hockey"
+        ]
+      }
     },
     {
       "id": "spt-2023-african-games-ghana-golds",
@@ -4558,7 +5602,17 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/2023-african-games-ghana-golds/"
+      "url": "https://ghanacommons.org/sport/2023-african-games-ghana-golds/",
+      "linkedFrom": {
+        "related": [
+          "spt-2023-african-games",
+          "spt-joseph-amoah",
+          "spt-rose-amoanimaa-yeboah",
+          "spt-winnifred-ntumi",
+          "spt-ghana-womens-hockey",
+          "spt-joseph-commey"
+        ]
+      }
     },
     {
       "id": "spt-kwame-nkrumah-acheampong",
@@ -4584,7 +5638,16 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/kwame-nkrumah-acheampong/"
+      "externalIds": {
+        "wikidata": "Q556385"
+      },
+      "url": "https://ghanacommons.org/sport/kwame-nkrumah-acheampong/",
+      "linkedFrom": {
+        "related": [
+          "rec-2010-voa-ghana-ski-team",
+          "spt-akwasi-frimpong"
+        ]
+      }
     },
     {
       "id": "spt-akwasi-frimpong",
@@ -4618,7 +5681,15 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/akwasi-frimpong/"
+      "externalIds": {
+        "wikidata": "Q4702010"
+      },
+      "url": "https://ghanacommons.org/sport/akwasi-frimpong/",
+      "linkedFrom": {
+        "related": [
+          "spt-kwame-nkrumah-acheampong"
+        ]
+      }
     },
     {
       "id": "spt-raphael-botsyo-nkegbe",
@@ -4667,7 +5738,16 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/raphael-botsyo-nkegbe/"
+      "externalIds": {
+        "wikidata": "Q98926774"
+      },
+      "url": "https://ghanacommons.org/sport/raphael-botsyo-nkegbe/",
+      "linkedFrom": {
+        "related": [
+          "spt-ajara-mohammed",
+          "spt-ghana-paralympics"
+        ]
+      }
     },
     {
       "id": "spt-ajara-mohammed",
@@ -4704,7 +5784,16 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/ajara-mohammed/"
+      "externalIds": {
+        "wikidata": "Q141223151"
+      },
+      "url": "https://ghanacommons.org/sport/ajara-mohammed/",
+      "linkedFrom": {
+        "related": [
+          "spt-raphael-botsyo-nkegbe",
+          "spt-ghana-paralympics"
+        ]
+      }
     },
     {
       "id": "spt-ghana-paralympics",
@@ -4754,7 +5843,17 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/ghana-paralympics/"
+      "externalIds": {
+        "wikidata": "Q7441844"
+      },
+      "url": "https://ghanacommons.org/sport/ghana-paralympics/",
+      "linkedFrom": {
+        "related": [
+          "spt-2026-commonwealth-games",
+          "spt-raphael-botsyo-nkegbe",
+          "spt-ajara-mohammed"
+        ]
+      }
     },
     {
       "id": "spt-ignisious-gaisah",
@@ -4784,7 +5883,15 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/ignisious-gaisah/"
+      "externalIds": {
+        "wikidata": "Q958523"
+      },
+      "url": "https://ghanacommons.org/sport/ignisious-gaisah/",
+      "linkedFrom": {
+        "related": [
+          "spt-2006-commonwealth-games"
+        ]
+      }
     },
     {
       "id": "spt-joseph-amoah",
@@ -4811,7 +5918,17 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/joseph-amoah/"
+      "externalIds": {
+        "wikidata": "Q66818457"
+      },
+      "url": "https://ghanacommons.org/sport/joseph-amoah/",
+      "linkedFrom": {
+        "related": [
+          "spt-2022-commonwealth-games",
+          "spt-2023-african-games-ghana-golds",
+          "spt-emmanuel-tuffour"
+        ]
+      }
     },
     {
       "id": "spt-benjamin-azamati",
@@ -4845,7 +5962,16 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/benjamin-azamati/"
+      "externalIds": {
+        "wikidata": "Q67189872"
+      },
+      "url": "https://ghanacommons.org/sport/benjamin-azamati/",
+      "linkedFrom": {
+        "related": [
+          "spt-abdul-rasheed-saminu",
+          "spt-leo-myles-mills"
+        ]
+      }
     },
     {
       "id": "spt-abdul-rasheed-saminu",
@@ -4876,7 +6002,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/sport/abdul-rasheed-saminu/"
+      "externalIds": {
+        "wikidata": "Q126415858"
+      },
+      "url": "https://ghanacommons.org/sport/abdul-rasheed-saminu/",
+      "linkedFrom": {
+        "related": [
+          "spt-benjamin-azamati"
+        ]
+      }
     },
     {
       "id": "spt-leo-myles-mills",
@@ -4910,7 +6044,18 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/leo-myles-mills/"
+      "externalIds": {
+        "wikidata": "Q2617299"
+      },
+      "url": "https://ghanacommons.org/sport/leo-myles-mills/",
+      "linkedFrom": {
+        "related": [
+          "spt-benjamin-azamati",
+          "spt-abdul-rasheed-saminu",
+          "spt-john-myles-mills",
+          "spt-aziz-zakari"
+        ]
+      }
     },
     {
       "id": "spt-john-myles-mills",
@@ -4948,7 +6093,16 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/john-myles-mills/"
+      "externalIds": {
+        "wikidata": "Q3182151"
+      },
+      "url": "https://ghanacommons.org/sport/john-myles-mills/",
+      "linkedFrom": {
+        "related": [
+          "spt-leo-myles-mills",
+          "spt-emmanuel-tuffour"
+        ]
+      }
     },
     {
       "id": "spt-emmanuel-tuffour",
@@ -4981,7 +6135,17 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/emmanuel-tuffour/"
+      "externalIds": {
+        "wikidata": "Q438482"
+      },
+      "url": "https://ghanacommons.org/sport/emmanuel-tuffour/",
+      "linkedFrom": {
+        "related": [
+          "spt-joseph-amoah",
+          "spt-john-myles-mills",
+          "spt-1997-world-relay-record"
+        ]
+      }
     },
     {
       "id": "spt-1997-world-relay-record",
@@ -5021,7 +6185,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/1997-world-relay-record/"
+      "url": "https://ghanacommons.org/sport/1997-world-relay-record/",
+      "linkedFrom": {
+        "related": [
+          "spt-emmanuel-tuffour"
+        ]
+      }
     },
     {
       "id": "spt-aziz-zakari",
@@ -5049,6 +6218,9 @@
         }
       ],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q793877"
+      },
       "url": "https://ghanacommons.org/sport/aziz-zakari/"
     },
     {
@@ -5090,6 +6262,9 @@
       ],
       "regionIds": [],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q433750"
+      },
       "url": "https://ghanacommons.org/sport/vida-anim/"
     },
     {
@@ -5129,7 +6304,15 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/rose-amoanimaa-yeboah/"
+      "externalIds": {
+        "wikidata": "Q68457969"
+      },
+      "url": "https://ghanacommons.org/sport/rose-amoanimaa-yeboah/",
+      "linkedFrom": {
+        "related": [
+          "spt-2023-african-games-ghana-golds"
+        ]
+      }
     },
     {
       "id": "spt-michael-ahey",
@@ -5159,7 +6342,15 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/michael-ahey/"
+      "externalIds": {
+        "wikidata": "Q6828135"
+      },
+      "url": "https://ghanacommons.org/sport/michael-ahey/",
+      "linkedFrom": {
+        "related": [
+          "spt-1962-commonwealth-games"
+        ]
+      }
     },
     {
       "id": "spt-deborah-acquah",
@@ -5184,7 +6375,15 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/deborah-acquah/"
+      "externalIds": {
+        "wikidata": "Q84681834"
+      },
+      "url": "https://ghanacommons.org/sport/deborah-acquah/",
+      "linkedFrom": {
+        "related": [
+          "spt-2022-commonwealth-games"
+        ]
+      }
     },
     {
       "id": "spt-abeiku-jackson",
@@ -5223,6 +6422,9 @@
         }
       ],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q26235875"
+      },
       "url": "https://ghanacommons.org/sport/abeiku-jackson/"
     },
     {
@@ -5257,7 +6459,16 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/winnifred-ntumi/"
+      "externalIds": {
+        "wikidata": "Q71534828"
+      },
+      "url": "https://ghanacommons.org/sport/winnifred-ntumi/",
+      "linkedFrom": {
+        "related": [
+          "spt-2023-african-games-ghana-golds",
+          "spt-christian-amoah"
+        ]
+      }
     },
     {
       "id": "spt-joseph-agbeko",
@@ -5285,6 +6496,9 @@
         }
       ],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q2452802"
+      },
       "url": "https://ghanacommons.org/sport/joseph-agbeko/"
     },
     {
@@ -5312,6 +6526,9 @@
         }
       ],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q2030401"
+      },
       "url": "https://ghanacommons.org/sport/isaac-dogboe/"
     },
     {
@@ -5334,6 +6551,9 @@
       ],
       "regionIds": [],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q18043694"
+      },
       "url": "https://ghanacommons.org/sport/richard-commey/"
     },
     {
@@ -5359,6 +6579,9 @@
       ],
       "regionIds": [],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q4723019"
+      },
       "url": "https://ghanacommons.org/sport/alfred-kotey/"
     },
     {
@@ -5395,6 +6618,9 @@
         }
       ],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q16104754"
+      },
       "url": "https://ghanacommons.org/sport/floyd-robertson/"
     },
     {
@@ -5429,6 +6655,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q4955694"
+      },
       "url": "https://ghanacommons.org/sport/bukom-banku/"
     },
     {
@@ -5459,6 +6688,9 @@
       ],
       "regionIds": [],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q60835564"
+      },
       "url": "https://ghanacommons.org/sport/emmanuel-tagoe/"
     },
     {
@@ -5486,6 +6718,9 @@
         }
       ],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q4538294"
+      },
       "url": "https://ghanacommons.org/sport/kofi-jantuah/"
     },
     {
@@ -5512,7 +6747,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/ghana-mens-hockey/"
+      "url": "https://ghanacommons.org/sport/ghana-mens-hockey/",
+      "linkedFrom": {
+        "related": [
+          "spt-ghana-womens-hockey"
+        ]
+      }
     },
     {
       "id": "spt-ghana-womens-hockey",
@@ -5547,7 +6787,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/ghana-womens-hockey/"
+      "url": "https://ghanacommons.org/sport/ghana-womens-hockey/",
+      "linkedFrom": {
+        "related": [
+          "spt-ghana-mens-hockey"
+        ]
+      }
     },
     {
       "id": "spt-ghana-cricket",
@@ -5635,7 +6880,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/1982-nelson-sanchez/"
+      "url": "https://ghanacommons.org/sport/1982-nelson-sanchez/",
+      "linkedFrom": {
+        "related": [
+          "spt-1984-nelson-gomez"
+        ]
+      }
     },
     {
       "id": "spt-1984-nelson-gomez",
@@ -5671,7 +6921,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/1984-nelson-gomez/"
+      "url": "https://ghanacommons.org/sport/1984-nelson-gomez/",
+      "linkedFrom": {
+        "related": [
+          "spt-1982-nelson-sanchez"
+        ]
+      }
     },
     {
       "id": "spt-george-alhassan",
@@ -5699,7 +6954,15 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/george-alhassan/"
+      "externalIds": {
+        "wikidata": "Q3101386"
+      },
+      "url": "https://ghanacommons.org/sport/george-alhassan/",
+      "linkedFrom": {
+        "related": [
+          "spt-afcon-1982"
+        ]
+      }
     },
     {
       "id": "spt-malik-jabir",
@@ -5733,7 +6996,15 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/malik-jabir/"
+      "externalIds": {
+        "wikidata": "Q132176"
+      },
+      "url": "https://ghanacommons.org/sport/malik-jabir/",
+      "linkedFrom": {
+        "related": [
+          "spt-1970-kotoko-african-champions"
+        ]
+      }
     },
     {
       "id": "spt-mohammed-gargo",
@@ -5776,6 +7047,9 @@
       ],
       "regionIds": [],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q2259413"
+      },
       "url": "https://ghanacommons.org/sport/mohammed-gargo/"
     },
     {
@@ -5820,6 +7094,9 @@
         }
       ],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q706568"
+      },
       "url": "https://ghanacommons.org/sport/yaw-preko/"
     },
     {
@@ -5854,7 +7131,15 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/laryea-kingston/"
+      "externalIds": {
+        "wikidata": "Q937703"
+      },
+      "url": "https://ghanacommons.org/sport/laryea-kingston/",
+      "linkedFrom": {
+        "related": [
+          "spt-richard-kingson"
+        ]
+      }
     },
     {
       "id": "spt-black-galaxies",
@@ -5981,7 +7266,13 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/accra-turf-club/"
+      "url": "https://ghanacommons.org/sport/accra-turf-club/",
+      "linkedFrom": {
+        "related": [
+          "spt-1966-jockeys-strike",
+          "spt-accra-polo-club"
+        ]
+      }
     },
     {
       "id": "spt-1966-jockeys-strike",
@@ -6010,7 +7301,12 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/1966-jockeys-strike/"
+      "url": "https://ghanacommons.org/sport/1966-jockeys-strike/",
+      "linkedFrom": {
+        "related": [
+          "spt-accra-turf-club"
+        ]
+      }
     },
     {
       "id": "spt-accra-polo-club",
@@ -6073,7 +7369,15 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/kwasi-owusu/"
+      "externalIds": {
+        "wikidata": "Q15935133"
+      },
+      "url": "https://ghanacommons.org/sport/kwasi-owusu/",
+      "linkedFrom": {
+        "related": [
+          "spt-1970-afcon-final"
+        ]
+      }
     },
     {
       "id": "spt-portia-boakye",
@@ -6105,7 +7409,15 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/portia-boakye/"
+      "externalIds": {
+        "wikidata": "Q21005117"
+      },
+      "url": "https://ghanacommons.org/sport/portia-boakye/",
+      "linkedFrom": {
+        "related": [
+          "spt-2024-wafcon-bronze"
+        ]
+      }
     },
     {
       "id": "spt-janet-egyir",
@@ -6140,6 +7452,9 @@
         }
       ],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q25916724"
+      },
       "url": "https://ghanacommons.org/sport/janet-egyir/"
     },
     {
@@ -6170,6 +7485,9 @@
       ],
       "regionIds": [],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q15992011"
+      },
       "url": "https://ghanacommons.org/sport/florence-okoe/"
     },
     {
@@ -6205,7 +7523,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/2024-wafcon-bronze/"
+      "url": "https://ghanacommons.org/sport/2024-wafcon-bronze/",
+      "linkedFrom": {
+        "related": [
+          "spt-portia-boakye"
+        ]
+      }
     },
     {
       "id": "spt-christian-amoah",
@@ -6229,6 +7552,9 @@
       ],
       "regionIds": [],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q26236492"
+      },
       "url": "https://ghanacommons.org/sport/christian-amoah/"
     },
     {
@@ -6265,6 +7591,9 @@
         }
       ],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q511220"
+      },
       "url": "https://ghanacommons.org/sport/emmanuel-agyemang-badu/"
     },
     {
@@ -6294,7 +7623,15 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/dominic-adiyiah/"
+      "externalIds": {
+        "wikidata": "Q310677"
+      },
+      "url": "https://ghanacommons.org/sport/dominic-adiyiah/",
+      "linkedFrom": {
+        "related": [
+          "rec-2010-fifa-uruguay-ghana-shootout"
+        ]
+      }
     },
     {
       "id": "spt-2018-number-12-expose",
@@ -6387,6 +7724,9 @@
       ],
       "regionIds": [],
       "peopleIds": [],
+      "externalIds": {
+        "wikidata": "Q743518"
+      },
       "url": "https://ghanacommons.org/sport/emmanuel-clottey/"
     },
     {
@@ -6424,7 +7764,16 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/joseph-commey/"
+      "externalIds": {
+        "wikidata": "Q113403058"
+      },
+      "url": "https://ghanacommons.org/sport/joseph-commey/",
+      "linkedFrom": {
+        "related": [
+          "spt-2022-commonwealth-games",
+          "spt-2023-african-games-ghana-golds"
+        ]
+      }
     },
     {
       "id": "spt-ethel-jacks",
@@ -6459,7 +7808,15 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/ethel-jacks/"
+      "externalIds": {
+        "wikidata": "Q64438297"
+      },
+      "url": "https://ghanacommons.org/sport/ethel-jacks/",
+      "linkedFrom": {
+        "related": [
+          "spt-emmanuel-quaye"
+        ]
+      }
     },
     {
       "id": "spt-emmanuel-quaye",
@@ -6484,7 +7841,12 @@
       ],
       "regionIds": [],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/emmanuel-quaye/"
+      "url": "https://ghanacommons.org/sport/emmanuel-quaye/",
+      "linkedFrom": {
+        "related": [
+          "spt-ethel-jacks"
+        ]
+      }
     },
     {
       "id": "spt-royal-golf-club-kumasi",
@@ -6531,7 +7893,12 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/royal-golf-club-kumasi/"
+      "url": "https://ghanacommons.org/sport/royal-golf-club-kumasi/",
+      "linkedFrom": {
+        "related": [
+          "spt-asantehene-open"
+        ]
+      }
     },
     {
       "id": "spt-asantehene-open",
@@ -6576,7 +7943,12 @@
         }
       ],
       "peopleIds": [],
-      "url": "https://ghanacommons.org/sport/asantehene-open/"
+      "url": "https://ghanacommons.org/sport/asantehene-open/",
+      "linkedFrom": {
+        "related": [
+          "spt-royal-golf-club-kumasi"
+        ]
+      }
     }
   ]
 }

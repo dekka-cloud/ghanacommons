@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "food",
   "count": 303,
-  "generatedAt": "2026-12-23T23:28:35.503Z",
+  "generatedAt": "2026-12-24T01:31:50.102Z",
   "data": [
     {
       "id": "food-kpokpoi",
@@ -39,7 +39,20 @@
           "url": "https://www.accraarchive.com/"
         }
       ],
-      "url": "https://ghanacommons.org/food/kpokpoi/"
+      "url": "https://ghanacommons.org/food/kpokpoi/",
+      "linkedFrom": {
+        "related": [
+          "ppl-ga-adangbe",
+          "ppl-ga",
+          "fest-homowo",
+          "food-nmedaa",
+          "food-abenkwan",
+          "food-akpiti",
+          "food-cape-coast-crabs",
+          "cus-ga-ban-on-drumming",
+          "nat-oil-palm"
+        ]
+      }
     },
     {
       "id": "food-tuo-zaafi",
@@ -79,7 +92,39 @@
           "url": "https://nutritionconnect.org/sites/default/files/2021-02/eb0268_Traditional%20recipes%20from%20the%20Northern%20Region%20of%20Ghana.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/food/tuo-zaafi/"
+      "externalIds": {
+        "wikidata": "Q20088993"
+      },
+      "url": "https://ghanacommons.org/food/tuo-zaafi/",
+      "linkedFrom": {
+        "related": [
+          "ppl-mole-dagbani",
+          "ppl-dagaaba-sissala",
+          "ppl-dagaaba",
+          "ppl-birifor-lobi",
+          "fest-damba",
+          "fest-kobine",
+          "food-dawadawa",
+          "food-tubani",
+          "food-bra-soup",
+          "food-kukognyina",
+          "food-zer-sagibo",
+          "food-kaponta",
+          "food-simisao",
+          "food-jorjor",
+          "food-ayoyo-soup",
+          "food-kuuka-soup",
+          "food-millet-sorghum",
+          "food-pampa-gbitiso",
+          "food-kukogli",
+          "food-konkomba-leaves",
+          "food-yog-saab",
+          "food-dagara-soups",
+          "food-kpini-chugu",
+          "food-pickled-tz",
+          "wrd-swallow"
+        ]
+      }
     },
     {
       "id": "food-fufu",
@@ -120,7 +165,40 @@
           "url": "https://ghanaculture.gov.gh/from-farm-forest-coast-and-savannah-the-cultural-foundations-of-ghanaian-cuisine"
         }
       ],
-      "url": "https://ghanacommons.org/food/fufu/"
+      "externalIds": {
+        "wikidata": "Q941004"
+      },
+      "url": "https://ghanacommons.org/food/fufu/",
+      "linkedFrom": {
+        "related": [
+          "ppl-akan",
+          "ppl-bono-sefwi",
+          "ppl-asante",
+          "ppl-bono",
+          "food-prekese",
+          "food-abunuabunu",
+          "food-omo-tuo",
+          "food-light-soup",
+          "food-sakoro",
+          "food-groundnut-soup",
+          "food-abenkwan",
+          "food-grasscutter",
+          "food-forest-snails",
+          "food-yam",
+          "food-plantain-kinds",
+          "food-nchumuru-yam-foods",
+          "food-fnumu-soup",
+          "food-cassava",
+          "food-aposie",
+          "food-kpakro",
+          "food-cocoyam",
+          "nat-plantain",
+          "wrd-chop-bar",
+          "wrd-swallow",
+          "wrd-fufu-word",
+          "wri-osseo-asare-ghana-cookbook"
+        ]
+      }
     },
     {
       "id": "food-akple",
@@ -155,7 +233,27 @@
           "url": "https://ghanaculture.gov.gh/the-ghanaian-kitchen"
         }
       ],
-      "url": "https://ghanacommons.org/food/akple/"
+      "url": "https://ghanacommons.org/food/akple/",
+      "linkedFrom": {
+        "related": [
+          "ppl-ewe",
+          "fest-hogbetsotso",
+          "food-banku",
+          "food-abolo",
+          "food-okro-stew",
+          "food-ademe-detsi",
+          "food-keta-school-boys",
+          "food-abobi-tadzi",
+          "food-ewokple",
+          "food-wodeme",
+          "food-dzenkple",
+          "food-agbelima",
+          "food-gboma",
+          "food-grilled-tilapia",
+          "food-okro",
+          "nat-keta-lagoon"
+        ]
+      }
     },
     {
       "id": "food-kenkey",
@@ -198,7 +296,32 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/kenkey/"
+      "url": "https://ghanacommons.org/food/kenkey/",
+      "linkedFrom": {
+        "related": [
+          "ppl-fante",
+          "ppl-ga",
+          "food-fante-fante",
+          "food-shito",
+          "food-fonfom",
+          "food-ice-kenkey",
+          "food-oblayo",
+          "food-kpakpo-shito",
+          "food-domedo",
+          "food-nsiho",
+          "food-fried-yam-chofi",
+          "food-koko",
+          "food-akpiti",
+          "food-edibi",
+          "food-kokui",
+          "food-sweet-kenkey",
+          "food-agidi",
+          "food-brodokono",
+          "food-ampatoa",
+          "flm-grace-omaboe",
+          "wrd-kenkey-word"
+        ]
+      }
     },
     {
       "id": "food-waakye",
@@ -234,7 +357,20 @@
           "url": "https://ghanaculture.gov.gh/the-ghanaian-kitchen"
         }
       ],
-      "url": "https://ghanacommons.org/food/waakye/"
+      "externalIds": {
+        "wikidata": "Q14783691"
+      },
+      "url": "https://ghanacommons.org/food/waakye/",
+      "linkedFrom": {
+        "related": [
+          "food-shito",
+          "food-jollof",
+          "food-kanzo",
+          "food-kanwa",
+          "food-waakye-leaves",
+          "food-wele"
+        ]
+      }
     },
     {
       "id": "food-eto",
@@ -277,7 +413,20 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/eto/"
+      "url": "https://ghanacommons.org/food/eto/",
+      "linkedFrom": {
+        "related": [
+          "fest-odwira",
+          "food-ampesi",
+          "food-yam",
+          "food-ngma",
+          "food-kedamoroputuu",
+          "food-ogoo",
+          "food-edibi",
+          "cus-akan-awoda",
+          "nat-plantain"
+        ]
+      }
     },
     {
       "id": "food-dawadawa",
@@ -322,7 +471,34 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/dawadawa/"
+      "url": "https://ghanacommons.org/food/dawadawa/",
+      "linkedFrom": {
+        "related": [
+          "ppl-frafra",
+          "ppl-fulani",
+          "art-sirigu-mural",
+          "fest-bong-ngo",
+          "food-tuo-zaafi",
+          "food-dawadawa-jollof",
+          "food-bra-soup",
+          "food-zer-sagibo",
+          "food-jorjor",
+          "food-ayoyo-soup",
+          "food-shea-butter",
+          "food-kpoglo",
+          "food-apo-pampa",
+          "food-kantong",
+          "food-doozim",
+          "food-gbafugle",
+          "food-kalkperme",
+          "food-dagara-soups",
+          "food-ninkunkune",
+          "food-bito-seed-soup",
+          "food-moringa",
+          "plc-kintampo-market",
+          "nat-dawadawa-tree"
+        ]
+      }
     },
     {
       "id": "food-prekese",
@@ -354,7 +530,16 @@
           "url": "https://ghanaculture.gov.gh/from-farm-forest-coast-and-savannah-the-cultural-foundations-of-ghanaian-cuisine"
         }
       ],
-      "url": "https://ghanacommons.org/food/prekese/"
+      "url": "https://ghanacommons.org/food/prekese/",
+      "linkedFrom": {
+        "related": [
+          "food-fufu",
+          "food-hwentia",
+          "food-efom-wisa",
+          "rec-korye-asafo-flag-dance",
+          "rec-prekese-koo-nimo-adadam-agofomma"
+        ]
+      }
     },
     {
       "id": "food-tubani",
@@ -390,7 +575,22 @@
           "url": "https://nutritionconnect.org/sites/default/files/2021-02/eb0268_Traditional%20recipes%20from%20the%20Northern%20Region%20of%20Ghana.pdf"
         }
       ],
-      "url": "https://ghanacommons.org/food/tubani/"
+      "url": "https://ghanacommons.org/food/tubani/",
+      "linkedFrom": {
+        "related": [
+          "ppl-mole-dagbani",
+          "food-gabli",
+          "food-kazee-gorya",
+          "food-gora-la-koose",
+          "food-kaam",
+          "food-adua",
+          "food-konkomba-leaves",
+          "food-benge-perekpabe",
+          "food-belebele",
+          "food-pobla",
+          "food-cowpea"
+        ]
+      }
     },
     {
       "id": "food-fante-fante",
@@ -424,7 +624,16 @@
           "url": "https://ghanaculture.gov.gh/the-ghanaian-kitchen"
         }
       ],
-      "url": "https://ghanacommons.org/food/fante-fante/"
+      "url": "https://ghanacommons.org/food/fante-fante/",
+      "linkedFrom": {
+        "related": [
+          "ppl-fante",
+          "food-kenkey",
+          "food-abobi-tadzi",
+          "food-smoked-herring",
+          "wri-osseo-asare-ghana-cookbook"
+        ]
+      }
     },
     {
       "id": "food-abunuabunu",
@@ -460,7 +669,22 @@
           "url": "https://ghanaculture.gov.gh/the-ghanaian-kitchen"
         }
       ],
-      "url": "https://ghanacommons.org/food/abunuabunu/"
+      "externalIds": {
+        "wikidata": "Q64490692"
+      },
+      "url": "https://ghanacommons.org/food/abunuabunu/",
+      "linkedFrom": {
+        "related": [
+          "food-fufu",
+          "food-kontomire-stew",
+          "food-grasscutter",
+          "food-forest-snails",
+          "food-wild-mushrooms",
+          "food-abomu",
+          "food-smoked-mudfish",
+          "food-cocoyam"
+        ]
+      }
     },
     {
       "id": "food-omo-tuo",
@@ -496,7 +720,15 @@
           "url": "https://ghanaculture.gov.gh/the-ghanaian-kitchen"
         }
       ],
-      "url": "https://ghanacommons.org/food/omo-tuo/"
+      "externalIds": {
+        "wikidata": "Q18357204"
+      },
+      "url": "https://ghanacommons.org/food/omo-tuo/",
+      "linkedFrom": {
+        "related": [
+          "food-groundnut-soup"
+        ]
+      }
     },
     {
       "id": "food-tatale",
@@ -532,7 +764,20 @@
           "url": "https://ghanaculture.gov.gh/the-ghanaian-kitchen"
         }
       ],
-      "url": "https://ghanacommons.org/food/tatale/"
+      "url": "https://ghanacommons.org/food/tatale/",
+      "linkedFrom": {
+        "related": [
+          "ppl-bassari",
+          "food-kelewele",
+          "food-kaklo",
+          "food-ofam",
+          "food-fonio",
+          "food-aboboi",
+          "food-apiti",
+          "nat-plantain",
+          "pln-sanguli"
+        ]
+      }
     },
     {
       "id": "food-banku",
@@ -578,7 +823,27 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/food/banku/"
+      "externalIds": {
+        "wikidata": "Q806839"
+      },
+      "url": "https://ghanacommons.org/food/banku/",
+      "linkedFrom": {
+        "related": [
+          "food-shito",
+          "food-plakali",
+          "food-okro-stew",
+          "food-domedo",
+          "food-kaaweku",
+          "food-ewokple",
+          "food-agbelima",
+          "food-grilled-tilapia",
+          "food-piwaa",
+          "dnc-akwaaba",
+          "wrd-chop-bar",
+          "wrd-swallow",
+          "wrd-banku-word"
+        ]
+      }
     },
     {
       "id": "food-red-red",
@@ -620,7 +885,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/food/red-red/"
+      "url": "https://ghanacommons.org/food/red-red/",
+      "linkedFrom": {
+        "related": [
+          "food-kelewele",
+          "food-gari",
+          "food-amidze",
+          "food-aboboi",
+          "food-cowpea",
+          "nat-plantain"
+        ]
+      }
     },
     {
       "id": "food-light-soup",
@@ -666,7 +941,31 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/food/light-soup/"
+      "externalIds": {
+        "wikidata": "Q96636863"
+      },
+      "url": "https://ghanacommons.org/food/light-soup/",
+      "linkedFrom": {
+        "related": [
+          "food-kokonte",
+          "food-grasscutter",
+          "food-forest-snails",
+          "food-turkey-berry",
+          "food-soro-wisa",
+          "food-akokomesa",
+          "food-wele",
+          "food-tolo-beef",
+          "food-bat-meat",
+          "food-donkey-meat",
+          "food-cat-meat",
+          "food-piwaa",
+          "food-smoked-mudfish",
+          "food-shiamilo",
+          "wrd-chop-bar",
+          "wrd-soup",
+          "wrd-light-soup-word"
+        ]
+      }
     },
     {
       "id": "food-shito",
@@ -708,7 +1007,22 @@
           "year": "2015"
         }
       ],
-      "url": "https://ghanacommons.org/food/shito/"
+      "externalIds": {
+        "wikidata": "Q2279518"
+      },
+      "url": "https://ghanacommons.org/food/shito/",
+      "linkedFrom": {
+        "related": [
+          "food-banku",
+          "food-angwa-moo",
+          "food-jollof",
+          "food-hwentia",
+          "food-kpakpo-shito",
+          "food-fried-yam-chofi",
+          "food-grilled-tilapia",
+          "food-kosua-ne-meko"
+        ]
+      }
     },
     {
       "id": "food-aprapransa",
@@ -746,7 +1060,20 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/food/aprapransa/"
+      "externalIds": {
+        "wikidata": "Q56650369"
+      },
+      "url": "https://ghanacommons.org/food/aprapransa/",
+      "linkedFrom": {
+        "related": [
+          "food-tom-brown",
+          "food-kkari",
+          "food-abenkwan",
+          "food-kaaweku",
+          "food-dzenkple",
+          "food-edibi"
+        ]
+      }
     },
     {
       "id": "food-kuli-kuli",
@@ -793,7 +1120,19 @@
           "year": "2015"
         }
       ],
-      "url": "https://ghanacommons.org/food/kuli-kuli/"
+      "externalIds": {
+        "wikidata": "Q6421494"
+      },
+      "url": "https://ghanacommons.org/food/kuli-kuli/",
+      "linkedFrom": {
+        "related": [
+          "food-kyinkyinga",
+          "food-gari-soakings",
+          "food-hausa-koko",
+          "food-sand-roasted-groundnuts",
+          "food-groundnuts-dagbon"
+        ]
+      }
     },
     {
       "id": "food-koose",
@@ -847,7 +1186,27 @@
           "year": "2015"
         }
       ],
-      "url": "https://ghanacommons.org/food/koose/"
+      "externalIds": {
+        "wikidata": "Q96386264"
+      },
+      "url": "https://ghanacommons.org/food/koose/",
+      "linkedFrom": {
+        "related": [
+          "food-kpaakulo",
+          "food-hausa-koko",
+          "food-pinkaso",
+          "food-gora-la-koose",
+          "food-kaponta",
+          "food-kamsa",
+          "food-bonbo",
+          "food-pampa-gbitiso",
+          "food-koko",
+          "food-janjaga",
+          "food-sese-forms",
+          "food-cowpea",
+          "food-ginger"
+        ]
+      }
     },
     {
       "id": "food-wagashi",
@@ -892,7 +1251,13 @@
           "url": "https://ccsenet.org/journal/index.php/jfr/article/view/58290"
         }
       ],
-      "url": "https://ghanacommons.org/food/wagashi/"
+      "url": "https://ghanacommons.org/food/wagashi/",
+      "linkedFrom": {
+        "related": [
+          "food-brukina",
+          "food-nunu"
+        ]
+      }
     },
     {
       "id": "food-wasawasa",
@@ -933,7 +1298,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/food/wasawasa/"
+      "externalIds": {
+        "wikidata": "Q85814488"
+      },
+      "url": "https://ghanacommons.org/food/wasawasa/",
+      "linkedFrom": {
+        "related": [
+          "food-yam",
+          "food-dagbon-yams"
+        ]
+      }
     },
     {
       "id": "food-kyinkyinga",
@@ -969,7 +1343,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/food/kyinkyinga/"
+      "url": "https://ghanacommons.org/food/kyinkyinga/",
+      "linkedFrom": {
+        "related": [
+          "food-domedo"
+        ]
+      }
     },
     {
       "id": "food-koobi",
@@ -1010,7 +1389,26 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/food/koobi/"
+      "url": "https://ghanacommons.org/food/koobi/",
+      "linkedFrom": {
+        "related": [
+          "food-angwa-moo",
+          "food-mpotompoto",
+          "food-kontomire-stew",
+          "food-garden-egg-stew",
+          "food-momoni",
+          "food-songor-salt",
+          "food-smoked-herring",
+          "food-grilled-tilapia",
+          "food-tolo-beef",
+          "food-abomu",
+          "food-bayere-ntotoe",
+          "food-kako",
+          "food-ampatoa",
+          "crf-canoe-building",
+          "nat-tilapia"
+        ]
+      }
     },
     {
       "id": "food-ampesi",
@@ -1061,7 +1459,22 @@
           "url": "https://ghanaculture.gov.gh/regional-representation-and-diversity/"
         }
       ],
-      "url": "https://ghanacommons.org/food/ampesi/"
+      "url": "https://ghanacommons.org/food/ampesi/",
+      "linkedFrom": {
+        "related": [
+          "food-mpotompoto",
+          "food-kontomire-stew",
+          "food-garden-egg-stew",
+          "food-yam",
+          "food-alabo",
+          "food-plantain-kinds",
+          "food-taro",
+          "food-abomu",
+          "food-cocoyam",
+          "nat-plantain",
+          "wrd-ampesi-word"
+        ]
+      }
     },
     {
       "id": "food-angwa-moo",
@@ -1106,7 +1519,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/food/angwa-moo/"
+      "url": "https://ghanacommons.org/food/angwa-moo/",
+      "linkedFrom": {
+        "related": [
+          "food-tolo-beef"
+        ]
+      }
     },
     {
       "id": "food-mpotompoto",
@@ -1162,7 +1580,17 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/mpotompoto/"
+      "url": "https://ghanacommons.org/food/mpotompoto/",
+      "linkedFrom": {
+        "related": [
+          "food-koobi",
+          "food-kgbama",
+          "food-yam",
+          "food-amidze",
+          "food-taro",
+          "food-nchumuru-yam-foods"
+        ]
+      }
     },
     {
       "id": "food-gari-foto",
@@ -1204,7 +1632,12 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/food/gari-foto/"
+      "url": "https://ghanacommons.org/food/gari-foto/",
+      "linkedFrom": {
+        "related": [
+          "food-gari"
+        ]
+      }
     },
     {
       "id": "food-gari-soakings",
@@ -1245,7 +1678,14 @@
           "year": "2016"
         }
       ],
-      "url": "https://ghanacommons.org/food/gari-soakings/"
+      "url": "https://ghanacommons.org/food/gari-soakings/",
+      "linkedFrom": {
+        "related": [
+          "food-kuli-kuli",
+          "food-gari-foto",
+          "food-gari"
+        ]
+      }
     },
     {
       "id": "food-abolo",
@@ -1293,7 +1733,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/food/abolo/"
+      "url": "https://ghanacommons.org/food/abolo/",
+      "linkedFrom": {
+        "related": [
+          "food-yakayake",
+          "food-ademe-detsi",
+          "food-one-man-thousand",
+          "food-gboma",
+          "food-gbafugle",
+          "food-kokui"
+        ]
+      }
     },
     {
       "id": "food-yakayake",
@@ -1333,7 +1783,19 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/food/yakayake/"
+      "url": "https://ghanacommons.org/food/yakayake/",
+      "linkedFrom": {
+        "related": [
+          "food-abolo",
+          "food-agbeli-kaklo",
+          "food-ademe-detsi",
+          "food-gari",
+          "food-keta-school-boys",
+          "food-one-man-thousand",
+          "food-gboma",
+          "food-cassava"
+        ]
+      }
     },
     {
       "id": "food-akyeke",
@@ -1374,7 +1836,16 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/food/akyeke/"
+      "url": "https://ghanacommons.org/food/akyeke/",
+      "linkedFrom": {
+        "related": [
+          "food-fonfom",
+          "food-plakali",
+          "food-atuku",
+          "food-alabo",
+          "food-awulebolo"
+        ]
+      }
     },
     {
       "id": "food-fonfom",
@@ -1422,7 +1893,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/food/fonfom/"
+      "url": "https://ghanacommons.org/food/fonfom/",
+      "linkedFrom": {
+        "related": [
+          "food-akyeke",
+          "food-abele-azani",
+          "food-alabo"
+        ]
+      }
     },
     {
       "id": "food-dzowe",
@@ -1471,7 +1949,13 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/food/dzowe/"
+      "url": "https://ghanacommons.org/food/dzowe/",
+      "linkedFrom": {
+        "related": [
+          "food-nkate-cake",
+          "food-tom-brown"
+        ]
+      }
     },
     {
       "id": "food-maasa",
@@ -1523,7 +2007,16 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/food/maasa/"
+      "url": "https://ghanacommons.org/food/maasa/",
+      "linkedFrom": {
+        "related": [
+          "food-kpaakulo",
+          "food-hausa-koko",
+          "food-kaponta",
+          "food-kamsa",
+          "food-sese-forms"
+        ]
+      }
     },
     {
       "id": "food-plakali",
@@ -1566,7 +2059,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/food/plakali/"
+      "externalIds": {
+        "wikidata": "Q3391081"
+      },
+      "url": "https://ghanacommons.org/food/plakali/",
+      "linkedFrom": {
+        "related": [
+          "food-akyeke",
+          "food-abenkwan",
+          "food-atuku"
+        ]
+      }
     },
     {
       "id": "food-kpaakulo",
@@ -1602,7 +2105,14 @@
           "url": "https://www.adrummerstestament.com/3/3-03_The_Work_of_Guinea_Corn_and_Other_Crops_web_chapter.html"
         }
       ],
-      "url": "https://ghanacommons.org/food/kpaakulo/"
+      "url": "https://ghanacommons.org/food/kpaakulo/",
+      "linkedFrom": {
+        "related": [
+          "food-koose",
+          "food-maasa",
+          "food-yoroyoro"
+        ]
+      }
     },
     {
       "id": "food-fula",
@@ -1649,7 +2159,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/food/fula/"
+      "url": "https://ghanacommons.org/food/fula/",
+      "linkedFrom": {
+        "related": [
+          "food-yama",
+          "food-zomkom",
+          "food-brukina",
+          "food-millet-sorghum",
+          "food-nunu"
+        ]
+      }
     },
     {
       "id": "food-yama",
@@ -1685,7 +2204,14 @@
           "url": "https://www.adrummerstestament.com/3/3-03_The_Work_of_Guinea_Corn_and_Other_Crops_web_chapter.html"
         }
       ],
-      "url": "https://ghanacommons.org/food/yama/"
+      "url": "https://ghanacommons.org/food/yama/",
+      "linkedFrom": {
+        "related": [
+          "food-fula",
+          "food-gabli",
+          "food-kadugra"
+        ]
+      }
     },
     {
       "id": "food-gabli",
@@ -1723,7 +2249,15 @@
           "url": "https://www.adrummerstestament.com/3/3-03_The_Work_of_Guinea_Corn_and_Other_Crops_web_chapter.html"
         }
       ],
-      "url": "https://ghanacommons.org/food/gabli/"
+      "url": "https://ghanacommons.org/food/gabli/",
+      "linkedFrom": {
+        "related": [
+          "food-yama",
+          "food-ginglima",
+          "food-bambara-beans",
+          "food-yoroyoro"
+        ]
+      }
     },
     {
       "id": "food-sakoro",
@@ -1758,7 +2292,13 @@
           "url": "https://www.adrummerstestament.com/3/3-02_How_Dagbamba_Sow_Their_Farms_web_chapter.html"
         }
       ],
-      "url": "https://ghanacommons.org/food/sakoro/"
+      "url": "https://ghanacommons.org/food/sakoro/",
+      "linkedFrom": {
+        "related": [
+          "food-yam",
+          "food-dagbon-yams"
+        ]
+      }
     },
     {
       "id": "food-kontomire-stew",
@@ -1806,7 +2346,26 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/food/kontomire-stew/"
+      "url": "https://ghanacommons.org/food/kontomire-stew/",
+      "linkedFrom": {
+        "related": [
+          "food-koobi",
+          "food-ampesi",
+          "food-aleefu-stew",
+          "food-garden-egg-stew",
+          "food-momoni",
+          "food-turkey-berry",
+          "food-amidze",
+          "food-bitter-leaf",
+          "food-taro",
+          "food-wele",
+          "food-abomu",
+          "food-neri",
+          "food-coastal-soup-leaves",
+          "food-cocoyam",
+          "wrd-palaver"
+        ]
+      }
     },
     {
       "id": "food-dawadawa-jollof",
@@ -1851,7 +2410,17 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/food/dawadawa-jollof/"
+      "url": "https://ghanacommons.org/food/dawadawa-jollof/",
+      "linkedFrom": {
+        "related": [
+          "food-mue-moliga-kunkore",
+          "food-jollof",
+          "food-zebilla-guinea-fowl",
+          "food-millet-jollof",
+          "food-kwenkwen",
+          "nat-dawadawa-tree"
+        ]
+      }
     },
     {
       "id": "food-bra-soup",
@@ -1899,7 +2468,19 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/food/bra-soup/"
+      "url": "https://ghanacommons.org/food/bra-soup/",
+      "linkedFrom": {
+        "related": [
+          "food-ginglima",
+          "food-kaam",
+          "food-ayoyo-soup",
+          "food-aleefu-stew",
+          "food-jejep",
+          "food-wiiga",
+          "food-pickled-tz",
+          "food-bito-seed-soup"
+        ]
+      }
     },
     {
       "id": "food-akpeteshie",
@@ -1944,7 +2525,21 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/food/akpeteshie/"
+      "externalIds": {
+        "wikidata": "Q2829131"
+      },
+      "url": "https://ghanacommons.org/food/akpeteshie/",
+      "linkedFrom": {
+        "related": [
+          "food-palm-wine",
+          "food-akokono",
+          "food-club-beer",
+          "food-alomo-bitters",
+          "nat-oil-palm",
+          "wrd-akpeteshie",
+          "pln-peduase"
+        ]
+      }
     },
     {
       "id": "food-palm-wine",
@@ -1989,7 +2584,26 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/food/palm-wine/"
+      "externalIds": {
+        "wikidata": "Q839492"
+      },
+      "url": "https://ghanacommons.org/food/palm-wine/",
+      "linkedFrom": {
+        "related": [
+          "food-akpeteshie",
+          "food-bofrot",
+          "food-akokono",
+          "food-tea-bread",
+          "food-miracle-berry",
+          "cus-akan-bronya",
+          "cus-gold-coast-palm-wine-sharing",
+          "nat-oil-palm",
+          "nat-raffia-palm",
+          "wrd-akpeteshie",
+          "pln-biakpa",
+          "pln-mount-adaklu"
+        ]
+      }
     },
     {
       "id": "food-pito",
@@ -2041,7 +2655,26 @@
           "year": "2016"
         }
       ],
-      "url": "https://ghanacommons.org/food/pito/"
+      "url": "https://ghanacommons.org/food/pito/",
+      "linkedFrom": {
+        "related": [
+          "food-zomkom",
+          "food-kukognyina",
+          "food-simisao",
+          "food-millet-sorghum",
+          "food-kpeya",
+          "food-dakahili",
+          "food-club-beer",
+          "food-dagara-fruit-drinks",
+          "food-da-bein",
+          "food-bulsa-sacrificial-pito",
+          "food-nngaan-lisamboln",
+          "cus-nankani-christmas",
+          "cus-dagaaba-pito-drinking",
+          "pln-daazio",
+          "wri-lobnibe-drinking-pito"
+        ]
+      }
     },
     {
       "id": "food-asaana",
@@ -2089,7 +2722,13 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/food/asaana/"
+      "url": "https://ghanacommons.org/food/asaana/",
+      "linkedFrom": {
+        "related": [
+          "food-nmedaa",
+          "food-liha"
+        ]
+      }
     },
     {
       "id": "food-nmedaa",
@@ -2131,7 +2770,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/nmedaa/"
+      "url": "https://ghanacommons.org/food/nmedaa/",
+      "linkedFrom": {
+        "related": [
+          "food-asaana",
+          "food-liha"
+        ]
+      }
     },
     {
       "id": "food-sobolo",
@@ -2179,7 +2824,17 @@
           "year": "2015"
         }
       ],
-      "url": "https://ghanacommons.org/food/sobolo/"
+      "url": "https://ghanacommons.org/food/sobolo/",
+      "linkedFrom": {
+        "related": [
+          "food-lamugin",
+          "food-hwentia",
+          "food-puha",
+          "food-wiiga",
+          "food-ginger",
+          "wrd-mineral"
+        ]
+      }
     },
     {
       "id": "food-lamugin",
@@ -2235,7 +2890,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/food/lamugin/"
+      "externalIds": {
+        "wikidata": "Q65558409"
+      },
+      "url": "https://ghanacommons.org/food/lamugin/",
+      "linkedFrom": {
+        "related": [
+          "food-sobolo",
+          "food-puha"
+        ]
+      }
     },
     {
       "id": "food-zomkom",
@@ -2286,7 +2950,15 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/food/zomkom/"
+      "url": "https://ghanacommons.org/food/zomkom/",
+      "linkedFrom": {
+        "related": [
+          "food-pito",
+          "food-puha",
+          "food-solom",
+          "food-da-bein"
+        ]
+      }
     },
     {
       "id": "food-brukina",
@@ -2341,7 +3013,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/food/brukina/"
+      "externalIds": {
+        "wikidata": "Q65050192"
+      },
+      "url": "https://ghanacommons.org/food/brukina/",
+      "linkedFrom": {
+        "related": [
+          "food-fula",
+          "food-solom",
+          "food-nunu"
+        ]
+      }
     },
     {
       "id": "food-ice-kenkey",
@@ -2381,7 +3063,17 @@
           "year": "2015"
         }
       ],
-      "url": "https://ghanacommons.org/food/ice-kenkey/"
+      "externalIds": {
+        "wikidata": "Q106578055"
+      },
+      "url": "https://ghanacommons.org/food/ice-kenkey/",
+      "linkedFrom": {
+        "related": [
+          "food-bofrot",
+          "food-sachet-water",
+          "food-sweet-kenkey"
+        ]
+      }
     },
     {
       "id": "food-hausa-koko",
@@ -2437,7 +3129,31 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/food/hausa-koko/"
+      "externalIds": {
+        "wikidata": "Q65050205"
+      },
+      "url": "https://ghanacommons.org/food/hausa-koko/",
+      "linkedFrom": {
+        "related": [
+          "food-kuli-kuli",
+          "food-koose",
+          "food-maasa",
+          "food-kukognyina",
+          "food-nkyekyeraa",
+          "food-pinkaso",
+          "food-ktilpo-pampa",
+          "food-millet-sorghum",
+          "food-hwentia",
+          "food-bofrot",
+          "food-tea-bread",
+          "food-ekoagbemi",
+          "food-pampa-gbitiso",
+          "food-kukogli",
+          "food-koko",
+          "food-koklui",
+          "wri-osseo-asare-ghana-cookbook"
+        ]
+      }
     },
     {
       "id": "food-kukognyina",
@@ -2473,7 +3189,12 @@
           "url": "https://www.adrummerstestament.com/3/3-03_The_Work_of_Guinea_Corn_and_Other_Crops_web_chapter.html"
         }
       ],
-      "url": "https://ghanacommons.org/food/kukognyina/"
+      "url": "https://ghanacommons.org/food/kukognyina/",
+      "linkedFrom": {
+        "related": [
+          "food-kukogli"
+        ]
+      }
     },
     {
       "id": "food-ginglima",
@@ -2509,7 +3230,15 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/food/ginglima/"
+      "url": "https://ghanacommons.org/food/ginglima/",
+      "linkedFrom": {
+        "related": [
+          "food-tuntui",
+          "food-waha",
+          "food-bambara-beans",
+          "food-millet-jollof"
+        ]
+      }
     },
     {
       "id": "food-kokonte",
@@ -2554,7 +3283,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/food/kokonte/"
+      "url": "https://ghanacommons.org/food/kokonte/",
+      "linkedFrom": {
+        "related": [
+          "food-light-soup",
+          "food-groundnut-soup",
+          "food-akankyie",
+          "food-brodokono",
+          "food-cassava",
+          "food-kpakro",
+          "wrd-face-the-wall"
+        ]
+      }
     },
     {
       "id": "food-kelewele",
@@ -2605,7 +3345,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/food/kelewele/"
+      "url": "https://ghanacommons.org/food/kelewele/",
+      "linkedFrom": {
+        "related": [
+          "food-red-red",
+          "food-kaklo",
+          "food-kofi-brokeman",
+          "food-plantain-kinds",
+          "food-ginger",
+          "nat-plantain",
+          "wrd-koliko"
+        ]
+      }
     },
     {
       "id": "food-nkyekyeraa",
@@ -2692,7 +3443,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/food/agbeli-kaklo/"
+      "externalIds": {
+        "wikidata": "Q96471573"
+      },
+      "url": "https://ghanacommons.org/food/agbeli-kaklo/",
+      "linkedFrom": {
+        "related": [
+          "food-ayigbe-biscuit",
+          "food-nchumuru-yam-foods"
+        ]
+      }
     },
     {
       "id": "food-kaklo",
@@ -2738,7 +3498,18 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/food/kaklo/"
+      "url": "https://ghanacommons.org/food/kaklo/",
+      "linkedFrom": {
+        "related": [
+          "food-kelewele",
+          "food-agbeli-kaklo",
+          "food-ofam",
+          "food-kofi-brokeman",
+          "food-plantain-kinds",
+          "food-apiti",
+          "food-abongo"
+        ]
+      }
     },
     {
       "id": "food-ofam",
@@ -2781,7 +3552,15 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/food/ofam/"
+      "url": "https://ghanacommons.org/food/ofam/",
+      "linkedFrom": {
+        "related": [
+          "food-kaklo",
+          "food-apiti",
+          "food-akankyie",
+          "food-abongo"
+        ]
+      }
     },
     {
       "id": "food-nkate-cake",
@@ -2823,7 +3602,15 @@
           "year": "2016"
         }
       ],
-      "url": "https://ghanacommons.org/food/nkate-cake/"
+      "url": "https://ghanacommons.org/food/nkate-cake/",
+      "linkedFrom": {
+        "related": [
+          "food-dzowe",
+          "food-kube-cake",
+          "food-condensed-milk-toffee",
+          "food-sand-roasted-groundnuts"
+        ]
+      }
     },
     {
       "id": "food-kube-cake",
@@ -2865,7 +3652,19 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/food/kube-cake/"
+      "externalIds": {
+        "wikidata": "Q96276764"
+      },
+      "url": "https://ghanacommons.org/food/kube-cake/",
+      "linkedFrom": {
+        "related": [
+          "food-nkate-cake",
+          "food-poloo",
+          "food-condensed-milk-toffee",
+          "food-atadwe-milk",
+          "food-fresh-coconut"
+        ]
+      }
     },
     {
       "id": "food-poloo",
@@ -2907,7 +3706,17 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/food/poloo/"
+      "externalIds": {
+        "wikidata": "Q96317965"
+      },
+      "url": "https://ghanacommons.org/food/poloo/",
+      "linkedFrom": {
+        "related": [
+          "food-kube-cake",
+          "food-atsomo",
+          "food-ayigbe-biscuit"
+        ]
+      }
     },
     {
       "id": "food-atsomo",
@@ -2946,7 +3755,13 @@
           "year": "2015"
         }
       ],
-      "url": "https://ghanacommons.org/food/atsomo/"
+      "url": "https://ghanacommons.org/food/atsomo/",
+      "linkedFrom": {
+        "related": [
+          "food-poloo",
+          "food-bofrot"
+        ]
+      }
     },
     {
       "id": "food-condensed-milk-toffee",
@@ -2984,7 +3799,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/food/condensed-milk-toffee/"
+      "url": "https://ghanacommons.org/food/condensed-milk-toffee/",
+      "linkedFrom": {
+        "related": [
+          "food-atadwe-milk",
+          "food-golden-tree-chocolate"
+        ]
+      }
     },
     {
       "id": "food-pinkaso",
@@ -3028,7 +3849,15 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/food/pinkaso/"
+      "externalIds": {
+        "wikidata": "Q5509249"
+      },
+      "url": "https://ghanacommons.org/food/pinkaso/",
+      "linkedFrom": {
+        "related": [
+          "food-hausa-koko"
+        ]
+      }
     },
     {
       "id": "food-tom-brown",
@@ -3081,7 +3910,20 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/tom-brown/"
+      "url": "https://ghanacommons.org/food/tom-brown/",
+      "linkedFrom": {
+        "related": [
+          "food-aprapransa",
+          "food-dzowe",
+          "food-oblayo",
+          "food-tea-bread",
+          "food-ekoagbemi",
+          "food-rice-water",
+          "food-weanimix",
+          "food-kwadaa-mamu",
+          "food-koklui"
+        ]
+      }
     },
     {
       "id": "food-oblayo",
@@ -3123,7 +3965,13 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/food/oblayo/"
+      "url": "https://ghanacommons.org/food/oblayo/",
+      "linkedFrom": {
+        "related": [
+          "food-ekoagbemi",
+          "food-koko"
+        ]
+      }
     },
     {
       "id": "food-tuntui",
@@ -3161,7 +4009,18 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/food/tuntui/"
+      "url": "https://ghanacommons.org/food/tuntui/",
+      "linkedFrom": {
+        "related": [
+          "food-kuuka-soup",
+          "food-bambara-beans",
+          "food-shea-butter",
+          "food-baobab-fruit",
+          "food-chikpigla",
+          "nat-baobab",
+          "nat-shea-tree"
+        ]
+      }
     },
     {
       "id": "food-kansagma",
@@ -3198,7 +4057,16 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/food/kansagma/"
+      "url": "https://ghanacommons.org/food/kansagma/",
+      "linkedFrom": {
+        "related": [
+          "food-millet-sorghum",
+          "food-shea-butter",
+          "food-benge-perekpabe",
+          "food-gbilyang",
+          "food-kpaakpuli"
+        ]
+      }
     },
     {
       "id": "food-zer-sagibo",
@@ -3339,7 +4207,13 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/food/mue-moliga-kunkore/"
+      "url": "https://ghanacommons.org/food/mue-moliga-kunkore/",
+      "linkedFrom": {
+        "related": [
+          "food-zebilla-guinea-fowl",
+          "nat-guinea-fowl"
+        ]
+      }
     },
     {
       "id": "food-waha",
@@ -3374,7 +4248,14 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/food/waha/"
+      "url": "https://ghanacommons.org/food/waha/",
+      "linkedFrom": {
+        "related": [
+          "food-sawale",
+          "food-gbilyang",
+          "food-wiiga"
+        ]
+      }
     },
     {
       "id": "food-kaponta",
@@ -3409,7 +4290,12 @@
           "url": "https://buluk.de/new/?page_id=5551"
         }
       ],
-      "url": "https://ghanacommons.org/food/kaponta/"
+      "url": "https://ghanacommons.org/food/kaponta/",
+      "linkedFrom": {
+        "related": [
+          "food-chikpigla"
+        ]
+      }
     },
     {
       "id": "food-kamsa",
@@ -3446,7 +4332,14 @@
           "url": "https://buluk.de/new/?page_id=5551"
         }
       ],
-      "url": "https://ghanacommons.org/food/kamsa/"
+      "url": "https://ghanacommons.org/food/kamsa/",
+      "linkedFrom": {
+        "related": [
+          "food-bambara-beans",
+          "food-frafra-potato",
+          "food-pobla"
+        ]
+      }
     },
     {
       "id": "food-kaam",
@@ -3479,7 +4372,13 @@
           "url": "https://buluk.de/new/?page_id=5551"
         }
       ],
-      "url": "https://ghanacommons.org/food/kaam/"
+      "url": "https://ghanacommons.org/food/kaam/",
+      "linkedFrom": {
+        "related": [
+          "food-kanwa",
+          "food-pobla"
+        ]
+      }
     },
     {
       "id": "food-kkari",
@@ -3515,7 +4414,13 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/food/kkari/"
+      "url": "https://ghanacommons.org/food/kkari/",
+      "linkedFrom": {
+        "related": [
+          "food-abuibi",
+          "lng-gonja"
+        ]
+      }
     },
     {
       "id": "food-bonbo",
@@ -3589,7 +4494,14 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/food/beinsaah/"
+      "url": "https://ghanacommons.org/food/beinsaah/",
+      "linkedFrom": {
+        "related": [
+          "food-agboftu",
+          "food-bengsaab",
+          "pln-bambalayuro"
+        ]
+      }
     },
     {
       "id": "food-ktilpo-pampa",
@@ -3624,7 +4536,13 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/food/ktilpo-pampa/"
+      "url": "https://ghanacommons.org/food/ktilpo-pampa/",
+      "linkedFrom": {
+        "related": [
+          "food-shea-butter",
+          "food-apo-pampa"
+        ]
+      }
     },
     {
       "id": "food-agboftu",
@@ -3662,7 +4580,13 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/food/agboftu/"
+      "url": "https://ghanacommons.org/food/agboftu/",
+      "linkedFrom": {
+        "related": [
+          "food-beinsaah",
+          "food-abuibi"
+        ]
+      }
     },
     {
       "id": "food-simisao",
@@ -3705,7 +4629,14 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/food/simisao/"
+      "url": "https://ghanacommons.org/food/simisao/",
+      "linkedFrom": {
+        "related": [
+          "food-bambara-beans",
+          "food-kpoglo",
+          "food-bengsaab"
+        ]
+      }
     },
     {
       "id": "food-jorjor",
@@ -3742,7 +4673,17 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/food/jorjor/"
+      "url": "https://ghanacommons.org/food/jorjor/",
+      "linkedFrom": {
+        "related": [
+          "food-aleefu-stew",
+          "food-black-plum",
+          "food-sawale",
+          "food-gyogyoyogli",
+          "food-dagara-soups",
+          "food-dagara-vegetables"
+        ]
+      }
     },
     {
       "id": "food-ayoyo-soup",
@@ -3789,7 +4730,18 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/food/ayoyo-soup/"
+      "url": "https://ghanacommons.org/food/ayoyo-soup/",
+      "linkedFrom": {
+        "related": [
+          "food-bra-soup",
+          "food-jorjor",
+          "food-kuuka-soup",
+          "food-ademe-detsi",
+          "food-jejep",
+          "food-sweet-potato",
+          "food-moringa"
+        ]
+      }
     },
     {
       "id": "food-kuuka-soup",
@@ -3832,7 +4784,20 @@
           "year": "2015"
         }
       ],
-      "url": "https://ghanacommons.org/food/kuuka-soup/"
+      "url": "https://ghanacommons.org/food/kuuka-soup/",
+      "linkedFrom": {
+        "related": [
+          "food-tuntui",
+          "food-zer-sagibo",
+          "food-jejep",
+          "food-baobab-fruit",
+          "food-konkomba-leaves",
+          "food-voom",
+          "food-moringa",
+          "nat-baobab",
+          "pln-garinkuka"
+        ]
+      }
     },
     {
       "id": "food-aleefu-stew",
@@ -3871,7 +4836,12 @@
           "year": "2015"
         }
       ],
-      "url": "https://ghanacommons.org/food/aleefu-stew/"
+      "url": "https://ghanacommons.org/food/aleefu-stew/",
+      "linkedFrom": {
+        "related": [
+          "food-coastal-soup-leaves"
+        ]
+      }
     },
     {
       "id": "food-groundnut-soup",
@@ -3928,7 +4898,20 @@
           "year": "2015"
         }
       ],
-      "url": "https://ghanacommons.org/food/groundnut-soup/"
+      "externalIds": {
+        "wikidata": "Q107358442"
+      },
+      "url": "https://ghanacommons.org/food/groundnut-soup/",
+      "linkedFrom": {
+        "related": [
+          "food-kokonte",
+          "food-dagara-soups",
+          "food-bean-soup",
+          "food-groundnuts-dagbon",
+          "wrd-soup",
+          "clo-nutsumenyeaziwoklenao"
+        ]
+      }
     },
     {
       "id": "food-okro-stew",
@@ -3981,7 +4964,17 @@
           "year": "2015"
         }
       ],
-      "url": "https://ghanacommons.org/food/okro-stew/"
+      "url": "https://ghanacommons.org/food/okro-stew/",
+      "linkedFrom": {
+        "related": [
+          "food-banku",
+          "food-momoni",
+          "food-kanwa",
+          "food-okro",
+          "food-dagara-soups",
+          "food-saal-kon"
+        ]
+      }
     },
     {
       "id": "food-garden-egg-stew",
@@ -4031,7 +5024,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/food/garden-egg-stew/"
+      "url": "https://ghanacommons.org/food/garden-egg-stew/",
+      "linkedFrom": {
+        "related": [
+          "food-koobi",
+          "food-ampesi",
+          "food-momoni",
+          "food-kpakpo-shito",
+          "food-chocho"
+        ]
+      }
     },
     {
       "id": "food-jollof",
@@ -4073,7 +5075,15 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/food/jollof/"
+      "url": "https://ghanacommons.org/food/jollof/",
+      "linkedFrom": {
+        "related": [
+          "food-dawadawa-jollof",
+          "food-kanzo",
+          "food-millet-jollof",
+          "food-kwenkwen"
+        ]
+      }
     },
     {
       "id": "food-ademe-detsi",
@@ -4117,7 +5127,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/food/ademe-detsi/"
+      "url": "https://ghanacommons.org/food/ademe-detsi/",
+      "linkedFrom": {
+        "related": [
+          "food-wodeme",
+          "food-gboma"
+        ]
+      }
     },
     {
       "id": "food-gari",
@@ -4164,7 +5180,20 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/food/gari/"
+      "url": "https://ghanacommons.org/food/gari/",
+      "linkedFrom": {
+        "related": [
+          "food-red-red",
+          "food-gari-foto",
+          "food-gari-soakings",
+          "food-agboftu",
+          "food-agbelima",
+          "food-cat-meat",
+          "food-cassava",
+          "wrd-face-the-wall",
+          "wrd-olonka"
+        ]
+      }
     },
     {
       "id": "food-momoni",
@@ -4221,7 +5250,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/momoni/"
+      "url": "https://ghanacommons.org/food/momoni/",
+      "linkedFrom": {
+        "related": [
+          "food-okro-stew",
+          "food-smoked-herring",
+          "food-ogoo",
+          "food-kako"
+        ]
+      }
     },
     {
       "id": "food-keta-school-boys",
@@ -4273,7 +5310,16 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/food/keta-school-boys/"
+      "url": "https://ghanacommons.org/food/keta-school-boys/",
+      "linkedFrom": {
+        "related": [
+          "food-yakayake",
+          "food-abobi-tadzi",
+          "food-one-man-thousand",
+          "food-smoked-herring",
+          "nat-keta-lagoon"
+        ]
+      }
     },
     {
       "id": "food-abobi-tadzi",
@@ -4309,7 +5355,13 @@
           "year": "2016"
         }
       ],
-      "url": "https://ghanacommons.org/food/abobi-tadzi/"
+      "url": "https://ghanacommons.org/food/abobi-tadzi/",
+      "linkedFrom": {
+        "related": [
+          "food-keta-school-boys",
+          "food-ewokple"
+        ]
+      }
     },
     {
       "id": "food-one-man-thousand",
@@ -4362,7 +5414,15 @@
           "url": "https://bdr.gov.gh/oti-region/"
         }
       ],
-      "url": "https://ghanacommons.org/food/one-man-thousand/"
+      "url": "https://ghanacommons.org/food/one-man-thousand/",
+      "linkedFrom": {
+        "related": [
+          "food-abolo",
+          "food-yakayake",
+          "food-keta-school-boys",
+          "food-volta-crayfish"
+        ]
+      }
     },
     {
       "id": "food-abenkwan",
@@ -4418,7 +5478,23 @@
           "url": "https://ghanaculture.gov.gh/from-farm-forest-coast-and-savannah-the-cultural-foundations-of-ghanaian-cuisine/"
         }
       ],
-      "url": "https://ghanacommons.org/food/abenkwan/"
+      "url": "https://ghanacommons.org/food/abenkwan/",
+      "linkedFrom": {
+        "related": [
+          "food-aprapransa",
+          "food-plakali",
+          "food-kokonte",
+          "food-wild-mushrooms",
+          "food-kaaweku",
+          "food-ngma",
+          "food-abemduro",
+          "food-palm-kernel-oil",
+          "food-cape-coast-crabs",
+          "food-koloe",
+          "nat-oil-palm",
+          "wrd-soup"
+        ]
+      }
     },
     {
       "id": "food-bambara-beans",
@@ -4475,7 +5551,23 @@
           "url": "https://buluk.de/new/?page_id=5551"
         }
       ],
-      "url": "https://ghanacommons.org/food/bambara-beans/"
+      "url": "https://ghanacommons.org/food/bambara-beans/",
+      "linkedFrom": {
+        "related": [
+          "food-gabli",
+          "food-ginglima",
+          "food-tuntui",
+          "food-kamsa",
+          "food-simisao",
+          "food-adua",
+          "food-kerstings-groundnut",
+          "food-aboboi",
+          "food-bengsaab",
+          "food-sese-forms",
+          "food-kantibsa",
+          "food-apatram"
+        ]
+      }
     },
     {
       "id": "food-millet-sorghum",
@@ -4535,7 +5627,25 @@
           "url": "https://ghanaculture.gov.gh/regional-representation-and-diversity/"
         }
       ],
-      "url": "https://ghanacommons.org/food/millet-sorghum/"
+      "url": "https://ghanacommons.org/food/millet-sorghum/",
+      "linkedFrom": {
+        "related": [
+          "food-pito",
+          "food-kansagma",
+          "food-kazee-gorya",
+          "food-waha",
+          "food-fonio",
+          "food-abuibi",
+          "food-ngma",
+          "food-pampa-gbitiso",
+          "food-kadugra",
+          "food-kpeya",
+          "food-solom",
+          "food-millet-jollof",
+          "food-waakye-leaves",
+          "food-bulsa-sacrificial-pito"
+        ]
+      }
     },
     {
       "id": "food-hwentia",
@@ -4578,7 +5688,16 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/food/hwentia/"
+      "url": "https://ghanacommons.org/food/hwentia/",
+      "linkedFrom": {
+        "related": [
+          "food-sobolo",
+          "food-efom-wisa",
+          "food-soro-wisa",
+          "food-wedie-aba",
+          "food-tolo-beef"
+        ]
+      }
     },
     {
       "id": "food-puha",
@@ -4624,7 +5743,13 @@
           "year": "2009"
         }
       ],
-      "url": "https://ghanacommons.org/food/puha/"
+      "url": "https://ghanacommons.org/food/puha/",
+      "linkedFrom": {
+        "related": [
+          "food-lamugin",
+          "food-dagara-fruit-drinks"
+        ]
+      }
     },
     {
       "id": "food-bofrot",
@@ -4664,7 +5789,14 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/food/bofrot/"
+      "url": "https://ghanacommons.org/food/bofrot/",
+      "linkedFrom": {
+        "related": [
+          "food-ice-kenkey",
+          "food-atsomo",
+          "food-akpiti"
+        ]
+      }
     },
     {
       "id": "food-shea-butter",
@@ -4730,7 +5862,25 @@
           "url": "https://buluk.de/new/?page_id=5551"
         }
       ],
-      "url": "https://ghanacommons.org/food/shea-butter/"
+      "url": "https://ghanacommons.org/food/shea-butter/",
+      "linkedFrom": {
+        "related": [
+          "food-kansagma",
+          "food-ktilpo-pampa",
+          "food-frafra-potato",
+          "food-kpoglo",
+          "food-apo-pampa",
+          "food-shea-fruit",
+          "food-edible-insects",
+          "food-bengsaab",
+          "food-siibier",
+          "food-shea-caterpillar",
+          "food-groundnuts-dagbon",
+          "crf-shea-butter-making",
+          "crf-alata-samina-soap",
+          "nat-shea-tree"
+        ]
+      }
     },
     {
       "id": "food-grasscutter",
@@ -4776,7 +5926,14 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/food/grasscutter/"
+      "url": "https://ghanacommons.org/food/grasscutter/",
+      "linkedFrom": {
+        "related": [
+          "food-giant-rat",
+          "food-bat-meat",
+          "nat-grasscutter"
+        ]
+      }
     },
     {
       "id": "food-forest-snails",
@@ -4820,7 +5977,13 @@
           "url": "https://www.fao.org/4/w7540e/w7540e0i.htm"
         }
       ],
-      "url": "https://ghanacommons.org/food/forest-snails/"
+      "url": "https://ghanacommons.org/food/forest-snails/",
+      "linkedFrom": {
+        "related": [
+          "food-wild-mushrooms",
+          "nat-giant-african-snail"
+        ]
+      }
     },
     {
       "id": "food-wild-mushrooms",
@@ -4865,7 +6028,12 @@
           "year": "2009"
         }
       ],
-      "url": "https://ghanacommons.org/food/wild-mushrooms/"
+      "url": "https://ghanacommons.org/food/wild-mushrooms/",
+      "linkedFrom": {
+        "related": [
+          "food-forest-snails"
+        ]
+      }
     },
     {
       "id": "food-akokono",
@@ -4897,7 +6065,13 @@
           "url": "https://www.aketta.com/ghana.html"
         }
       ],
-      "url": "https://ghanacommons.org/food/akokono/"
+      "url": "https://ghanacommons.org/food/akokono/",
+      "linkedFrom": {
+        "related": [
+          "food-edible-insects",
+          "nat-oil-palm"
+        ]
+      }
     },
     {
       "id": "food-frafra-potato",
@@ -5090,7 +6264,14 @@
           "year": "2014"
         }
       ],
-      "url": "https://ghanacommons.org/food/kpakpo-shito/"
+      "url": "https://ghanacommons.org/food/kpakpo-shito/",
+      "linkedFrom": {
+        "related": [
+          "food-domedo",
+          "food-misewa",
+          "food-kosua-ne-meko"
+        ]
+      }
     },
     {
       "id": "food-turkey-berry",
@@ -5173,7 +6354,12 @@
           "year": "2014"
         }
       ],
-      "url": "https://ghanacommons.org/food/domedo/"
+      "url": "https://ghanacommons.org/food/domedo/",
+      "linkedFrom": {
+        "related": [
+          "food-kpakpo-shito"
+        ]
+      }
     },
     {
       "id": "food-tea-bread",
@@ -5246,7 +6432,13 @@
           "year": "2009"
         }
       ],
-      "url": "https://ghanacommons.org/food/golden-tree-chocolate/"
+      "url": "https://ghanacommons.org/food/golden-tree-chocolate/",
+      "linkedFrom": {
+        "related": [
+          "food-fan-milk",
+          "nat-cocoa-tree"
+        ]
+      }
     },
     {
       "id": "food-ekoagbemi",
@@ -5322,7 +6514,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/food/yoroyoro/"
+      "url": "https://ghanacommons.org/food/yoroyoro/",
+      "linkedFrom": {
+        "related": [
+          "food-aboda"
+        ]
+      }
     },
     {
       "id": "food-kaaweku",
@@ -5357,7 +6554,12 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/food/kaaweku/"
+      "url": "https://ghanacommons.org/food/kaaweku/",
+      "linkedFrom": {
+        "related": [
+          "food-songor-salt"
+        ]
+      }
     },
     {
       "id": "food-abuibi",
@@ -5394,7 +6596,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/food/abuibi/"
+      "url": "https://ghanacommons.org/food/abuibi/",
+      "linkedFrom": {
+        "related": [
+          "food-kgbama"
+        ]
+      }
     },
     {
       "id": "food-kgbama",
@@ -5464,7 +6671,14 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/food/jejep/"
+      "url": "https://ghanacommons.org/food/jejep/",
+      "linkedFrom": {
+        "related": [
+          "food-konkomba-leaves",
+          "food-kpong-ji-nyiam",
+          "food-bungu"
+        ]
+      }
     },
     {
       "id": "food-yam",
@@ -5523,7 +6737,22 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/food/yam/"
+      "url": "https://ghanacommons.org/food/yam/",
+      "linkedFrom": {
+        "related": [
+          "food-fried-yam-chofi",
+          "food-dagbon-yams",
+          "food-dipo-foods",
+          "food-water-yam",
+          "food-bush-yam",
+          "food-nchumuru-yam-foods",
+          "food-fnumu-soup",
+          "food-bebina-sro",
+          "food-bayere-ntotoe",
+          "food-aposie",
+          "food-sweet-potato"
+        ]
+      }
     },
     {
       "id": "food-ngma",
@@ -5569,7 +6798,13 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/food/ngma/"
+      "url": "https://ghanacommons.org/food/ngma/",
+      "linkedFrom": {
+        "related": [
+          "food-dipo-foods",
+          "cus-krobo-kodaa-kpami"
+        ]
+      }
     },
     {
       "id": "food-kpoglo",
@@ -5691,7 +6926,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/food/pampa-gbitiso/"
+      "url": "https://ghanacommons.org/food/pampa-gbitiso/",
+      "linkedFrom": {
+        "related": [
+          "food-wild-honey"
+        ]
+      }
     },
     {
       "id": "food-abele-azani",
@@ -5725,7 +6965,14 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/food/abele-azani/"
+      "url": "https://ghanacommons.org/food/abele-azani/",
+      "linkedFrom": {
+        "related": [
+          "food-roasted-maize",
+          "kng-ahanta",
+          "lng-ahanta"
+        ]
+      }
     },
     {
       "id": "food-amidze",
@@ -5775,7 +7022,17 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/food/amidze/"
+      "url": "https://ghanacommons.org/food/amidze/",
+      "linkedFrom": {
+        "related": [
+          "food-ewokple",
+          "food-dzenkple",
+          "food-liha",
+          "food-palm-kernel-oil",
+          "food-koloe",
+          "nat-oil-palm"
+        ]
+      }
     },
     {
       "id": "food-ewokple",
@@ -5818,7 +7075,14 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/food/ewokple/"
+      "url": "https://ghanacommons.org/food/ewokple/",
+      "linkedFrom": {
+        "related": [
+          "food-amidze",
+          "food-wodeme",
+          "food-dzenkple"
+        ]
+      }
     },
     {
       "id": "food-wodeme",
@@ -5854,7 +7118,12 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/food/wodeme/"
+      "url": "https://ghanacommons.org/food/wodeme/",
+      "linkedFrom": {
+        "related": [
+          "food-agbelima"
+        ]
+      }
     },
     {
       "id": "food-dzenkple",
@@ -5907,7 +7176,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/dzenkple/"
+      "url": "https://ghanacommons.org/food/dzenkple/",
+      "linkedFrom": {
+        "related": [
+          "food-amidze",
+          "food-cape-coast-crabs"
+        ]
+      }
     },
     {
       "id": "food-avatime-brown-rice",
@@ -5953,7 +7228,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/food/avatime-brown-rice/"
+      "url": "https://ghanacommons.org/food/avatime-brown-rice/",
+      "linkedFrom": {
+        "related": [
+          "food-african-rice",
+          "food-bemole",
+          "lng-avatime",
+          "pln-biakpa"
+        ]
+      }
     },
     {
       "id": "food-african-rice",
@@ -5999,7 +7282,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/food/african-rice/"
+      "url": "https://ghanacommons.org/food/african-rice/",
+      "linkedFrom": {
+        "related": [
+          "food-avatime-brown-rice",
+          "food-bemole"
+        ]
+      }
     },
     {
       "id": "food-nsiho",
@@ -6043,7 +7332,12 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/food/nsiho/"
+      "url": "https://ghanacommons.org/food/nsiho/",
+      "linkedFrom": {
+        "related": [
+          "food-kokui"
+        ]
+      }
     },
     {
       "id": "food-kantong",
@@ -6081,7 +7375,14 @@
           "year": "2014"
         }
       ],
-      "url": "https://ghanacommons.org/food/kantong/"
+      "url": "https://ghanacommons.org/food/kantong/",
+      "linkedFrom": {
+        "related": [
+          "food-voom",
+          "food-bungu",
+          "food-bito-seed-soup"
+        ]
+      }
     },
     {
       "id": "food-agbelima",
@@ -6124,7 +7425,13 @@
           "year": "1998"
         }
       ],
-      "url": "https://ghanacommons.org/food/agbelima/"
+      "url": "https://ghanacommons.org/food/agbelima/",
+      "linkedFrom": {
+        "related": [
+          "food-atuku",
+          "food-cassava"
+        ]
+      }
     },
     {
       "id": "food-abemduro",
@@ -6271,6 +7578,9 @@
           "year": "2015"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q96276502"
+      },
       "url": "https://ghanacommons.org/food/ayigbe-biscuit/"
     },
     {
@@ -6316,7 +7626,15 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/food/kofi-brokeman/"
+      "url": "https://ghanacommons.org/food/kofi-brokeman/",
+      "linkedFrom": {
+        "related": [
+          "food-plantain-kinds",
+          "food-sand-roasted-groundnuts",
+          "food-roasted-maize",
+          "food-bayere-ntotoe"
+        ]
+      }
     },
     {
       "id": "food-fried-yam-chofi",
@@ -6357,7 +7675,13 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/food/fried-yam-chofi/"
+      "url": "https://ghanacommons.org/food/fried-yam-chofi/",
+      "linkedFrom": {
+        "related": [
+          "food-nchumuru-yam-foods",
+          "food-bayere-ntotoe"
+        ]
+      }
     },
     {
       "id": "food-gboma",
@@ -6407,7 +7731,13 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/food/gboma/"
+      "url": "https://ghanacommons.org/food/gboma/",
+      "linkedFrom": {
+        "related": [
+          "food-wodeme",
+          "food-sponge-gourd"
+        ]
+      }
     },
     {
       "id": "food-kadugra",
@@ -6478,7 +7808,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/kpeya/"
+      "url": "https://ghanacommons.org/food/kpeya/",
+      "linkedFrom": {
+        "related": [
+          "food-dakahili",
+          "food-kukogli"
+        ]
+      }
     },
     {
       "id": "food-dakahili",
@@ -6511,7 +7847,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/dakahili/"
+      "url": "https://ghanacommons.org/food/dakahili/",
+      "linkedFrom": {
+        "related": [
+          "food-kpeya",
+          "food-da-bein"
+        ]
+      }
     },
     {
       "id": "food-kukogli",
@@ -6547,7 +7889,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/kukogli/"
+      "url": "https://ghanacommons.org/food/kukogli/",
+      "linkedFrom": {
+        "related": [
+          "food-kpeya",
+          "food-kalkperme",
+          "food-siibier",
+          "food-tuo-buulu"
+        ]
+      }
     },
     {
       "id": "food-adua",
@@ -6625,7 +7975,12 @@
           "year": "2012"
         }
       ],
-      "url": "https://ghanacommons.org/food/doozim/"
+      "url": "https://ghanacommons.org/food/doozim/",
+      "linkedFrom": {
+        "related": [
+          "nat-dawadawa-tree"
+        ]
+      }
     },
     {
       "id": "food-dagbon-yams",
@@ -6658,7 +8013,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/dagbon-yams/"
+      "url": "https://ghanacommons.org/food/dagbon-yams/",
+      "linkedFrom": {
+        "related": [
+          "food-water-yam",
+          "food-kpini-chugu"
+        ]
+      }
     },
     {
       "id": "food-baobab-fruit",
@@ -6707,7 +8068,13 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/food/baobab-fruit/"
+      "url": "https://ghanacommons.org/food/baobab-fruit/",
+      "linkedFrom": {
+        "related": [
+          "food-chikpigla",
+          "nat-baobab"
+        ]
+      }
     },
     {
       "id": "food-black-plum",
@@ -6748,7 +8115,12 @@
           "year": "2012"
         }
       ],
-      "url": "https://ghanacommons.org/food/black-plum/"
+      "url": "https://ghanacommons.org/food/black-plum/",
+      "linkedFrom": {
+        "related": [
+          "food-ackee"
+        ]
+      }
     },
     {
       "id": "food-ebony-fruit",
@@ -6780,7 +8152,13 @@
           "year": "2012"
         }
       ],
-      "url": "https://ghanacommons.org/food/ebony-fruit/"
+      "url": "https://ghanacommons.org/food/ebony-fruit/",
+      "linkedFrom": {
+        "related": [
+          "food-dagara-fruit-drinks",
+          "pln-gia"
+        ]
+      }
     },
     {
       "id": "food-shea-fruit",
@@ -6820,7 +8198,15 @@
           "year": "2011"
         }
       ],
-      "url": "https://ghanacommons.org/food/shea-fruit/"
+      "url": "https://ghanacommons.org/food/shea-fruit/",
+      "linkedFrom": {
+        "related": [
+          "food-shea-caterpillar",
+          "food-ackee",
+          "crf-shea-butter-making",
+          "nat-shea-tree"
+        ]
+      }
     },
     {
       "id": "food-kanwa",
@@ -6854,7 +8240,14 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/food/kanwa/"
+      "url": "https://ghanacommons.org/food/kanwa/",
+      "linkedFrom": {
+        "related": [
+          "food-okro",
+          "food-belebele",
+          "food-kpaakpuli"
+        ]
+      }
     },
     {
       "id": "food-songor-salt",
@@ -6892,7 +8285,16 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/songor-salt/"
+      "url": "https://ghanacommons.org/food/songor-salt/",
+      "linkedFrom": {
+        "related": [
+          "rec-2013-radio-ada-songor-lagoon",
+          "rec-2021-joynews-salt-money-and-power",
+          "rec-2026-songor-salt-bonikope",
+          "crf-ada-salt-winning",
+          "nat-songor-lagoon"
+        ]
+      }
     },
     {
       "id": "food-kola-nut",
@@ -6923,7 +8325,12 @@
           "year": "1995"
         }
       ],
-      "url": "https://ghanacommons.org/food/kola-nut/"
+      "url": "https://ghanacommons.org/food/kola-nut/",
+      "linkedFrom": {
+        "related": [
+          "nat-kola-tree"
+        ]
+      }
     },
     {
       "id": "food-edible-insects",
@@ -6964,7 +8371,14 @@
           "year": "2016"
         }
       ],
-      "url": "https://ghanacommons.org/food/edible-insects/"
+      "url": "https://ghanacommons.org/food/edible-insects/",
+      "linkedFrom": {
+        "related": [
+          "food-frogs",
+          "food-shea-caterpillar",
+          "nat-ants"
+        ]
+      }
     },
     {
       "id": "food-kerstings-groundnut",
@@ -7037,7 +8451,12 @@
           "year": "2011"
         }
       ],
-      "url": "https://ghanacommons.org/food/smoked-herring/"
+      "url": "https://ghanacommons.org/food/smoked-herring/",
+      "linkedFrom": {
+        "related": [
+          "nat-sardinella"
+        ]
+      }
     },
     {
       "id": "food-densu-oysters",
@@ -7072,7 +8491,13 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/food/densu-oysters/"
+      "url": "https://ghanacommons.org/food/densu-oysters/",
+      "linkedFrom": {
+        "related": [
+          "food-volta-clam",
+          "nat-densu-river"
+        ]
+      }
     },
     {
       "id": "food-zebilla-guinea-fowl",
@@ -7112,7 +8537,15 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/food/zebilla-guinea-fowl/"
+      "url": "https://ghanacommons.org/food/zebilla-guinea-fowl/",
+      "linkedFrom": {
+        "related": [
+          "food-donkey-meat",
+          "food-kpong-ji-nyiam",
+          "food-kpini-chugu",
+          "clo-kpankobga"
+        ]
+      }
     },
     {
       "id": "food-dog-meat",
@@ -7152,7 +8585,14 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/food/dog-meat/"
+      "url": "https://ghanacommons.org/food/dog-meat/",
+      "linkedFrom": {
+        "related": [
+          "food-donkey-meat",
+          "food-cat-meat",
+          "nat-dog"
+        ]
+      }
     },
     {
       "id": "food-solom",
@@ -7239,7 +8679,13 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/food/grilled-tilapia/"
+      "url": "https://ghanacommons.org/food/grilled-tilapia/",
+      "linkedFrom": {
+        "related": [
+          "food-ampatoa",
+          "nat-tilapia"
+        ]
+      }
     },
     {
       "id": "food-giant-rat",
@@ -7268,7 +8714,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/food/giant-rat/"
+      "url": "https://ghanacommons.org/food/giant-rat/",
+      "linkedFrom": {
+        "related": [
+          "nat-grasscutter"
+        ]
+      }
     },
     {
       "id": "food-bitter-leaf",
@@ -7360,7 +8811,17 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/food/koko/"
+      "url": "https://ghanacommons.org/food/koko/",
+      "linkedFrom": {
+        "related": [
+          "food-rice-water",
+          "food-weanimix",
+          "food-mpampa",
+          "food-tuo-buulu",
+          "food-koklui",
+          "food-agidi"
+        ]
+      }
     },
     {
       "id": "food-rice-water",
@@ -7437,7 +8898,13 @@
           "year": "2012"
         }
       ],
-      "url": "https://ghanacommons.org/food/efom-wisa/"
+      "url": "https://ghanacommons.org/food/efom-wisa/",
+      "linkedFrom": {
+        "related": [
+          "food-soro-wisa",
+          "food-wedie-aba"
+        ]
+      }
     },
     {
       "id": "food-soro-wisa",
@@ -7475,7 +8942,12 @@
           "year": "2012"
         }
       ],
-      "url": "https://ghanacommons.org/food/soro-wisa/"
+      "url": "https://ghanacommons.org/food/soro-wisa/",
+      "linkedFrom": {
+        "related": [
+          "food-efom-wisa"
+        ]
+      }
     },
     {
       "id": "food-wedie-aba",
@@ -7564,7 +9036,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/akokomesa/"
+      "url": "https://ghanacommons.org/food/akokomesa/",
+      "linkedFrom": {
+        "related": [
+          "food-nunum"
+        ]
+      }
     },
     {
       "id": "food-nunum",
@@ -7600,7 +9077,12 @@
           "year": "2012"
         }
       ],
-      "url": "https://ghanacommons.org/food/nunum/"
+      "url": "https://ghanacommons.org/food/nunum/",
+      "linkedFrom": {
+        "related": [
+          "food-akokomesa"
+        ]
+      }
     },
     {
       "id": "food-misewa",
@@ -7675,7 +9157,12 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/food/alasa/"
+      "url": "https://ghanacommons.org/food/alasa/",
+      "linkedFrom": {
+        "related": [
+          "food-yooyi"
+        ]
+      }
     },
     {
       "id": "food-yooyi",
@@ -7713,7 +9200,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/yooyi/"
+      "url": "https://ghanacommons.org/food/yooyi/",
+      "linkedFrom": {
+        "related": [
+          "food-alasa"
+        ]
+      }
     },
     {
       "id": "food-miracle-berry",
@@ -7786,7 +9278,13 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/food/atuku/"
+      "url": "https://ghanacommons.org/food/atuku/",
+      "linkedFrom": {
+        "related": [
+          "food-awulebolo",
+          "lng-nzema"
+        ]
+      }
     },
     {
       "id": "food-alabo",
@@ -7822,7 +9320,12 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/food/alabo/"
+      "url": "https://ghanacommons.org/food/alabo/",
+      "linkedFrom": {
+        "related": [
+          "pln-tsito"
+        ]
+      }
     },
     {
       "id": "food-awulebolo",
@@ -7891,7 +9394,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/dipo-foods/"
+      "url": "https://ghanacommons.org/food/dipo-foods/",
+      "linkedFrom": {
+        "related": [
+          "food-water-yam"
+        ]
+      }
     },
     {
       "id": "food-konkomba-leaves",
@@ -7931,7 +9439,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/konkomba-leaves/"
+      "url": "https://ghanacommons.org/food/konkomba-leaves/",
+      "linkedFrom": {
+        "related": [
+          "food-dagara-vegetables",
+          "food-bokta",
+          "food-nngaan-lisamboln"
+        ]
+      }
     },
     {
       "id": "food-okro",
@@ -7998,7 +9513,13 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/food/okro/"
+      "url": "https://ghanacommons.org/food/okro/",
+      "linkedFrom": {
+        "related": [
+          "food-saal-kon",
+          "food-sponge-gourd"
+        ]
+      }
     },
     {
       "id": "food-plantain-kinds",
@@ -8043,7 +9564,14 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/food/plantain-kinds/"
+      "url": "https://ghanacommons.org/food/plantain-kinds/",
+      "linkedFrom": {
+        "related": [
+          "food-apiti",
+          "food-brodokono",
+          "nat-plantain"
+        ]
+      }
     },
     {
       "id": "food-taro",
@@ -8079,7 +9607,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/taro/"
+      "url": "https://ghanacommons.org/food/taro/",
+      "linkedFrom": {
+        "related": [
+          "food-ogoo",
+          "food-cocoyam"
+        ]
+      }
     },
     {
       "id": "food-water-yam",
@@ -8130,7 +9664,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/water-yam/"
+      "url": "https://ghanacommons.org/food/water-yam/",
+      "linkedFrom": {
+        "related": [
+          "food-bush-yam"
+        ]
+      }
     },
     {
       "id": "food-nunu",
@@ -8205,7 +9744,12 @@
           "year": "2016"
         }
       ],
-      "url": "https://ghanacommons.org/food/wild-honey/"
+      "url": "https://ghanacommons.org/food/wild-honey/",
+      "linkedFrom": {
+        "related": [
+          "nat-honey-badger"
+        ]
+      }
     },
     {
       "id": "food-millet-jollof",
@@ -8248,7 +9792,12 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/food/millet-jollof/"
+      "url": "https://ghanacommons.org/food/millet-jollof/",
+      "linkedFrom": {
+        "related": [
+          "food-kwenkwen"
+        ]
+      }
     },
     {
       "id": "food-bush-yam",
@@ -8312,7 +9861,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/nchumuru-yam-foods/"
+      "url": "https://ghanacommons.org/food/nchumuru-yam-foods/",
+      "linkedFrom": {
+        "related": [
+          "food-kedamoroputuu",
+          "food-aposie",
+          "lng-chumburung"
+        ]
+      }
     },
     {
       "id": "food-kedamoroputuu",
@@ -8346,7 +9902,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/kedamoroputuu/"
+      "url": "https://ghanacommons.org/food/kedamoroputuu/",
+      "linkedFrom": {
+        "related": [
+          "food-nchumuru-yam-foods"
+        ]
+      }
     },
     {
       "id": "food-fnumu-soup",
@@ -8381,7 +9942,13 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/food/fnumu-soup/"
+      "url": "https://ghanacommons.org/food/fnumu-soup/",
+      "linkedFrom": {
+        "related": [
+          "food-bebina-sro",
+          "food-neri"
+        ]
+      }
     },
     {
       "id": "food-bebina-sro",
@@ -8421,7 +9988,12 @@
           "year": "2019"
         }
       ],
-      "url": "https://ghanacommons.org/food/bebina-sro/"
+      "url": "https://ghanacommons.org/food/bebina-sro/",
+      "linkedFrom": {
+        "related": [
+          "food-fnumu-soup"
+        ]
+      }
     },
     {
       "id": "food-bemole",
@@ -8455,7 +10027,13 @@
           "year": "2013"
         }
       ],
-      "url": "https://ghanacommons.org/food/bemole/"
+      "url": "https://ghanacommons.org/food/bemole/",
+      "linkedFrom": {
+        "related": [
+          "lng-sekpele",
+          "pln-likpe-mate"
+        ]
+      }
     },
     {
       "id": "food-janjaga",
@@ -8519,7 +10097,15 @@
           "year": "2015"
         }
       ],
-      "url": "https://ghanacommons.org/food/sand-roasted-groundnuts/"
+      "url": "https://ghanacommons.org/food/sand-roasted-groundnuts/",
+      "linkedFrom": {
+        "related": [
+          "food-siisiena",
+          "food-aboda",
+          "food-abrofo-nkatee",
+          "food-groundnuts-dagbon"
+        ]
+      }
     },
     {
       "id": "food-kosua-ne-meko",
@@ -8596,7 +10182,15 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/food/roasted-maize/"
+      "url": "https://ghanacommons.org/food/roasted-maize/",
+      "linkedFrom": {
+        "related": [
+          "food-fresh-coconut",
+          "food-gbafugle",
+          "food-siisiena",
+          "food-aboda"
+        ]
+      }
     },
     {
       "id": "food-aboboi",
@@ -8815,7 +10409,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/akpiti/"
+      "url": "https://ghanacommons.org/food/akpiti/",
+      "linkedFrom": {
+        "related": [
+          "food-kwadaa-mamu"
+        ]
+      }
     },
     {
       "id": "food-wele",
@@ -8947,7 +10546,12 @@
           "year": "2020"
         }
       ],
-      "url": "https://ghanacommons.org/food/abomu/"
+      "url": "https://ghanacommons.org/food/abomu/",
+      "linkedFrom": {
+        "related": [
+          "food-ogoo"
+        ]
+      }
     },
     {
       "id": "food-liha",
@@ -9032,7 +10636,12 @@
           "year": "2022"
         }
       ],
-      "url": "https://ghanacommons.org/food/sachet-water/"
+      "url": "https://ghanacommons.org/food/sachet-water/",
+      "linkedFrom": {
+        "related": [
+          "wrd-pure-water"
+        ]
+      }
     },
     {
       "id": "food-club-beer",
@@ -9067,7 +10676,15 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/club-beer/"
+      "externalIds": {
+        "wikidata": "Q140357001"
+      },
+      "url": "https://ghanacommons.org/food/club-beer/",
+      "linkedFrom": {
+        "related": [
+          "wrd-akuffo"
+        ]
+      }
     },
     {
       "id": "food-alomo-bitters",
@@ -9097,7 +10714,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/alomo-bitters/"
+      "url": "https://ghanacommons.org/food/alomo-bitters/",
+      "linkedFrom": {
+        "related": [
+          "cus-akan-traditional-healers"
+        ]
+      }
     },
     {
       "id": "food-fresh-coconut",
@@ -9136,7 +10758,12 @@
           "year": "2017"
         }
       ],
-      "url": "https://ghanacommons.org/food/fresh-coconut/"
+      "url": "https://ghanacommons.org/food/fresh-coconut/",
+      "linkedFrom": {
+        "related": [
+          "food-sugarcane"
+        ]
+      }
     },
     {
       "id": "food-sugarcane",
@@ -9174,7 +10801,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/food/sugarcane/"
+      "url": "https://ghanacommons.org/food/sugarcane/",
+      "linkedFrom": {
+        "related": [
+          "clo-ahwedepo"
+        ]
+      }
     },
     {
       "id": "food-bat-meat",
@@ -9223,7 +10855,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/bat-meat/"
+      "url": "https://ghanacommons.org/food/bat-meat/",
+      "linkedFrom": {
+        "related": [
+          "nat-fruit-bat"
+        ]
+      }
     },
     {
       "id": "food-frogs",
@@ -9322,7 +10959,12 @@
           "year": "2021"
         }
       ],
-      "url": "https://ghanacommons.org/food/cat-meat/"
+      "url": "https://ghanacommons.org/food/cat-meat/",
+      "linkedFrom": {
+        "related": [
+          "nat-cat"
+        ]
+      }
     },
     {
       "id": "food-palm-kernel-oil",
@@ -9362,7 +11004,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/palm-kernel-oil/"
+      "url": "https://ghanacommons.org/food/palm-kernel-oil/",
+      "linkedFrom": {
+        "related": [
+          "food-koloe",
+          "nat-oil-palm"
+        ]
+      }
     },
     {
       "id": "food-apiti",
@@ -9411,7 +11059,15 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/food/apiti/"
+      "url": "https://ghanacommons.org/food/apiti/",
+      "linkedFrom": {
+        "related": [
+          "food-akankyie",
+          "food-kwadaa-mamu",
+          "food-mpampa",
+          "food-abongo"
+        ]
+      }
     },
     {
       "id": "food-akankyie",
@@ -9455,7 +11111,12 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/food/akankyie/"
+      "url": "https://ghanacommons.org/food/akankyie/",
+      "linkedFrom": {
+        "related": [
+          "food-apiti"
+        ]
+      }
     },
     {
       "id": "food-kwadaa-mamu",
@@ -9546,7 +11207,13 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/food/ogoo/"
+      "url": "https://ghanacommons.org/food/ogoo/",
+      "linkedFrom": {
+        "related": [
+          "food-edibi",
+          "food-cocoyam"
+        ]
+      }
     },
     {
       "id": "food-edibi",
@@ -9598,7 +11265,12 @@
           "year": "2023"
         }
       ],
-      "url": "https://ghanacommons.org/food/edibi/"
+      "url": "https://ghanacommons.org/food/edibi/",
+      "linkedFrom": {
+        "related": [
+          "food-abongo"
+        ]
+      }
     },
     {
       "id": "food-kwenkwen",
@@ -9715,7 +11387,12 @@
           "year": "2024"
         }
       ],
-      "url": "https://ghanacommons.org/food/bayere-ntotoe/"
+      "url": "https://ghanacommons.org/food/bayere-ntotoe/",
+      "linkedFrom": {
+        "related": [
+          "food-siisiena"
+        ]
+      }
     },
     {
       "id": "food-benge-perekpabe",
@@ -9754,7 +11431,14 @@
           "year": "2011"
         }
       ],
-      "url": "https://ghanacommons.org/food/benge-perekpabe/"
+      "url": "https://ghanacommons.org/food/benge-perekpabe/",
+      "linkedFrom": {
+        "related": [
+          "food-belebele",
+          "food-kpaakpuli",
+          "food-nire-perekpabe"
+        ]
+      }
     },
     {
       "id": "food-belebele",
@@ -9789,7 +11473,12 @@
           "year": "2011"
         }
       ],
-      "url": "https://ghanacommons.org/food/belebele/"
+      "url": "https://ghanacommons.org/food/belebele/",
+      "linkedFrom": {
+        "related": [
+          "food-pobla"
+        ]
+      }
     },
     {
       "id": "food-bengsaab",
@@ -9861,7 +11550,12 @@
           "year": "2011"
         }
       ],
-      "url": "https://ghanacommons.org/food/sawale/"
+      "url": "https://ghanacommons.org/food/sawale/",
+      "linkedFrom": {
+        "related": [
+          "food-gbilyang"
+        ]
+      }
     },
     {
       "id": "food-gbilyang",
@@ -9896,7 +11590,12 @@
           "year": "2011"
         }
       ],
-      "url": "https://ghanacommons.org/food/gbilyang/"
+      "url": "https://ghanacommons.org/food/gbilyang/",
+      "linkedFrom": {
+        "related": [
+          "food-sawale"
+        ]
+      }
     },
     {
       "id": "food-gbafugle",
@@ -9999,7 +11698,12 @@
           "year": "2011"
         }
       ],
-      "url": "https://ghanacommons.org/food/kalkperme/"
+      "url": "https://ghanacommons.org/food/kalkperme/",
+      "linkedFrom": {
+        "related": [
+          "nat-dawadawa-tree"
+        ]
+      }
     },
     {
       "id": "food-nire-perekpabe",
@@ -10032,7 +11736,13 @@
           "year": "2011"
         }
       ],
-      "url": "https://ghanacommons.org/food/nire-perekpabe/"
+      "url": "https://ghanacommons.org/food/nire-perekpabe/",
+      "linkedFrom": {
+        "related": [
+          "food-benge-perekpabe",
+          "food-neri"
+        ]
+      }
     },
     {
       "id": "food-siibier",
@@ -10132,7 +11842,12 @@
           "year": "2011"
         }
       ],
-      "url": "https://ghanacommons.org/food/tuo-buulu/"
+      "url": "https://ghanacommons.org/food/tuo-buulu/",
+      "linkedFrom": {
+        "related": [
+          "food-kalkperme"
+        ]
+      }
     },
     {
       "id": "food-yog-saab",
@@ -10165,7 +11880,13 @@
           "year": "2011"
         }
       ],
-      "url": "https://ghanacommons.org/food/yog-saab/"
+      "url": "https://ghanacommons.org/food/yog-saab/",
+      "linkedFrom": {
+        "related": [
+          "food-gyogyoyogli",
+          "food-peri"
+        ]
+      }
     },
     {
       "id": "food-gyogyoyogli",
@@ -10200,7 +11921,13 @@
           "year": "2011"
         }
       ],
-      "url": "https://ghanacommons.org/food/gyogyoyogli/"
+      "url": "https://ghanacommons.org/food/gyogyoyogli/",
+      "linkedFrom": {
+        "related": [
+          "food-yog-saab",
+          "food-peri"
+        ]
+      }
     },
     {
       "id": "food-dagara-soups",
@@ -10240,7 +11967,14 @@
           "year": "2011"
         }
       ],
-      "url": "https://ghanacommons.org/food/dagara-soups/"
+      "url": "https://ghanacommons.org/food/dagara-soups/",
+      "linkedFrom": {
+        "related": [
+          "food-dagara-vegetables",
+          "food-saal-kon",
+          "food-ninkunkune"
+        ]
+      }
     },
     {
       "id": "food-dagara-vegetables",
@@ -10274,7 +12008,12 @@
           "year": "2011"
         }
       ],
-      "url": "https://ghanacommons.org/food/dagara-vegetables/"
+      "url": "https://ghanacommons.org/food/dagara-vegetables/",
+      "linkedFrom": {
+        "related": [
+          "food-bokta"
+        ]
+      }
     },
     {
       "id": "food-saal-kon",
@@ -10421,7 +12160,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/voom/"
+      "url": "https://ghanacommons.org/food/voom/",
+      "linkedFrom": {
+        "related": [
+          "food-gumi"
+        ]
+      }
     },
     {
       "id": "food-gumi",
@@ -10518,7 +12262,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/chikpigla/"
+      "url": "https://ghanacommons.org/food/chikpigla/",
+      "linkedFrom": {
+        "related": [
+          "nat-baobab"
+        ]
+      }
     },
     {
       "id": "food-pobla",
@@ -10587,7 +12336,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/da-bein/"
+      "url": "https://ghanacommons.org/food/da-bein/",
+      "linkedFrom": {
+        "related": [
+          "food-bulsa-sacrificial-pito"
+        ]
+      }
     },
     {
       "id": "food-bulsa-sacrificial-pito",
@@ -10620,7 +12374,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/bulsa-sacrificial-pito/"
+      "url": "https://ghanacommons.org/food/bulsa-sacrificial-pito/",
+      "linkedFrom": {
+        "related": [
+          "cus-builsa-bogluta"
+        ]
+      }
     },
     {
       "id": "food-kantibsa",
@@ -10719,7 +12478,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/bokta/"
+      "url": "https://ghanacommons.org/food/bokta/",
+      "linkedFrom": {
+        "related": [
+          "food-kpong-ji-nyiam"
+        ]
+      }
     },
     {
       "id": "food-kpong-ji-nyiam",
@@ -10814,7 +12578,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/neri/"
+      "url": "https://ghanacommons.org/food/neri/",
+      "linkedFrom": {
+        "related": [
+          "food-nire-perekpabe",
+          "food-ninkunkune",
+          "food-bungu"
+        ]
+      }
     },
     {
       "id": "food-shea-caterpillar",
@@ -10852,7 +12623,13 @@
           "year": "2025"
         }
       ],
-      "url": "https://ghanacommons.org/food/shea-caterpillar/"
+      "url": "https://ghanacommons.org/food/shea-caterpillar/",
+      "linkedFrom": {
+        "related": [
+          "crf-shea-butter-making",
+          "nat-shea-tree"
+        ]
+      }
     },
     {
       "id": "food-koklui",
@@ -11022,7 +12799,14 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/abongo/"
+      "url": "https://ghanacommons.org/food/abongo/",
+      "linkedFrom": {
+        "related": [
+          "kng-bongo",
+          "wrd-phobian",
+          "wrd-kru-brofo"
+        ]
+      }
     },
     {
       "id": "food-agidi",
@@ -11156,7 +12940,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/brodokono/"
+      "url": "https://ghanacommons.org/food/brodokono/",
+      "linkedFrom": {
+        "related": [
+          "nat-plantain"
+        ]
+      }
     },
     {
       "id": "food-piwaa",
@@ -11239,7 +13028,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/bean-soup/"
+      "url": "https://ghanacommons.org/food/bean-soup/",
+      "linkedFrom": {
+        "related": [
+          "food-apatram",
+          "food-cowpea"
+        ]
+      }
     },
     {
       "id": "food-apatram",
@@ -11274,7 +13069,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/apatram/"
+      "url": "https://ghanacommons.org/food/apatram/",
+      "linkedFrom": {
+        "related": [
+          "food-bean-soup"
+        ]
+      }
     },
     {
       "id": "food-coastal-soup-leaves",
@@ -11357,7 +13157,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/chocho/"
+      "url": "https://ghanacommons.org/food/chocho/",
+      "linkedFrom": {
+        "related": [
+          "crf-aburi"
+        ]
+      }
     },
     {
       "id": "food-ackee",
@@ -11489,7 +13294,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/cassava/"
+      "url": "https://ghanacommons.org/food/cassava/",
+      "linkedFrom": {
+        "related": [
+          "fest-agbeliza",
+          "food-kokonte"
+        ]
+      }
     },
     {
       "id": "food-kako",
@@ -11532,7 +13343,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/kako/"
+      "url": "https://ghanacommons.org/food/kako/",
+      "linkedFrom": {
+        "related": [
+          "crf-canoe-building",
+          "nat-ankobra-river"
+        ]
+      }
     },
     {
       "id": "food-smoked-mudfish",
@@ -11564,7 +13381,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/smoked-mudfish/"
+      "url": "https://ghanacommons.org/food/smoked-mudfish/",
+      "linkedFrom": {
+        "related": [
+          "nat-african-catfish"
+        ]
+      }
     },
     {
       "id": "food-volta-crayfish",
@@ -11644,7 +13466,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/volta-clam/"
+      "url": "https://ghanacommons.org/food/volta-clam/",
+      "linkedFrom": {
+        "related": [
+          "food-shiamilo",
+          "nat-volta-river"
+        ]
+      }
     },
     {
       "id": "food-shiamilo",
@@ -11676,7 +13504,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/shiamilo/"
+      "url": "https://ghanacommons.org/food/shiamilo/",
+      "linkedFrom": {
+        "related": [
+          "food-volta-clam"
+        ]
+      }
     },
     {
       "id": "food-cape-coast-crabs",
@@ -11721,7 +13554,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/cape-coast-crabs/"
+      "url": "https://ghanacommons.org/food/cape-coast-crabs/",
+      "linkedFrom": {
+        "related": [
+          "nat-crab"
+        ]
+      }
     },
     {
       "id": "food-ampatoa",
@@ -11849,7 +13687,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/aposie/"
+      "url": "https://ghanacommons.org/food/aposie/",
+      "linkedFrom": {
+        "related": [
+          "lng-adele",
+          "pln-odumase-adele"
+        ]
+      }
     },
     {
       "id": "food-kpakro",
@@ -11887,7 +13731,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/kpakro/"
+      "url": "https://ghanacommons.org/food/kpakro/",
+      "linkedFrom": {
+        "related": [
+          "lng-gikyode",
+          "pln-abrewankor"
+        ]
+      }
     },
     {
       "id": "food-ninkunkune",
@@ -12293,7 +14143,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/ginger/"
+      "url": "https://ghanacommons.org/food/ginger/",
+      "linkedFrom": {
+        "related": [
+          "clo-ginger"
+        ]
+      }
     },
     {
       "id": "food-cocoyam",
@@ -12377,7 +14232,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/koloe/"
+      "url": "https://ghanacommons.org/food/koloe/",
+      "linkedFrom": {
+        "related": [
+          "nat-oil-palm"
+        ]
+      }
     },
     {
       "id": "food-nngaan-lisamboln",
@@ -12412,7 +14272,13 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/food/nngaan-lisamboln/"
+      "url": "https://ghanacommons.org/food/nngaan-lisamboln/",
+      "linkedFrom": {
+        "related": [
+          "cus-konkomba-exchange-marriage",
+          "wri-hanrahan-mon-konkomba"
+        ]
+      }
     }
   ]
 }
