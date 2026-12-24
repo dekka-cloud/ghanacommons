@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "press",
   "count": 106,
-  "generatedAt": "2026-12-24T01:31:50.355Z",
+  "generatedAt": "2026-12-24T16:29:31.595Z",
   "data": [
     {
       "id": "prs-royal-gold-coast-gazette",
@@ -2190,6 +2190,7 @@
           "mus-star-hotel",
           "mus-tip-toe-gardens",
           "mus-weekend-in-havana",
+          "mus-stan-plange",
           "flm-palladium-cinema",
           "lif-florence-dolphyne",
           "lif-osman-sharubutu",
@@ -2216,7 +2217,8 @@
           "prs-kojo-yankah",
           "prs-bankole-timothy",
           "prs-martin-therson-cofie",
-          "prs-uhuru-magazine"
+          "prs-uhuru-magazine",
+          "nbh-kaneshie"
         ]
       }
     },
@@ -3265,6 +3267,7 @@
           "rec-tutu-chiefs-palace",
           "rec-tutu-afirim-bone-healing",
           "rec-tutu-ampofo-herbal-centre",
+          "mus-akyeame",
           "flm-kodzidan",
           "lif-efua-sutherland",
           "lif-ayi-kwei-armah",
@@ -3383,6 +3386,8 @@
       "linkedFrom": {
         "related": [
           "mus-hiplife",
+          "mus-panji-anoff",
+          "mus-native-funk-lords",
           "prs-elizabeth-ohene",
           "wri-clark-ghana-hip-hop"
         ]
@@ -3816,7 +3821,12 @@
       "externalIds": {
         "wikidata": "Q59505566"
       },
-      "url": "https://ghanacommons.org/press/business-and-financial-times/"
+      "url": "https://ghanacommons.org/press/business-and-financial-times/",
+      "linkedFrom": {
+        "related": [
+          "mus-akyeame"
+        ]
+      }
     },
     {
       "id": "prs-public-agenda",
@@ -4834,7 +4844,8 @@
       "relatedIds": [
         "prs-woeli-publishing-services",
         "prs-ghana-publishers-association",
-        "sch-university-of-ghana"
+        "sch-university-of-ghana",
+        "dia-prince-klaas"
       ],
       "sources": [
         {
@@ -5473,6 +5484,13 @@
           "wrd-kalabule",
           "wrd-galamsey",
           "wrd-galamseyer",
+          "wrd-anas",
+          "wrd-taflatse",
+          "wrd-i-do-beg-your-pardon",
+          "wrd-world-bank-of-the-ndc",
+          "wrd-beautiful-bride",
+          "wrd-mommie",
+          "wrd-agbamekanu",
           "prs-daily-graphic",
           "prs-talking-drums",
           "prs-world-press-freedom-day-2018"
@@ -5697,7 +5715,8 @@
         "sch-ghana-institute-of-journalism",
         "pln-bimbilla",
         "lif-philip-quaque",
-        "pln-madina"
+        "pln-madina",
+        "nbh-madina"
       ],
       "sources": [
         {
@@ -5714,6 +5733,7 @@
       "linkedFrom": {
         "related": [
           "spt-2018-number-12-expose",
+          "wrd-anas",
           "prs-kweku-baako",
           "prs-ahmed-suale-killing-2019"
         ]
@@ -6680,6 +6700,7 @@
           "fest-nangod-naab-goug",
           "fest-buwaala-kelwie",
           "fest-brebi-yam",
+          "fest-afrogastro",
           "plc-accra-general-post-office",
           "cus-mdcc-peace-festival",
           "flm-roxy-cinema",
@@ -6700,7 +6721,10 @@
           "sch-business-senior-high-school-tamale",
           "sch-islamic-senior-high-school-wa",
           "dia-pan-african-heritage-museum",
-          "prs-gold-coast-weekly-review"
+          "prs-gold-coast-weekly-review",
+          "scn-natural-hair-movement",
+          "nbh-james-town-fishing-harbour",
+          "nbh-tema-manhean"
         ]
       }
     },
@@ -7374,7 +7398,8 @@
         "prs-anas-aremeyaw-anas",
         "prs-world-press-freedom-day-2018",
         "pln-madina",
-        "pln-accra"
+        "pln-accra",
+        "nbh-madina"
       ],
       "sources": [
         {
@@ -7451,6 +7476,7 @@
           "mus-ebo-taylor",
           "mus-broadway-dance-band",
           "mus-alfred-ladzekpo",
+          "mus-stan-plange",
           "flm-kofi-adjorlolo",
           "prs-kojo-yankah"
         ]

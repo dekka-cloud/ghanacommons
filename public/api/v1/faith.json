@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "faith",
   "count": 220,
-  "generatedAt": "2026-12-24T01:31:50.379Z",
+  "generatedAt": "2026-12-24T16:29:31.626Z",
   "data": [
     {
       "id": "plc-larabanga",
@@ -282,7 +282,8 @@
         "plc-edwenase-shrine",
         "pln-kumasi",
         "pln-accra",
-        "kng-ejisu"
+        "kng-ejisu",
+        "dia-prince-klaas"
       ],
       "sources": [
         {
@@ -1085,7 +1086,8 @@
         "plc-bole-mosque",
         "plc-banda-nkwanta-mosque",
         "plc-larabanga",
-        "nat-bui-national-park"
+        "nat-bui-national-park",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -1882,7 +1884,8 @@
           "lif-nii-kojo-ababio-v",
           "sch-accra-high-school",
           "his-prince-of-wales-visit-1925",
-          "arc-national-cathedral-ghana"
+          "arc-national-cathedral-ghana",
+          "nbh-victoriaborg-ridge"
         ]
       }
     },
@@ -2012,7 +2015,8 @@
           "lif-nicholas-timothy-clerk",
           "lif-carl-henry-clerk",
           "pln-osu",
-          "prs-presbyterian-book-depot"
+          "prs-presbyterian-book-depot",
+          "nbh-osu"
         ]
       }
     },
@@ -2078,7 +2082,9 @@
         "cus-ghana-jumuah",
         "pln-sabon-zongo",
         "pln-makola",
-        "pln-accra"
+        "pln-accra",
+        "nbh-abossey-okai",
+        "nbh-sabon-zongo"
       ],
       "sources": [
         {
@@ -2097,7 +2103,8 @@
           "plc-ghana-national-mosque",
           "plc-kumasi-central-mosque",
           "plc-madina-central-mosque",
-          "lif-osman-sharubutu"
+          "lif-osman-sharubutu",
+          "nbh-abossey-okai"
         ]
       }
     },
@@ -2138,7 +2145,9 @@
           "fest-eid-ul-adha-ghana",
           "plc-abossey-okai-mosque",
           "plc-madina-central-mosque",
-          "lif-osman-sharubutu"
+          "lif-osman-sharubutu",
+          "his-ghana-national-mosque-2021",
+          "nbh-kawukudi"
         ]
       }
     },
@@ -2178,7 +2187,8 @@
         "related": [
           "his-tema-harbour-1961",
           "pln-tema",
-          "arc-tema-new-town"
+          "arc-tema-new-town",
+          "nbh-tema-manhean"
         ]
       }
     },
@@ -2649,7 +2659,8 @@
         "plc-abossey-okai-mosque",
         "lif-osei-tutu-ii",
         "pln-kumasi",
-        "kng-asante"
+        "kng-asante",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -2721,7 +2732,8 @@
         "rec-aodl-mensa-otabil",
         "pln-korle-gonno",
         "pln-accra",
-        "pln-tesano"
+        "pln-tesano",
+        "nbh-korle-gonno"
       ],
       "sources": [
         {
@@ -2848,7 +2860,8 @@
         "related": [
           "lif-peter-anim",
           "lif-michael-kwabena-ntumy",
-          "lif-opoku-onyinah"
+          "lif-opoku-onyinah",
+          "dia-church-of-pentecost-uk"
         ]
       }
     },
@@ -3108,7 +3121,8 @@
         "sch-university-of-ghana",
         "cus-ghana-jumuah",
         "pln-madina",
-        "pln-accra"
+        "pln-accra",
+        "nbh-madina"
       ],
       "sources": [
         {
@@ -3127,7 +3141,9 @@
       "url": "https://ghanacommons.org/places/madina-central-mosque/",
       "linkedFrom": {
         "related": [
-          "pln-madina"
+          "his-madina-founded-1959",
+          "pln-madina",
+          "nbh-madina"
         ]
       }
     },
@@ -3396,7 +3412,8 @@
       "relatedIds": [
         "plc-hindu-monastery-africa",
         "plc-house-of-israel-synagogue",
-        "pln-accra"
+        "pln-accra",
+        "nbh-asylum-down"
       ],
       "sources": [
         {
@@ -3835,6 +3852,9 @@
       "url": "https://ghanacommons.org/customs/charismatic-prayer-meetings/",
       "linkedFrom": {
         "related": [
+          "rec-aporee-atwea-turacos-prayer-songs-2025",
+          "rec-freesound-accra-church-preacher-2013",
+          "rec-icaca-kumasi-to-accra-bus-preaching-2016",
           "cus-pentecostal-deliverance",
           "wri-asamoah-gyadu-african-charismatics"
         ]
@@ -3916,6 +3936,7 @@
           "cus-charismatic-prayer-meetings",
           "cus-prayer-camps",
           "lif-j-kwabena-asamoah-gyadu",
+          "dia-church-of-pentecost-uk",
           "wri-onyinah-deliverance-ajps",
           "wri-asamoah-gyadu-african-charismatics"
         ]
@@ -4158,6 +4179,7 @@
       "url": "https://ghanacommons.org/customs/mdcc-peace-festival/",
       "linkedFrom": {
         "related": [
+          "fest-northern-arts-and-rhythms",
           "mus-gospel",
           "wri-amo-nyampong-hannah-barnes"
         ]
@@ -4218,7 +4240,9 @@
         "fest-eid-ul-fitr-ghana",
         "rec-aodl-ramadan-class-bantama-2009",
         "rec-aodl-eid-parade-kumasi-2011",
-        "pln-kumasi"
+        "pln-kumasi",
+        "nbh-kumasi-zongo",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -4247,6 +4271,13 @@
         "related": [
           "rec-aodl-ramadan-class-bantama-2009",
           "rec-aodl-eid-parade-kumasi-2011",
+          "rec-commons-athan-ramadan-2026",
+          "rec-commons-iqama-ramadan-2026",
+          "rec-commons-khutbah-accra-2026",
+          "rec-commons-ummul-qura-mosque-khutbah-2026",
+          "rec-commons-hausa-khutbah-2026",
+          "rec-commons-taraweeh-2026",
+          "rec-commons-woman-quran-reciter-2026",
           "cus-ghana-jumuah"
         ]
       }
@@ -4295,7 +4326,8 @@
         "rec-aodl-chief-imam-sharubutu",
         "rec-aodl-tailors-imam-kumasi",
         "cus-ghana-ramadan",
-        "pln-kumasi"
+        "pln-kumasi",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -4391,7 +4423,8 @@
       "relatedIds": [
         "fest-prang-maulid",
         "wri-firdaws-zakaria-tijaniyya",
-        "pln-prang"
+        "pln-prang",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -4458,7 +4491,8 @@
       "today": "The 87th convention in January 2019 drew more than 38,000 people from 14 countries. More than 40,000 were expected at the 91st in 2024, the community's hundredth year in Ghana. In January 2026 Vice President Naana Jane Opoku-Agyemang opened the 93rd at Gomoa, where the Ameer, Maulvi Mohammed Bin Salih, spoke on corruption. Mirza Tahir Ahmad attended the 61st in 1988, the first time a Khalifa had come to a Jalsa in Africa.",
       "relatedIds": [
         "rec-aodl-chief-imam-sharubutu",
-        "kng-effutu"
+        "kng-effutu",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -6722,7 +6756,8 @@
         "rec-aodl-afa-mumuni-sulemana",
         "fest-damba",
         "lng-dagbani",
-        "pln-yendi"
+        "pln-yendi",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -6953,6 +6988,7 @@
         "related": [
           "rec-aodl-eid-parade-kumasi-2011",
           "rec-aodl-alternative-eid-kumasi-2011",
+          "rec-icaca-cape-coast-abura-sallah-2013",
           "cus-ghana-ramadan",
           "lif-osman-sharubutu"
         ]
@@ -7306,7 +7342,8 @@
           "kng-akuapem",
           "kng-akyem-bosome",
           "pln-ejura",
-          "pln-akropong-akuapem"
+          "pln-akropong-akuapem",
+          "dia-ghanafest-chicago"
         ]
       }
     },
@@ -8039,7 +8076,8 @@
       "license": "For educational use only.",
       "relatedIds": [
         "kng-asante",
-        "pln-kumasi"
+        "pln-kumasi",
+        "nbh-aboabo-kumasi"
       ],
       "sources": [
         {
@@ -8178,7 +8216,9 @@
       "pageUrl": "https://aodl.org/islamictolerance/seculareducation/object/173-642-56/b/",
       "canEmbed": false,
       "license": "For educational use only.",
-      "relatedIds": [],
+      "relatedIds": [
+        "flm-muslim"
+      ],
       "sources": [
         {
           "title": "Transformations in Islamic Education in Ghana: interview record",
@@ -8440,7 +8480,9 @@
       "pageUrl": "https://aodl.org/islamictolerance/seculareducation/object/173-642-50/b/",
       "canEmbed": false,
       "license": "For educational use only.",
-      "relatedIds": [],
+      "relatedIds": [
+        "flm-muslim"
+      ],
       "sources": [
         {
           "title": "Transformations in Islamic Education in Ghana: interview record",
@@ -9206,7 +9248,8 @@
       ],
       "relatedIds": [
         "kng-asante",
-        "lng-dyula"
+        "lng-dyula",
+        "flm-muslim"
       ],
       "access": "In print",
       "url": "https://ghanacommons.org/reading/pontzen-islam-in-a-zongo/",
@@ -9285,7 +9328,8 @@
       ],
       "relatedIds": [
         "pln-asawase",
-        "pln-kumasi"
+        "pln-kumasi",
+        "flm-muslim"
       ],
       "access": "Free online",
       "url": "https://ghanacommons.org/reading/saeed-asawase-rites/",
@@ -10018,7 +10062,8 @@
         "cus-ghana-ramadan",
         "cus-ghana-jumuah",
         "pln-bantama",
-        "lng-ghanaian-english"
+        "lng-ghanaian-english",
+        "nbh-bantama"
       ],
       "sources": [
         {
@@ -10123,7 +10168,8 @@
         "cus-ghana-ramadan",
         "plc-kumasi-central-mosque",
         "cus-hausa-zongo-sallah",
-        "kng-sarkin-zongo"
+        "kng-sarkin-zongo",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -10398,6 +10444,7 @@
       "url": "https://ghanacommons.org/recordings/atwea-prayer-songs-2025/",
       "linkedFrom": {
         "related": [
+          "rec-aporee-atwea-turacos-prayer-songs-2025",
           "cus-prayer-camps"
         ]
       }
@@ -10941,7 +10988,12 @@
         "Ramadan classes in Twi with transcripts",
         "Essays on Ramadan, ceremonies, education and modest dress"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "nbh-kumasi-zongo"
+        ]
+      }
     },
     {
       "id": "dir-commons-religion-in-ghana",

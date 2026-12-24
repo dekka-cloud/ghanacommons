@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "food",
   "count": 303,
-  "generatedAt": "2026-12-24T01:31:50.102Z",
+  "generatedAt": "2026-12-24T16:29:31.319Z",
   "data": [
     {
       "id": "food-kpokpoi",
@@ -3803,7 +3803,8 @@
       "linkedFrom": {
         "related": [
           "food-atadwe-milk",
-          "food-golden-tree-chocolate"
+          "food-golden-tree-chocolate",
+          "rec-commons-ginger-toffee-anomabo-2017"
         ]
       }
     },
@@ -5078,6 +5079,8 @@
       "url": "https://ghanacommons.org/food/jollof/",
       "linkedFrom": {
         "related": [
+          "fest-taste-of-ghana",
+          "fest-afrogastro",
           "food-dawadawa-jollof",
           "food-kanzo",
           "food-millet-jollof",
@@ -6435,6 +6438,7 @@
       "url": "https://ghanacommons.org/food/golden-tree-chocolate/",
       "linkedFrom": {
         "related": [
+          "fest-national-chocolate-day",
           "food-fan-milk",
           "nat-cocoa-tree"
         ]
@@ -10660,7 +10664,8 @@
       "relatedIds": [
         "food-pito",
         "food-akpeteshie",
-        "pln-accra"
+        "pln-accra",
+        "nbh-old-fadama"
       ],
       "sources": [
         {
@@ -13298,7 +13303,8 @@
       "linkedFrom": {
         "related": [
           "fest-agbeliza",
-          "food-kokonte"
+          "food-kokonte",
+          "rec-aporee-tutu-chopping-cassava-2025"
         ]
       }
     },

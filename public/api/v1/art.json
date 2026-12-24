@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "art",
   "count": 57,
-  "generatedAt": "2026-12-24T01:31:50.375Z",
+  "generatedAt": "2026-12-24T16:29:31.619Z",
   "data": [
     {
       "id": "plc-gallery-1957",
@@ -136,8 +136,12 @@
       "linkedFrom": {
         "related": [
           "fest-knust-end-of-year-exhibition",
+          "plc-nubuke-centre-textiles-clay",
           "lif-kofi-setordji",
+          "crf-loho",
           "arc-juergen-strohmayer",
+          "scn-artist-led-spaces",
+          "scn-ehalakasa",
           "wri-oduro-frimpong-dis-no-be-art"
         ]
       }
@@ -196,7 +200,8 @@
       "linkedFrom": {
         "related": [
           "lif-kofi-annan",
-          "lif-ablade-glover"
+          "lif-ablade-glover",
+          "scn-artist-led-spaces"
         ]
       }
     },
@@ -238,7 +243,13 @@
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
       ],
-      "url": "https://ghanacommons.org/places/dikan-center/"
+      "url": "https://ghanacommons.org/places/dikan-center/",
+      "linkedFrom": {
+        "related": [
+          "scn-vibrate-space",
+          "scn-nuku-studio"
+        ]
+      }
     },
     {
       "id": "plc-scca-tamale",
@@ -301,7 +312,8 @@
         "related": [
           "plc-red-clay-studio",
           "rec-louisiana-ibrahim-mahama-2021",
-          "lif-ibrahim-mahama"
+          "lif-ibrahim-mahama",
+          "scn-artist-led-spaces"
         ]
       }
     },
@@ -370,7 +382,8 @@
       "url": "https://ghanacommons.org/places/red-clay-studio/",
       "linkedFrom": {
         "related": [
-          "lif-ibrahim-mahama"
+          "lif-ibrahim-mahama",
+          "scn-artist-led-spaces"
         ]
       }
     },
@@ -420,7 +433,12 @@
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
       ],
-      "url": "https://ghanacommons.org/places/nkrumah-volini/"
+      "url": "https://ghanacommons.org/places/nkrumah-volini/",
+      "linkedFrom": {
+        "related": [
+          "scn-artist-led-spaces"
+        ]
+      }
     },
     {
       "id": "plc-knust-faculty-of-art",
@@ -492,7 +510,8 @@
           "lif-ablade-glover",
           "lif-el-anatsui",
           "sch-kwame-nkrumah-university-of-science-and-technology",
-          "arc-knust-campus"
+          "arc-knust-campus",
+          "scn-blaxtarlines-kumasi"
         ]
       }
     },
@@ -701,7 +720,8 @@
         "ppl-ga",
         "fest-homowo",
         "pln-jamestown",
-        "pln-accra"
+        "pln-accra",
+        "nbh-james-town"
       ],
       "sources": [
         {
@@ -726,9 +746,13 @@
           "fest-tsadidi-street-art",
           "fest-black-art-street-festival",
           "fest-black-star-film-festival",
+          "fest-sabolai",
+          "fest-ga-homowo-carnival",
           "wrd-chale",
           "wrd-charley-wote",
           "pln-jamestown",
+          "scn-accra-dot-alt",
+          "nbh-james-town",
           "wri-gartner-shiny-shabomen"
         ]
       }
@@ -808,7 +832,8 @@
       "url": "https://ghanacommons.org/festivals/knust-end-of-year-exhibition/",
       "linkedFrom": {
         "related": [
-          "lif-ama-ata-aidoo"
+          "lif-ama-ata-aidoo",
+          "scn-blaxtarlines-kumasi"
         ]
       }
     },
@@ -880,7 +905,12 @@
       "externalIds": {
         "wikidata": "Q130542599"
       },
-      "url": "https://ghanacommons.org/festivals/tsadidi-street-art/"
+      "url": "https://ghanacommons.org/festivals/tsadidi-street-art/",
+      "linkedFrom": {
+        "related": [
+          "fest-made-in-taadi"
+        ]
+      }
     },
     {
       "id": "fest-black-art-street-festival",
@@ -927,7 +957,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/festivals/black-art-street-festival/"
+      "url": "https://ghanacommons.org/festivals/black-art-street-festival/",
+      "linkedFrom": {
+        "related": [
+          "fest-afroxmas-tema"
+        ]
+      }
     },
     {
       "id": "dir-nubuke",
@@ -1456,7 +1491,12 @@
         "Chale Wote from 2011 to 2022",
         "CC BY-SA licences"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "scn-accra-dot-alt"
+        ]
+      }
     },
     {
       "id": "wri-cole-ross-arts-of-ghana",
@@ -1620,7 +1660,9 @@
         "reg-ashanti"
       ],
       "peopleIds": [],
-      "relatedIds": [],
+      "relatedIds": [
+        "dia-prince-klaas"
+      ],
       "access": "Library only",
       "url": "https://ghanacommons.org/reading/seidou-blaxtarlines-exhibition-cultures/",
       "urlLabel": "MIT Press",
@@ -1632,7 +1674,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2021"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "scn-blaxtarlines-kumasi"
+        ]
+      }
     },
     {
       "id": "wri-seidou-silverman-contemporary-art",
@@ -2170,7 +2217,8 @@
       "license": "University of Brighton. All rights reserved; free to watch on its official YouTube channel.",
       "relatedIds": [
         "kng-la",
-        "pln-accra"
+        "pln-accra",
+        "scn-afrogallonism"
       ],
       "sources": [
         {
@@ -2187,7 +2235,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/recordings/brighton-serge-clottey-2018/"
+      "url": "https://ghanacommons.org/recordings/brighton-serge-clottey-2018/",
+      "linkedFrom": {
+        "related": [
+          "scn-golokal",
+          "scn-afrogallonism"
+        ]
+      }
     },
     {
       "id": "rec-camh-amoako-boafo-2022",

@@ -4,8 +4,8 @@
   "license": "CC BY-SA 4.0 / CC0 (see individual record sources)",
   "version": "v1",
   "collection": "cloth",
-  "count": 171,
-  "generatedAt": "2026-12-24T01:31:50.321Z",
+  "count": 172,
+  "generatedAt": "2026-12-24T16:29:31.555Z",
   "data": [
     {
       "id": "clo-sika-futuro",
@@ -2017,7 +2017,8 @@
         "wri-essel-amissah-smock-fashion",
         "kng-dagbon",
         "fest-batakari-festival",
-        "lng-dagbani"
+        "lng-dagbani",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -2151,7 +2152,8 @@
         "wri-acquaah-smock-aesthetics",
         "wri-essel-amissah-smock-fashion",
         "clo-zalabiya",
-        "lng-fulfulde"
+        "lng-fulfulde",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -2567,7 +2569,12 @@
           "year": "2015"
         }
       ],
-      "url": "https://ghanacommons.org/cloth/independence-smock/"
+      "url": "https://ghanacommons.org/cloth/independence-smock/",
+      "linkedFrom": {
+        "related": [
+          "fest-fugu-experience"
+        ]
+      }
     },
     {
       "id": "clo-singbinwura",
@@ -6820,7 +6827,8 @@
         "wri-ampa-korsah-fabric-names",
         "plc-kejetia-market",
         "rec-openlearn-kumasi-market-wax-prints",
-        "art-adinkra-kete-pa"
+        "art-adinkra-kete-pa",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -9116,7 +9124,8 @@
         "clo-mako-nyinaa",
         "pln-kaneshie",
         "lng-dangme",
-        "pln-makola"
+        "pln-makola",
+        "nbh-kaneshie"
       ],
       "sources": [
         {
@@ -9884,6 +9893,68 @@
           "clo-naming-wax-prints"
         ]
       }
+    },
+    {
+      "id": "clo-kente-geographical-indication",
+      "catalogCode": "GH-CLO-172",
+      "name": "Kente as a geographical indication",
+      "otherNames": [
+        "Kente GI"
+      ],
+      "kind": "Cloth",
+      "era": "Registered 8 August 2025",
+      "place": "Ashanti and Volta regions",
+      "regionIds": [
+        "reg-ashanti",
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-asante",
+        "ppl-ewe"
+      ],
+      "summary": "Kente became the first product protected as a geographical indication in Ghana when the Registrar-General's Department registered it on 8 August 2025; the protection was launched in Accra on 30 September 2025. It gives the weaving communities the sole right to the name, so that only cloth woven by hand in the approved towns may be sold as kente. 3News lists five towns, Bonwire and Adanwomase in Ashanti and Agotime-Kpetoe, Agbozume and Tafi Atome in the Volta Region, while the Global Registry of Kente Weavers lists six, adding Ntonso.",
+      "body": [
+        "The registration followed UNESCO's inscription of the craftsmanship of kente on its Representative List of the Intangible Cultural Heritage of Humanity in December 2024. In February 2026 weavers at Bonwire said a growing flood of printed and imitation kente, most of it imported, was hurting their trade, and asked the government to ban it or control it more tightly. 3News reported that in August 2026 there was still no official kente label, and that the department would roll out the GI tag once weavers met the agreed standards. The Registrar-General's Department names Bolga baskets and shea butter among the products it sees as candidates for the next indications."
+      ],
+      "relatedIds": [
+        "crf-asante-kente-weaving",
+        "crf-ewe-kente-weaving",
+        "crf-bonwire",
+        "crf-adanwomase",
+        "crf-agotime-kpetoe",
+        "crf-agbozume",
+        "crf-ntonso",
+        "dir-kente-registry",
+        "crf-bolga-basket-weaving",
+        "pln-adanwomase",
+        "kng-some",
+        "pln-accra",
+        "pln-bonwire",
+        "kng-asante",
+        "pln-ntonso"
+      ],
+      "sources": [
+        {
+          "title": "Geographical indications",
+          "institution": "Registrar-General's Department, Ghana",
+          "url": "https://rgd.gov.gh/gi.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Real kente or printed imitation: how to tell",
+          "institution": "3News",
+          "url": "http://3news.com/lifestyle/style/real-kente-printed-imitation-how-to-tell",
+          "year": "2026",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Weaving communities",
+          "institution": "The Global Registry of Kente Weavers and Cloth",
+          "url": "https://kenteregistry.org/weaving-communities",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "url": "https://ghanacommons.org/cloth/kente-geographical-indication/"
     }
   ]
 }

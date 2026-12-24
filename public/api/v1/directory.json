@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "directory",
   "count": 299,
-  "generatedAt": "2026-12-24T01:31:50.121Z",
+  "generatedAt": "2026-12-24T16:29:31.334Z",
   "data": [
     {
       "id": "dir-ghanaiansymbols",
@@ -379,7 +379,8 @@
       "location": "Ghana / Online",
       "linkedFrom": {
         "related": [
-          "crf-asante-kente-weaving"
+          "crf-asante-kente-weaving",
+          "clo-kente-geographical-indication"
         ]
       }
     },
@@ -547,7 +548,13 @@
         "Northern Territories administration files",
         "Chieftaincy, land and slavery records"
       ],
-      "location": "Tamale / Online"
+      "location": "Tamale / Online",
+      "linkedFrom": {
+        "related": [
+          "his-tamale-headquarters-1907",
+          "nbh-tamale-central"
+        ]
+      }
     },
     {
       "id": "dir-eap256-praad-tamale-pilot",
@@ -653,7 +660,9 @@
       "linkedFrom": {
         "related": [
           "his-western-railway-1903",
-          "his-strike-1961"
+          "his-strike-1961",
+          "his-takoradi-harbour-1928",
+          "nbh-takoradi-harbour-towns"
         ]
       }
     },
@@ -3434,6 +3443,7 @@
           "fest-odwira-mpohor",
           "fest-bagre",
           "fest-mennya-me-ho",
+          "fest-nafac",
           "rec-kpatsa-national-commission-on-culture",
           "rec-gota-national-commission-on-culture",
           "mus-aben-wo-ha",
@@ -5516,7 +5526,12 @@
         "Model of a slave ship",
         "Portraits of abolitionists"
       ],
-      "location": "Ussher Fort, Accra"
+      "location": "Ussher Fort, Accra",
+      "linkedFrom": {
+        "related": [
+          "nbh-usshertown"
+        ]
+      }
     },
     {
       "id": "dir-prempeh-ii-jubilee-museum",
@@ -6065,7 +6080,8 @@
       "location": "Online",
       "linkedFrom": {
         "related": [
-          "trn-kejetia-station"
+          "trn-kejetia-station",
+          "nbh-suame-magazine"
         ]
       }
     },
@@ -6239,7 +6255,12 @@
         "Chale Wote from 2011 to 2022",
         "CC BY-SA licences"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "scn-accra-dot-alt"
+        ]
+      }
     },
     {
       "id": "dir-nmafa-ga-coffins",
@@ -6779,7 +6800,13 @@
         "Coaches, promoters and referees",
         "Women in Ga Mashie boxing"
       ],
-      "location": "Accra / Online"
+      "location": "Accra / Online",
+      "linkedFrom": {
+        "related": [
+          "nbh-james-town",
+          "nbh-bukom"
+        ]
+      }
     },
     {
       "id": "dir-qagoma-ghana-movie-posters",
@@ -7084,7 +7111,12 @@
         "Hairdressing shops and combs",
         "Free licences for reuse"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "scn-natural-hair-movement"
+        ]
+      }
     },
     {
       "id": "dir-openlearn-textiles-ghana",
@@ -7226,7 +7258,12 @@
         "Ramadan classes in Twi with transcripts",
         "Essays on Ramadan, ceremonies, education and modest dress"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "nbh-kumasi-zongo"
+        ]
+      }
     },
     {
       "id": "dir-commons-religion-in-ghana",
@@ -7268,6 +7305,7 @@
       "location": "Online",
       "linkedFrom": {
         "related": [
+          "mus-frafra-gospel",
           "lng-farefare"
         ]
       }
@@ -7293,6 +7331,7 @@
       "location": "Legon, Accra",
       "linkedFrom": {
         "related": [
+          "fest-nafac",
           "plc-national-theatre",
           "rec-ghana-dance-ensemble-music-week-2014",
           "rec-kete-ghana-dance-ensemble-2024",

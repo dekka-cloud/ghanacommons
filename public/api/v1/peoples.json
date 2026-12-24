@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "peoples",
   "count": 206,
-  "generatedAt": "2026-12-24T01:31:50.043Z",
+  "generatedAt": "2026-12-24T16:29:31.261Z",
   "data": [
     {
       "id": "ppl-akan",
@@ -877,6 +877,46 @@
           "trn-slogan-obi-mmodenbo",
           "trn-slogan-aboa-a-onni-dua",
           "trn-slogan-kakra-yebedi-nti",
+          "trn-slogan-pe-wo-de",
+          "trn-slogan-eye-wo-ya",
+          "trn-slogan-girl-bi-nti",
+          "trn-slogan-kamfo-yehowa",
+          "trn-slogan-fa-yonko-papa",
+          "trn-slogan-ase-pa-ye",
+          "trn-slogan-me-nyame-kae-me",
+          "trn-slogan-oboafo-ye-na",
+          "trn-slogan-waye-afere",
+          "trn-slogan-oserefo-nnim-awie",
+          "trn-slogan-ohia-ye-ya",
+          "trn-slogan-emma-mpe-ohia",
+          "trn-slogan-aka-mani-o",
+          "trn-slogan-ebeto-da",
+          "trn-slogan-obi-dee-aba",
+          "trn-slogan-abusua-te-se-kwae",
+          "trn-slogan-nkum-me-fie",
+          "trn-slogan-mese-hmm",
+          "trn-slogan-ehuru-huru-a-ebedwo",
+          "trn-slogan-agya-pa-ye",
+          "trn-slogan-din-pa-ye-sen-ahonya",
+          "trn-slogan-ebi-resu-na-ebi-resere",
+          "trn-slogan-suro-nnipa",
+          "trn-slogan-ofie-asem",
+          "trn-slogan-suro-nea-oben-wo",
+          "trn-slogan-abusua-do-funu",
+          "trn-slogan-otan-firi-fie",
+          "trn-slogan-obra-ye-ko",
+          "trn-slogan-atamfo-nye-nyame",
+          "trn-slogan-atea-bisa",
+          "trn-slogan-awisia-ye-mmobo",
+          "trn-slogan-adow-na-ye",
+          "trn-slogan-ma-wonka",
+          "trn-slogan-wo-sikae-sua",
+          "trn-slogan-woyonko-da-ne-wo-da",
+          "trn-slogan-ebi-ti-yie",
+          "trn-slogan-maame-dokonoo",
+          "trn-slogan-enye-easy",
+          "trn-slogan-nkwa-pa",
+          "trn-slogan-mmaka-a-mmaka",
           "mus-palm-wine",
           "mus-highlife",
           "mus-guitar-band-highlife",
@@ -890,6 +930,7 @@
           "mus-music-of-the-ashanti",
           "mus-folk-music-of-ghana",
           "mus-daughters-of-glorious-jesus",
+          "mus-contemporary-highlife",
           "flm-no-tears-for-ananse",
           "flm-concert-party",
           "flm-jaguar-jokers",
@@ -1049,6 +1090,21 @@
           "wrd-fufu-word",
           "wrd-ampesi-word",
           "wrd-adowa-word",
+          "wrd-sika-mpe-dede",
+          "wrd-papa-no",
+          "wrd-yagyae",
+          "wrd-wo-ko-ho-ko-ye-den",
+          "wrd-keshey",
+          "wrd-d-for-daben",
+          "wrd-meye-very-okay",
+          "wrd-anaa-mebodam",
+          "wrd-dier",
+          "wrd-onyame-adom-phones",
+          "wrd-abibiduro-depot",
+          "wrd-onyame-tumi-so",
+          "wrd-eye-awurade-adom",
+          "wrd-abotre-waste-management",
+          "wrd-yene-wo-sere-kwa",
           "clo-sika-futuro",
           "clo-abusua-ye-dom",
           "clo-toku-kra-ntoma",
@@ -1168,10 +1224,19 @@
           "mny-gold-dust",
           "mny-akan-gold-weights",
           "mny-cowries",
+          "dia-new-york-revolt-1712",
+          "dia-berbice-rebellion-1763",
+          "dia-jonkonnu",
+          "dia-kromanti-moore-town",
+          "dia-akan-names-and-words-in-the-caribbean",
+          "dia-anansi-in-the-americas",
+          "dia-winti",
           "prs-graphic-nsempa",
           "prs-okyeame-magazine",
           "prs-nkwantabisa",
           "prs-bureau-of-ghana-languages",
+          "scn-ano-institute",
+          "scn-dansinkran",
           "nam-akan-mon",
           "nam-akan-tue",
           "nam-akan-wed",
@@ -1271,6 +1336,7 @@
           "nam-akan-sayings-kroger"
         ],
         "memberOf": [
+          "mus-bisa-kdei",
           "lif-osei-tutu",
           "lif-okomfo-anokye",
           "lif-opoku-ware",
@@ -1309,7 +1375,11 @@
           "lif-nana-akufo-addo",
           "lif-kwame-gyekye",
           "lif-johann-gottlieb-christaller",
-          "arc-john-owusu-addo"
+          "arc-john-owusu-addo",
+          "dia-graman-kwasi",
+          "dia-quamina",
+          "dia-prince-klaas",
+          "dia-cudjoe"
         ],
         "about": [
           "wri-bowdich-mission",
@@ -1814,6 +1884,7 @@
           "clo-akosombo-kanea",
           "clo-oboo-fa-dadee-fa",
           "clo-fellow-ghanaians",
+          "scn-ga-hairstyles",
           "nam-ga-mon",
           "nam-ga-first",
           "nam-ga-second",
@@ -2162,7 +2233,8 @@
           "pln-ziope",
           "pln-mount-afadja",
           "pln-mount-aduadu",
-          "arc-ewe-compound"
+          "arc-ewe-compound",
+          "dia-virgil-abloh"
         ],
         "practisedBy": [
           "art-dzesi-adoglo",
@@ -2437,6 +2509,8 @@
           "cus-afrikania-sunday-service",
           "cus-pentecostal-deliverance",
           "trn-ho-main-station",
+          "trn-slogan-elemawusi",
+          "trn-slogan-lolo-nyo",
           "mus-choral-music",
           "mus-anloga-junction",
           "mus-dagbe-drum-school",
@@ -2541,6 +2615,20 @@
           "his-western-togoland-2020",
           "his-milner-simon-declaration-1919",
           "wrd-kente-word",
+          "wrd-agbamekanu",
+          "wrd-aftown",
+          "wrd-afuame",
+          "wrd-bela",
+          "wrd-dze",
+          "wrd-sevo",
+          "wrd-du-woma",
+          "wrd-otofista",
+          "wrd-mugu-yaro",
+          "wrd-kankpe",
+          "wrd-dabo",
+          "wrd-le-akadzi",
+          "wrd-alatsa",
+          "wrd-granfre",
           "clo-ahwedepo",
           "clo-gramophone",
           "clo-akofena-print",
@@ -2573,6 +2661,7 @@
           "clo-tsigavo",
           "clo-vumedo",
           "clo-naming-wax-prints",
+          "clo-kente-geographical-indication",
           "pln-ho",
           "pln-bumbula",
           "pln-agbelikame",
@@ -2587,6 +2676,9 @@
           "prs-kpodoga",
           "prs-bureau-of-ghana-languages",
           "prs-woeli-publishing-services",
+          "nbh-ashaiman",
+          "nbh-volta-resettlement-towns",
+          "nbh-ho-divisions",
           "nam-ewe-mon",
           "nam-ewe-tue",
           "nam-ewe-wed",
@@ -3424,6 +3516,7 @@
           "mus-kologo",
           "mus-alostmen-kologo",
           "mus-1000-can-die",
+          "mus-frafra-gospel",
           "flm-hamile",
           "flm-ura-radio",
           "flm-radio-gurune",
@@ -3438,6 +3531,7 @@
           "crf-northern-leatherwork",
           "crf-shea-butter-making",
           "crf-bolgatanga",
+          "crf-bolga-straw-preparation",
           "nat-royal-python",
           "nat-dawadawa-tree",
           "nat-spotted-hyena",
@@ -3764,7 +3858,8 @@
           "kng-gonja",
           "lng-gonja",
           "lng-awutu",
-          "lng-krache"
+          "lng-krache",
+          "nbh-volta-resettlement-towns"
         ],
         "memberOf": [
           "lif-ndewura-jakpa",
@@ -4832,6 +4927,7 @@
           "rec-2023-ahwiaa-wood-carver",
           "rec-2021-ananse-why-the-vulture-is-on-the-middens",
           "rec-2021-ananse-when-the-vulture-speaks-with-the-hyena",
+          "rec-aporee-kejetia-market-kumasi-2014",
           "cus-akan-abadinto",
           "cus-asante-bragoro",
           "cus-asante-kyiribra",
@@ -4870,11 +4966,15 @@
           "mus-music-of-the-ashanti",
           "mus-traditional-womens-music",
           "mus-sikyi-highlife",
+          "mus-akyeame",
+          "mus-yaw-sarpong",
           "flm-kumawood",
           "flm-garden-city-radio",
           "flm-luv-fm",
           "flm-nhyira-fm",
           "flm-hello-fm",
+          "flm-africatta",
+          "flm-babs",
           "dnc-adowa",
           "dnc-kete",
           "dnc-fontomfrom",
@@ -5052,6 +5152,7 @@
           "clo-ntiamu-ntoma",
           "clo-kotoko",
           "clo-ama-serwaa",
+          "clo-kente-geographical-indication",
           "pln-kumasi",
           "pln-kumawu",
           "pln-bantama",
@@ -5099,6 +5200,11 @@
           "prs-ashanti-pioneer",
           "prs-graphic-nsempa",
           "prs-pioneer-closure-1962",
+          "scn-dansinkran",
+          "scn-asante-threaded-hairstyles",
+          "nbh-adum",
+          "nbh-asafo-kumasi",
+          "nbh-bantama",
           "nam-asante-waa",
           "nam-asante-family"
         ],
@@ -5115,6 +5221,7 @@
           "mus-akwaboah-snr",
           "mus-joyce-blessing",
           "mus-efe-grace",
+          "mus-appietus",
           "flm-lil-win",
           "flm-nana-ama-mcbrown",
           "flm-mercy-asiedu",
@@ -5381,6 +5488,8 @@
           "art-asafo-clock",
           "art-asafo-tree",
           "fest-abankese",
+          "fest-gomoa-easter-carnival",
+          "fest-made-in-taadi",
           "prv-fan-nkura",
           "prv-fan-dua-kor",
           "prv-fan-efir",
@@ -5486,6 +5595,7 @@
           "rec-korye-asafo-flag-dance",
           "rec-2021-baba-issaka-asafo-flags",
           "rec-2011-ambolley-kwaku-ananse",
+          "rec-commons-ginger-toffee-anomabo-2017",
           "cus-akan-abadinto",
           "cus-fante-mother-thanksgiving",
           "cus-fante-puberty-washing",
@@ -5516,6 +5626,7 @@
           "mus-love-and-death",
           "mus-traditional-womens-music",
           "mus-simigwa",
+          "mus-keche",
           "flm-axim-trio",
           "flm-twin-city-radio",
           "flm-radio-central",
@@ -5614,6 +5725,10 @@
           "prs-amansuon",
           "prs-wonsuom",
           "prs-methodist-book-depot",
+          "scn-makai",
+          "nbh-abese-la",
+          "nbh-cape-coast-asafo-quarters",
+          "nbh-takoradi-harbour-towns",
           "nam-fante-sun",
           "nam-fante-mon",
           "nam-fante-tue",
@@ -5704,6 +5819,7 @@
           "lif-kwamena-bentsi-enchill",
           "lif-ato-sekyi-otu",
           "arc-peter-turkson",
+          "dia-quamina",
           "prs-timothy-laing",
           "prs-nancy-tsiboe"
         ],
@@ -5833,7 +5949,8 @@
           "ppl-anum-boso",
           "fest-awukudae",
           "fest-ohum-mamfe",
-          "dia-ghanaians-in-the-bronx"
+          "dia-ghanaians-in-the-bronx",
+          "dia-ghanafest-chicago"
         ],
         "practisedBy": [
           "food-palm-wine",
@@ -5869,6 +5986,13 @@
           "rec-aporee-tutu-street-sound-system-2025",
           "rec-tutu-children-play-yard",
           "rec-tutu-children-chickens-yard",
+          "rec-aporee-tutu-public-information-system-2025",
+          "rec-aporee-tutu-playing-dame-2025",
+          "rec-aporee-tutu-street-shop-radio-2025",
+          "rec-aporee-tutu-chopping-cassava-2025",
+          "rec-aporee-tutu-kwasi-asiedu-house-2025",
+          "rec-aporee-tutu-ampofo-house-alley-2025",
+          "rec-aporee-tutu-krobon-tree-evening-2025",
           "cus-larteh-akonnedi",
           "mus-choral-music",
           "mus-akoo-te-brofo",
@@ -6247,6 +6371,7 @@
         ],
         "practisedBy": [
           "trn-slogan-yesu-mo",
+          "flm-mr-brew",
           "kng-wassa",
           "nat-ankobra-river",
           "sch-fiaseman-senior-high-school",
@@ -6336,6 +6461,7 @@
           "fest-bombei",
           "pln-akatakyi",
           "pln-cape-three-points",
+          "dia-jonkonnu",
           "prs-bureau-of-ghana-languages"
         ],
         "practisedBy": [
@@ -6378,7 +6504,10 @@
           "pln-busua",
           "pln-akwidaa",
           "pln-princes-town",
-          "arc-surf-ghana-collective"
+          "arc-surf-ghana-collective",
+          "scn-busua-surf-scene",
+          "scn-sankofa-surf-club",
+          "nbh-takoradi-harbour-towns"
         ],
         "memberOf": [
           "lif-john-konny",
@@ -6865,6 +6994,7 @@
           "rec-koetting-146535",
           "rec-koetting-146512",
           "rec-aodl-tano-oboase",
+          "rec-aporee-fiapre-wetland-dawn-2026",
           "cus-akan-oware",
           "cus-akan-ampe",
           "cus-akan-antoakyire",
@@ -7061,7 +7191,8 @@
           "pln-mepe",
           "pln-awutu-bereku",
           "pln-kankan",
-          "arc-accra-community-centre"
+          "arc-accra-community-centre",
+          "dia-ghanafest-chicago"
         ],
         "practisedBy": [
           "art-samai-abiiwoo",
@@ -7090,6 +7221,7 @@
           "art-samai-hinmei",
           "art-samai-kooyoo",
           "art-samai-waobii",
+          "fest-ga-homowo-carnival",
           "prv-ga-abiii-wo",
           "prv-ga-okropong",
           "prv-ga-afi",
@@ -7358,6 +7490,9 @@
           "trn-1937-drivers-strike",
           "trn-slogan-abele",
           "trn-slogan-modin-sane",
+          "trn-slogan-mokomoko-le-djen",
+          "trn-slogan-ebaahi",
+          "trn-slogan-ebaa-tshake",
           "mus-highlife",
           "mus-dance-band-highlife",
           "mus-azonto",
@@ -7368,8 +7503,16 @@
           "mus-folk-music-of-ghana",
           "mus-tagoe-sisters",
           "mus-woyaya",
+          "mus-jama",
           "flm-obonu-fm",
           "flm-uniiq-fm",
+          "flm-da-jasper",
+          "flm-bright-obeng",
+          "flm-salvation",
+          "flm-farkira",
+          "flm-ca-wisely",
+          "flm-hk-matthias",
+          "flm-nii-bi-ashitey",
           "dnc-akom",
           "dnc-kolomashie",
           "dnc-kpanlogo",
@@ -7406,6 +7549,7 @@
           "kng-bame-expedition-1829",
           "crf-figurative-coffins",
           "crf-teshie",
+          "crf-kantamanto-upcycling",
           "nat-elephant",
           "nat-tortoise",
           "nat-cocoa-tree",
@@ -7549,6 +7693,39 @@
           "prs-nkwantabisa",
           "prs-bureau-of-ghana-languages",
           "prs-presbyterian-book-depot",
+          "scn-or-foundation",
+          "scn-tide-turners",
+          "scn-accra-dot-alt",
+          "scn-golokal",
+          "scn-ga-hairstyles",
+          "scn-ta-adesa",
+          "scn-obroni-wawu-october",
+          "nbh-james-town",
+          "nbh-usshertown",
+          "nbh-james-town-fishing-harbour",
+          "nbh-korle-gonno",
+          "nbh-adabraka",
+          "nbh-nima",
+          "nbh-osu",
+          "nbh-kaneshie",
+          "nbh-abese-la",
+          "nbh-sabon-zongo",
+          "nbh-tudu",
+          "nbh-chorkor",
+          "nbh-asylum-down",
+          "nbh-dansoman",
+          "nbh-ashaiman",
+          "nbh-teshie",
+          "nbh-madina",
+          "nbh-tema-manhean",
+          "nbh-accra-new-town",
+          "nbh-cantonments-burma-camp",
+          "nbh-bukom",
+          "nbh-mamprobi",
+          "nbh-abossey-okai",
+          "nbh-achimota",
+          "nbh-nungua",
+          "nbh-kokomlemle",
           "nam-ga-tue",
           "nam-ga-wed",
           "nam-ga-thu",
@@ -7623,6 +7800,8 @@
           "mus-danny-nettey",
           "mus-nii-okai",
           "mus-terry-bonchaka",
+          "mus-tinny",
+          "mus-jay-q",
           "flm-fred-amugi",
           "flm-grace-nortey",
           "lif-dode-akabi",
@@ -7918,6 +8097,7 @@
           "crf-krobo-powder-glass-beads",
           "crf-blacksmithing",
           "crf-odumase-krobo",
+          "crf-krobo-bead-names",
           "nat-acheampong-weed",
           "nat-kpong-reservoir",
           "lng-dangme",
@@ -7925,6 +8105,7 @@
           "his-cocoa-boom",
           "his-kpong-dam-1982",
           "his-native-jurisdiction-ordinance-1883",
+          "wrd-my-enemies-are-not-god-stores",
           "clo-akyekyedee-akyi",
           "clo-efie-mmosea",
           "clo-ahwedepo",
@@ -8003,7 +8184,8 @@
           "lif-emmanuel-mate-kole",
           "lif-azzu-mate-kole-ii",
           "lif-e-r-t-madjitey",
-          "crf-cedi-beads"
+          "crf-cedi-beads",
+          "crf-global-mamas-krobo-beads"
         ],
         "about": [
           "wri-huber-krobo",
@@ -8161,6 +8343,7 @@
           "food-songor-salt",
           "food-volta-clam",
           "plc-fort-kongenstein",
+          "plc-nkyinkyim-museum",
           "sto-dangme-the-journey-from-same-to-the-krobo-mountain",
           "sto-ada-the-crocodile-bridge-and-kole-the-hunter",
           "rec-2013-radio-ada-songor-lagoon",
@@ -9269,7 +9452,8 @@
         "lif-ndewura-jakpa",
         "lng-gonja",
         "pln-sawla",
-        "pln-damongo"
+        "pln-damongo",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -9445,6 +9629,7 @@
           "kng-northern-territories-protectorate",
           "crf-smock-weaving",
           "crf-daboya",
+          "crf-daboya-yendi-yarn-dyeing",
           "nat-hooded-vulture",
           "nat-elephant",
           "nat-baobab",
@@ -9637,6 +9822,9 @@
           "art-dagbani-understanding",
           "art-dagbani-wisdom",
           "fest-guinea-fowl-bazaar",
+          "fest-fugu-experience",
+          "fest-northern-arts-and-rhythms",
+          "fest-bizung-music-festival",
           "rhy-damba-mangli",
           "rhy-zambalantong",
           "rhy-ayiko-tora",
@@ -9917,6 +10105,9 @@
           "mus-bizung-school",
           "mus-jinjeling",
           "mus-traditional-womens-music",
+          "mus-dagbon-hiplife",
+          "mus-blackstone",
+          "mus-nangbanyini",
           "flm-azali",
           "flm-radio-savannah",
           "flm-simli-radio",
@@ -9951,6 +10142,8 @@
           "crf-northern-leatherwork",
           "crf-blacksmithing",
           "crf-shea-butter-making",
+          "crf-daboya-yendi-yarn-dyeing",
+          "crf-tamale",
           "nat-baobab",
           "nat-shea-tree",
           "nat-kola-tree",
@@ -10019,6 +10212,11 @@
           "arc-dagomba-round-compound",
           "prs-lahabali-tsunu",
           "prs-bureau-of-ghana-languages",
+          "scn-mabilgu",
+          "scn-foto4change",
+          "nbh-old-fadama",
+          "nbh-tamale-central",
+          "nbh-tamale-zongo",
           "nam-dag-mon",
           "nam-dag-fri",
           "nam-dag-sun",
@@ -10085,6 +10283,7 @@
           "mus-abu-sadiq",
           "mus-alhaji-ibrahim-abdulai",
           "mus-abubakari-lunna",
+          "mus-sirina-issah",
           "lif-naa-gbewaa",
           "lif-afa-ajura",
           "lif-aliu-mahama",
@@ -10457,7 +10656,8 @@
           "lng-nanuni",
           "his-konkomba-nanumba-clash-1981",
           "pln-bimbilla",
-          "pln-chamba"
+          "pln-chamba",
+          "nbh-old-fadama"
         ],
         "memberOf": [
           "spt-abdul-rasheed-saminu",
@@ -11530,6 +11730,7 @@
           "prv-kkb-ungoo-naachin",
           "prv-kkb-gmalgmal",
           "kng-chereponi",
+          "his-old-fadama-evictions",
           "pln-pawa",
           "pln-mozio",
           "pln-temaa",
@@ -11609,6 +11810,7 @@
           "pln-nakpanduri",
           "pln-garinkuka",
           "pln-boaterigu",
+          "nbh-old-fadama",
           "nam-konkomba-proverbial",
           "nam-konkomba-uwumbor",
           "nam-konkomba-dp",
@@ -11789,7 +11991,8 @@
         "kng-chereponi",
         "lng-mampruli",
         "lng-anufo",
-        "kng-gonja"
+        "kng-gonja",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -12039,6 +12242,7 @@
           "kng-kaleo",
           "kng-nadowli",
           "crf-smock-weaving",
+          "crf-loho",
           "nat-royal-python",
           "nat-leopard",
           "nat-tortoise",
@@ -12335,7 +12539,8 @@
         "fest-damba",
         "lng-mampruli",
         "lng-dagbani",
-        "lng-dagaare"
+        "lng-dagaare",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -12406,6 +12611,7 @@
           "kng-northern-territories-protectorate",
           "kng-wechiau",
           "crf-shea-butter-making",
+          "crf-loho",
           "nat-shea-tree",
           "nat-wechiau-hippo-sanctuary",
           "nat-gbele-resource-reserve",
@@ -12983,7 +13189,8 @@
         "ppl-hausa-zongo",
         "pln-madina",
         "pln-accra",
-        "pln-kumasi"
+        "pln-kumasi",
+        "nbh-madina"
       ],
       "sources": [
         {
@@ -13147,8 +13354,12 @@
           "fest-kurubi",
           "fest-prang-maulid",
           "mus-see-is-believing",
+          "his-nima-maamobi-redevelopment-1972",
           "pln-zongo-macheri",
-          "pln-masaka"
+          "pln-masaka",
+          "nbh-kumasi-zongo",
+          "nbh-aboabo-kumasi",
+          "nbh-tamale-zongo"
         ],
         "practisedBy": [
           "fest-eid-ul-fitr-ghana",
@@ -13194,6 +13405,7 @@
           "trn-slogan-allah-baka-lada",
           "trn-slogan-alhamdu-lillah",
           "mus-folk-music-of-ghana",
+          "mus-vip",
           "gam-dambe",
           "kng-magajia",
           "kng-sarkin-zongo",
@@ -13209,11 +13421,19 @@
           "wrd-zongo",
           "wrd-wanzam",
           "wrd-sakora",
+          "wrd-wayo",
           "pln-adabraka",
           "pln-sabon-zongo",
           "pln-tudu",
           "pln-nima",
           "pln-madina",
+          "nbh-adabraka",
+          "nbh-nima",
+          "nbh-sabon-zongo",
+          "nbh-tudu",
+          "nbh-madina",
+          "nbh-tamale-central",
+          "nbh-kawukudi",
           "nam-hausa-sun",
           "nam-hausa-mon",
           "nam-hausa-tue",
@@ -13242,6 +13462,8 @@
           "nam-hausa-boyi"
         ],
         "memberOf": [
+          "mus-onipa-nua",
+          "mus-kirani-ayat",
           "lif-osman-sharubutu",
           "lif-ahmad-bamba"
         ],
@@ -13281,7 +13503,8 @@
         "ppl-ga",
         "pln-jamestown",
         "plc-brazil-house",
-        "pln-accra"
+        "pln-accra",
+        "nbh-james-town"
       ],
       "sources": [
         {
@@ -13312,11 +13535,14 @@
           "ppl-lebanese",
           "ppl-indians",
           "ppl-kru",
-          "arc-tabom-afro-brazilian-house"
+          "arc-tabom-afro-brazilian-house",
+          "nbh-james-town"
         ],
         "practisedBy": [
           "plc-jamestown-usshertown",
           "plc-brazil-house",
+          "nbh-usshertown",
+          "nbh-adabraka",
           "nam-tabom-names"
         ],
         "about": [
@@ -14219,7 +14445,8 @@
           "ppl-agogo",
           "ppl-suma",
           "ppl-fodzoku",
-          "fest-odwira-akyi-adae-kese"
+          "fest-odwira-akyi-adae-kese",
+          "dia-st-john-akwamu-insurrection-1733"
         ],
         "practisedBy": [
           "plc-adomi-bridge",
@@ -14915,6 +15142,7 @@
           "fest-gomoa-two-weeks"
         ],
         "practisedBy": [
+          "fest-gomoa-easter-carnival",
           "plc-pentecost-convention-centre",
           "plc-mozano",
           "flm-radio-peace",
@@ -16767,7 +16995,8 @@
         "lng-kantosi",
         "pln-sandema",
         "lng-buli",
-        "lng-paasaal"
+        "lng-paasaal",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -16840,7 +17069,8 @@
         "lng-safaliba",
         "pln-damongo",
         "lng-dagbani",
-        "lng-hanga"
+        "lng-hanga",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -17012,7 +17242,9 @@
           "ppl-fulani",
           "ppl-yoruba",
           "pln-mognori",
-          "pln-yefri"
+          "pln-yefri",
+          "nbh-kumasi-zongo",
+          "nbh-tamale-zongo"
         ],
         "memberOf": [
           "lif-yennenga",
@@ -17021,6 +17253,7 @@
         "practisedBy": [
           "crf-smock-weaving",
           "lng-moore",
+          "nbh-aboabo-kumasi",
           "nam-mossi-wende-plea",
           "nam-mossi-wende-trust",
           "nam-mossi-wende-power",
@@ -17231,6 +17464,8 @@
           "mus-kologo",
           "mus-alostmen-kologo",
           "mus-1000-can-die",
+          "mus-frafra-gospel",
+          "mus-alogte-oho",
           "dnc-dia",
           "kng-bolgatanga",
           "kng-bongo",
@@ -17240,6 +17475,7 @@
           "crf-northern-leatherwork",
           "crf-sirigu",
           "crf-bolgatanga",
+          "crf-bolga-straw-preparation",
           "lng-farefare",
           "pln-pwalugu",
           "arc-bolgatanga-library",
@@ -17250,8 +17486,13 @@
           "mus-ayuune-sule",
           "mus-stevo-atambire",
           "mus-amodo-akadumah",
+          "mus-florence-adooni",
+          "mus-linda-ayupuka",
+          "mus-francis-ayamga",
           "lif-captain-yaba",
-          "crf-swopa"
+          "crf-swopa",
+          "crf-baba-tree",
+          "crf-tradeaid-bawemas"
         ]
       }
     },
@@ -17346,7 +17587,8 @@
         "ppl-gonja",
         "ppl-kantosi",
         "pln-kintampo",
-        "lng-dyula"
+        "lng-dyula",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -17472,6 +17714,7 @@
           "lng-hausa",
           "lng-fulfulde",
           "clo-zaba",
+          "nbh-nima",
           "nam-fulani-visitor",
           "nam-fulani-migration",
           "nam-fulani-munyi",
@@ -17522,7 +17765,8 @@
         "lng-kasem",
         "lng-nankani",
         "pln-zabrama",
-        "pln-babator"
+        "pln-babator",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -17627,6 +17871,8 @@
           "rec-aodl-eid-parade-kumasi-2011",
           "crf-alata-samina-soap",
           "his-aliens-compliance-order-1969",
+          "nbh-james-town",
+          "nbh-adabraka",
           "nam-yoruba-twins",
           "nam-yoruba-after-twins",
           "nam-yoruba-alabi",
@@ -18017,7 +18263,8 @@
           "ppl-kpedze",
           "ppl-taviefe",
           "pln-hodzoga",
-          "pln-tokokoe-abudi"
+          "pln-tokokoe-abudi",
+          "nbh-ho-divisions"
         ],
         "practisedBy": [
           "plc-ho-central-market",
@@ -19055,7 +19302,9 @@
         "pln-ussher-town",
         "pln-jamestown",
         "pln-accra",
-        "kng-akwamu"
+        "kng-akwamu",
+        "nbh-usshertown",
+        "nbh-james-town"
       ],
       "sources": [
         {
@@ -19081,6 +19330,7 @@
       "url": "https://ghanacommons.org/peoples/ga-mashie/",
       "linkedFrom": {
         "practisedBy": [
+          "fest-ga-homowo-carnival",
           "prv-ga-yoo-enyo",
           "prv-ga-shuo-yeee",
           "prv-ga-mo-kane",
@@ -19127,7 +19377,12 @@
           "his-plague-1908",
           "pln-accra",
           "pln-jamestown",
-          "pln-ussher-town"
+          "pln-ussher-town",
+          "nbh-james-town",
+          "nbh-usshertown",
+          "nbh-james-town-fishing-harbour",
+          "nbh-korle-gonno",
+          "nbh-kaneshie"
         ],
         "memberOf": [
           "mus-epixode",
@@ -19199,7 +19454,8 @@
           "ppl-osu",
           "ppl-teshie",
           "fest-afrimi-la-abese",
-          "arc-international-trade-fair-accra"
+          "arc-international-trade-fair-accra",
+          "nbh-abese-la"
         ],
         "practisedBy": [
           "sto-osu-the-lost-bead-and-the-fowls-gizzard",
@@ -19217,7 +19473,9 @@
           "crf-figurative-coffins",
           "lng-ga",
           "pln-la",
-          "pln-legon"
+          "pln-legon",
+          "nbh-madina",
+          "nbh-cantonments-burma-camp"
         ],
         "memberOf": [
           "lif-ako-adjei",
@@ -19295,7 +19553,8 @@
         "related": [
           "ppl-osudoku",
           "ppl-ga-mashie",
-          "ppl-la"
+          "ppl-la",
+          "nbh-osu"
         ],
         "practisedBy": [
           "plc-osu-night-market",
@@ -19383,11 +19642,19 @@
       "linkedFrom": {
         "related": [
           "ppl-la",
-          "ppl-nungua"
+          "ppl-nungua",
+          "nbh-teshie"
         ],
         "practisedBy": [
           "rec-2017-hello-mensah-teshie",
           "cus-ga-twin-rites",
+          "flm-da-jasper",
+          "flm-bright-obeng",
+          "flm-salvation",
+          "flm-farkira",
+          "flm-ca-wisely",
+          "flm-hk-matthias",
+          "flm-nii-bi-ashitey",
           "dnc-kpashimo",
           "kng-ga-state",
           "kng-teshie",
@@ -19462,7 +19729,8 @@
         "related": [
           "ppl-teshie",
           "ppl-tema",
-          "fest-yeleyeli-nungua"
+          "fest-yeleyeli-nungua",
+          "nbh-nungua"
         ],
         "practisedBy": [
           "rec-nungua-kpledzoo-2019",
@@ -19509,7 +19777,8 @@
         "pln-tema-manhean",
         "his-tema-harbour-1961",
         "pln-tema",
-        "fest-homowo"
+        "fest-homowo",
+        "nbh-tema-manhean"
       ],
       "sources": [
         {
@@ -19541,7 +19810,8 @@
           "arc-theodore-clerk",
           "arc-constantinos-doxiadis",
           "arc-tema-new-town",
-          "mny-tema-harbour-stamps-1962"
+          "mny-tema-harbour-stamps-1962",
+          "nbh-tema-manhean"
         ],
         "practisedBy": [
           "sto-ningo-bokete-lawe-and-the-war-over-salt",
@@ -19553,7 +19823,8 @@
           "lng-ga",
           "his-tema-harbour-1961",
           "pln-tema",
-          "pln-tema-manhean"
+          "pln-tema-manhean",
+          "nbh-ashaiman"
         ],
         "about": [
           "wri-ncce-cultural-practices-women"
@@ -19628,7 +19899,8 @@
           "his-swedish-gold-coast",
           "his-holmes-expedition-1664",
           "pln-cape-coast",
-          "mny-gold-coast-ackey"
+          "mny-gold-coast-ackey",
+          "nbh-cape-coast-asafo-quarters"
         ],
         "memberOf": [
           "lif-philip-quaque",
@@ -19712,7 +19984,8 @@
           "his-battle-of-elmina-1625",
           "his-battle-of-elmina-1781",
           "pln-elmina",
-          "mny-manillas"
+          "mny-manillas",
+          "scn-makai"
         ]
       }
     },
@@ -20725,7 +20998,8 @@
         "kng-gonja",
         "kng-agona",
         "pln-kenyasi",
-        "fest-foyawoo"
+        "fest-foyawoo",
+        "dia-cudjoe"
       ],
       "sources": [
         {
@@ -22433,7 +22707,8 @@
         "ppl-asogli",
         "ppl-klikor",
         "kng-klikor",
-        "pln-kpeve"
+        "pln-kpeve",
+        "nbh-ho-divisions"
       ],
       "sources": [
         {
@@ -22786,7 +23061,8 @@
         "ppl-indians",
         "ppl-hausa-zongo",
         "ppl-tabom",
-        "pln-accra"
+        "pln-accra",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -23701,7 +23977,8 @@
         "ppl-kpedze",
         "ppl-mepe",
         "fest-avazorli",
-        "pln-botoku"
+        "pln-botoku",
+        "dia-prince-klaas"
       ],
       "sources": [
         {

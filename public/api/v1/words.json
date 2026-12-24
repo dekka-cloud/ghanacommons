@@ -4,8 +4,8 @@
   "license": "CC BY-SA 4.0 / CC0 (see individual record sources)",
   "version": "v1",
   "collection": "words",
-  "count": 241,
-  "generatedAt": "2026-12-24T01:31:50.306Z",
+  "count": 346,
+  "generatedAt": "2026-12-24T16:29:31.547Z",
   "data": [
     {
       "id": "wrd-chale",
@@ -145,7 +145,8 @@
         "fest-chale-wote",
         "lng-ghanaian-english",
         "pln-jamestown",
-        "pln-accra"
+        "pln-accra",
+        "nbh-james-town"
       ],
       "sources": [
         {
@@ -179,7 +180,8 @@
       "url": "https://ghanacommons.org/words/charley-wote/",
       "linkedFrom": {
         "related": [
-          "wrd-chale"
+          "wrd-chale",
+          "scn-accra-dot-alt"
         ]
       }
     },
@@ -344,7 +346,7 @@
       "catalogCode": "GH-WRD-007",
       "name": "Ei!",
       "kind": "Word",
-      "summary": "Ei! is the exclamation Ghanaians use for surprise, disbelief or alarm, often all at once, as in 'Ei! The price has gone up again?' All About Accra counts it among the words heard every day in Accra, and pairs it with chale in 'Ei, chale' for surprise or sympathy. The blog Indigenous Foreigner notes that a trader who says 'ei' while haggling is surprised at how low the offer is. Roger Blench's dictionary of Ghanaian English records the related yeiii! for surprise at discovering something, which he traces to Twi.",
+      "summary": "Ei! is the exclamation Ghanaians use for surprise, disbelief or alarm, often all at once, as in 'Ei! The price has gone up again?' All About Accra counts it among the words heard every day in Accra, and pairs it with chale in 'Ei, chale' for surprise or sympathy. The blog Indigenous Foreigner notes that a trader who says 'ei' while haggling is surprised at how low the offer is. Roger Blench's dictionary of Ghanaian English records the related yeiii! for surprise at discovering something, which he traces to Twi. The blog Slangs By Ghanaians also spells it eii, eyy or eih, as in 'Eyy, ECG turn on our lights'.",
       "relatedIds": [
         "wrd-chale",
         "wrd-aba",
@@ -378,7 +380,19 @@
           "url": "https://rogerblench.info/files/language/english/ghana%20english%20dictionary.pdf",
           "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
           "year": "2006"
+        },
+        {
+          "title": "14 popular Ghanaian slangs and their meanings",
+          "institution": "Slangs By Ghanaians",
+          "url": "https://slangsbyghanaians.blogspot.com/2020/09/14-popular-ghanaian-slangs-and-their.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
         }
+      ],
+      "otherNames": [
+        "Eii",
+        "Eyy",
+        "Eih"
       ],
       "url": "https://ghanacommons.org/words/ei/",
       "linkedFrom": {
@@ -586,7 +600,8 @@
           "wrd-abrokyire",
           "wrd-obibini",
           "wrd-broni-wawu",
-          "wrd-kwasi-broni"
+          "wrd-kwasi-broni",
+          "wrd-oyibo"
         ]
       }
     },
@@ -694,8 +709,11 @@
       "url": "https://ghanacommons.org/words/broni-wawu/",
       "linkedFrom": {
         "related": [
+          "crf-kantamanto-upcycling",
           "wrd-obroni",
-          "wrd-fos"
+          "wrd-fos",
+          "scn-or-foundation",
+          "scn-obroni-wawu-october"
         ]
       }
     },
@@ -819,7 +837,8 @@
         "related": [
           "his-dumsor-crisis",
           "wrd-light",
-          "wrd-off"
+          "wrd-off",
+          "wrd-anas"
         ]
       }
     },
@@ -864,7 +883,8 @@
         "Tro-tro",
         "Tro tro",
         "Troski",
-        "Trosky"
+        "Trosky",
+        "Troskey"
       ],
       "kind": "Word",
       "era": "In print from 1973",
@@ -918,11 +938,19 @@
           "url": "https://theculturetrip.com/africa/ghana/articles/20-slang-words-that-will-make-you-sound-like-a-ghanaian",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
+        },
+        {
+          "title": "10 Ghanaian Pidgin English slangs and their meanings",
+          "institution": "Slangs By Ghanaians",
+          "url": "https://slangsbyghanaians.blogspot.com/2020/09/10-ghanaian-pidgin-english-slangs-and.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
         }
       ],
       "url": "https://ghanacommons.org/words/trotro/",
       "linkedFrom": {
         "related": [
+          "rec-commons-trotro-eastern-region-2020",
           "wrd-mate",
           "wrd-ewomu",
           "wrd-climb",
@@ -1079,6 +1107,7 @@
       "url": "https://ghanacommons.org/words/chop/",
       "linkedFrom": {
         "related": [
+          "trn-slogan-one-man-no-chop",
           "wrd-chop-bar",
           "wrd-chop-money",
           "wrd-chop-box",
@@ -1087,7 +1116,9 @@
           "wrd-cho",
           "wrd-you-are-invited",
           "wrd-chop-time",
-          "wrd-how-muchee-you-chop"
+          "wrd-how-muchee-you-chop",
+          "wrd-bele-ful",
+          "wrd-monki-de-wok"
         ]
       }
     },
@@ -1137,7 +1168,8 @@
       "url": "https://ghanacommons.org/words/chop-bar/",
       "linkedFrom": {
         "related": [
-          "wrd-chop"
+          "wrd-chop",
+          "wrd-dont-mind-your-wife-chop-bar"
         ]
       }
     },
@@ -2095,7 +2127,7 @@
       "peopleIds": [
         "ppl-ga"
       ],
-      "summary": "Jie, also written gyie, means to remove or take away in student pidgin, as in 'jie the table' (remove the table). The 2018 study of student speech at the University of Mines and Technology recorded it as a Ga word. The blog Slangs By Ghanaians gives jie with rec as slang for resembling someone.",
+      "summary": "Jie, also written gyie, means to remove or take away in student pidgin, as in 'jie the table' (remove the table). The 2018 study of student speech at the University of Mines and Technology recorded it as a Ga word. The blog Slangs By Ghanaians gives jie with rec as slang for resembling someone. Slangs By Ghanaians also gives jie for withdrawing money.",
       "words": [
         {
           "term": "jie",
@@ -2128,7 +2160,8 @@
       "linkedFrom": {
         "related": [
           "wrd-gbeke",
-          "wrd-gbele"
+          "wrd-gbele",
+          "wrd-rec"
         ]
       }
     },
@@ -2205,7 +2238,8 @@
           "wrd-paa",
           "wrd-koraa",
           "wrd-big-big",
-          "wrd-chao"
+          "wrd-chao",
+          "wrd-shommie"
         ]
       }
     },
@@ -2551,10 +2585,12 @@
       "url": "https://ghanacommons.org/words/galamsey/",
       "linkedFrom": {
         "related": [
+          "crf-bolga-straw-preparation",
           "his-galamsey",
           "wrd-kalabule",
           "wrd-galamseyer",
-          "wrd-sand-winning"
+          "wrd-sand-winning",
+          "scn-pure-wata-zine"
         ]
       }
     },
@@ -2650,7 +2686,7 @@
       ],
       "kind": "Word",
       "era": "In print from 1987",
-      "summary": "A burger, often spelt borga or boga, is a Ghanaian who lives abroad or has come back from abroad, especially one who shows off the money and style of life overseas. Culture Trip says anyone coming home by air may be teased as a borga. Roger Blench's dictionary of Ghanaian English describes the bogah as a flashy wheeler-dealer with gold chains and baggy trousers.",
+      "summary": "A burger, often spelt borga or boga, is a Ghanaian who lives abroad or has come back from abroad, especially one who shows off the money and style of life overseas. Culture Trip says anyone coming home by air may be teased as a borga. Roger Blench's dictionary of Ghanaian English describes the bogah as a flashy wheeler-dealer with gold chains and baggy trousers. Slangs By Ghanaians notes that borga is also a friendly way to address a close friend.",
       "body": [
         "The word is usually traced to the German city of Hamburg, home to many Ghanaians. Blench gives the source as Hamburg, and Time Out Accra says it comes from 'hamburger', after residents of Hamburg. The Oxford English Dictionary, which added burger as a West African English noun in December 2024, lists English hamburger as its etymon and dates its earliest evidence to 1987, in the writing of K. Fosu-Mensah. The same root gave burger highlife, the music made by Ghanaian musicians in Germany."
       ],
@@ -2688,6 +2724,13 @@
           "url": "https://theculturetrip.com/africa/ghana/articles/20-slang-words-that-will-make-you-sound-like-a-ghanaian",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2025"
+        },
+        {
+          "title": "14 popular Ghanaian slangs and their meanings",
+          "institution": "Slangs By Ghanaians",
+          "url": "https://slangsbyghanaians.blogspot.com/2020/09/14-popular-ghanaian-slangs-and-their.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
         }
       ],
       "url": "https://ghanacommons.org/words/burger/",
@@ -2866,7 +2909,8 @@
           "wrd-uncle",
           "wrd-maame",
           "wrd-brother",
-          "wrd-reduce"
+          "wrd-reduce",
+          "wrd-mommie"
         ]
       }
     },
@@ -2979,7 +3023,8 @@
       "linkedFrom": {
         "related": [
           "wrd-uncle",
-          "wrd-maame"
+          "wrd-maame",
+          "wrd-mommie"
         ]
       }
     },
@@ -4080,7 +4125,12 @@
       "relatedIds": [
         "lng-ghanaian-english"
       ],
-      "url": "https://ghanacommons.org/words/as-for/"
+      "url": "https://ghanacommons.org/words/as-for/",
+      "linkedFrom": {
+        "related": [
+          "wrd-dier"
+        ]
+      }
     },
     {
       "id": "wrd-vex",
@@ -4343,7 +4393,12 @@
       "relatedIds": [
         "lng-ghanaian-english"
       ],
-      "url": "https://ghanacommons.org/words/comm-centre/"
+      "url": "https://ghanacommons.org/words/comm-centre/",
+      "linkedFrom": {
+        "related": [
+          "wrd-psalm-27-comm-and-barbering-salon"
+        ]
+      }
     },
     {
       "id": "wrd-pass-out",
@@ -4885,7 +4940,8 @@
       "linkedFrom": {
         "related": [
           "wrd-chamber-and-hall",
-          "wrd-boys-quarters"
+          "wrd-boys-quarters",
+          "scn-compound-house-gallery"
         ]
       }
     },
@@ -5318,7 +5374,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/words/akpeteshie/"
+      "url": "https://ghanacommons.org/words/akpeteshie/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-akpeteshie-seller"
+        ]
+      }
     },
     {
       "id": "wrd-pure-water",
@@ -5342,7 +5403,12 @@
           "year": "2026"
         }
       ],
-      "url": "https://ghanacommons.org/words/pure-water/"
+      "url": "https://ghanacommons.org/words/pure-water/",
+      "linkedFrom": {
+        "related": [
+          "scn-pure-wata-zine"
+        ]
+      }
     },
     {
       "id": "wrd-polytank",
@@ -5783,8 +5849,12 @@
       "url": "https://ghanacommons.org/words/kayayei/",
       "linkedFrom": {
         "related": [
+          "crf-tarn-weaving",
           "wrd-head-pad",
-          "wrd-borla"
+          "wrd-borla",
+          "scn-or-foundation",
+          "scn-mabilgu",
+          "scn-kuoro-earth-and-dinnani"
         ]
       }
     },
@@ -5816,7 +5886,8 @@
         "cus-hausa-zongo-madandala",
         "lng-ghanaian-english",
         "pln-accra",
-        "lng-hausa"
+        "lng-hausa",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -5834,7 +5905,13 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/zongo/"
+      "url": "https://ghanacommons.org/words/zongo/",
+      "linkedFrom": {
+        "related": [
+          "nbh-nima",
+          "nbh-sabon-zongo"
+        ]
+      }
     },
     {
       "id": "wrd-ayekoo",
@@ -5940,6 +6017,7 @@
       "url": "https://ghanacommons.org/words/konkonsa/",
       "linkedFrom": {
         "related": [
+          "trn-slogan-atea-bisa",
           "wrd-dzi-wo-fie-asem"
         ]
       }
@@ -6691,7 +6769,12 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/hmmm/"
+      "url": "https://ghanacommons.org/words/hmmm/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-mese-hmm"
+        ]
+      }
     },
     {
       "id": "wrd-eye-asem",
@@ -7219,7 +7302,13 @@
           "year": "2006"
         }
       ],
-      "url": "https://ghanacommons.org/words/rastah/"
+      "url": "https://ghanacommons.org/words/rastah/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-raster-man",
+          "scn-natural-hair-movement"
+        ]
+      }
     },
     {
       "id": "wrd-up-and-down",
@@ -7571,7 +7660,12 @@
       "relatedIds": [
         "lng-ghanaian-english"
       ],
-      "url": "https://ghanacommons.org/words/bele/"
+      "url": "https://ghanacommons.org/words/bele/",
+      "linkedFrom": {
+        "related": [
+          "wrd-bele-ful"
+        ]
+      }
     },
     {
       "id": "wrd-belle",
@@ -7941,7 +8035,8 @@
         }
       ],
       "relatedIds": [
-        "pln-accra"
+        "pln-accra",
+        "mus-fokn-bois"
       ],
       "url": "https://ghanacommons.org/words/feeli-feeli/"
     },
@@ -8102,7 +8197,13 @@
       "relatedIds": [
         "pln-accra"
       ],
-      "url": "https://ghanacommons.org/words/skin-pain/"
+      "url": "https://ghanacommons.org/words/skin-pain/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-eye-wo-ya",
+          "wrd-peyn"
+        ]
+      }
     },
     {
       "id": "wrd-saa",
@@ -8186,7 +8287,13 @@
           "year": "2013"
         }
       ],
-      "url": "https://ghanacommons.org/words/borla/"
+      "url": "https://ghanacommons.org/words/borla/",
+      "linkedFrom": {
+        "related": [
+          "wrd-bola",
+          "scn-kanta-keepers"
+        ]
+      }
     },
     {
       "id": "wrd-mek",
@@ -8292,6 +8399,7 @@
       "url": "https://ghanacommons.org/words/kenkey-word/",
       "linkedFrom": {
         "related": [
+          "trn-slogan-maame-dokonoo",
           "wrd-fufu-word",
           "wrd-banku-word"
         ]
@@ -8531,6 +8639,3485 @@
         }
       ],
       "url": "https://ghanacommons.org/words/hiplife-word/"
+    },
+    {
+      "id": "wrd-stubborn-academy",
+      "catalogCode": "GH-WRD-257",
+      "name": "Stubborn Academy",
+      "otherNames": [],
+      "kind": "Phrase",
+      "era": "2022",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Stubborn Academy is a mocking name for people who leave things to the eleventh hour. It began with a tweet, 'Stubborn Academy. Cheers', that Sam Nartey George, the MP for Ningo-Prampram, posted on 30 July 2022 about the crowds who rushed to re-register their SIM cards only as each deadline closed.",
+      "body": [
+        "George had campaigned against the SIM re-registration exercise, and the deadlines were extended several times. GhanaWeb counted the phrase among the slangs of 2022 and noted that the rapper Medikal has a song with the same title."
+      ],
+      "words": [],
+      "relatedIds": [
+        "mus-medikal",
+        "lng-ghanaian-english"
+      ],
+      "sources": [
+        {
+          "title": "Stubborn Academy, 'sika mpɛ dede' and other popular slangs that trended in 2022",
+          "institution": "GhanaWeb",
+          "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Stubborn-Academy-sika-mp-dede-and-other-popular-slangs-that-trended-in-2022-1687187",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2022"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/stubborn-academy/"
+    },
+    {
+      "id": "wrd-sika-mpe-dede",
+      "catalogCode": "GH-WRD-258",
+      "name": "Sika mpɛ dede",
+      "otherNames": [
+        "L'argent n'aime pas le bruit",
+        "Money does not like noise"
+      ],
+      "kind": "Saying",
+      "era": "2022",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Sika mpɛ dede, money does not like noise, became a catchphrase after President Nana Akufo-Addo's address to the nation on 30 October 2022, at the height of that year's economic hardship. He gave it first in French, 'l'argent n'aime pas le bruit', and then in Twi, arguing that where there is unrest money will not be found and that a currency talked down will go down.",
+      "body": [
+        "GhanaWeb reported that people took the phrase up for praise and for mockery, that variations on the French form were among the most used sayings of the year, and that a song was made from the words."
+      ],
+      "words": [
+        {
+          "term": "sika mpɛ dede",
+          "meaning": "money does not like noise",
+          "language": "Akan"
+        },
+        {
+          "term": "l'argent n'aime pas le bruit",
+          "meaning": "money does not like noise",
+          "language": "French"
+        }
+      ],
+      "relatedIds": [
+        "lif-nana-akufo-addo",
+        "lng-french",
+        "wrd-fellow-ghanaians"
+      ],
+      "sources": [
+        {
+          "title": "Stubborn Academy, 'sika mpɛ dede' and other popular slangs that trended in 2022",
+          "institution": "GhanaWeb",
+          "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Stubborn-Academy-sika-mp-dede-and-other-popular-slangs-that-trended-in-2022-1687187",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2022"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/sika-mpe-dede/",
+      "linkedFrom": {
+        "related": [
+          "wrd-fellow-ghanaians"
+        ]
+      }
+    },
+    {
+      "id": "wrd-wei",
+      "catalogCode": "GH-WRD-259",
+      "name": "Wei",
+      "otherNames": [],
+      "kind": "Word",
+      "era": "2022",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Wei is the exclamation the actor and broadcaster Akrobeto uses before he teases someone on The Real News, his comic news show on UTV. In 2022 it spread on Twitter as a way to open a joke at someone's expense.",
+      "body": [],
+      "words": [],
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "Stubborn Academy, 'sika mpɛ dede' and other popular slangs that trended in 2022",
+          "institution": "GhanaWeb",
+          "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Stubborn-Academy-sika-mp-dede-and-other-popular-slangs-that-trended-in-2022-1687187",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2022"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/wei/"
+    },
+    {
+      "id": "wrd-wotowoto",
+      "catalogCode": "GH-WRD-260",
+      "name": "Wotowoto",
+      "otherNames": [],
+      "kind": "Word",
+      "era": "2022",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Wotowoto came to Ghana from Nigeria, where it means plenty or in abundance. In Ghana in 2022 it was used mostly in threats of a thorough beating, as in 'I will beat you, wotowoto'.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "lng-ghanaian-pidgin"
+      ],
+      "sources": [
+        {
+          "title": "Stubborn Academy, 'sika mpɛ dede' and other popular slangs that trended in 2022",
+          "institution": "GhanaWeb",
+          "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Stubborn-Academy-sika-mp-dede-and-other-popular-slangs-that-trended-in-2022-1687187",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2022"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/wotowoto/"
+    },
+    {
+      "id": "wrd-papa-no",
+      "catalogCode": "GH-WRD-261",
+      "name": "Papa no",
+      "otherNames": [],
+      "kind": "Phrase",
+      "era": "2020",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Papa no is Twi for 'that man' or 'the man'. In 2020 it became the code name for a man at the centre of a social media quarrel between the singer Mzbel and the actress Tracey Boakye, and from there it came to mean a sugar daddy, an older man who spends money on a younger woman.",
+      "body": [],
+      "words": [
+        {
+          "term": "papa no",
+          "meaning": "that man, the man",
+          "language": "Akan"
+        }
+      ],
+      "relatedIds": [
+        "lng-asante-twi"
+      ],
+      "sources": [
+        {
+          "title": "Newly discovered words of 2020 that joined the Ghanaian dictionary",
+          "institution": "GhanaWeb",
+          "url": "https://www.ghanaweb.com/GhanaHomePage/entertainment/Newly-discovered-words-of-2020-that-joined-the-Ghanaian-dictionary-1142930",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/papa-no/"
+    },
+    {
+      "id": "wrd-kumerica",
+      "catalogCode": "GH-WRD-262",
+      "name": "Kumerica",
+      "otherNames": [
+        "Kumerican"
+      ],
+      "kind": "Word",
+      "era": "2020",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [],
+      "summary": "Kumerica joins Kumasi and America. Young musicians in Kumasi coined it in the middle of 2020, and it grew into a movement whose followers, and people from the Ashanti Region generally, were called Kumericans, with mock flags, banknotes and cloths of their own.",
+      "body": [
+        "A paper on the Kumasi back-slang Keshey describes that slang as a passport to membership of the Kumerica society that the city's young people hope to create."
+      ],
+      "words": [],
+      "relatedIds": [
+        "pln-kumasi",
+        "mus-asakaa",
+        "wrd-keshey",
+        "kng-asante"
+      ],
+      "sources": [
+        {
+          "title": "Newly discovered words of 2020 that joined the Ghanaian dictionary",
+          "institution": "GhanaWeb",
+          "url": "https://www.ghanaweb.com/GhanaHomePage/entertainment/Newly-discovered-words-of-2020-that-joined-the-Ghanaian-dictionary-1142930",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        },
+        {
+          "title": "Negotiating culture, identity and language through the 'Keshey' verlan: the perspectives of the youth in Kumasi, by Yegblemenawo and others (abstract)",
+          "institution": "53rd Annual Conference on African Linguistics, University of California San Diego",
+          "url": "https://acal53.ucsd.edu/file/abstract/th-1/Yegblemenawo_Yegblemenawo_Yegblemenawo_and_Novieto.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "url": "https://ghanacommons.org/words/kumerica/",
+      "linkedFrom": {
+        "related": [
+          "wrd-keshey"
+        ]
+      }
+    },
+    {
+      "id": "wrd-flip-flop",
+      "catalogCode": "GH-WRD-263",
+      "name": "Flip-flop",
+      "otherNames": [],
+      "kind": "Word",
+      "era": "2020",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Flip-flop became a political jibe after the elections of 7 December 2020. Elvis Afriyie Ankrah, the NDC's director of elections, kept saying at a press conference that the party would 'flip' seats held by the NPP, and the NPP answered by adding 'flop'.",
+      "body": [
+        "GhanaWeb reported that the word then came to stand for the two main parties together."
+      ],
+      "words": [],
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "Newly discovered words of 2020 that joined the Ghanaian dictionary",
+          "institution": "GhanaWeb",
+          "url": "https://www.ghanaweb.com/GhanaHomePage/entertainment/Newly-discovered-words-of-2020-that-joined-the-Ghanaian-dictionary-1142930",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/flip-flop/"
+    },
+    {
+      "id": "wrd-yagyae",
+      "catalogCode": "GH-WRD-264",
+      "name": "Yagyae",
+      "otherNames": [],
+      "kind": "Word",
+      "era": "2020",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Yagyae is Twi for 'we have stopped'. A few weeks before Christmas 2020 it trended on Ghanaian Twitter as people listed habits, many of them in relationships, that they meant to give up in the new year.",
+      "body": [],
+      "words": [
+        {
+          "term": "yagyae",
+          "meaning": "we have stopped",
+          "language": "Akan"
+        }
+      ],
+      "relatedIds": [
+        "lng-asante-twi"
+      ],
+      "sources": [
+        {
+          "title": "Newly discovered words of 2020 that joined the Ghanaian dictionary",
+          "institution": "GhanaWeb",
+          "url": "https://www.ghanaweb.com/GhanaHomePage/entertainment/Newly-discovered-words-of-2020-that-joined-the-Ghanaian-dictionary-1142930",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/yagyae/"
+    },
+    {
+      "id": "wrd-fellow-ghanaians",
+      "catalogCode": "GH-WRD-265",
+      "name": "Fellow Ghanaians",
+      "otherNames": [],
+      "kind": "Phrase",
+      "era": "2020",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Fellow Ghanaians was how President Nana Akufo-Addo opened his addresses on Covid-19 during the lockdown of March and April 2020. People took it up as a greeting and a joke, and before each broadcast the phrase would trend on social media.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "lif-nana-akufo-addo",
+        "wrd-sika-mpe-dede",
+        "lng-ghanaian-english"
+      ],
+      "sources": [
+        {
+          "title": "Newly discovered words of 2020 that joined the Ghanaian dictionary",
+          "institution": "GhanaWeb",
+          "url": "https://www.ghanaweb.com/GhanaHomePage/entertainment/Newly-discovered-words-of-2020-that-joined-the-Ghanaian-dictionary-1142930",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/fellow-ghanaians/",
+      "linkedFrom": {
+        "related": [
+          "wrd-sika-mpe-dede"
+        ]
+      }
+    },
+    {
+      "id": "wrd-la-hustle",
+      "catalogCode": "GH-WRD-266",
+      "name": "La hustle",
+      "otherNames": [
+        "La wu"
+      ],
+      "kind": "Phrase",
+      "era": "2020",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "La hustle and la wu are said together: la hustle means you have to work hard and la wu means you are finished, as in 'La Hustle nyE saa La Wu', work hard or else you are dead. GhanaWeb reported in 2020 that the terms were older but that the rapper Medikal had made them prominent with his song La Hustle.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "mus-medikal"
+      ],
+      "sources": [
+        {
+          "title": "Newly discovered words of 2020 that joined the Ghanaian dictionary",
+          "institution": "GhanaWeb",
+          "url": "https://www.ghanaweb.com/GhanaHomePage/entertainment/Newly-discovered-words-of-2020-that-joined-the-Ghanaian-dictionary-1142930",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/la-hustle/"
+    },
+    {
+      "id": "wrd-sco-pa-tu-manaa",
+      "catalogCode": "GH-WRD-267",
+      "name": "Sco pa tu manaa",
+      "otherNames": [
+        "Sco pa tu mana"
+      ],
+      "kind": "Phrase",
+      "era": "2019",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Sco pa tu manaa is a line with no fixed meaning from the verse the hiplife musician Patapaa delivered on Daavi Ne Ba, a song by the Volta Region musician Kawoula Biov released in April 2019. That year it became an internet meme around the world after the Nigerian singer Mr Eazi posted Patapaa's verse from the video on Instagram.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "mus-patapaa"
+      ],
+      "sources": [
+        {
+          "title": "Sco pa tu mana: how Patapaa became a global internet meme",
+          "institution": "Pulse Ghana",
+          "url": "https://www.pulse.com.gh/story/sco-pa-tu-mana-how-patapaa-became-a-global-internet-meme-2024080708193915153",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2019"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/sco-pa-tu-manaa/"
+    },
+    {
+      "id": "wrd-apicki",
+      "catalogCode": "GH-WRD-268",
+      "name": "Apicki",
+      "otherNames": [],
+      "kind": "Word",
+      "era": "2024",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Apicki is said of something that has worked out. BBC News Pidgin listed it among the slang that trended in Ghana in 2024 and traced it to King Paluta's song Apicki.",
+      "body": [],
+      "words": [],
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "Slangs wey trend for social media and street for 2024",
+          "institution": "BBC News Pidgin",
+          "url": "https://www.bbc.com/pidgin/articles/clyvjz9jgpjo",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2024"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/apicki/"
+    },
+    {
+      "id": "wrd-jejereje",
+      "catalogCode": "GH-WRD-269",
+      "name": "Jejereje",
+      "otherNames": [],
+      "kind": "Word",
+      "era": "2024",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Jejereje means cup of tea, in the sense of something to one's taste. It came into use in 2024 from Stonebwoy's song of that name, according to BBC News Pidgin's round-up of the year's slang.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "mus-stonebwoy"
+      ],
+      "sources": [
+        {
+          "title": "Slangs wey trend for social media and street for 2024",
+          "institution": "BBC News Pidgin",
+          "url": "https://www.bbc.com/pidgin/articles/clyvjz9jgpjo",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2024"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/jejereje/"
+    },
+    {
+      "id": "wrd-wo-ko-ho-ko-ye-den",
+      "catalogCode": "GH-WRD-270",
+      "name": "Wo kɔ hɔ kɔ yɛ dɛn?",
+      "otherNames": [
+        "WKHKYD",
+        "Wo k) h) k) y3 den?"
+      ],
+      "kind": "Phrase",
+      "era": "2022 to 2023",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Wo kɔ hɔ kɔ yɛ dɛn? is Twi for 'what did you go there to do?' or 'who sent you there?', said in the spirit of 'I told you so' to someone in trouble for being in the wrong place. Over Christmas 2022 a TikTok video warning iPhone owners to take care when going out turned it into the hashtag #WKHKYD, and by February 2023 it was printed on T-shirts and had been made into a song.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "lng-asante-twi"
+      ],
+      "sources": [
+        {
+          "title": "WKHKYD? Probably the popular question asked so far in Ghana",
+          "institution": "Ghana News Online",
+          "url": "https://ghananewsonline.com.gh/wkhkyd-probably-the-popular-question-asked-so-far-in-ghana",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2023"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/wo-ko-ho-ko-ye-den/"
+    },
+    {
+      "id": "wrd-anas",
+      "catalogCode": "GH-WRD-271",
+      "name": "To anas",
+      "otherNames": [
+        "Anas-anas",
+        "Do an anas",
+        "Anased"
+      ],
+      "kind": "Word",
+      "era": "2015",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "To anas means to go undercover, after the investigative journalist Anas Aremeyaw Anas. Writing for the BBC in September 2015, when his latest exposé had gripped Ghana, Elizabeth Ohene listed the forms in use: to anas-anas is to record in secret, to do an anas is to wear a disguise, and to be anased is to be caught in the act.",
+      "body": [
+        "Ohene put the word beside dumsor as an example of Ghanaians making a joke of their troubles, and added that to have someone exposed taking bribes was to give them the full 'Anas Aremeyaw Anas'."
+      ],
+      "words": [],
+      "relatedIds": [
+        "prs-anas-aremeyaw-anas",
+        "prs-elizabeth-ohene",
+        "wrd-dumsor"
+      ],
+      "sources": [
+        {
+          "title": "Letter from Africa: Ghana's fondness for creative language, by Elizabeth Ohene",
+          "institution": "BBC News",
+          "url": "https://www.bbc.co.uk/news/world-africa-34336319",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2015"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/anas/"
+    },
+    {
+      "id": "wrd-taflatse",
+      "catalogCode": "GH-WRD-272",
+      "name": "Taflatse",
+      "otherNames": [],
+      "kind": "Word",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Taflatse is a word that lets a speaker get away with most insults without sounding crude. Elizabeth Ohene described it in a 2010 BBC letter on the ways Ghanaians insult one another.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "wrd-i-do-beg-your-pardon",
+        "prs-elizabeth-ohene"
+      ],
+      "sources": [
+        {
+          "title": "African viewpoint: flying insults, by Elizabeth Ohene",
+          "institution": "BBC News",
+          "url": "https://www.bbc.com/news/10207572",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2010"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/taflatse/",
+      "linkedFrom": {
+        "related": [
+          "wrd-i-do-beg-your-pardon"
+        ]
+      }
+    },
+    {
+      "id": "wrd-i-do-beg-your-pardon",
+      "catalogCode": "GH-WRD-273",
+      "name": "I do beg your pardon, with the greatest respect, you are a fool",
+      "otherNames": [],
+      "kind": "Phrase",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "This is the reply of a provoked person who wants to insult someone without sounding offensive: the courtesy comes first and the insult last. Elizabeth Ohene called it the most famous example of the polite insult in a 2010 BBC letter.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "wrd-taflatse",
+        "prs-elizabeth-ohene",
+        "lng-ghanaian-english"
+      ],
+      "sources": [
+        {
+          "title": "African viewpoint: flying insults, by Elizabeth Ohene",
+          "institution": "BBC News",
+          "url": "https://www.bbc.com/news/10207572",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2010"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/i-do-beg-your-pardon/",
+      "linkedFrom": {
+        "related": [
+          "wrd-taflatse"
+        ]
+      }
+    },
+    {
+      "id": "wrd-world-bank-of-the-ndc",
+      "catalogCode": "GH-WRD-274",
+      "name": "World Bank of the NDC",
+      "otherNames": [],
+      "kind": "Phrase",
+      "era": "By 2016",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [],
+      "summary": "The World Bank of the NDC is a nickname for the Volta Region, which has voted solidly for the National Democratic Congress. Elizabeth Ohene explained it in a 2016 BBC letter on the parables of that year's campaign.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "wrd-beautiful-bride",
+        "prs-elizabeth-ohene"
+      ],
+      "sources": [
+        {
+          "title": "Masked meanings: deciphering Ghana's campaign parables, by Elizabeth Ohene",
+          "institution": "BBC News",
+          "url": "https://www.bbc.com/news/world-africa-38029660",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2016"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/world-bank-of-the-ndc/",
+      "linkedFrom": {
+        "related": [
+          "wrd-beautiful-bride"
+        ]
+      }
+    },
+    {
+      "id": "wrd-beautiful-bride",
+      "catalogCode": "GH-WRD-275",
+      "name": "A beautiful bride, waiting for the best suitor",
+      "otherNames": [],
+      "kind": "Saying",
+      "era": "2016",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [],
+      "summary": "A leading chief of the Volta Region said this to an opposition party leader during the 2016 campaign, meaning that the region was not committed to any party. He added that it was not 'that loyal housewife whose husband only came home when he was hungry'.",
+      "body": [
+        "Elizabeth Ohene wrote that chiefs, who may not take part in party politics, speak to politicians in parables and proverbs, and that working out what a chief means had become a full-time undertaking."
+      ],
+      "words": [],
+      "relatedIds": [
+        "wrd-world-bank-of-the-ndc",
+        "prs-elizabeth-ohene"
+      ],
+      "sources": [
+        {
+          "title": "Masked meanings: deciphering Ghana's campaign parables, by Elizabeth Ohene",
+          "institution": "BBC News",
+          "url": "https://www.bbc.com/news/world-africa-38029660",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2016"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/beautiful-bride/",
+      "linkedFrom": {
+        "related": [
+          "wrd-world-bank-of-the-ndc"
+        ]
+      }
+    },
+    {
+      "id": "wrd-mommie",
+      "catalogCode": "GH-WRD-276",
+      "name": "Mommie",
+      "otherNames": [],
+      "kind": "Word",
+      "era": "By 2010",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Mommie is what strangers in Ghana call any older woman, which Elizabeth Ohene glossed in 2010 as 'hey, you old woman without a name'. The counterpart for men is 'old man', which a president's staff call him whatever his age.",
+      "body": [
+        "Ohene also pointed out that chiefs' titles are words for grandparents: Nana, borne by Akan chiefs, means grandparent and Togbe, borne by Ewe chiefs, means grandfather, so even an 18-year-old chief becomes a Togbe, a Naa, a Nii, a Nana or a Mama."
+      ],
+      "words": [],
+      "relatedIds": [
+        "wrd-old-lady",
+        "wrd-aunty",
+        "prs-elizabeth-ohene"
+      ],
+      "sources": [
+        {
+          "title": "African viewpoint: old mommies, by Elizabeth Ohene",
+          "institution": "BBC News",
+          "url": "http://news.bbc.co.uk/2/hi/africa/8553948.stm",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2010"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/mommie/"
+    },
+    {
+      "id": "wrd-agbamekanu",
+      "catalogCode": "GH-WRD-277",
+      "name": "Agbamekanu",
+      "otherNames": [],
+      "kind": "Word",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "summary": "Agbamekanu is the present a traveller is expected to bring home for the people waiting there. Elizabeth Ohene, who comes from Abutia, wrote in 2022 that as children they demanded it whenever her mother came back from anywhere, even from the market or a church meeting.",
+      "body": [
+        "She counted it among words going out of fashion and thought it dated from a time when travel was not an everyday matter. Whole roadside economies grew from the custom: travellers to the Volta Region bought bread and abolo at Atimpoku and Sogakope, those going west bought bread at Mankessim, and Nsawam called itself the bread capital of the world."
+      ],
+      "words": [
+        {
+          "term": "agbamekanu",
+          "meaning": "travel present",
+          "language": "Ewe"
+        }
+      ],
+      "relatedIds": [
+        "lng-ewe",
+        "pln-nsawam",
+        "prs-elizabeth-ohene",
+        "pln-sogakope",
+        "kng-mankessim",
+        "kng-abutia"
+      ],
+      "sources": [
+        {
+          "title": "The words gone out of fashion, by Elizabeth Ohene",
+          "institution": "Graphic Online",
+          "url": "https://www.graphic.com.gh/features/elizabeth-ohene/the-words-gone-out-of-fashion.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2022"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/agbamekanu/"
+    },
+    {
+      "id": "wrd-rawlings-chain",
+      "catalogCode": "GH-WRD-278",
+      "name": "Rawlings chain",
+      "otherNames": [
+        "Rawlings necklace",
+        "Rawlings coat"
+      ],
+      "kind": "Phrase",
+      "era": "1982 to 1983",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Rawlings chain was the name Ghanaians gave to collarbones that showed through hunger in the economic collapse and famine of the early 1980s under Jerry Rawlings. By December 1988 the New York Times reported that street talk in Accra had moved on to 'Rawlings coats', meaning prominent bellies.",
+      "body": [
+        "An essay by Colton for Democracy in Africa calls them Rawlings necklaces and ties them to the decline of 1982, when GDP fell by 7.2 per cent, while the historian Tracy Mensah used the name in 2025 for a paper on the famine of 1983."
+      ],
+      "words": [],
+      "relatedIds": [
+        "lif-jerry-rawlings",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "In Ghana, the leader at full sail",
+          "institution": "The New York Times",
+          "url": "http://www.nytimes.com/1988/12/11/world/in-ghana-the-leader-at-full-sail.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "1988"
+        },
+        {
+          "title": "J.J. Rawlings: a man for all seasons?, by Colton",
+          "institution": "Democracy in Africa",
+          "url": "http://democracyinafrica.org/wp-content/uploads/2020/12/Colton-J.J.-Rawlings-A-Man-For-All-Seasons.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        },
+        {
+          "title": "Rawlings' chain: famine and the long 1983 in Ghana, by Tracy Mensah (conference abstract)",
+          "institution": "Business History Conference",
+          "url": "https://thebhc.org/abstract/90180",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2025"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/rawlings-chain/"
+    },
+    {
+      "id": "wrd-lafa",
+      "catalogCode": "GH-WRD-279",
+      "name": "Lafa",
+      "otherNames": [
+        "LAFA",
+        "Locally acquired foreign accent",
+        "Slurring"
+      ],
+      "kind": "Word",
+      "era": "1990s",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Lafa stands for locally acquired foreign accent, a way of speaking also called slurring, in which young Ghanaians copy American speech, often without having been to the United States. Shoba's 2013 study in World Englishes dates it to the 1990s and found tertiary students torn about it: speakers bid to belong to a wider world but risk being called fake.",
+      "body": [
+        "The Guardian reported the same year that lafa could be heard in Accra's bars, hotels, schools and taxis, with replies such as 'No, I go weg small' to 'Chaley, you chop?', and that older Ghanaians who prized British speech disliked it."
+      ],
+      "words": [],
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "sources": [
+        {
+          "title": "'Locally acquired foreign accent' (LAFA) in contemporary Ghana, by Shoba (abstract)",
+          "institution": "World Englishes, Wiley Online Library",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/weng.12021",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2013"
+        },
+        {
+          "title": "Ghana's youth go weg big for lafa",
+          "institution": "The Guardian",
+          "url": "https://www.theguardian.com/world/2013/mar/06/ghana-slang-lafa-big",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2013"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/lafa/",
+      "linkedFrom": {
+        "related": [
+          "wrd-go-slow"
+        ]
+      }
+    },
+    {
+      "id": "wrd-quench",
+      "catalogCode": "GH-WRD-280",
+      "name": "Quench",
+      "otherNames": [
+        "Kwench",
+        "Go quench"
+      ],
+      "kind": "Word",
+      "era": "In print from 1992",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "In Ghanaian Pidgin, quench, which Amoako wrote kwench, stretches 'put out' to mean stop and suffer, as in 'If yu no yus yo hed, yu go kwench' (if you don't use your brains, you'll suffer). The Guardian reported in 2013 that 'go quench' meant to die.",
+      "body": [
+        "The two sources differ: Amoako's speakers in 1992 used it for stopping a programme and for the wealthy who will one day suffer, while the Guardian heard it as a word for death."
+      ],
+      "words": [
+        {
+          "term": "yu go kwench",
+          "meaning": "you will suffer",
+          "language": "Ghanaian Pidgin English"
+        }
+      ],
+      "relatedIds": [
+        "lng-ghanaian-pidgin",
+        "wri-amoako-ghanaian-pidgin-english-1992"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian Pidgin English: in search of diachronic, synchronic, and sociolinguistic evidence, by Joe K. Y. B. Amoako",
+          "institution": "University of Florida dissertation, digitised by the Internet Archive",
+          "url": "https://archive.org/details/ghanaianpidginen00amoa",
+          "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
+          "year": "1992"
+        },
+        {
+          "title": "Ghana's youth go weg big for lafa",
+          "institution": "The Guardian",
+          "url": "https://www.theguardian.com/world/2013/mar/06/ghana-slang-lafa-big",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2013"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/quench/",
+      "linkedFrom": {
+        "related": [
+          "wrd-wayo"
+        ]
+      }
+    },
+    {
+      "id": "wrd-go-slow",
+      "catalogCode": "GH-WRD-281",
+      "name": "Go-slow",
+      "otherNames": [],
+      "kind": "Word",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "A go-slow is a traffic jam. The Guardian quoted a schoolboy's complaint in 2013, 'I was held in a go-slow, man', among examples of Accra street speech.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "lng-ghanaian-english",
+        "wrd-lafa",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "Ghana's youth go weg big for lafa",
+          "institution": "The Guardian",
+          "url": "https://www.theguardian.com/world/2013/mar/06/ghana-slang-lafa-big",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2013"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/go-slow/"
+    },
+    {
+      "id": "wrd-keshey",
+      "catalogCode": "GH-WRD-282",
+      "name": "Keshey",
+      "otherNames": [
+        "Saka",
+        "Keshey verlan"
+      ],
+      "kind": "Word",
+      "era": "2021",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Keshey, also called Saka, is a back-slang of young people in Kumasi in which speakers swap the first and last sounds of Twi and English words; Saka is kasa, to speak, turned round. MyJoyOnline reported in November 2021 that it was spreading through the city's high schools and among supporters at the National Science and Maths Quiz.",
+      "body": [
+        "A student told JoyNews that people in Accra speak Pidgin, so Kumasi wanted a language of its own. The same reversal gave Kumasi drill its name: the DJ and producer Rabby Jones told the BBC that he shouted out 'asakaa', kasa backwards, one midnight while Jay Bahd rapped over a drill beat.",
+        "A paper for the 53rd Annual Conference on African Linguistics found that school pupils in Kumasi were choosing Keshey over Pidgin and that it marks membership of the Kumerica scene."
+      ],
+      "words": [
+        {
+          "term": "kasa",
+          "meaning": "to speak",
+          "language": "Akan"
+        }
+      ],
+      "relatedIds": [
+        "pln-kumasi",
+        "mus-asakaa",
+        "wrd-kumerica",
+        "lng-asante-twi",
+        "cus-nsmq",
+        "lng-ghanaian-english",
+        "pln-accra",
+        "mus-jay-bahd",
+        "mus-asakaa-boys"
+      ],
+      "sources": [
+        {
+          "title": "Keshey: the new slang spreading through high schools in Kumasi",
+          "institution": "MyJoyOnline",
+          "url": "https://www.myjoyonline.com/keshey-the-new-slang-spreading-through-high-schools-in-kumasi",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        },
+        {
+          "title": "Negotiating culture, identity and language through the 'Keshey' verlan: the perspectives of the youth in Kumasi, by Yegblemenawo and others (abstract)",
+          "institution": "53rd Annual Conference on African Linguistics, University of California San Diego",
+          "url": "https://acal53.ucsd.edu/file/abstract/th-1/Yegblemenawo_Yegblemenawo_Yegblemenawo_and_Novieto.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Asakaa: how drill music found a new home in Ghana",
+          "institution": "BBC News",
+          "url": "https://www.bbc.co.uk/news/world-africa-60794059",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2022"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/keshey/",
+      "linkedFrom": {
+        "related": [
+          "wrd-kumerica"
+        ]
+      }
+    },
+    {
+      "id": "wrd-vee",
+      "catalogCode": "GH-WRD-283",
+      "name": "Vee",
+      "otherNames": [],
+      "kind": "Word",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Vee means to visit in Ghanaian Pidgin and is used mostly among young men, as in 'Adey go vee Sheila come' (I am going to visit Sheila).",
+      "body": [],
+      "words": [
+        {
+          "term": "vee",
+          "meaning": "to visit",
+          "language": "Ghanaian Pidgin English"
+        }
+      ],
+      "relatedIds": [
+        "lng-ghanaian-pidgin"
+      ],
+      "sources": [
+        {
+          "title": "8 Ghanaian Pidgin English slangs",
+          "institution": "Slangs By Ghanaians",
+          "url": "https://slangsbyghanaians.wordpress.com/2021/01/12/8-ghanaian-pidgin-english-slangs",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/vee/"
+    },
+    {
+      "id": "wrd-yawa",
+      "catalogCode": "GH-WRD-284",
+      "name": "Yawa",
+      "otherNames": [],
+      "kind": "Word",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Yawa is an embarrassment or a disgraceful situation, and as a verb it means to embarrass someone. Slangs By Ghanaians gives 'Charley, Kobby really yawa the boy' (dude, Kobby really embarrassed the boy).",
+      "body": [],
+      "words": [
+        {
+          "term": "yawa",
+          "meaning": "embarrassment; to embarrass",
+          "language": "Ghanaian Pidgin English"
+        }
+      ],
+      "relatedIds": [
+        "lng-ghanaian-pidgin"
+      ],
+      "sources": [
+        {
+          "title": "8 Ghanaian Pidgin English slangs",
+          "institution": "Slangs By Ghanaians",
+          "url": "https://slangsbyghanaians.wordpress.com/2021/01/12/8-ghanaian-pidgin-english-slangs",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/yawa/"
+    },
+    {
+      "id": "wrd-tron",
+      "catalogCode": "GH-WRD-285",
+      "name": "Tron",
+      "otherNames": [
+        "Trɔn"
+      ],
+      "kind": "Word",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Tron means hard, and of a person wicked, as in 'Your head tron ohh' said to someone who will not share his food. Slangs By Ghanaians suggests it comes from 'strong' and links it to the Twi 'woti yɛ din', your head is hard, which means you are wicked.",
+      "body": [],
+      "words": [
+        {
+          "term": "tron",
+          "meaning": "hard; wicked",
+          "language": "Ghanaian Pidgin English"
+        }
+      ],
+      "relatedIds": [
+        "lng-ghanaian-pidgin"
+      ],
+      "sources": [
+        {
+          "title": "8 Ghanaian Pidgin English slangs",
+          "institution": "Slangs By Ghanaians",
+          "url": "https://slangsbyghanaians.wordpress.com/2021/01/12/8-ghanaian-pidgin-english-slangs",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/tron/"
+    },
+    {
+      "id": "wrd-don",
+      "catalogCode": "GH-WRD-286",
+      "name": "Don",
+      "otherNames": [],
+      "kind": "Word",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Don means to wear in Ghanaian Pidgin and is used mostly by men, as in 'Wey shadda she don?' (what dress did she wear?). Slangs By Ghanaians notes that it is a different word from the Nigerian slang don.",
+      "body": [],
+      "words": [
+        {
+          "term": "don",
+          "meaning": "to wear",
+          "language": "Ghanaian Pidgin English"
+        }
+      ],
+      "relatedIds": [
+        "lng-ghanaian-pidgin"
+      ],
+      "sources": [
+        {
+          "title": "8 Ghanaian Pidgin English slangs",
+          "institution": "Slangs By Ghanaians",
+          "url": "https://slangsbyghanaians.wordpress.com/2021/01/12/8-ghanaian-pidgin-english-slangs",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/don/"
+    },
+    {
+      "id": "wrd-move-to",
+      "catalogCode": "GH-WRD-287",
+      "name": "Move to",
+      "otherNames": [],
+      "kind": "Phrase",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "To move to someone is to make a romantic approach, as in 'Be like he dey move to my sisto' (looks like he's making a move on my sister). It can also mean to irritate someone.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "lng-ghanaian-pidgin"
+      ],
+      "sources": [
+        {
+          "title": "8 Ghanaian Pidgin English slangs",
+          "institution": "Slangs By Ghanaians",
+          "url": "https://slangsbyghanaians.wordpress.com/2021/01/12/8-ghanaian-pidgin-english-slangs",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/move-to/"
+    },
+    {
+      "id": "wrd-rec",
+      "catalogCode": "GH-WRD-288",
+      "name": "Rec",
+      "otherNames": [],
+      "kind": "Word",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Rec means to resemble someone, as in 'Your glasses dey make you dey rec somebody wey be serious' (your glasses make you look like someone serious). Slangs By Ghanaians treats it as interchangeable with jie.",
+      "body": [],
+      "words": [
+        {
+          "term": "rec",
+          "meaning": "to resemble",
+          "language": "Ghanaian Pidgin English"
+        }
+      ],
+      "relatedIds": [
+        "wrd-jie",
+        "lng-ghanaian-pidgin"
+      ],
+      "sources": [
+        {
+          "title": "8 Ghanaian Pidgin English slangs",
+          "institution": "Slangs By Ghanaians",
+          "url": "https://slangsbyghanaians.wordpress.com/2021/01/12/8-ghanaian-pidgin-english-slangs",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/rec/"
+    },
+    {
+      "id": "wrd-bost",
+      "catalogCode": "GH-WRD-289",
+      "name": "Bost",
+      "otherNames": [],
+      "kind": "Word",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Bost means to steal, as in 'dem bost my cell' (my phone was stolen) after a trip to Circle in Accra. In 'my mind bost' or 'brain bost' it means to be amazed.",
+      "body": [],
+      "words": [
+        {
+          "term": "bost",
+          "meaning": "to steal; to be amazed",
+          "language": "Ghanaian Pidgin English"
+        }
+      ],
+      "relatedIds": [
+        "lng-ghanaian-pidgin",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "8 Ghanaian Pidgin English slangs",
+          "institution": "Slangs By Ghanaians",
+          "url": "https://slangsbyghanaians.wordpress.com/2021/01/12/8-ghanaian-pidgin-english-slangs",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2021"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/bost/"
+    },
+    {
+      "id": "wrd-nibbies",
+      "catalogCode": "GH-WRD-290",
+      "name": "Nibbies",
+      "otherNames": [],
+      "kind": "Word",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Nibbies are things or stuff in Ghanaian Pidgin, as in 'Charley, where my nibbies dey?' (friend, where are my things?).",
+      "body": [],
+      "words": [
+        {
+          "term": "nibbies",
+          "meaning": "things, stuff",
+          "language": "Ghanaian Pidgin English"
+        }
+      ],
+      "relatedIds": [
+        "lng-ghanaian-pidgin"
+      ],
+      "sources": [
+        {
+          "title": "10 Ghanaian Pidgin English slangs and their meanings",
+          "institution": "Slangs By Ghanaians",
+          "url": "https://slangsbyghanaians.blogspot.com/2020/09/10-ghanaian-pidgin-english-slangs-and.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/nibbies/"
+    },
+    {
+      "id": "wrd-medo",
+      "catalogCode": "GH-WRD-291",
+      "name": "Medo",
+      "otherNames": [],
+      "kind": "Word",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Medo is medicine, both the drug and the university course, as in 'Sheila dey tear medo for uni' (Sheila is studying medicine at university).",
+      "body": [],
+      "words": [
+        {
+          "term": "medo",
+          "meaning": "medicine",
+          "language": "Ghanaian Pidgin English"
+        }
+      ],
+      "relatedIds": [
+        "lng-ghanaian-pidgin"
+      ],
+      "sources": [
+        {
+          "title": "10 Ghanaian Pidgin English slangs and their meanings",
+          "institution": "Slangs By Ghanaians",
+          "url": "https://slangsbyghanaians.blogspot.com/2020/09/10-ghanaian-pidgin-english-slangs-and.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/medo/"
+    },
+    {
+      "id": "wrd-eleff-queer",
+      "catalogCode": "GH-WRD-292",
+      "name": "Eleff queer",
+      "otherNames": [],
+      "kind": "Phrase",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Eleff queer means almost, to miss something by a little, as in 'Eleff queer na achop lotto' (I almost won the lottery).",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "lng-ghanaian-pidgin"
+      ],
+      "sources": [
+        {
+          "title": "10 Ghanaian Pidgin English slangs and their meanings",
+          "institution": "Slangs By Ghanaians",
+          "url": "https://slangsbyghanaians.blogspot.com/2020/09/10-ghanaian-pidgin-english-slangs-and.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/eleff-queer/"
+    },
+    {
+      "id": "wrd-bola",
+      "catalogCode": "GH-WRD-293",
+      "name": "Bola",
+      "otherNames": [],
+      "kind": "Word",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Bola means big or huge in Ghanaian Pidgin, as in 'The guy ein stomach bola oo' (the guy's stomach is really big).",
+      "body": [
+        "Bola is also a spelling of borla, rubbish, a different word from Ga."
+      ],
+      "words": [
+        {
+          "term": "bola",
+          "meaning": "big",
+          "language": "Ghanaian Pidgin English"
+        }
+      ],
+      "relatedIds": [
+        "lng-ghanaian-pidgin",
+        "wrd-borla"
+      ],
+      "sources": [
+        {
+          "title": "10 Ghanaian Pidgin English slangs and their meanings",
+          "institution": "Slangs By Ghanaians",
+          "url": "https://slangsbyghanaians.blogspot.com/2020/09/10-ghanaian-pidgin-english-slangs-and.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/bola/"
+    },
+    {
+      "id": "wrd-shommie",
+      "catalogCode": "GH-WRD-294",
+      "name": "Shommie",
+      "otherNames": [],
+      "kind": "Word",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Shommie is perfume, a word used mostly by men, as in 'Charley, your shommie dey smell nice waa' (friend, your perfume smells really nice).",
+      "body": [],
+      "words": [
+        {
+          "term": "shommie",
+          "meaning": "perfume",
+          "language": "Ghanaian Pidgin English"
+        }
+      ],
+      "relatedIds": [
+        "lng-ghanaian-pidgin",
+        "wrd-waa"
+      ],
+      "sources": [
+        {
+          "title": "10 Ghanaian Pidgin English slangs and their meanings",
+          "institution": "Slangs By Ghanaians",
+          "url": "https://slangsbyghanaians.blogspot.com/2020/09/10-ghanaian-pidgin-english-slangs-and.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/shommie/"
+    },
+    {
+      "id": "wrd-gally",
+      "catalogCode": "GH-WRD-295",
+      "name": "Gally",
+      "otherNames": [],
+      "kind": "Word",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Gally means to walk, as in 'My money fini. Adey gally go house' (my money is finished, so I'm walking home).",
+      "body": [],
+      "words": [
+        {
+          "term": "gally",
+          "meaning": "to walk",
+          "language": "Ghanaian Pidgin English"
+        }
+      ],
+      "relatedIds": [
+        "lng-ghanaian-pidgin"
+      ],
+      "sources": [
+        {
+          "title": "10 Ghanaian Pidgin English slangs and their meanings",
+          "institution": "Slangs By Ghanaians",
+          "url": "https://slangsbyghanaians.blogspot.com/2020/09/10-ghanaian-pidgin-english-slangs-and.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/gally/"
+    },
+    {
+      "id": "wrd-gyemi",
+      "catalogCode": "GH-WRD-296",
+      "name": "Gyemi",
+      "otherNames": [],
+      "kind": "Word",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Gyemi means to slip out of a situation cleverly, as in 'We see say the boss dey come norr wey we gyemi' (when we saw our boss coming, we got away).",
+      "body": [],
+      "words": [
+        {
+          "term": "gyemi",
+          "meaning": "to escape cleverly",
+          "language": "Ghanaian Pidgin English"
+        }
+      ],
+      "relatedIds": [
+        "lng-ghanaian-pidgin"
+      ],
+      "sources": [
+        {
+          "title": "10 Ghanaian Pidgin English slangs and their meanings",
+          "institution": "Slangs By Ghanaians",
+          "url": "https://slangsbyghanaians.blogspot.com/2020/09/10-ghanaian-pidgin-english-slangs-and.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/gyemi/"
+    },
+    {
+      "id": "wrd-trabo",
+      "catalogCode": "GH-WRD-297",
+      "name": "Trabo",
+      "otherNames": [],
+      "kind": "Word",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Trabo is a pair of trousers in Ghanaian Pidgin, as in 'Kweku, where my black trabo dey?'.",
+      "body": [],
+      "words": [
+        {
+          "term": "trabo",
+          "meaning": "trousers",
+          "language": "Ghanaian Pidgin English"
+        }
+      ],
+      "relatedIds": [
+        "lng-ghanaian-pidgin"
+      ],
+      "sources": [
+        {
+          "title": "10 Ghanaian Pidgin English slangs and their meanings",
+          "institution": "Slangs By Ghanaians",
+          "url": "https://slangsbyghanaians.blogspot.com/2020/09/10-ghanaian-pidgin-english-slangs-and.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/trabo/"
+    },
+    {
+      "id": "wrd-ong",
+      "catalogCode": "GH-WRD-298",
+      "name": "Ong?",
+      "otherNames": [
+        "Ohn?"
+      ],
+      "kind": "Word",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Ong?, also written ohn?, is a questioning sound added to the end of a sentence, as in 'Social and Studies? You think I'm a fool ong?', or said alone as a reply. Slangs By Ghanaians notes that it is heard far more than it is written.",
+      "body": [],
+      "words": [],
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "14 popular Ghanaian slangs and their meanings",
+          "institution": "Slangs By Ghanaians",
+          "url": "https://slangsbyghanaians.blogspot.com/2020/09/14-popular-ghanaian-slangs-and-their.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/ong/"
+    },
+    {
+      "id": "wrd-d-for-daben",
+      "catalogCode": "GH-WRD-299",
+      "name": "D for daben?",
+      "otherNames": [
+        "D for dabɛn?",
+        "D for dab3n?"
+      ],
+      "kind": "Phrase",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "D for daben? is a social media comment meaning 'when will it be my turn?', left under other people's pictures of holidays, possessions or romance. Dabɛn is Twi for when, so the phrase plays on 'W for when', and Slangs By Ghanaians calls it Ghana's answer to 'God when?'.",
+      "body": [],
+      "words": [
+        {
+          "term": "dabɛn",
+          "meaning": "when",
+          "language": "Akan"
+        }
+      ],
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "14 popular Ghanaian slangs and their meanings",
+          "institution": "Slangs By Ghanaians",
+          "url": "https://slangsbyghanaians.blogspot.com/2020/09/14-popular-ghanaian-slangs-and-their.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/d-for-daben/"
+    },
+    {
+      "id": "wrd-herh",
+      "catalogCode": "GH-WRD-300",
+      "name": "Herh",
+      "otherNames": [],
+      "kind": "Word",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Herh is an interjection with no English equivalent. It puts weight on what follows, serves as a sharp call from an older person to a younger one ('Herh! Come here'), and, drawn out, shows surprise or admiration.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "sources": [
+        {
+          "title": "14 popular Ghanaian slangs and their meanings",
+          "institution": "Slangs By Ghanaians",
+          "url": "https://slangsbyghanaians.blogspot.com/2020/09/14-popular-ghanaian-slangs-and-their.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/herh/"
+    },
+    {
+      "id": "wrd-aahn-ei",
+      "catalogCode": "GH-WRD-301",
+      "name": "Aahn ei",
+      "otherNames": [
+        "Ahn ei",
+        "Aann eii"
+      ],
+      "kind": "Phrase",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Aahn ei is a sarcastic reply to a remark the listener finds foolish or unnecessary, such as a claim that a woman belongs in the kitchen.",
+      "body": [],
+      "words": [],
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "14 popular Ghanaian slangs and their meanings",
+          "institution": "Slangs By Ghanaians",
+          "url": "https://slangsbyghanaians.blogspot.com/2020/09/14-popular-ghanaian-slangs-and-their.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/aahn-ei/"
+    },
+    {
+      "id": "wrd-meye-very-okay",
+      "catalogCode": "GH-WRD-302",
+      "name": "Meyɛ very okay",
+      "otherNames": [
+        "Mey3 very okay"
+      ],
+      "kind": "Phrase",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Meyɛ very okay mixes the Twi meyɛ, I am, with English to say 'I am very okay' when one plainly is not, for example a fan whose team has just lost.",
+      "body": [],
+      "words": [
+        {
+          "term": "meyɛ",
+          "meaning": "I am",
+          "language": "Akan"
+        }
+      ],
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "sources": [
+        {
+          "title": "14 popular Ghanaian slangs and their meanings",
+          "institution": "Slangs By Ghanaians",
+          "url": "https://slangsbyghanaians.blogspot.com/2020/09/14-popular-ghanaian-slangs-and-their.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/meye-very-okay/"
+    },
+    {
+      "id": "wrd-anaa-mebodam",
+      "catalogCode": "GH-WRD-303",
+      "name": "Anaa mebɔdam?",
+      "otherNames": [
+        "Anaa mebodam?",
+        "Anaa meebodam?"
+      ],
+      "kind": "Phrase",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Anaa mebɔdam? is Twi for 'or am I going mad?', added to a question when the speaker is unsure of it, as in a remark that one public figure looks like another.",
+      "body": [],
+      "words": [],
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "14 popular Ghanaian slangs and their meanings",
+          "institution": "Slangs By Ghanaians",
+          "url": "https://slangsbyghanaians.blogspot.com/2020/09/14-popular-ghanaian-slangs-and-their.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/anaa-mebodam/"
+    },
+    {
+      "id": "wrd-mtchew",
+      "catalogCode": "GH-WRD-304",
+      "name": "Mtchew",
+      "otherNames": [
+        "Tchew",
+        "Tsw",
+        "Mtch"
+      ],
+      "kind": "Word",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Mtchew is the sound of annoyance or anger, written in several ways, as in 'Mtchew. I don't need his help!'.",
+      "body": [],
+      "words": [],
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "14 popular Ghanaian slangs and their meanings",
+          "institution": "Slangs By Ghanaians",
+          "url": "https://slangsbyghanaians.blogspot.com/2020/09/14-popular-ghanaian-slangs-and-their.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/mtchew/"
+    },
+    {
+      "id": "wrd-wo-destroyi-the-soul-inside",
+      "catalogCode": "GH-WRD-305",
+      "name": "Wo destroyi the soul inside",
+      "otherNames": [],
+      "kind": "Phrase",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Wo destroyi the soul inside, you are destroying the soul inside, is said by onlookers to someone who is trolling another person without mercy.",
+      "body": [],
+      "words": [],
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "14 popular Ghanaian slangs and their meanings",
+          "institution": "Slangs By Ghanaians",
+          "url": "https://slangsbyghanaians.blogspot.com/2020/09/14-popular-ghanaian-slangs-and-their.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/wo-destroyi-the-soul-inside/"
+    },
+    {
+      "id": "wrd-by-heart",
+      "catalogCode": "GH-WRD-306",
+      "name": "By heart",
+      "otherNames": [],
+      "kind": "Phrase",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "In Ghanaian slang, to do something by heart is to do it carelessly or to excess: 'You really talk by heart' is said to someone who has spoken rudely, and 'You eat by heart!' to someone still hungry after three balls of banku and a plate of jollof.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "sources": [
+        {
+          "title": "14 popular Ghanaian slangs and their meanings",
+          "institution": "Slangs By Ghanaians",
+          "url": "https://slangsbyghanaians.blogspot.com/2020/09/14-popular-ghanaian-slangs-and-their.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/by-heart/"
+    },
+    {
+      "id": "wrd-dier",
+      "catalogCode": "GH-WRD-307",
+      "name": "Dier",
+      "otherNames": [
+        "Deɛ",
+        "Dierrr"
+      ],
+      "kind": "Word",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Dier, also written deɛ, adds emphasis, as in 'As for me dierrr, anything goes' or 'You dier just come'.",
+      "body": [
+        "Amoako recorded what seems to be the same Akan word as die, meaning 'as for', among the Akan loans in Ghanaian Pidgin in 1992."
+      ],
+      "words": [],
+      "relatedIds": [
+        "wrd-as-for"
+      ],
+      "sources": [
+        {
+          "title": "14 popular Ghanaian slangs and their meanings",
+          "institution": "Slangs By Ghanaians",
+          "url": "https://slangsbyghanaians.blogspot.com/2020/09/14-popular-ghanaian-slangs-and-their.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        },
+        {
+          "title": "Ghanaian Pidgin English: in search of diachronic, synchronic, and sociolinguistic evidence, by Joe K. Y. B. Amoako",
+          "institution": "University of Florida dissertation, digitised by the Internet Archive",
+          "url": "https://archive.org/details/ghanaianpidginen00amoa",
+          "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
+          "year": "1992"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/dier/"
+    },
+    {
+      "id": "wrd-soak-my-gari",
+      "catalogCode": "GH-WRD-308",
+      "name": "And so soak my gari for me",
+      "otherNames": [],
+      "kind": "Phrase",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "And so soak my gari for me is the schoolyard comeback when someone tries to put you down with 'And so what?'. The other side might hit back with 'Common gari you can't soak'.",
+      "body": [
+        "Bra Perucci listed it in 2020 among phrases Ghanaians remember from childhood, with sosket and welldodge."
+      ],
+      "words": [],
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "Take a look at these Ghanaian phrases that will never go out of style",
+          "institution": "Bra Perucci",
+          "url": "https://braperucci.africa/take-a-look-at-these-ghanaian-phrases-that-will-never-go-out-of-style",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/soak-my-gari/"
+    },
+    {
+      "id": "wrd-yes-my-toilet-paper",
+      "catalogCode": "GH-WRD-309",
+      "name": "Yes, my toilet paper",
+      "otherNames": [],
+      "kind": "Phrase",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "'Yess, my toilet paper' is the cheeky answer of someone whose name has just been called about something important, remembered as one of the most annoying replies of a Ghanaian childhood.",
+      "body": [],
+      "words": [],
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "Take a look at these Ghanaian phrases that will never go out of style",
+          "institution": "Bra Perucci",
+          "url": "https://braperucci.africa/take-a-look-at-these-ghanaian-phrases-that-will-never-go-out-of-style",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/yes-my-toilet-paper/"
+    },
+    {
+      "id": "wrd-new-wele",
+      "catalogCode": "GH-WRD-310",
+      "name": "New wele",
+      "otherNames": [],
+      "kind": "Phrase",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "New wele is new clothes or shoes, likened to wele. Anyone who wore something new to a Ghanaian school risked being teased with it.",
+      "body": [],
+      "words": [],
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "Take a look at these Ghanaian phrases that will never go out of style",
+          "institution": "Bra Perucci",
+          "url": "https://braperucci.africa/take-a-look-at-these-ghanaian-phrases-that-will-never-go-out-of-style",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/new-wele/"
+    },
+    {
+      "id": "wrd-apuskeleke",
+      "catalogCode": "GH-WRD-311",
+      "name": "Apuskeleke",
+      "otherNames": [
+        "Show your back"
+      ],
+      "kind": "Word",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Apuskeleke is a dress cut to show the back, also called 'show your back', which drew stares when it was in fashion.",
+      "body": [],
+      "words": [],
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "Take a look at these Ghanaian phrases that will never go out of style",
+          "institution": "Bra Perucci",
+          "url": "https://braperucci.africa/take-a-look-at-these-ghanaian-phrases-that-will-never-go-out-of-style",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/apuskeleke/"
+    },
+    {
+      "id": "wrd-monkey-shadow",
+      "catalogCode": "GH-WRD-312",
+      "name": "Your face like a monkey shadow",
+      "otherNames": [],
+      "kind": "Saying",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Your face like a monkey shadow is a childhood insult that Bra Perucci listed in 2020 among Ghanaian phrases that never go out of style.",
+      "body": [],
+      "words": [],
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "Take a look at these Ghanaian phrases that will never go out of style",
+          "institution": "Bra Perucci",
+          "url": "https://braperucci.africa/take-a-look-at-these-ghanaian-phrases-that-will-never-go-out-of-style",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/monkey-shadow/"
+    },
+    {
+      "id": "wrd-shigbogbo",
+      "catalogCode": "GH-WRD-313",
+      "name": "Shigbogbo",
+      "otherNames": [],
+      "kind": "Word",
+      "place": "North Kaneshie, Accra",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "Shigbogbo is North Kaneshie slang for hustling with all one's energy and paying no mind to doubters. It is the motto of the rapper D-Black and his BAM crew, who made a single and a music video of it.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "pln-kaneshie",
+        "nbh-kaneshie",
+        "mus-d-black"
+      ],
+      "sources": [
+        {
+          "title": "Ghannerisms: unique borderless expressions, by Michael O-Addo",
+          "institution": "Medium",
+          "url": "https://medium.com/@addomichael/ghannerisms-unique-borderless-expressions-59dded7fab60",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2018"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/shigbogbo/"
+    },
+    {
+      "id": "wrd-distin",
+      "catalogCode": "GH-WRD-314",
+      "name": "Distin",
+      "otherNames": [],
+      "kind": "Word",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Distin, from 'this thing', is a filler that Ghanaians of every level of education use when the right word will not come. Michael O-Addo wrote in 2018 that it had come to prominence in recent years.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "lng-ghanaian-english"
+      ],
+      "sources": [
+        {
+          "title": "Ghannerisms: unique borderless expressions, by Michael O-Addo",
+          "institution": "Medium",
+          "url": "https://medium.com/@addomichael/ghannerisms-unique-borderless-expressions-59dded7fab60",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2018"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/distin/"
+    },
+    {
+      "id": "wrd-atwitwi",
+      "catalogCode": "GH-WRD-315",
+      "name": "Atwitwi",
+      "otherNames": [],
+      "kind": "Word",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Atwitwi is spinning a car round and round for the thrill of it. Michael O-Addo heard it shouted in his secondary school dormitory, when boys ran to the windows to watch headlights circling in the dust on the park in front of Guggisberg House.",
+      "body": [
+        "O-Addo, who edited the Achimotan newsletter, also lists school words such as akpakus night for the last night before the holidays, doche for plantain, bolus for kenkey and teachus for a teacher."
+      ],
+      "words": [],
+      "relatedIds": [
+        "sch-achimota-school"
+      ],
+      "sources": [
+        {
+          "title": "Ghannerisms: unique borderless expressions, by Michael O-Addo",
+          "institution": "Medium",
+          "url": "https://medium.com/@addomichael/ghannerisms-unique-borderless-expressions-59dded7fab60",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2018"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/atwitwi/"
+    },
+    {
+      "id": "wrd-peyn",
+      "catalogCode": "GH-WRD-316",
+      "name": "Peyn",
+      "otherNames": [
+        "Pain"
+      ],
+      "kind": "Word",
+      "era": "In print from 1992",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Peyn, from 'pain', means distress and suffering in Ghanaian Pidgin and also to disturb and jealousy, as in 'I bi im de peyn mi' (that is what disturbs me), said of a boxer who would sit down to eat kenkey and let someone beat him.",
+      "body": [],
+      "words": [
+        {
+          "term": "peyn",
+          "meaning": "pain; disturb; jealousy",
+          "language": "Ghanaian Pidgin English"
+        }
+      ],
+      "relatedIds": [
+        "lng-ghanaian-pidgin",
+        "wri-amoako-ghanaian-pidgin-english-1992",
+        "wrd-skin-pain"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian Pidgin English: in search of diachronic, synchronic, and sociolinguistic evidence, by Joe K. Y. B. Amoako",
+          "institution": "University of Florida dissertation, digitised by the Internet Archive",
+          "url": "https://archive.org/details/ghanaianpidginen00amoa",
+          "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
+          "year": "1992"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/peyn/"
+    },
+    {
+      "id": "wrd-swiyt",
+      "catalogCode": "GH-WRD-317",
+      "name": "Swiyt",
+      "otherNames": [
+        "Sweet"
+      ],
+      "kind": "Word",
+      "era": "In print from 1992",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Swiyt, from 'sweet', covers pleasant, nice, enjoyable, good and swollen-headed, a spread of meanings Amoako matched with one Akan word. Speakers he recorded said of a returning boxing champion 'in hed go swiyt am' (he would become swollen-headed).",
+      "body": [],
+      "words": [
+        {
+          "term": "swiyt",
+          "meaning": "sweet, pleasant, good; swollen-headed",
+          "language": "Ghanaian Pidgin English"
+        }
+      ],
+      "relatedIds": [
+        "lng-ghanaian-pidgin",
+        "wri-amoako-ghanaian-pidgin-english-1992"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian Pidgin English: in search of diachronic, synchronic, and sociolinguistic evidence, by Joe K. Y. B. Amoako",
+          "institution": "University of Florida dissertation, digitised by the Internet Archive",
+          "url": "https://archive.org/details/ghanaianpidginen00amoa",
+          "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
+          "year": "1992"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/swiyt/"
+    },
+    {
+      "id": "wrd-kach",
+      "catalogCode": "GH-WRD-318",
+      "name": "Kach",
+      "otherNames": [
+        "Catch"
+      ],
+      "kind": "Word",
+      "era": "In print from 1992",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Kach, from 'catch', also means to be at, to reach and to be enough, as in 'Tumorow a fo kach Accra' (tomorrow I should be in Accra) and 'i no kach' (it is not enough).",
+      "body": [],
+      "words": [
+        {
+          "term": "kach",
+          "meaning": "be at; reach; be enough",
+          "language": "Ghanaian Pidgin English"
+        }
+      ],
+      "relatedIds": [
+        "lng-ghanaian-pidgin",
+        "wri-amoako-ghanaian-pidgin-english-1992",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian Pidgin English: in search of diachronic, synchronic, and sociolinguistic evidence, by Joe K. Y. B. Amoako",
+          "institution": "University of Florida dissertation, digitised by the Internet Archive",
+          "url": "https://archive.org/details/ghanaianpidginen00amoa",
+          "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
+          "year": "1992"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/kach/"
+    },
+    {
+      "id": "wrd-grow",
+      "catalogCode": "GH-WRD-319",
+      "name": "Grow",
+      "otherNames": [],
+      "kind": "Word",
+      "era": "In print from 1992",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "To call someone grown in Ghanaian Pidgin is to call them old, as in 'I grow smo. I mek ova teti' (she is a little old, she is over thirty).",
+      "body": [],
+      "words": [
+        {
+          "term": "grow",
+          "meaning": "be old",
+          "language": "Ghanaian Pidgin English"
+        }
+      ],
+      "relatedIds": [
+        "lng-ghanaian-pidgin",
+        "wri-amoako-ghanaian-pidgin-english-1992"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian Pidgin English: in search of diachronic, synchronic, and sociolinguistic evidence, by Joe K. Y. B. Amoako",
+          "institution": "University of Florida dissertation, digitised by the Internet Archive",
+          "url": "https://archive.org/details/ghanaianpidginen00amoa",
+          "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
+          "year": "1992"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/grow/"
+    },
+    {
+      "id": "wrd-yus",
+      "catalogCode": "GH-WRD-320",
+      "name": "Yus",
+      "otherNames": [
+        "Use"
+      ],
+      "kind": "Word",
+      "era": "In print from 1992",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Yus, from 'use', can mean good or nice, as in a student's complaint about the price of lodging, 'i no yus' (it is not good).",
+      "body": [],
+      "words": [
+        {
+          "term": "yus",
+          "meaning": "good, nice",
+          "language": "Ghanaian Pidgin English"
+        }
+      ],
+      "relatedIds": [
+        "lng-ghanaian-pidgin",
+        "wri-amoako-ghanaian-pidgin-english-1992"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian Pidgin English: in search of diachronic, synchronic, and sociolinguistic evidence, by Joe K. Y. B. Amoako",
+          "institution": "University of Florida dissertation, digitised by the Internet Archive",
+          "url": "https://archive.org/details/ghanaianpidginen00amoa",
+          "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
+          "year": "1992"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/yus/"
+    },
+    {
+      "id": "wrd-rap",
+      "catalogCode": "GH-WRD-321",
+      "name": "Rap",
+      "otherNames": [],
+      "kind": "Word",
+      "era": "In print from 1992",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "To rap someone is to talk them round: a man raps a woman he is wooing, and an offender raps his boss to escape punishment, as students returning late to school hoped to do.",
+      "body": [],
+      "words": [
+        {
+          "term": "rap",
+          "meaning": "to persuade by talking",
+          "language": "Ghanaian Pidgin English"
+        }
+      ],
+      "relatedIds": [
+        "lng-ghanaian-pidgin",
+        "wri-amoako-ghanaian-pidgin-english-1992"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian Pidgin English: in search of diachronic, synchronic, and sociolinguistic evidence, by Joe K. Y. B. Amoako",
+          "institution": "University of Florida dissertation, digitised by the Internet Archive",
+          "url": "https://archive.org/details/ghanaianpidginen00amoa",
+          "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
+          "year": "1992"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/rap/"
+    },
+    {
+      "id": "wrd-wayo",
+      "catalogCode": "GH-WRD-322",
+      "name": "Wayo",
+      "otherNames": [],
+      "kind": "Word",
+      "era": "In print from 1992",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-hausa-zongo"
+      ],
+      "summary": "Wayo, from Hausa, means tricks or a trickster in Ghanaian Pidgin. Amoako recorded it in a rhyme, 'Jelosi go sheym, Wayo tuu go kwench' (the jealous one will be ashamed, the trickster too will suffer).",
+      "body": [],
+      "words": [
+        {
+          "term": "wayo",
+          "meaning": "tricks, trickster",
+          "language": "Hausa"
+        }
+      ],
+      "relatedIds": [
+        "lng-ghanaian-pidgin",
+        "wri-amoako-ghanaian-pidgin-english-1992",
+        "lng-hausa",
+        "wrd-quench"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian Pidgin English: in search of diachronic, synchronic, and sociolinguistic evidence, by Joe K. Y. B. Amoako",
+          "institution": "University of Florida dissertation, digitised by the Internet Archive",
+          "url": "https://archive.org/details/ghanaianpidginen00amoa",
+          "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
+          "year": "1992"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/wayo/"
+    },
+    {
+      "id": "wrd-oyibo",
+      "catalogCode": "GH-WRD-323",
+      "name": "Oyibo",
+      "otherNames": [],
+      "kind": "Word",
+      "era": "In print from 1992",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Oyibo, from Yoruba, means a white man or a light-skinned person in Ghanaian Pidgin, as in a cook's question 'Yu won de indijinos wan o mek a mek de oyibo tayp?' (do you want the indigenous kind, or should I make the white man's kind?).",
+      "body": [],
+      "words": [
+        {
+          "term": "oyibo",
+          "meaning": "white man, light-skinned person",
+          "language": "Yoruba"
+        }
+      ],
+      "relatedIds": [
+        "lng-ghanaian-pidgin",
+        "wri-amoako-ghanaian-pidgin-english-1992",
+        "wrd-obroni"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian Pidgin English: in search of diachronic, synchronic, and sociolinguistic evidence, by Joe K. Y. B. Amoako",
+          "institution": "University of Florida dissertation, digitised by the Internet Archive",
+          "url": "https://archive.org/details/ghanaianpidginen00amoa",
+          "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
+          "year": "1992"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/oyibo/"
+    },
+    {
+      "id": "wrd-bele-ful",
+      "catalogCode": "GH-WRD-324",
+      "name": "Bele-ful",
+      "otherNames": [
+        "Belly-full"
+      ],
+      "kind": "Word",
+      "era": "In print from 1992",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Bele-ful, belly full, is the satisfaction of a good meal, as in 'Wi go chop naw; bele-ful. God dey.' (we'll eat now, stomach full; God exists).",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "lng-ghanaian-pidgin",
+        "wri-amoako-ghanaian-pidgin-english-1992",
+        "wrd-bele",
+        "wrd-chop",
+        "trn-slogan-god-dey"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian Pidgin English: in search of diachronic, synchronic, and sociolinguistic evidence, by Joe K. Y. B. Amoako",
+          "institution": "University of Florida dissertation, digitised by the Internet Archive",
+          "url": "https://archive.org/details/ghanaianpidginen00amoa",
+          "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
+          "year": "1992"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/bele-ful/"
+    },
+    {
+      "id": "wrd-monki-de-wok",
+      "catalogCode": "GH-WRD-325",
+      "name": "Monki de wok, babun de chop",
+      "otherNames": [],
+      "kind": "Saying",
+      "era": "In print from 1992",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Monki de wok, babun de chop, the monkey works and the baboon eats, is said when one person labours and another enjoys the result. A speaker Amoako recorded used it of a world where you suffer to put food together and are then not allowed to eat it.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "lng-ghanaian-pidgin",
+        "wri-amoako-ghanaian-pidgin-english-1992",
+        "wrd-chop"
+      ],
+      "sources": [
+        {
+          "title": "Ghanaian Pidgin English: in search of diachronic, synchronic, and sociolinguistic evidence, by Joe K. Y. B. Amoako",
+          "institution": "University of Florida dissertation, digitised by the Internet Archive",
+          "url": "https://archive.org/details/ghanaianpidginen00amoa",
+          "license": "No licence stated. Credited to the author and cited as a source; the facts are restated in our own words.",
+          "year": "1992"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/monki-de-wok/"
+    },
+    {
+      "id": "wrd-aftown",
+      "catalogCode": "GH-WRD-326",
+      "name": "Aftown",
+      "otherNames": [
+        "USA"
+      ],
+      "kind": "Word",
+      "place": "Aflao",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "summary": "Aftown, from Aflao and town, is what speakers of Adzagbe, the Ewe-based youth language of Aflao on the Togo border, call their town. They also call it USA.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "pln-aflao",
+        "lng-ewe"
+      ],
+      "sources": [
+        {
+          "title": "A sociolinguistic study of an Ewe-based youth language of Aflao, Ghana, by C. R. Amenorvi",
+          "institution": "Leiden University (doctoral thesis, LOT)",
+          "url": "https://scholarlypublications.universiteitleiden.nl/access/item:4092962/view",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2024"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/aftown/"
+    },
+    {
+      "id": "wrd-afuame",
+      "catalogCode": "GH-WRD-327",
+      "name": "Aƒuame",
+      "otherNames": [],
+      "kind": "Word",
+      "place": "Aflao",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "summary": "Aƒuame means foreign currency in Adzagbe, the youth language of Aflao. It is Ewe for 'in the sea', a play on 'overseas', where such money comes from: 'Aƒuame le mia si alo duameea?' (do you have foreign currency or local currency?).",
+      "body": [],
+      "words": [
+        {
+          "term": "aƒuame",
+          "meaning": "in the sea",
+          "language": "Ewe"
+        }
+      ],
+      "relatedIds": [
+        "pln-aflao",
+        "lng-ewe"
+      ],
+      "sources": [
+        {
+          "title": "A sociolinguistic study of an Ewe-based youth language of Aflao, Ghana, by C. R. Amenorvi",
+          "institution": "Leiden University (doctoral thesis, LOT)",
+          "url": "https://scholarlypublications.universiteitleiden.nl/access/item:4092962/view",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2024"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/afuame/"
+    },
+    {
+      "id": "wrd-bela",
+      "catalogCode": "GH-WRD-328",
+      "name": "Bela",
+      "otherNames": [],
+      "kind": "Word",
+      "place": "Aflao",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "summary": "Bela is the ten thousand CFA franc note in Adzagbe, the youth language of Aflao, named from the French belle after the portrait of a woman on it. It also means a beautiful girl.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "pln-aflao",
+        "lng-ewe",
+        "lng-french"
+      ],
+      "sources": [
+        {
+          "title": "A sociolinguistic study of an Ewe-based youth language of Aflao, Ghana, by C. R. Amenorvi",
+          "institution": "Leiden University (doctoral thesis, LOT)",
+          "url": "https://scholarlypublications.universiteitleiden.nl/access/item:4092962/view",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2024"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/bela/"
+    },
+    {
+      "id": "wrd-dze",
+      "catalogCode": "GH-WRD-329",
+      "name": "Dze",
+      "otherNames": [
+        "Dzem"
+      ],
+      "kind": "Word",
+      "place": "Aflao",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "summary": "Dze, Ewe for salt, means money in Adzagbe, the youth language of Aflao. One speaker explained the link with 'Egae nye agbe me dze', money is the salt of life.",
+      "body": [],
+      "words": [
+        {
+          "term": "dze",
+          "meaning": "salt",
+          "language": "Ewe"
+        }
+      ],
+      "relatedIds": [
+        "pln-aflao",
+        "lng-ewe"
+      ],
+      "sources": [
+        {
+          "title": "A sociolinguistic study of an Ewe-based youth language of Aflao, Ghana, by C. R. Amenorvi",
+          "institution": "Leiden University (doctoral thesis, LOT)",
+          "url": "https://scholarlypublications.universiteitleiden.nl/access/item:4092962/view",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2024"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/dze/"
+    },
+    {
+      "id": "wrd-sevo",
+      "catalogCode": "GH-WRD-330",
+      "name": "Sevo",
+      "otherNames": [],
+      "kind": "Word",
+      "place": "Aflao",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "summary": "Sevo means intelligence in Adzagbe, the youth language of Aflao, from the French cerveau, brain. Of a young man who is good with computers speakers say 'Sevo le si' (he is intelligent).",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "pln-aflao",
+        "lng-ewe",
+        "lng-french"
+      ],
+      "sources": [
+        {
+          "title": "A sociolinguistic study of an Ewe-based youth language of Aflao, Ghana, by C. R. Amenorvi",
+          "institution": "Leiden University (doctoral thesis, LOT)",
+          "url": "https://scholarlypublications.universiteitleiden.nl/access/item:4092962/view",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2024"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/sevo/"
+    },
+    {
+      "id": "wrd-du-woma",
+      "catalogCode": "GH-WRD-331",
+      "name": "Ɖu woma",
+      "otherNames": [
+        "Du woma"
+      ],
+      "kind": "Phrase",
+      "place": "Aflao",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "summary": "Ɖu woma, eat book, means to be academically brilliant in Adzagbe, the youth language of Aflao. It joins the Ewe verb ɖu, eat, to woma, a Twi word for book that the Ewe of Lomé also use, and Amenorvi reads it as a reworking of the Twi 'nim hwoma', know book.",
+      "body": [],
+      "words": [
+        {
+          "term": "ɖu",
+          "meaning": "eat",
+          "language": "Ewe"
+        },
+        {
+          "term": "woma",
+          "meaning": "book",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "pln-aflao",
+        "lng-ewe"
+      ],
+      "sources": [
+        {
+          "title": "A sociolinguistic study of an Ewe-based youth language of Aflao, Ghana, by C. R. Amenorvi",
+          "institution": "Leiden University (doctoral thesis, LOT)",
+          "url": "https://scholarlypublications.universiteitleiden.nl/access/item:4092962/view",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2024"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/du-woma/"
+    },
+    {
+      "id": "wrd-otofista",
+      "catalogCode": "GH-WRD-332",
+      "name": "Otofista",
+      "otherNames": [
+        "Otto phister",
+        "Otto Pfister"
+      ],
+      "kind": "Word",
+      "place": "Aflao",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "summary": "Otofista is wearing trousers low enough to show the waistband and underpants, named after Otto Pfister, the German who coached Ghana's national football team in the 1990s and was known for wearing his trousers low. Amenorvi found it in Adzagbe in Aflao and among young people across Ghana.",
+      "body": [
+        "Michael O-Addo listed 'otto phister' in 2018 among words every Ghanaian understands, without giving its meaning."
+      ],
+      "words": [],
+      "relatedIds": [
+        "pln-aflao",
+        "lng-ewe",
+        "spt-otto-pfister"
+      ],
+      "sources": [
+        {
+          "title": "A sociolinguistic study of an Ewe-based youth language of Aflao, Ghana, by C. R. Amenorvi",
+          "institution": "Leiden University (doctoral thesis, LOT)",
+          "url": "https://scholarlypublications.universiteitleiden.nl/access/item:4092962/view",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2024"
+        },
+        {
+          "title": "Ghannerisms: unique borderless expressions, by Michael O-Addo",
+          "institution": "Medium",
+          "url": "https://medium.com/@addomichael/ghannerisms-unique-borderless-expressions-59dded7fab60",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2018"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/otofista/"
+    },
+    {
+      "id": "wrd-mugu-yaro",
+      "catalogCode": "GH-WRD-333",
+      "name": "Mugu yaro",
+      "otherNames": [
+        "Mugu"
+      ],
+      "kind": "Phrase",
+      "era": "1980s",
+      "place": "Aflao",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "summary": "Mugu yaro means a fool or a naive person, and in Aflao also a stranger who does not know the town. Amenorvi traces it to Super Mugu Yaro, the best-known comic strip in the 1980s Ghanaian magazine Joy-Ride, and notes that older people in Aflao use it too.",
+      "body": [
+        "Mugu on its own is West African slang, probably from Nigeria, for the victim of a scam."
+      ],
+      "words": [],
+      "relatedIds": [
+        "pln-aflao",
+        "lng-ewe"
+      ],
+      "sources": [
+        {
+          "title": "A sociolinguistic study of an Ewe-based youth language of Aflao, Ghana, by C. R. Amenorvi",
+          "institution": "Leiden University (doctoral thesis, LOT)",
+          "url": "https://scholarlypublications.universiteitleiden.nl/access/item:4092962/view",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2024"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/mugu-yaro/"
+    },
+    {
+      "id": "wrd-kankpe",
+      "catalogCode": "GH-WRD-334",
+      "name": "Kaŋkpe",
+      "otherNames": [
+        "Kankpe"
+      ],
+      "kind": "Word",
+      "place": "Aflao",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "summary": "Kaŋkpe means fine or well and is common among young Ghanaians of every ethnic group. Amenorvi could trace it to no Ghanaian language and links it to 'Kankpe', a song by the Togolese singer Miheso that asks 'Leke ma?' (how are you?) and answers 'Mile kankpe' (we are fine).",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "pln-aflao",
+        "lng-ewe"
+      ],
+      "sources": [
+        {
+          "title": "A sociolinguistic study of an Ewe-based youth language of Aflao, Ghana, by C. R. Amenorvi",
+          "institution": "Leiden University (doctoral thesis, LOT)",
+          "url": "https://scholarlypublications.universiteitleiden.nl/access/item:4092962/view",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2024"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/kankpe/"
+    },
+    {
+      "id": "wrd-dabo",
+      "catalogCode": "GH-WRD-335",
+      "name": "Dabɔ",
+      "otherNames": [
+        "Dabo"
+      ],
+      "kind": "Word",
+      "place": "Aflao",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "summary": "Dabɔ is the border in Adzagbe, the youth language of Aflao, made by swapping the syllables of the English word, as in 'Metse mimboa le dabɔ' (I met that girl at the border).",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "pln-aflao",
+        "lng-ewe",
+        "lng-ghanaian-english"
+      ],
+      "sources": [
+        {
+          "title": "A sociolinguistic study of an Ewe-based youth language of Aflao, Ghana, by C. R. Amenorvi",
+          "institution": "Leiden University (doctoral thesis, LOT)",
+          "url": "https://scholarlypublications.universiteitleiden.nl/access/item:4092962/view",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2024"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/dabo/"
+    },
+    {
+      "id": "wrd-le-akadzi",
+      "catalogCode": "GH-WRD-336",
+      "name": "Le akadzi",
+      "otherNames": [],
+      "kind": "Phrase",
+      "place": "Aflao",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "summary": "Le akadzi, to be on hot coals, means to be broke in Adzagbe, the youth language of Aflao: 'Mele akadzi, dzi coins nem' (I'm very broke, get me some coins).",
+      "body": [],
+      "words": [
+        {
+          "term": "aka",
+          "meaning": "charcoal",
+          "language": "Ewe"
+        }
+      ],
+      "relatedIds": [
+        "pln-aflao",
+        "lng-ewe"
+      ],
+      "sources": [
+        {
+          "title": "A sociolinguistic study of an Ewe-based youth language of Aflao, Ghana, by C. R. Amenorvi",
+          "institution": "Leiden University (doctoral thesis, LOT)",
+          "url": "https://scholarlypublications.universiteitleiden.nl/access/item:4092962/view",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2024"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/le-akadzi/"
+    },
+    {
+      "id": "wrd-alatsa",
+      "catalogCode": "GH-WRD-337",
+      "name": "Alatsa",
+      "otherNames": [],
+      "kind": "Word",
+      "place": "Aflao",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "summary": "Alatsa means a fake, as in a ring that is not gold. Amenorvi found it used well beyond Aflao: among Accra youth for rickety vehicles stripped for scrap, and at the Abossey Okai spare parts market for old vehicles and parts.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "pln-aflao",
+        "lng-ewe",
+        "nbh-abossey-okai",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "A sociolinguistic study of an Ewe-based youth language of Aflao, Ghana, by C. R. Amenorvi",
+          "institution": "Leiden University (doctoral thesis, LOT)",
+          "url": "https://scholarlypublications.universiteitleiden.nl/access/item:4092962/view",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2024"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/alatsa/"
+    },
+    {
+      "id": "wrd-granfre",
+      "catalogCode": "GH-WRD-338",
+      "name": "Granfre",
+      "otherNames": [],
+      "kind": "Word",
+      "place": "Aflao",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "summary": "Granfre, from the French grand frère, big brother, is what young people in Aflao call anyone a little older than themselves, related or not.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "pln-aflao",
+        "lng-ewe",
+        "lng-french"
+      ],
+      "sources": [
+        {
+          "title": "A sociolinguistic study of an Ewe-based youth language of Aflao, Ghana, by C. R. Amenorvi",
+          "institution": "Leiden University (doctoral thesis, LOT)",
+          "url": "https://scholarlypublications.universiteitleiden.nl/access/item:4092962/view",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2024"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/granfre/"
+    },
+    {
+      "id": "wrd-dont-mind-your-wife-chop-bar",
+      "catalogCode": "GH-WRD-339",
+      "name": "Don't Mind Your Wife Chop Bar",
+      "otherNames": [],
+      "kind": "Saying",
+      "place": "Near Accra",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "Don't Mind Your Wife Chop Bar is the name of a roadside eating house that several visitors to Ghana wrote down. Ronald Smit saw it painted on the whitewashed wall of a place to eat and drink near Accra, Keith Johnson noted it on a drive through Ghana in October and November 2009, and it is on the list of store names that the Peace Corps volunteers Mari Towslee and Trevor Harmon collected.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "wrd-chop-bar",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "Weird and wonderful words, by Ronald Smit",
+          "institution": "Globetrotters, Medium",
+          "url": "https://medium.com/globetrotters/weird-and-wonderful-words-479d1e692c8f",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2024"
+        },
+        {
+          "title": "Entertaining storefront names in Ghana, by Keith Johnson",
+          "institution": "International Travel News",
+          "url": "https://www.intltravelnews.com/2010/03/entertaining-storefront-names-in-ghana",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2010"
+        },
+        {
+          "title": "A small list of Ghanaian store names, collected by Mari Towslee and Trevor Harmon",
+          "institution": "vocaro.com (Peace Corps World Wise Schools)",
+          "url": "http://vocaro.com/trevor/peacecorps/worldwiseschools/storenames.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "url": "https://ghanacommons.org/words/dont-mind-your-wife-chop-bar/"
+    },
+    {
+      "id": "wrd-observers-are-worried-bar",
+      "catalogCode": "GH-WRD-340",
+      "name": "Observers Are Worried Bar",
+      "otherNames": [],
+      "kind": "Saying",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Observers Are Worried Bar was a drinking place Keith Johnson passed in Ghana in late 2009. It borrows a well-known inscription that Ato Quayson reads as a nose-thumbing reply to anyone wondering where the money for a house or lorry came from.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "trn-slogan-observers-are-worried"
+      ],
+      "sources": [
+        {
+          "title": "Entertaining storefront names in Ghana, by Keith Johnson",
+          "institution": "International Travel News",
+          "url": "https://www.intltravelnews.com/2010/03/entertaining-storefront-names-in-ghana",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2010"
+        },
+        {
+          "title": "Signs of the times: discourse ecologies and street life on Oxford St., Accra, by Ato Quayson",
+          "institution": "City & Society, course reading hosted by the University of Washington",
+          "url": "https://faculty.washington.edu/plape/citiesaut11/readings/Quayson%20Signs%20of%20the%20Times.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "url": "https://ghanacommons.org/words/observers-are-worried-bar/"
+    },
+    {
+      "id": "wrd-lover-boy-undertakers",
+      "catalogCode": "GH-WRD-341",
+      "name": "Lover Boy Undertakers",
+      "otherNames": [],
+      "kind": "Saying",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Lover Boy Undertakers was a business name Keith Johnson wrote down while travelling through Ghana in October and November 2009. Lover Boy is also one of the inscriptions on new cars that Nana Ampadu listed in his 1985 song Driverfo.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "trn-slogan-lover-boy",
+        "lif-nana-ampadu"
+      ],
+      "sources": [
+        {
+          "title": "Entertaining storefront names in Ghana, by Keith Johnson",
+          "institution": "International Travel News",
+          "url": "https://www.intltravelnews.com/2010/03/entertaining-storefront-names-in-ghana",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2010"
+        },
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/lover-boy-undertakers/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-lover-boy"
+        ]
+      }
+    },
+    {
+      "id": "wrd-gods-time-shop-name",
+      "catalogCode": "GH-WRD-342",
+      "name": "God's Time",
+      "otherNames": [
+        "God's time is the best"
+      ],
+      "kind": "Saying",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "God's Time, short for the saying 'God's time is the best', turns up again and again on Ghanaian shop signs. Mari Towslee and Trevor Harmon noted God's Time Barbering Shop, the travel writers of Ghana For 91 Days saw God's Time Is the Best Pedicures in Accra in 2019, and Poetra Asantewa photographed God's Time Fast Food, which adds 'Sister Alice Hands' to name the cook.",
+      "body": [
+        "Van der Geest recorded both God's time and God's time is the best on lorries in 1990 and 1994, and the anthropologist Jordan contrasted 'God's time is the good' with 'Time is money' in his 1978 study of drivers."
+      ],
+      "words": [],
+      "relatedIds": [
+        "trn-slogan-gods-time-is-the-best",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "A small list of Ghanaian store names, collected by Mari Towslee and Trevor Harmon",
+          "institution": "vocaro.com (Peace Corps World Wise Schools)",
+          "url": "http://vocaro.com/trevor/peacecorps/worldwiseschools/storenames.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Blessed by his grace",
+          "institution": "Ghana For 91 Days",
+          "url": "https://ghana.for91days.com/blessed-by-his-grace",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2019"
+        },
+        {
+          "title": "Textual Claims: SHOP, by Poetra Asantewa",
+          "institution": "poetraasantewa.com",
+          "url": "https://poetraasantewa.com/2026/09/23/textual-claims-shop",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2026"
+        },
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/gods-time-shop-name/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-gods-time-is-the-best",
+          "wrd-blood-of-jesus-electricals"
+        ]
+      }
+    },
+    {
+      "id": "wrd-christ-sake-electrical-engineering",
+      "catalogCode": "GH-WRD-343",
+      "name": "Christ Sake Electrical Engineering",
+      "otherNames": [],
+      "kind": "Saying",
+      "place": "Near Takoradi",
+      "regionIds": [
+        "reg-western"
+      ],
+      "peopleIds": [],
+      "summary": "Christ Sake Electrical Engineering was the name on a small business run from a shipping container near Takoradi, photographed by Ronald Smit, who published it in 2024 among signs he had collected on his travels.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "pln-takoradi"
+      ],
+      "sources": [
+        {
+          "title": "Weird and wonderful words, by Ronald Smit",
+          "institution": "Globetrotters, Medium",
+          "url": "https://medium.com/globetrotters/weird-and-wonderful-words-479d1e692c8f",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2024"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/christ-sake-electrical-engineering/"
+    },
+    {
+      "id": "wrd-shoes-are-repairing-here",
+      "catalogCode": "GH-WRD-344",
+      "name": "Shoes are repairing here",
+      "otherNames": [],
+      "kind": "Saying",
+      "place": "Oxford Street, Accra",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "Shoes are repairing here is a small sign announcing a cobbler further down the road, one of the hand-made notices Ato Quayson recorded on Oxford Street in Accra. He reads such signs as bridging the big billboards of multinational companies and the mottoes on moving vehicles.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "wrd-urinating-here-is-strictly-not-aloud",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "Signs of the times: discourse ecologies and street life on Oxford St., Accra, by Ato Quayson",
+          "institution": "City & Society, course reading hosted by the University of Washington",
+          "url": "https://faculty.washington.edu/plape/citiesaut11/readings/Quayson%20Signs%20of%20the%20Times.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "url": "https://ghanacommons.org/words/shoes-are-repairing-here/",
+      "linkedFrom": {
+        "related": [
+          "wrd-urinating-here-is-strictly-not-aloud"
+        ]
+      }
+    },
+    {
+      "id": "wrd-urinating-here-is-strictly-not-aloud",
+      "catalogCode": "GH-WRD-345",
+      "name": "Urinating here is strictly not Aloud",
+      "otherNames": [],
+      "kind": "Saying",
+      "place": "Oxford Street, Accra",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "Urinating here is strictly not Aloud is a warning painted on a wall to keep people from relieving themselves there, quoted with its spelling by Ato Quayson among the street writing of Oxford Street in Accra.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "wrd-shoes-are-repairing-here",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "Signs of the times: discourse ecologies and street life on Oxford St., Accra, by Ato Quayson",
+          "institution": "City & Society, course reading hosted by the University of Washington",
+          "url": "https://faculty.washington.edu/plape/citiesaut11/readings/Quayson%20Signs%20of%20the%20Times.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "url": "https://ghanacommons.org/words/urinating-here-is-strictly-not-aloud/",
+      "linkedFrom": {
+        "related": [
+          "wrd-shoes-are-repairing-here"
+        ]
+      }
+    },
+    {
+      "id": "wrd-extra-o",
+      "catalogCode": "GH-WRD-346",
+      "name": "Extra O",
+      "otherNames": [],
+      "kind": "Saying",
+      "place": "Kumasi",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [],
+      "summary": "Extra O is a phrase painted on barbershop and hairdressing signs from Kumasi. The SFO Museum called its 2020 exhibition of African barbershop and hairdressing signs Extra 'O'! and showed a hand-painted Extra O sign from Kumasi of the 1990s lent by the Indigo Arts Gallery, which also sold an 'Ericus Extra O' sandwich-board sign made by Unity Art of Kumasi about 2000.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "pln-kumasi",
+        "crf-sign-painting"
+      ],
+      "sources": [
+        {
+          "title": "Extra 'O'! African barbershop and hairdressing signs (press images)",
+          "institution": "SFO Museum",
+          "url": "https://www.sfomuseum.org/about/press-releases/extra-o-african-barbershop-and-hairdressing-signs/detail",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        },
+        {
+          "title": "Extra 'O'! African barbershop and hairdressing signs (gallery)",
+          "institution": "SFO Museum",
+          "url": "https://www.sfomuseum.org/exhibitions/extra-o-african-barbershop/gallery",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        },
+        {
+          "title": "ERICUS EXTRA 'O' sandwich-board style hairdresser sign",
+          "institution": "Indigo Arts Gallery",
+          "url": "https://indigoarts.com/ericus-extra-o-sandwich-board-style-hairdresser-sign",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "url": "https://ghanacommons.org/words/extra-o/"
+    },
+    {
+      "id": "wrd-oginga-cut",
+      "catalogCode": "GH-WRD-347",
+      "name": "Oginga cut",
+      "otherNames": [],
+      "kind": "Saying",
+      "era": "1994",
+      "place": "Kaneshie Market, Accra",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "Oginga cut is the haircut advertised on a two-panel hinged barbershop sign signed 'innate art service, Accra-94, Kaneshie', from a sign painter at Kaneshie Market in Accra. Louise Shaw bought it in Accra in 2003 and it is now in the Birmingham Museum of Art.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "pln-kaneshie",
+        "crf-sign-painting",
+        "plc-kaneshie-market",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "Barbershop sign (Oginga cut)",
+          "institution": "Birmingham Museum of Art",
+          "url": "https://www.artsbma.org/collection/barbershop-sign-oginga-cut",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "url": "https://ghanacommons.org/words/oginga-cut/"
+    },
+    {
+      "id": "wrd-psalm-27-comm-and-barbering-salon",
+      "catalogCode": "GH-WRD-348",
+      "name": "Psalm 27 Comm. & Barbering Salon",
+      "otherNames": [],
+      "kind": "Saying",
+      "era": "About 2000",
+      "place": "Accra",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "Psalm 27 Comm. & Barbering Salon is the name on a painted sign from Accra of about 2000, a name that joins a communication centre, 'Comm.', to a barbering salon. It was shown in the SFO Museum's 2020 exhibition of African barbershop and hairdressing signs.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "wrd-comm-centre",
+        "crf-sign-painting",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "Extra 'O'! African barbershop and hairdressing signs (press images)",
+          "institution": "SFO Museum",
+          "url": "https://www.sfomuseum.org/about/press-releases/extra-o-african-barbershop-and-hairdressing-signs/detail",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        },
+        {
+          "title": "Extra 'O'! African barbershop and hairdressing signs (gallery)",
+          "institution": "SFO Museum",
+          "url": "https://www.sfomuseum.org/exhibitions/extra-o-african-barbershop/gallery",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/psalm-27-comm-and-barbering-salon/"
+    },
+    {
+      "id": "wrd-gods-gift-hair-plaiting-spot",
+      "catalogCode": "GH-WRD-349",
+      "name": "God's Gift Hair Plaiting Spot",
+      "otherNames": [],
+      "kind": "Saying",
+      "era": "Early 1990s",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "God's Gift Hair Plaiting Spot is the name on a double-sided painted sign from Ghana of the early 1990s, lent by the Ernie Wolfe Gallery to the SFO Museum's 2020 exhibition of African barbershop and hairdressing signs.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "crf-sign-painting"
+      ],
+      "sources": [
+        {
+          "title": "Extra 'O'! African barbershop and hairdressing signs (gallery)",
+          "institution": "SFO Museum",
+          "url": "https://www.sfomuseum.org/exhibitions/extra-o-african-barbershop/gallery",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2020"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/gods-gift-hair-plaiting-spot/"
+    },
+    {
+      "id": "wrd-onyame-adom-phones",
+      "catalogCode": "GH-WRD-350",
+      "name": "Onyame Adom Phones Accessories & Repairs",
+      "otherNames": [],
+      "kind": "Saying",
+      "place": "Kumasi",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Onyame Adom Phones Accessories & Repairs is a Kumasi shop sign in which the Akan name, God's grace, is painted larger and bolder than the English that says what the shop does. Abdulai Akuamah used it in 2022 to show how bilingual shop names in Kumasi give Akan the prominent place.",
+      "body": [],
+      "words": [
+        {
+          "term": "Onyame adom",
+          "meaning": "God's grace",
+          "language": "Akan"
+        }
+      ],
+      "relatedIds": [
+        "pln-kumasi",
+        "lng-ghanaian-english"
+      ],
+      "sources": [
+        {
+          "title": "A look into the linguistic landscape of Kumasi: the case of shop names, by Abdulai Akuamah",
+          "institution": "International Journal of Language, Literacy and Translation, Universiti Sains Malaysia",
+          "url": "https://ejournal.usm.my/ijollt/article/download/4732/5079/5781",
+          "license": "CC BY 4.0",
+          "year": "2022"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/onyame-adom-phones/"
+    },
+    {
+      "id": "wrd-abibiduro-depot",
+      "catalogCode": "GH-WRD-351",
+      "name": "Abibiduro Depot",
+      "otherNames": [],
+      "kind": "Saying",
+      "place": "Kumasi",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Abibiduro Depot, a herbal medicine depot, is a Kumasi shop sign that gives the Akan and English words equal weight. It is one of 285 signs in Adum, Bantama and Suame that Abdulai Akuamah photographed for his 2022 study of shop names.",
+      "body": [],
+      "words": [
+        {
+          "term": "abibiduro",
+          "meaning": "herbal medicine",
+          "language": "Akan"
+        }
+      ],
+      "relatedIds": [
+        "pln-kumasi",
+        "pln-bantama",
+        "pln-suame",
+        "lng-ghanaian-english",
+        "nbh-bantama"
+      ],
+      "sources": [
+        {
+          "title": "A look into the linguistic landscape of Kumasi: the case of shop names, by Abdulai Akuamah",
+          "institution": "International Journal of Language, Literacy and Translation, Universiti Sains Malaysia",
+          "url": "https://ejournal.usm.my/ijollt/article/download/4732/5079/5781",
+          "license": "CC BY 4.0",
+          "year": "2022"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/abibiduro-depot/"
+    },
+    {
+      "id": "wrd-onyame-tumi-so",
+      "catalogCode": "GH-WRD-352",
+      "name": "Onyame Tumi So",
+      "otherNames": [],
+      "kind": "Saying",
+      "place": "Kumasi",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Onyame Tumi So, which Abdulai Akuamah translates as omnipotent God, is a Kumasi shop name written in Akan alone that says nothing about what is sold. Only 3 per cent of the 285 shop names in his 2022 study were in Akan only, and most of those were religious like this one.",
+      "body": [
+        "Van der Geest recorded the same words, glossed as by the power of God, on lorries in 1990 and 1994."
+      ],
+      "words": [
+        {
+          "term": "Onyame tumi so",
+          "meaning": "God is omnipotent",
+          "language": "Akan"
+        }
+      ],
+      "relatedIds": [
+        "pln-kumasi"
+      ],
+      "sources": [
+        {
+          "title": "A look into the linguistic landscape of Kumasi: the case of shop names, by Abdulai Akuamah",
+          "institution": "International Journal of Language, Literacy and Translation, Universiti Sains Malaysia",
+          "url": "https://ejournal.usm.my/ijollt/article/download/4732/5079/5781",
+          "license": "CC BY 4.0",
+          "year": "2022"
+        },
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/onyame-tumi-so/"
+    },
+    {
+      "id": "wrd-eye-awurade-adom",
+      "catalogCode": "GH-WRD-353",
+      "name": "Ɛyɛ Awurade Adom",
+      "otherNames": [],
+      "kind": "Saying",
+      "place": "Kumasi",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Ɛyɛ Awurade Adom, it is the Lord's grace, is a Kumasi shop name in Akan only. Abdulai Akuamah read it as presenting the owner as someone whose wellbeing comes by God's grace, while giving no clue to the goods inside.",
+      "body": [],
+      "words": [
+        {
+          "term": "Ɛyɛ Awurade adom",
+          "meaning": "it is the Lord's grace",
+          "language": "Akan"
+        }
+      ],
+      "relatedIds": [
+        "pln-kumasi"
+      ],
+      "sources": [
+        {
+          "title": "A look into the linguistic landscape of Kumasi: the case of shop names, by Abdulai Akuamah",
+          "institution": "International Journal of Language, Literacy and Translation, Universiti Sains Malaysia",
+          "url": "https://ejournal.usm.my/ijollt/article/download/4732/5079/5781",
+          "license": "CC BY 4.0",
+          "year": "2022"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/eye-awurade-adom/"
+    },
+    {
+      "id": "wrd-my-enemies-are-not-god-stores",
+      "catalogCode": "GH-WRD-354",
+      "name": "My Enemies Are Not God Stores",
+      "otherNames": [],
+      "kind": "Saying",
+      "place": "Lower Manya Krobo",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-krobo"
+      ],
+      "summary": "My Enemies Are Not God Stores was one of the shop names a Quartz writer recorded in Lower Manya Krobo in the Eastern Region in 2016, along with If God Says Yes Who Can Say No Enterprises and Yaweh Joy Ventures.",
+      "body": [
+        "The Twi lorry inscription Atamfo nyɛ Nyame, enemies are not God, which van der Geest recorded in 1990 and 1994, says the same."
+      ],
+      "words": [],
+      "relatedIds": [
+        "trn-slogan-atamfo-nye-nyame",
+        "kng-krobo",
+        "lng-klogbi"
+      ],
+      "sources": [
+        {
+          "title": "In rural Ghana, there's a thin line between your business and your faith",
+          "institution": "Quartz",
+          "url": "https://qz.com/africa/696751/in-rural-ghana-theres-a-thin-line-between-your-business-and-your-faith",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2016"
+        },
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/my-enemies-are-not-god-stores/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-atamfo-nye-nyame"
+        ]
+      }
+    },
+    {
+      "id": "wrd-thank-you-jesus-hardware",
+      "catalogCode": "GH-WRD-355",
+      "name": "Thank You Jesus Hardware",
+      "otherNames": [],
+      "kind": "Saying",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [],
+      "summary": "Thank You Jesus Hardware was among the Christian business names a Quartz writer saw while driving through the Ashanti Region in 2016, alongside The Answering God Enterprise, Christ the Almighty Plumbing and Psalm 23 Catering. A local journalist told the writer that shop names show the owner's faith and that Muslim areas of Kumasi have stores named after Allah.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "trn-slogan-yesu-mo",
+        "kng-asante",
+        "flm-muslim",
+        "pln-kumasi"
+      ],
+      "sources": [
+        {
+          "title": "In rural Ghana, there's a thin line between your business and your faith",
+          "institution": "Quartz",
+          "url": "https://qz.com/africa/696751/in-rural-ghana-theres-a-thin-line-between-your-business-and-your-faith",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2016"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/thank-you-jesus-hardware/"
+    },
+    {
+      "id": "wrd-who-jah-bless",
+      "catalogCode": "GH-WRD-356",
+      "name": "Who Jah Bless",
+      "otherNames": [],
+      "kind": "Saying",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Who Jah Bless was the name of a chop shop noted by the travel writers of Ghana For 91 Days in 2019, along with one called Allah is Great. Van der Geest explains Jar bless, a lorry inscription of the 1980s, as a Rastafarian form of God bless.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "trn-slogan-jar-bless"
+      ],
+      "sources": [
+        {
+          "title": "Blessed by his grace",
+          "institution": "Ghana For 91 Days",
+          "url": "https://ghana.for91days.com/blessed-by-his-grace",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2019"
+        },
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/who-jah-bless/"
+    },
+    {
+      "id": "wrd-blood-of-jesus-electricals",
+      "catalogCode": "GH-WRD-357",
+      "name": "Blood of Jesus Electricals",
+      "otherNames": [],
+      "kind": "Saying",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Blood of Jesus Electricals is on the list of Ghanaian store names with religious themes that the Peace Corps volunteers Mari Towslee and Trevor Harmon collected, with Bride of Christ Aluminium Works and My God Is Able Plumbing Works.",
+      "body": [
+        "Blood of Jesus was also a lorry inscription in van der Geest's collection of 1990 and 1994."
+      ],
+      "words": [],
+      "relatedIds": [
+        "wrd-gods-time-shop-name"
+      ],
+      "sources": [
+        {
+          "title": "A small list of Ghanaian store names, collected by Mari Towslee and Trevor Harmon",
+          "institution": "vocaro.com (Peace Corps World Wise Schools)",
+          "url": "http://vocaro.com/trevor/peacecorps/worldwiseschools/storenames.html",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/blood-of-jesus-electricals/"
+    },
+    {
+      "id": "wrd-good-advice",
+      "catalogCode": "GH-WRD-358",
+      "name": "Good Advice",
+      "otherNames": [],
+      "kind": "Saying",
+      "place": "Accra",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "Good Advice is the name of a hardware store in Accra, painted on a red board with a phone number and nothing about what is for sale. The poet and designer Poetra Asantewa wrote about it in 2026 as a name meant to win trust before a customer has bought anything.",
+      "body": [],
+      "words": [],
+      "relatedIds": [
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "Textual Claims: SHOP, by Poetra Asantewa",
+          "institution": "poetraasantewa.com",
+          "url": "https://poetraasantewa.com/2026/09/23/textual-claims-shop",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2026"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/good-advice/"
+    },
+    {
+      "id": "wrd-abotre-waste-management",
+      "catalogCode": "GH-WRD-359",
+      "name": "Abotrɛ Waste Management Toilet Puller",
+      "otherNames": [],
+      "kind": "Saying",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Abotrɛ Waste Management Toilet Puller is the sign of a septic tank emptier, with a cartoon truck and a man holding a hose. Abotrɛ means patience, which Poetra Asantewa noted in 2026 is just what the trade demands of its workers and of everyone around them.",
+      "body": [
+        "Abotare, patience, was also a lorry inscription in van der Geest's collection."
+      ],
+      "words": [
+        {
+          "term": "abotrɛ",
+          "meaning": "patience",
+          "language": "Akan"
+        }
+      ],
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "Textual Claims: SHOP, by Poetra Asantewa",
+          "institution": "poetraasantewa.com",
+          "url": "https://poetraasantewa.com/2026/09/23/textual-claims-shop",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2026"
+        },
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/abotre-waste-management/"
+    },
+    {
+      "id": "wrd-yene-wo-sere-kwa",
+      "catalogCode": "GH-WRD-360",
+      "name": "Yɛne wo sere kwa",
+      "otherNames": [],
+      "kind": "Saying",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Yɛne wo sere kwa, which Poetra Asantewa translates as 'we are only laughing with you', is written on a Ghanaian business sign. She noted in 2026 how unusual it is for a shop to put this in writing, drawing a line under its friendliness before a customer can mistake it for a bond.",
+      "body": [],
+      "words": [],
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "Textual Claims: SHOP, by Poetra Asantewa",
+          "institution": "poetraasantewa.com",
+          "url": "https://poetraasantewa.com/2026/09/23/textual-claims-shop",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2026"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/yene-wo-sere-kwa/"
+    },
+    {
+      "id": "wrd-the-evil-that-men-do",
+      "catalogCode": "GH-WRD-361",
+      "name": "The evil that men do lives after them",
+      "otherNames": [],
+      "kind": "Saying",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "The evil that men do lives after them is painted along the roofline of a fast food shack selling banku, jollof and yam, in a different hand from the menu below. Poetra Asantewa photographed it for a 2026 essay on Ghanaian shop names.",
+      "body": [],
+      "words": [],
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "Textual Claims: SHOP, by Poetra Asantewa",
+          "institution": "poetraasantewa.com",
+          "url": "https://poetraasantewa.com/2026/09/23/textual-claims-shop",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2026"
+        }
+      ],
+      "url": "https://ghanacommons.org/words/the-evil-that-men-do/"
     }
   ]
 }

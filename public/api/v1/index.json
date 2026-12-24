@@ -10,7 +10,7 @@
   },
   "license": "CC BY-SA 4.0 / CC0",
   "version": "v1",
-  "generatedAt": "2026-12-24T01:31:50.385Z",
+  "generatedAt": "2026-12-24T16:29:31.632Z",
   "endpoints": [
     {
       "collection": "regions",
@@ -34,7 +34,7 @@
     },
     {
       "collection": "festivals",
-      "count": 308,
+      "count": 332,
       "endpoint": "/api/v1/festivals.json"
     },
     {
@@ -54,7 +54,7 @@
     },
     {
       "collection": "places",
-      "count": 272,
+      "count": 274,
       "endpoint": "/api/v1/places.json"
     },
     {
@@ -74,7 +74,7 @@
     },
     {
       "collection": "recordings",
-      "count": 1338,
+      "count": 1384,
       "endpoint": "/api/v1/recordings.json"
     },
     {
@@ -94,17 +94,17 @@
     },
     {
       "collection": "transport",
-      "count": 93,
+      "count": 160,
       "endpoint": "/api/v1/transport.json"
     },
     {
       "collection": "music",
-      "count": 305,
+      "count": 386,
       "endpoint": "/api/v1/music.json"
     },
     {
       "collection": "film",
-      "count": 166,
+      "count": 184,
       "endpoint": "/api/v1/film.json"
     },
     {
@@ -129,7 +129,7 @@
     },
     {
       "collection": "crafts",
-      "count": 56,
+      "count": 67,
       "endpoint": "/api/v1/crafts.json"
     },
     {
@@ -154,17 +154,17 @@
     },
     {
       "collection": "history",
-      "count": 268,
+      "count": 277,
       "endpoint": "/api/v1/history.json"
     },
     {
       "collection": "words",
-      "count": 241,
+      "count": 346,
       "endpoint": "/api/v1/words.json"
     },
     {
       "collection": "cloth",
-      "count": 171,
+      "count": 172,
       "endpoint": "/api/v1/cloth.json"
     },
     {
@@ -184,13 +184,23 @@
     },
     {
       "collection": "diaspora",
-      "count": 77,
+      "count": 101,
       "endpoint": "/api/v1/diaspora.json"
     },
     {
       "collection": "press",
       "count": 106,
       "endpoint": "/api/v1/press.json"
+    },
+    {
+      "collection": "scenes",
+      "count": 47,
+      "endpoint": "/api/v1/scenes.json"
+    },
+    {
+      "collection": "neighbourhoods",
+      "count": 42,
+      "endpoint": "/api/v1/neighbourhoods.json"
     },
     {
       "collection": "symbols",

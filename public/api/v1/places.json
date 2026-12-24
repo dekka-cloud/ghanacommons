@@ -4,8 +4,8 @@
   "license": "CC BY-SA 4.0 / CC0 (see individual record sources)",
   "version": "v1",
   "collection": "places",
-  "count": 272,
-  "generatedAt": "2026-12-24T01:31:50.112Z",
+  "count": 274,
+  "generatedAt": "2026-12-24T16:29:31.327Z",
   "data": [
     {
       "id": "plc-larabanga",
@@ -261,6 +261,7 @@
           "plc-gothic-house-cape-coast",
           "plc-christ-church-cathedral-cape-coast",
           "plc-wesley-cathedral-cape-coast",
+          "plc-nkyinkyim-museum",
           "rec-2009-ap-obama-cape-coast-castle",
           "rec-2013-unesco-forts-and-castles",
           "rec-2015-icaca-oguaa-asafo-sounds",
@@ -310,6 +311,7 @@
           "prs-royal-gold-coast-gazette",
           "prs-gold-coast-times-1874",
           "prs-amansuon",
+          "nbh-cape-coast-asafo-quarters",
           "wri-bowdich-mission",
           "wri-cruickshank-eighteen-years",
           "wri-lawrence-trade-castles",
@@ -606,6 +608,7 @@
           "pln-manhyia",
           "arc-john-owusu-addo",
           "arc-asante-traditional-building",
+          "nbh-adum",
           "wri-baden-powell-prempeh",
           "wri-fuller-vanished-dynasty",
           "wri-ampene-engaging-modernity",
@@ -1112,6 +1115,7 @@
           "dia-web-du-bois",
           "dia-george-padmore",
           "prs-timothy-laing",
+          "nbh-osu",
           "wri-reindorf-history",
           "wri-lawrence-trade-castles",
           "wri-rask-two-views-christiansborg",
@@ -2332,6 +2336,7 @@
           "plc-holy-trinity-cathedral-accra",
           "plc-jamestown-usshertown",
           "plc-legon-archaeology-museum",
+          "plc-nkyinkyim-museum",
           "lif-jan-niezer",
           "kng-manowota-war-1782",
           "his-capital-moves-to-accra",
@@ -2341,7 +2346,8 @@
           "arc-coastal-forts-design",
           "dia-fihankra",
           "prs-ashanti-pioneer",
-          "prs-kwame-kesse-adu"
+          "prs-kwame-kesse-adu",
+          "nbh-usshertown"
         ]
       }
     },
@@ -2369,7 +2375,8 @@
         "plc-osu-castle",
         "lif-kwame-nkrumah",
         "pln-jamestown",
-        "pln-accra"
+        "pln-accra",
+        "nbh-james-town"
       ],
       "sources": [
         {
@@ -2414,7 +2421,9 @@
           "arc-colonial-civic-classical",
           "arc-franklin-house-jamestown",
           "arc-coastal-forts-design",
-          "dia-fihankra"
+          "dia-fihankra",
+          "nbh-james-town",
+          "nbh-james-town-fishing-harbour"
         ]
       }
     },
@@ -2685,6 +2694,7 @@
           "his-ashanti-colony",
           "his-gold-coast-regiment-first-world-war",
           "his-gold-coast-regiment-second-world-war",
+          "nbh-adum",
           "wri-ramseyer-dark-stormy-days",
           "wri-willcocks-kabul-to-kumassi",
           "wri-correspondence-ashanti-war-1900"
@@ -2715,7 +2725,8 @@
         "plc-edwenase-shrine",
         "pln-kumasi",
         "pln-accra",
-        "kng-ejisu"
+        "kng-ejisu",
+        "dia-prince-klaas"
       ],
       "sources": [
         {
@@ -3518,7 +3529,8 @@
         "plc-bole-mosque",
         "plc-banda-nkwanta-mosque",
         "plc-larabanga",
-        "nat-bui-national-park"
+        "nat-bui-national-park",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -3885,6 +3897,7 @@
           "kng-gonja",
           "kng-wasipe",
           "crf-daboya",
+          "crf-daboya-yendi-yarn-dyeing",
           "his-early-iron-age",
           "clo-singbinwura",
           "clo-angelina-fugu",
@@ -4345,7 +4358,8 @@
         "plc-james-fort",
         "plc-ussher-fort",
         "pln-jamestown",
-        "pln-accra"
+        "pln-accra",
+        "nbh-james-town"
       ],
       "sources": [
         {
@@ -4365,7 +4379,9 @@
           "plc-cape-st-paul-lighthouse",
           "plc-jamestown-usshertown",
           "plc-brazil-house",
-          "pln-jamestown"
+          "pln-jamestown",
+          "nbh-james-town",
+          "nbh-james-town-fishing-harbour"
         ]
       }
     },
@@ -4631,6 +4647,7 @@
           "crf-krobo-powder-glass-beads",
           "crf-odumase-krobo",
           "crf-cedi-beads",
+          "crf-global-mamas-krobo-beads",
           "pln-krobo-odumase",
           "wri-affum-beads-krobo-culture"
         ]
@@ -5933,7 +5950,8 @@
         "plc-bono-manso",
         "plc-old-buipe",
         "plc-kintampo",
-        "lng-bono"
+        "lng-bono",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -6094,7 +6112,8 @@
         "pln-kintampo",
         "lif-opoku-ware",
         "kng-bono-manso",
-        "kng-asante"
+        "kng-asante",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -6885,6 +6904,8 @@
       "url": "https://ghanacommons.org/places/nkrumah-memorial-park/",
       "linkedFrom": {
         "related": [
+          "fest-national-chocolate-day",
+          "fest-afrogastro",
           "plc-black-star-square",
           "plc-padmore-library",
           "plc-dubois-centre",
@@ -6892,6 +6913,7 @@
           "plc-canaan-lodge",
           "plc-nkroful-nkrumah-birthplace",
           "plc-peduase-lodge",
+          "plc-nkyinkyim-museum",
           "rec-1949-pathe-durbar-at-accra",
           "rec-1957-sean-graham-freedom-for-ghana",
           "rec-1957-movietone-ghanas-great-day",
@@ -6955,6 +6977,7 @@
       "url": "https://ghanacommons.org/places/black-star-square/",
       "linkedFrom": {
         "related": [
+          "fest-ghana-carnival-parade",
           "plc-nkrumah-memorial-park",
           "plc-padmore-library",
           "plc-national-theatre",
@@ -7046,7 +7069,8 @@
           "lif-nii-kojo-ababio-v",
           "sch-accra-high-school",
           "his-prince-of-wales-visit-1925",
-          "arc-national-cathedral-ghana"
+          "arc-national-cathedral-ghana",
+          "nbh-victoriaborg-ridge"
         ]
       }
     },
@@ -7176,7 +7200,8 @@
           "lif-nicholas-timothy-clerk",
           "lif-carl-henry-clerk",
           "pln-osu",
-          "prs-presbyterian-book-depot"
+          "prs-presbyterian-book-depot",
+          "nbh-osu"
         ]
       }
     },
@@ -7393,6 +7418,8 @@
           "clo-classic-and-contemporary-prints",
           "pln-makola",
           "mny-heritage-one-cedi",
+          "nbh-usshertown",
+          "nbh-tudu",
           "wri-hendriks-makola-market-queens"
         ]
       }
@@ -7412,7 +7439,7 @@
         "ppl-ga",
         "ppl-tabom"
       ],
-      "summary": "Jamestown and Usshertown are the oldest quarters of Accra. They grew up in the 17th century around the British James Fort and the Dutch Ussher Fort, just east of the Korle Lagoon, and became the centre of the town after Accra replaced Cape Coast as capital of the Gold Coast in 1876. Both are still Ga fishing communities, known together as Ga Mashie. Their neighbourhoods include Bukom, known for its boxing gyms, Adedainkpo, Swalaba, Korle Woko and Akoto Lante, and the Chale Wote street art festival is held around the lighthouse.",
+      "summary": "Jamestown and Usshertown are the oldest quarters of Accra. They grew up in the 17th century around the British James Fort, built in 1673, and the Dutch Ussher Fort, just east of the Korle Lagoon, and became the centre of the town after Accra replaced Cape Coast as capital of the Gold Coast in 1876. Both are still Ga fishing communities, known together as Ga Mashie. Their neighbourhoods include Bukom, known for its boxing gyms, Adedainkpo, Swalaba, Korle Woko and Akoto Lante, and the Chale Wote street art festival is held around the lighthouse.",
       "architecturalNotes": "Houses of the late 19th and early 20th centuries line the streets between the two forts, many of them in poor repair. The Accra Metropolitan Assembly adopted an Old Accra Strategy for the two districts in 2015.",
       "relatedIds": [
         "plc-james-fort",
@@ -7420,7 +7447,10 @@
         "plc-jamestown-lighthouse",
         "plc-korle-lagoon",
         "kng-oguaa",
-        "pln-accra"
+        "pln-accra",
+        "nbh-james-town",
+        "nbh-usshertown",
+        "nbh-bukom"
       ],
       "sources": [
         {
@@ -7460,6 +7490,10 @@
           "arc-afropean-architecture",
           "arc-franklin-house-jamestown",
           "prs-accra-herald",
+          "scn-tide-turners",
+          "scn-accra-dot-alt",
+          "nbh-james-town",
+          "nbh-usshertown",
           "wri-salm-bukom-boys",
           "wri-ga-mashie-boxing-heritage",
           "wri-botchway-boxing-is-no-cakewalk"
@@ -7560,6 +7594,8 @@
           "mus-national-symphony-orchestra",
           "mus-newlove-annan",
           "mus-awurama-badu",
+          "mus-tinny",
+          "mus-fun-world",
           "flm-agya-koo",
           "flm-bob-cole",
           "flm-concert-party",
@@ -7687,7 +7723,9 @@
         "plc-jamestown-usshertown",
         "plc-james-fort",
         "pln-jamestown",
-        "pln-accra"
+        "pln-accra",
+        "nbh-old-fadama",
+        "nbh-james-town"
       ],
       "sources": [
         {
@@ -7708,9 +7746,16 @@
           "plc-bukom-boxing-arena",
           "cus-ga-wulomo-jemawoji",
           "his-korle-bu-1923",
+          "his-old-fadama-evictions",
           "pln-korle-gonno",
           "pln-korle-bu",
-          "arc-korle-bu-hospital"
+          "arc-korle-bu-hospital",
+          "scn-or-foundation",
+          "scn-tide-turners",
+          "nbh-james-town",
+          "nbh-james-town-fishing-harbour",
+          "nbh-korle-gonno",
+          "nbh-old-fadama"
         ]
       }
     },
@@ -7779,7 +7824,9 @@
         "cus-ghana-jumuah",
         "pln-sabon-zongo",
         "pln-makola",
-        "pln-accra"
+        "pln-accra",
+        "nbh-abossey-okai",
+        "nbh-sabon-zongo"
       ],
       "sources": [
         {
@@ -7798,7 +7845,8 @@
           "plc-ghana-national-mosque",
           "plc-kumasi-central-mosque",
           "plc-madina-central-mosque",
-          "lif-osman-sharubutu"
+          "lif-osman-sharubutu",
+          "nbh-abossey-okai"
         ]
       }
     },
@@ -7839,7 +7887,9 @@
           "fest-eid-ul-adha-ghana",
           "plc-abossey-okai-mosque",
           "plc-madina-central-mosque",
-          "lif-osman-sharubutu"
+          "lif-osman-sharubutu",
+          "his-ghana-national-mosque-2021",
+          "nbh-kawukudi"
         ]
       }
     },
@@ -8045,6 +8095,7 @@
         "related": [
           "trn-tantri-station",
           "pln-cape-coast",
+          "nbh-cape-coast-asafo-quarters",
           "wri-asante-helbrecht-market-redevelopment"
         ]
       }
@@ -8087,7 +8138,8 @@
         "related": [
           "plc-sekondi-railway-station",
           "pln-sekondi",
-          "prs-morning-telegraph"
+          "prs-morning-telegraph",
+          "nbh-takoradi-harbour-towns"
         ]
       }
     },
@@ -8168,6 +8220,7 @@
           "plc-takoradi-harbour",
           "trn-takoradi-market-circle-station",
           "pln-takoradi",
+          "nbh-takoradi-harbour-towns",
           "wri-asante-helbrecht-market-redevelopment"
         ]
       }
@@ -8193,7 +8246,8 @@
         "plc-fort-orange",
         "lif-gordon-guggisberg",
         "pln-takoradi",
-        "pln-tarkwa"
+        "pln-tarkwa",
+        "nbh-cape-coast-asafo-quarters"
       ],
       "sources": [
         {
@@ -8225,9 +8279,11 @@
           "his-takoradi-air-route",
           "his-black-star-line-1957",
           "his-prince-of-wales-visit-1925",
+          "his-takoradi-harbour-1928",
           "pln-takoradi",
           "mny-five-thousand-cedis-1994",
-          "mny-tema-harbour-stamps-1962"
+          "mny-tema-harbour-stamps-1962",
+          "nbh-takoradi-harbour-towns"
         ]
       }
     },
@@ -8266,7 +8322,8 @@
       "linkedFrom": {
         "related": [
           "his-takoradi-air-route",
-          "pln-takoradi"
+          "pln-takoradi",
+          "nbh-takoradi-harbour-towns"
         ]
       }
     },
@@ -8364,7 +8421,9 @@
           "dia-shirley-graham-du-bois",
           "dia-robert-and-sara-lee",
           "dia-carson-and-crystal-reburial",
-          "dia-loatad"
+          "dia-loatad",
+          "dia-african-american-association-of-ghana",
+          "scn-fca-ghana"
         ]
       }
     },
@@ -8389,7 +8448,8 @@
         "plc-jamestown-usshertown",
         "plc-james-fort",
         "plc-jamestown-lighthouse",
-        "pln-jamestown"
+        "pln-jamestown",
+        "nbh-james-town"
       ],
       "sources": [
         {
@@ -8626,6 +8686,7 @@
       "linkedFrom": {
         "related": [
           "rec-2022-hacsa-osu-salem",
+          "mus-tinny",
           "lif-carl-christian-reindorf",
           "lif-nii-amaa-ollennu",
           "lif-emmanuel-charles-quist",
@@ -8642,6 +8703,7 @@
           "pln-osu",
           "arc-theodore-clerk",
           "dia-west-indian-missionaries-1843",
+          "nbh-osu",
           "wri-basel-mission-middle-standard-1904"
         ]
       }
@@ -8797,6 +8859,7 @@
           "nat-achimota-forest",
           "sch-achimota-school",
           "his-guggisberg-years",
+          "his-achimota-opening-1927",
           "clo-achimota-print",
           "pln-achimota",
           "arc-theodore-clerk",
@@ -8806,6 +8869,7 @@
           "arc-legon-campus",
           "arc-nat-nuno-amarteifio",
           "mny-heritage-five-cedis",
+          "nbh-achimota",
           "wri-smith-aggrey-of-africa",
           "wri-williams-aggrey-remembrance-address",
           "wri-agbodeka-achimota-national-setting",
@@ -8852,7 +8916,8 @@
         "related": [
           "his-tema-harbour-1961",
           "pln-tema",
-          "arc-tema-new-town"
+          "arc-tema-new-town",
+          "nbh-tema-manhean"
         ]
       }
     },
@@ -9258,7 +9323,8 @@
           "plc-elmina",
           "nat-the-sea",
           "his-elmina-founded-1482",
-          "pln-elmina"
+          "pln-elmina",
+          "scn-makai"
         ]
       }
     },
@@ -9409,7 +9475,9 @@
           "plc-kumasi-railway-station",
           "his-western-railway-1903",
           "his-strike-1961",
-          "pln-sekondi"
+          "his-takoradi-harbour-1928",
+          "pln-sekondi",
+          "nbh-takoradi-harbour-towns"
         ]
       }
     },
@@ -9651,7 +9719,8 @@
         "plc-okomfo-anokye-sword",
         "lif-afia-kobi-serwaa-ampem",
         "kng-asante",
-        "pln-bantama"
+        "pln-bantama",
+        "nbh-bantama"
       ],
       "sources": [
         {
@@ -9674,7 +9743,8 @@
           "lif-afia-kobi-serwaa-ampem",
           "kng-asante",
           "pln-bantama",
-          "pln-pankrono"
+          "pln-pankrono",
+          "nbh-bantama"
         ]
       }
     },
@@ -10467,7 +10537,8 @@
           "mny-cedi-notes-1972",
           "mny-one-cedi-2007",
           "mny-volta-river-project-stamps",
-          "mny-nkrumah-centenary-stamps"
+          "mny-nkrumah-centenary-stamps",
+          "nbh-volta-resettlement-towns"
         ]
       }
     },
@@ -10559,7 +10630,8 @@
           "plc-koforidua-bead-market",
           "rec-koetting-146519",
           "clo-koforidua-flowers",
-          "pln-koforidua"
+          "pln-koforidua",
+          "dia-ghanafest-chicago"
         ]
       }
     },
@@ -11175,6 +11247,7 @@
       "linkedFrom": {
         "related": [
           "rec-aodl-tailors-imam-kumasi",
+          "rec-aporee-kejetia-market-kumasi-2014",
           "trn-kejetia-station",
           "flm-kumawood",
           "flm-kejetia-vs-makola",
@@ -11257,6 +11330,9 @@
           "clo-classic-and-contemporary-prints",
           "pln-kumasi",
           "pln-kejetia",
+          "nbh-kumasi-zongo",
+          "nbh-adum",
+          "nbh-asafo-kumasi",
           "wri-clark-onions-are-my-husband",
           "wri-clark-african-market-women",
           "wri-clark-gender-fictions",
@@ -11337,7 +11413,8 @@
         "lng-dagbani",
         "kng-akyem-kotoku",
         "pln-nsawam",
-        "kng-gomoa"
+        "kng-gomoa",
+        "nbh-old-fadama"
       ],
       "sources": [
         {
@@ -11372,7 +11449,9 @@
       "linkedFrom": {
         "related": [
           "plc-kaneshie-market",
+          "rec-freesound-agbogbloshie-walk-2019",
           "arc-dk-osseo-asare",
+          "nbh-old-fadama",
           "wri-imoro-agbogbloshie-migrant-traders"
         ]
       }
@@ -11398,7 +11477,8 @@
         "plc-agbogbloshie-market",
         "pln-kaneshie",
         "pln-accra",
-        "pln-makola"
+        "pln-makola",
+        "nbh-kaneshie"
       ],
       "sources": [
         {
@@ -11420,7 +11500,9 @@
       "url": "https://ghanacommons.org/markets/kaneshie-market/",
       "linkedFrom": {
         "related": [
+          "rec-freesound-kaneshie-market-taxi",
           "trn-kaneshie-station",
+          "wrd-oginga-cut",
           "clo-ginger",
           "clo-abee-makola",
           "clo-shito",
@@ -11435,7 +11517,8 @@
           "clo-akosombo-kanea",
           "clo-oboo-fa-dadee-fa",
           "clo-fellow-ghanaians",
-          "pln-kaneshie"
+          "pln-kaneshie",
+          "nbh-kaneshie"
         ]
       }
     },
@@ -11458,8 +11541,8 @@
       "relatedIds": [
         "plc-makola-market",
         "plc-accra-central-station",
-        "fest-kantamanto",
-        "pln-accra"
+        "pln-accra",
+        "fest-kantamanto"
       ],
       "sources": [
         {
@@ -11479,8 +11562,17 @@
       "linkedFrom": {
         "related": [
           "crf-wax-print-making",
+          "crf-kantamanto-upcycling",
+          "crf-textile-fibreboard",
           "wrd-broni-wawu",
-          "wrd-fos"
+          "wrd-fos",
+          "scn-or-foundation",
+          "scn-kanta-keepers",
+          "scn-mabilgu",
+          "scn-accra-streetwear",
+          "scn-palmwine-icecream",
+          "scn-owo-school",
+          "scn-obroni-wawu-october"
         ]
       }
     },
@@ -11545,7 +11637,9 @@
           "plc-bolgatanga-market",
           "plc-tamale-central-mosque",
           "trn-tamale-main-station",
-          "pln-tamale"
+          "his-tamale-headquarters-1907",
+          "pln-tamale",
+          "nbh-tamale-central"
         ]
       }
     },
@@ -11719,10 +11813,12 @@
           "plc-fumbisi-market",
           "trn-bolgatanga-station",
           "mus-kologo",
+          "mus-alogte-oho",
           "kng-zuarungu",
           "crf-bolga-basket-weaving",
           "crf-northern-leatherwork",
           "crf-bolgatanga",
+          "crf-tradeaid-bawemas",
           "pln-bolgatanga",
           "arc-bolgatanga-library"
         ]
@@ -11925,6 +12021,7 @@
       "url": "https://ghanacommons.org/markets/ho-central-market/",
       "linkedFrom": {
         "related": [
+          "fest-asogli-te-za",
           "plc-kpando-market",
           "plc-dzodze-market",
           "plc-mafi-kumase-market",
@@ -12308,7 +12405,8 @@
         "kng-new-juaben",
         "lng-klogbi",
         "pln-accra",
-        "pln-kasoa"
+        "pln-kasoa",
+        "nbh-ashaiman"
       ],
       "sources": [
         {
@@ -12441,7 +12539,8 @@
       "url": "https://ghanacommons.org/markets/osu-night-market/",
       "linkedFrom": {
         "related": [
-          "pln-osu"
+          "pln-osu",
+          "nbh-osu"
         ]
       }
     },
@@ -12470,7 +12569,8 @@
         "lng-sehwi",
         "kng-asante",
         "lng-akyem",
-        "pln-madina"
+        "pln-madina",
+        "nbh-madina"
       ],
       "sources": [
         {
@@ -12496,7 +12596,9 @@
           "plc-nima-market",
           "plc-madina-central-mosque",
           "trn-madina-station",
-          "pln-madina"
+          "his-madina-founded-1959",
+          "pln-madina",
+          "nbh-madina"
         ]
       }
     },
@@ -12541,10 +12643,12 @@
       "url": "https://ghanacommons.org/markets/nima-market/",
       "linkedFrom": {
         "related": [
+          "mus-vip",
           "lng-tem",
           "lng-hausa",
           "his-aliens-compliance-order-1969",
-          "pln-nima"
+          "pln-nima",
+          "nbh-nima"
         ]
       }
     },
@@ -12695,7 +12799,9 @@
         "pln-korle-gonno",
         "lif-john-mahama",
         "spt-ike-quartey",
-        "spt-dk-poison"
+        "spt-dk-poison",
+        "nbh-korle-gonno",
+        "nbh-bukom"
       ],
       "sources": [
         {
@@ -12738,7 +12844,9 @@
           "spt-bukom-banku",
           "spt-emmanuel-tagoe",
           "mus-fancy-gadam",
-          "mus-maccasio"
+          "mus-maccasio",
+          "nbh-james-town",
+          "nbh-bukom"
         ]
       }
     },
@@ -12804,6 +12912,7 @@
           "mus-reggae-dancehall",
           "mus-kojo-antwi",
           "mus-felix-owusu",
+          "mus-fun-world",
           "flm-shirley-frimpong-manso",
           "pln-la"
         ]
@@ -12853,7 +12962,8 @@
       "linkedFrom": {
         "related": [
           "pln-busua",
-          "arc-surf-ghana-collective"
+          "arc-surf-ghana-collective",
+          "scn-busua-surf-scene"
         ]
       }
     },
@@ -12863,15 +12973,17 @@
       "name": "Freedom Skatepark",
       "town": "Shiashie, East Legon, Accra",
       "coordinates": "5.6300° N, 0.1757° W",
-      "era": "Opened 15 December 2021",
+      "era": "Opened 15 December 2021, since closed",
       "category": "Sport & Leisure Venue",
       "regionIds": [
         "reg-greater-accra"
       ],
       "peopleIds": [],
-      "summary": "Accra's first full skatepark, built in 30 days by the Surf Ghana Collective and Wonders Around the World after a year of online crowdfunding backed by the fashion labels Daily Paper and Off-White, and later by Vans and the Netherlands embassy. Entry is free, boards are lent, and there are free lessons and women-only sessions, with late opening on Fridays and Sundays.",
+      "summary": "Accra's first full skatepark, built in 30 days by the Surf Ghana Collective and Wonders Around the World after a year of online crowdfunding backed by the fashion labels Daily Paper and Off-White, and later by Vans and the Netherlands embassy. Entry is free, boards are lent, and there are free lessons and women-only sessions, with late opening on Fridays and Sundays. The original park has since closed. Surf Ghana kept sessions going with obstacles it built itself, opened the Freedom Lab in 2024, and is working toward a permanent park.",
       "architecturalNotes": "About 500 square metres of concrete, with the Adinkra symbol Fawohodie, for freedom and independence, built into the design.",
-      "relatedIds": [],
+      "relatedIds": [
+        "scn-surf-ghana-collective"
+      ],
       "sources": [
         {
           "title": "Freedom Skatepark Accra",
@@ -12884,9 +12996,22 @@
           "institution": "OpenStreetMap",
           "url": "https://www.openstreetmap.org/node/9588507266",
           "license": "ODbL 1.0"
+        },
+        {
+          "title": "Freedom Skatepark",
+          "institution": "Surf Ghana",
+          "url": "https://www.surfghana.org/freedom-skatepark",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
-      "url": "https://ghanacommons.org/places/freedom-skatepark/"
+      "url": "https://ghanacommons.org/places/freedom-skatepark/",
+      "linkedFrom": {
+        "related": [
+          "scn-accra-skate-scene",
+          "scn-surf-ghana-collective",
+          "scn-skate-gal-club"
+        ]
+      }
     },
     {
       "id": "plc-efua-sutherland-childrens-park",
@@ -12937,6 +13062,8 @@
       "linkedFrom": {
         "related": [
           "fest-guinea-fowl-bazaar",
+          "fest-sabolai",
+          "fest-back-to-your-village",
           "flm-drama-studio",
           "lif-efua-sutherland",
           "his-occupy-flagstaff-house-2014",
@@ -12983,7 +13110,8 @@
         "related": [
           "rec-sanga-cnc-kumasi-manhyia",
           "mus-accra-arts-centre",
-          "arc-samuel-opare-larbi"
+          "arc-samuel-opare-larbi",
+          "scn-asante-threaded-hairstyles"
         ]
       }
     },
@@ -13007,7 +13135,8 @@
         "plc-abossey-okai-mosque",
         "lif-osei-tutu-ii",
         "pln-kumasi",
-        "kng-asante"
+        "kng-asante",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -13158,8 +13287,12 @@
       "linkedFrom": {
         "related": [
           "fest-knust-end-of-year-exhibition",
+          "plc-nubuke-centre-textiles-clay",
           "lif-kofi-setordji",
+          "crf-loho",
           "arc-juergen-strohmayer",
+          "scn-artist-led-spaces",
+          "scn-ehalakasa",
           "wri-oduro-frimpong-dis-no-be-art"
         ]
       }
@@ -13218,7 +13351,8 @@
       "linkedFrom": {
         "related": [
           "lif-kofi-annan",
-          "lif-ablade-glover"
+          "lif-ablade-glover",
+          "scn-artist-led-spaces"
         ]
       }
     },
@@ -13260,7 +13394,13 @@
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
       ],
-      "url": "https://ghanacommons.org/places/dikan-center/"
+      "url": "https://ghanacommons.org/places/dikan-center/",
+      "linkedFrom": {
+        "related": [
+          "scn-vibrate-space",
+          "scn-nuku-studio"
+        ]
+      }
     },
     {
       "id": "plc-scca-tamale",
@@ -13323,7 +13463,8 @@
         "related": [
           "plc-red-clay-studio",
           "rec-louisiana-ibrahim-mahama-2021",
-          "lif-ibrahim-mahama"
+          "lif-ibrahim-mahama",
+          "scn-artist-led-spaces"
         ]
       }
     },
@@ -13392,7 +13533,8 @@
       "url": "https://ghanacommons.org/places/red-clay-studio/",
       "linkedFrom": {
         "related": [
-          "lif-ibrahim-mahama"
+          "lif-ibrahim-mahama",
+          "scn-artist-led-spaces"
         ]
       }
     },
@@ -13442,7 +13584,12 @@
           "license": "ODbL 1.0 (OpenStreetMap contributors)"
         }
       ],
-      "url": "https://ghanacommons.org/places/nkrumah-volini/"
+      "url": "https://ghanacommons.org/places/nkrumah-volini/",
+      "linkedFrom": {
+        "related": [
+          "scn-artist-led-spaces"
+        ]
+      }
     },
     {
       "id": "plc-knust-faculty-of-art",
@@ -13514,7 +13661,8 @@
           "lif-ablade-glover",
           "lif-el-anatsui",
           "sch-kwame-nkrumah-university-of-science-and-technology",
-          "arc-knust-campus"
+          "arc-knust-campus",
+          "scn-blaxtarlines-kumasi"
         ]
       }
     },
@@ -13598,7 +13746,7 @@
         "ppl-asante",
         "ppl-akan"
       ],
-      "summary": "Sakora Wonoo, in the Kwabre East district north-east of Kumasi, is one of the Asante kente weaving towns, with Bonwire, Adanwomase and Ntonso nearby. When kente gained geographical indication status in September 2025, Sakora Wonoo was named with Bonwire and Agotime Kpetoe as a town where kente is traditionally woven. Its weavers and their apprentices were among those studied in a survey of kente and modern fashion, and an Open University film crew recorded weaving there.",
+      "summary": "Sakora Wonoo, in the Kwabre East district north-east of Kumasi, is one of the Asante kente weaving towns, with Bonwire, Adanwomase and Ntonso nearby. Its weavers and their apprentices were among those studied in a survey of kente and modern fashion, and an Open University film crew recorded weaving there.",
       "architecturalNotes": "Weavers work on narrow-strip treadle looms, and the strips are sewn edge to edge into cloth.",
       "relatedIds": [
         "plc-bonwire",
@@ -14041,7 +14189,8 @@
         "rec-aodl-mensa-otabil",
         "pln-korle-gonno",
         "pln-accra",
-        "pln-tesano"
+        "pln-tesano",
+        "nbh-korle-gonno"
       ],
       "sources": [
         {
@@ -14168,7 +14317,8 @@
         "related": [
           "lif-peter-anim",
           "lif-michael-kwabena-ntumy",
-          "lif-opoku-onyinah"
+          "lif-opoku-onyinah",
+          "dia-church-of-pentecost-uk"
         ]
       }
     },
@@ -14428,7 +14578,8 @@
         "sch-university-of-ghana",
         "cus-ghana-jumuah",
         "pln-madina",
-        "pln-accra"
+        "pln-accra",
+        "nbh-madina"
       ],
       "sources": [
         {
@@ -14447,7 +14598,9 @@
       "url": "https://ghanacommons.org/places/madina-central-mosque/",
       "linkedFrom": {
         "related": [
-          "pln-madina"
+          "his-madina-founded-1959",
+          "pln-madina",
+          "nbh-madina"
         ]
       }
     },
@@ -14716,7 +14869,8 @@
       "relatedIds": [
         "plc-hindu-monastery-africa",
         "plc-house-of-israel-synagogue",
-        "pln-accra"
+        "pln-accra",
+        "nbh-asylum-down"
       ],
       "sources": [
         {
@@ -14737,6 +14891,99 @@
         }
       ],
       "url": "https://ghanacommons.org/places/bahai-centre-accra/"
+    },
+    {
+      "id": "plc-nkyinkyim-museum",
+      "catalogCode": "GH-PLC-274",
+      "name": "Nkyinkyim Museum",
+      "town": "Nuhalenya, Ada",
+      "coordinates": "5.9145° N, 0.4750° E",
+      "era": "Archive begun 2006; sculptures installed 2013",
+      "category": "Gallery & Art Space",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-ada"
+      ],
+      "summary": "An open-air museum among the farmlands of Nuhalenya near Ada, made by the artist and teacher Kwame Akoto-Bamfo to keep a visual archive of African history and to honour enslaved African ancestors. He began recording oral history in 2006, sculpted his first figurative heads in 2009, and set them in the museum's Sacred Area in 2013; the Ancestor Project behind it became a registered non-profit in 2019. Guides trained in its griot programme, six of them since 2019, explain the symbols and stories of the sculptures.",
+      "architecturalNotes": "The Nkyinkyim Installation of sculpted heads stands outdoors in the Sacred Area. Before coming here the heads were shown in the 2017 exhibition Fauxreedom at Kwame Nkrumah's tomb for three months, then at Ussher Fort, and for a year in the dungeons of Cape Coast Castle; some went on to the National Memorial for Peace and Justice in Montgomery, Alabama.",
+      "relatedIds": [
+        "plc-nkrumah-memorial-park",
+        "plc-ussher-fort",
+        "plc-cape-coast",
+        "art-adinkra-nkyinkyim",
+        "pln-ada-foah",
+        "scn-artist-led-spaces"
+      ],
+      "sources": [
+        {
+          "title": "About us",
+          "institution": "Nkyinkyim Museum",
+          "url": "https://nkyinkyimmuseum.org/about-us",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "How Ghana's artists built their own ecosystem, by Gameli Hamelo",
+          "institution": "The Art Journal",
+          "url": "https://www.theartjournal.com/articles/how-ghanas-artists-built-their-own-ecosystem",
+          "year": "2026",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Nkyinkyim Museum (way 1510328147)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/1510328147",
+          "license": "ODbL 1.0 (OpenStreetMap contributors)"
+        }
+      ],
+      "url": "https://ghanacommons.org/places/nkyinkyim-museum/",
+      "linkedFrom": {
+        "related": [
+          "scn-artist-led-spaces"
+        ]
+      }
+    },
+    {
+      "id": "plc-nubuke-centre-textiles-clay",
+      "catalogCode": "GH-PLC-275",
+      "name": "Nubuke Foundation Centre for Textiles and Clay",
+      "town": "Loho, near Wa",
+      "coordinates": "10.1174° N, 2.5504° W",
+      "era": "Residency since 2022",
+      "category": "Gallery & Art Space",
+      "regionIds": [
+        "reg-upper-west"
+      ],
+      "peopleIds": [],
+      "summary": "The Nubuke Foundation's second centre, at the village of Loho near Wa in the Upper West Region, given to textiles and clay. Its self-directed residency for artists, writers, musicians, filmmakers, architects, curators and researchers began in 2022, and by 2026 more than 15 residents had worked there, among them Evonne Opoku and Katesi Kalange.",
+      "architecturalNotes": "A rural residency centre at Loho; the foundation's main building is in East Legon, Accra. The coordinates are those of Loho village.",
+      "relatedIds": [
+        "plc-nubuke-foundation",
+        "lif-kofi-setordji",
+        "pln-wa"
+      ],
+      "sources": [
+        {
+          "title": "Residency programme",
+          "institution": "Nubuke Foundation Centre for Textiles and Clay",
+          "url": "https://wa.nubukefoundation.com/residency-programme",
+          "year": "2026",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Loho (node 8281566110)",
+          "institution": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/node/8281566110",
+          "license": "ODbL 1.0 (OpenStreetMap contributors)"
+        }
+      ],
+      "url": "https://ghanacommons.org/places/nubuke-centre-textiles-clay/",
+      "linkedFrom": {
+        "related": [
+          "crf-loho"
+        ]
+      }
     }
   ]
 }
