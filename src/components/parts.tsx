@@ -69,6 +69,32 @@ export function Connected({ entries, title = "Connected records" }: { entries: U
   );
 }
 
+/** The typed links, one row for each way the records are related, such as "Grew out of" or "Gave rise to". */
+export function TypedLinks({ groups }: { groups: Array<{ label: string; entries: UnifiedEntry[] }> }) {
+  if (!groups.length) return null;
+  return (
+    <section className="part">
+      <h2 className="t-h3">How it is related</h2>
+      <div className="rows">
+        {groups.map(({ label, entries }) => (
+          <div className="row" key={label}>
+            <span className="c3 label">{label}</span>
+            <span className="c8">
+              <LinkCap count={entries.length}>
+                {entries.map((e) => (
+                  <Link key={e.id} href={hrefFor(e.id)} className="row-title link" style={{ fontSize: "clamp(18px, 1.6vw, 22px)" }}>
+                    {e.title.replace(/\s*\(.*\)$/, "")}
+                  </Link>
+                ))}
+              </LinkCap>
+            </span>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 export function Photo({ pic, title, priority = false }: { pic: Picture; title?: string; priority?: boolean }) {
   return (
     <figure style={{ display: "grid", gap: 10 }}>
