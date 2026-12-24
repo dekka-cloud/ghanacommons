@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "languages",
   "count": 105,
-  "generatedAt": "2026-12-24T16:29:31.529Z",
+  "generatedAt": "2026-12-24T17:58:50.465Z",
   "data": [
     {
       "id": "lng-akan",
@@ -351,6 +351,10 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q19261685",
+        "glottolog": "asan1239"
+      },
       "url": "https://ghanacommons.org/languages/asante-twi/",
       "linkedFrom": {
         "related": [
@@ -501,6 +505,9 @@
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
       ],
+      "externalIds": {
+        "glottolog": "akua1239"
+      },
       "url": "https://ghanacommons.org/languages/akuapem-twi/",
       "linkedFrom": {
         "related": [
@@ -640,6 +647,11 @@
           "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
         }
       ],
+      "externalIds": {
+        "wikidata": "Q35570",
+        "iso639_3": "fat",
+        "glottolog": "fant1241"
+      },
       "url": "https://ghanacommons.org/languages/fante/",
       "linkedFrom": {
         "related": [
@@ -972,6 +984,10 @@
           "license": "CC BY 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q122173465",
+        "glottolog": "kwaw1238"
+      },
       "url": "https://ghanacommons.org/languages/kwahu/",
       "linkedFrom": {
         "related": [
@@ -1351,6 +1367,9 @@
           "license": "CC BY 4.0"
         }
       ],
+      "externalIds": {
+        "glottolog": "angl1262"
+      },
       "url": "https://ghanacommons.org/languages/anlo-ewe/",
       "linkedFrom": {
         "related": [
@@ -1880,6 +1899,9 @@
           "license": "Public domain"
         }
       ],
+      "externalIds": {
+        "glottolog": "krob1243"
+      },
       "url": "https://ghanacommons.org/languages/klogbi/",
       "linkedFrom": {
         "related": [
@@ -2009,6 +2031,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "glottolog": "adaa1238"
+      },
       "url": "https://ghanacommons.org/languages/ada-dangme/",
       "linkedFrom": {
         "related": [
@@ -4498,7 +4523,8 @@
       ],
       "externalIds": {
         "iso639_3": "kdh",
-        "glottolog": "temm1241"
+        "glottolog": "temm1241",
+        "wikidata": "Q36531"
       },
       "url": "https://ghanacommons.org/languages/tem/",
       "linkedFrom": {
@@ -4570,7 +4596,9 @@
       ],
       "externalIds": {
         "iso639_3": "kbp",
-        "glottolog": "kabi1261"
+        "glottolog": "kabi1261",
+        "wikidata": "Q35475",
+        "aat": "300443671"
       },
       "url": "https://ghanacommons.org/languages/kabiye/",
       "linkedFrom": {
@@ -4693,6 +4721,10 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q25047888",
+        "glottolog": "taln1239"
+      },
       "url": "https://ghanacommons.org/languages/talni/",
       "linkedFrom": {
         "related": [
@@ -6310,7 +6342,8 @@
       ],
       "externalIds": {
         "iso639_3": "lob",
-        "glottolog": "lobi1245"
+        "glottolog": "lobi1245",
+        "wikidata": "Q35807"
       },
       "url": "https://ghanacommons.org/languages/lobi/",
       "linkedFrom": {
@@ -6476,6 +6509,9 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q25339844"
+      },
       "url": "https://ghanacommons.org/languages/mpur/",
       "linkedFrom": {
         "related": [
@@ -6798,6 +6834,11 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
+      "externalIds": {
+        "wikidata": "Q3915322",
+        "iso639_3": "ffm",
+        "glottolog": "maas1239"
+      },
       "url": "https://ghanacommons.org/languages/fulfulde/",
       "linkedFrom": {
         "related": [
@@ -6877,6 +6918,12 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q32706",
+        "aat": "300388231",
+        "iso639_3": "dyu",
+        "glottolog": "dyul1238"
+      },
       "url": "https://ghanacommons.org/languages/dyula/",
       "linkedFrom": {
         "related": [
@@ -7456,7 +7503,9 @@
         }
       ],
       "externalIds": {
-        "wikidata": "Q35867"
+        "wikidata": "Q35867",
+        "iso639_3": "nko",
+        "glottolog": "nkon1248"
       },
       "url": "https://ghanacommons.org/languages/nkonya/",
       "linkedFrom": {
@@ -8165,7 +8214,8 @@
         }
       ],
       "externalIds": {
-        "wikidata": "Q7070884"
+        "wikidata": "Q7070884",
+        "glottolog": "nyan1316"
       },
       "url": "https://ghanacommons.org/languages/nyangbo-tafi/",
       "linkedFrom": {
@@ -8897,6 +8947,11 @@
           "license": "CC BY 4.0"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q35026",
+        "iso639_3": "keu",
+        "glottolog": "akeb1238"
+      },
       "url": "https://ghanacommons.org/languages/akebu/",
       "linkedFrom": {
         "related": [
@@ -10491,6 +10546,9 @@
           "license": "Public domain in the United States (published before 1931)"
         }
       ],
+      "externalIds": {
+        "wikidata": "Q384749"
+      },
       "url": "https://ghanacommons.org/languages/africa-alphabet/",
       "linkedFrom": {
         "related": [
