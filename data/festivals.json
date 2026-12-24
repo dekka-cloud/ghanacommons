@@ -1947,7 +1947,8 @@
       "ppl-ga-adangbe",
       "pln-tema-manhean",
       "kng-prampram",
-      "kng-kpone"
+      "kng-kpone",
+      "nbh-tema-manhean"
     ],
     "sources": [
       {
@@ -2079,7 +2080,8 @@
       "ppl-ga",
       "fest-homowo",
       "pln-jamestown",
-      "pln-accra"
+      "pln-accra",
+      "nbh-james-town"
     ],
     "sources": [
       {
@@ -2150,7 +2152,7 @@
     "peopleIds": [
       "ppl-ewe"
     ],
-    "summary": "The Asogli State gives thanks for the yam harvest and prays for health and reconciliation in the year ahead. Oral history says a hunter hid a wild tuber in the forest during a famine and came back to find it had grown, and the Ewe brought the feast with them from Notsie. Togbe Afede XIV revived it in 2004 after a lapse of more than ten years, and it took the name Te Za in 2018.",
+    "summary": "The Asogli State gives thanks for the yam harvest and prays for health and reconciliation in the year ahead. Oral history says a hunter hid a wild tuber in the forest during a famine and came back to find it had grown, and the Ewe brought the feast with them from Notsie. Togbe Afede XIV revived it in 2004 after a lapse of more than ten years, and it took the name Te Za in 2018. In 2026 the carnival procession set out from Ho Central Market on 25 September, and the durbar was held at Jubilee Park on 3 October.",
     "keyRites": [
       "Clean-up in every Asogli division",
       "Mashed yam is sprinkled at the shrines of the state",
@@ -2160,7 +2162,8 @@
     "relatedIds": [
       "ppl-ewe",
       "lif-togbe-afede-xiv",
-      "kng-asogli"
+      "kng-asogli",
+      "plc-ho-central-market"
     ],
     "sources": [
       {
@@ -2184,6 +2187,13 @@
         "title": "Festivals",
         "institution": "National House of Chiefs",
         "url": "https://nhoc.gov.gh/festivals"
+      },
+      {
+        "title": "Asoglis hail new yam with carnival procession",
+        "institution": "Daily Graphic",
+        "url": "https://www.graphic.com.gh/entertainment/showbiz-news/asoglis-hail-new-yam-with-carnival-procession.html",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2026"
       }
     ],
     "externalIds": {
@@ -7660,7 +7670,8 @@
       "ppl-akan",
       "fest-nkyifie",
       "fest-fofie-yam",
-      "kng-national-house-of-chiefs"
+      "kng-national-house-of-chiefs",
+      "dia-prince-klaas"
     ],
     "sources": [
       {
@@ -10386,7 +10397,8 @@
       "ppl-asante",
       "ppl-akan",
       "fest-odwira",
-      "pln-effiduase-ashanti"
+      "pln-effiduase-ashanti",
+      "flm-muslim"
     ],
     "sources": [
       {
@@ -12579,7 +12591,8 @@
     "relatedIds": [
       "ppl-la",
       "ppl-ga",
-      "fest-homowo"
+      "fest-homowo",
+      "nbh-abese-la"
     ],
     "sources": [
       {
@@ -13354,7 +13367,8 @@
       "mus-shatta-wale",
       "mus-stonebwoy",
       "mus-black-sherif",
-      "mus-sarkodie"
+      "mus-sarkodie",
+      "mus-akyeame"
     ],
     "sources": [
       {
@@ -13855,7 +13869,8 @@
       "flm-kumawood",
       "pln-accra",
       "lng-ghanaian-english",
-      "flm-juliet-asante"
+      "flm-juliet-asante",
+      "nbh-james-town"
     ],
     "sources": [
       {
@@ -14134,6 +14149,1089 @@
         "url": "https://glitzafrica.com/events/gafw",
         "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
         "year": "2026"
+      }
+    ]
+  },
+  {
+    "id": "fest-sabolai",
+    "catalogCode": "GH-FEST-309",
+    "name": "Sabolai Radio Music Festival",
+    "meaning": "A December festival of independent and alternative music, first called Indie Fuse",
+    "months": [
+      12
+    ],
+    "timingNote": "Two days just before Christmas; the 2014 edition ran on 20 and 21 December from two in the afternoon to ten at night.",
+    "town": "Efua Sutherland Children's Park, Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [],
+    "summary": "ACCRA [dot] ALT, the arts network that also runs Chale Wote, closed each year with a December music festival called Indie Fuse, and in 2014 renamed it Sabolai Radio. That year it was free, held over two days at Efua Sutherland Park, with more than thirty acts, among them Gyedu-Blay Ambolley, Wanlov, Sister Deborah, Kyekyeku, King Ayisoba and players from Burkina Faso and Nigeria. Its bill ran from hip hop, Afrobeat and traditional fusion to soul, brass, electronic and house music, and OkayAfrica wrote in 2018 that Mr Eazi and Juls had tried out their new sound on its stage.",
+    "keyRites": [
+      "Two afternoons and evenings of free live music in the park",
+      "Bills mixing Ghanaian indie acts with guests from West Africa",
+      "Hip hop, traditional fusion, rock, Hausa rap, brass and electronic sets"
+    ],
+    "relatedIds": [
+      "fest-chale-wote",
+      "plc-efua-sutherland-childrens-park",
+      "mus-gyedu-blay-ambolley",
+      "mus-wanlov",
+      "mus-sister-deborah",
+      "mus-king-ayisoba",
+      "pln-accra",
+      "lif-efua-sutherland",
+      "scn-accra-dot-alt"
+    ],
+    "sources": [
+      {
+        "title": "Sabolai Radio Music Festival at Efua Sutherland Park",
+        "institution": "Time Out Accra",
+        "url": "http://www.timeout.com/accra/music-festivals/sabolai-radio-music-festival-at-efua-sutherland-park",
+        "year": "2014",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "About us",
+        "institution": "ACCRA [dot] ALT",
+        "url": "https://accradotalttours.wordpress.com/about-us",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "The 10 best African music festivals",
+        "institution": "OkayAfrica",
+        "url": "https://www.okayafrica.com/the-10-best-african-music-festivals/221035",
+        "year": "2018",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "fest-taste-of-ghana",
+    "catalogCode": "GH-FEST-310",
+    "name": "Taste of Ghana",
+    "meaning": "A December festival of Ghanaian food, crafts and culture run by the state investment agency",
+    "months": [
+      12
+    ],
+    "timingNote": "Held each December since 2020, in the Christmas week; the 2022 edition ran on 23 and 24 December.",
+    "town": "Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [],
+    "summary": "The Ghana Investment Promotion Centre started Taste of Ghana in 2020, after the Year of Return, with the Ghana Tourism Authority, the Beyond the Return secretariat and the Ministry of Information. It brings food, art, fashion, film and made-in-Ghana goods together over a December weekend, aimed at visitors from the diaspora as much as at Ghanaians, and uses them to make the case for investing in the country. The editions are numbered, so the 2023 festival was Taste of Ghana 4.0.",
+    "keyRites": [
+      "Food stalls of Ghanaian dishes",
+      "Market of made-in-Ghana products, fashion and art",
+      "Music, film and talks for visitors from the diaspora"
+    ],
+    "relatedIds": [
+      "fest-december-in-gh",
+      "dia-beyond-the-return",
+      "dia-year-of-return",
+      "food-jollof",
+      "pln-accra"
+    ],
+    "sources": [
+      {
+        "title": "Taste of Ghana gallery",
+        "institution": "Ghana Investment Promotion Centre",
+        "url": "https://www.gipc.gov.gh/taste-of-ghana-gallery",
+        "year": "2023",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Taste of Ghana Festival",
+        "institution": "December in GH",
+        "url": "https://decemberingh.com/event/taste-of-ghana-festival",
+        "year": "2022",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "fest-national-chocolate-day",
+    "catalogCode": "GH-FEST-311",
+    "name": "National Chocolate Day",
+    "meaning": "A day, later a week and then a month, for eating Ghanaian chocolate, set on Valentine's Day",
+    "months": [
+      2
+    ],
+    "timingNote": "14 February. Since 2021 a week of events leads up to it, from about 3 to 14 February, and in 2026 the ministry called it National Chocolate Month.",
+    "town": "Accra, with events in every regional capital",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [],
+    "summary": "Ghana instituted National Chocolate Day in 2005 and put it on 14 February, Valentine's Day, to get Ghanaians eating more of their own chocolate and cocoa products. In 2021 the Ghana Cocoa Board and the Ghana Tourism Authority stretched it into a week. The 2025 programme ended on the 14th with a float and chocolate feast through the main streets of Accra to a durbar at the Kwame Nkrumah Memorial Park, chocolate handed to arriving passengers at Kotoka airport, and visits by the regional tourism offices to children's wards in the hospitals.",
+    "keyRites": [
+      "Float and chocolate feast through the streets of Accra",
+      "Durbar at the Kwame Nkrumah Memorial Park",
+      "Chocolate given out at the airport, in schools and in hospital children's wards",
+      "Tours of the Cocoa Processing Company factory"
+    ],
+    "relatedIds": [
+      "food-golden-tree-chocolate",
+      "plc-nkrumah-memorial-park",
+      "wri-hill-gold-coast-cocoa-farmer",
+      "pln-accra",
+      "his-cocoa-marketing-board-1947",
+      "lif-kwame-nkrumah"
+    ],
+    "sources": [
+      {
+        "title": "GTA launches National Chocolate Week 2025",
+        "institution": "Ghana Tourism Authority",
+        "url": "https://ghana.travel/gta-launches-national-chocolate-week-2025",
+        "year": "2025",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Ghana launches 2026 National Chocolate Month celebration",
+        "institution": "Ministry of Tourism, Culture and Creative Arts",
+        "url": "https://www.motcca.gov.gh/ghana-launches-2026-national-chocolate-month-celebration",
+        "year": "2026",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "fest-ga-homowo-carnival",
+    "catalogCode": "GH-FEST-312",
+    "name": "Ga Homowo Carnival",
+    "meaning": "A four-day street carnival added to the Homowo of Ga Mashie",
+    "months": [
+      8
+    ],
+    "timingNote": "First held from 6 to 9 August 2026, in the Homowo season, the year of the two-hundredth anniversary of the Battle of Katamanso.",
+    "town": "Ga Mantse Agbonaa, James Town and Bukom, Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [
+      "ppl-ga",
+      "ppl-ga-mashie"
+    ],
+    "summary": "The organisers of the 2026 Homowo launched the Ga Homowo Carnival on 11 June 2026 as a modern companion to the festival, with Leslie Addo Listowell as its chief executive. Each of its four days took a name: Soobii, for the homecoming of Ga people to Ga Mashie in a procession of families, sub-chiefs and community groups; Yeeyeeyee, the twins' day, when people were asked to wear white for White Friday; Red Saturday; and Ngorwala. The organisers expected twenty thousand people a day, and the carnival took the theme of two hundred years since the Ga victory at Katamanso in 1826.",
+    "keyRites": [
+      "Soobii, a procession of returning families and sub-chiefs",
+      "Yeeyeeyee, the twins' day, in white",
+      "Red Saturday",
+      "Ngorwala",
+      "Music, food and art stalls through James Town"
+    ],
+    "relatedIds": [
+      "fest-homowo",
+      "fest-akwele-suma",
+      "fest-chale-wote",
+      "pln-jamestown",
+      "pln-katamanso",
+      "pln-accra"
+    ],
+    "sources": [
+      {
+        "title": "Inaugural Ga Homowo Carnival launched ahead of 2026 Homowo Festival",
+        "institution": "3Music TV",
+        "url": "https://www.3music.tv/section/news/article/inaugural-ga-homowo-carnival-launched-ahead-of-2026-homowo-festival-2026-06-12",
+        "year": "2026",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Ga Homowo Carnival",
+        "institution": "Ga Homowo Carnival",
+        "url": "https://www.gahomowocarnival.com/",
+        "year": "2026",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "fest-gomoa-easter-carnival",
+    "catalogCode": "GH-FEST-313",
+    "name": "Gomoa Easter Carnival",
+    "meaning": "An Easter carnival for the towns of Gomoa Central",
+    "months": [
+      3,
+      4
+    ],
+    "timingNote": "Four days over the Easter weekend. The first edition ran from 2 to 5 April 2026, and the next was announced for Easter 2027.",
+    "town": "Communities of the Gomoa Central constituency",
+    "regionIds": [
+      "reg-central"
+    ],
+    "peopleIds": [
+      "ppl-gomoa",
+      "ppl-fante"
+    ],
+    "summary": "The member of parliament for Gomoa Central, Kwame Asare Obeng, known as A Plus, started the carnival in 2026 to draw visitors, trade and tourism to his constituency over Easter. Joy Entertainment powered the first edition, which moved between several Gomoa communities with a bonfire night, a torchlight procession, a royal durbar, masquerades, street jams, food bazaars and drumming and dancing, and ended with a concert and fireworks. Graphic reported thousands of visitors from neighbouring towns and across the country.",
+    "keyRites": [
+      "Bonfire night and torchlight procession",
+      "Royal durbar",
+      "Masquerade and street jams",
+      "Food bazaar and exhibitions",
+      "Closing concert with fireworks"
+    ],
+    "relatedIds": [
+      "fest-kwahu-easter",
+      "fest-gomoa-two-weeks",
+      "fest-winneba-fancy-dress",
+      "mus-kwame-asare",
+      "kng-gomoa"
+    ],
+    "sources": [
+      {
+        "title": "Maiden Gomoa Easter carnival attracts thousands of patrons",
+        "institution": "Graphic Online",
+        "url": "https://www.graphic.com.gh/news/general-news/ghana-news-maiden-gomoa-easter-carnival-attracts-thousands-of-patrons.html",
+        "year": "2026",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Gomoa Easter Carnival",
+        "institution": "Gomoa Easter Carnival",
+        "url": "https://gomoacarnival.com/",
+        "year": "2026",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "fest-made-in-taadi",
+    "catalogCode": "GH-FEST-314",
+    "name": "Made in Taadi",
+    "meaning": "Made in Takoradi, the hometown Christmas concert of Kofi Kinaata",
+    "months": [
+      12
+    ],
+    "timingNote": "One night in the Christmas week, such as 23 December 2017 and 19 December 2026. The 2022 edition was called off.",
+    "town": "Sekondi-Takoradi; in 2026 at the Sports Club on Beach Road, Takoradi",
+    "regionIds": [
+      "reg-western"
+    ],
+    "peopleIds": [
+      "ppl-fante"
+    ],
+    "summary": "The highlife singer Kofi Kinaata and Team Move Management started Made in Taadi in 2017 to give Sekondi-Takoradi a big concert at Christmas, and it became one of the largest shows in the Western and Central regions, with guests such as Kwaw Kese, KiDi, Obrafour, Fameye and Sista Afia. The 2022 concert was cancelled, the organisers said, for reasons beyond their control. In 2026 the concert was paired with a free youth seminar on 18 December and with a two-day graffiti festival on the same grounds, led by GlennSamm of the Tsadidi festival, with live murals, a hip hop open mic, dance and a brass band.",
+    "keyRites": [
+      "Concert headlined by Kofi Kinaata",
+      "Made in Taadi youth seminar",
+      "Live graffiti and murals with a hip hop open mic and brass band"
+    ],
+    "relatedIds": [
+      "mus-kofi-kinaata",
+      "mus-kidi",
+      "fest-tsadidi-street-art",
+      "fest-ankos",
+      "fest-december-in-gh",
+      "pln-takoradi",
+      "pln-sekondi",
+      "mus-kwaw-kese",
+      "mus-obrafour",
+      "mus-fameye"
+    ],
+    "sources": [
+      {
+        "title": "'Made In Taadi' 2022 edition put on hold",
+        "institution": "DailyGuide Network",
+        "url": "https://dailyguidenetwork.com/made-in-taadi-2022-edition-put-on-hold",
+        "year": "2022",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Made in Taadi 2026: Kofi Kinaata brings music, culture, youth empowerment and street art to Takoradi",
+        "institution": "BigTimezGH",
+        "url": "https://www.bigtimezgh.com/made-in-taadi-2026-kofi-kinaata-brings-music-culture-youth-empowerment-and-street-art-to-takoradi",
+        "year": "2026",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "'Made in Taadi Graffiti' festival returns to Takoradi",
+        "institution": "The Vaultz News",
+        "url": "https://thevaultznews.com/2026/12/15/made-in-taadi-graffiti-festival",
+        "year": "2026",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "fest-afro-nation-ghana",
+    "catalogCode": "GH-FEST-315",
+    "name": "Afro Nation Ghana",
+    "meaning": "The Ghana edition of the Afro Nation festival of African music, held for the Year of Return",
+    "months": [
+      12
+    ],
+    "timingNote": "Four nights, 27 to 30 December 2019.",
+    "town": "Laboma Beach, Labadi, Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [],
+    "summary": "Afro Nation, a festival first held in Portugal, held its first Ghana edition on Laboma Beach over four nights at the end of the Year of Return. A court injunction over the site came before it, but the crowds still came. Burna Boy, Stonebwoy, Becca and Medikal played the first night, Wizkid, R2Bees, KiDi, Kuami Eugene and the Jamaican Alkaline the third, and Davido closed it on 30 December.",
+    "keyRites": [
+      "Four nights of concerts on the beach",
+      "Ghanaian, Nigerian and Caribbean acts on one bill"
+    ],
+    "relatedIds": [
+      "dia-year-of-return",
+      "fest-afrofuture",
+      "fest-december-in-gh",
+      "mus-stonebwoy",
+      "mus-kidi",
+      "mus-kuami-eugene",
+      "mus-afrobeats",
+      "pln-la",
+      "mus-medikal",
+      "mus-r2bees"
+    ],
+    "sources": [
+      {
+        "title": "Afro Nation 2019: a celebration of African music",
+        "institution": "The Ghana Report",
+        "url": "https://theghanareport.com/afro-nation-2019-a-celebration-of-african-music/",
+        "year": "2020",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Afronation",
+        "institution": "Nataal",
+        "url": "https://nataal.com/afronation",
+        "year": "2019",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "fest-pa-gya",
+    "catalogCode": "GH-FEST-316",
+    "name": "Pa Gya! A Literary Festival in Accra",
+    "meaning": "A free literary festival held each October in Accra",
+    "months": [
+      10
+    ],
+    "timingNote": "Three days in the second half of October, every year since 2017; the tenth edition ran from 16 to 18 October 2026.",
+    "town": "Goethe-Institut Ghana and the Foundation for Contemporary Art, Cantonments, Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [],
+    "summary": "Writers Project of Ghana, which has promoted Ghanaian writing through readings and radio since 2009, started Pa Gya! in October 2017 with the Goethe-Institut Ghana and the Foundation for Contemporary Art-Ghana. The first edition launched the Abena Korantemaa Prize for Oral History. The festival is free, and its three days hold readings, book launches, panels, workshops, masterclasses, film screenings, exhibitions and performances. Its director, the writer Martin Egblewogbe, said at the launch of the tenth edition in 2026 that its purpose was to get Ghanaian authors seen.",
+    "keyRites": [
+      "Readings and book launches",
+      "Workshops and masterclasses for writers",
+      "Panels, film screenings and exhibitions",
+      "Prizes, among them the Abena Korantemaa Prize for Oral History"
+    ],
+    "relatedIds": [
+      "pln-cantonments",
+      "pln-accra"
+    ],
+    "sources": [
+      {
+        "title": "Pa Gya! A Literary Festival in Accra",
+        "institution": "Writers Project of Ghana",
+        "url": "https://writersprojectghana.com/pagya",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Pa Gya Festival seeks to bridge visibility gap for Ghanaian authors",
+        "institution": "Ghana News Agency",
+        "url": "https://gna.org.gh/2026/10/pa-gya-festival-seeks-to-bridge-visibility-gap-for-ghanaian-authors",
+        "year": "2026",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "fest-fugu-experience",
+    "catalogCode": "GH-FEST-317",
+    "name": "Fugu Experience Tamale",
+    "meaning": "A festival of the fugu, the woven smock of northern Ghana",
+    "months": [
+      12
+    ],
+    "timingNote": "Three days before Christmas; the first edition ran from 18 to 20 December 2026.",
+    "town": "Tamale Stadium, Tamale",
+    "regionIds": [
+      "reg-northern"
+    ],
+    "peopleIds": [
+      "ppl-dagomba"
+    ],
+    "summary": "The Fugu Experience was launched at SOHO in Accra in November 2026 and held for the first time in Tamale that December, to promote the smock and the tourism and investment chances of the north. Chiefs led a parade of the fugu as each people of the north wears it, and a Christmas bazaar ran at the stadium for the three days. Speakers at the festival used it to call for a revival of cotton growing and weaving, and one businessman put the number of jobs a local smock industry could create at 150,000.",
+    "keyRites": [
+      "Parade of the fugu led by chiefs",
+      "Christmas bazaar at the stadium",
+      "Talks on cotton, weaving and the smock trade"
+    ],
+    "relatedIds": [
+      "crf-smock-weaving",
+      "clo-independence-smock",
+      "art-fugu-smock",
+      "fest-batakari-festival",
+      "pln-tamale",
+      "pln-accra"
+    ],
+    "sources": [
+      {
+        "title": "Tamale gears up for maiden Fugu Experience festival",
+        "institution": "Graphic Online",
+        "url": "http://www.graphic.com.gh/lifestyle/life/tamale-gears-up-for-maiden-fugu-experience-festival.html",
+        "year": "2026",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Fugu Experience Tamale 2026",
+        "institution": "eGotickets",
+        "url": "https://egotickets.com/events/fugu-experience-tamale-2026",
+        "year": "2026",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Fugu Experience challenges Ghana to turn smock heritage into 150,000 jobs",
+        "institution": "Kumasi Mail",
+        "url": "https://kumasimail.com/fugu-experience-challenges-ghana-to-turn-smock-heritage-into-150000-jobs",
+        "year": "2026",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "fest-nafac",
+    "catalogCode": "GH-FEST-318",
+    "name": "National Festival of Arts and Culture (NAFAC)",
+    "meaning": "The national week of the arts, held in a different regional capital each time",
+    "months": [
+      10,
+      12
+    ],
+    "timingNote": "About a week, on dates that change: Sunyani held it from 13 to 20 October 2012, and Cape Coast from 9 to 17 December 2022, its sixtieth year.",
+    "town": "A different regional capital each edition",
+    "regionIds": [],
+    "peopleIds": [],
+    "summary": "The National Commission on Culture runs NAFAC, a week in which the regions show their own cultures in one host city, and 2022 marked sixty years of the festival. The Cape Coast edition that year held a cultural and business exhibition, a conference, a day for each region, a day for women and girls, a float with masqueraders, a pageant, an international friendship night and storytelling. The Ghana Dance Ensemble and the Drama Company performed at the launch of the Sunyani edition of 2012.",
+    "keyRites": [
+      "Regional exhibition days",
+      "Float with masqueraders",
+      "Pageant and storytelling",
+      "Performances by regional cultural troupes"
+    ],
+    "relatedIds": [
+      "fest-panafest",
+      "pln-cape-coast",
+      "pln-sunyani",
+      "dir-national-commission-on-culture",
+      "dir-ghana-dance-ensemble",
+      "kng-oguaa",
+      "kng-sunyani"
+    ],
+    "sources": [
+      {
+        "title": "60th anniversary of National Festival of Arts and Culture launched",
+        "institution": "Ghana News Agency",
+        "url": "https://gna.org.gh/2022/10/60th-anniversary-of-national-festival-of-arts-and-culture-launched",
+        "year": "2022",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Cultural display set tone for NAFAC 2012",
+        "institution": "IFACCA",
+        "url": "https://ifacca.org/news/2012/08/23/cultural-display-set-tone-nafac-2012",
+        "year": "2012",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "fest-kumasi-carnival",
+    "catalogCode": "GH-FEST-319",
+    "name": "Kumasi Carnival",
+    "meaning": "A week of Caribbean-style street carnival in Kumasi, aimed at the African diaspora",
+    "months": [
+      12
+    ],
+    "timingNote": "A week in early December; the 2023 carnival ran from 4 to 9 December.",
+    "town": "Kumasi",
+    "regionIds": [
+      "reg-ashanti"
+    ],
+    "peopleIds": [],
+    "summary": "The Ghana-Caribbean Chamber of Commerce has organised the Kumasi Carnival since 2019, bringing carnival lovers and people of the African diaspora to Ghana for a week of street carnival in the Caribbean style, with trade and tourism events alongside. In 2019, the Year of Return, the carnival group Mas Africa had also held a small carnival parade in Kumasi. In October 2022 the Kumasi Metropolitan Assembly signed an agreement with Port of Spain in Trinidad and Tobago and marked it with a street carnival that set out from the cultural centre at Bantama and wound through the main streets to Adum and then Asafo, where libation was poured and other rites performed.",
+    "keyRites": [
+      "A costumed street parade through central Kumasi",
+      "Carnival bands in the Trinidad style",
+      "Trade and tourism events for visitors from the diaspora"
+    ],
+    "relatedIds": [
+      "dia-year-of-return",
+      "dia-beyond-the-return",
+      "fest-adinkra-carnival",
+      "pln-kumasi",
+      "pln-bantama",
+      "nbh-bantama",
+      "nbh-asafo-kumasi"
+    ],
+    "sources": [
+      {
+        "title": "Kumasi Carnival",
+        "institution": "Ghana Travel (ghanatrvl.com)",
+        "url": "https://ghanatrvl.com/events/festival/2023-12-04_kumasi_kumasi-carnival",
+        "year": "2023",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "KMA signs MoU with Trinidad and Tobago's Port of Spain to boost tourism",
+        "institution": "Onua Online",
+        "url": "https://onuaonline.com/kma-signs-mou-with-trinidad-and-tobagos-port-of-spain-to-boost-tourism",
+        "year": "2022",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Mas Africa launches Adinkra Carnival in Accra",
+        "institution": "Ghana Weekend",
+        "url": "https://ghanaweekend.com/2022/05/21/mas-africa-launches-adinkra-carnival-in-accra",
+        "year": "2022",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "fest-adinkra-carnival",
+    "catalogCode": "GH-FEST-320",
+    "name": "Adinkra Carnival",
+    "meaning": "A December carnival in Accra whose costumes join Ghanaian and Caribbean history",
+    "months": [
+      12
+    ],
+    "timingNote": "Planned for 15 to 17 December in its first Accra year, 2022.",
+    "town": "Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [],
+    "summary": "Mas Africa, a group that has worked for years to bring carnival to Ghana, launched the Adinkra Carnival in Accra in May 2022 and set it for 15 to 17 December that year. Its organisers spoke of the shared roots of Africa and the Caribbean and of the business the two could build together, and promised costumes drawing on both Ghanaian and Caribbean history and tradition. In 2019, the Year of Return, the same group had staged a small carnival parade in Kumasi.",
+    "keyRites": [
+      "Costumed carnival bands",
+      "Creative arts and performance",
+      "Costumes mixing Ghanaian and Caribbean traditions"
+    ],
+    "relatedIds": [
+      "fest-kumasi-carnival",
+      "dia-year-of-return",
+      "pln-accra",
+      "pln-kumasi"
+    ],
+    "sources": [
+      {
+        "title": "Mas Africa launches Adinkra Carnival in Accra",
+        "institution": "Ghana Weekend",
+        "url": "https://ghanaweekend.com/2022/05/21/mas-africa-launches-adinkra-carnival-in-accra",
+        "year": "2022",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "fest-ghana-carnival-parade",
+    "catalogCode": "GH-FEST-321",
+    "name": "Ghana Carnival Parade",
+    "meaning": "A float parade through Accra to Independence Square, organised with Ghanaians in Britain",
+    "months": [
+      6
+    ],
+    "timingNote": "Held on 22 June in 2016.",
+    "town": "Accra, from the Kwame Nkrumah Interchange to Independence Square",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [],
+    "summary": "The Ministry of Tourism ran the Ghana Carnival with the Ghana Society UK to encourage Ghanaians to travel in their own country and to give tourism, crafts and culture businesses a place to sell. In 2016 the floats set off from the Obra Spot at the Kwame Nkrumah Interchange and went through the main streets of Accra to Independence Square. The day ended with a sale of made-in-Ghana goods, a food bazaar, talent hunts, a jama contest, a beach party, poetry, live painting, brass bands and masquerades.",
+    "keyRites": [
+      "A float procession from the Kwame Nkrumah Interchange",
+      "An exhibition and sale of made-in-Ghana goods",
+      "Brass bands, masquerades and a jama competition"
+    ],
+    "relatedIds": [
+      "plc-black-star-square",
+      "pln-accra",
+      "fest-winneba-fancy-dress",
+      "pln-kwame-nkrumah-circle"
+    ],
+    "sources": [
+      {
+        "title": "Ghana Carnival Parade",
+        "institution": "Time Out Accra",
+        "url": "https://www.timeout.com/accra/attractions/ghana-carnival-parade",
+        "year": "2016",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "fest-afroxmas-tema",
+    "catalogCode": "GH-FEST-322",
+    "name": "AfroXmas",
+    "meaning": "A week of Christmas street events in Tema, also billed as AfroFest",
+    "months": [
+      12,
+      1
+    ],
+    "timingNote": "From 21 December to New Year's Day; the third edition, in 2019, ran from a durbar on 21 December to a children's party on 1 January 2020.",
+    "town": "Tema",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [],
+    "summary": "SyPhics Studios, a multimedia firm that manages events and artists, runs this Christmas week with the Tema Metropolitan Assembly, and in 2019 presented it as AfroFest, Year of Return edition. That third edition opened with a durbar of chiefs at the assembly's forecourt in Community 1, then had a food bazaar and carols night, community games and stunt biking, and a Christmas Eve street jam at Leisure Pub Street in Community 11. On Christmas Day a masquerade carnival set out from Vera Street in Community 4. The organisers also visited Tema General Hospital with gifts and closed with a children's party in Tema Newtown.",
+    "keyRites": [
+      "A durbar of chiefs to open the week",
+      "A Christmas Eve street jam with Tema acts",
+      "A masquerade carnival on Christmas Day from Vera Street"
+    ],
+    "relatedIds": [
+      "pln-tema",
+      "fest-black-art-street-festival",
+      "dia-year-of-return"
+    ],
+    "sources": [
+      {
+        "title": "Tema Metropolitan Assembly and SyPhics Studios launch 'Year of Return' AfroFest 2019",
+        "institution": "Business Day Ghana",
+        "url": "https://businessdayghana.com/tema-metropolitan-assembly-syphics-studios-launch-year-of-return-afrofest-2019",
+        "year": "2019",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "AfroXmas 2019 shows off the port city of Tema in Ghana to the world",
+        "institution": "TheAfricanDream.net",
+        "url": "https://www.theafricandream.net/afroxmas-2019-shows-off-the-port-city-of-tema-in-ghana-to-the-world",
+        "year": "2019",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "fest-high-vibes",
+    "catalogCode": "GH-FEST-323",
+    "name": "High Vibes Music Festival",
+    "meaning": "A ten-day live music festival spread across Accra's clubs and venues",
+    "months": [
+      11
+    ],
+    "timingNote": "Ten days in November; the second edition ran from 10 to 19 November 2010.",
+    "town": "Venues across Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [],
+    "summary": "High Vibes began in 2009 as a partnership of Ghanaian producers and venues, with Panji Anoff as creative director, as part of what he called a renaissance of live music in Accra. The 2010 edition opened at Reggie Rockstone's Office with excerpts from the films Singing 4 Freedom, on the history of highlife, and Coz Ov Moni, billed as the first pidgin musical, with M3nsa and Wanlov the Kubolor, and then a hiplife lyrical clash hosted by Rockstone with Sarkodie, Trigmatic and younger rappers. Gyedu-Blay Ambolley, whose simigwa rap came before hiplife, was the guest. Later nights brought an acoustic dinner of women singers, among them Efya, with the African Women's Development Fund, and a francophone club night.",
+    "keyRites": [
+      "A hiplife lyrical clash",
+      "Nights at different Accra venues, each with its own sound",
+      "Screenings of music films"
+    ],
+    "relatedIds": [
+      "mus-reggie-rockstone",
+      "mus-sarkodie",
+      "mus-trigmatic",
+      "mus-gyedu-blay-ambolley",
+      "mus-efya",
+      "mus-wanlov",
+      "mus-m3nsa",
+      "mus-hiplife",
+      "mus-highlife",
+      "mus-panji-anoff",
+      "mus-coz-ov-moni",
+      "pln-accra",
+      "mus-reggie-osei"
+    ],
+    "sources": [
+      {
+        "title": "High Vibes: Accra's most exciting music festival returns, 10 to 19 November 2010",
+        "institution": "African Women's Development Fund",
+        "url": "https://awdf.org/high-vibes-accras-most-exciting-music-festival-returns-10-19-november-2010",
+        "year": "2010",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "fest-skuuls-reunion",
+    "catalogCode": "GH-FEST-324",
+    "name": "Skuuls Reunion",
+    "meaning": "A day-long outdoor party where old students of Ghana's secondary schools meet and compete",
+    "months": [
+      11
+    ],
+    "timingNote": "A Saturday late in the year; the 2022 reunion was on 26 November.",
+    "town": "El-Wak Stadium, Cantonments, Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [],
+    "summary": "For many years Joy FM ran the Old Skuuls Reunion, a gathering where old students of secondary schools across Accra met under one roof to remember school days, revive their school chants and nicknames and back their schools against the others. After a five-year break it returned in 2022 under Hitz FM, Joy FM's sister station in the Multimedia Group, at El-Wak Stadium. From ten in the morning old students played five-a-side football and ran tug of war, arm wrestling, a 50-metre dash and a jama contest, and then a rap contest led into an evening concert with Stonebwoy, Kuami Eugene and Keche. Prizes went to the best old students and their schools.",
+    "keyRites": [
+      "Games and contests between the old students of rival schools",
+      "School chants and a jama competition",
+      "An evening concert with DJs"
+    ],
+    "relatedIds": [
+      "mus-stonebwoy",
+      "mus-kuami-eugene",
+      "pln-cantonments",
+      "flm-joy-fm",
+      "pln-accra",
+      "mus-keche"
+    ],
+    "sources": [
+      {
+        "title": "Skuuls Reunion makes big return on Nov. 26 at El Wak Stadium",
+        "institution": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/skuuls-reunion-makes-big-return-on-nov-26-at-el-wak-stadium",
+        "year": "2022",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Hitz FM takes over Skuuls Reunion",
+        "institution": "MyJoyOnline",
+        "url": "https://www.myjoyonline.com/hitz-fm-takes-over-skuuls-reunion",
+        "year": "2022",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "fest-afa-jazz-and-world-music",
+    "catalogCode": "GH-FEST-325",
+    "name": "Jazz and World Music Festival",
+    "meaning": "The yearly jazz festival of the Alliance Française in Accra, widened to world music",
+    "months": [
+      4
+    ],
+    "timingNote": "Four days in late April; the 2026 edition ran from 22 to 25 April.",
+    "town": "Alliance Française, Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [],
+    "summary": "Jazz had been at the heart of the Alliance Française's programme in Accra for a decade, and in 2025 it marked that by launching a wider Jazz and World Music Festival. The 2026 edition began with workshops by Yewhe Yeton of Benin and the duo Esinam and Sibusile, followed by two concert nights in the amphitheatre with Adomaa, the Adaha Dance Band, Victor Dey Jr., Tyson Meya from the Democratic Republic of the Congo and interludes by local bands. A market called Rhythmz gives stalls to food sellers and craftspeople.",
+    "keyRites": [
+      "Music workshops and masterclasses",
+      "Concert nights in the amphitheatre",
+      "A food and craft market"
+    ],
+    "relatedIds": [
+      "mus-adaha",
+      "pln-accra"
+    ],
+    "sources": [
+      {
+        "title": "The Jazz and World Music Festival",
+        "institution": "Alliance Française Accra",
+        "url": "https://afaccra.org/jazz-and-world-music-festival",
+        "year": "2025",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Alliance Française Accra Jazz and World Music Festival 2026",
+        "institution": "Alliance Française Accra",
+        "url": "https://afaccra.org/event/afa-jazz-2026",
+        "year": "2026",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "fest-back-to-your-village",
+    "catalogCode": "GH-FEST-326",
+    "name": "Back to Your Village Food Festival",
+    "meaning": "A food festival laid out as villages, each serving the dishes of one part of Ghana",
+    "months": [
+      4
+    ],
+    "timingNote": "The 2026 edition opened in early April.",
+    "town": "Efua Sutherland Children's Park, Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [],
+    "summary": "Channel One TV and Citi FM started this food festival in 2020. Patrons move between themed villages, a Southern Village, an Akan Village, a Northern Village, a Drink Village and a Grill Village, each serving dishes from that part of the country, with drumming, indigenous music and dance. Opening the 2026 edition, the Minister for Fisheries and Aquaculture, Emelia Arthur, asked that it go beyond nostalgia to promote local food production and the knowledge of small farmers and food makers.",
+    "keyRites": [
+      "Food stalls grouped in regional villages",
+      "Live drumming and dance",
+      "A drink village and a grill village"
+    ],
+    "relatedIds": [
+      "plc-efua-sutherland-childrens-park",
+      "fest-taste-of-ghana",
+      "pln-accra",
+      "flm-citi-fm"
+    ],
+    "sources": [
+      {
+        "title": "Hon. Emelia Arthur opens 2026 'Back to Your Village' Food Festival in Accra",
+        "institution": "Ministry of Fisheries and Aquaculture",
+        "url": "https://www.mofaq.gov.gh/hon-emelia-arthur-opens-2026-back-to-your-village-food-festival-in-accra",
+        "year": "2026",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "fest-ghana-food-festival",
+    "catalogCode": "GH-FEST-327",
+    "name": "Ghana Food Festival",
+    "meaning": "A one-day December food fair in Accra for residents and visitors home for the holidays",
+    "months": [
+      12
+    ],
+    "timingNote": "A Saturday in December; the 2026 edition was on 12 December, from noon to ten at night.",
+    "town": "Department of Parks and Gardens, Cantonments, Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [],
+    "summary": "Pen it Multimedia, an Accra media and events company whose founder Emmanuel T. Forson is the festival's creative director, runs the Ghana Food Festival with support from the Ghana Tourism Authority. Its 2026 edition, called the Diaspora Experience, set out to bring together residents, Ghanaians and other Africans home for the festive season and foreigners living in Ghana, and to give local and diaspora-owned food businesses new customers. It had music and dance, crash courses in Ghanaian languages, children's games and eating contests.",
+    "keyRites": [
+      "Food stalls from local and diaspora-owned businesses",
+      "Eating competitions",
+      "Crash courses in Ghanaian languages"
+    ],
+    "relatedIds": [
+      "fest-december-in-gh",
+      "fest-taste-of-ghana",
+      "pln-cantonments",
+      "pln-accra"
+    ],
+    "sources": [
+      {
+        "title": "Ghana Food Festival 2026 set for December 12 at Department of Parks and Gardens",
+        "institution": "WatsUp TV",
+        "url": "http://watsup.tv/events/11599/ghana-food-festival-2026-set-for-december-12-at-department-of-parks-and-gardens.html",
+        "year": "2026",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "fest-afrogastro",
+    "catalogCode": "GH-FEST-328",
+    "name": "AfroGastro Festival",
+    "meaning": "A fair of African cooking run by the Ministry of Tourism, Culture and Creative Arts",
+    "months": [
+      10,
+      12
+    ],
+    "timingNote": "The Ministry opened its first edition in October 2025; a festival under the same name ran on 12 December 2026 as part of a three-day festival of African arts.",
+    "town": "Kwame Nkrumah Memorial Park, Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [],
+    "summary": "The Ministry of Tourism, Culture and Creative Arts opened the first AfroGastro, also called the Afro-Gastronomy Fair, at the Kwame Nkrumah Memorial Park in October 2025, presenting food as a means of diplomacy, with diplomats from Barbados, Senegal, Morocco, Suriname, Mexico and the African Union. In December 2026 the Ghana News Agency described an Afro Gastro Festival at the same park as the first, held within a three-day African Festival of Arts, Culture and Creatives. Chefs from the Gambia, Morocco, Algeria, Angola, Côte d'Ivoire, Nigeria, Senegal and Liberia cooked their national dishes, and students of hospitality schools watched them work.",
+    "keyRites": [
+      "Chefs from across Africa cooking their national dishes",
+      "Cooking demonstrations",
+      "Talks on food and diplomacy"
+    ],
+    "relatedIds": [
+      "plc-nkrumah-memorial-park",
+      "food-jollof",
+      "fest-taste-of-ghana",
+      "prs-ghana-news-agency",
+      "lif-kwame-nkrumah"
+    ],
+    "sources": [
+      {
+        "title": "Maiden edition of AfroGastro Festival 2025, celebrating Africa's culinary diplomacy, kicks off in Accra",
+        "institution": "Ministry of Tourism, Culture and Creative Arts",
+        "url": "https://www.motcca.gov.gh/maiden-edition-of-afrogastro-festival-2025-celebrating-africas-culinary-diplomacy-kicks-off-in-accra",
+        "year": "2025",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Tastes from across Africa converge at first Afro Gastro Festival in Ghana",
+        "institution": "Ghana News Agency",
+        "url": "https://gna.org.gh/2026/12/tastes-from-across-africa-converge-at-first-afro-gastro-festival-in-ghana/",
+        "year": "2026",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "fest-street-jamboree-juapong",
+    "catalogCode": "GH-FEST-329",
+    "name": "Street Jamboree",
+    "meaning": "A Boxing Day street carnival, fitness walk and concert in Juapong",
+    "months": [
+      12
+    ],
+    "timingNote": "On 26 December, from a morning fitness walk to an evening concert.",
+    "town": "Charico School Park, Juapong",
+    "regionIds": [
+      "reg-volta"
+    ],
+    "peopleIds": [],
+    "summary": "Champs Hub Ghana, led by Stanley Agbedeka, organises this yearly street carnival in Juapong with a fitness walk in the morning and live music in the evening. The 2026 edition, themed Countryside Rocks, had Edem and Kofi Mole at the top of the bill and was produced by Jonathan Nii Laryea with local farms as partners.",
+    "keyRites": [
+      "A morning fitness walk and games",
+      "A street carnival through the town",
+      "An evening concert"
+    ],
+    "relatedIds": [
+      "pln-juapong",
+      "mus-edem"
+    ],
+    "sources": [
+      {
+        "title": "Edem, Kofi Mole headline Street Jamboree",
+        "institution": "Atinka Online",
+        "url": "https://atinkaonline.com/edem-kofi-mole-headline-street-jamboree",
+        "year": "2026",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "fest-cultural-oneness",
+    "catalogCode": "GH-FEST-330",
+    "name": "Cultural Oneness Festival",
+    "meaning": "A four-day festival in northern Ghana that brings Africans and the diaspora to the savanna regions",
+    "months": [
+      11
+    ],
+    "timingNote": "Four days in November; the second edition ran from 13 to 16 November 2024.",
+    "town": "Tamale and sites in the Northern and Upper East regions",
+    "regionIds": [
+      "reg-northern",
+      "reg-upper-east"
+    ],
+    "peopleIds": [],
+    "summary": "The Taste of Afrika organises this festival to bring traditional rulers, scholars and visitors from across Africa and the diaspora to northern Ghana. The 2024 edition opened with a visit to the Pikworo slave camp at Paga Nania, where some visitors from the diaspora wore the regalia of native fighters of the slave-trade era. The programme also takes in Tongo Hills, the Tengzug shrine and the Paga crocodile pond, a durbar with musketry and horsemen, a fashion show of northern designers, an evening at a chief's palace, and the Amaraba Street Carnival, where people parade in ancestral dress and street cooks sell local dishes. The organisers honoured Tengol K. Kplemani for his part in shaping it.",
+    "keyRites": [
+      "Tours to Pikworo, Tongo and Paga",
+      "A durbar with musketry and horsemen",
+      "The Amaraba Street Carnival"
+    ],
+    "relatedIds": [
+      "pln-tamale",
+      "dia-beyond-the-return",
+      "pln-tongo"
+    ],
+    "sources": [
+      {
+        "title": "Cultural Oneness Festival 2024: a triumph of African heritage and unity in Northern Ghana",
+        "institution": "The Taste of Afrika",
+        "url": "https://thetasteofafrika.com/bostons-new-hub-massrobotics-is-like-a-wework-for-robotics-startups",
+        "year": "2024",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Festivals and concert",
+        "institution": "Cultural Oneness",
+        "url": "https://culturaloneness.com/festivals-concert",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Cultural Oneness",
+        "institution": "Cultural Oneness",
+        "url": "https://culturaloneness.com/",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "fest-northern-arts-and-rhythms",
+    "catalogCode": "GH-FEST-331",
+    "name": "Northern Arts and Rhythms Festival (NARF)",
+    "meaning": "A festival in Tamale that uses music and heritage to promote peace in the north",
+    "months": [
+      8,
+      9
+    ],
+    "timingNote": "From 26 August to 5 September in 2026.",
+    "town": "Tamale",
+    "regionIds": [
+      "reg-northern"
+    ],
+    "peopleIds": [
+      "ppl-dagomba"
+    ],
+    "summary": "Alhaji Faisal Amadu, the Kentucky Dagomba chief, organised NARF in Tamale in 2026, with Suweiba Yakubu as its spokesperson, to bring chiefs, youth groups, artists and cultural practitioners together and to use music, art and heritage to promote peace, unity and tourism in northern Ghana. The organisers also meant it to make work for artisans, food sellers, fashion designers, performers and hotels, and hoped it would become a yearly event. A festival of almost the same name, the Northern Art and Rhythms for Peace Festival, was organised in 2025 by the FIND Foundation with the Playing for Change Foundation and Bizung, around Damba, a smock festival, school tours and peace dialogues; the sources do not say whether the two are connected.",
+    "keyRites": [
+      "Music, dance and art from the northern regions",
+      "Peace dialogues",
+      "Stalls for artisans, food sellers and designers"
+    ],
+    "relatedIds": [
+      "pln-tamale",
+      "kng-dagbon",
+      "fest-damba",
+      "mus-bizung-school",
+      "fest-bizung-music-festival",
+      "cus-mdcc-peace-festival",
+      "lng-dagbani"
+    ],
+    "sources": [
+      {
+        "title": "Tamale set for NARF 2026",
+        "institution": "Ghanaian Times",
+        "url": "https://ghanaiantimes.com.gh/tamale-set-for-narf-2026",
+        "year": "2026",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Tamale to host Northern Arts and Rhythms Festival from August 26",
+        "institution": "NorthCiti Online",
+        "url": "https://northcitionline.com/entertainment/tamale-to-host-northern-arts-and-rhythms-festival-from-august-26",
+        "year": "2026",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "About the Northern Art and Rhythms for Peace Festival",
+        "institution": "FIND Foundation",
+        "url": "https://northernartrhythmfest.com/about",
+        "year": "2025",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "fest-bizung-music-festival",
+    "catalogCode": "GH-FEST-332",
+    "name": "Bizung traditional music festival",
+    "meaning": "A day of traditional music at the Dakpema's palace in Tamale",
+    "months": [
+      7
+    ],
+    "timingNote": "Held on Saturday 31 July 2021, from nine in the morning.",
+    "town": "Dakpema's palace, Tamale",
+    "regionIds": [
+      "reg-northern"
+    ],
+    "peopleIds": [
+      "ppl-dagomba"
+    ],
+    "summary": "The Bizung School of Music and Dance, run by the percussionist Mohammed Alidu and funded by the American charity Playing for Change, held a festival of traditional music at the palace of the Dakpema, the chief of Tamale, in July 2021. Alidu said it was meant to let people in Tamale relax after the strain of the COVID-19 year. He played with Abu Sadiq, Aaron Bebe and Samuel Addo, and the singers Nana Ama, Awurama and Iskhadi, the Tamale Youth Home Cultural Group, the Tahama Dance Group and the school's own ensemble also performed. Alidu comes from a line of talking drum players called the Bizung, after whom the school is named.",
+    "keyRites": [
+      "Drumming and dance by Tamale cultural groups",
+      "Performances by the Bizung school's ensemble",
+      "Traditional music at the chief's palace"
+    ],
+    "relatedIds": [
+      "mus-bizung-school",
+      "pln-tamale",
+      "fest-northern-arts-and-rhythms",
+      "mus-abu-sadiq"
+    ],
+    "sources": [
+      {
+        "title": "Tamale to host traditional music festival",
+        "institution": "Graphic Online",
+        "url": "https://www.graphic.com.gh/entertainment/music/tamale-to-host-traditional-music-festival.html",
+        "year": "2021",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
       }
     ]
   }

@@ -498,10 +498,12 @@ function Places() {
     const at = parseCoordinates(historicPlaces[i].coordinates);
     return at ? [{ ...v, lat: at.lat, lng: at.lon, summary: firstSentence(historicPlaces[i].summary) }] : [];
   });
-  // Towns whose names the Place names collection explains, so a search for Kumasi can lead to how it got its name.
-  const towns = topics["place-names"].flatMap((t) => {
+  // Towns whose names the Place names collection explains, so a search for Kumasi can lead to how it got its name,
+  // and the neighbourhoods, so a search for Nima flies there and links to how it began.
+  const towns = [...topics["place-names"], ...topics.neighbourhoods].flatMap((t) => {
     const at = t.coordinates ? parseCoordinates(t.coordinates) : null;
-    return at ? [{ id: t.id, name: bare(t.name), also: t.otherNames.join(" "), kind: plainCase(t.kind), lat: at.lat, lng: at.lon, href: hrefFor(t.id) }] : [];
+    const kind = t.kind === "Neighbourhood" && t.regionIds[0] ? `neighbourhood, ${regionName(t.regionIds[0])}` : plainCase(t.kind);
+    return at ? [{ id: t.id, name: bare(t.name), also: t.otherNames.join(" "), kind, lat: at.lat, lng: at.lon, href: hrefFor(t.id) }] : [];
   });
   return (
     <>
@@ -1022,9 +1024,11 @@ const TOPIC_INTRO: Record<TopicKey, string> = {
   money: "Gold dust and cowries, the pound and every cedi, and the stamps Ghana has printed since 1957, with who and what is on them.",
   diaspora: "Du Bois and Angelou in Accra, the Rastafari of Ghana, Ghanaians in London and the Bronx, and the Year of Return.",
   press: "Ghana's newspapers and magazines from the Royal Gold Coast Gazette of 1822 to the Daily Graphic, with the publishers and journalists who made them.",
+  scenes: "Much of what is new in Ghanaian culture comes from small groups who know each other: the skaters of Accra, the surfers at Busua, the streetwear labels, the artist-run spaces of Accra and Kumasi and the zines that write about them. Here are those scenes, with the collectives, labels and studios in them and the styles they made.",
+  neighbourhoods: "Ghana's towns grew quarter by quarter, with fishing towns beside the forts, zongos for traders from the north, mission quarters, colonial residential areas and the estates built after independence. Here is how each neighbourhood began, who settled it and what it is known for.",
   nature: "Many forests, rivers and animals in Ghana are protected by the people who live beside them, because a god lives there or an ancestor was saved by them. Here are the groves, animals, plants and parks, and what people believe about them.",
 };
-const TOPIC_PLURAL: Record<string, string> = { Genre: "Genres", Musician: "Musicians", Band: "Bands", Record: "Records", Venue: "Venues", Film: "Films", Filmmaker: "Filmmakers", Studio: "Studios", Station: "Stations", Programme: "Programmes", Theatre: "Theatres", Kingdom: "Kingdoms", Office: "Offices", Event: "Events", Craft: "Crafts", Town: "Towns", Maker: "Makers", Animal: "Animals", Plant: "Plants", Park: "Parks", Water: "Rivers, lakes and coast", Grove: "Groves", Census: "Censuses", Survey: "Surveys", Dataset: "Datasets", "Map data": "Map data", Portal: "Portals", University: "Universities", "Technical university": "Technical universities", "College of education": "Colleges of education", "Health college": "Health colleges", "Other college": "Other colleges", "Senior high school": "Senior high schools", "Special school": "Special schools", "Language": "Languages", "Dialect": "Dialects", "Sign language": "Sign languages", "Script": "Scripts", "Period": "Periods", "Document": "Documents", "Word": "Words", "Phrase": "Phrases", "Saying": "Sayings", "Kente design": "Kente designs", "Wax print": "Wax prints", "Adinkra cloth": "Adinkra cloths", "Smock": "Smocks", "Cloth": "Other cloth", "City": "Cities", "Village": "Villages", "District": "Districts", "Landmark": "Landmarks", "Building": "Buildings", "Style": "Styles", "Architect": "Architects", "Currency": "Currencies", "Banknote": "Banknotes", "Coin": "Coins", "Stamp": "Stamps", "Person": "People", "Community": "Communities", "Place": "Places", "Newspaper": "Newspapers", "Magazine": "Magazines", "Publisher": "Publishers", "Journalist": "Journalists" };
+const TOPIC_PLURAL: Record<string, string> = { Genre: "Genres", Musician: "Musicians", Band: "Bands", Record: "Records", Venue: "Venues", Film: "Films", Filmmaker: "Filmmakers", Studio: "Studios", Station: "Stations", Programme: "Programmes", Theatre: "Theatres", Kingdom: "Kingdoms", Office: "Offices", Event: "Events", Craft: "Crafts", Town: "Towns", Maker: "Makers", Animal: "Animals", Plant: "Plants", Park: "Parks", Water: "Rivers, lakes and coast", Grove: "Groves", Census: "Censuses", Survey: "Surveys", Dataset: "Datasets", "Map data": "Map data", Portal: "Portals", University: "Universities", "Technical university": "Technical universities", "College of education": "Colleges of education", "Health college": "Health colleges", "Other college": "Other colleges", "Senior high school": "Senior high schools", "Special school": "Special schools", "Language": "Languages", "Dialect": "Dialects", "Sign language": "Sign languages", "Script": "Scripts", "Period": "Periods", "Document": "Documents", "Word": "Words", "Phrase": "Phrases", "Saying": "Sayings", "Kente design": "Kente designs", "Wax print": "Wax prints", "Adinkra cloth": "Adinkra cloths", "Smock": "Smocks", "Cloth": "Other cloth", "City": "Cities", "Village": "Villages", "District": "Districts", "Landmark": "Landmarks", "Building": "Buildings", "Style": "Styles", "Architect": "Architects", "Currency": "Currencies", "Banknote": "Banknotes", "Coin": "Coins", "Stamp": "Stamps", "Person": "People", "Community": "Communities", "Place": "Places", "Newspaper": "Newspapers", "Magazine": "Magazines", "Publisher": "Publishers", "Journalist": "Journalists", Scene: "Scenes", Collective: "Collectives", Label: "Labels and zines", Neighbourhood: "Neighbourhoods" };
 /** Records whose photographs open a collection, when the first ones in order would show a building or a lawn instead of the subject. */
 const TOPIC_LEAD: Partial<Record<TopicKey, string[]>> = { lives: ["lif-kwame-nkrumah", "lif-osei-tutu-ii", "lif-kofi-annan"], schools: ["sch-mfantsipim-school", "sch-university-of-ghana", "sch-achimota-school"] };
 const yearOf = (era?: string) => Number(era?.match(/\b(1[0-9]{3}|20[0-9]{2})\b/)?.[1] ?? NaN);
@@ -1131,7 +1135,7 @@ function TopicIndex({ k }: { k: TopicKey }) {
     </>
   );
 }
-const TOPIC_TITLES_LOWER: Record<TopicKey, string> = { music: "records", film: "records", dance: "dances", games: "games", lives: "lives", kingdoms: "records", crafts: "records", nature: "records", data: "sets", schools: "schools", languages: "languages", history: "events", words: "words", cloth: "cloths", "place-names": "places", architecture: "buildings", money: "records", diaspora: "records", press: "records" };
+const TOPIC_TITLES_LOWER: Record<TopicKey, string> = { music: "records", film: "records", dance: "dances", games: "games", lives: "lives", kingdoms: "records", crafts: "records", nature: "records", data: "sets", schools: "schools", languages: "languages", history: "events", words: "words", cloth: "cloths", "place-names": "places", architecture: "buildings", money: "records", diaspora: "records", press: "records", scenes: "records", neighbourhoods: "neighbourhoods" };
 
 const CLOTH = /cloth|kente|adinkra|bead|smock|robe|tunic|textile|wrapper/i;
 
@@ -1196,6 +1200,8 @@ const BODIES: Record<CollectionKey, () => React.ReactNode> = {
   money: () => <TopicIndex k="money" />,
   diaspora: () => <TopicIndex k="diaspora" />,
   press: () => <TopicIndex k="press" />,
+  scenes: () => <TopicIndex k="scenes" />,
+  neighbourhoods: () => <TopicIndex k="neighbourhoods" />,
 };
 
 export function CollectionBody({ k }: { k: CollectionKey }) {

@@ -243,7 +243,8 @@
       "sch-university-of-media-arts-and-communication",
       "sch-ghana-institute-of-journalism",
       "sch-university-of-ghana",
-      "sch-national-film-and-television-institute"
+      "sch-national-film-and-television-institute",
+      "dia-prince-klaas"
     ],
     "sources": [
       {
@@ -475,7 +476,7 @@
     "body": [
       "The video shows began with a television, a video recorder and a petrol generator, which operators carried from town to town or set up in halls; the Bowers Museum describes them as salesmen moving between towns, and the New York Review of Books describes small video centres with plastic chairs and screenings at 12:30, 4 and 6:30. Alex Nkrumah Boateng, born in 1954, remembered painting his first canvas poster, for Five for Hell, in 1985, and Chapman University's Escalette Collection credits him with starting the trade that year. Distributors could commission fifty or more copies of a poster to rent out to the centres, and the cloth, tightly woven and light, held oil and acrylic paint well enough to hang outdoors in the rain.",
       "Painters learned the work through an apprenticeship that the Escalette Collection puts at four years, and many signed with pseudonyms: Leonardo, Death Is Wonder, Heavy J, Stoger, Africatta, Muslim and Babs among them. Wikipedia and the Escalette notes describe two schools, a coastal style in Accra with fine detail, rippling muscles and explosions, pioneered by Joe Mensah, Alex Boateng, Leonardo and Death Is Wonder, and a looser Kumasi style, sometimes airbrushed, practised by Africatta, Babs and Kwaku. D. A. Jasper, whom Voice of America identifies as Daniel Anum Jasper of Teshie, painted his first poster in 1986 and trained Stoger and Heavy J; the Ernie Wolfe Gallery gives his birth year as 1966, while Voice of America gave his age as 54 in March 2022.",
-      "Collectors abroad began buying the posters as demand in Ghana fell. Ernie Wolfe III showed them in Los Angeles from 1993 and published Extreme Canvas in 2000 and Extreme Canvas 2 in 2012, and Brian Chankin opened Deadly Prey Gallery in Chicago in 2015 to sell new commissions at 300 to 600 dollars each. Museums now hold them, among them the Cinematic Arts Library of the University of Southern California, the Queensland Art Gallery, the Bowers Museum and Chapman University, and Poster House in New York showed them in Baptized by Beefcake in 2019 and 2020. Each poster is an original painting with its own copyright, which is why some museums keep their pictures offline."
+      "Collectors abroad began buying the posters as demand in Ghana fell. Ernie Wolfe III showed them in Los Angeles from 1993 and published Extreme Canvas in 2000 and Extreme Canvas 2 in 2012, and Brian Chankin began working with the painters in 2012 and sells new commissions through his Deadly Prey Gallery in Chicago at 300 to 600 dollars each. Museums now hold them, among them the Cinematic Arts Library of the University of Southern California, the Queensland Art Gallery, the Bowers Museum and Chapman University, and Poster House in New York showed them in Baptized by Beefcake in 2019 and 2020. Each poster is an original painting with its own copyright, which is why some museums keep their pictures offline."
     ],
     "steps": [
       "A distributor or video-show operator commissions a poster for a film, often by its title alone.",
@@ -533,7 +534,14 @@
       "mus-joe-mensah",
       "pln-accra",
       "pln-kumasi",
-      "kng-teshie"
+      "kng-teshie",
+      "flm-alex-nkrumah-boateng",
+      "flm-da-jasper",
+      "flm-deadly-prey-gallery",
+      "flm-africatta",
+      "flm-leonardo",
+      "flm-muslim",
+      "dia-prince-klaas"
     ],
     "sources": [
       {
@@ -593,6 +601,13 @@
         "url": "https://learningenglish.voanews.com/amp/ghana-artist-finds-new-market-for-hand-painted-movie-posters/6462909.html",
         "year": "2022",
         "license": "Public domain (Voice of America, US federal government)"
+      },
+      {
+        "title": "Ghanaian hand-painted movie posters for Hollywood blockbusters",
+        "institution": "Deadline",
+        "url": "https://deadline.com/gallery/ghana-movie-posters-hollywood-blockbusters",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2025"
       }
     ]
   },
@@ -655,16 +670,19 @@
       "reg-greater-accra"
     ],
     "peopleIds": [],
-    "summary": "Heavy J is a poster painter with a studio in Teshie, near Accra, who trained under D. A. Jasper and became known for the coloured borders he paints around his figures. His Poltergeist 2 of 1995 is one of the golden-age posters shown in New York, and he is among the painters who now work on commission for collectors abroad through Deadly Prey Gallery.",
+    "summary": "Heavy J is a poster painter with a studio in Teshie, near Accra, who was born in Pokuase and trained under Ras Portey and then D. A. Jasper and became known for the coloured borders he paints around his figures. His Poltergeist 2 of 1995 is one of the golden-age posters shown in New York, and he is among the painters who now work on commission for collectors abroad through Deadly Prey Gallery.",
     "body": [
       "Writing to CNN in 2019, he said he sometimes watched the films and picked actions from them, but that when a film was dull he used his own imagination and painted scenes that were not in it, to draw viewers in. A recent work, The Fog, is oil and enamel on flour sack, 61 by 40 inches, and Harman Projects named him with Joe Mensah and Stoger as painters who set the look of the genre when it showed Deadly Prey's posters in San Francisco in February 2026."
     ],
     "relatedIds": [
       "flm-hand-painted-movie-posters",
       "flm-stoger",
-      "mus-joe-mensah",
+      "flm-joe-mensah-painter",
       "kng-teshie",
-      "pln-accra"
+      "pln-accra",
+      "flm-deadly-prey-gallery",
+      "flm-da-jasper",
+      "mus-joe-mensah"
     ],
     "sources": [
       {
@@ -699,6 +717,13 @@
         "institution": "Harman Projects",
         "url": "https://www.harmanprojects.com/artworks/18397-deadly-prey-heavy-j-the-fog-2020-s/",
         "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "VHS Dreams: the art of Ghana's mobile cinema (artist biographies)",
+        "institution": "Beyond the Streets",
+        "url": "https://beyondthestreets.com/blogs/articles/vhs-dreams-the-art-of-ghana-s-mobile-cinema",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2025"
       }
     ]
   },
@@ -717,7 +742,8 @@
     ],
     "relatedIds": [
       "flm-hand-painted-movie-posters",
-      "flm-heavy-j"
+      "flm-heavy-j",
+      "flm-da-jasper"
     ],
     "sources": [
       {
@@ -768,7 +794,8 @@
     ],
     "relatedIds": [
       "flm-hand-painted-movie-posters",
-      "pln-accra"
+      "pln-accra",
+      "flm-da-jasper"
     ],
     "sources": [
       {
@@ -2133,7 +2160,8 @@
       "pln-sogakope",
       "pln-accra",
       "clo-akuffo",
-      "flm-diabolo"
+      "flm-diabolo",
+      "nbh-chorkor"
     ],
     "sources": [
       {
@@ -2245,7 +2273,8 @@
     "relatedIds": [
       "flm-video-theatres",
       "flm-zinabu",
-      "flm-ghallywood"
+      "flm-ghallywood",
+      "dia-prince-klaas"
     ],
     "sources": [
       {
@@ -2635,7 +2664,8 @@
       "dir-usc-ghana-movie-posters",
       "dir-ghana-film-archive",
       "wri-meyer-sensational-movies",
-      "pln-accra"
+      "pln-accra",
+      "nbh-chorkor"
     ],
     "sources": [
       {
@@ -2692,7 +2722,8 @@
       "pln-jamestown",
       "kng-new-juaben",
       "pln-accra",
-      "pln-nsawam"
+      "pln-nsawam",
+      "nbh-james-town"
     ],
     "sources": [
       {
@@ -2843,7 +2874,8 @@
       "lif-kwame-nkrumah",
       "prs-ghana-news-agency",
       "pln-adabraka",
-      "pln-accra"
+      "pln-accra",
+      "nbh-adabraka"
     ],
     "sources": [
       {
@@ -3909,7 +3941,8 @@
       "flm-joy-fm",
       "prs-national-communications-authority",
       "prs-ben-ephson",
-      "pln-accra"
+      "pln-accra",
+      "dia-prince-klaas"
     ],
     "sources": [
       {
@@ -4296,7 +4329,8 @@
       "pln-dansoman",
       "nat-pra-river",
       "kng-akuapem",
-      "mus-woyaya"
+      "mus-woyaya",
+      "nbh-dansoman"
     ],
     "sources": [
       {
@@ -6884,7 +6918,8 @@
       "sch-mfantsipim-school",
       "pln-cantonments",
       "flm-ghallywood",
-      "pln-accra"
+      "pln-accra",
+      "nbh-cantonments-burma-camp"
     ],
     "sources": [
       {
@@ -7109,7 +7144,8 @@
       "flm-ghana-must-go",
       "flm-somewhere-in-africa",
       "flm-agony-of-christ",
-      "prs-uhuru-magazine"
+      "prs-uhuru-magazine",
+      "nbh-dansoman"
     ],
     "sources": [
       {
@@ -9881,7 +9917,8 @@
       "flm-lil-win",
       "lng-asante-twi",
       "pln-asafo-kumasi",
-      "trn-trotro"
+      "trn-trotro",
+      "dia-cudjoe"
     ],
     "sources": [
       {
@@ -9995,5 +10032,785 @@
     "externalIds": {
       "wikidata": "Q21004892"
     }
+  },
+  {
+    "id": "flm-da-jasper",
+    "catalogCode": "GH-FLM-167",
+    "name": "D. A. Jasper",
+    "otherNames": [
+      "Daniel Anum Jasper",
+      "Jasper"
+    ],
+    "kind": "Studio",
+    "era": "born 1966; posters from the late 1980s",
+    "place": "Teshie, Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [
+      "ppl-ga",
+      "ppl-teshie"
+    ],
+    "summary": "D. A. Jasper is a Teshie sign painter who learned under Emmanuel Okai and became one of the main painters of the golden age of Ghanaian film posters. A keen bodybuilder, he is credited by the Ernie Wolfe Gallery with making bulging muscles part of the visual language of the whole genre. He also painted the outsides of most of the figurative coffins made in the Kane Kwei and Paa Joe workshops from the mid-1980s to 2004.",
+    "body": [
+      "Jasper told Ernie Wolfe that he painted his first film poster in 1986 and soon after began painting photographers' studio backdrops, which he said nobody was making until then. The Swiss researcher Regula Tschumi gives a different order: a sign-writing workshop in Teshie in 1988, and film posters for the small cinemas of the Accra area from 1990. He trained his younger brother Stoger and the painter Heavy J. In February 2022 Reuters found him in his Accra studio painting Butch Cassidy and the Sundance Kid for a foreign collector who had found him on Instagram."
+    ],
+    "people": [
+      {
+        "name": "Emmanuel Okai",
+        "role": "master who trained him"
+      },
+      {
+        "name": "Stoger",
+        "role": "younger brother and apprentice"
+      }
+    ],
+    "relatedIds": [
+      "flm-hand-painted-movie-posters",
+      "crf-hand-painted-film-posters",
+      "flm-video-theatres",
+      "flm-stoger",
+      "flm-heavy-j",
+      "crf-figurative-coffins",
+      "crf-paa-joe",
+      "crf-kane-kwei-carpentry-workshop",
+      "pln-teshie",
+      "lif-seth-kane-kwei",
+      "kng-teshie",
+      "pln-accra"
+    ],
+    "sources": [
+      {
+        "title": "D.A. Jasper",
+        "institution": "Ernie Wolfe Gallery",
+        "url": "https://www.erniewolfegallery.com/da-jasper",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Daniel Anum Jasper",
+        "institution": "Regula Tschumi",
+        "url": "https://regulatschumi.ch/en/daniel-anum-jasper-2/",
+        "year": "2017",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "With cinemas closed, Ghana's hand-painted movie posters find homes abroad",
+        "institution": "Reuters",
+        "url": "https://www.reuters.com/lifestyle/with-cinemas-closed-ghanas-hand-painted-movie-posters-find-homes-abroad-2022-02-23",
+        "year": "2022",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "flm-alex-nkrumah-boateng",
+    "catalogCode": "GH-FLM-168",
+    "name": "Alex Nkrumah Boateng",
+    "otherNames": [
+      "Alex Boateng"
+    ],
+    "kind": "Studio",
+    "era": "born 1954; posters from 1985",
+    "place": "Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [],
+    "summary": "Alex Nkrumah Boateng, born in 1954 and self-taught, is probably the first painter to be identified with the Ghanaian film poster. He said he noticed that cinemas were advertising with very small pictures, and in 1985 made his first poster on canvas, for the film Five for Hell, which drew a large crowd.",
+    "body": [
+      "He painted for the old cinema halls of the colonial era at the same time as for the new mobile video shows. Until the mid-1990s he worked on small single-bag canvases, often cut with pinking shears at the edges, and from 1993 he also used the larger two-bag flour-sack format. The Ernie Wolfe Gallery dates his poster work to about 1986 to 1998 and singles out his fine detail of scales, hair, blood and grass."
+    ],
+    "relatedIds": [
+      "flm-hand-painted-movie-posters",
+      "crf-hand-painted-film-posters",
+      "flm-video-theatres",
+      "flm-palladium-cinema",
+      "pln-accra"
+    ],
+    "sources": [
+      {
+        "title": "Alex Nkrumah Boateng",
+        "institution": "Ernie Wolfe Gallery",
+        "url": "https://www.erniewolfegallery.com/alex-nkrumah-boateng",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Ghana's handmade movie poster boom, by Anakwa Dwamena",
+        "institution": "The New York Review of Books",
+        "url": "https://www.nybooks.com/online/2020/01/18/ghanas-handmade-movie-poster-boom/",
+        "year": "2020",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "flm-joe-mensah-painter",
+    "catalogCode": "GH-FLM-169",
+    "name": "Joe Mensah (poster painter)",
+    "otherNames": [
+      "Joe Mensah"
+    ],
+    "kind": "Studio",
+    "era": "born 1966; active 1987 to 1999",
+    "place": "Accra coast",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [],
+    "summary": "Joe Mensah is a coastal poster painter, born in 1966, who apprenticed with a roadside artist known as Mr Smart and painted film posters through the whole golden age, from 1987 to 1999. He trained a small group of detail-driven painters, Samuel, Manu and Nyankumah, and later Salvation, and he is not the highlife singer of the same name.",
+    "body": [
+      "The Ernie Wolfe Gallery describes him as obsessive about detail and colour, able to use ten colours in a single head of hair, with rippling clothes and flesh and towering clouds of fire, and with guns redesigned beyond anything real. Salvation first knew his work as a teenager renting out his posters at More Time Video Club, then became his apprentice in 1995."
+    ],
+    "people": [
+      {
+        "name": "Mr Smart",
+        "role": "roadside artist who trained him"
+      },
+      {
+        "name": "Samuel, Manu and Nyankumah",
+        "role": "apprentices"
+      }
+    ],
+    "relatedIds": [
+      "flm-hand-painted-movie-posters",
+      "crf-hand-painted-film-posters",
+      "flm-video-theatres",
+      "flm-salvation",
+      "pln-accra"
+    ],
+    "sources": [
+      {
+        "title": "Joe Mensah",
+        "institution": "Ernie Wolfe Gallery",
+        "url": "https://www.erniewolfegallery.com/joe-mensah",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "VHS Dreams: the art of Ghana's mobile cinema (artist biographies)",
+        "institution": "Beyond the Streets",
+        "url": "https://beyondthestreets.com/blogs/articles/vhs-dreams-the-art-of-ghana-s-mobile-cinema",
+        "year": "2025",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "flm-leonardo",
+    "catalogCode": "GH-FLM-170",
+    "name": "Leonardo",
+    "kind": "Studio",
+    "era": "1958 to 2023",
+    "place": "Darkuman, Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [],
+    "summary": "Leonardo was born in Darkuman, Accra, in 1958, taught himself, and was painting signs by the age of 12. He was at the start of the film poster trade in 1985 and painted for the video clubs Ziggy, Bombay, Zaap and Makosa among others. Beyond the Streets credits him with more film posters and a longer working life than any other painter in Ghana. He worked with Deadly Prey Gallery from its start and died in September 2023.",
+    "relatedIds": [
+      "flm-hand-painted-movie-posters",
+      "crf-hand-painted-film-posters",
+      "flm-video-theatres",
+      "flm-deadly-prey-gallery",
+      "pln-darkuman",
+      "pln-accra"
+    ],
+    "sources": [
+      {
+        "title": "VHS Dreams: the art of Ghana's mobile cinema (artist biographies)",
+        "institution": "Beyond the Streets",
+        "url": "https://beyondthestreets.com/blogs/articles/vhs-dreams-the-art-of-ghana-s-mobile-cinema",
+        "year": "2025",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Ghanaian hand-painted movie posters for Hollywood blockbusters",
+        "institution": "Deadline",
+        "url": "https://deadline.com/gallery/ghana-movie-posters-hollywood-blockbusters",
+        "year": "2025",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Kung Fu in Africa: golden age hand-painted movie posters from Ghana (1985 to 1999)",
+        "institution": "Hanart TZ Gallery",
+        "url": "https://www.hanart.com/exhibition/kung-fu-in-africa-golden-age-hand-painted-movie-posters-from-ghana-1985-1999?lang=en&status=past",
+        "year": "2016",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "flm-africatta",
+    "catalogCode": "GH-FLM-171",
+    "name": "Africatta",
+    "kind": "Studio",
+    "era": "born 1967",
+    "place": "Kumasi, Ashanti Region",
+    "regionIds": [
+      "reg-ashanti"
+    ],
+    "peopleIds": [
+      "ppl-asante"
+    ],
+    "summary": "Africatta, born in 1967 and trained by Alex Amofa, led the Kumasi school of film poster painting. His 'master stroke' looks like airbrush but is done with an ordinary brush, dabbing into wet paint, and he liked to float his figures on a field of flat colour. His three apprentices, Babs, Kofi Issah and Francisco, worked in the same manner and were known as the Kumasi Four.",
+    "body": [
+      "Between poster commissions he led teams of young painters stencilling advertisements on walls for international companies, mostly in rural towns, and painted current events. His favourite format for film posters was two flour sacks sewn together."
+    ],
+    "people": [
+      {
+        "name": "Alex Amofa",
+        "role": "master who trained him"
+      },
+      {
+        "name": "Babs, Kofi Issah and Francisco",
+        "role": "apprentices, the Kumasi Four"
+      }
+    ],
+    "relatedIds": [
+      "flm-hand-painted-movie-posters",
+      "crf-hand-painted-film-posters",
+      "flm-video-theatres",
+      "flm-babs",
+      "flm-muslim",
+      "pln-kumasi"
+    ],
+    "sources": [
+      {
+        "title": "Africatta",
+        "institution": "Ernie Wolfe Gallery",
+        "url": "https://www.erniewolfegallery.com/africatta",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "flm-babs",
+    "catalogCode": "GH-FLM-172",
+    "name": "Babs",
+    "kind": "Studio",
+    "era": "born 1975; posters from 1994",
+    "place": "Kumasi, Ashanti Region",
+    "regionIds": [
+      "reg-ashanti"
+    ],
+    "peopleIds": [
+      "ppl-asante"
+    ],
+    "summary": "Babs, born in 1975, learned from Sam Francisco and began painting film posters with him in 1994, becoming one of the Kumasi Four who painted in Africatta's airbrush-like manner. He prefers the single flour sack, the 'one-bagger', paints a single coloured border round most posters, and favours bold pairs such as orange and blue or red and black.",
+    "relatedIds": [
+      "flm-hand-painted-movie-posters",
+      "crf-hand-painted-film-posters",
+      "flm-video-theatres",
+      "flm-africatta",
+      "pln-kumasi"
+    ],
+    "sources": [
+      {
+        "title": "Babs",
+        "institution": "Ernie Wolfe Gallery",
+        "url": "https://www.erniewolfegallery.com/babs",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "flm-muslim",
+    "catalogCode": "GH-FLM-173",
+    "name": "Muslim",
+    "otherNames": [
+      "Muslim Mohammed"
+    ],
+    "kind": "Studio",
+    "era": "1967 to 1995",
+    "place": "Kumasi and the Accra coast",
+    "regionIds": [
+      "reg-ashanti",
+      "reg-greater-accra"
+    ],
+    "peopleIds": [],
+    "summary": "Muslim Mohammed trained under Africatta in Kumasi but painted most of his film posters on the coast near Accra, in a hyper-realistic style closer to Joe Mensah than to his master. Other poster painters counted him their favourite. He died of sickle cell anaemia in 1995 at the age of 28, before collectors abroad had heard of the genre.",
+    "relatedIds": [
+      "flm-hand-painted-movie-posters",
+      "crf-hand-painted-film-posters",
+      "flm-video-theatres",
+      "flm-africatta",
+      "flm-joe-mensah-painter",
+      "mus-joe-mensah",
+      "pln-kumasi",
+      "pln-accra"
+    ],
+    "sources": [
+      {
+        "title": "Muslim",
+        "institution": "Ernie Wolfe Gallery",
+        "url": "https://www.erniewolfegallery.com/muslim",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "flm-gilbert-forson",
+    "catalogCode": "GH-FLM-174",
+    "name": "Gilbert Forson",
+    "otherNames": [
+      "Gilbert Forsom"
+    ],
+    "kind": "Studio",
+    "era": "born 1975; posters from the early 1990s to about 1999",
+    "place": "Central and coastal Ghana",
+    "regionIds": [
+      "reg-central"
+    ],
+    "peopleIds": [],
+    "summary": "Gilbert Forson, also spelled Forsom, was born in 1975, won his school's art prize at nine and later left school to farm with his mother before an apprenticeship brought him back to painting. He moved his studio between towns of the Central and coastal regions, painting film posters on two-bag flour sacks from the early 1990s until printed posters ended the trade just before 2000. Sparkling blue or white stars are his signature.",
+    "relatedIds": [
+      "flm-hand-painted-movie-posters",
+      "crf-hand-painted-film-posters",
+      "flm-video-theatres"
+    ],
+    "sources": [
+      {
+        "title": "Gilbert Forson",
+        "institution": "Ernie Wolfe Gallery",
+        "url": "https://www.erniewolfegallery.com/gilbert-forson",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "flm-bright-obeng",
+    "catalogCode": "GH-FLM-175",
+    "name": "Bright Obeng",
+    "kind": "Studio",
+    "era": "born 1974; posters from the late 1980s",
+    "place": "Teshie, Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [
+      "ppl-ga",
+      "ppl-teshie"
+    ],
+    "summary": "Bright Obeng was born in Teshie in 1974 and served three years with Victor Martey, called Afrimartey, before painting film posters as a teenager in the late 1980s. A kung fu fan and a friend of Heavy J, he fills his canvases with heroes in propaganda poses, blue backgrounds and veins in abundance, and he is one of the ten painters of the Deadly Prey Gallery.",
+    "people": [
+      {
+        "name": "Victor Martey (Afrimartey)",
+        "role": "master who trained him"
+      }
+    ],
+    "relatedIds": [
+      "flm-hand-painted-movie-posters",
+      "crf-hand-painted-film-posters",
+      "flm-video-theatres",
+      "flm-heavy-j",
+      "flm-deadly-prey-gallery",
+      "pln-teshie",
+      "kng-teshie"
+    ],
+    "sources": [
+      {
+        "title": "Bright Obeng",
+        "institution": "Ernie Wolfe Gallery",
+        "url": "https://www.erniewolfegallery.com/bright-obeng",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "VHS Dreams: the art of Ghana's mobile cinema (artist biographies)",
+        "institution": "Beyond the Streets",
+        "url": "https://beyondthestreets.com/blogs/articles/vhs-dreams-the-art-of-ghana-s-mobile-cinema",
+        "year": "2025",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "flm-salvation",
+    "catalogCode": "GH-FLM-176",
+    "name": "Salvation",
+    "kind": "Studio",
+    "era": "born 1976",
+    "place": "Teshie, Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [
+      "ppl-ga",
+      "ppl-teshie"
+    ],
+    "summary": "Salvation was born in Teshie in 1976 and as a teenager worked at More Time Video Club, which rented out posters by Joe Mensah. He became Mensah's apprentice in 1995 and moved to Heavy J's workshop two years later. He likes to paint and watch horror films, Ghanaian and Nigerian as well as American, among them Igodo and Tumi Bi Sen Tumi Bi.",
+    "relatedIds": [
+      "flm-hand-painted-movie-posters",
+      "crf-hand-painted-film-posters",
+      "flm-video-theatres",
+      "flm-joe-mensah-painter",
+      "flm-heavy-j",
+      "flm-deadly-prey-gallery",
+      "pln-teshie",
+      "mus-joe-mensah",
+      "kng-teshie"
+    ],
+    "sources": [
+      {
+        "title": "VHS Dreams: the art of Ghana's mobile cinema (artist biographies)",
+        "institution": "Beyond the Streets",
+        "url": "https://beyondthestreets.com/blogs/articles/vhs-dreams-the-art-of-ghana-s-mobile-cinema",
+        "year": "2025",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Ghanaian hand-painted movie posters for Hollywood blockbusters",
+        "institution": "Deadline",
+        "url": "https://deadline.com/gallery/ghana-movie-posters-hollywood-blockbusters",
+        "year": "2025",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "flm-farkira",
+    "catalogCode": "GH-FLM-177",
+    "name": "Farkira",
+    "kind": "Studio",
+    "era": "born 1967; posters from 1989",
+    "place": "Teshie, Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [
+      "ppl-ga",
+      "ppl-teshie"
+    ],
+    "summary": "Farkira was born in Teshie in 1967 and taught by a painter known as Gin Arts. By 1989 he was painting for Mart Video Club, and in more than thirty years of poster work he has favoured horror and action. He also paints portraits of hip hop, reggae and Ghanaian musicians, and he trained Magasco.",
+    "relatedIds": [
+      "flm-hand-painted-movie-posters",
+      "crf-hand-painted-film-posters",
+      "flm-video-theatres",
+      "flm-magasco",
+      "flm-deadly-prey-gallery",
+      "pln-teshie",
+      "kng-teshie"
+    ],
+    "sources": [
+      {
+        "title": "VHS Dreams: the art of Ghana's mobile cinema (artist biographies)",
+        "institution": "Beyond the Streets",
+        "url": "https://beyondthestreets.com/blogs/articles/vhs-dreams-the-art-of-ghana-s-mobile-cinema",
+        "year": "2025",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Ghanaian hand-painted movie posters for Hollywood blockbusters",
+        "institution": "Deadline",
+        "url": "https://deadline.com/gallery/ghana-movie-posters-hollywood-blockbusters",
+        "year": "2025",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "flm-magasco",
+    "catalogCode": "GH-FLM-178",
+    "name": "Magasco",
+    "otherNames": [
+      "Samuel Adjetey Adjei"
+    ],
+    "kind": "Studio",
+    "era": "born 1976; painting from 1993",
+    "place": "Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [],
+    "summary": "Samuel Adjetey Adjei, known as Magasco, was born on 6 August 1976 and began painting in 1993 under Farkira. By 1996 film posters had become his speciality, horror above all, and on every poster he writes the name of Peace Video Club, the club he painted for in the mobile cinema years.",
+    "relatedIds": [
+      "flm-hand-painted-movie-posters",
+      "crf-hand-painted-film-posters",
+      "flm-video-theatres",
+      "flm-farkira",
+      "flm-deadly-prey-gallery"
+    ],
+    "sources": [
+      {
+        "title": "VHS Dreams: the art of Ghana's mobile cinema (artist biographies)",
+        "institution": "Beyond the Streets",
+        "url": "https://beyondthestreets.com/blogs/articles/vhs-dreams-the-art-of-ghana-s-mobile-cinema",
+        "year": "2025",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Ghanaian hand-painted movie posters for Hollywood blockbusters",
+        "institution": "Deadline",
+        "url": "https://deadline.com/gallery/ghana-movie-posters-hollywood-blockbusters",
+        "year": "2025",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "flm-ca-wisely",
+    "catalogCode": "GH-FLM-179",
+    "name": "C. A. Wisely",
+    "kind": "Studio",
+    "era": "born 1990; posters from 2007",
+    "place": "Akotobu, Teshie, Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [
+      "ppl-ga",
+      "ppl-teshie"
+    ],
+    "summary": "C. A. Wisely was born at Akotobu in Teshie in 1990. At 16 he saw a poster by Heavy J, began an apprenticeship with him the same year, and painted his first poster, for Superman, the next. He belongs to the generation that learned the craft after the video clubs had moved to printed posters and now paints for collectors through Deadly Prey Gallery.",
+    "relatedIds": [
+      "flm-hand-painted-movie-posters",
+      "crf-hand-painted-film-posters",
+      "flm-video-theatres",
+      "flm-heavy-j",
+      "flm-deadly-prey-gallery",
+      "pln-teshie",
+      "kng-teshie"
+    ],
+    "sources": [
+      {
+        "title": "VHS Dreams: the art of Ghana's mobile cinema (artist biographies)",
+        "institution": "Beyond the Streets",
+        "url": "https://beyondthestreets.com/blogs/articles/vhs-dreams-the-art-of-ghana-s-mobile-cinema",
+        "year": "2025",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Ghanaian hand-painted movie posters for Hollywood blockbusters",
+        "institution": "Deadline",
+        "url": "https://deadline.com/gallery/ghana-movie-posters-hollywood-blockbusters",
+        "year": "2025",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "flm-hk-matthias",
+    "catalogCode": "GH-FLM-180",
+    "name": "H. K. Matthias",
+    "otherNames": [
+      "Harrison Martei Korley",
+      "H. K. Mathias"
+    ],
+    "kind": "Studio",
+    "era": "born 1980",
+    "place": "Teshie, Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [
+      "ppl-ga",
+      "ppl-teshie"
+    ],
+    "summary": "Harrison Martei Korley, who signs as H. K. Matthias, was born in Teshie on 1 February 1980 and trained in Heavy J's shop from 1996 to 1999. He uses oil paint for film posters and acrylic for his other paintings, and prefers action and horror films such as Commando and Hard Target.",
+    "relatedIds": [
+      "flm-hand-painted-movie-posters",
+      "crf-hand-painted-film-posters",
+      "flm-video-theatres",
+      "flm-heavy-j",
+      "flm-deadly-prey-gallery",
+      "pln-teshie",
+      "kng-teshie"
+    ],
+    "sources": [
+      {
+        "title": "VHS Dreams: the art of Ghana's mobile cinema (artist biographies)",
+        "institution": "Beyond the Streets",
+        "url": "https://beyondthestreets.com/blogs/articles/vhs-dreams-the-art-of-ghana-s-mobile-cinema",
+        "year": "2025",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Ghanaian hand-painted movie posters for Hollywood blockbusters",
+        "institution": "Deadline",
+        "url": "https://deadline.com/gallery/ghana-movie-posters-hollywood-blockbusters",
+        "year": "2025",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "flm-nana-agyq",
+    "catalogCode": "GH-FLM-181",
+    "name": "Mr. Nana Agyq",
+    "kind": "Studio",
+    "era": "born 1982; painting from 2004",
+    "place": "Kumasi and Accra",
+    "regionIds": [
+      "reg-ashanti",
+      "reg-greater-accra"
+    ],
+    "peopleIds": [],
+    "summary": "Mr. Nana Agyq was born in Kumasi in 1982 and began painting in 2004 during a four-year apprenticeship with Heavy J. He prefers to paint horror posters but to watch Bollywood films, naming Maa, Rashak and Shooley among his favourites, and he is one of the Deadly Prey Gallery's ten painters.",
+    "relatedIds": [
+      "flm-hand-painted-movie-posters",
+      "crf-hand-painted-film-posters",
+      "flm-video-theatres",
+      "flm-heavy-j",
+      "flm-deadly-prey-gallery",
+      "pln-kumasi"
+    ],
+    "sources": [
+      {
+        "title": "VHS Dreams: the art of Ghana's mobile cinema (artist biographies)",
+        "institution": "Beyond the Streets",
+        "url": "https://beyondthestreets.com/blogs/articles/vhs-dreams-the-art-of-ghana-s-mobile-cinema",
+        "year": "2025",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Ghanaian hand-painted movie posters for Hollywood blockbusters",
+        "institution": "Deadline",
+        "url": "https://deadline.com/gallery/ghana-movie-posters-hollywood-blockbusters",
+        "year": "2025",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "flm-nii-bi-ashitey",
+    "catalogCode": "GH-FLM-182",
+    "name": "Nii Bi Ashitey",
+    "kind": "Studio",
+    "era": "born 1982; posters from 2000",
+    "place": "Teshie, Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [
+      "ppl-ga",
+      "ppl-teshie"
+    ],
+    "summary": "Nii Bi Ashitey was born in Teshie in 1982, the son of an artist, and served a four-year poster apprenticeship with Heavy J from 2000. He paints horror, action and martial arts films such as Iron Monkey and Apocalypto, and he also drums with a group that performs cultural drumming and dance.",
+    "relatedIds": [
+      "flm-hand-painted-movie-posters",
+      "crf-hand-painted-film-posters",
+      "flm-video-theatres",
+      "flm-heavy-j",
+      "flm-deadly-prey-gallery",
+      "pln-teshie",
+      "kng-teshie"
+    ],
+    "sources": [
+      {
+        "title": "VHS Dreams: the art of Ghana's mobile cinema (artist biographies)",
+        "institution": "Beyond the Streets",
+        "url": "https://beyondthestreets.com/blogs/articles/vhs-dreams-the-art-of-ghana-s-mobile-cinema",
+        "year": "2025",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Ghanaian hand-painted movie posters for Hollywood blockbusters",
+        "institution": "Deadline",
+        "url": "https://deadline.com/gallery/ghana-movie-posters-hollywood-blockbusters",
+        "year": "2025",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "flm-mr-brew",
+    "catalogCode": "GH-FLM-183",
+    "name": "Mr Brew",
+    "otherNames": [
+      "Kwesi Blue"
+    ],
+    "kind": "Studio",
+    "era": "posters from the early 1990s",
+    "place": "Wassa Mpohor and Takoradi, Western Region",
+    "regionIds": [
+      "reg-western"
+    ],
+    "peopleIds": [
+      "ppl-wassa"
+    ],
+    "summary": "Mr Brew, also called Kwesi Blue, is a sign writer from Wassa Mpohor, about 20 km from Takoradi, who learned from his father T-Brew, a painter of fishing canoes along the coast at Takoradi, Sekondi, Shama and Axim. Princess Films of Takoradi took him on in the early 1990s to paint posters for its films, and the mobile cinema operators of the Western Region followed. He was 54 in 2025 and moves often, known in different places as Kenya, Horror, Demon or Rasta.",
+    "relatedIds": [
+      "flm-hand-painted-movie-posters",
+      "crf-hand-painted-film-posters",
+      "flm-video-theatres",
+      "crf-canoe-building",
+      "pln-takoradi",
+      "kng-wassa",
+      "kng-sekondi"
+    ],
+    "sources": [
+      {
+        "title": "VHS Dreams: the art of Ghana's mobile cinema (artist biographies)",
+        "institution": "Beyond the Streets",
+        "url": "https://beyondthestreets.com/blogs/articles/vhs-dreams-the-art-of-ghana-s-mobile-cinema",
+        "year": "2025",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "flm-deadly-prey-gallery",
+    "catalogCode": "GH-FLM-184",
+    "name": "Deadly Prey Gallery",
+    "kind": "Studio",
+    "era": "2012 to today",
+    "place": "Chicago and Teshie, Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "peopleIds": [],
+    "summary": "Deadly Prey Gallery commissions new hand-painted film posters from painters in Ghana and sells them to collectors abroad. It grew from Brian Chankin's Chicago video shop, whose walls he decorated with Ghanaian posters, and his friendship with Robert Kofi Ghartey, who had worked with the poster painters of Accra as a teenager in the 1990s. Deadline dates the partnership to 2012.",
+    "body": [
+      "Its ten painters in 2025 were Heavy J, Stoger, Salvation, Farkira, Mr. Nana Agyq, C. A. Wisely, Magasco, Nii Bi Ashitey, Bright Obeng and H. K. Matthias, and it had also worked with Leonardo and Mark Anthony until their deaths. Its posters were shown at Persons Unknown Gallery in Los Angeles to January 2025, at Beyond the Streets as VHS Dreams in 2025, and with Harman Projects in San Francisco in 2026. Another account gives 2015 as the year the gallery opened in Chicago."
+    ],
+    "people": [
+      {
+        "name": "Brian Chankin",
+        "role": "co-founder"
+      },
+      {
+        "name": "Robert Kofi Ghartey",
+        "role": "co-founder in Ghana"
+      }
+    ],
+    "relatedIds": [
+      "flm-hand-painted-movie-posters",
+      "crf-hand-painted-film-posters",
+      "flm-video-theatres",
+      "flm-heavy-j",
+      "flm-stoger",
+      "flm-mark-anthony",
+      "flm-leonardo",
+      "flm-salvation",
+      "flm-farkira",
+      "flm-bright-obeng",
+      "flm-nana-agyq",
+      "flm-ca-wisely",
+      "flm-nii-bi-ashitey",
+      "flm-hk-matthias",
+      "pln-accra",
+      "flm-magasco"
+    ],
+    "sources": [
+      {
+        "title": "Ghanaian hand-painted movie posters for Hollywood blockbusters",
+        "institution": "Deadline",
+        "url": "https://deadline.com/gallery/ghana-movie-posters-hollywood-blockbusters",
+        "year": "2025",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "VHS Dreams: the art of Ghana's mobile cinema (artist biographies)",
+        "institution": "Beyond the Streets",
+        "url": "https://beyondthestreets.com/blogs/articles/vhs-dreams-the-art-of-ghana-s-mobile-cinema",
+        "year": "2025",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "VHS Dreams: the art of Ghana's mobile cinema",
+        "institution": "Artsy",
+        "url": "https://www.artsy.net/show/beyond-the-streets-vhs-dreams-the-art-of-ghanas-mobile-cinema-1/info",
+        "year": "2025",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
   }
 ]

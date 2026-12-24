@@ -404,9 +404,11 @@ export const TOPIC_KINDS = {
   money: ["Currency", "Banknote", "Coin", "Stamp", "Event"],
   diaspora: ["Person", "Community", "Event", "Place"],
   press: ["Newspaper", "Magazine", "Publisher", "Journalist", "Event"],
+  scenes: ["Scene", "Collective", "Label", "Style", "Venue"],
+  neighbourhoods: ["Neighbourhood"],
 } as const;
 export type TopicKey = keyof typeof TOPIC_KINDS;
-export const TOPIC_PREFIX: Record<TopicKey, string> = { music: "mus-", film: "flm-", dance: "dnc-", games: "gam-", lives: "lif-", kingdoms: "kng-", crafts: "crf-", nature: "nat-", data: "dat-", schools: "sch-", languages: "lng-", history: "his-", words: "wrd-", cloth: "clo-", "place-names": "pln-", architecture: "arc-", money: "mny-", diaspora: "dia-", press: "prs-" };
+export const TOPIC_PREFIX: Record<TopicKey, string> = { music: "mus-", film: "flm-", dance: "dnc-", games: "gam-", lives: "lif-", kingdoms: "kng-", crafts: "crf-", nature: "nat-", data: "dat-", schools: "sch-", languages: "lng-", history: "his-", words: "wrd-", cloth: "clo-", "place-names": "pln-", architecture: "arc-", money: "mny-", diaspora: "dia-", press: "prs-", scenes: "scn-", neighbourhoods: "nbh-" };
 
 /** A genre, film, dance, game, life, kingdom, craft or living thing: one shape for the subject collections. */
 export const TopicSchema = z.object({

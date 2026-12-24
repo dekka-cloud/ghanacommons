@@ -145,7 +145,8 @@
       "kng-bole",
       "ppl-wangara",
       "his-independence-day",
-      "lng-dyula"
+      "lng-dyula",
+      "flm-muslim"
     ],
     "sources": [
       {
@@ -1198,7 +1199,8 @@
       "kng-osu",
       "kng-oguaa",
       "pln-cantonments",
-      "pln-accra"
+      "pln-accra",
+      "nbh-cantonments-burma-camp"
     ],
     "sources": [
       {
@@ -3108,7 +3110,8 @@
       "his-nlm-founded-1954",
       "his-election-1954",
       "lif-philip-quaque",
-      "lif-bankole-awoonor-renner"
+      "lif-bankole-awoonor-renner",
+      "flm-muslim"
     ],
     "sources": [
       {
@@ -4212,7 +4215,7 @@
     ],
     "summary": "The dam on the Volta at Akosombo was built between 1961 and 1965 by the Italian firm Impregilo, mainly to power an aluminium smelter at Tema run by the American Kaiser company's Valco. The Volta River Authority was set up by act of parliament in 1961 with Nkrumah as its chairman. The dam's lake, Lake Volta, covers 8,502 square kilometres, 3.6 per cent of Ghana, and is the largest artificial lake in the world by area.",
     "body": [
-      "The World Bank, the United States and Britain funded a quarter of the cost, and 28 Impregilo workers died on the works between 1961 and 1966. The lake filled between 1962 and 1966 and about 80,000 people, 1 per cent of Ghana's population, were moved from 700 villages into 52 resettlement villages. The land around the lake is poorer than the farmland it drowned, and the river below no longer floods to renew the soil. The power station first produced 912 megawatts and also supplies most of the electricity of Togo and Benin."
+      "The World Bank, the United States and Britain funded a quarter of the cost, and 28 Impregilo workers died on the works between 1961 and 1966. The lake filled between 1962 and 1966 and about 80,000 people, 1 per cent of Ghana's population, were moved from 739 villages into 52 resettlement villages. The land around the lake is poorer than the farmland it drowned, and the river below no longer floods to renew the soil. The power station first produced 912 megawatts and also supplies most of the electricity of Togo and Benin."
     ],
     "relatedIds": [
       "plc-akosombo-dam",
@@ -4239,6 +4242,13 @@
         "institution": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Lake_Volta",
         "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "Ghana's Akosombo Dam, Volta Lake fisheries and climate change, by Stephan F. Miescher",
+        "institution": "Daedalus 150 (4), American Academy of Arts and Sciences",
+        "url": "https://www.amacad.org/sites/default/files/publication/downloads/Daedalus_Fa21_07_Miescher.pdf",
+        "license": "CC BY-NC 4.0",
+        "year": "2021"
       }
     ]
   },
@@ -5106,7 +5116,8 @@
     "relatedIds": [
       "his-pndc",
       "his-national-reconciliation-commission",
-      "lif-cecilia-koranteng-addow"
+      "lif-cecilia-koranteng-addow",
+      "dia-cudjoe"
     ],
     "sources": [
       {
@@ -6520,7 +6531,9 @@
       "his-korle-bu-1923",
       "his-capital-moves-to-accra",
       "his-legislative-council-1850",
-      "kng-nungua"
+      "kng-nungua",
+      "nbh-james-town",
+      "nbh-usshertown"
     ],
     "sources": [
       {
@@ -6624,7 +6637,8 @@
       "pln-achimota",
       "lif-gordon-guggisberg",
       "pln-amangoase",
-      "kng-sekondi"
+      "kng-sekondi",
+      "nbh-achimota"
     ],
     "sources": [
       {
@@ -7352,7 +7366,8 @@
       "pln-agona-swedru",
       "his-accra-flood-and-fire-2015",
       "his-fourth-republic",
-      "pln-accra"
+      "pln-accra",
+      "nbh-achimota"
     ],
     "sources": [
       {
@@ -9415,7 +9430,8 @@
       "lif-mensa-bonsu",
       "kng-gyaman",
       "kng-agona",
-      "pln-kumasi"
+      "pln-kumasi",
+      "dia-prince-klaas"
     ],
     "sources": [
       {
@@ -12371,6 +12387,414 @@
         "institution": "International Monetary Fund",
         "url": "http://imf.org/en/Countries/GHA/ghana-lending-case-study",
         "year": "2019",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "his-tamale-headquarters-1907",
+    "catalogCode": "GH-HIS-269",
+    "name": "Tamale becomes the northern headquarters",
+    "kind": "Event",
+    "era": "1907",
+    "place": "Tamale",
+    "regionIds": [
+      "reg-northern"
+    ],
+    "summary": "In 1907 the British moved the headquarters of the Northern Territories from Gambaga to Tamale, then a cluster of small Dagomba villages with about 1,435 people. The move made Tamale the administrative and trading centre of the north, and by the 2010s its metropolitan area held more than 370,000 people.",
+    "body": [
+      "Sebastiaan Soeters shows how the choice reshaped local authority. The Dakpema, whose title means head of the market, established himself as chief of Tamale with colonial backing while the Gulkpe-Na, the senior chief of the area, was held at Yendi after the Anglo-German partition of Dagbon in 1902; the Gulkpe-Na was restored in 1932. Stranger quarters grew beside the old town, among them a Hausa zongo that archives place there by the time the British arrived and a Mossi zongo recorded from the 1920s."
+    ],
+    "relatedIds": [
+      "kng-northern-territories-protectorate",
+      "pln-tamale",
+      "plc-tamale-central-market",
+      "dir-eap541-praad-tamale",
+      "pln-gambaga",
+      "lng-dagbani",
+      "kng-dagbon",
+      "pln-yendi",
+      "lng-hausa",
+      "lng-moore"
+    ],
+    "sources": [
+      {
+        "title": "Tamale 1907–1957: between colonial trade and colonial chieftainship, by Sebastiaan Robbert Soeters (PhD thesis)",
+        "institution": "Leiden University, Scholarly Publications",
+        "url": "https://scholarlypublications.universiteitleiden.nl/access/item%3A2958820/view",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2012"
+      },
+      {
+        "title": "Tamale 1907–1957: between colonial trade and colonial chieftainship, chapter on chieftaincy, by S. R. Soeters",
+        "institution": "Leiden University, Scholarly Publications",
+        "url": "https://scholarlypublications.universiteitleiden.nl/access/item%3A2958823/view",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2012"
+      },
+      {
+        "title": "Migration networks and narratives in Ghana: a case study from the Zongo, by Giulia Casentini",
+        "institution": "Africa 88 (3), International African Institute, Cambridge University Press",
+        "url": "https://www.cambridge.org/core/journals/africa/article/migration-networks-and-narratives-in-ghana-a-case-study-from-the-zongo/9FCC97519638B20A71185BE027B1508D",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2018"
+      }
+    ]
+  },
+  {
+    "id": "his-takoradi-harbour-1928",
+    "catalogCode": "GH-HIS-270",
+    "name": "Takoradi harbour opens",
+    "kind": "Event",
+    "era": "3 April 1928",
+    "place": "Takoradi",
+    "regionIds": [
+      "reg-western"
+    ],
+    "summary": "Takoradi harbour, the first deep-water harbour of the Gold Coast and the first artificial harbour in West Africa, was opened on 3 April 1928 by the Colonial Secretary, J. H. Thomas, and began working on 3 December 1928. Governor Guggisberg had chosen the site after hydrographic surveys in 1919 and 1920, and building began in 1921.",
+    "body": [
+      "The harbour was built with three berths, among them a manganese berth, to handle a million tonnes of cargo a year, and was run jointly with the railway, which joined it to Sekondi by a double track in 1928. The original people of Takoradi were moved to a hill north-east of the harbour, New Takoradi, and Amanful was moved across the Whin River to New Amanful. Congestion set in from 1949, and after Tema opened in 1961 much of the import trade shifted east."
+    ],
+    "relatedIds": [
+      "plc-takoradi-harbour",
+      "his-guggisberg-years",
+      "his-western-railway-1903",
+      "plc-sekondi-railway-station",
+      "pln-takoradi",
+      "dir-eap1144-takoradi-railway",
+      "his-tema-harbour-1961",
+      "nbh-takoradi-harbour-towns",
+      "kng-sekondi",
+      "nbh-cape-coast-asafo-quarters"
+    ],
+    "sources": [
+      {
+        "title": "Political economic origins of Sekondi-Takoradi, West Africa's new oil city, by Franklin Obeng-Odoom",
+        "institution": "Urbani izziv 23 (2)",
+        "url": "https://www.urbaniizziv.si/Portals/urbaniizziv/Clanki/2012/urbani-izziv-en-2012-23-02-005.pdf",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2012"
+      },
+      {
+        "title": "Our history and future",
+        "institution": "Ghana Ports and Harbours Authority",
+        "url": "https://www.ghanaports.gov.gh/page/index/20/55QF2TKE/Our-History-and-Future",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      },
+      {
+        "title": "Thesis on urban expansion in Sekondi-Takoradi",
+        "institution": "University of Ghana, UGSpace",
+        "url": "https://ugspace.ug.edu.gh/server/api/core/bitstreams/5816807c-fa07-4d1f-8088-d4b09f8393c9/content",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2022"
+      },
+      {
+        "title": "The railway and harbour workers of Sekondi-Takoradi: a sociological profile, in Class, power and ideology in Ghana, by Richard Jeffries",
+        "institution": "Cambridge University Press",
+        "url": "https://www.cambridge.org/core/books/abs/class-power-and-ideology-in-ghana/railway-and-harbour-workers-of-sekonditakoradi-a-sociological-profile/05734D92A19E2623277CAA9C43AE06D6",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+      }
+    ]
+  },
+  {
+    "id": "his-achimota-opening-1927",
+    "catalogCode": "GH-HIS-271",
+    "name": "The opening of Achimota",
+    "kind": "Event",
+    "era": "28 January 1927",
+    "place": "Achimota, Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "summary": "The Prince of Wales College and School at Achimota was formally opened by Governor Guggisberg in its Great Hall on 28 January 1927, before several thousand people. The colonial government had acquired 1,906.639 acres from the Owoo and Oku We families of Ga Mashie for it in 1921.",
+    "body": [
+      "Speakers included Nana Ofori Atta of Akyem Abuakwa and J. E. Casely Hayford. The school had six pupils until that month, when 59 were admitted from 250 applicants, 23 of them girls, and lessons were given in Twi, Fante and Ga with spoken English. It was designed to take 750 pupils through about 14 years of schooling. An ordinance of 1930 vested 1,080.752 acres in the Achimota Council."
+    ],
+    "relatedIds": [
+      "plc-achimota-school",
+      "sch-achimota-school",
+      "his-guggisberg-years",
+      "his-prince-of-wales-visit-1925",
+      "pln-achimota",
+      "nat-achimota-forest",
+      "lif-casely-hayford",
+      "kng-akyem-abuakwa",
+      "nbh-achimota",
+      "lng-ghanaian-english"
+    ],
+    "sources": [
+      {
+        "title": "Annual report of the colonies, Gold Coast, 1926–27",
+        "institution": "University of Illinois Library digital collections",
+        "url": "https://libsysdigi.library.illinois.edu/ilharvest/Africana/Books2011-05/5530214/5530214_1926_1927/5530214_1926_1927_opt.pdf",
+        "license": "Public domain",
+        "year": "1927"
+      },
+      {
+        "title": "Presentation on Achimota School lands, by Osei Kwame Agyeman",
+        "institution": "Old Achimotan Association",
+        "url": "https://oldachimotan.org///wp-content/uploads/2020/07/download_Status-of-Achimota-School-Lands-2016-04-04-145251.pdf",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2016"
+      }
+    ]
+  },
+  {
+    "id": "his-madina-founded-1959",
+    "catalogCode": "GH-HIS-272",
+    "name": "The founding of Madina",
+    "kind": "Event",
+    "era": "1959",
+    "place": "Madina, Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "summary": "Madina was founded in 1959 for settlers, mostly northern Ghanaians and Muslims from elsewhere in West Africa, who had built about 646 houses at Mile 7 near Shiashie before they were evicted as squatters from land the government had taken for the airport and the Trade Fair site. Their leader, Alhaji Seidu Kardo, obtained land at La Nkwantanang, and the new town was inaugurated on 14 July 1959 by one account and 4 June 1959 by another.",
+    "body": [
+      "Joseph Fosu-Ankrah records that the La Mantse placed the settlers at Nkwantanang partly because land there had been promised to Islamic teachers for a secondary school, and that the land they left later became East Legon. Madina grew fast from the mid-1970s with the university and schools nearby, and families moved by the Nima-Maamobi redevelopment of 1972 were resettled there."
+    ],
+    "relatedIds": [
+      "pln-madina",
+      "plc-madina-market",
+      "plc-madina-central-mosque",
+      "pln-shiashie",
+      "pln-east-legon",
+      "nbh-nima",
+      "kng-la",
+      "nbh-madina"
+    ],
+    "sources": [
+      {
+        "title": "Common grounds: urban spaces, everyday religious encounters, and the dynamics and techniques of coexistence in Madina, Accra (1959–present), by J. F. B. B. Fosu-Ankrah (PhD thesis)",
+        "institution": "Leiden University, Scholarly Publications",
+        "url": "https://scholarlypublications.universiteitleiden.nl/access/item%3A4280844/view",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2025"
+      },
+      {
+        "title": "The real story behind the town, Madina",
+        "institution": "Modern Ghana",
+        "url": "https://www.modernghana.com/lifestyle/12342/the-real-story-behind-the-town-madina.html",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2018"
+      }
+    ]
+  },
+  {
+    "id": "his-nima-maamobi-redevelopment-1972",
+    "catalogCode": "GH-HIS-273",
+    "name": "The Nima-Maamobi redevelopment scheme",
+    "kind": "Period",
+    "era": "1972 to 1976",
+    "place": "Nima and Maamobi, Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "summary": "The Nima-Maamobi Redevelopment Scheme, inaugurated in 1972, was the main attempt to rebuild Accra's largest zongo. It cut the Nima Highway through the settlement and moved some residents to Madina before it was suspended in 1976; a later scheme drawn up by the architecture department at Kumasi was never carried out.",
+    "body": [
+      "Nima had grown outside the city's planning controls from the early 1930s, was made a frozen zone awaiting redevelopment around 1957 and was classed as a slum in 1958. The master plan of 1965 named it the area most in need of urgent treatment. After the scheme lapsed no major plan followed until President Nana Akufo-Addo announced a regeneration programme in 2019."
+    ],
+    "relatedIds": [
+      "pln-nima",
+      "ppl-hausa-zongo",
+      "lif-nana-akufo-addo",
+      "nbh-nima",
+      "nbh-madina",
+      "pln-kumasi"
+    ],
+    "sources": [
+      {
+        "title": "Bottom-up understanding of informal settlements: perspectives of urban slum dwellers in Nima, Ghana, by Bernard Apeku (master's thesis)",
+        "institution": "University of Wisconsin-Milwaukee, MINDS@UW",
+        "url": "https://minds.wisconsin.edu/bitstream/handle/1793/92733/Apeku_uwm_0263M_12972.pdf?isAllowed=y&sequence=1",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2021"
+      },
+      {
+        "title": "Children's community space experiences in Nima, by Victoria Ogoegbunam Okoye (PhD thesis)",
+        "institution": "University of Sheffield, White Rose eTheses Online",
+        "url": "https://etheses.whiterose.ac.uk/id/eprint/29824/1/Victoria%20Ogoegbunam%20Okoye_PhD%20Thesis.pdf",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2021"
+      },
+      {
+        "title": "Nima, Accra",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nima,_Accra",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "his-kaneshie-market-1979",
+    "catalogCode": "GH-HIS-274",
+    "name": "Kaneshie market opens",
+    "kind": "Event",
+    "era": "1969 to 1979",
+    "place": "Kaneshie, Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "summary": "The Kaneshie market complex was conceived in 1969 under the Busia government, built under General Acheampong with the National Investment Bank, Ghana Commercial Bank and State Insurance Corporation, and inaugurated by Jerry Rawlings in 1979. It made Kaneshie one of Accra's main trading centres, with more than 100,000 traders by 2018.",
+    "body": [
+      "Kaneshie had begun as a night market on the western edge of the town, and the colonial rehousing committee had built two-room houses there after the earthquake of 1939. The market was flooded in the Accra floods of June 2015."
+    ],
+    "relatedIds": [
+      "his-accra-earthquake-1939",
+      "his-accra-flood-and-fire-2015",
+      "his-makola-demolition-1979",
+      "nbh-kaneshie",
+      "pln-accra"
+    ],
+    "sources": [
+      {
+        "title": "New edifice to be constructed at Kaneshie Market to accommodate sprawling traders",
+        "institution": "Graphic Online",
+        "url": "https://www.graphic.com.gh/business/business-news/new-edifice-to-be-constructed-at-kaneshie-market-to-accommodate-sprawling-traders-around-the-market.html",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2018"
+      },
+      {
+        "title": "Kaneshie market",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kaneshie_market",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "Kaneshie",
+        "institution": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kaneshie",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "title": "Politics of disaster: earthquake, rehousing, and confronting colonial rule in Accra (Gold Coast/Ghana), 1939–45, by Waseem-Ahmed Bin-Kasim",
+        "institution": "The Journal of African History, Cambridge University Press",
+        "url": "https://www.cambridge.org/core/journals/journal-of-african-history/article/politics-of-disaster-earthquake-rehousing-and-confronting-colonial-rule-in-accra-gold-coastghana-193945/95503E877C853E65F913FACDBF2EFEBA",
+        "license": "CC BY 4.0",
+        "year": "2023"
+      }
+    ]
+  },
+  {
+    "id": "his-old-fadama-evictions",
+    "catalogCode": "GH-HIS-275",
+    "name": "Evictions at Old Fadama and Agbogbloshie",
+    "kind": "Period",
+    "era": "1993 to 2021",
+    "place": "Old Fadama and Agbogbloshie, Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "summary": "Old Fadama, Accra's largest informal settlement, grew on land reclaimed from the Korle Lagoon and has lived under threat of eviction for three decades. About 400 households were removed in 1993, further removals followed in 2002 and 2012, and in 2021 the Agbogbloshie scrapyard, known abroad as an e-waste dump, was demolished.",
+    "body": [
+      "The 2002 eviction notice was tied to the Korle Lagoon Ecological Restoration Project. Residents answered by inviting Shack/Slum Dwellers International, forming the Ghana Homeless People's Federation in 2003 and counting themselves in 2004, in 2006 and 2007 and in 2009; at the first count the government put the population at 10,000 and the residents at 30,000. After the 2021 demolition further phases were announced for the Konkomba yam market and the homes of Old Fadama, with no resettlement site named."
+    ],
+    "relatedIds": [
+      "ppl-konkomba",
+      "plc-korle-lagoon",
+      "nbh-old-fadama",
+      "lng-konkomba"
+    ],
+    "sources": [
+      {
+        "title": "Voices from Accra",
+        "institution": "Global Development Institute blog, University of Manchester",
+        "url": "https://blog.gdi.manchester.ac.uk/voices-from-accra",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2018"
+      },
+      {
+        "title": "'If in doubt, count': the role of community-driven enumerations in blocking eviction in Old Fadama, Accra, by Braimah R. Farouk and Mensah Owusu",
+        "institution": "Environment and Urbanization, SAGE",
+        "url": "https://journals.sagepub.com/doi/full/10.1177/0956247811434478",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2012"
+      },
+      {
+        "title": "Fragmented urbanisation in Accra: tracing the evolution of Agbogbloshie in the context of global and local dynamics, by Marco Trassinelli",
+        "institution": "Journal of Central and Eastern European African Studies",
+        "url": "https://jceeas.bdi.uni-obuda.hu/index.php/jceeas/article/download/142/211/696",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2024"
+      }
+    ]
+  },
+  {
+    "id": "his-jamestown-fishing-harbour",
+    "catalogCode": "GH-HIS-276",
+    "name": "The Jamestown fishing harbour",
+    "kind": "Period",
+    "era": "5 December 2018 to the 2020s",
+    "place": "James Town, Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "summary": "President Nana Akufo-Addo cut the sod for a fishing harbour complex at James Town on 5 December 2018, and the Ghana Ports and Harbours Authority handed the site to Chinese contractors on 7 May 2020, with 32 months to build it under a Chinese grant. That month the Accra Metropolitan Assembly demolished the beach homes of about 450 people.",
+    "body": [
+      "A fishing harbour had been planned on the old surfboat port since 1965. The complex has a fish market for 200 traders, an ice plant, a cold store and a nursery for traders' children, and in November 2026 more than 500 fishers were landing there. A new informal settlement had grown again on the beach by 2024."
+    ],
+    "relatedIds": [
+      "arc-franklin-house-jamestown",
+      "his-tema-harbour-1961",
+      "lif-nana-akufo-addo",
+      "nbh-james-town",
+      "pln-accra"
+    ],
+    "sources": [
+      {
+        "title": "Site for construction of Jamestown fishing harbor officially handed over to contractors",
+        "institution": "Ghana Ports and Harbours Authority",
+        "url": "https://www.ghanaports.gov.gh/media/news-details/107/GEL9LQZXL83/SITE-FOR-CONSTRUCTION-OF-JAMESTOWN-FISHING-HARBOR-OFFICIALLY-HANDED-OVER-TO-CONTRACTORS",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2020"
+      },
+      {
+        "title": "Dis/incremental dwelling and the right to the beach in Jamestown, Accra, Ghana, by Bianca Malkoc and others",
+        "institution": "Antipode, Wiley",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/anti.13105",
+        "license": "CC BY 4.0",
+        "year": "2024"
+      },
+      {
+        "title": "Current landing infrastructure in Ghana fisheries",
+        "institution": "COMHAFAT",
+        "url": "https://www.comhafat.org/wp-content/uploads/2026/03/Ghana-REVISED-GHANA-LANDING-BEACH-INFRASTRUCTURE-GHANA.pdf",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2026"
+      },
+      {
+        "title": "Jamestown Fishing Harbour records increase in fishermen to over 500",
+        "institution": "Ghana News Agency",
+        "url": "https://gna.org.gh/2026/11/jamestown-fishing-harbour-records-increase-in-fishermen-to-over-500",
+        "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+        "year": "2026"
+      }
+    ]
+  },
+  {
+    "id": "his-ghana-national-mosque-2021",
+    "catalogCode": "GH-HIS-277",
+    "name": "The Ghana National Mosque opens",
+    "kind": "Event",
+    "era": "16 July 2021",
+    "place": "Kawukudi, Accra",
+    "regionIds": [
+      "reg-greater-accra"
+    ],
+    "summary": "On 16 July 2021 President Nana Akufo-Addo commissioned the Ghana National Mosque at Kawukudi, built from 2012 by the Turkish Hudai Foundation on land Jerry Rawlings had given the National Chief Imam in 1995. The plot replaced Accra's old central mosque, pulled down to make Rawlings Park.",
+    "body": [
+      "The mosque copies Istanbul's Blue Mosque, with four minarets of 65 metres, and is the largest in the country. Its cost was reported at about 10 million dollars."
+    ],
+    "relatedIds": [
+      "plc-ghana-national-mosque",
+      "lif-nana-akufo-addo",
+      "nbh-kawukudi"
+    ],
+    "sources": [
+      {
+        "title": "Ghana National Mosque, Kawukudi: the Turkish-built mosque of Accra",
+        "institution": "Ghana-Net",
+        "url": "https://ghana-net.com/ghana-national-mosque-kawukudi-the-turkish-built-mosque-of-accra",
         "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
       }
     ]

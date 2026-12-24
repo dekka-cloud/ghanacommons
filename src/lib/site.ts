@@ -109,6 +109,8 @@ export const every: Collection[] = [
   { key: "money", title: "Stamps and money", count: topics.money.length, hue: 92, api: "money", blurb: "Gold dust and cowries, the pound and every cedi, and the stamps Ghana has printed since 1957, with who and what is on them." },
   { key: "diaspora", title: "Diaspora", count: topics.diaspora.length, hue: 226, api: "diaspora", blurb: "Du Bois and Angelou in Accra, the Rastafari of Ghana, Ghanaians in London and the Bronx, and the Year of Return." },
   { key: "press", title: "Newspapers", count: topics.press.length, hue: 50, api: "press", blurb: "Ghana's newspapers and magazines from the Royal Gold Coast Gazette of 1822 to the Daily Graphic, with the publishers and journalists who made them." },
+  { key: "scenes", title: "Scenes", count: topics.scenes.length, hue: 334, api: "scenes", blurb: "Skateboarding in Accra and surfing at Busua, the streetwear labels and zines, and the artist-run spaces of Accra and Kumasi, with the collectives and studios behind them." },
+  { key: "neighbourhoods", title: "Neighbourhoods", count: topics.neighbourhoods.length, hue: 157, api: "neighbourhoods", blurb: "How the quarters of Accra, Kumasi, Tamale and the other towns began, from James Town, Osu and Nima to Adum, Suame Magazine and the zongos of the north." },
   { key: "recordings", title: "Recordings", count: recordings.length, hue: 198, api: "recordings", blurb: "Songs, drumming, speeches and newsreels from the Gold Coast and Ghana. Each is linked to the archive that holds it, and plays here where its licence allows." },
   { key: "archives", title: "Archives", count: directory.length, hue: 182, api: "directory", blurb: "Outside archives, museums and datasets worth knowing, each one checked and linked." },
   { key: "reading", title: "Reading", count: writings.length, hue: 51, api: "writings", blurb: "Books, journals and essays on Ghanaian history and culture. The ones out of copyright open here to read page by page, and the others link to a copy you can read or borrow." },
@@ -158,6 +160,8 @@ export const KIND_TO_COLLECTION: Record<EntryKind, CollectionKey> = {
   money: "money",
   diaspora: "diaspora",
   press: "press",
+  scenes: "scenes",
+  neighbourhoods: "neighbourhoods",
 };
 
 export const PREFIX: Array<[string, CollectionKey, boolean]> = [
@@ -196,6 +200,8 @@ export const PREFIX: Array<[string, CollectionKey, boolean]> = [
   ["mny-", "money", true],
   ["dia-", "diaspora", true],
   ["prs-", "press", true],
+  ["scn-", "scenes", true],
+  ["nbh-", "neighbourhoods", true],
 ];
 
 /** The collection a record is shown in. */

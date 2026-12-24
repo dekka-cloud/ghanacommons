@@ -57,7 +57,7 @@ const NOT_A_THING = new Set(["Q4167410", "Q13406463", "Q4167836", "Q101352", "Q2
 const LANGUAGE_CLASSES = new Set(["Q34770", "Q33384", "Q34228", "Q1288568", "Q33742", "Q20162172", "Q25295", "Q399495", "Q838296", "Q1149626"]);
 
 /** Collections whose records are matched by name. The others are matched only through what their sources cite. */
-const BY_NAME = ["regions", "peoples", "languages", "kingdoms", "places", "festivals", "lives", "music", "film", "nature", "schools", "crafts", "dance", "games", "data", "history", "cloth", "place-names", "architecture", "money", "diaspora", "press", "sport", "food", "customs"];
+const BY_NAME = ["regions", "peoples", "languages", "kingdoms", "places", "festivals", "lives", "music", "film", "nature", "schools", "crafts", "dance", "games", "data", "history", "cloth", "place-names", "architecture", "money", "diaspora", "press", "scenes", "neighbourhoods", "sport", "food", "customs"];
 /** Words and the rest share their names with villages, films and songs too often to be matched by name alone. */
 const CITED_ONLY = ["words", "artifacts", "writings", "stories"];
 /** Collections and kinds whose records are places, the only ones a geographic item (one with a GeoNames id) may match. */
