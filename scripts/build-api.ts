@@ -46,6 +46,8 @@ const files = [
   "money.json",
   "diaspora.json",
   "press.json",
+  "scenes.json",
+  "neighbourhoods.json",
 ].filter((file) => JSON.parse(fs.readFileSync(path.join(DATA_DIR, file), "utf8")).length > 0);
 
 const bundle: Record<string, unknown> = {};

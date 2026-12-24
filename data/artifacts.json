@@ -216,7 +216,8 @@
       "fest-aboakyir",
       "fest-fetu",
       "plc-cape-coast",
-      "pln-asafo-kumasi"
+      "pln-asafo-kumasi",
+      "nbh-cape-coast-asafo-quarters"
     ],
     "sources": [
       {
@@ -2867,7 +2868,8 @@
     "svgMarkup": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='currentColor'><path d='M12.64 2.77L12 3.42L11.36 2.77C10.22 1.64 8.67 1 7.06 1C5.46 1 3.91 1.64 2.77 2.77C1.64 3.91 1 5.46 1 7.07C1 8.67 1.64 10.22 2.77 11.36L3.42 12L2.77 12.64C1.64 13.78 1 15.33 1 16.94C1 18.54 1.64 20.09 2.77 21.23C3.91 22.36 5.46 23 7.06 23C8.67 23 10.22 22.36 11.36 21.23L12 20.58L12.64 21.23C13.78 22.36 15.33 23 16.93 23C18.54 23 20.09 22.36 21.23 21.23C22.36 20.09 23 18.54 23 16.94C23 15.33 22.36 13.78 21.23 12.64L20.58 12L21.23 11.36C22.36 10.22 23 8.67 23 7.07C23 5.46 22.36 3.91 21.23 2.77C20.09 1.64 18.54 1 16.93 1C15.33 1 13.78 1.64 12.64 2.77ZM3.84 10.28C2.99 9.43 2.51 8.27 2.51 7.07C2.51 5.86 2.99 4.7 3.84 3.85C4.7 3 5.86 2.52 7.06 2.52C8.27 2.52 9.43 3 10.28 3.85L15.75 9.32L14.14 10.93L8.56 5.35C8.14 4.92 7.56 4.68 6.95 4.68C6.35 4.68 5.77 4.92 5.35 5.35C4.92 5.78 4.68 6.36 4.68 6.96C4.68 7.56 4.92 8.14 5.35 8.57L6.1 9.32L4.49 10.93L3.84 10.28ZM15.75 7.17L16.5 6.42C16.64 6.28 16.84 6.2 17.04 6.2C17.24 6.2 17.43 6.28 17.57 6.42C17.72 6.56 17.8 6.76 17.8 6.96C17.8 7.16 17.72 7.35 17.57 7.5L16.82 8.25L15.75 7.17ZM13.07 12L12 13.07L10.92 12L12 10.93L13.07 12ZM8.24 7.17L7.17 8.25L6.42 7.5C6.28 7.35 6.2 7.16 6.2 6.96C6.2 6.76 6.28 6.56 6.42 6.42C6.56 6.28 6.75 6.2 6.95 6.2C7.16 6.2 7.35 6.28 7.49 6.42L8.24 7.17ZM10.28 20.15C9.43 21.01 8.27 21.48 7.06 21.48C5.86 21.48 4.7 21.01 3.84 20.15C2.99 19.3 2.51 18.14 2.51 16.93C2.51 15.73 2.99 14.57 3.84 13.72L9.32 8.24L10.93 9.85L5.35 15.43C4.92 15.86 4.68 16.44 4.68 17.04C4.68 17.65 4.92 18.22 5.35 18.65C5.77 19.08 6.35 19.32 6.95 19.32C7.56 19.32 8.14 19.08 8.56 18.65L9.31 17.9L10.92 19.51L10.28 20.15ZM7.17 15.75L8.24 16.83L7.49 17.58C7.35 17.72 7.16 17.8 6.95 17.8C6.75 17.8 6.56 17.72 6.42 17.58C6.28 17.43 6.2 17.24 6.2 17.04C6.2 16.84 6.28 16.65 6.42 16.5L7.17 15.75ZM20.15 13.71C21 14.57 21.48 15.73 21.48 16.93C21.48 18.14 21 19.3 20.15 20.15C19.29 21 18.14 21.48 16.93 21.48C15.72 21.48 14.57 21 13.71 20.15L8.24 14.68L9.85 13.07L15.43 18.65C15.86 19.08 16.44 19.32 17.04 19.32C17.65 19.32 18.22 19.08 18.65 18.65C19.08 18.22 19.32 17.65 19.32 17.04C19.32 16.44 19.08 15.86 18.65 15.43L17.9 14.68L19.51 13.07L20.15 13.71ZM15.75 16.83L16.82 15.75L17.57 16.5C17.71 16.65 17.79 16.84 17.79 17.04C17.79 17.24 17.71 17.43 17.57 17.58C17.43 17.72 17.24 17.8 17.04 17.8C16.84 17.8 16.64 17.72 16.5 17.58L15.75 16.83ZM20.15 10.28L14.68 15.75L13.07 14.14L18.65 8.57C19.07 8.14 19.31 7.56 19.31 6.96C19.31 6.35 19.07 5.78 18.65 5.35C18.22 4.92 17.64 4.68 17.04 4.68C16.43 4.68 15.86 4.92 15.43 5.35L14.68 6.1L13.07 4.49L13.71 3.85C14.57 2.99 15.72 2.52 16.93 2.52C18.14 2.52 19.29 2.99 20.15 3.85C21 4.7 21.48 5.86 21.48 7.06C21.48 8.27 21.01 9.43 20.15 10.28L20.15 10.28Z'/></svg>",
     "license": "Apache License 2.0. Drawing from the Adinkra Icons set by Kevin Kweku Hagan, recoloured to take the page's text colour and with coordinates rounded.",
     "relatedIds": [
-      "art-ga-samai"
+      "art-ga-samai",
+      "flm-muslim"
     ],
     "sources": [
       {
@@ -6209,7 +6211,8 @@
       "art-ga-samai",
       "art-adinkra-kwatakye-atiko",
       "pln-bantama",
-      "fest-odwira"
+      "fest-odwira",
+      "nbh-bantama"
     ],
     "sources": [
       {
@@ -10002,7 +10005,8 @@
     "license": "Drawing from Ghanaian Symbols, traced from the Dagbon Forum's educational publication on the symbols of the Dagbon kingdom. The design is by Moses Salifu Cudjoe. It is free to download and use under the Ghanaian Symbols terms of use, which is not an open licence, and commercial use of folklore in Ghana may need the National Folklore Board's permission.",
     "relatedIds": [
       "art-ga-samai",
-      "sch-kwame-nkrumah-university-of-science-and-technology"
+      "sch-kwame-nkrumah-university-of-science-and-technology",
+      "dia-cudjoe"
     ],
     "sources": [
       {
@@ -10044,7 +10048,8 @@
     "relatedIds": [
       "art-ga-samai",
       "lng-dagbani",
-      "sch-kwame-nkrumah-university-of-science-and-technology"
+      "sch-kwame-nkrumah-university-of-science-and-technology",
+      "dia-cudjoe"
     ],
     "sources": [
       {
@@ -10085,7 +10090,8 @@
     "license": "Drawing from Ghanaian Symbols, traced from the Dagbon Forum's educational publication on the symbols of the Dagbon kingdom. The design is by Moses Salifu Cudjoe. It is free to download and use under the Ghanaian Symbols terms of use, which is not an open licence, and commercial use of folklore in Ghana may need the National Folklore Board's permission.",
     "relatedIds": [
       "art-ga-samai",
-      "sch-kwame-nkrumah-university-of-science-and-technology"
+      "sch-kwame-nkrumah-university-of-science-and-technology",
+      "dia-cudjoe"
     ],
     "sources": [
       {
@@ -10125,7 +10131,8 @@
     "license": "Drawing from Ghanaian Symbols, traced from the Dagbon Forum's educational publication on the symbols of the Dagbon kingdom. The design is by Moses Salifu Cudjoe. It is free to download and use under the Ghanaian Symbols terms of use, which is not an open licence, and commercial use of folklore in Ghana may need the National Folklore Board's permission.",
     "relatedIds": [
       "art-ga-samai",
-      "sch-kwame-nkrumah-university-of-science-and-technology"
+      "sch-kwame-nkrumah-university-of-science-and-technology",
+      "dia-cudjoe"
     ],
     "sources": [
       {
@@ -10199,7 +10206,8 @@
     "license": "Drawing from Ghanaian Symbols, traced from the Dagbon Forum's educational publication on the symbols of the Dagbon kingdom. The design is by Moses Salifu Cudjoe. It is free to download and use under the Ghanaian Symbols terms of use, which is not an open licence, and commercial use of folklore in Ghana may need the National Folklore Board's permission.",
     "relatedIds": [
       "art-ga-samai",
-      "sch-kwame-nkrumah-university-of-science-and-technology"
+      "sch-kwame-nkrumah-university-of-science-and-technology",
+      "dia-cudjoe"
     ],
     "sources": [
       {
@@ -10304,7 +10312,8 @@
     "license": "Drawing from Ghanaian Symbols, traced from the Dagbon Forum's educational publication on the symbols of the Dagbon kingdom. The design is by Moses Salifu Cudjoe. It is free to download and use under the Ghanaian Symbols terms of use, which is not an open licence, and commercial use of folklore in Ghana may need the National Folklore Board's permission.",
     "relatedIds": [
       "art-ga-samai",
-      "sch-kwame-nkrumah-university-of-science-and-technology"
+      "sch-kwame-nkrumah-university-of-science-and-technology",
+      "dia-cudjoe"
     ],
     "sources": [
       {
@@ -10345,7 +10354,8 @@
     "license": "Drawing from Ghanaian Symbols, traced from the Dagbon Forum's educational publication on the symbols of the Dagbon kingdom. The design is by Moses Salifu Cudjoe. It is free to download and use under the Ghanaian Symbols terms of use, which is not an open licence, and commercial use of folklore in Ghana may need the National Folklore Board's permission.",
     "relatedIds": [
       "art-ga-samai",
-      "sch-kwame-nkrumah-university-of-science-and-technology"
+      "sch-kwame-nkrumah-university-of-science-and-technology",
+      "dia-cudjoe"
     ],
     "sources": [
       {
@@ -10386,7 +10396,8 @@
     "license": "Drawing from Ghanaian Symbols, traced from the Dagbon Forum's educational publication on the symbols of the Dagbon kingdom. The design is by Moses Salifu Cudjoe. It is free to download and use under the Ghanaian Symbols terms of use, which is not an open licence, and commercial use of folklore in Ghana may need the National Folklore Board's permission.",
     "relatedIds": [
       "art-ga-samai",
-      "sch-kwame-nkrumah-university-of-science-and-technology"
+      "sch-kwame-nkrumah-university-of-science-and-technology",
+      "dia-cudjoe"
     ],
     "sources": [
       {
@@ -10427,7 +10438,8 @@
     "license": "Drawing from Ghanaian Symbols, traced from the Dagbon Forum's educational publication on the symbols of the Dagbon kingdom. The design is by Moses Salifu Cudjoe. It is free to download and use under the Ghanaian Symbols terms of use, which is not an open licence, and commercial use of folklore in Ghana may need the National Folklore Board's permission.",
     "relatedIds": [
       "art-ga-samai",
-      "sch-kwame-nkrumah-university-of-science-and-technology"
+      "sch-kwame-nkrumah-university-of-science-and-technology",
+      "dia-cudjoe"
     ],
     "sources": [
       {
@@ -10468,7 +10480,8 @@
     "license": "Drawing from Ghanaian Symbols, traced from the Dagbon Forum's educational publication on the symbols of the Dagbon kingdom. The design is by Moses Salifu Cudjoe. It is free to download and use under the Ghanaian Symbols terms of use, which is not an open licence, and commercial use of folklore in Ghana may need the National Folklore Board's permission.",
     "relatedIds": [
       "art-ga-samai",
-      "sch-kwame-nkrumah-university-of-science-and-technology"
+      "sch-kwame-nkrumah-university-of-science-and-technology",
+      "dia-cudjoe"
     ],
     "sources": [
       {
@@ -10543,7 +10556,8 @@
     "license": "Drawing from Ghanaian Symbols, traced from the Dagbon Forum's educational publication on the symbols of the Dagbon kingdom. The design is by Moses Salifu Cudjoe. It is free to download and use under the Ghanaian Symbols terms of use, which is not an open licence, and commercial use of folklore in Ghana may need the National Folklore Board's permission.",
     "relatedIds": [
       "art-ga-samai",
-      "sch-kwame-nkrumah-university-of-science-and-technology"
+      "sch-kwame-nkrumah-university-of-science-and-technology",
+      "dia-cudjoe"
     ],
     "sources": [
       {
@@ -10616,7 +10630,8 @@
     "license": "Drawing from Ghanaian Symbols, traced from the Dagbon Forum's educational publication on the symbols of the Dagbon kingdom. The design is by Moses Salifu Cudjoe. It is free to download and use under the Ghanaian Symbols terms of use, which is not an open licence, and commercial use of folklore in Ghana may need the National Folklore Board's permission.",
     "relatedIds": [
       "art-ga-samai",
-      "sch-kwame-nkrumah-university-of-science-and-technology"
+      "sch-kwame-nkrumah-university-of-science-and-technology",
+      "dia-cudjoe"
     ],
     "sources": [
       {
@@ -10657,7 +10672,8 @@
     "license": "Drawing from Ghanaian Symbols, traced from the Dagbon Forum's educational publication on the symbols of the Dagbon kingdom. The design is by Moses Salifu Cudjoe. It is free to download and use under the Ghanaian Symbols terms of use, which is not an open licence, and commercial use of folklore in Ghana may need the National Folklore Board's permission.",
     "relatedIds": [
       "art-ga-samai",
-      "sch-kwame-nkrumah-university-of-science-and-technology"
+      "sch-kwame-nkrumah-university-of-science-and-technology",
+      "dia-cudjoe"
     ],
     "sources": [
       {
@@ -10730,7 +10746,8 @@
     "license": "Drawing from Ghanaian Symbols, traced from the Dagbon Forum's educational publication on the symbols of the Dagbon kingdom. The design is by Moses Salifu Cudjoe. It is free to download and use under the Ghanaian Symbols terms of use, which is not an open licence, and commercial use of folklore in Ghana may need the National Folklore Board's permission.",
     "relatedIds": [
       "art-ga-samai",
-      "sch-kwame-nkrumah-university-of-science-and-technology"
+      "sch-kwame-nkrumah-university-of-science-and-technology",
+      "dia-cudjoe"
     ],
     "sources": [
       {
@@ -10771,7 +10788,8 @@
     "license": "Drawing from Ghanaian Symbols, traced from the Dagbon Forum's educational publication on the symbols of the Dagbon kingdom. The design is by Moses Salifu Cudjoe. It is free to download and use under the Ghanaian Symbols terms of use, which is not an open licence, and commercial use of folklore in Ghana may need the National Folklore Board's permission.",
     "relatedIds": [
       "art-ga-samai",
-      "sch-kwame-nkrumah-university-of-science-and-technology"
+      "sch-kwame-nkrumah-university-of-science-and-technology",
+      "dia-cudjoe"
     ],
     "sources": [
       {
@@ -10876,7 +10894,8 @@
     "license": "Drawing from Ghanaian Symbols, traced from the Dagbon Forum's educational publication on the symbols of the Dagbon kingdom. The design is by Moses Salifu Cudjoe. It is free to download and use under the Ghanaian Symbols terms of use, which is not an open licence, and commercial use of folklore in Ghana may need the National Folklore Board's permission.",
     "relatedIds": [
       "art-ga-samai",
-      "sch-kwame-nkrumah-university-of-science-and-technology"
+      "sch-kwame-nkrumah-university-of-science-and-technology",
+      "dia-cudjoe"
     ],
     "sources": [
       {
@@ -10949,7 +10968,8 @@
     "license": "Drawing from Ghanaian Symbols, traced from the Dagbon Forum's educational publication on the symbols of the Dagbon kingdom. The design is by Moses Salifu Cudjoe. It is free to download and use under the Ghanaian Symbols terms of use, which is not an open licence, and commercial use of folklore in Ghana may need the National Folklore Board's permission.",
     "relatedIds": [
       "art-ga-samai",
-      "sch-kwame-nkrumah-university-of-science-and-technology"
+      "sch-kwame-nkrumah-university-of-science-and-technology",
+      "dia-cudjoe"
     ],
     "sources": [
       {
@@ -10990,7 +11010,8 @@
     "license": "Drawing from Ghanaian Symbols, traced from the Dagbon Forum's educational publication on the symbols of the Dagbon kingdom. The design is by Moses Salifu Cudjoe. It is free to download and use under the Ghanaian Symbols terms of use, which is not an open licence, and commercial use of folklore in Ghana may need the National Folklore Board's permission.",
     "relatedIds": [
       "art-ga-samai",
-      "sch-kwame-nkrumah-university-of-science-and-technology"
+      "sch-kwame-nkrumah-university-of-science-and-technology",
+      "dia-cudjoe"
     ],
     "sources": [
       {
@@ -11031,7 +11052,8 @@
     "license": "Drawing from Ghanaian Symbols, traced from the Dagbon Forum's educational publication on the symbols of the Dagbon kingdom. The design is by Moses Salifu Cudjoe. It is free to download and use under the Ghanaian Symbols terms of use, which is not an open licence, and commercial use of folklore in Ghana may need the National Folklore Board's permission.",
     "relatedIds": [
       "art-ga-samai",
-      "sch-kwame-nkrumah-university-of-science-and-technology"
+      "sch-kwame-nkrumah-university-of-science-and-technology",
+      "dia-cudjoe"
     ],
     "sources": [
       {
@@ -11072,7 +11094,8 @@
     "license": "Drawing from Ghanaian Symbols, traced from the Dagbon Forum's educational publication on the symbols of the Dagbon kingdom. The design is by Moses Salifu Cudjoe. It is free to download and use under the Ghanaian Symbols terms of use, which is not an open licence, and commercial use of folklore in Ghana may need the National Folklore Board's permission.",
     "relatedIds": [
       "art-ga-samai",
-      "sch-kwame-nkrumah-university-of-science-and-technology"
+      "sch-kwame-nkrumah-university-of-science-and-technology",
+      "dia-cudjoe"
     ],
     "sources": [
       {

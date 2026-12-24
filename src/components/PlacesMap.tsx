@@ -1194,7 +1194,7 @@ type Option =
   | { group: "towns"; id: string; label: string; line: string; kind: PlaceKind; found: Found }
   | { group: "more"; id: string; label: string; line: string; kind: PlaceKind; found: Found };
 
-const GROUPS: Record<Option["group"], string> = { ours: "In Ghana Commons", towns: "Towns and cities", more: "Other places, from PlacesGH" };
+const GROUPS: Record<Option["group"], string> = { ours: "In Ghana Commons", towns: "Towns, cities and neighbourhoods", more: "Other places, from PlacesGH" };
 
 function score(hay: string, q: string): number {
   const h = fold(hay);

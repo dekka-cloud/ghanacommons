@@ -359,7 +359,8 @@
       "cus-tema-otufo",
       "plc-tema-meridian-church",
       "plc-gtp-tema",
-      "wri-zimmermann-ga-grammar"
+      "wri-zimmermann-ga-grammar",
+      "nbh-tema-manhean"
     ],
     "sources": [
       {
@@ -402,7 +403,8 @@
       }
     ],
     "relatedIds": [
-      "pln-tema"
+      "pln-tema",
+      "nbh-tema-manhean"
     ],
     "sources": [
       {
@@ -884,7 +886,8 @@
     ],
     "relatedIds": [
       "pln-dansoman",
-      "pln-darkuman"
+      "pln-darkuman",
+      "nbh-dansoman"
     ],
     "sources": [
       {
@@ -979,7 +982,8 @@
     ],
     "relatedIds": [
       "pln-sakumono",
-      "pln-korle-gonno"
+      "pln-korle-gonno",
+      "nbh-korle-gonno"
     ],
     "sources": [
       {
@@ -1237,7 +1241,10 @@
       "pln-nima",
       "lng-hausa",
       "pln-madina",
-      "pln-accra"
+      "pln-accra",
+      "nbh-adabraka",
+      "flm-muslim",
+      "nbh-madina"
     ],
     "sources": [
       {
@@ -1330,7 +1337,8 @@
       "pln-adabraka",
       "lng-arabic",
       "lng-fulfulde",
-      "lng-hausa"
+      "lng-hausa",
+      "flm-muslim"
     ],
     "sources": [
       {
@@ -1374,7 +1382,8 @@
       "plc-madina-market",
       "plc-madina-central-mosque",
       "trn-madina-station",
-      "pln-shiashie"
+      "pln-shiashie",
+      "flm-muslim"
     ],
     "sources": [
       {
@@ -1483,7 +1492,8 @@
     "relatedIds": [
       "pln-kotobabi",
       "pln-nsawam",
-      "pln-accra"
+      "pln-accra",
+      "nbh-accra-new-town"
     ]
   },
   {
@@ -1908,7 +1918,8 @@
     "summary": "Burma Camp, the main army base in Accra, is named after the Burma campaign of the Second World War, in which West African troops fought. It was first called Giffard Camp after General Sir George Giffard, commander in West Africa from 1940, who later led the 11th Army Group in Burma. The name was changed after independence.",
     "relatedIds": [
       "pln-cantonments",
-      "pln-accra"
+      "pln-accra",
+      "nbh-cantonments-burma-camp"
     ],
     "sources": [
       {
@@ -2592,7 +2603,8 @@
       }
     ],
     "relatedIds": [
-      "pln-kumasi"
+      "pln-kumasi",
+      "nbh-suame-magazine"
     ],
     "sources": [
       {
@@ -3949,7 +3961,8 @@
     ],
     "relatedIds": [
       "pln-kuntanase",
-      "kng-asante"
+      "kng-asante",
+      "dia-prince-klaas"
     ],
     "externalIds": {
       "wikidata": "Q134555828",
@@ -4470,7 +4483,8 @@
       "crf-aburi",
       "kng-akuapem",
       "pln-atweasin",
-      "kng-agona"
+      "kng-agona",
+      "dia-cudjoe"
     ],
     "sources": [
       {
@@ -4731,7 +4745,8 @@
       "plc-ofori-panin-fie",
       "plc-kyebi-presbyterian-church",
       "fest-ohum",
-      "kng-asante"
+      "kng-asante",
+      "dia-prince-klaas"
     ],
     "sources": [
       {
@@ -5052,7 +5067,8 @@
     ],
     "relatedIds": [
       "fest-odwira-adoagyiri",
-      "kng-akyem-kotoku"
+      "kng-akyem-kotoku",
+      "dia-cudjoe"
     ],
     "sources": [
       {
@@ -6493,7 +6509,8 @@
       "fest-odwira-denkyira",
       "kng-oguaa",
       "kng-adanse",
-      "nat-ofin-river"
+      "nat-ofin-river",
+      "dia-cudjoe"
     ],
     "sources": [
       {
@@ -6759,7 +6776,8 @@
     "relatedIds": [
       "kng-asafo",
       "dir-ghana-place-names",
-      "mus-theresa"
+      "mus-theresa",
+      "nbh-cape-coast-asafo-quarters"
     ],
     "sources": [
       {
@@ -8568,7 +8586,8 @@
     ],
     "relatedIds": [
       "pln-kpando",
-      "pln-mount-afadja"
+      "pln-mount-afadja",
+      "nbh-accra-new-town"
     ],
     "sources": [
       {
@@ -9957,7 +9976,8 @@
       "kng-denkyira",
       "kng-techiman",
       "pln-kumasi",
-      "mus-yaa-amponsah"
+      "mus-yaa-amponsah",
+      "nbh-bantama"
     ],
     "sources": [
       {
@@ -10361,7 +10381,8 @@
     "relatedIds": [
       "kng-ahafo",
       "pln-goaso",
-      "kng-denkyira"
+      "kng-denkyira",
+      "dia-prince-klaas"
     ],
     "sources": [
       {
@@ -10995,7 +11016,8 @@
       }
     ],
     "relatedIds": [
-      "pln-yendi"
+      "pln-yendi",
+      "flm-muslim"
     ],
     "sources": [
       {
@@ -11357,7 +11379,8 @@
       "pln-daboya",
       "pln-big-ada",
       "kng-kusawgu",
-      "nat-lake-volta"
+      "nat-lake-volta",
+      "nbh-volta-resettlement-towns"
     ],
     "sources": [
       {
@@ -11422,7 +11445,8 @@
       "pln-salaga",
       "nat-lake-volta",
       "kng-gonja",
-      "lng-hausa"
+      "lng-hausa",
+      "nbh-volta-resettlement-towns"
     ],
     "sources": [
       {
@@ -12734,7 +12758,8 @@
       "pln-jamestown",
       "pln-accra",
       "pln-makola",
-      "plc-james-fort"
+      "plc-james-fort",
+      "nbh-james-town"
     ],
     "sources": [
       {
@@ -14277,7 +14302,8 @@
       "kng-konkomba-nanumba-war",
       "lng-gonja",
       "dir-ghana-place-names",
-      "pln-legon"
+      "pln-legon",
+      "flm-muslim"
     ],
     "sources": [
       {
@@ -14579,7 +14605,8 @@
       "pln-lucene",
       "pln-mankuma",
       "dir-ghana-place-names",
-      "pln-akanyakrom"
+      "pln-akanyakrom",
+      "mus-jama"
     ],
     "sources": [
       {
@@ -14888,7 +14915,8 @@
       "pln-lingbinsi",
       "pln-silimanchu",
       "dir-ghana-place-names",
-      "kng-gonja"
+      "kng-gonja",
+      "flm-muslim"
     ],
     "sources": [
       {
@@ -15390,7 +15418,8 @@
       "pln-dakrupe",
       "pln-lucene",
       "pln-agbelikame",
-      "dir-ghana-place-names"
+      "dir-ghana-place-names",
+      "mus-jama"
     ],
     "sources": [
       {
@@ -19772,7 +19801,8 @@
       "pln-srapukrom",
       "pln-amangoase",
       "pln-bianhyew",
-      "dir-ghana-place-names"
+      "dir-ghana-place-names",
+      "dia-prince-klaas"
     ],
     "sources": [
       {
@@ -20416,7 +20446,8 @@
       "pln-srapukrom",
       "pln-amangoase",
       "dir-ghana-place-names",
-      "pln-kumasi"
+      "pln-kumasi",
+      "dia-prince-klaas"
     ],
     "sources": [
       {
@@ -21186,7 +21217,8 @@
       "pln-akrodie",
       "pln-asumura",
       "pln-mpamase",
-      "dir-ghana-place-names"
+      "dir-ghana-place-names",
+      "dia-cudjoe"
     ],
     "sources": [
       {
@@ -21493,7 +21525,8 @@
       "pln-aquai-allah",
       "pln-disueano",
       "dir-ghana-place-names",
-      "kng-bono-manso"
+      "kng-bono-manso",
+      "flm-muslim"
     ],
     "sources": [
       {
@@ -21873,7 +21906,8 @@
       "pln-adupri",
       "pln-humjibre",
       "pln-fahiakobo",
-      "dir-ghana-place-names"
+      "dir-ghana-place-names",
+      "dia-prince-klaas"
     ],
     "sources": [
       {
@@ -22266,7 +22300,8 @@
       "pln-adupri",
       "pln-humjibre",
       "pln-debiso",
-      "dir-ghana-place-names"
+      "dir-ghana-place-names",
+      "dia-cudjoe"
     ],
     "sources": [
       {
@@ -24232,7 +24267,8 @@
       "pln-balai",
       "pln-kabonwule",
       "pln-kitare",
-      "dir-ghana-place-names"
+      "dir-ghana-place-names",
+      "flm-muslim"
     ],
     "sources": [
       {
@@ -24749,7 +24785,8 @@
       "kng-dagbon",
       "pln-dinyogo",
       "dir-ghana-place-names",
-      "pln-yendi"
+      "pln-yendi",
+      "flm-muslim"
     ],
     "sources": [
       {
@@ -25165,7 +25202,8 @@
       "dir-ghana-place-names",
       "kng-offinso",
       "kng-asante",
-      "clo-bonsu"
+      "clo-bonsu",
+      "dia-berbice-rebellion-1763"
     ],
     "sources": [
       {
@@ -25698,7 +25736,8 @@
       "pln-asanta",
       "pln-kikam",
       "pln-asemko",
-      "dir-ghana-place-names"
+      "dir-ghana-place-names",
+      "dia-prince-klaas"
     ],
     "sources": [
       {
@@ -26874,7 +26913,8 @@
       "pln-mankessim",
       "lng-akan",
       "pln-obidan",
-      "dir-ghana-place-names"
+      "dir-ghana-place-names",
+      "flm-muslim"
     ],
     "sources": [
       {
@@ -27140,7 +27180,8 @@
       "pln-nsawam",
       "pln-adoagyiri",
       "lng-akan",
-      "dir-ghana-place-names"
+      "dir-ghana-place-names",
+      "dia-cudjoe"
     ],
     "sources": [
       {
@@ -27239,7 +27280,9 @@
       "pln-enyiresi",
       "dir-ghana-place-names",
       "lif-johann-gottlieb-christaller",
-      "pln-accra"
+      "pln-accra",
+      "nbh-james-town",
+      "nbh-usshertown"
     ],
     "sources": [
       {

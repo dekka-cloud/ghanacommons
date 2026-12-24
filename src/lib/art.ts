@@ -337,6 +337,8 @@ export const LINES: Record<string, string> = {
   money: "From gold dust and cowries to the cedi, and the stamps since 1957.",
   diaspora: "The Tabom, Du Bois in Accra, Ghanaians abroad and the Year of Return.",
   press: "From the Royal Gold Coast Gazette of 1822 to the Daily Graphic.",
+  scenes: "Skaters, surfers, streetwear labels, zines and artist-run spaces.",
+  neighbourhoods: "James Town, Nima, Adum, Suame Magazine and how each quarter began.",
   data: "Censuses, surveys and open data about Ghana, and where to get each.",
   recordings: "Songs, drumming, speeches and newsreels from the Gold Coast and Ghana.",
   archives: "Archives, museums and datasets worth knowing, each one checked.",

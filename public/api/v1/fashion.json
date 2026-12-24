@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "fashion",
   "count": 84,
-  "generatedAt": "2026-12-24T01:31:50.377Z",
+  "generatedAt": "2026-12-24T16:29:31.621Z",
   "data": [
     {
       "id": "plc-bonwire",
@@ -185,7 +185,7 @@
         "ppl-asante",
         "ppl-akan"
       ],
-      "summary": "Sakora Wonoo, in the Kwabre East district north-east of Kumasi, is one of the Asante kente weaving towns, with Bonwire, Adanwomase and Ntonso nearby. When kente gained geographical indication status in September 2025, Sakora Wonoo was named with Bonwire and Agotime Kpetoe as a town where kente is traditionally woven. Its weavers and their apprentices were among those studied in a survey of kente and modern fashion, and an Open University film crew recorded weaving there.",
+      "summary": "Sakora Wonoo, in the Kwabre East district north-east of Kumasi, is one of the Asante kente weaving towns, with Bonwire, Adanwomase and Ntonso nearby. Its weavers and their apprentices were among those studied in a survey of kente and modern fashion, and an Open University film crew recorded weaving there.",
       "architecturalNotes": "Weavers work on narrow-strip treadle looms, and the strips are sewn edge to edge into cloth.",
       "relatedIds": [
         "plc-bonwire",
@@ -503,6 +503,7 @@
           "kng-gonja",
           "kng-wasipe",
           "crf-daboya",
+          "crf-daboya-yendi-yarn-dyeing",
           "his-early-iron-age",
           "clo-singbinwura",
           "clo-angelina-fugu",
@@ -563,6 +564,7 @@
           "crf-krobo-powder-glass-beads",
           "crf-odumase-krobo",
           "crf-cedi-beads",
+          "crf-global-mamas-krobo-beads",
           "pln-krobo-odumase",
           "wri-affum-beads-krobo-culture"
         ]
@@ -693,8 +695,8 @@
       "relatedIds": [
         "plc-makola-market",
         "plc-accra-central-station",
-        "fest-kantamanto",
-        "pln-accra"
+        "pln-accra",
+        "fest-kantamanto"
       ],
       "sources": [
         {
@@ -714,8 +716,17 @@
       "linkedFrom": {
         "related": [
           "crf-wax-print-making",
+          "crf-kantamanto-upcycling",
+          "crf-textile-fibreboard",
           "wrd-broni-wawu",
-          "wrd-fos"
+          "wrd-fos",
+          "scn-or-foundation",
+          "scn-kanta-keepers",
+          "scn-mabilgu",
+          "scn-accra-streetwear",
+          "scn-palmwine-icecream",
+          "scn-owo-school",
+          "scn-obroni-wawu-october"
         ]
       }
     },
@@ -1302,6 +1313,7 @@
       "url": "https://ghanacommons.org/festivals/batakari-festival/",
       "linkedFrom": {
         "related": [
+          "fest-fugu-experience",
           "rec-glitterbeat-king-ayisoba-bossi-labome-2022",
           "mus-kologo",
           "mus-king-ayisoba",
@@ -1361,11 +1373,14 @@
       "linkedFrom": {
         "related": [
           "fest-beyeeman-masquerade",
+          "fest-gomoa-easter-carnival",
+          "fest-ghana-carnival-parade",
           "cus-akan-bronya",
           "mus-adaha",
           "kng-effutu",
           "lng-awutu",
           "pln-winneba",
+          "dia-jonkonnu",
           "wri-maclean-winneba-brass-band"
         ]
       }
@@ -1698,6 +1713,7 @@
           "ppl-dagomba",
           "fest-damba",
           "fest-batakari-festival",
+          "fest-fugu-experience",
           "rhy-bamaya",
           "rhy-takai",
           "plc-daboya",
@@ -1792,6 +1808,7 @@
           "rec-2025-bead-colour-pigments",
           "rec-2024-bead-maker-arts-centre-accra",
           "crf-krobo-powder-glass-beads",
+          "crf-krobo-bead-names",
           "wri-huber-krobo",
           "wri-affum-beads-krobo-culture",
           "wri-francis-where-beads-are-loved",
@@ -1819,7 +1836,8 @@
       "location": "Ghana / Online",
       "linkedFrom": {
         "related": [
-          "crf-asante-kente-weaving"
+          "crf-asante-kente-weaving",
+          "clo-kente-geographical-indication"
         ]
       }
     },
@@ -1986,7 +2004,12 @@
         "Hairdressing shops and combs",
         "Free licences for reuse"
       ],
-      "location": "Online"
+      "location": "Online",
+      "linkedFrom": {
+        "related": [
+          "scn-natural-hair-movement"
+        ]
+      }
     },
     {
       "id": "dir-openlearn-textiles-ghana",
@@ -3406,7 +3429,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2008"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "scn-natural-hair-movement"
+        ]
+      }
     },
     {
       "id": "wri-botsio-makai-hairstyle-elmina",
@@ -3440,7 +3468,12 @@
           "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
           "year": "2023"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "scn-makai"
+        ]
+      }
     },
     {
       "id": "wri-quampah-threaded-hairstyles",
@@ -3479,6 +3512,8 @@
       ],
       "linkedFrom": {
         "related": [
+          "scn-ga-hairstyles",
+          "scn-asante-threaded-hairstyles",
           "wri-quampah-asante-hairstyles"
         ]
       }
@@ -3519,6 +3554,8 @@
       ],
       "linkedFrom": {
         "related": [
+          "scn-dansinkran",
+          "scn-asante-threaded-hairstyles",
           "wri-quampah-threaded-hairstyles"
         ]
       }
@@ -3550,7 +3587,12 @@
           "license": "No licence stated. Listed with credit and a link; the facts are restated in our own words.",
           "year": "2019"
         }
-      ]
+      ],
+      "linkedFrom": {
+        "related": [
+          "scn-dansinkran"
+        ]
+      }
     },
     {
       "id": "rec-2005-carvin-kente-weavers-bonwire",
@@ -4003,6 +4045,7 @@
       "linkedFrom": {
         "related": [
           "crf-smock-weaving",
+          "crf-loho",
           "lng-dagaare",
           "clo-boolonso"
         ]

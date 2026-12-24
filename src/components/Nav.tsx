@@ -171,9 +171,9 @@ function Search({ menu }: { menu: MenuItem[] }) {
 
 /** The collections menu in four groups, so every name fits on one screen. A collection missing here joins the last group. */
 export const GROUPS: Array<{ title: string; keys: string[] }> = [
-  { title: "Land and people", keys: ["regions", "peoples", "languages", "kingdoms", "places", "place-names", "architecture", "markets", "transport", "nature"] },
+  { title: "Land and people", keys: ["regions", "peoples", "languages", "kingdoms", "places", "place-names", "neighbourhoods", "architecture", "markets", "transport", "nature"] },
   { title: "Life and belief", keys: ["history", "lives", "diaspora", "faith", "customs", "festivals", "names", "food", "games", "sport", "schools"] },
-  { title: "Sound and making", keys: ["rhythms", "music", "dance", "film", "art", "fashion", "cloth", "crafts", "objects"] },
+  { title: "Sound and making", keys: ["rhythms", "music", "scenes", "dance", "film", "art", "fashion", "cloth", "crafts", "objects"] },
   { title: "Words and archives", keys: ["proverbs", "words", "stories", "symbols", "reading", "press", "recordings", "archives", "money", "data"] },
 ];
 

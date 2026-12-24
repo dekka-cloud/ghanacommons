@@ -17,10 +17,12 @@ const MAX_NEW = 10;
 type Rec = { id: string; name?: string; title?: string; term?: string; otherNames?: string[]; summary?: string; body?: unknown; description?: string; meaning?: string; relatedIds?: string[]; peopleIds?: string[] };
 
 /** Files whose records can hold relatedIds. Regions, naming and the archive directory are linked to, never from. */
-const FROM = ["peoples", "artifacts", "festivals", "rhythms", "proverbs", "food", "places", "writings", "stories", "recordings", "customs", "sport", "transport", "music", "film", "dance", "games", "lives", "kingdoms", "crafts", "nature", "data", "schools", "languages", "history", "words", "cloth", "place-names", "architecture", "money", "diaspora", "press"];
+const FROM = ["peoples", "artifacts", "festivals", "rhythms", "proverbs", "food", "places", "writings", "stories", "recordings", "customs", "sport", "transport", "music", "film", "dance", "games", "lives", "kingdoms", "crafts", "nature", "data", "schools", "languages", "history", "words", "cloth", "place-names", "architecture", "money", "diaspora", "press", "scenes", "neighbourhoods"];
 /** Collections a mention may point at, in the order that wins when two records share a name. Peoples and regions are placed through peopleIds and regionIds instead. */
-const TO = ["lives", "kingdoms", "place-names", "places", "history", "languages", "festivals", "schools", "press", "architecture", "music", "film", "dance", "nature", "crafts", "cloth", "food", "games", "sport", "transport", "customs", "money", "diaspora", "stories", "artifacts", "directory", "writings", "data"];
+const TO = ["lives", "kingdoms", "neighbourhoods", "place-names", "places", "history", "languages", "festivals", "schools", "press", "architecture", "music", "scenes", "film", "dance", "nature", "crafts", "cloth", "food", "games", "sport", "transport", "customs", "money", "diaspora", "stories", "artifacts", "directory", "writings", "data"];
 const MULTIWORD_ONLY = new Set(["writings", "directory", "data", "stories", "artifacts", "customs", "history", "money"]);
+// Single names that more often mean something else: Achimota is usually the school, and asafo the warrior companies.
+const SHARED_NAMES = new Set(["Achimota", "Asafo"]);
 
 const files = new Map<string, Rec[]>();
 for (const f of new Set([...FROM, ...TO])) files.set(f, JSON.parse(fs.readFileSync(path.join(DATA, `${f}.json`), "utf8")));
@@ -36,6 +38,7 @@ try {
 const clean = (s: string) => s.replace(/\s*\([^)]*\)\s*$/, "").replace(/[.,;:]+$/, "").trim();
 function usable(name: string, collection: string): boolean {
   if (!/^\p{Lu}/u.test(name) || name.length < 4) return false;
+  if (SHARED_NAMES.has(name)) return false;
   const words = name.split(/\s+/);
   if (words.length === 1) {
     if (MULTIWORD_ONLY.has(collection) || name.length < 5 || !english.size) return false;

@@ -463,4 +463,25 @@ export const SCENES: Record<string, () => Scene> = {
       ink(`<path d="M30 160 h24 v52 h-24 z" fill="${P}"/><path d="M34 168 h16 M34 176 h16 M34 184 h16"/>`),
       ground(),
     ),
+
+  /* A skater rides along the flat toward the ramp, arms out for balance. */
+  scenes: () =>
+    join(
+      tint(`<path d="M150 212 Q206 212 210 140 H226 V212 Z"/>`),
+      ink(`<path d="M150 212 Q206 212 210 140 H226"/><path d="M210 140 V212"/>`),
+      person(96, 196, 136, { l: [70, 100], r: [80, 60], hem: 0.3 }),
+      ink(`<path d="M68 198 Q70 202 74 202 H118 Q122 202 124 198"/><circle cx="78" cy="207" r="4" fill="${P}"/><circle cx="114" cy="207" r="4" fill="${P}"/>`),
+      ground(212, 14, 150),
+    ),
+
+  /* A street of houses with a kiosk on the corner, and someone walking home. */
+  neighbourhoods: () =>
+    join(
+      tint(`<rect x="28" y="120" width="56" height="92"/><rect x="140" y="104" width="60" height="108"/>`),
+      ink(`<path d="M28 212 V120 H84 V212 M22 124 L56 98 L90 124"/><path d="M44 140 h12 v14 h-12 z M62 140 h12 v14 h-12 z M50 212 v-26 h14 v26" fill="${P}"/>`),
+      ink(`<path d="M140 212 V104 H200 V212 M134 108 H206"/><path d="M150 122 h14 v14 h-14 z M176 122 h14 v14 h-14 z M150 152 h14 v14 h-14 z M176 152 h14 v14 h-14 z M162 212 v-28 h16 v28" fill="${P}"/>`),
+      person(108, 212, 112, { r: [10, 20], hem: 0.3 }),
+      ink(`<path d="M212 212 V170 H228 M212 178 H228"/>`),
+      ground(),
+    ),
 };

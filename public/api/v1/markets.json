@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "markets",
   "count": 31,
-  "generatedAt": "2026-12-24T01:31:50.374Z",
+  "generatedAt": "2026-12-24T16:29:31.617Z",
   "data": [
     {
       "id": "plc-agbozume",
@@ -225,6 +225,8 @@
           "clo-classic-and-contemporary-prints",
           "pln-makola",
           "mny-heritage-one-cedi",
+          "nbh-usshertown",
+          "nbh-tudu",
           "wri-hendriks-makola-market-queens"
         ]
       }
@@ -268,6 +270,7 @@
         "related": [
           "trn-tantri-station",
           "pln-cape-coast",
+          "nbh-cape-coast-asafo-quarters",
           "wri-asante-helbrecht-market-redevelopment"
         ]
       }
@@ -310,6 +313,7 @@
           "plc-takoradi-harbour",
           "trn-takoradi-market-circle-station",
           "pln-takoradi",
+          "nbh-takoradi-harbour-towns",
           "wri-asante-helbrecht-market-redevelopment"
         ]
       }
@@ -473,6 +477,7 @@
       "linkedFrom": {
         "related": [
           "rec-aodl-tailors-imam-kumasi",
+          "rec-aporee-kejetia-market-kumasi-2014",
           "trn-kejetia-station",
           "flm-kumawood",
           "flm-kejetia-vs-makola",
@@ -555,6 +560,9 @@
           "clo-classic-and-contemporary-prints",
           "pln-kumasi",
           "pln-kejetia",
+          "nbh-kumasi-zongo",
+          "nbh-adum",
+          "nbh-asafo-kumasi",
           "wri-clark-onions-are-my-husband",
           "wri-clark-african-market-women",
           "wri-clark-gender-fictions",
@@ -635,7 +643,8 @@
         "lng-dagbani",
         "kng-akyem-kotoku",
         "pln-nsawam",
-        "kng-gomoa"
+        "kng-gomoa",
+        "nbh-old-fadama"
       ],
       "sources": [
         {
@@ -670,7 +679,9 @@
       "linkedFrom": {
         "related": [
           "plc-kaneshie-market",
+          "rec-freesound-agbogbloshie-walk-2019",
           "arc-dk-osseo-asare",
+          "nbh-old-fadama",
           "wri-imoro-agbogbloshie-migrant-traders"
         ]
       }
@@ -696,7 +707,8 @@
         "plc-agbogbloshie-market",
         "pln-kaneshie",
         "pln-accra",
-        "pln-makola"
+        "pln-makola",
+        "nbh-kaneshie"
       ],
       "sources": [
         {
@@ -718,7 +730,9 @@
       "url": "https://ghanacommons.org/markets/kaneshie-market/",
       "linkedFrom": {
         "related": [
+          "rec-freesound-kaneshie-market-taxi",
           "trn-kaneshie-station",
+          "wrd-oginga-cut",
           "clo-ginger",
           "clo-abee-makola",
           "clo-shito",
@@ -733,7 +747,8 @@
           "clo-akosombo-kanea",
           "clo-oboo-fa-dadee-fa",
           "clo-fellow-ghanaians",
-          "pln-kaneshie"
+          "pln-kaneshie",
+          "nbh-kaneshie"
         ]
       }
     },
@@ -756,8 +771,8 @@
       "relatedIds": [
         "plc-makola-market",
         "plc-accra-central-station",
-        "fest-kantamanto",
-        "pln-accra"
+        "pln-accra",
+        "fest-kantamanto"
       ],
       "sources": [
         {
@@ -777,8 +792,17 @@
       "linkedFrom": {
         "related": [
           "crf-wax-print-making",
+          "crf-kantamanto-upcycling",
+          "crf-textile-fibreboard",
           "wrd-broni-wawu",
-          "wrd-fos"
+          "wrd-fos",
+          "scn-or-foundation",
+          "scn-kanta-keepers",
+          "scn-mabilgu",
+          "scn-accra-streetwear",
+          "scn-palmwine-icecream",
+          "scn-owo-school",
+          "scn-obroni-wawu-october"
         ]
       }
     },
@@ -843,7 +867,9 @@
           "plc-bolgatanga-market",
           "plc-tamale-central-mosque",
           "trn-tamale-main-station",
-          "pln-tamale"
+          "his-tamale-headquarters-1907",
+          "pln-tamale",
+          "nbh-tamale-central"
         ]
       }
     },
@@ -1017,10 +1043,12 @@
           "plc-fumbisi-market",
           "trn-bolgatanga-station",
           "mus-kologo",
+          "mus-alogte-oho",
           "kng-zuarungu",
           "crf-bolga-basket-weaving",
           "crf-northern-leatherwork",
           "crf-bolgatanga",
+          "crf-tradeaid-bawemas",
           "pln-bolgatanga",
           "arc-bolgatanga-library"
         ]
@@ -1223,6 +1251,7 @@
       "url": "https://ghanacommons.org/markets/ho-central-market/",
       "linkedFrom": {
         "related": [
+          "fest-asogli-te-za",
           "plc-kpando-market",
           "plc-dzodze-market",
           "plc-mafi-kumase-market",
@@ -1606,7 +1635,8 @@
         "kng-new-juaben",
         "lng-klogbi",
         "pln-accra",
-        "pln-kasoa"
+        "pln-kasoa",
+        "nbh-ashaiman"
       ],
       "sources": [
         {
@@ -1739,7 +1769,8 @@
       "url": "https://ghanacommons.org/markets/osu-night-market/",
       "linkedFrom": {
         "related": [
-          "pln-osu"
+          "pln-osu",
+          "nbh-osu"
         ]
       }
     },
@@ -1768,7 +1799,8 @@
         "lng-sehwi",
         "kng-asante",
         "lng-akyem",
-        "pln-madina"
+        "pln-madina",
+        "nbh-madina"
       ],
       "sources": [
         {
@@ -1794,7 +1826,9 @@
           "plc-nima-market",
           "plc-madina-central-mosque",
           "trn-madina-station",
-          "pln-madina"
+          "his-madina-founded-1959",
+          "pln-madina",
+          "nbh-madina"
         ]
       }
     },
@@ -1839,10 +1873,12 @@
       "url": "https://ghanacommons.org/markets/nima-market/",
       "linkedFrom": {
         "related": [
+          "mus-vip",
           "lng-tem",
           "lng-hausa",
           "his-aliens-compliance-order-1969",
-          "pln-nima"
+          "pln-nima",
+          "nbh-nima"
         ]
       }
     }

@@ -4,8 +4,8 @@
   "license": "CC BY-SA 4.0 / CC0 (see individual record sources)",
   "version": "v1",
   "collection": "transport",
-  "count": 93,
-  "generatedAt": "2026-12-24T01:31:50.200Z",
+  "count": 160,
+  "generatedAt": "2026-12-24T16:29:31.416Z",
   "data": [
     {
       "id": "trn-kejetia-station",
@@ -53,6 +53,8 @@
       "url": "https://ghanacommons.org/transport/kejetia-station/",
       "linkedFrom": {
         "related": [
+          "rec-aporee-kejetia-market-kumasi-2014",
+          "rec-freesound-kumasi-bus-station-megaphone-2016",
           "trn-wa-kejetia-station",
           "trn-truck-and-wheelbarrow",
           "nat-chewing-sticks",
@@ -152,7 +154,8 @@
         "pln-takoradi",
         "pln-kasoa",
         "pln-tarkwa",
-        "pln-accra"
+        "pln-accra",
+        "nbh-kaneshie"
       ],
       "sources": [
         {
@@ -194,8 +197,10 @@
       "url": "https://ghanacommons.org/transport/kaneshie-station/",
       "linkedFrom": {
         "related": [
+          "rec-freesound-kaneshie-market-taxi",
           "lif-ka-busia",
-          "pln-kaneshie"
+          "pln-kaneshie",
+          "nbh-kaneshie"
         ]
       }
     },
@@ -254,7 +259,8 @@
       "linkedFrom": {
         "related": [
           "trn-tudu-drivers-association",
-          "pln-tudu"
+          "pln-tudu",
+          "nbh-tudu"
         ]
       }
     },
@@ -386,7 +392,8 @@
         "wri-kenin-ghanaian-values-in-motion",
         "dir-accra-trotro-gtfs-2015",
         "pln-madina",
-        "pln-accra"
+        "pln-accra",
+        "nbh-madina"
       ],
       "sources": [
         {
@@ -421,7 +428,8 @@
       "url": "https://ghanacommons.org/transport/madina-station/",
       "linkedFrom": {
         "related": [
-          "pln-madina"
+          "pln-madina",
+          "nbh-madina"
         ]
       }
     },
@@ -467,7 +475,8 @@
         "related": [
           "trn-gcta-cooperative",
           "trn-amptocc",
-          "pln-ashaiman"
+          "pln-ashaiman",
+          "nbh-ashaiman"
         ]
       }
     },
@@ -659,7 +668,7 @@
         {
           "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
           "institution": "UvA-DARE, University of Amsterdam",
-          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         },
@@ -709,7 +718,7 @@
         {
           "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
           "institution": "UvA-DARE, University of Amsterdam",
-          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         },
@@ -1056,6 +1065,8 @@
       "url": "https://ghanacommons.org/transport/trotro/",
       "linkedFrom": {
         "related": [
+          "rec-commons-trotro-eastern-region-2020",
+          "rec-commons-achimota-highway-2020",
           "trn-1940-pirate-lorries-labadi",
           "trn-1990s-second-hand-vans",
           "flm-agya-koo",
@@ -1346,7 +1357,7 @@
         {
           "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
           "institution": "UvA-DARE, University of Amsterdam",
-          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         },
@@ -1549,7 +1560,8 @@
         "trn-ashaiman-station",
         "trn-gprtu",
         "trn-gcta-cooperative",
-        "pln-ashaiman"
+        "pln-ashaiman",
+        "nbh-ashaiman"
       ],
       "sources": [
         {
@@ -1664,7 +1676,8 @@
       "url": "https://ghanacommons.org/transport/tudu-drivers-association/",
       "linkedFrom": {
         "related": [
-          "trn-tudu-station"
+          "trn-tudu-station",
+          "nbh-tudu"
         ]
       }
     },
@@ -1813,7 +1826,9 @@
         "pln-accra",
         "pln-kumasi",
         "kng-teshie",
-        "kng-la"
+        "kng-la",
+        "nbh-abossey-okai",
+        "nbh-korle-gonno"
       ],
       "sources": [
         {
@@ -1938,7 +1953,8 @@
         "pln-nsawam",
         "pln-agona-swedru",
         "kng-teshie",
-        "kng-nungua"
+        "kng-nungua",
+        "nbh-korle-gonno"
       ],
       "sources": [
         {
@@ -2045,7 +2061,7 @@
         {
           "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
           "institution": "UvA-DARE, University of Amsterdam",
-          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
@@ -2340,7 +2356,7 @@
         {
           "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
           "institution": "UvA-DARE, University of Amsterdam",
-          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
@@ -2377,13 +2393,18 @@
         {
           "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
           "institution": "UvA-DARE, University of Amsterdam",
-          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
       ],
       "year": "1985",
-      "url": "https://ghanacommons.org/transport/slogan-otan-nni-aduru/"
+      "url": "https://ghanacommons.org/transport/slogan-otan-nni-aduru/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-otan-firi-fie"
+        ]
+      }
     },
     {
       "id": "trn-slogan-aho-ya",
@@ -2403,19 +2424,26 @@
         }
       ],
       "relatedIds": [
-        "wri-van-der-geest-lorry-inscriptions"
+        "wri-van-der-geest-lorry-inscriptions",
+        "trn-slogan-eye-wo-ya"
       ],
       "sources": [
         {
           "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
           "institution": "UvA-DARE, University of Amsterdam",
-          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
       ],
       "year": "1985",
-      "url": "https://ghanacommons.org/transport/slogan-aho-ya/"
+      "url": "https://ghanacommons.org/transport/slogan-aho-ya/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-pe-wo-de",
+          "trn-slogan-eye-wo-ya"
+        ]
+      }
     },
     {
       "id": "trn-slogan-odo-ye-owu",
@@ -2441,7 +2469,7 @@
         {
           "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
           "institution": "UvA-DARE, University of Amsterdam",
-          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
@@ -2450,6 +2478,7 @@
       "url": "https://ghanacommons.org/transport/slogan-odo-ye-owu/",
       "linkedFrom": {
         "related": [
+          "trn-slogan-lolo-nyo",
           "lif-nana-ampadu"
         ]
       }
@@ -2476,7 +2505,7 @@
         {
           "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
           "institution": "UvA-DARE, University of Amsterdam",
-          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
@@ -2510,7 +2539,7 @@
         {
           "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
           "institution": "UvA-DARE, University of Amsterdam",
-          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
@@ -2549,7 +2578,7 @@
         {
           "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
           "institution": "UvA-DARE, University of Amsterdam",
-          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         },
@@ -2562,7 +2591,12 @@
         }
       ],
       "year": "1985",
-      "url": "https://ghanacommons.org/transport/slogan-wano-pe-asem/"
+      "url": "https://ghanacommons.org/transport/slogan-wano-pe-asem/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-ma-wonka"
+        ]
+      }
     },
     {
       "id": "trn-slogan-ofie-mmosia",
@@ -2588,13 +2622,20 @@
         {
           "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
           "institution": "UvA-DARE, University of Amsterdam",
-          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
       ],
       "year": "1985",
-      "url": "https://ghanacommons.org/transport/slogan-ofie-mmosia/"
+      "url": "https://ghanacommons.org/transport/slogan-ofie-mmosia/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-nkum-me-fie",
+          "trn-slogan-ofie-asem",
+          "trn-slogan-suro-nea-oben-wo"
+        ]
+      }
     },
     {
       "id": "trn-slogan-abusua-ye-dom",
@@ -2620,13 +2661,19 @@
         {
           "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
           "institution": "UvA-DARE, University of Amsterdam",
-          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
       ],
       "year": "1985",
-      "url": "https://ghanacommons.org/transport/slogan-abusua-ye-dom/"
+      "url": "https://ghanacommons.org/transport/slogan-abusua-ye-dom/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-abusua-te-se-kwae",
+          "trn-slogan-abusua-do-funu"
+        ]
+      }
     },
     {
       "id": "trn-slogan-abuburo-nkosua",
@@ -2652,7 +2699,7 @@
         {
           "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
           "institution": "UvA-DARE, University of Amsterdam",
-          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
@@ -2684,7 +2731,7 @@
         {
           "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
           "institution": "UvA-DARE, University of Amsterdam",
-          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
@@ -2694,6 +2741,7 @@
       "linkedFrom": {
         "related": [
           "trn-slogan-no-condition-is-permanent",
+          "trn-slogan-enye-easy",
           "lif-nana-ampadu"
         ]
       }
@@ -2722,7 +2770,7 @@
         {
           "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
           "institution": "UvA-DARE, University of Amsterdam",
-          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
@@ -2731,6 +2779,7 @@
       "url": "https://ghanacommons.org/transport/slogan-sika-nti/",
       "linkedFrom": {
         "related": [
+          "trn-slogan-wo-sikae-sua",
           "lif-nana-ampadu"
         ]
       }
@@ -2759,7 +2808,7 @@
         {
           "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
           "institution": "UvA-DARE, University of Amsterdam",
-          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
@@ -2790,7 +2839,7 @@
         {
           "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
           "institution": "UvA-DARE, University of Amsterdam",
-          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
@@ -2823,7 +2872,7 @@
         {
           "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
           "institution": "UvA-DARE, University of Amsterdam",
-          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
@@ -2858,12 +2907,17 @@
         {
           "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
           "institution": "UvA-DARE, University of Amsterdam",
-          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
       ],
-      "url": "https://ghanacommons.org/transport/slogan-observers-are-worried/"
+      "url": "https://ghanacommons.org/transport/slogan-observers-are-worried/",
+      "linkedFrom": {
+        "related": [
+          "wrd-observers-are-worried-bar"
+        ]
+      }
     },
     {
       "id": "trn-slogan-i-shall-return",
@@ -2888,7 +2942,7 @@
         {
           "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
           "institution": "UvA-DARE, University of Amsterdam",
-          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
@@ -2920,7 +2974,7 @@
         {
           "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
           "institution": "UvA-DARE, University of Amsterdam",
-          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
@@ -2951,7 +3005,7 @@
         {
           "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
           "institution": "UvA-DARE, University of Amsterdam",
-          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
@@ -2982,7 +3036,7 @@
         {
           "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
           "institution": "UvA-DARE, University of Amsterdam",
-          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
@@ -3011,13 +3065,19 @@
         {
           "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
           "institution": "UvA-DARE, University of Amsterdam",
-          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         }
       ],
       "year": "1985",
-      "url": "https://ghanacommons.org/transport/slogan-jar-bless/"
+      "url": "https://ghanacommons.org/transport/slogan-jar-bless/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-raster-man",
+          "wrd-who-jah-bless"
+        ]
+      }
     },
     {
       "id": "trn-slogan-bisa-awurade",
@@ -3131,7 +3191,12 @@
         }
       ],
       "year": "2023",
-      "url": "https://ghanacommons.org/transport/slogan-nhyira-nka-boafo/"
+      "url": "https://ghanacommons.org/transport/slogan-nhyira-nka-boafo/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-oboafo-ye-na"
+        ]
+      }
     },
     {
       "id": "trn-slogan-dwen-adwen-pa",
@@ -3257,7 +3322,8 @@
         "wri-eshun-tarkwa-vehicle-inscriptions",
         "wri-asafo-adjei-sekondi-vehicle-landscape",
         "pln-takoradi",
-        "pln-tarkwa"
+        "pln-tarkwa",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -3305,7 +3371,8 @@
       ],
       "relatedIds": [
         "wri-eshun-tarkwa-vehicle-inscriptions",
-        "lng-hausa"
+        "lng-hausa",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -3422,7 +3489,12 @@
         }
       ],
       "year": "2018",
-      "url": "https://ghanacommons.org/transport/slogan-yesu-mo/"
+      "url": "https://ghanacommons.org/transport/slogan-yesu-mo/",
+      "linkedFrom": {
+        "related": [
+          "wrd-thank-you-jesus-hardware"
+        ]
+      }
     },
     {
       "id": "trn-slogan-if-7-plus-2-is-11",
@@ -3478,7 +3550,8 @@
         "wri-kenin-ghanaian-values-in-motion",
         "pln-accra",
         "pln-madina",
-        "trn-slogan-god-dey"
+        "trn-slogan-god-dey",
+        "nbh-madina"
       ],
       "sources": [
         {
@@ -3523,7 +3596,8 @@
       "url": "https://ghanacommons.org/transport/slogan-god-dey/",
       "linkedFrom": {
         "related": [
-          "trn-slogan-vote-for-god"
+          "trn-slogan-vote-for-god",
+          "wrd-bele-ful"
         ]
       }
     },
@@ -3617,7 +3691,7 @@
         {
           "title": "'Anyway!': lorry inscriptions in Ghana (author accepted manuscript)",
           "institution": "UvA-DARE, University of Amsterdam",
-          "url": "https://pure.uva.nl/ws/files/840416/79534_anyway.pdf",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2009"
         },
@@ -3781,7 +3855,12 @@
           "year": "2007"
         }
       ],
-      "url": "https://ghanacommons.org/transport/slogan-no-condition-is-permanent/"
+      "url": "https://ghanacommons.org/transport/slogan-no-condition-is-permanent/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-ebaa-tshake"
+        ]
+      }
     },
     {
       "id": "trn-slogan-wages-of-sin-is-death",
@@ -3814,6 +3893,2371 @@
       ],
       "year": "1971",
       "url": "https://ghanacommons.org/transport/slogan-wages-of-sin-is-death/"
+    },
+    {
+      "id": "trn-slogan-cool-and-collected",
+      "catalogCode": "GH-TRN-094",
+      "name": "Cool and collected",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Cool and collected heads the list of inscriptions on new cars that Nana Ampadu sang at the end of Driverfo, his 1985 highlife song about lorry drivers. The new-car texts in the song are mostly cheerful or boastful, while those on old cars turn to hardship and envy.",
+      "words": [
+        {
+          "term": "Cool and collected",
+          "meaning": "calm and self-possessed",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu",
+        "lng-ghanaian-english"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-cool-and-collected/"
+    },
+    {
+      "id": "trn-slogan-lover-boy",
+      "catalogCode": "GH-TRN-095",
+      "name": "Lover boy",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Lover boy is one of the inscriptions on new cars in Nana Ampadu's 1985 song Driverfo, in keeping with the romantic image of the driver that van der Geest describes, a man for whom money, travel and women all seem within reach.",
+      "words": [
+        {
+          "term": "Lover boy",
+          "meaning": "a man popular with women",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu",
+        "wrd-lover-boy-undertakers"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-lover-boy/",
+      "linkedFrom": {
+        "related": [
+          "wrd-lover-boy-undertakers"
+        ]
+      }
+    },
+    {
+      "id": "trn-slogan-pe-wo-de",
+      "catalogCode": "GH-TRN-096",
+      "name": "Pɛ wo de",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Pɛ wo de, look for yours, is among the inscriptions on new cars in Nana Ampadu's 1985 song Driverfo.",
+      "words": [
+        {
+          "term": "Pɛ wo de",
+          "meaning": "look for yours",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu",
+        "trn-slogan-aho-ya"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-pe-wo-de/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-you-too-can-try"
+        ]
+      }
+    },
+    {
+      "id": "trn-slogan-eye-wo-ya",
+      "catalogCode": "GH-TRN-097",
+      "name": "Ɛyɛ wo ya",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Ɛyɛ wo ya, it hurts you, is a new-car inscription in Nana Ampadu's 1985 song Driverfo. Van der Geest explains that, like aho ya, skin pain, it points at other people's jealousy and so at the witchcraft that jealousy was thought to bring.",
+      "words": [
+        {
+          "term": "Ɛyɛ wo ya",
+          "meaning": "it hurts you",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu",
+        "trn-slogan-aho-ya",
+        "wrd-skin-pain"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-eye-wo-ya/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-aho-ya"
+        ]
+      }
+    },
+    {
+      "id": "trn-slogan-still-good-boy",
+      "catalogCode": "GH-TRN-098",
+      "name": "Still good boy",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Still good boy is an inscription on new cars in Nana Ampadu's 1985 song Driverfo. Van der Geest explains that 'still' in a lorry inscription means the owner's previous vehicle carried the same text, and his appendix has several more, such as Still Officer and Still smart guy.",
+      "words": [
+        {
+          "term": "Still",
+          "meaning": "the same text as on my last vehicle",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-still-good-boy/"
+    },
+    {
+      "id": "trn-slogan-raster-man",
+      "catalogCode": "GH-TRN-099",
+      "name": "Raster man",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Raster man, a Rastafarian, is among the new-car inscriptions in Nana Ampadu's 1985 song Driverfo. Van der Geest notes that the Rastafarian image, music and outlook had become an ideal for young urban Ghanaians, whom one of his helpers described as 'always happy'.",
+      "words": [
+        {
+          "term": "Raster man",
+          "meaning": "Rastafarian",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu",
+        "trn-slogan-jar-bless",
+        "wrd-rastah"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-raster-man/"
+    },
+    {
+      "id": "trn-slogan-asoscar",
+      "catalogCode": "GH-TRN-100",
+      "name": "Asoscar",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Asoscar is an inscription on new cars in Nana Ampadu's 1985 song Driverfo. Van der Geest glosses it as happy man and says its origin is unknown.",
+      "words": [
+        {
+          "term": "Asoscar",
+          "meaning": "happy man"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-asoscar/"
+    },
+    {
+      "id": "trn-slogan-honest-labour",
+      "catalogCode": "GH-TRN-101",
+      "name": "Honest labour",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Honest labour is one of the new-car inscriptions that Nana Ampadu sang in Driverfo in 1985.",
+      "words": [
+        {
+          "term": "Honest labour",
+          "meaning": "honest work",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-honest-labour/"
+    },
+    {
+      "id": "trn-slogan-girl-bi-nti",
+      "catalogCode": "GH-TRN-102",
+      "name": "Girl bi nti",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Girl bi nti, because of a girl, mixes English and Twi and is one of the new-car inscriptions in Nana Ampadu's 1985 song Driverfo. Cecilia Eshun's 2018 study of vehicle inscriptions in Tarkwa cites it as the kind of friendly text a driver puts on a new car that earns him money and comfort.",
+      "words": [
+        {
+          "term": "Girl bi nti",
+          "meaning": "because of a girl",
+          "language": "Twi and English"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu",
+        "lng-ghanaian-english",
+        "pln-tarkwa"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        },
+        {
+          "title": "Communicating identity through inscriptions on vehicles in the Tarkwa-Nsuaem Municipality, by Cecilia Senya Eshun (MA dissertation)",
+          "institution": "University of Education, Winneba",
+          "url": "https://ir.uew.edu.gh/bitstream/handle/123456789/1085/Memory,%20Women%20and%20War,%20Critical%20reflections%20on%20TADJO%E2%80%99S%20the%20shadow%20of%20ImanaTravels%20in%20the%20heart%20of%20Rwanda%20and%20Adichie%E2%80%99s%20half%20of%20a%20yellow%20sun.pdf?isAllowed=y&sequence=1",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2018"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-girl-bi-nti/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-mmaka-a-mmaka"
+        ]
+      }
+    },
+    {
+      "id": "trn-slogan-akwei-allah",
+      "catalogCode": "GH-TRN-103",
+      "name": "Akwei Allah",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Akwei Allah, God is there, is one of the new-car inscriptions in Nana Ampadu's 1985 song Driverfo, in which a few texts are in Hausa, Ewe or Ga beside the Twi and English.",
+      "words": [
+        {
+          "term": "Akwei Allah",
+          "meaning": "God is there"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu",
+        "lng-hausa",
+        "lng-ghanaian-english"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-akwei-allah/"
+    },
+    {
+      "id": "trn-slogan-elemawusi",
+      "catalogCode": "GH-TRN-104",
+      "name": "Ɛlemawusi",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "summary": "Ɛlemawusi, it is with God, is an Ewe inscription on new cars in Nana Ampadu's 1985 song Driverfo.",
+      "words": [
+        {
+          "term": "Ɛlemawusi",
+          "meaning": "it is with God",
+          "language": "Ewe"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu",
+        "lng-ewe"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-elemawusi/"
+    },
+    {
+      "id": "trn-slogan-lolo-nyo",
+      "catalogCode": "GH-TRN-105",
+      "name": "Lɔlɔ nyo",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-ewe"
+      ],
+      "summary": "Lɔlɔ nyo, love is good, is an Ewe inscription among the new cars in Nana Ampadu's 1985 song Driverfo.",
+      "words": [
+        {
+          "term": "Lɔlɔ nyo",
+          "meaning": "love is good",
+          "language": "Ewe"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu",
+        "lng-ewe",
+        "trn-slogan-odo-ye-owu"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-lolo-nyo/"
+    },
+    {
+      "id": "trn-slogan-kamfo-yehowa",
+      "catalogCode": "GH-TRN-106",
+      "name": "Kamfo Yehowa",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Kamfo Yehowa, praise God, is one of the new-car inscriptions in Nana Ampadu's 1985 song Driverfo, and van der Geest found it still on lorries when he collected inscriptions in 1990 and 1994.",
+      "words": [
+        {
+          "term": "Kamfo Yehowa",
+          "meaning": "praise God",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-kamfo-yehowa/"
+    },
+    {
+      "id": "trn-slogan-fa-yonko-papa",
+      "catalogCode": "GH-TRN-107",
+      "name": "Fa yɔnko papa",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Fa yɔnko papa, choose a good friend, is an inscription on new cars in Nana Ampadu's 1985 song Driverfo, followed in the song by Agya pa yɛ and Ase pa yɛ in praise of good fathers and in-laws.",
+      "words": [
+        {
+          "term": "Fa yɔnko papa",
+          "meaning": "choose a good friend",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu",
+        "trn-slogan-agya-pa-ye",
+        "trn-slogan-ase-pa-ye"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-fa-yonko-papa/"
+    },
+    {
+      "id": "trn-slogan-ase-pa-ye",
+      "catalogCode": "GH-TRN-108",
+      "name": "Ase pa yɛ",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Ase pa yɛ, it is good to have good in-laws, is among the new-car inscriptions in Nana Ampadu's 1985 song Driverfo. Van der Geest found it again, as Asa pa yɛ, good in-laws, on lorries in 1990 and 1994.",
+      "words": [
+        {
+          "term": "Ase pa yɛ",
+          "meaning": "it is good to have good in-laws",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu",
+        "trn-slogan-agya-pa-ye"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-ase-pa-ye/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-fa-yonko-papa"
+        ]
+      }
+    },
+    {
+      "id": "trn-slogan-slow-but-sure",
+      "catalogCode": "GH-TRN-109",
+      "name": "Slow but sure",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Slow but sure opens Nana Ampadu's list of inscriptions on old cars in Driverfo, his 1985 song about lorry drivers, where the texts grow weary and bitter as the vehicle ages. Van der Geest still found it on lorries in 1990 and 1994.",
+      "words": [
+        {
+          "term": "Slow but sure",
+          "meaning": "slow but certain to arrive",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-slow-but-sure/"
+    },
+    {
+      "id": "trn-slogan-poor-no-friend",
+      "catalogCode": "GH-TRN-110",
+      "name": "Poor no friend",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Poor no friend, the poor have no friends, is an inscription on old cars in Nana Ampadu's 1985 song Driverfo.",
+      "words": [
+        {
+          "term": "Poor no friend",
+          "meaning": "a poor man has no friends",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu",
+        "lng-ghanaian-pidgin"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-poor-no-friend/"
+    },
+    {
+      "id": "trn-slogan-mokomoko-le-djen",
+      "catalogCode": "GH-TRN-111",
+      "name": "Mokomoko le djen",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "Mokomoko le djen, nobody knows the world, is an inscription on old cars in Nana Ampadu's 1985 song Driverfo, followed in the song by Djen gbe mɛ, mankind.",
+      "words": [
+        {
+          "term": "Mokomoko le djen",
+          "meaning": "nobody knows the world",
+          "language": "Ga"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu",
+        "lng-ga"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-mokomoko-le-djen/"
+    },
+    {
+      "id": "trn-slogan-ebaahi",
+      "catalogCode": "GH-TRN-112",
+      "name": "Ebaahi",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "Ebaahi, it will be all right, is an inscription on old cars in Nana Ampadu's 1985 song Driverfo, followed by Ebaa tshake, there will be a change.",
+      "words": [
+        {
+          "term": "Ebaahi",
+          "meaning": "it will be all right",
+          "language": "Ga"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu",
+        "trn-slogan-ebaa-tshake",
+        "lng-ga"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-ebaahi/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-ebaa-tshake"
+        ]
+      }
+    },
+    {
+      "id": "trn-slogan-ebaa-tshake",
+      "catalogCode": "GH-TRN-113",
+      "name": "Ebaa tshake",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-ga"
+      ],
+      "summary": "Ebaa tshake, there will be a change, is an old-car inscription in Nana Ampadu's 1985 song Driverfo.",
+      "words": [
+        {
+          "term": "Ebaa tshake",
+          "meaning": "there will be a change",
+          "language": "Ga"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu",
+        "trn-slogan-ebaahi",
+        "lng-ga",
+        "trn-slogan-no-condition-is-permanent"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-ebaa-tshake/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-ebaahi"
+        ]
+      }
+    },
+    {
+      "id": "trn-slogan-me-nyame-kae-me",
+      "catalogCode": "GH-TRN-114",
+      "name": "Me Nyame kae me",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Me Nyame kae me, my God, remember me, is one of the old-car inscriptions in Nana Ampadu's 1985 song Driverfo.",
+      "words": [
+        {
+          "term": "Me Nyame kae me",
+          "meaning": "my God, remember me",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-me-nyame-kae-me/"
+    },
+    {
+      "id": "trn-slogan-oboafo-ye-na",
+      "catalogCode": "GH-TRN-115",
+      "name": "Oboafo yɛ na",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Oboafo yɛ na, a helper is difficult to find, is an inscription on old cars in Nana Ampadu's 1985 song Driverfo. Van der Geest recorded it again in 1990 and 1994 as Boafo yɛ na, helpers are rare.",
+      "words": [
+        {
+          "term": "Oboafo yɛ na",
+          "meaning": "a helper is difficult to find",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu",
+        "trn-slogan-nhyira-nka-boafo"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-oboafo-ye-na/"
+    },
+    {
+      "id": "trn-slogan-waye-afere",
+      "catalogCode": "GH-TRN-116",
+      "name": "Wayɛ afɛre",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Wayɛ afɛre, you have ended in disgrace, is one of the old-car inscriptions in Nana Ampadu's 1985 song Driverfo.",
+      "words": [
+        {
+          "term": "Wayɛ afɛre",
+          "meaning": "you have ended in disgrace",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-waye-afere/"
+    },
+    {
+      "id": "trn-slogan-oserefo-nnim-awie",
+      "catalogCode": "GH-TRN-117",
+      "name": "Oserefo nnim awie",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Oserefo nnim awie is an old-car inscription in Nana Ampadu's 1985 song Driverfo. Van der Geest translates it as 'you laugh at people's downfall but you don't know your own end'.",
+      "words": [
+        {
+          "term": "Oserefo nnim awie",
+          "meaning": "the one who laughs does not know the end",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-oserefo-nnim-awie/"
+    },
+    {
+      "id": "trn-slogan-ohia-ye-ya",
+      "catalogCode": "GH-TRN-118",
+      "name": "Ohia yɛ ya",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Ohia yɛ ya, poverty is painful, is an inscription on old cars in Nana Ampadu's 1985 song Driverfo, followed in the song by Ɛmma mpɛ ohia, women hate poverty.",
+      "words": [
+        {
+          "term": "Ohia yɛ ya",
+          "meaning": "poverty is painful",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu",
+        "trn-slogan-emma-mpe-ohia"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-ohia-ye-ya/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-emma-mpe-ohia"
+        ]
+      }
+    },
+    {
+      "id": "trn-slogan-emma-mpe-ohia",
+      "catalogCode": "GH-TRN-119",
+      "name": "Ɛmma mpɛ ohia",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Ɛmma mpɛ ohia, women hate poverty, is one of the old-car inscriptions in Nana Ampadu's 1985 song Driverfo.",
+      "words": [
+        {
+          "term": "Ɛmma mpɛ ohia",
+          "meaning": "women hate poverty",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu",
+        "trn-slogan-ohia-ye-ya"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-emma-mpe-ohia/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-ohia-ye-ya"
+        ]
+      }
+    },
+    {
+      "id": "trn-slogan-aka-mani-o",
+      "catalogCode": "GH-TRN-120",
+      "name": "Aka m'ani o",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Aka m'ani o, I am in trouble, is an inscription on old cars in Nana Ampadu's 1985 song Driverfo. Van der Geest's appendix has a related form, Aka mani, which he renders as 'it is left with my eyes', I am only watching.",
+      "words": [
+        {
+          "term": "Aka m'ani o",
+          "meaning": "I am in trouble",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-aka-mani-o/"
+    },
+    {
+      "id": "trn-slogan-ebeto-da",
+      "catalogCode": "GH-TRN-121",
+      "name": "Ɛbɛtɔ da",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Ɛbɛtɔ da, a day will come, is an inscription on old cars in Nana Ampadu's 1985 song Driverfo, followed by Obi deɛ aba, somebody's turn has come.",
+      "words": [
+        {
+          "term": "Ɛbɛtɔ da",
+          "meaning": "a day will come",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu",
+        "trn-slogan-obi-dee-aba"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-ebeto-da/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-obi-dee-aba"
+        ]
+      }
+    },
+    {
+      "id": "trn-slogan-obi-dee-aba",
+      "catalogCode": "GH-TRN-122",
+      "name": "Obi deɛ aba",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Obi deɛ aba, somebody's turn has come, is one of the old-car inscriptions in Nana Ampadu's 1985 song Driverfo.",
+      "words": [
+        {
+          "term": "Obi deɛ aba",
+          "meaning": "somebody's turn has come",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu",
+        "trn-slogan-ebeto-da"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-obi-dee-aba/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-ebeto-da"
+        ]
+      }
+    },
+    {
+      "id": "trn-slogan-abusua-te-se-kwae",
+      "catalogCode": "GH-TRN-123",
+      "name": "Abusua te sɛ kwae",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Abusua te sɛ kwae, the family is like a forest, is an inscription on old cars in Nana Ampadu's 1985 song Driverfo. Van der Geest quotes a highlife song by Akwaboa's Band with the same title: from far away the family looks like one forest, but up close each tree stands in its own place.",
+      "words": [
+        {
+          "term": "Abusua te sɛ kwae",
+          "meaning": "the family is like a forest",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu",
+        "trn-slogan-abusua-ye-dom",
+        "trn-slogan-abusua-do-funu"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-abusua-te-se-kwae/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-abusua-do-funu"
+        ]
+      }
+    },
+    {
+      "id": "trn-slogan-nkum-me-fie",
+      "catalogCode": "GH-TRN-124",
+      "name": "Nkum me fie",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Nkum me fie, don't kill me at home, is an old-car inscription in Nana Ampadu's 1985 song Driverfo, one of several that accuse the owner's own household of witchcraft, next to Efie mpo nie, even in my own house.",
+      "words": [
+        {
+          "term": "Nkum me fie",
+          "meaning": "don't kill me at home",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu",
+        "trn-slogan-ofie-mmosia",
+        "trn-slogan-ofie-asem"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-nkum-me-fie/"
+    },
+    {
+      "id": "trn-slogan-mese-hmm",
+      "catalogCode": "GH-TRN-125",
+      "name": "Mese hmm",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Mese hmm, I keep quiet, is among the last inscriptions on old cars in Nana Ampadu's 1985 song Driverfo.",
+      "words": [
+        {
+          "term": "Mese hmm",
+          "meaning": "I keep quiet",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu",
+        "wrd-hmmm"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-mese-hmm/"
+    },
+    {
+      "id": "trn-slogan-ehuru-huru-a-ebedwo",
+      "catalogCode": "GH-TRN-126",
+      "name": "Ehuru huru a ɛbɛdwo",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Ehuru huru a ɛbɛdwo, however hot it boils it will cool down, is an inscription on old cars in Nana Ampadu's 1985 song Driverfo, the last Twi text before the psalms that close his list.",
+      "words": [
+        {
+          "term": "Ehuru huru a ɛbɛdwo",
+          "meaning": "however hot it boils, it will cool down",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-ehuru-huru-a-ebedwo/"
+    },
+    {
+      "id": "trn-slogan-agya-pa-ye",
+      "catalogCode": "GH-TRN-127",
+      "name": "Agya pa yɛ",
+      "kind": "Slogan",
+      "year": "1960",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Agya pa yɛ, it is good to have a good father, is a lorry inscription that Margaret Field recorded among drivers in Asante in 1956 and counted among the defensive texts that thank or flatter a well-off relative. Nana Ampadu sang it again in Driverfo in 1985.",
+      "words": [
+        {
+          "term": "Agya pa yɛ",
+          "meaning": "it is good to have a good father",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu",
+        "kng-asante"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-agya-pa-ye/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-fa-yonko-papa",
+          "trn-slogan-ase-pa-ye"
+        ]
+      }
+    },
+    {
+      "id": "trn-slogan-din-pa-ye-sen-ahonya",
+      "catalogCode": "GH-TRN-128",
+      "name": "Din pa yɛ sen ahonya",
+      "kind": "Slogan",
+      "year": "1960",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Din pa yɛ sen ahonya, a good name is better than riches, is one of the defensive lorry inscriptions Margaret Field collected in Asante for her 1960 book Search for Security. Such pious texts, van der Geest explains, drew attention away from the owner's success and made him a less likely target of witchcraft.",
+      "words": [
+        {
+          "term": "Din pa yɛ sen ahonya",
+          "meaning": "a good name is better than riches",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "kng-asante"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-din-pa-ye-sen-ahonya/"
+    },
+    {
+      "id": "trn-slogan-ebi-resu-na-ebi-resere",
+      "catalogCode": "GH-TRN-129",
+      "name": "Ebi resu na ebi resere",
+      "kind": "Slogan",
+      "year": "1960",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Ebi resu na ebi resere, some are crying and some are laughing, is one of the aggressive lorry inscriptions in Margaret Field's 1960 collection from Asante, texts that van der Geest reads as daring the envious to do their worst.",
+      "words": [
+        {
+          "term": "Ebi resu na ebi resere",
+          "meaning": "some are crying and some are laughing",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "kng-asante"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-ebi-resu-na-ebi-resere/"
+    },
+    {
+      "id": "trn-slogan-kill-me-and-fly",
+      "catalogCode": "GH-TRN-130",
+      "name": "Kill me and fly",
+      "kind": "Slogan",
+      "year": "1960",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [],
+      "summary": "Kill me and fly is an English lorry inscription in Margaret Field's 1960 collection from Asante, among the bold texts that seem to say 'come on if you dare, I am not afraid'.",
+      "words": [
+        {
+          "term": "Kill me and fly",
+          "meaning": "try to kill me if you can",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lng-ghanaian-english",
+        "kng-asante"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-kill-me-and-fly/"
+    },
+    {
+      "id": "trn-slogan-suro-nnipa",
+      "catalogCode": "GH-TRN-131",
+      "name": "Suro nnipa",
+      "kind": "Slogan",
+      "year": "1960",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Suro nnipa, fear people, was an inscription Margaret Field recorded on lorries in Asante for her 1960 book, and van der Geest still found it in 1990 and 1994, alongside Suro obaa, fear woman, and Suro onipa, fear man.",
+      "words": [
+        {
+          "term": "Suro nnipa",
+          "meaning": "fear people",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "kng-asante"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-suro-nnipa/"
+    },
+    {
+      "id": "trn-slogan-ofie-asem",
+      "catalogCode": "GH-TRN-132",
+      "name": "Ofie asɛm",
+      "kind": "Slogan",
+      "year": "1960",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Ofie asɛm, house affair, is an inscription from Margaret Field's 1960 collection that says the envy against the driver comes from his own family. Van der Geest notes how unusual it is to say this openly, since witchcraft within the family is not a subject people like to discuss.",
+      "words": [
+        {
+          "term": "Ofie asɛm",
+          "meaning": "house affair",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "trn-slogan-ofie-mmosia",
+        "trn-slogan-abusua-do-funu"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-ofie-asem/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-nkum-me-fie"
+        ]
+      }
+    },
+    {
+      "id": "trn-slogan-suro-nea-oben-wo",
+      "catalogCode": "GH-TRN-133",
+      "name": "Suro nea ɔbɛn wo",
+      "kind": "Slogan",
+      "year": "1960",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Suro nea ɔbɛn wo, fear the one who is close to you, is both a Twi proverb and a lorry inscription that Margaret Field recorded in Asante for her 1960 book. Van der Geest groups it with other proverbs about the danger of those nearest to you, such as the insect in your cloth is the one that bites you.",
+      "words": [
+        {
+          "term": "Suro nea ɔbɛn wo",
+          "meaning": "fear the one who is close to you",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "trn-slogan-ofie-mmosia",
+        "kng-asante"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-suro-nea-oben-wo/",
+      "linkedFrom": {
+        "related": [
+          "rec-2023-nana-ampadu-suro-nea-oben-wo"
+        ]
+      }
+    },
+    {
+      "id": "trn-slogan-abusua-do-funu",
+      "catalogCode": "GH-TRN-134",
+      "name": "Abusua dɔ funu",
+      "kind": "Slogan",
+      "year": "1960",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Abusua dɔ funu, the family loves corpses, is one of the bluntest lorry inscriptions in Margaret Field's 1960 collection from Asante, accusing unnamed relatives of wishing the driver dead. Van der Geest notes that the same proverbs about a treacherous lineage recur in highlife songs.",
+      "words": [
+        {
+          "term": "Abusua dɔ funu",
+          "meaning": "the family loves corpses",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "trn-slogan-abusua-ye-dom",
+        "trn-slogan-abusua-te-se-kwae",
+        "kng-asante"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-abusua-do-funu/",
+      "linkedFrom": {
+        "related": [
+          "rec-2024-ashanti-brothers-abusua-do-funu",
+          "trn-slogan-abusua-te-se-kwae",
+          "trn-slogan-ofie-asem"
+        ]
+      }
+    },
+    {
+      "id": "trn-slogan-otan-firi-fie",
+      "catalogCode": "GH-TRN-135",
+      "name": "Ɔtan firi fie",
+      "kind": "Slogan",
+      "year": "1960",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Ɔtan firi fie, hatred comes from the home, is a lorry inscription from Margaret Field's 1960 collection in Asante, one of several that place the danger to a driver inside his own family.",
+      "words": [
+        {
+          "term": "Ɔtan firi fie",
+          "meaning": "hatred comes from the home",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "trn-slogan-otan-nni-aduru",
+        "kng-asante"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-otan-firi-fie/"
+    },
+    {
+      "id": "trn-slogan-travel-and-see",
+      "catalogCode": "GH-TRN-136",
+      "name": "Travel and see",
+      "kind": "Slogan",
+      "year": "1960",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Travel and see was among the brash English inscriptions in Margaret Field's 1960 collection, along with Chicago boy and Kumasi Night Sports, which van der Geest reads as the driver's confidence that the good life is within reach. He found it again on lorries in 1990 and 1994.",
+      "words": [
+        {
+          "term": "Travel and see",
+          "meaning": "go out and see the world",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "trn-slogan-kumasi-night-sports",
+        "lng-ghanaian-english"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-travel-and-see/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-kumasi-night-sports"
+        ]
+      }
+    },
+    {
+      "id": "trn-slogan-kumasi-night-sports",
+      "catalogCode": "GH-TRN-137",
+      "name": "Kumasi Night Sports",
+      "kind": "Slogan",
+      "year": "1960",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [],
+      "summary": "Kumasi Night Sports is an English inscription in Margaret Field's 1960 collection of lorry texts from Asante, one of those that van der Geest says cast the driver as a man of money, travel and women. He notes that English itself added to the driver's cosmopolitan image.",
+      "words": [
+        {
+          "term": "Kumasi Night Sports",
+          "meaning": "nightlife in Kumasi",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "pln-kumasi",
+        "trn-slogan-travel-and-see",
+        "lng-ghanaian-english",
+        "kng-asante"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-kumasi-night-sports/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-travel-and-see"
+        ]
+      }
+    },
+    {
+      "id": "trn-slogan-obra-ye-ko",
+      "catalogCode": "GH-TRN-138",
+      "name": "Obra yɛ ko",
+      "kind": "Slogan",
+      "year": "1960",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Obra yɛ ko, life is war, has long been painted on lorries. Margaret Field listed 'Life is war' among the inscriptions she collected in Asante for her 1960 book, Ayi Kwei Armah used it in his 1974 novel Fragments, where the visitor Juana is told that the sign on so many lorries means 'nothing, just life is war', and Ato Quayson closed his study of street writing on Oxford Street in Accra with it.",
+      "words": [
+        {
+          "term": "Obra yɛ ko",
+          "meaning": "life is war",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-ayi-kwei-armah",
+        "kng-asante",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        },
+        {
+          "title": "Signs of the times: discourse ecologies and street life on Oxford St., Accra, by Ato Quayson",
+          "institution": "City & Society, course reading hosted by the University of Washington",
+          "url": "https://faculty.washington.edu/plape/citiesaut11/readings/Quayson%20Signs%20of%20the%20Times.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-obra-ye-ko/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-nothing-late"
+        ]
+      }
+    },
+    {
+      "id": "trn-slogan-gods-time-is-the-best",
+      "catalogCode": "GH-TRN-139",
+      "name": "God's time is the best",
+      "kind": "Slogan",
+      "year": "1978",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "God's time is the best is a lorry inscription that van der Geest recorded in 1990 and 1994, together with the shorter God's time. The anthropologist J. W. Jordan, who travelled with drivers in 1971, set the form 'God's time is the good' against 'Time is money' as a sign of drivers living in two worlds.",
+      "words": [
+        {
+          "term": "God's time is the best",
+          "meaning": "things happen when God wills",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "wrd-gods-time-shop-name"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-gods-time-is-the-best/",
+      "linkedFrom": {
+        "related": [
+          "wrd-gods-time-shop-name"
+        ]
+      }
+    },
+    {
+      "id": "trn-slogan-atamfo-nye-nyame",
+      "catalogCode": "GH-TRN-140",
+      "name": "Atamfo nyɛ Nyame",
+      "kind": "Slogan",
+      "year": "1990",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Atamfo nyɛ Nyame, enemies are not God, is a lorry inscription van der Geest collected in 1990 and 1994, while travelling in Kwahu and around the country and at lorry stations in Techiman, Nkawkaw, Mpraeso and Kwahu-Tafo.",
+      "words": [
+        {
+          "term": "Atamfo nyɛ Nyame",
+          "meaning": "enemies are not God",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "wrd-my-enemies-are-not-god-stores",
+        "kng-techiman",
+        "kng-kwahu",
+        "pln-nkawkaw",
+        "pln-mpraeso"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-atamfo-nye-nyame/",
+      "linkedFrom": {
+        "related": [
+          "wrd-my-enemies-are-not-god-stores"
+        ]
+      }
+    },
+    {
+      "id": "trn-slogan-atea-bisa",
+      "catalogCode": "GH-TRN-141",
+      "name": "Atea bisa",
+      "kind": "Slogan",
+      "year": "1990",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Atea bisa, when you hear, ask, is a lorry inscription in van der Geest's collection of 1990 and 1994, a warning that a story may not be true until you have checked it.",
+      "words": [
+        {
+          "term": "Atea bisa",
+          "meaning": "when you hear, ask",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "wrd-konkonsa"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-atea-bisa/"
+    },
+    {
+      "id": "trn-slogan-awisia-ye-mmobo",
+      "catalogCode": "GH-TRN-142",
+      "name": "Awisia yɛ mmɔbɔ",
+      "kind": "Slogan",
+      "year": "1990",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Awisia yɛ mmɔbɔ, an orphan is miserable, is one of the lorry inscriptions van der Geest collected in 1990 and 1994.",
+      "words": [
+        {
+          "term": "Awisia yɛ mmɔbɔ",
+          "meaning": "an orphan is miserable",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-awisia-ye-mmobo/"
+    },
+    {
+      "id": "trn-slogan-adow-na-ye",
+      "catalogCode": "GH-TRN-143",
+      "name": "Adow na yɛ",
+      "kind": "Slogan",
+      "year": "1990",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Adow na yɛ, farming is best, is a lorry inscription in van der Geest's collection of 1990 and 1994.",
+      "words": [
+        {
+          "term": "Adow na yɛ",
+          "meaning": "farming is best",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-adow-na-ye/"
+    },
+    {
+      "id": "trn-slogan-gods-case-no-appeal",
+      "catalogCode": "GH-TRN-144",
+      "name": "God's case no appeal",
+      "kind": "Slogan",
+      "year": "1990",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "God's case no appeal, there is no appeal against God's judgment, is an English lorry inscription in van der Geest's collection of 1990 and 1994.",
+      "words": [
+        {
+          "term": "God's case no appeal",
+          "meaning": "God's judgment cannot be appealed",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lng-ghanaian-pidgin",
+        "lng-ghanaian-english"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-gods-case-no-appeal/"
+    },
+    {
+      "id": "trn-slogan-had-i-known",
+      "catalogCode": "GH-TRN-145",
+      "name": "Had I known",
+      "kind": "Slogan",
+      "year": "1990",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Had I known, the regret of someone who learnt too late, is an English lorry inscription van der Geest recorded in 1990 and 1994.",
+      "words": [
+        {
+          "term": "Had I known",
+          "meaning": "if only I had known",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lng-ghanaian-english"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-had-i-known/"
+    },
+    {
+      "id": "trn-slogan-one-man-no-chop",
+      "catalogCode": "GH-TRN-146",
+      "name": "One man no chop",
+      "kind": "Slogan",
+      "year": "1990",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "One man no chop, no one eats alone, is a Pidgin lorry inscription van der Geest recorded in 1990 and 1994.",
+      "words": [
+        {
+          "term": "One man no chop",
+          "meaning": "one person does not eat alone",
+          "language": "Ghanaian Pidgin English"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "wrd-chop",
+        "lng-ghanaian-pidgin"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-one-man-no-chop/"
+    },
+    {
+      "id": "trn-slogan-ma-wonka",
+      "catalogCode": "GH-TRN-147",
+      "name": "Ma wɔnka",
+      "kind": "Slogan",
+      "year": "1990",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Ma wɔnka, let them say, is a Twi lorry inscription in van der Geest's collection of 1990 and 1994, which also has the English Let them say. Both shrug off gossip about the owner.",
+      "words": [
+        {
+          "term": "Ma wɔnka",
+          "meaning": "let them say",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "trn-slogan-wano-pe-asem",
+        "lng-ghanaian-english"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-ma-wonka/"
+    },
+    {
+      "id": "trn-slogan-wo-sikae-sua",
+      "catalogCode": "GH-TRN-148",
+      "name": "Wo sikae sua w'asɛm sua",
+      "kind": "Slogan",
+      "year": "1990",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Wo sikae sua w'asɛm sua, if your money is small your word is small, is a lorry inscription van der Geest recorded in 1990 and 1994.",
+      "words": [
+        {
+          "term": "Wo sikae sua w'asɛm sua",
+          "meaning": "if your money is small, your word is small",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "trn-slogan-sika-nti"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-wo-sikae-sua/"
+    },
+    {
+      "id": "trn-slogan-woyonko-da-ne-wo-da",
+      "catalogCode": "GH-TRN-149",
+      "name": "Woyɔnko da ne wo da",
+      "kind": "Slogan",
+      "year": "1990",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Woyɔnko da ne wo da, your friend's day is your day, is a lorry inscription in van der Geest's collection of 1990 and 1994: what happens to your friend will happen to you.",
+      "words": [
+        {
+          "term": "Woyɔnko da ne wo da",
+          "meaning": "your friend's day is your day",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-woyonko-da-ne-wo-da/"
+    },
+    {
+      "id": "trn-slogan-man-no-be-god",
+      "catalogCode": "GH-TRN-150",
+      "name": "Man no be God",
+      "kind": "Slogan",
+      "town": "Techiman",
+      "year": "1990",
+      "regionIds": [
+        "reg-bono-east"
+      ],
+      "peopleIds": [],
+      "summary": "Man no be God, a human being is not God, was painted on market wheelbarrows that van der Geest recorded at Techiman market on 29 and 30 August 1990. Every barrow carried the letters TDA, for Techiman District Area, and a number, and barrows of one owner shared one inscription.",
+      "words": [
+        {
+          "term": "Man no be God",
+          "meaning": "a human being is not God",
+          "language": "Ghanaian Pidgin English"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "pln-techiman",
+        "lng-ghanaian-pidgin",
+        "kng-techiman"
+      ],
+      "sources": [
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-man-no-be-god/"
+    },
+    {
+      "id": "trn-slogan-ebi-ti-yie",
+      "catalogCode": "GH-TRN-151",
+      "name": "Ebi ti yie",
+      "kind": "Slogan",
+      "year": "Late 1960s",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Ebi ti yie, some are sitting well, is a tro-tro inscription that also names small stores and barbershops and has been scrawled on the wall of a public latrine. It comes from a song by Nana Kwame Ampadu and the African Brothers Band of the late 1960s, in which the duiker, seated in front of the lion with its paw on his shoulder, says that some are sitting well and some are not sitting well at all. Listeners took it as criticism of those who grew wealthy after the overthrow of Kwame Nkrumah in 1966, and van der Geest's 1990s collection spells the inscription Ebi te yie, some are well seated.",
+      "words": [
+        {
+          "term": "Ebi ti yie",
+          "meaning": "some are sitting well",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wri-van-der-geest-lorry-inscriptions",
+        "lif-nana-ampadu",
+        "mus-african-brothers",
+        "lif-kwame-nkrumah"
+      ],
+      "sources": [
+        {
+          "title": "Signs of the times: discourse ecologies and street life on Oxford St., Accra, by Ato Quayson",
+          "institution": "City & Society, course reading hosted by the University of Washington",
+          "url": "https://faculty.washington.edu/plape/citiesaut11/readings/Quayson%20Signs%20of%20the%20Times.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "'Anyway!' Lorry inscriptions in Ghana, by Sjaak van der Geest (corrected version)",
+          "institution": "Sjaak van der Geest, University of Amsterdam",
+          "url": "https://www.sjaakvandergeest.socsci.uva.nl/pdf/highlife/anyway.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2009"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-ebi-ti-yie/"
+    },
+    {
+      "id": "trn-slogan-maame-dokonoo",
+      "catalogCode": "GH-TRN-152",
+      "name": "Maame Dokonoo",
+      "kind": "Slogan",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Maame Dokonoo, mother kenkey seller, was a well-known slogan on lorries, trucks and push carts honouring the kenkey seller before a famous television star took it as her name, according to Ato Quayson.",
+      "words": [
+        {
+          "term": "Maame Dokonoo",
+          "meaning": "mother kenkey seller",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "wrd-kenkey-word"
+      ],
+      "sources": [
+        {
+          "title": "Signs of the times: discourse ecologies and street life on Oxford St., Accra, by Ato Quayson",
+          "institution": "City & Society, course reading hosted by the University of Washington",
+          "url": "https://faculty.washington.edu/plape/citiesaut11/readings/Quayson%20Signs%20of%20the%20Times.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-maame-dokonoo/"
+    },
+    {
+      "id": "trn-slogan-akpeteshie-seller",
+      "catalogCode": "GH-TRN-153",
+      "name": "Akpeteshie seller",
+      "kind": "Slogan",
+      "year": "1985",
+      "regionIds": [],
+      "peopleIds": [],
+      "summary": "Akpeteshie seller is an inscription seen on tro-tros and other public transport, and A. B. Crentsil made it a famous song in 1985. Ato Quayson notes that the song's refrain, 'Akpeteshie seller give me quarter, I go pay you tomorrow', is about the credit a drinker begs from the woman who sells him the spirit.",
+      "words": [
+        {
+          "term": "Akpeteshie seller",
+          "meaning": "seller of the local gin akpeteshie",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "mus-ab-crentsil",
+        "wrd-akpeteshie"
+      ],
+      "sources": [
+        {
+          "title": "Signs of the times: discourse ecologies and street life on Oxford St., Accra, by Ato Quayson",
+          "institution": "City & Society, course reading hosted by the University of Washington",
+          "url": "https://faculty.washington.edu/plape/citiesaut11/readings/Quayson%20Signs%20of%20the%20Times.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-akpeteshie-seller/"
+    },
+    {
+      "id": "trn-slogan-a-short-man-is-not-a-boy",
+      "catalogCode": "GH-TRN-154",
+      "name": "A short man is not a boy",
+      "kind": "Slogan",
+      "town": "Accra",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "A short man is not a boy is one of the vehicle slogans Ato Quayson recorded on and around Oxford Street in Accra, with Mama Chocolate and You too can try.",
+      "words": [
+        {
+          "term": "A short man is not a boy",
+          "meaning": "do not judge a man by his height",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "trn-slogan-you-too-can-try",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "Signs of the times: discourse ecologies and street life on Oxford St., Accra, by Ato Quayson",
+          "institution": "City & Society, course reading hosted by the University of Washington",
+          "url": "https://faculty.washington.edu/plape/citiesaut11/readings/Quayson%20Signs%20of%20the%20Times.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-a-short-man-is-not-a-boy/"
+    },
+    {
+      "id": "trn-slogan-you-too-can-try",
+      "catalogCode": "GH-TRN-155",
+      "name": "You too can try",
+      "kind": "Slogan",
+      "town": "Accra",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "You too can try is a vehicle slogan Ato Quayson recorded in Accra.",
+      "words": [
+        {
+          "term": "You too can try",
+          "meaning": "you can try to get one too",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "trn-slogan-pe-wo-de",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "Signs of the times: discourse ecologies and street life on Oxford St., Accra, by Ato Quayson",
+          "institution": "City & Society, course reading hosted by the University of Washington",
+          "url": "https://faculty.washington.edu/plape/citiesaut11/readings/Quayson%20Signs%20of%20the%20Times.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-you-too-can-try/",
+      "linkedFrom": {
+        "related": [
+          "trn-slogan-a-short-man-is-not-a-boy"
+        ]
+      }
+    },
+    {
+      "id": "trn-slogan-gold-never-rust",
+      "catalogCode": "GH-TRN-156",
+      "name": "Gold never rust",
+      "kind": "Slogan",
+      "town": "Accra",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "Gold never rust is a vehicle slogan in Ato Quayson's study of Oxford Street in Accra, listed with Envy never lights a fire, All the world is a stage and Enye easy.",
+      "words": [
+        {
+          "term": "Gold never rust",
+          "meaning": "true worth does not fade",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "Signs of the times: discourse ecologies and street life on Oxford St., Accra, by Ato Quayson",
+          "institution": "City & Society, course reading hosted by the University of Washington",
+          "url": "https://faculty.washington.edu/plape/citiesaut11/readings/Quayson%20Signs%20of%20the%20Times.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-gold-never-rust/"
+    },
+    {
+      "id": "trn-slogan-enye-easy",
+      "catalogCode": "GH-TRN-157",
+      "name": "Ɛnyɛ easy",
+      "kind": "Slogan",
+      "town": "Accra",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Enye easy, it is not easy, mixes Twi and English and is one of the vehicle slogans Ato Quayson recorded in Accra.",
+      "words": [
+        {
+          "term": "Ɛnyɛ easy",
+          "meaning": "it is not easy",
+          "language": "Twi and English"
+        }
+      ],
+      "relatedIds": [
+        "trn-slogan-enye-sei-ara",
+        "lng-ghanaian-english",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "Signs of the times: discourse ecologies and street life on Oxford St., Accra, by Ato Quayson",
+          "institution": "City & Society, course reading hosted by the University of Washington",
+          "url": "https://faculty.washington.edu/plape/citiesaut11/readings/Quayson%20Signs%20of%20the%20Times.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-enye-easy/"
+    },
+    {
+      "id": "trn-slogan-nothing-late",
+      "catalogCode": "GH-TRN-158",
+      "name": "Nothing late",
+      "kind": "Slogan",
+      "town": "Accra",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "Nothing late, meaning better late than never, is one of the two slogans with which Ato Quayson closed his study of street writing on Oxford Street in Accra, the other being Obra yɛ ko, life is war.",
+      "words": [
+        {
+          "term": "Nothing late",
+          "meaning": "better late than never",
+          "language": "English"
+        }
+      ],
+      "relatedIds": [
+        "trn-slogan-obra-ye-ko",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "Signs of the times: discourse ecologies and street life on Oxford St., Accra, by Ato Quayson",
+          "institution": "City & Society, course reading hosted by the University of Washington",
+          "url": "https://faculty.washington.edu/plape/citiesaut11/readings/Quayson%20Signs%20of%20the%20Times.pdf",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-nothing-late/"
+    },
+    {
+      "id": "trn-slogan-nkwa-pa",
+      "catalogCode": "GH-TRN-159",
+      "name": "Nkwa pa",
+      "kind": "Slogan",
+      "town": "Tarkwa",
+      "year": "2018",
+      "regionIds": [
+        "reg-western"
+      ],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Nkwa pa, good life, is one of the vehicle inscriptions Cecilia Eshun recorded in the Tarkwa-Nsuaem Municipality in 2018, where she interviewed owners and drivers with the help of the local GPRTU branch.",
+      "words": [
+        {
+          "term": "Nkwa pa",
+          "meaning": "good life",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "pln-tarkwa"
+      ],
+      "sources": [
+        {
+          "title": "Communicating identity through inscriptions on vehicles in the Tarkwa-Nsuaem Municipality, by Cecilia Senya Eshun (MA dissertation)",
+          "institution": "University of Education, Winneba",
+          "url": "https://ir.uew.edu.gh/bitstream/handle/123456789/1085/Memory,%20Women%20and%20War,%20Critical%20reflections%20on%20TADJO%E2%80%99S%20the%20shadow%20of%20ImanaTravels%20in%20the%20heart%20of%20Rwanda%20and%20Adichie%E2%80%99s%20half%20of%20a%20yellow%20sun.pdf?isAllowed=y&sequence=1",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2018"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-nkwa-pa/"
+    },
+    {
+      "id": "trn-slogan-mmaka-a-mmaka",
+      "catalogCode": "GH-TRN-160",
+      "name": "Mmaka a mmaka",
+      "kind": "Slogan",
+      "year": "2018",
+      "regionIds": [],
+      "peopleIds": [
+        "ppl-akan"
+      ],
+      "summary": "Mmaka a mmaka, what I have said is what I have said, is given in Cecilia Eshun's 2018 study as the kind of unpleasant inscription a driver puts on a car that has grown old and no longer earns, in contrast to friendly texts on new cars such as Girl bi nti.",
+      "words": [
+        {
+          "term": "Mmaka a mmaka",
+          "meaning": "what I have said is what I have said",
+          "language": "Twi"
+        }
+      ],
+      "relatedIds": [
+        "trn-slogan-girl-bi-nti"
+      ],
+      "sources": [
+        {
+          "title": "Communicating identity through inscriptions on vehicles in the Tarkwa-Nsuaem Municipality, by Cecilia Senya Eshun (MA dissertation)",
+          "institution": "University of Education, Winneba",
+          "url": "https://ir.uew.edu.gh/bitstream/handle/123456789/1085/Memory,%20Women%20and%20War,%20Critical%20reflections%20on%20TADJO%E2%80%99S%20the%20shadow%20of%20ImanaTravels%20in%20the%20heart%20of%20Rwanda%20and%20Adichie%E2%80%99s%20half%20of%20a%20yellow%20sun.pdf?isAllowed=y&sequence=1",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
+          "year": "2018"
+        }
+      ],
+      "url": "https://ghanacommons.org/transport/slogan-mmaka-a-mmaka/"
     }
   ]
 }

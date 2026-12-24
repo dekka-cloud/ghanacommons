@@ -34,6 +34,8 @@ import architectureRaw from "../../data/architecture.json";
 import moneyRaw from "../../data/money.json";
 import diasporaRaw from "../../data/diaspora.json";
 import pressRaw from "../../data/press.json";
+import scenesRaw from "../../data/scenes.json";
+import neighbourhoodsRaw from "../../data/neighbourhoods.json";
 
 import type {
   Relation,
@@ -111,8 +113,10 @@ export const topics: Record<TopicKey, Topic[]> = {
   money: topicList(moneyRaw),
   diaspora: topicList(diasporaRaw),
   press: topicList(pressRaw),
+  scenes: topicList(scenesRaw),
+  neighbourhoods: topicList(neighbourhoodsRaw),
 };
-export const TOPIC_TITLES: Record<TopicKey, string> = { music: "Music", film: "Film and radio", dance: "Dance", games: "Games", lives: "Lives", kingdoms: "Kingdoms", crafts: "Crafts", nature: "Nature", data: "Data", schools: "Schools", languages: "Languages", history: "History", words: "Words", cloth: "Cloth", "place-names": "Place names", architecture: "Architecture", money: "Stamps and money", diaspora: "Diaspora", press: "Newspapers" };
+export const TOPIC_TITLES: Record<TopicKey, string> = { music: "Music", film: "Film and radio", dance: "Dance", games: "Games", lives: "Lives", kingdoms: "Kingdoms", crafts: "Crafts", nature: "Nature", data: "Data", schools: "Schools", languages: "Languages", history: "History", words: "Words", cloth: "Cloth", "place-names": "Place names", architecture: "Architecture", money: "Stamps and money", diaspora: "Diaspora", press: "Newspapers", scenes: "Scenes", neighbourhoods: "Neighbourhoods" };
 // Researchers leave out a list they have nothing for, so the lists are filled in here and the pages can count on them.
 export const stories = (storiesRaw as Array<Partial<Story> & Pick<Story, "id" | "title" | "language" | "kind" | "summary" | "sources">>).map(
   (t): Story => ({ ...t, peopleIds: t.peopleIds ?? [], regionIds: t.regionIds ?? [], characters: t.characters ?? [], relatedIds: t.relatedIds ?? [] }),

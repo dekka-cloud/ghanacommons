@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "sport",
   "count": 196,
-  "generatedAt": "2026-12-24T01:31:50.196Z",
+  "generatedAt": "2026-12-24T16:29:31.411Z",
   "data": [
     {
       "id": "spt-2010-uruguay-quarter-final",
@@ -393,7 +393,8 @@
       "summary": "Ike Quartey of Bukom fought Oscar De La Hoya for the WBC welterweight title in Las Vegas. Each man was knocked down in the sixth round and Quartey went down again in the twelfth, and De La Hoya won a close split decision that many disputed.",
       "relatedIds": [
         "rec-1999-toprank-de-la-hoya-quartey",
-        "spt-ike-quartey"
+        "spt-ike-quartey",
+        "nbh-bukom"
       ],
       "sources": [
         {
@@ -1076,6 +1077,7 @@
           "spt-1983-kotoko-african-champions",
           "spt-malik-jabir",
           "spt-emmanuel-agyemang-badu",
+          "mus-jama",
           "lif-pv-obeng",
           "nat-porcupine",
           "sch-anglican-senior-high-school-kumasi",
@@ -1127,6 +1129,7 @@
           "spt-mohammed-polo",
           "spt-charles-addo-odametey",
           "spt-2000-hearts-champions-league",
+          "mus-jama",
           "wrd-phobian"
         ]
       }
@@ -1443,7 +1446,8 @@
         "spt-afcon-1963",
         "spt-afcon-1965",
         "spt-afcon-1982",
-        "pln-jamestown"
+        "pln-jamestown",
+        "nbh-james-town"
       ],
       "sources": [
         {
@@ -1501,6 +1505,7 @@
           "spt-alfred-kotey",
           "spt-1982-nelson-sanchez",
           "spt-1984-nelson-gomez",
+          "nbh-bukom",
           "wri-botchway-boxing-is-no-cakewalk"
         ]
       }
@@ -1524,7 +1529,8 @@
         "spt-1999-quartey-de-la-hoya",
         "spt-clement-quartey",
         "plc-jamestown-usshertown",
-        "spt-azumah-nelson"
+        "spt-azumah-nelson",
+        "nbh-bukom"
       ],
       "sources": [
         {
@@ -1542,7 +1548,8 @@
         "related": [
           "plc-bukom-boxing-arena",
           "spt-1999-quartey-de-la-hoya",
-          "spt-clement-quartey"
+          "spt-clement-quartey",
+          "nbh-bukom"
         ]
       }
     },
@@ -1565,7 +1572,8 @@
         "spt-1975-dk-poison-world-title",
         "spt-1976-poison-lopez-accra",
         "plc-jamestown-usshertown",
-        "pln-accra"
+        "pln-accra",
+        "nbh-bukom"
       ],
       "sources": [
         {
@@ -1604,7 +1612,8 @@
       "relatedIds": [
         "rec-1952-movietone-ankrah-clayton",
         "plc-jamestown-usshertown",
-        "pln-jamestown"
+        "pln-jamestown",
+        "nbh-james-town"
       ],
       "sources": [
         {
@@ -1796,7 +1805,8 @@
       "url": "https://ghanacommons.org/sport/joshua-clottey/",
       "linkedFrom": {
         "related": [
-          "plc-bukom-boxing-arena"
+          "plc-bukom-boxing-arena",
+          "nbh-bukom"
         ]
       }
     },
@@ -2149,7 +2159,8 @@
       ],
       "relatedIds": [
         "spt-king-faisal",
-        "pln-madina"
+        "pln-madina",
+        "nbh-madina"
       ],
       "sources": [
         {
@@ -2309,7 +2320,8 @@
       ],
       "peopleIds": [],
       "relatedIds": [
-        "pln-kumasi"
+        "pln-kumasi",
+        "flm-muslim"
       ],
       "externalIds": {
         "wikidata": "Q617049"
@@ -2418,7 +2430,8 @@
       "peopleIds": [],
       "relatedIds": [
         "pln-dansoman",
-        "pln-accra"
+        "pln-accra",
+        "nbh-dansoman"
       ],
       "url": "https://ghanacommons.org/sport/liberty-professionals/",
       "linkedFrom": {
@@ -2428,7 +2441,8 @@
           "spt-michael-essien",
           "spt-sulley-muntari",
           "spt-kwadwo-asamoah",
-          "lif-carl-christian-reindorf"
+          "lif-carl-christian-reindorf",
+          "nbh-dansoman"
         ]
       }
     },
@@ -3824,7 +3838,8 @@
       "relatedIds": [
         "spt-2009-u20-world-title",
         "spt-black-satellites",
-        "pln-adabraka"
+        "pln-adabraka",
+        "nbh-adabraka"
       ],
       "sources": [
         {
@@ -3945,7 +3960,8 @@
       "linkedFrom": {
         "related": [
           "spt-1992-afcon-final",
-          "spt-mohammed-gargo"
+          "spt-mohammed-gargo",
+          "wrd-otofista"
         ]
       }
     },
@@ -4783,7 +4799,8 @@
         "spt-black-queens",
         "spt-2018-wafcon-ghana",
         "pln-ashaiman",
-        "pln-tesano"
+        "pln-tesano",
+        "nbh-ashaiman"
       ],
       "sources": [
         {
@@ -6499,7 +6516,12 @@
       "externalIds": {
         "wikidata": "Q2452802"
       },
-      "url": "https://ghanacommons.org/sport/joseph-agbeko/"
+      "url": "https://ghanacommons.org/sport/joseph-agbeko/",
+      "linkedFrom": {
+        "related": [
+          "nbh-bukom"
+        ]
+      }
     },
     {
       "id": "spt-isaac-dogboe",
@@ -6658,7 +6680,12 @@
       "externalIds": {
         "wikidata": "Q4955694"
       },
-      "url": "https://ghanacommons.org/sport/bukom-banku/"
+      "url": "https://ghanacommons.org/sport/bukom-banku/",
+      "linkedFrom": {
+        "related": [
+          "nbh-bukom"
+        ]
+      }
     },
     {
       "id": "spt-emmanuel-tagoe",
@@ -7254,7 +7281,8 @@
         "plc-jamestown-usshertown",
         "rec-1961-movietone-queen-west-africa",
         "pln-jamestown",
-        "fest-homowo"
+        "fest-homowo",
+        "nbh-james-town"
       ],
       "sources": [
         {

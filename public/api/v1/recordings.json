@@ -4,8 +4,8 @@
   "license": "CC BY-SA 4.0 / CC0 (see individual record sources)",
   "version": "v1",
   "collection": "recordings",
-  "count": 1338,
-  "generatedAt": "2026-12-24T01:31:50.162Z",
+  "count": 1384,
+  "generatedAt": "2026-12-24T16:29:31.375Z",
   "data": [
     {
       "id": "rec-1922-pathe-ashanti-frontier-force-review",
@@ -1136,7 +1136,9 @@
           "license": "Huntley Film Archives. All rights reserved; free to watch on its official YouTube channel."
         }
       ],
-      "relatedIds": [],
+      "relatedIds": [
+        "flm-muslim"
+      ],
       "url": "https://ghanacommons.org/recordings/1950s-huntley-gold-coast-election/",
       "linkedFrom": {
         "related": [
@@ -4704,7 +4706,8 @@
       ],
       "relatedIds": [
         "his-ghana-airways-1958",
-        "lif-krobo-edusei"
+        "lif-krobo-edusei",
+        "dia-prince-klaas"
       ],
       "url": "https://ghanacommons.org/recordings/1960-pathe-crisis-in-the-congo-1/"
     },
@@ -14624,7 +14627,8 @@
       "relatedIds": [
         "plc-jamestown-usshertown",
         "pln-jamestown",
-        "pln-accra"
+        "pln-accra",
+        "nbh-james-town"
       ],
       "url": "https://ghanacommons.org/recordings/2020-voa-jamestown-harbour/"
     },
@@ -18592,7 +18596,8 @@
         "sch-university-of-ghana",
         "pln-achimota",
         "lng-kasem",
-        "pln-legon"
+        "pln-legon",
+        "nbh-achimota"
       ],
       "url": "https://ghanacommons.org/recordings/koetting-146342/"
     },
@@ -20489,7 +20494,8 @@
         "sch-university-of-ghana",
         "pln-achimota",
         "lng-kasem",
-        "pln-legon"
+        "pln-legon",
+        "nbh-achimota"
       ],
       "url": "https://ghanacommons.org/recordings/koetting-146343/",
       "linkedFrom": {
@@ -27002,7 +27008,8 @@
       "linkedFrom": {
         "related": [
           "dnc-kple",
-          "kng-ga-state"
+          "kng-ga-state",
+          "nbh-nungua"
         ]
       }
     },
@@ -27388,6 +27395,7 @@
       "linkedFrom": {
         "related": [
           "crf-smock-weaving",
+          "crf-loho",
           "lng-dagaare",
           "clo-boolonso"
         ]
@@ -30883,7 +30891,8 @@
       ],
       "relatedIds": [
         "kng-akuapem",
-        "pln-accra"
+        "pln-accra",
+        "dia-prince-klaas"
       ],
       "url": "https://ghanacommons.org/recordings/tutu-funeral-odikro-kwaku-danso/",
       "linkedFrom": {
@@ -31136,7 +31145,12 @@
         "clo-akuffo",
         "lng-ghanaian-english"
       ],
-      "url": "https://ghanacommons.org/recordings/tutu-krobon-tree/"
+      "url": "https://ghanacommons.org/recordings/tutu-krobon-tree/",
+      "linkedFrom": {
+        "related": [
+          "rec-aporee-tutu-krobon-tree-evening-2025"
+        ]
+      }
     },
     {
       "id": "rec-tutu-mawerehene",
@@ -31284,6 +31298,7 @@
       "url": "https://ghanacommons.org/recordings/tutu-mmabaahemea/",
       "linkedFrom": {
         "related": [
+          "rec-aporee-tutu-kwasi-asiedu-house-2025",
           "kng-ohemmaa"
         ]
       }
@@ -31600,6 +31615,7 @@
       "url": "https://ghanacommons.org/recordings/tutu-ampofo-herbal-centre/",
       "linkedFrom": {
         "related": [
+          "rec-aporee-tutu-ampofo-house-alley-2025",
           "cus-akan-traditional-healers"
         ]
       }
@@ -32181,7 +32197,8 @@
         }
       ],
       "relatedIds": [
-        "lng-moore"
+        "lng-moore",
+        "flm-muslim"
       ],
       "url": "https://ghanacommons.org/recordings/alberts-northern-territories-battle-song/"
     },
@@ -35614,7 +35631,8 @@
       "relatedIds": [
         "kng-mampong",
         "pln-kumasi",
-        "kng-asante"
+        "kng-asante",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -35766,7 +35784,8 @@
       "license": "For educational use only.",
       "relatedIds": [
         "kng-asante",
-        "pln-kumasi"
+        "pln-kumasi",
+        "nbh-aboabo-kumasi"
       ],
       "sources": [
         {
@@ -36128,7 +36147,8 @@
       "relatedIds": [
         "pln-accra",
         "kng-asante",
-        "lif-asoma-banda"
+        "lif-asoma-banda",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -36176,7 +36196,8 @@
       "canEmbed": false,
       "license": "For educational use only.",
       "relatedIds": [
-        "kng-asante"
+        "kng-asante",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -36356,7 +36377,9 @@
       "pageUrl": "https://aodl.org/islamictolerance/seculareducation/object/173-642-50/b/",
       "canEmbed": false,
       "license": "For educational use only.",
-      "relatedIds": [],
+      "relatedIds": [
+        "flm-muslim"
+      ],
       "sources": [
         {
           "title": "Transformations in Islamic Education in Ghana: interview record",
@@ -36395,7 +36418,9 @@
       "pageUrl": "https://aodl.org/islamictolerance/seculareducation/object/173-642-51/b/",
       "canEmbed": false,
       "license": "For educational use only.",
-      "relatedIds": [],
+      "relatedIds": [
+        "flm-muslim"
+      ],
       "sources": [
         {
           "title": "Transformations in Islamic Education in Ghana: interview record",
@@ -36434,7 +36459,9 @@
       "pageUrl": "https://aodl.org/islamictolerance/seculareducation/object/173-642-62/b/",
       "canEmbed": false,
       "license": "For educational use only.",
-      "relatedIds": [],
+      "relatedIds": [
+        "flm-muslim"
+      ],
       "sources": [
         {
           "title": "Transformations in Islamic Education in Ghana: interview record",
@@ -36518,7 +36545,8 @@
       "canEmbed": false,
       "license": "For educational use only.",
       "relatedIds": [
-        "pln-kumasi"
+        "pln-kumasi",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -36558,7 +36586,9 @@
       "pageUrl": "https://aodl.org/islamictolerance/seculareducation/object/173-642-56/b/",
       "canEmbed": false,
       "license": "For educational use only.",
-      "relatedIds": [],
+      "relatedIds": [
+        "flm-muslim"
+      ],
       "sources": [
         {
           "title": "Transformations in Islamic Education in Ghana: interview record",
@@ -36647,7 +36677,9 @@
       "pageUrl": "https://aodl.org/islamictolerance/seculareducation/object/173-642-60/b/",
       "canEmbed": false,
       "license": "For educational use only.",
-      "relatedIds": [],
+      "relatedIds": [
+        "flm-muslim"
+      ],
       "sources": [
         {
           "title": "Transformations in Islamic Education in Ghana: interview record",
@@ -36686,7 +36718,9 @@
       "pageUrl": "https://aodl.org/islamictolerance/seculareducation/object/173-642-57/b/",
       "canEmbed": false,
       "license": "For educational use only.",
-      "relatedIds": [],
+      "relatedIds": [
+        "flm-muslim"
+      ],
       "sources": [
         {
           "title": "Transformations in Islamic Education in Ghana: interview record",
@@ -38384,7 +38418,8 @@
       "relatedIds": [
         "plc-bukom-boxing-arena",
         "plc-jamestown-usshertown",
-        "pln-accra"
+        "pln-accra",
+        "nbh-bukom"
       ],
       "sources": [
         {
@@ -38936,7 +38971,8 @@
       "license": "University of Brighton. All rights reserved; free to watch on its official YouTube channel.",
       "relatedIds": [
         "kng-la",
-        "pln-accra"
+        "pln-accra",
+        "scn-afrogallonism"
       ],
       "sources": [
         {
@@ -38953,7 +38989,13 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "url": "https://ghanacommons.org/recordings/brighton-serge-clottey-2018/"
+      "url": "https://ghanacommons.org/recordings/brighton-serge-clottey-2018/",
+      "linkedFrom": {
+        "related": [
+          "scn-golokal",
+          "scn-afrogallonism"
+        ]
+      }
     },
     {
       "id": "rec-camh-amoako-boafo-2022",
@@ -39061,7 +39103,10 @@
         "mus-kwesi-arthur",
         "mus-asakaa",
         "pln-kumasi",
-        "mus-yaw-tog"
+        "mus-yaw-tog",
+        "mus-jay-bahd",
+        "mus-city-boy",
+        "mus-reggie-osei"
       ],
       "sources": [
         {
@@ -39098,6 +39143,11 @@
           "mus-asakaa",
           "mus-yaw-tog",
           "mus-okenneth",
+          "mus-asakaa-boys",
+          "mus-reggie-osei",
+          "mus-jay-bahd",
+          "mus-city-boy",
+          "mus-akatafoc",
           "sch-opoku-ware-school"
         ]
       }
@@ -40001,7 +40051,8 @@
         "cus-ghana-ramadan",
         "cus-ghana-jumuah",
         "pln-bantama",
-        "lng-ghanaian-english"
+        "lng-ghanaian-english",
+        "nbh-bantama"
       ],
       "sources": [
         {
@@ -40106,7 +40157,8 @@
         "cus-ghana-ramadan",
         "plc-kumasi-central-mosque",
         "cus-hausa-zongo-sallah",
-        "kng-sarkin-zongo"
+        "kng-sarkin-zongo",
+        "flm-muslim"
       ],
       "sources": [
         {
@@ -40381,6 +40433,7 @@
       "url": "https://ghanacommons.org/recordings/atwea-prayer-songs-2025/",
       "linkedFrom": {
         "related": [
+          "rec-aporee-atwea-turacos-prayer-songs-2025",
           "cus-prayer-camps"
         ]
       }
@@ -41966,7 +42019,8 @@
       "url": "https://ghanacommons.org/recordings/2015-icaca-oguaa-asafo-sounds/",
       "linkedFrom": {
         "related": [
-          "kng-asafo"
+          "kng-asafo",
+          "nbh-cape-coast-asafo-quarters"
         ]
       }
     },
@@ -43081,7 +43135,8 @@
         "flm-hand-painted-movie-posters",
         "flm-stoger",
         "flm-heavy-j",
-        "pln-accra"
+        "pln-accra",
+        "flm-da-jasper"
       ],
       "url": "https://ghanacommons.org/recordings/2019-short-wave-daniel-anum-jasper/",
       "linkedFrom": {
@@ -45750,7 +45805,8 @@
       "linkedFrom": {
         "related": [
           "nat-lake-volta",
-          "his-akosombo-dam-1966"
+          "his-akosombo-dam-1966",
+          "nbh-volta-resettlement-towns"
         ]
       }
     },
@@ -47663,7 +47719,8 @@
         "mus-reggie-rockstone",
         "mus-hiplife",
         "mus-makaa-maka",
-        "pln-accra"
+        "pln-accra",
+        "mus-reggie-osei"
       ],
       "sources": [
         {
@@ -49165,7 +49222,8 @@
         "mus-dance-band-highlife",
         "mus-highlife",
         "pln-jamestown",
-        "pln-accra"
+        "pln-accra",
+        "nbh-james-town"
       ],
       "sources": [
         {
@@ -49336,7 +49394,8 @@
         "mus-dance-band-highlife",
         "mus-highlife",
         "pln-ussher-town",
-        "pln-accra"
+        "pln-accra",
+        "nbh-usshertown"
       ],
       "sources": [
         {
@@ -49762,7 +49821,8 @@
       "canEmbed": true,
       "license": "Soundway Records. All rights reserved; free to play on the label's YouTube channel.",
       "relatedIds": [
-        "mus-afro-rock"
+        "mus-afro-rock",
+        "mus-hedzoleh-soundz"
       ],
       "sources": [
         {
@@ -49775,7 +49835,8 @@
       "url": "https://ghanacommons.org/recordings/soundway-hedzoleh-soundz-hedzoleh/",
       "linkedFrom": {
         "related": [
-          "mus-afro-rock"
+          "mus-afro-rock",
+          "mus-hedzoleh-soundz"
         ]
       }
     },
@@ -50531,7 +50592,9 @@
         "mus-king-ayisoba",
         "mus-kologo",
         "rec-king-ayisoba-batakari-2020",
-        "fest-batakari-festival"
+        "fest-batakari-festival",
+        "mus-francis-ayamga",
+        "mus-top-link-studio"
       ],
       "sources": [
         {
@@ -50833,6 +50896,8 @@
       "url": "https://ghanacommons.org/recordings/aporee-tutu-street-sound-system-2025/",
       "linkedFrom": {
         "related": [
+          "rec-aporee-tutu-public-information-system-2025",
+          "rec-aporee-tutu-street-shop-radio-2025",
           "mus-reggae-dancehall"
         ]
       }
@@ -53049,7 +53114,8 @@
       "url": "https://ghanacommons.org/recordings/1944-achimota-film/",
       "linkedFrom": {
         "related": [
-          "sch-achimota-school"
+          "sch-achimota-school",
+          "nbh-achimota"
         ]
       }
     },
@@ -54171,7 +54237,8 @@
         }
       ],
       "relatedIds": [
-        "sch-university-for-development-studies"
+        "sch-university-for-development-studies",
+        "flm-muslim"
       ],
       "url": "https://ghanacommons.org/recordings/2026-uds-iftar-quran-recitation/",
       "linkedFrom": {
@@ -54208,7 +54275,8 @@
         }
       ],
       "relatedIds": [
-        "sch-university-for-development-studies"
+        "sch-university-for-development-studies",
+        "flm-muslim"
       ],
       "url": "https://ghanacommons.org/recordings/2026-uds-iftar-leadership-talk/",
       "linkedFrom": {
@@ -55123,7 +55191,8 @@
         "rhy-atsiagbekor",
         "dir-ghana-dance-ensemble",
         "pln-burma-camp",
-        "pln-accra"
+        "pln-accra",
+        "nbh-cantonments-burma-camp"
       ],
       "sources": [
         {
@@ -57391,7 +57460,8 @@
       "license": "ChannelOne TV. All rights reserved; free to watch on its official YouTube channel.",
       "relatedIds": [
         "flm-palladium-cinema",
-        "pln-jamestown"
+        "pln-jamestown",
+        "nbh-james-town"
       ],
       "sources": [
         {
@@ -59110,7 +59180,8 @@
       "relatedIds": [
         "crf-stool-carving",
         "pln-achimota",
-        "pln-accra"
+        "pln-accra",
+        "nbh-achimota"
       ],
       "sources": [
         {
@@ -62508,7 +62579,8 @@
       "relatedIds": [
         "prv-twi-abusua-do-funu",
         "mus-guitar-band-highlife",
-        "kng-asante"
+        "kng-asante",
+        "trn-slogan-abusua-do-funu"
       ],
       "sources": [
         {
@@ -62551,7 +62623,8 @@
         "prv-twi-suro-nea-oben",
         "mus-nana-ampadu",
         "mus-african-brothers",
-        "lif-nana-ampadu"
+        "lif-nana-ampadu",
+        "trn-slogan-suro-nea-oben-wo"
       ],
       "sources": [
         {
@@ -62586,7 +62659,8 @@
       "canEmbed": true,
       "license": "Arion. All rights reserved; free to play on the album's YouTube topic channel.",
       "relatedIds": [
-        "prv-twi-otan-aduru"
+        "prv-twi-otan-aduru",
+        "dia-cudjoe"
       ],
       "sources": [
         {
@@ -62658,7 +62732,8 @@
       "canEmbed": true,
       "license": "Kwaku Acheampong. All rights reserved; free to play on the artist's official YouTube channel.",
       "relatedIds": [
-        "prv-fan-dua-kor"
+        "prv-fan-dua-kor",
+        "dia-prince-klaas"
       ],
       "sources": [
         {
@@ -62718,6 +62793,1915 @@
           "mus-adane-best"
         ]
       }
+    },
+    {
+      "id": "rec-aporee-kejetia-market-kumasi-2014",
+      "title": "Kejetia market, Kumasi, 2014",
+      "kind": "field recording",
+      "medium": "audio",
+      "date": "2014-09-13",
+      "place": "Kejetia, Kumasi",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [
+        "ppl-asante"
+      ],
+      "people": [
+        {
+          "name": "audiblediner",
+          "role": "recordist"
+        }
+      ],
+      "duration": "17:02",
+      "summary": "Seventeen minutes of sound from Kejetia market in Kumasi, recorded on 13 September 2014 and pinned to Antoa Road on the Radio Aporee map. The recordist titled it Keyjetai Market and named the file Kumasi Central Market, and left no other notes.",
+      "holder": "Internet Archive (Radio Aporee)",
+      "pageUrl": "https://archive.org/details/aporee_25257_29290",
+      "mediaUrl": "https://archive.org/download/aporee_25257_29290/140913KumasiCentralMarket.mp3",
+      "embedUrl": "https://archive.org/embed/aporee_25257_29290",
+      "canEmbed": true,
+      "license": "CC BY-NC 3.0",
+      "relatedIds": [
+        "plc-kejetia-market",
+        "pln-kejetia",
+        "trn-kejetia-station",
+        "pln-kumasi"
+      ],
+      "sources": [
+        {
+          "title": "Kumasi, Ghana - Keyjetai Market",
+          "institution": "Internet Archive (Radio Aporee)",
+          "url": "https://archive.org/details/aporee_25257_29290",
+          "year": "2014",
+          "license": "CC BY-NC 3.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/aporee-kejetia-market-kumasi-2014/"
+    },
+    {
+      "id": "rec-aporee-accra-taxi-ebola-message-2014",
+      "title": "In a taxi near Accra airport, with an Ebola warning on the radio",
+      "kind": "field recording",
+      "medium": "audio",
+      "date": "2014-08-27",
+      "place": "Legon East Road, Accra",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "audiblediner",
+          "role": "recordist"
+        }
+      ],
+      "duration": "04:30",
+      "summary": "Four and a half minutes inside a taxi stuck in traffic near Accra's airport in August 2014. Near the end the taxi's radio plays an announcement from the Ministry of Health warning listeners about Ebola. The recordist used a Sony PCM-M10 and evened out the level after changing the microphone sensitivity halfway through.",
+      "holder": "Internet Archive (Radio Aporee)",
+      "pageUrl": "https://archive.org/details/aporee_25055_29055",
+      "mediaUrl": "https://archive.org/download/aporee_25055_29055/140827AccraTaxiRideEbolaMsg.mp3",
+      "embedUrl": "https://archive.org/embed/aporee_25055_29055",
+      "canEmbed": true,
+      "license": "CC BY 3.0",
+      "relatedIds": [
+        "pln-accra",
+        "pln-legon"
+      ],
+      "sources": [
+        {
+          "title": "Airport City, Accra, Ghana - In a taxi",
+          "institution": "Internet Archive (Radio Aporee)",
+          "url": "https://archive.org/details/aporee_25055_29055",
+          "year": "2014",
+          "license": "CC BY 3.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/aporee-accra-taxi-ebola-message-2014/"
+    },
+    {
+      "id": "rec-aporee-tutu-public-information-system-2025",
+      "title": "The public information speaker at Tutu at dusk",
+      "kind": "field recording",
+      "medium": "audio",
+      "date": "2025-08-19",
+      "place": "Tutu, Akuapem",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-akuapem"
+      ],
+      "people": [
+        {
+          "name": "Massimo Carozzi",
+          "role": "recordist"
+        }
+      ],
+      "duration": "11:35",
+      "summary": "At dusk a loudspeaker on a tall pylon in Tutu broadcasts public service announcements and health information to the town. Massimo Carozzi recorded it for Unfolding Cultural Heritage, a cooperation project between the Greater Accra Region and Salento in Italy.",
+      "holder": "Internet Archive (Radio Aporee)",
+      "pageUrl": "https://archive.org/details/aporee_69314_80638",
+      "mediaUrl": "https://archive.org/download/aporee_69314_80638/553336N009155WPublicInformationSystem.mp3",
+      "embedUrl": "https://archive.org/embed/aporee_69314_80638",
+      "canEmbed": true,
+      "license": "Public Domain Mark 1.0",
+      "relatedIds": [
+        "kng-akuapem",
+        "rec-aporee-tutu-street-sound-system-2025",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "Public Information System - VRRV+WVX, Tutu, Ghana",
+          "institution": "Internet Archive (Radio Aporee)",
+          "url": "https://archive.org/details/aporee_69314_80638",
+          "year": "2025",
+          "license": "Public Domain Mark 1.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/aporee-tutu-public-information-system-2025/"
+    },
+    {
+      "id": "rec-aporee-tutu-playing-dame-2025",
+      "title": "Playing draughts under a canopy at Tutu",
+      "kind": "field recording",
+      "medium": "audio",
+      "date": "2025-08-16",
+      "place": "Tutu, Akuapem",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-akuapem"
+      ],
+      "people": [
+        {
+          "name": "Massimo Carozzi",
+          "role": "recordist"
+        }
+      ],
+      "duration": "03:08",
+      "summary": "Three minutes of people playing draughts, which Ghanaians call dame, under a canopy in Tutu on an August afternoon in 2025: the clack of pieces, talk and laughter. Massimo Carozzi recorded it for Unfolding Cultural Heritage, a cooperation project between the Greater Accra Region and Salento in Italy.",
+      "holder": "Internet Archive (Radio Aporee)",
+      "pageUrl": "https://archive.org/details/aporee_69281_80540",
+      "mediaUrl": "https://archive.org/download/aporee_69281_80540/553336N009155Wplayingcheckers.mp3",
+      "embedUrl": "https://archive.org/embed/aporee_69281_80540",
+      "canEmbed": true,
+      "license": "Public Domain Mark 1.0",
+      "relatedIds": [
+        "gam-dame",
+        "kng-akuapem",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "Playing checkers - VRRV+WVX, Tutu, Ghana",
+          "institution": "Internet Archive (Radio Aporee)",
+          "url": "https://archive.org/details/aporee_69281_80540",
+          "year": "2025",
+          "license": "Public Domain Mark 1.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/aporee-tutu-playing-dame-2025/"
+    },
+    {
+      "id": "rec-aporee-tutu-street-shop-radio-2025",
+      "title": "Music from a street shop's radio at Tutu",
+      "kind": "field recording",
+      "medium": "audio",
+      "date": "2025-08-16",
+      "place": "Tutu, Akuapem",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-akuapem"
+      ],
+      "people": [
+        {
+          "name": "Massimo Carozzi",
+          "role": "recordist"
+        }
+      ],
+      "duration": "02:04",
+      "summary": "Two minutes of music played loud from a small street shop in Tutu. Massimo Carozzi recorded it for Unfolding Cultural Heritage, a cooperation project between the Greater Accra Region and Salento in Italy.",
+      "holder": "Internet Archive (Radio Aporee)",
+      "pageUrl": "https://archive.org/details/aporee_69279_80538",
+      "mediaUrl": "https://archive.org/download/aporee_69279_80538/553322N009127Wstreetshopwithradio.mp3",
+      "embedUrl": "https://archive.org/embed/aporee_69279_80538",
+      "canEmbed": true,
+      "license": "Public Domain Mark 1.0",
+      "relatedIds": [
+        "rec-aporee-tutu-street-sound-system-2025",
+        "kng-akuapem",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "Street shop with radio - VRRV+WVX, Tutu, Ghana",
+          "institution": "Internet Archive (Radio Aporee)",
+          "url": "https://archive.org/details/aporee_69279_80538",
+          "year": "2025",
+          "license": "Public Domain Mark 1.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/aporee-tutu-street-shop-radio-2025/"
+    },
+    {
+      "id": "rec-aporee-tutu-chopping-cassava-2025",
+      "title": "Women and children chopping cassava at Tutu",
+      "kind": "field recording",
+      "medium": "audio",
+      "date": "2025-08-16",
+      "place": "Tutu, Akuapem",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-akuapem"
+      ],
+      "people": [
+        {
+          "name": "Massimo Carozzi",
+          "role": "recordist"
+        }
+      ],
+      "duration": "03:59",
+      "summary": "Four minutes of women and children cutting up cassava on Palace Street in Tutu around midday, with their voices over the knife strokes. Massimo Carozzi recorded it for Unfolding Cultural Heritage, a cooperation project between the Greater Accra Region and Salento in Italy.",
+      "holder": "Internet Archive (Radio Aporee)",
+      "pageUrl": "https://archive.org/details/aporee_69278_80537",
+      "mediaUrl": "https://archive.org/download/aporee_69278_80537/553347N009130Wwomenandkidschoppingkassava.mp3",
+      "embedUrl": "https://archive.org/embed/aporee_69278_80537",
+      "canEmbed": true,
+      "license": "Public Domain Mark 1.0",
+      "relatedIds": [
+        "food-cassava",
+        "kng-akuapem",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "Women and kids chopping kassava - Tutu, Ghana",
+          "institution": "Internet Archive (Radio Aporee)",
+          "url": "https://archive.org/details/aporee_69278_80537",
+          "year": "2025",
+          "license": "Public Domain Mark 1.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/aporee-tutu-chopping-cassava-2025/"
+    },
+    {
+      "id": "rec-aporee-tutu-kwasi-asiedu-house-2025",
+      "title": "Afternoon at the house of Abusua Panyin Kwasi Asiedu, Tutu",
+      "kind": "field recording",
+      "medium": "audio",
+      "date": "2025-08-16",
+      "place": "Tutu, Akuapem",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-akuapem"
+      ],
+      "people": [
+        {
+          "name": "Massimo Carozzi",
+          "role": "recordist"
+        }
+      ],
+      "duration": "03:27",
+      "summary": "The sound of the house of the family head Kwasi Asiedu in Tutu on an August afternoon: a radio playing music, children at play and people at work on flour. Massimo Carozzi recorded it for Unfolding Cultural Heritage, a cooperation project between the Greater Accra Region and Salento in Italy.",
+      "holder": "Internet Archive (Radio Aporee)",
+      "pageUrl": "https://archive.org/details/aporee_69302_80626",
+      "mediaUrl": "https://archive.org/download/aporee_69302_80626/553363N009146WAbusuaPanyinKwasiAsieduhouseambience.mp3",
+      "embedUrl": "https://archive.org/embed/aporee_69302_80626",
+      "canEmbed": true,
+      "license": "CC BY-NC-ND 3.0",
+      "relatedIds": [
+        "rec-tutu-mmabaahemea",
+        "kng-akuapem",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "Abusua Panyin Kwasi Asiedu house ambience - Tutu, Ghana",
+          "institution": "Internet Archive (Radio Aporee)",
+          "url": "https://archive.org/details/aporee_69302_80626",
+          "year": "2025",
+          "license": "CC BY-NC-ND 3.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/aporee-tutu-kwasi-asiedu-house-2025/"
+    },
+    {
+      "id": "rec-aporee-tutu-ampofo-house-alley-2025",
+      "title": "The alley by Dr Ampofo's house at Tutu, after midnight",
+      "kind": "field recording",
+      "medium": "audio",
+      "date": "2025-08-16",
+      "place": "Tutu, Akuapem",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-akuapem"
+      ],
+      "people": [
+        {
+          "name": "Massimo Carozzi",
+          "role": "recordist"
+        }
+      ],
+      "duration": "03:19",
+      "summary": "Three minutes recorded just after midnight in the alley in front of the house of Dr Ampofo in Tutu, whom the recordist calls a heart doctor. Massimo Carozzi recorded it for Unfolding Cultural Heritage, a cooperation project between the Greater Accra Region and Salento in Italy.",
+      "holder": "Internet Archive (Radio Aporee)",
+      "pageUrl": "https://archive.org/details/aporee_69277_80536",
+      "mediaUrl": "https://archive.org/download/aporee_69277_80536/553338N009108WDoctorAmpofoHousealleyambience.mp3",
+      "embedUrl": "https://archive.org/embed/aporee_69277_80536",
+      "canEmbed": true,
+      "license": "Public Domain Mark 1.0",
+      "relatedIds": [
+        "rec-tutu-ampofo-herbal-centre",
+        "kng-akuapem",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "Doctor Ampofo House alley ambience - Tutu, Ghana",
+          "institution": "Internet Archive (Radio Aporee)",
+          "url": "https://archive.org/details/aporee_69277_80536",
+          "year": "2025",
+          "license": "Public Domain Mark 1.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/aporee-tutu-ampofo-house-alley-2025/"
+    },
+    {
+      "id": "rec-aporee-tutu-krobon-tree-evening-2025",
+      "title": "Evening by the Krobon tree at Tutu",
+      "kind": "field recording",
+      "medium": "audio",
+      "date": "2025-08-20",
+      "place": "Tutu, Akuapem",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [
+        "ppl-akuapem"
+      ],
+      "people": [
+        {
+          "name": "Massimo Carozzi",
+          "role": "recordist"
+        }
+      ],
+      "duration": "04:26",
+      "summary": "Four and a half minutes of evening sound beside the Krobon tree on the N4 road through Tutu, recorded at six o'clock on 20 August 2025. The tree's story is told in a separate recording from the same project. Massimo Carozzi recorded it for Unfolding Cultural Heritage, a cooperation project between the Greater Accra Region and Salento in Italy.",
+      "holder": "Internet Archive (Radio Aporee)",
+      "pageUrl": "https://archive.org/details/aporee_69329_80689",
+      "mediaUrl": "https://archive.org/download/aporee_69329_80689/KrobonTree.mp3",
+      "embedUrl": "https://archive.org/embed/aporee_69329_80689",
+      "canEmbed": true,
+      "license": "Public Domain Mark 1.0",
+      "relatedIds": [
+        "rec-tutu-krobon-tree",
+        "kng-akuapem",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "Krobon Tree - VRRW+PWH, Tutu, Ghana",
+          "institution": "Internet Archive (Radio Aporee)",
+          "url": "https://archive.org/details/aporee_69329_80689",
+          "year": "2025",
+          "license": "Public Domain Mark 1.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/aporee-tutu-krobon-tree-evening-2025/"
+    },
+    {
+      "id": "rec-aporee-koforidua-trom-afternoon-2022",
+      "title": "A calm afternoon in Trom, Koforidua",
+      "kind": "field recording",
+      "medium": "audio",
+      "date": "2022-04-22",
+      "place": "Trom, Koforidua",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Samuel Kudjodzi",
+          "role": "recordist"
+        }
+      ],
+      "duration": "07:21",
+      "summary": "Seven minutes of a quiet April afternoon in the Trom neighbourhood of Koforidua: birds, wind, frogs and toads, and the people of the neighbourhood going about their day. Samuel Kudjodzi, an acoustic ecologist now based in Germany, recorded it binaurally and asks listeners to wear headphones.",
+      "holder": "Internet Archive (Radio Aporee)",
+      "pageUrl": "https://archive.org/details/aporee_59186_67915",
+      "mediaUrl": "https://archive.org/download/aporee_59186_67915/AcalmafternooninaneighborhoodGhanaBinaural.mp3",
+      "embedUrl": "https://archive.org/embed/aporee_59186_67915",
+      "canEmbed": true,
+      "license": "Public Domain Mark 1.0",
+      "relatedIds": [
+        "pln-koforidua",
+        "kng-new-juaben"
+      ],
+      "sources": [
+        {
+          "title": "3Q36+4M Koforidua, Ghana - A calm afternoon in a neighborhood Ghana",
+          "institution": "Internet Archive (Radio Aporee)",
+          "url": "https://archive.org/details/aporee_59186_67915",
+          "year": "2022",
+          "license": "Public Domain Mark 1.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/aporee-koforidua-trom-afternoon-2022/"
+    },
+    {
+      "id": "rec-aporee-koforidua-carpenter-2022",
+      "title": "Birds and a carpenter's hammer at midday, Koforidua",
+      "kind": "field recording",
+      "medium": "audio",
+      "date": "2022-03-27",
+      "place": "Koforidua",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Samuel Kudjodzi",
+          "role": "recordist"
+        }
+      ],
+      "duration": "02:04",
+      "summary": "Two minutes of midday in a Koforidua neighbourhood, with birds singing over a carpenter's hammering and voices in the distance. Samuel Kudjodzi recorded it binaurally in March 2022.",
+      "holder": "Internet Archive (Radio Aporee)",
+      "pageUrl": "https://archive.org/details/aporee_61721_71007",
+      "mediaUrl": "https://archive.org/download/aporee_61721_71007/BirdsandaCarpenterGhana.mp3",
+      "embedUrl": "https://archive.org/embed/aporee_61721_71007",
+      "canEmbed": true,
+      "license": "Public Domain Mark 1.0",
+      "relatedIds": [
+        "pln-koforidua",
+        "kng-new-juaben"
+      ],
+      "sources": [
+        {
+          "title": "Birds and a hammering Carpenter, Ghana - Binaural",
+          "institution": "Internet Archive (Radio Aporee)",
+          "url": "https://archive.org/details/aporee_61721_71007",
+          "year": "2022",
+          "license": "Public Domain Mark 1.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/aporee-koforidua-carpenter-2022/"
+    },
+    {
+      "id": "rec-aporee-koforidua-roosters-noon-2022",
+      "title": "Roosters, birds and clicking frogs at noon, Koforidua",
+      "kind": "field recording",
+      "medium": "audio",
+      "date": "2022-03-17",
+      "place": "Koforidua",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Samuel Kudjodzi",
+          "role": "recordist"
+        }
+      ],
+      "duration": "03:15",
+      "summary": "Three minutes of noon in the same Koforidua neighbourhood: crowing roosters, birdsong, clicking frogs and a little human activity. Samuel Kudjodzi recorded it binaurally in March 2022.",
+      "holder": "Internet Archive (Radio Aporee)",
+      "pageUrl": "https://archive.org/details/aporee_61721_71008",
+      "mediaUrl": "https://archive.org/download/aporee_61721_71008/BirdsFrogsandaCockerellatNoonGhana.mp3",
+      "embedUrl": "https://archive.org/embed/aporee_61721_71008",
+      "canEmbed": true,
+      "license": "Public Domain Mark 1.0",
+      "relatedIds": [
+        "pln-koforidua",
+        "kng-new-juaben"
+      ],
+      "sources": [
+        {
+          "title": "Winds, Birds, Clicking Frogs and loud Roosters at Noon, Ghana - Binaural",
+          "institution": "Internet Archive (Radio Aporee)",
+          "url": "https://archive.org/details/aporee_61721_71008",
+          "year": "2022",
+          "license": "Public Domain Mark 1.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/aporee-koforidua-roosters-noon-2022/"
+    },
+    {
+      "id": "rec-aporee-koforidua-rain-under-roof-2022",
+      "title": "Tropical rain and thunder under a roof, Koforidua",
+      "kind": "field recording",
+      "medium": "audio",
+      "date": "2022-08-06",
+      "place": "Koforidua",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Samuel Kudjodzi",
+          "role": "recordist"
+        }
+      ],
+      "duration": "15:31",
+      "summary": "Fifteen minutes of a midday downpour with thunder, heard from inside a room in Koforidua in August 2022. The recordist notes that the room's own acoustics make it sound close and roomy.",
+      "holder": "Internet Archive (Radio Aporee)",
+      "pageUrl": "https://archive.org/details/aporee_61722_71009",
+      "mediaUrl": "https://archive.org/download/aporee_61722_71009/TropicalRainsandThundersunderaRoofGhanaBinaural.mp3",
+      "embedUrl": "https://archive.org/embed/aporee_61722_71009",
+      "canEmbed": true,
+      "license": "Public Domain Mark 1.0",
+      "relatedIds": [
+        "pln-koforidua",
+        "kng-new-juaben"
+      ],
+      "sources": [
+        {
+          "title": "Tropical Rains and Thunders under a Roof, Ghana - Binaural",
+          "institution": "Internet Archive (Radio Aporee)",
+          "url": "https://archive.org/details/aporee_61722_71009",
+          "year": "2022",
+          "license": "Public Domain Mark 1.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/aporee-koforidua-rain-under-roof-2022/"
+    },
+    {
+      "id": "rec-aporee-koforidua-bonya-night-2021",
+      "title": "Night in Bonya, Koforidua",
+      "kind": "field recording",
+      "medium": "audio",
+      "date": "2021-08-20",
+      "place": "Bonya Road, Koforidua",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Samuel Kudjodzi",
+          "role": "recordist"
+        }
+      ],
+      "duration": "01:35",
+      "summary": "A minute and a half of night on Bonya Road in Koforidua in August 2021: insects and toads not yet identified, voices near and far, and engines passing. Samuel Kudjodzi made it for bioscience research on the area.",
+      "holder": "Internet Archive (Radio Aporee)",
+      "pageUrl": "https://archive.org/details/aporee_57057_65264",
+      "mediaUrl": "https://archive.org/download/aporee_57057_65264/BonyaSoundscapeGhana.mp3",
+      "embedUrl": "https://archive.org/embed/aporee_57057_65264",
+      "canEmbed": true,
+      "license": "CC BY-SA 3.0",
+      "relatedIds": [
+        "pln-koforidua",
+        "kng-new-juaben"
+      ],
+      "sources": [
+        {
+          "title": "Suburban Ghana, Bonya, 2021. *Binaural",
+          "institution": "Internet Archive (Radio Aporee)",
+          "url": "https://archive.org/details/aporee_57057_65264",
+          "year": "2021",
+          "license": "CC BY-SA 3.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/aporee-koforidua-bonya-night-2021/"
+    },
+    {
+      "id": "rec-aporee-koforidua-pantoase-night-2022",
+      "title": "Night in Pantoase, Koforidua",
+      "kind": "field recording",
+      "medium": "audio",
+      "date": "2022-03-06",
+      "place": "Pantoase, Koforidua",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Samuel Kudjodzi",
+          "role": "recordist"
+        }
+      ],
+      "duration": "02:25",
+      "summary": "Night sounds of the Pantoase suburb of Koforidua between eight and nine in the evening in March 2022. Samuel Kudjodzi made it to keep a memory of the place, because the area is changing quickly as new buildings go up.",
+      "holder": "Internet Archive (Radio Aporee)",
+      "pageUrl": "https://archive.org/details/aporee_57737_66103",
+      "mediaUrl": "https://archive.org/download/aporee_57737_66103/PantoaseGhanaSoundscapeFullFrequency.mp3",
+      "embedUrl": "https://archive.org/embed/aporee_57737_66103",
+      "canEmbed": true,
+      "license": "Public Domain Mark 1.0",
+      "relatedIds": [
+        "pln-koforidua",
+        "kng-new-juaben"
+      ],
+      "sources": [
+        {
+          "title": "Suburban Ghana, Pantoase, 2022. *Binaural",
+          "institution": "Internet Archive (Radio Aporee)",
+          "url": "https://archive.org/details/aporee_57737_66103",
+          "year": "2022",
+          "license": "Public Domain Mark 1.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/aporee-koforidua-pantoase-night-2022/"
+    },
+    {
+      "id": "rec-aporee-koforidua-night-frogs-2022",
+      "title": "Frogs on an April night, Koforidua",
+      "kind": "field recording",
+      "medium": "audio",
+      "date": "2022-04-19",
+      "place": "Koforidua",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Samuel Kudjodzi",
+          "role": "recordist"
+        }
+      ],
+      "duration": "10:28",
+      "summary": "Ten minutes of frogs and toads calling in a Koforidua suburb between ten and midnight, made for soundscape ecology research and an exhibition. The recordist identified Hemisus marmoratus, Afrixalus dorsalis and Sclerophrys maculata, with two more species still to name.",
+      "holder": "Internet Archive (Radio Aporee)",
+      "pageUrl": "https://archive.org/details/aporee_59187_67920",
+      "mediaUrl": "https://archive.org/download/aporee_59187_67920/SuburbanGhanaSoundscapes1.mp3",
+      "embedUrl": "https://archive.org/embed/aporee_59187_67920",
+      "canEmbed": true,
+      "license": "CC BY 3.0",
+      "relatedIds": [
+        "pln-koforidua",
+        "kng-new-juaben"
+      ],
+      "sources": [
+        {
+          "title": "3Q36+4M Koforidua, Ghana - Suburban Ghana Soundscapes 1",
+          "institution": "Internet Archive (Radio Aporee)",
+          "url": "https://archive.org/details/aporee_59187_67920",
+          "year": "2022",
+          "license": "CC BY 3.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/aporee-koforidua-night-frogs-2022/"
+    },
+    {
+      "id": "rec-aporee-koforidua-dawn-chorus-2025",
+      "title": "Dawn chorus at Koforidua, 2025",
+      "kind": "field recording",
+      "medium": "audio",
+      "date": "2025-03-31",
+      "place": "Koforidua",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Emmanuel Baffoe",
+          "role": "recordist"
+        },
+        {
+          "name": "Samuel Kudjodzi",
+          "role": "mentor"
+        }
+      ],
+      "duration": "01:34",
+      "summary": "A dawn chorus recorded at twenty-five past five near the Adom event centre in Koforidua for the 2025 dawn chorus project of BIOTOPIA in Munich. Emmanuel Baffoe made it while training under Samuel Kudjodzi in the field recording programme of the Center for Soundscape Ecology and Multimedia, Ghana, which earth.fm equipped.",
+      "holder": "Internet Archive (Radio Aporee)",
+      "pageUrl": "https://archive.org/details/aporee_67183_77721",
+      "mediaUrl": "https://archive.org/download/aporee_67183_77721/DawnChorusGhana2025Recording.mp3",
+      "embedUrl": "https://archive.org/embed/aporee_67183_77721",
+      "canEmbed": true,
+      "license": "Public Domain Mark 1.0",
+      "relatedIds": [
+        "pln-koforidua",
+        "kng-new-juaben"
+      ],
+      "sources": [
+        {
+          "title": "Dawn Chorus Ghana 2025 Recording",
+          "institution": "Internet Archive (Radio Aporee)",
+          "url": "https://archive.org/details/aporee_67183_77721",
+          "year": "2025",
+          "license": "Public Domain Mark 1.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/aporee-koforidua-dawn-chorus-2025/",
+      "linkedFrom": {
+        "related": [
+          "rec-aporee-apenkwa-dawn-chorus-2025"
+        ]
+      }
+    },
+    {
+      "id": "rec-aporee-apenkwa-dawn-chorus-2025",
+      "title": "Dawn chorus at Apenkwa last stop, Koforidua",
+      "kind": "field recording",
+      "medium": "audio",
+      "date": "2025-04-09",
+      "place": "Apenkwa, Koforidua",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Emmanuel Baffoe",
+          "role": "recordist"
+        },
+        {
+          "name": "Samuel Kudjodzi",
+          "role": "mentor"
+        }
+      ],
+      "duration": "02:09",
+      "summary": "Two minutes of dawn at Apenkwa last stop in Koforidua, recorded at quarter past five in April 2025. Emmanuel Baffoe made it for the BIOTOPIA dawn chorus project while training with Samuel Kudjodzi.",
+      "holder": "Internet Archive (Radio Aporee)",
+      "pageUrl": "https://archive.org/details/aporee_67204_77743",
+      "mediaUrl": "https://archive.org/download/aporee_67204_77743/ApenkwaDawnChorus2025RecordingGhana.mp3",
+      "embedUrl": "https://archive.org/embed/aporee_67204_77743",
+      "canEmbed": true,
+      "license": "Public Domain Mark 1.0",
+      "relatedIds": [
+        "pln-koforidua",
+        "rec-aporee-koforidua-dawn-chorus-2025",
+        "kng-new-juaben"
+      ],
+      "sources": [
+        {
+          "title": "Apenkwa Dawn Chorus 2025 Recording, Ghana",
+          "institution": "Internet Archive (Radio Aporee)",
+          "url": "https://archive.org/details/aporee_67204_77743",
+          "year": "2025",
+          "license": "Public Domain Mark 1.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/aporee-apenkwa-dawn-chorus-2025/"
+    },
+    {
+      "id": "rec-aporee-atwea-turacos-prayer-songs-2025",
+      "title": "Turacos and distant prayer songs in the Atwea forest",
+      "kind": "field recording",
+      "medium": "audio",
+      "date": "2025-02-06",
+      "place": "Atwea, Sekyere Central",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Emmanuel Baffoe",
+          "role": "recordist"
+        },
+        {
+          "name": "Samuel Kudjodzi",
+          "role": "mentor"
+        }
+      ],
+      "duration": "14:33",
+      "summary": "Fourteen minutes on the forest floor of the Atwea hills at dawn: turacos, insects, wind, and far off the voices and songs of people praying. The Atwea mountains in the Sekyere Central District are known for their prayer camps, which draw Christians from Ghana and from across Africa. Emmanuel Baffoe recorded it, with Samuel Kudjodzi mentoring and mastering.",
+      "holder": "Internet Archive (Radio Aporee)",
+      "pageUrl": "https://archive.org/details/aporee_67264_77821",
+      "mediaUrl": "https://archive.org/download/aporee_67264_77821/TuracossubtleinsectsgentlewindsanddistantvoicesatAtweaForestGhana.mp3",
+      "embedUrl": "https://archive.org/embed/aporee_67264_77821",
+      "canEmbed": true,
+      "license": "Public Domain Mark 1.0",
+      "relatedIds": [
+        "rec-atwea-prayer-songs-2025",
+        "cus-charismatic-prayer-meetings"
+      ],
+      "sources": [
+        {
+          "title": "Turacos, subtle insects, gentle winds, and distant voices at Atwea Forest, Ghana",
+          "institution": "Internet Archive (Radio Aporee)",
+          "url": "https://archive.org/details/aporee_67264_77821",
+          "year": "2025",
+          "license": "Public Domain Mark 1.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/aporee-atwea-turacos-prayer-songs-2025/"
+    },
+    {
+      "id": "rec-aporee-asokore-thunderstorm-2026",
+      "title": "A bird calls through thunder at Asokore Dabiasem",
+      "kind": "field recording",
+      "medium": "audio",
+      "date": "2026-02-14",
+      "place": "Asokore, New Juaben North",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Esther Ocloo",
+          "role": "recordist"
+        },
+        {
+          "name": "Abigail Baffoe",
+          "role": "trainer"
+        },
+        {
+          "name": "Samuel Kudjodzi",
+          "role": "editor"
+        }
+      ],
+      "duration": "02:31",
+      "summary": "A bird calling through rolling thunder, with crickets, at Asokore Dabiasem in February 2026. It is the first field recording by Esther Ocloo, made on the day of her introduction to field recording from Abigail Baffoe, who leads WISEA, a group founded by Samuel Kudjodzi.",
+      "holder": "Internet Archive (Radio Aporee)",
+      "pageUrl": "https://archive.org/details/aporee_73347_85709",
+      "mediaUrl": "https://archive.org/download/aporee_73347_85709/ThunderstormsbirdsandcricketsatAsokoreDabiasemGhana.mp3",
+      "embedUrl": "https://archive.org/embed/aporee_73347_85709",
+      "canEmbed": true,
+      "license": "Public Domain Mark 1.0",
+      "relatedIds": [
+        "lif-esther-ocloo"
+      ],
+      "sources": [
+        {
+          "title": "Thunderstorms, birds and crickets at Asokore Dabiasem, Ghana",
+          "institution": "Internet Archive (Radio Aporee)",
+          "url": "https://archive.org/details/aporee_73347_85709",
+          "year": "2026",
+          "license": "Public Domain Mark 1.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/aporee-asokore-thunderstorm-2026/"
+    },
+    {
+      "id": "rec-aporee-fiapre-wetland-dawn-2026",
+      "title": "Dawn at a wetland in Fiapre",
+      "kind": "field recording",
+      "medium": "audio",
+      "date": "2026-03-13",
+      "place": "Fiapre, Sunyani West",
+      "regionIds": [
+        "reg-bono"
+      ],
+      "peopleIds": [
+        "ppl-bono"
+      ],
+      "people": [
+        {
+          "name": "Nana Afia Afriyie",
+          "role": "recordist"
+        },
+        {
+          "name": "Samuel Kudjodzi",
+          "role": "editor"
+        }
+      ],
+      "duration": "10:00",
+      "summary": "Ten minutes of a calm dawn at a wetland at Bofre Ase in Fiapre: puddle frogs (Phrynobatrachus latifrons), roosters and birds. It is the first field recording of Nana Afia Afriyie, a biological science graduate of the University of Energy and Natural Resources, made as a new member of WISEA.",
+      "holder": "Internet Archive (Radio Aporee)",
+      "pageUrl": "https://archive.org/details/aporee_73359_85934",
+      "mediaUrl": "https://archive.org/download/aporee_73359_85934/WetlandlisteningatdawninFiapreGhana.mp3",
+      "embedUrl": "https://archive.org/embed/aporee_73359_85934",
+      "canEmbed": true,
+      "license": "Public Domain Mark 1.0",
+      "relatedIds": [
+        "pln-fiapre",
+        "pln-sunyani",
+        "sch-university-of-energy-and-natural-resources"
+      ],
+      "sources": [
+        {
+          "title": "Wetland listening at dawn in Fiapre, Ghana",
+          "institution": "Internet Archive (Radio Aporee)",
+          "url": "https://archive.org/details/aporee_73359_85934",
+          "year": "2026",
+          "license": "Public Domain Mark 1.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/aporee-fiapre-wetland-dawn-2026/"
+    },
+    {
+      "id": "rec-freesound-kaneshie-market-taxi",
+      "title": "A taxi ride through Kaneshie market",
+      "kind": "field recording",
+      "medium": "audio",
+      "place": "Mantse Akramah Street, Kaneshie, Accra",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "edvard.rokkan",
+          "role": "recordist"
+        }
+      ],
+      "duration": "03:05",
+      "summary": "Three minutes from the back seat of a taxi with its windows open, moving through Kaneshie market along Mantse Akramah Street in Accra. The recordist used a Zoom H2 and posted it to Freesound in August 2026.",
+      "holder": "Freesound",
+      "pageUrl": "https://freesound.org/people/edvard.rokkan/sounds/868008/",
+      "mediaUrl": "https://cdn.freesound.org/previews/868/868008_19187481-lq.mp3",
+      "embedUrl": "https://freesound.org/embed/sound/iframe/868008/simple/medium/",
+      "canEmbed": true,
+      "license": "CC0 1.0 (public domain dedication)",
+      "relatedIds": [
+        "plc-kaneshie-market",
+        "pln-kaneshie",
+        "trn-kaneshie-station",
+        "nbh-kaneshie",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "Taxi through Kaneshie Market, Accra (Ghana)",
+          "institution": "Freesound",
+          "url": "https://freesound.org/people/edvard.rokkan/sounds/868008/",
+          "year": "2026",
+          "license": "CC0 1.0 (public domain dedication)"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/freesound-kaneshie-market-taxi/"
+    },
+    {
+      "id": "rec-freesound-agbogbloshie-walk-2019",
+      "title": "A walk through the Agbogbloshie scrapyard",
+      "kind": "field recording",
+      "medium": "audio",
+      "place": "Agbogbloshie, Accra",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "ikbenraar",
+          "role": "recordist"
+        }
+      ],
+      "duration": "02:11",
+      "summary": "Two minutes walking through the electronic waste scrapyard at Agbogbloshie in Accra. The uploader posted it in January 2019.",
+      "holder": "Freesound",
+      "pageUrl": "https://freesound.org/people/ikbenraar/sounds/457227/",
+      "mediaUrl": "https://cdn.freesound.org/previews/457/457227_754558-lq.mp3",
+      "embedUrl": "https://freesound.org/embed/sound/iframe/457227/simple/medium/",
+      "canEmbed": true,
+      "license": "CC0 1.0 (public domain dedication)",
+      "relatedIds": [
+        "plc-agbogbloshie-market",
+        "nbh-old-fadama",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "agbogbloshie.aif",
+          "institution": "Freesound",
+          "url": "https://freesound.org/people/ikbenraar/sounds/457227/",
+          "year": "2019",
+          "license": "CC0 1.0 (public domain dedication)"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/freesound-agbogbloshie-walk-2019/"
+    },
+    {
+      "id": "rec-freesound-kumasi-bus-station-megaphone-2016",
+      "title": "A megaphone calls buses for Accra and Tema at a Kumasi station",
+      "kind": "field recording",
+      "medium": "audio",
+      "place": "Kumasi",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "jakubvalenta",
+          "role": "recordist"
+        }
+      ],
+      "duration": "00:53",
+      "summary": "A coach company's worker at a bus station in Kumasi calls out through a megaphone the towns the buses are leaving for, Accra and Tema. The uploader recorded it on an Android phone and posted it in November 2016.",
+      "holder": "Freesound",
+      "pageUrl": "https://freesound.org/people/jakubvalenta/sounds/367174/",
+      "mediaUrl": "https://cdn.freesound.org/previews/367/367174_6744943-lq.mp3",
+      "embedUrl": "https://freesound.org/embed/sound/iframe/367174/simple/medium/",
+      "canEmbed": true,
+      "license": "CC BY 3.0. Credit jakubvalenta and freesound.org.",
+      "relatedIds": [
+        "pln-kumasi",
+        "trn-kejetia-station",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "Ghana bus station megaphone",
+          "institution": "Freesound",
+          "url": "https://freesound.org/people/jakubvalenta/sounds/367174/",
+          "year": "2016",
+          "license": "CC BY 3.0. Credit jakubvalenta and freesound.org."
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/freesound-kumasi-bus-station-megaphone-2016/"
+    },
+    {
+      "id": "rec-freesound-accra-church-preacher-2013",
+      "title": "A preacher in a church in Accra",
+      "kind": "religious service",
+      "medium": "audio",
+      "place": "Accra",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "language": "English",
+      "people": [
+        {
+          "name": "musesdelight",
+          "role": "recordist"
+        }
+      ],
+      "duration": "01:23",
+      "summary": "Under a minute and a half of a Christian preacher in a church in Accra, with a man's voice droning beneath and some wind. The uploader named the file a charismatic preacher and recorded it on an Olympus handheld recorder.",
+      "holder": "Freesound",
+      "pageUrl": "https://freesound.org/people/musesdelight/sounds/193887/",
+      "mediaUrl": "https://cdn.freesound.org/previews/193/193887_2872198-lq.mp3",
+      "embedUrl": "https://freesound.org/embed/sound/iframe/193887/simple/medium/",
+      "canEmbed": true,
+      "license": "CC BY 4.0. Credit musesdelight and freesound.org.",
+      "relatedIds": [
+        "cus-charismatic-prayer-meetings",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "005_musesdelight_charismatic-african-preacher.wav",
+          "institution": "Freesound",
+          "url": "https://freesound.org/people/musesdelight/sounds/193887/",
+          "year": "2013",
+          "license": "CC BY 4.0. Credit musesdelight and freesound.org."
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/freesound-accra-church-preacher-2013/"
+    },
+    {
+      "id": "rec-freesound-biakpa-birds-voices-2011",
+      "title": "Birds, insects and distant voices at Biakpa",
+      "kind": "field recording",
+      "medium": "audio",
+      "place": "Biakpa, Avatime",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "daverose",
+          "role": "recordist"
+        }
+      ],
+      "duration": "03:31",
+      "summary": "Three and a half minutes of a country afternoon at Biakpa in the Avatime hills: birds, insects and voices some way off. The uploader posted it in October 2011 with two other recordings from the same place.",
+      "holder": "Freesound",
+      "pageUrl": "https://freesound.org/people/daverose/sounds/130754/",
+      "mediaUrl": "https://cdn.freesound.org/previews/130/130754_2319450-lq.mp3",
+      "embedUrl": "https://freesound.org/embed/sound/iframe/130754/simple/medium/",
+      "canEmbed": true,
+      "license": "CC BY 3.0. Credit daverose and freesound.org.",
+      "relatedIds": [
+        "pln-biakpa",
+        "kng-avatime"
+      ],
+      "sources": [
+        {
+          "title": "AMB Ghana Rural,birds,bugs,distant vox LB.wav",
+          "institution": "Freesound",
+          "url": "https://freesound.org/people/daverose/sounds/130754/",
+          "year": "2011",
+          "license": "CC BY 3.0. Credit daverose and freesound.org."
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/freesound-biakpa-birds-voices-2011/",
+      "linkedFrom": {
+        "related": [
+          "rec-freesound-biakpa-rain-goats-2011",
+          "rec-freesound-biakpa-thunder-2011"
+        ]
+      }
+    },
+    {
+      "id": "rec-freesound-biakpa-rain-goats-2011",
+      "title": "Light rain, voices and goats at Biakpa",
+      "kind": "field recording",
+      "medium": "audio",
+      "place": "Biakpa, Avatime",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "daverose",
+          "role": "recordist"
+        }
+      ],
+      "duration": "02:34",
+      "summary": "Two and a half minutes of light rain at Biakpa, with people talking and goats bleating nearby.",
+      "holder": "Freesound",
+      "pageUrl": "https://freesound.org/people/daverose/sounds/130755/",
+      "mediaUrl": "https://cdn.freesound.org/previews/130/130755_2319450-lq.mp3",
+      "embedUrl": "https://freesound.org/embed/sound/iframe/130755/simple/medium/",
+      "canEmbed": true,
+      "license": "CC BY 3.0. Credit daverose and freesound.org.",
+      "relatedIds": [
+        "pln-biakpa",
+        "rec-freesound-biakpa-birds-voices-2011"
+      ],
+      "sources": [
+        {
+          "title": "AMB Ghana Rain, Vox, Goats 1 LB.wav",
+          "institution": "Freesound",
+          "url": "https://freesound.org/people/daverose/sounds/130755/",
+          "year": "2011",
+          "license": "CC BY 3.0. Credit daverose and freesound.org."
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/freesound-biakpa-rain-goats-2011/"
+    },
+    {
+      "id": "rec-freesound-biakpa-thunder-2011",
+      "title": "Thunder and crickets near Biakpa",
+      "kind": "field recording",
+      "medium": "audio",
+      "place": "Biakpa, Avatime",
+      "regionIds": [
+        "reg-volta"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "daverose",
+          "role": "recordist"
+        }
+      ],
+      "duration": "01:08",
+      "summary": "A minute of light thunder with crickets and voices near Biakpa, posted in October 2011.",
+      "holder": "Freesound",
+      "pageUrl": "https://freesound.org/people/daverose/sounds/130784/",
+      "mediaUrl": "https://cdn.freesound.org/previews/130/130784_2319450-lq.mp3",
+      "embedUrl": "https://freesound.org/embed/sound/iframe/130784/simple/medium/",
+      "canEmbed": true,
+      "license": "CC BY 3.0. Credit daverose and freesound.org.",
+      "relatedIds": [
+        "pln-biakpa",
+        "rec-freesound-biakpa-birds-voices-2011"
+      ],
+      "sources": [
+        {
+          "title": "AMB Ghana Thunder, Crickets, Vox LB.wav",
+          "institution": "Freesound",
+          "url": "https://freesound.org/people/daverose/sounds/130784/",
+          "year": "2011",
+          "license": "CC BY 3.0. Credit daverose and freesound.org."
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/freesound-biakpa-thunder-2011/"
+    },
+    {
+      "id": "rec-freesound-cape-coast-waves-2025",
+      "title": "Heavy surf at Cape Coast",
+      "kind": "field recording",
+      "medium": "audio",
+      "place": "Cape Coast",
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Kanny100",
+          "role": "recordist"
+        }
+      ],
+      "duration": "01:59",
+      "summary": "Two minutes of big waves breaking on the shore at Cape Coast, where the Gulf of Guinea meets the land. The uploader recorded it on a Tascam DR-05X and posted a second take from a quieter stretch of the same coast.",
+      "holder": "Freesound",
+      "pageUrl": "https://freesound.org/people/Kanny100/sounds/835518/",
+      "mediaUrl": "https://cdn.freesound.org/previews/835/835518_14222808-lq.mp3",
+      "embedUrl": "https://freesound.org/embed/sound/iframe/835518/simple/medium/",
+      "canEmbed": true,
+      "license": "CC0 1.0 (public domain dedication)",
+      "relatedIds": [
+        "pln-cape-coast",
+        "kng-oguaa"
+      ],
+      "sources": [
+        {
+          "title": "CapeCoast_Ghana_Waves1_NK",
+          "institution": "Freesound",
+          "url": "https://freesound.org/people/Kanny100/sounds/835518/",
+          "year": "2025",
+          "license": "CC0 1.0 (public domain dedication)"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/freesound-cape-coast-waves-2025/"
+    },
+    {
+      "id": "rec-freesound-twi-months-2024",
+      "title": "The months of the year in Twi",
+      "kind": "language sample",
+      "medium": "audio",
+      "place": "Ghana",
+      "regionIds": [],
+      "peopleIds": [],
+      "language": "Twi",
+      "people": [
+        {
+          "name": "kkabs",
+          "role": "recordist"
+        }
+      ],
+      "duration": "00:26",
+      "summary": "A speaker names the months of the year in Twi, in twenty-six seconds, posted to Freesound in June 2024.",
+      "holder": "Freesound",
+      "pageUrl": "https://freesound.org/people/kkabs/sounds/741371/",
+      "mediaUrl": "https://cdn.freesound.org/previews/741/741371_16104704-lq.mp3",
+      "embedUrl": "https://freesound.org/embed/sound/iframe/741371/simple/medium/",
+      "canEmbed": true,
+      "license": "CC0 1.0 (public domain dedication)",
+      "relatedIds": [
+        "lng-akan"
+      ],
+      "sources": [
+        {
+          "title": "months of the year",
+          "institution": "Freesound",
+          "url": "https://freesound.org/people/kkabs/sounds/741371/",
+          "year": "2024",
+          "license": "CC0 1.0 (public domain dedication)"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/freesound-twi-months-2024/"
+    },
+    {
+      "id": "rec-commons-athan-ramadan-2026",
+      "title": "The call to prayer in Ramadan, 2026",
+      "kind": "call to prayer",
+      "medium": "audio",
+      "date": "2026-03-04",
+      "place": "Ghana",
+      "regionIds": [],
+      "peopleIds": [],
+      "language": "Arabic",
+      "people": [
+        {
+          "name": "daSupremo",
+          "role": "recordist"
+        }
+      ],
+      "duration": "00:37",
+      "summary": "Thirty-seven seconds of the athan, the Muslim call to prayer, recorded during Ramadan on 4 March 2026. It was uploaded to Wikimedia Commons for Wiki Loves Ramadan 2026.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Athan_in_Ramadan.wav",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Athan_in_Ramadan.wav",
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/64/Athan_in_Ramadan.wav/Athan_in_Ramadan.wav.mp3"
+      ],
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [
+        "cus-ghana-ramadan",
+        "flm-muslim"
+      ],
+      "sources": [
+        {
+          "title": "File:Athan in Ramadan.wav",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Athan_in_Ramadan.wav",
+          "year": "2026",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/commons-athan-ramadan-2026/",
+      "linkedFrom": {
+        "related": [
+          "rec-commons-iqama-ramadan-2026"
+        ]
+      }
+    },
+    {
+      "id": "rec-commons-iqama-ramadan-2026",
+      "title": "The iqama before prayer in Ramadan",
+      "kind": "call to prayer",
+      "medium": "audio",
+      "date": "2026-03-05",
+      "place": "Ghana",
+      "regionIds": [],
+      "peopleIds": [],
+      "language": "Arabic",
+      "people": [
+        {
+          "name": "daSupremo",
+          "role": "recordist"
+        }
+      ],
+      "duration": "00:20",
+      "summary": "The iqama, the call that opens the prayer itself, recorded during Ramadan on 5 March 2026. It was uploaded to Wikimedia Commons for Wiki Loves Ramadan 2026.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Iqama_during_Ramadan.wav",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Iqama_during_Ramadan.wav",
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/43/Iqama_during_Ramadan.wav/Iqama_during_Ramadan.wav.mp3"
+      ],
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [
+        "cus-ghana-ramadan",
+        "rec-commons-athan-ramadan-2026"
+      ],
+      "sources": [
+        {
+          "title": "File:Iqama during Ramadan.wav",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Iqama_during_Ramadan.wav",
+          "year": "2026",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/commons-iqama-ramadan-2026/"
+    },
+    {
+      "id": "rec-commons-khutbah-accra-2026",
+      "title": "A Ramadan sermon in Accra",
+      "kind": "sermon",
+      "medium": "audio",
+      "date": "2026-03-06",
+      "place": "Accra",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "daSupremo",
+          "role": "recordist"
+        }
+      ],
+      "duration": "06:30",
+      "summary": "Six and a half minutes of a khutbah, or sermon, given in Accra during Ramadan on 6 March 2026. It was uploaded to Wikimedia Commons for Wiki Loves Ramadan 2026.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Khutbah_in_Accra.wav",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Khutbah_in_Accra.wav",
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bf/Khutbah_in_Accra.wav/Khutbah_in_Accra.wav.mp3"
+      ],
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [
+        "cus-ghana-ramadan",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "File:Khutbah in Accra.wav",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Khutbah_in_Accra.wav",
+          "year": "2026",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/commons-khutbah-accra-2026/"
+    },
+    {
+      "id": "rec-commons-ummul-qura-mosque-khutbah-2026",
+      "title": "A sermon at the Ummul Qura mosque, Accra Newtown",
+      "kind": "sermon",
+      "medium": "audio",
+      "date": "2026-02-20",
+      "place": "Accra Newtown",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "daSupremo",
+          "role": "recordist"
+        }
+      ],
+      "duration": "03:01",
+      "summary": "Three minutes of the khutbah at the Ummul Qura mosque in Accra Newtown on the third day of Ramadan, 20 February 2026. The uploader posted it as the first of four parts. It was uploaded to Wikimedia Commons for Wiki Loves Ramadan 2026.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Khutba_at_the_Ummul_Qura_Mosque_01.wav",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Khutba_at_the_Ummul_Qura_Mosque_01.wav",
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0e/Khutba_at_the_Ummul_Qura_Mosque_01.wav/Khutba_at_the_Ummul_Qura_Mosque_01.wav.mp3"
+      ],
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [
+        "cus-ghana-ramadan",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "File:Khutba at the Ummul Qura Mosque 01.wav",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Khutba_at_the_Ummul_Qura_Mosque_01.wav",
+          "year": "2026",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/commons-ummul-qura-mosque-khutbah-2026/"
+    },
+    {
+      "id": "rec-commons-hausa-khutbah-2026",
+      "title": "A Ramadan sermon in Hausa",
+      "kind": "sermon",
+      "medium": "audio",
+      "date": "2026-02-27",
+      "place": "Ghana",
+      "regionIds": [],
+      "peopleIds": [],
+      "language": "Hausa",
+      "people": [
+        {
+          "name": "daSupremo",
+          "role": "recordist"
+        }
+      ],
+      "duration": "32:11",
+      "summary": "Thirty-two minutes of a khutbah given in Hausa during Ramadan on 27 February 2026. It was uploaded to Wikimedia Commons for Wiki Loves Ramadan 2026.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Khutbah_in_Hausa.wav",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/Khutbah_in_Hausa.wav",
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/88/Khutbah_in_Hausa.wav/Khutbah_in_Hausa.wav.mp3"
+      ],
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [
+        "cus-ghana-ramadan",
+        "lng-hausa"
+      ],
+      "sources": [
+        {
+          "title": "File:Khutbah in Hausa.wav",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Khutbah_in_Hausa.wav",
+          "year": "2026",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/commons-hausa-khutbah-2026/"
+    },
+    {
+      "id": "rec-commons-taraweeh-2026",
+      "title": "Qur'an recitation at taraweeh prayers",
+      "kind": "recitation",
+      "medium": "audio",
+      "date": "2026-02-27",
+      "place": "Ghana",
+      "regionIds": [],
+      "peopleIds": [],
+      "language": "Arabic",
+      "people": [
+        {
+          "name": "daSupremo",
+          "role": "recordist"
+        }
+      ],
+      "duration": "08:38",
+      "summary": "Eight and a half minutes of the Qur'an recited during taraweeh, the night prayers of Ramadan, on 27 February 2026. It was uploaded to Wikimedia Commons for Wiki Loves Ramadan 2026.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Taraweeh_prayer.wav",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Taraweeh_prayer.wav",
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8c/Taraweeh_prayer.wav/Taraweeh_prayer.wav.mp3"
+      ],
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [
+        "cus-ghana-ramadan"
+      ],
+      "sources": [
+        {
+          "title": "File:Taraweeh prayer.wav",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Taraweeh_prayer.wav",
+          "year": "2026",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/commons-taraweeh-2026/"
+    },
+    {
+      "id": "rec-commons-woman-quran-reciter-2026",
+      "title": "A woman recites the Qur'an in Ramadan",
+      "kind": "recitation",
+      "medium": "audio",
+      "date": "2026-03-07",
+      "place": "Ghana",
+      "regionIds": [],
+      "peopleIds": [],
+      "language": "Arabic",
+      "people": [
+        {
+          "name": "daSupremo",
+          "role": "recordist"
+        }
+      ],
+      "duration": "02:23",
+      "summary": "Two and a half minutes of a woman reciting the Qur'an during Ramadan, recorded on 7 March 2026. It was uploaded to Wikimedia Commons for Wiki Loves Ramadan 2026.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Lady_reciter.wav",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Lady_reciter.wav",
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c4/Lady_reciter.wav/Lady_reciter.wav.mp3"
+      ],
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [
+        "cus-ghana-ramadan"
+      ],
+      "sources": [
+        {
+          "title": "File:Lady reciter.wav",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Lady_reciter.wav",
+          "year": "2026",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/commons-woman-quran-reciter-2026/"
+    },
+    {
+      "id": "rec-commons-trotro-eastern-region-2020",
+      "title": "Trotros and taxis in the Eastern Region",
+      "kind": "field recording",
+      "medium": "video",
+      "date": "2020-03-02",
+      "place": "Eastern Region",
+      "regionIds": [
+        "reg-eastern"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Amuzujoe",
+          "role": "recordist"
+        }
+      ],
+      "duration": "00:10",
+      "summary": "Ten seconds of trotros and taxis on a road in the Eastern Region, filmed in March 2020 to show the two ways most people there get about.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Trotro.ogv",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Trotro.ogv",
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1e/Trotro.ogv/Trotro.ogv.480p.vp9.webm"
+      ],
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [
+        "trn-trotro",
+        "wrd-trotro"
+      ],
+      "sources": [
+        {
+          "title": "File:Trotro.ogv",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Trotro.ogv",
+          "year": "2020",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/commons-trotro-eastern-region-2020/"
+    },
+    {
+      "id": "rec-commons-achimota-highway-2020",
+      "title": "Traffic at the Achimota ABC junction",
+      "kind": "field recording",
+      "medium": "video",
+      "date": "2020-03-03",
+      "place": "Achimota, Accra",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Amuzujoe",
+          "role": "recordist"
+        }
+      ],
+      "duration": "01:12",
+      "summary": "A minute of traffic on the highway from Accra to the north at the Achimota ABC junction, filmed from the fourth floor of a building beside the road in March 2020.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Highway_Transport.ogv",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Highway_Transport.ogv",
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [
+        "pln-achimota",
+        "trn-trotro",
+        "nbh-achimota",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "File:Highway Transport.ogv",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Highway_Transport.ogv",
+          "year": "2020",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/commons-achimota-highway-2020/"
+    },
+    {
+      "id": "rec-commons-accra-taxi-station-flyover-2020",
+      "title": "A taxi station under the Accra flyovers",
+      "kind": "field recording",
+      "medium": "video",
+      "date": "2020-02-19",
+      "place": "Accra",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Bekoe Micky",
+          "role": "recordist"
+        }
+      ],
+      "duration": "00:13",
+      "summary": "Thirteen seconds of a taxi station beneath a three-level interchange in Accra, filmed in February 2020. The uploader notes that the layered flyovers make short cuts across the city and the taxis carry passengers on to the exact places they want to go.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Accra.webm",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Accra.webm",
+      "mediaAlt": [
+        "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8f/Accra.webm/Accra.webm.480p.vp9.webm"
+      ],
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "File:Accra.webm",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Accra.webm",
+          "year": "2020",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/commons-accra-taxi-station-flyover-2020/"
+    },
+    {
+      "id": "rec-commons-woman-barber-2017",
+      "title": "A woman barber at work",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2017-12-01",
+      "place": "Ghana",
+      "regionIds": [],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Irene Anum",
+          "role": "recordist"
+        }
+      ],
+      "duration": "12:11",
+      "summary": "Twelve minutes with a Ghanaian woman who turned her skill at drawing into barbering, cutting only men's hair. The uploader says she was the only person known to do this work, and filmed her in 2017.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Lady_barber%2C_Ghana_video.ogv",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Lady_barber%2C_Ghana_video.ogv",
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "File:Lady barber, Ghana video.ogv",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Lady_barber%2C_Ghana_video.ogv",
+          "year": "2017",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/commons-woman-barber-2017/"
+    },
+    {
+      "id": "rec-commons-ginger-toffee-anomabo-2017",
+      "title": "Making ginger toffee at Anomabo",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2017-12-01",
+      "place": "Anomabo",
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [
+        "ppl-fante"
+      ],
+      "people": [
+        {
+          "name": "Irene Anum",
+          "role": "recordist"
+        }
+      ],
+      "duration": "09:42",
+      "summary": "Nearly ten minutes showing how ginger toffee is made at Anomabo on the Central Region coast, which the uploader describes as a fading trade.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Ginger_Toffee_Making%2C_Ghana_video.ogv",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/Ginger_Toffee_Making%2C_Ghana_video.ogv",
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [
+        "kng-anomabo",
+        "food-condensed-milk-toffee"
+      ],
+      "sources": [
+        {
+          "title": "File:Ginger Toffee Making, Ghana video.ogv",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Ginger_Toffee_Making%2C_Ghana_video.ogv",
+          "year": "2017",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/commons-ginger-toffee-anomabo-2017/"
+    },
+    {
+      "id": "rec-commons-pounding-gunpowder-2022",
+      "title": "Pounding gunpowder in a mortar",
+      "kind": "craft",
+      "medium": "video",
+      "date": "2022-03-09",
+      "place": "Ghana",
+      "regionIds": [],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "Alhassan Peter",
+          "role": "recordist"
+        }
+      ],
+      "duration": "00:18",
+      "summary": "Eighteen seconds of men pounding gunpowder in a mortar with a pestle, filmed in March 2022 and titled Malifa tiim tɔbu by the uploader.",
+      "holder": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Malifa_tiim_t%C9%94bu.webm",
+      "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/Malifa_tiim_t%C9%94bu.webm",
+      "canEmbed": false,
+      "license": "CC BY-SA 4.0",
+      "relatedIds": [],
+      "sources": [
+        {
+          "title": "File:Malifa tiim tɔbu.webm",
+          "institution": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Malifa_tiim_t%C9%94bu.webm",
+          "year": "2022",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/commons-pounding-gunpowder-2022/"
+    },
+    {
+      "id": "rec-icaca-kumasi-to-accra-bus-preaching-2016",
+      "title": "Preaching on the road from Kumasi to Accra",
+      "kind": "field recording",
+      "medium": "audio",
+      "date": "2016",
+      "place": "Kumasi to Accra road",
+      "regionIds": [
+        "reg-ashanti",
+        "reg-eastern",
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "ICACA",
+          "role": "recordist"
+        }
+      ],
+      "duration": "26:23",
+      "summary": "Twenty-six minutes recorded on a journey from Kumasi to Accra in 2016, part of the cultural group ICACA's fieldwork on herbal medicine. The track is filed as having preaching in the background. It was posted to the Internet Archive in 2021.",
+      "holder": "Internet Archive (ICACA)",
+      "pageUrl": "https://archive.org/details/ghana-fields-kumasi2accra-with-sab-2016-rewind-p081821",
+      "mediaUrl": "https://archive.org/download/ghana-fields-kumasi2accra-with-sab-2016-rewind-p081821/REC091--CHDSCGHANA%20HERBS%20FIELDWORK-KUMASI2ACCRA%20WITH%20SAB-BACKGROUND%20PREACHING.mp3",
+      "embedUrl": "https://archive.org/embed/ghana-fields-kumasi2accra-with-sab-2016-rewind-p081821",
+      "canEmbed": true,
+      "license": "No licence stated; credited to ICACA",
+      "relatedIds": [
+        "pln-kumasi",
+        "pln-accra",
+        "cus-charismatic-prayer-meetings"
+      ],
+      "sources": [
+        {
+          "title": "Ghana fields: Kumasi to Accra with SAB, 2016",
+          "institution": "Internet Archive",
+          "url": "https://archive.org/details/ghana-fields-kumasi2accra-with-sab-2016-rewind-p081821",
+          "year": "2021",
+          "license": "No licence stated; credited to ICACA"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/icaca-kumasi-to-accra-bus-preaching-2016/",
+      "linkedFrom": {
+        "related": [
+          "rec-icaca-mobile-herbal-vending-2016"
+        ]
+      }
+    },
+    {
+      "id": "rec-icaca-mobile-herbal-vending-2016",
+      "title": "Selling herbal medicine on the move",
+      "kind": "field recording",
+      "medium": "audio",
+      "date": "2016",
+      "place": "Ghana",
+      "regionIds": [],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "ICACA",
+          "role": "recordist"
+        }
+      ],
+      "duration": "18:50",
+      "summary": "Four tracks from ICACA's fieldwork of 2016 that the group titled mobile herbal vending and filed as eduro in car; the titles point to herbal medicine sold from a vehicle. The longest, linked here, runs nearly nineteen minutes.",
+      "holder": "Internet Archive (ICACA)",
+      "pageUrl": "https://archive.org/details/REC057EDUROINCAR",
+      "mediaUrl": "https://archive.org/download/REC057EDUROINCAR/REC057-EDUROINCAR.mp3",
+      "embedUrl": "https://archive.org/embed/REC057EDUROINCAR",
+      "canEmbed": true,
+      "license": "No licence stated; credited to ICACA",
+      "relatedIds": [
+        "rec-icaca-kumasi-to-accra-bus-preaching-2016"
+      ],
+      "sources": [
+        {
+          "title": "Ghana archives: Ghana fields 2016, mobile herbal vending",
+          "institution": "Internet Archive",
+          "url": "https://archive.org/details/REC057EDUROINCAR",
+          "year": "2017",
+          "license": "No licence stated; credited to ICACA"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/icaca-mobile-herbal-vending-2016/"
+    },
+    {
+      "id": "rec-icaca-cape-coast-abura-sallah-2013",
+      "title": "Praise singers and drummers at the Sallah in Abura, Cape Coast",
+      "kind": "praise singing",
+      "medium": "audio",
+      "date": "2013",
+      "place": "Abura, Cape Coast",
+      "regionIds": [
+        "reg-central"
+      ],
+      "peopleIds": [],
+      "people": [
+        {
+          "name": "PGM",
+          "role": "recordist"
+        }
+      ],
+      "duration": "00:48",
+      "summary": "Short tracks recorded at the Sallah, the Eid celebration, in the Abura neighbourhood of Cape Coast in 2013: groups of praise singers filed as the Mohamu, Mohadu and Tijania singers, youth drummers and Nigerian drummers. The track linked here is the Mohamu singers. The recordings were posted in 2015 as part of ICACA's Ghana field trip series.",
+      "holder": "Internet Archive (ICACA)",
+      "pageUrl": "https://archive.org/details/G.A.DCAPECOASTABURASALLAH2013PRAISESINGERS",
+      "mediaUrl": "https://archive.org/download/G.A.DCAPECOASTABURASALLAH2013PRAISESINGERS/217-Cape%20Mohamu%20Sing.mp3",
+      "embedUrl": "https://archive.org/embed/G.A.DCAPECOASTABURASALLAH2013PRAISESINGERS",
+      "canEmbed": true,
+      "license": "CC BY-NC-ND 3.0",
+      "relatedIds": [
+        "fest-eid-ul-fitr-ghana",
+        "pln-cape-coast",
+        "kng-oguaa"
+      ],
+      "sources": [
+        {
+          "title": "Ghana field trip: Cape Coast Abura Sallah 2013, praise singers",
+          "institution": "Internet Archive",
+          "url": "https://archive.org/details/G.A.DCAPECOASTABURASALLAH2013PRAISESINGERS",
+          "year": "2015",
+          "license": "CC BY-NC-ND 3.0"
+        }
+      ],
+      "url": "https://ghanacommons.org/recordings/icaca-cape-coast-abura-sallah-2013/"
     }
   ]
 }

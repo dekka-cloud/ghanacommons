@@ -89,6 +89,8 @@ html.dark {
 [data-c="money"] { --hue: 92; }
 [data-c="diaspora"] { --hue: 226; }
 [data-c="press"] { --hue: 50; }
+[data-c="scenes"] { --hue: 334; }
+[data-c="neighbourhoods"] { --hue: 157; }
 /* The accent is worked out wherever a hue is set, so each collection carries its own. */
 :root, [data-c] { --accent: oklch(0.56 0.17 var(--hue)); --accent-soft: oklch(0.94 0.04 var(--hue)); }
 html.dark, html.dark [data-c] { --accent: oklch(0.76 0.14 var(--hue)); --accent-soft: oklch(0.3 0.05 var(--hue)); }
