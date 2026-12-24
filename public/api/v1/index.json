@@ -10,7 +10,7 @@
   },
   "license": "CC BY-SA 4.0 / CC0",
   "version": "v1",
-  "generatedAt": "2026-12-24T17:58:50.552Z",
+  "generatedAt": "2026-12-24T18:39:52.227Z",
   "endpoints": [
     {
       "collection": "regions",
@@ -129,7 +129,7 @@
     },
     {
       "collection": "crafts",
-      "count": 67,
+      "count": 74,
       "endpoint": "/api/v1/crafts.json"
     },
     {
@@ -159,7 +159,7 @@
     },
     {
       "collection": "words",
-      "count": 346,
+      "count": 436,
       "endpoint": "/api/v1/words.json"
     },
     {

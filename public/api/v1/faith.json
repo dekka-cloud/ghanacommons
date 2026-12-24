@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "faith",
   "count": 220,
-  "generatedAt": "2026-12-24T17:58:50.547Z",
+  "generatedAt": "2026-12-24T18:39:52.221Z",
   "data": [
     {
       "id": "plc-larabanga",
@@ -72,8 +72,8 @@
       "id": "plc-tongo-hills",
       "catalogCode": "GH-PLC-005",
       "name": "Tongo Hills and Tengzug Shrines",
-      "town": "Tongo / Tengzug",
-      "coordinates": "10.6772° N, 0.8186° W",
+      "town": "Tengzug, near Tongo, Talensi District",
+      "coordinates": "10.6667° N, 0.8167° W",
       "era": "Ancient to present",
       "category": "Sacred & Vernacular Architecture",
       "unescoStatus": "UNESCO Tentative List",
@@ -83,18 +83,26 @@
       "peopleIds": [
         "ppl-frafra"
       ],
-      "summary": "Granite hills rising above the Upper East savannah that hold the Tengzug earth shrines and Tallensi flat-roofed mud compounds built directly against rock formations.",
-      "architecturalNotes": "Terraced stone footpaths lead between balancing granite boulders and earthen courtyards.",
+      "summary": "A granite outcrop sixteen kilometres from Bolgatanga that is the sacred centre of the Talensi. The hills hold earth shrines (tongban) and ancestor shrines (ba'ar), the greatest of them Tonna'ab in the cliffs above Tengzug, and the Gologo and Boaram festivals are held here. British troops stormed the shrine in 1911 and again in 1915 and barred the Talensi from the hills, but by the 1920s Tonna'ab was thriving again, drawing pilgrims from as far as Asante. In the 1930s its \"shadow\" was carried south as Nana Tongo, and Meyer Fortes began his fieldwork among the Talensi here in 1934. Ghana's Museums and Monuments Board put the Tengzug Tallensi settlements on UNESCO's Tentative List in 2000.",
+      "architecturalNotes": "Most Talensi compounds stand among the boulders of the hills, round mud houses joined by walls and ringed by footpaths. In front of each is a shaded space that holds the ancestor shrines and is where people meet, and the cattle kraals, granaries and sacred groves sit around it.",
       "relatedIds": [
         "ppl-frafra",
         "plc-sirigu",
-        "lng-talni"
+        "lng-talni",
+        "cus-talensi-tonnaab",
+        "cus-akan-nana-tongo",
+        "pln-tongo",
+        "cus-talensi-marriage",
+        "fest-gologo",
+        "fest-boaram",
+        "wri-fortes-web-of-kinship"
       ],
       "sources": [
         {
-          "title": "Tengzug Tallensi Settlements",
+          "title": "Tenzug - Tallensi settlements",
           "institution": "UNESCO World Heritage Tentative List",
-          "url": "https://whc.unesco.org/en/tentativelists/1392/"
+          "url": "https://whc.unesco.org/en/tentativelists/1392/",
+          "year": "2000"
         }
       ],
       "url": "https://ghanacommons.org/places/tongo-hills/",
@@ -4999,6 +5007,7 @@
       "url": "https://ghanacommons.org/customs/talensi-tonnaab/",
       "linkedFrom": {
         "related": [
+          "plc-tongo-hills",
           "wri-dawson-shrines-in-africa"
         ]
       }
@@ -5067,6 +5076,7 @@
       "url": "https://ghanacommons.org/customs/akan-nana-tongo/",
       "linkedFrom": {
         "related": [
+          "plc-tongo-hills",
           "mus-folk-music-of-ghana",
           "lif-jb-danquah"
         ]

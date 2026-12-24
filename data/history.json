@@ -1022,7 +1022,8 @@
       "plc-cape-coast",
       "his-british-gold-coast",
       "kng-oguaa",
-      "kng-asante"
+      "kng-asante",
+      "kng-poll-tax-1852"
     ],
     "sources": [
       {
@@ -1037,6 +1038,12 @@
         "url": "https://countrystudies.us/ghana/7.htm",
         "year": "1994",
         "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "predicate": "sameAs",
+        "target": "kng-poll-tax-1852"
       }
     ],
     "externalIds": {

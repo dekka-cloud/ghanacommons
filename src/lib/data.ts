@@ -450,6 +450,47 @@ export function getConnectedEntries(entry: UnifiedEntry): UnifiedEntry[] {
   return Array.from(connected.values());
 }
 
+/** How each typed link reads on the page, from the record that states it and from the record it points at. */
+const LINK_WORDS: Partial<Record<Relation["predicate"], [string, string]>> = {
+  derivedFrom: ["Grew out of", "Gave rise to"],
+  broader: ["A kind of", "Includes"],
+  influencedBy: ["Influenced by", "Influenced"],
+  performedBy: ["Played by", "Plays"],
+  foundedBy: ["Founded by", "Founded"],
+  originatedIn: ["Began in", "Began here"],
+  partOf: ["Part of", "Parts"],
+  hasPart: ["Parts", "Part of"],
+  about: ["About", "Written about in"],
+  sameAs: ["Also described as", "Also described as"],
+};
+
+/** The typed links a record states and the ones other records state about it, grouped under the words a reader sees. */
+export function getTypedLinks(entry: UnifiedEntry): Array<{ label: string; entries: UnifiedEntry[] }> {
+  const groups = new Map<string, Map<string, UnifiedEntry>>();
+  const add = (label: string, target?: UnifiedEntry) => {
+    if (!target || target.id === entry.id) return;
+    if (!groups.has(label)) groups.set(label, new Map());
+    groups.get(label)!.set(target.id, target);
+  };
+  for (const r of entry.relations) {
+    const words = LINK_WORDS[r.predicate];
+    if (words) add(words[0], entryMap.get(r.target));
+  }
+  for (const other of allEntries) {
+    for (const r of other.relations) {
+      const words = LINK_WORDS[r.predicate];
+      if (words && r.target === entry.id) add(words[1], other);
+    }
+  }
+  const order = Object.values(LINK_WORDS).flatMap((w) => w!);
+  // A record that fits two rows, such as one a genre both grew out of and was influenced by, is shown in the first.
+  const seen = new Set<string>();
+  return [...groups.entries()]
+    .sort(([a], [b]) => order.indexOf(a) - order.indexOf(b))
+    .map(([label, m]) => ({ label, entries: [...m.values()].filter((x) => !seen.has(x.id) && seen.add(x.id)) }))
+    .filter((g) => g.entries.length);
+}
+
 export function getEntriesForRegion(regionId: string): UnifiedEntry[] {
   return allEntries.filter(
     (e) => e.kind !== "region" && e.regionIds.includes(regionId)

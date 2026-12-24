@@ -921,6 +921,12 @@
         "institution": "Afropop Worldwide",
         "url": "https://afropop.org/articles/ebo-taylor-part-1-highlife-and-afro-funk"
       }
+    ],
+    "relations": [
+      {
+        "predicate": "derivedFrom",
+        "target": "mus-highlife"
+      }
     ]
   },
   {
@@ -1156,6 +1162,10 @@
       {
         "predicate": "performedBy",
         "target": "mus-yaw-sarpong"
+      },
+      {
+        "predicate": "influencedBy",
+        "target": "mus-highlife"
       }
     ]
   },
@@ -1402,7 +1412,8 @@
       "mus-fuse-odg",
       "nbh-james-town",
       "nbh-chorkor",
-      "mus-gafacci"
+      "mus-gafacci",
+      "dnc-kpanlogo"
     ],
     "sources": [
       {
@@ -1418,7 +1429,13 @@
     ],
     "externalIds": {
       "wikidata": "Q4832826"
-    }
+    },
+    "relations": [
+      {
+        "predicate": "influencedBy",
+        "target": "dnc-kpanlogo"
+      }
+    ]
   },
   {
     "id": "mus-afrobeats",
@@ -1506,6 +1523,24 @@
         "title": "Shatta Wale",
         "institution": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Shatta_Wale"
+      }
+    ],
+    "relations": [
+      {
+        "predicate": "influencedBy",
+        "target": "mus-hiplife"
+      },
+      {
+        "predicate": "influencedBy",
+        "target": "mus-azonto"
+      },
+      {
+        "predicate": "influencedBy",
+        "target": "mus-highlife"
+      },
+      {
+        "predicate": "influencedBy",
+        "target": "mus-reggae-dancehall"
       }
     ],
     "externalIds": {
@@ -1604,7 +1639,8 @@
       "mus-city-boy",
       "mus-reggie-osei",
       "mus-jay-bahd",
-      "mus-akatafoc"
+      "mus-akatafoc",
+      "mus-ghanaian-hip-hop"
     ],
     "relations": [
       {
@@ -1614,6 +1650,10 @@
       {
         "predicate": "performedBy",
         "target": "mus-asakaa-boys"
+      },
+      {
+        "predicate": "broader",
+        "target": "mus-ghanaian-hip-hop"
       }
     ],
     "sources": [
@@ -9103,6 +9143,12 @@
         "url": "http://www.fondation-langlois.org/html/e/page.php?NumPage=2263",
         "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
       }
+    ],
+    "relations": [
+      {
+        "predicate": "derivedFrom",
+        "target": "mus-adaha"
+      }
     ]
   },
   {
@@ -9175,6 +9221,16 @@
         "institution": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Raglife",
         "license": "CC BY-SA 4.0"
+      }
+    ],
+    "relations": [
+      {
+        "predicate": "influencedBy",
+        "target": "mus-hiplife"
+      },
+      {
+        "predicate": "influencedBy",
+        "target": "mus-reggae-dancehall"
       }
     ],
     "externalIds": {
@@ -19586,6 +19642,16 @@
         "url": "http://www.thefader.com/2019/12/04/ghana-scene-profile-darovibes-amaarae-joey-lit",
         "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
         "year": "2019"
+      }
+    ],
+    "relations": [
+      {
+        "predicate": "influencedBy",
+        "target": "mus-native-funk-lords"
+      },
+      {
+        "predicate": "influencedBy",
+        "target": "mus-nakorex"
       }
     ]
   },

@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "fashion",
   "count": 84,
-  "generatedAt": "2026-12-24T17:58:50.545Z",
+  "generatedAt": "2026-12-24T18:39:52.219Z",
   "data": [
     {
       "id": "plc-bonwire",
@@ -2084,7 +2084,15 @@
         "Records with photographs",
         "Some on display in Vienna"
       ],
-      "location": "Vienna / Online"
+      "location": "Vienna / Online",
+      "linkedFrom": {
+        "related": [
+          "crf-nana-elvis-king-of-kings-art-works",
+          "crf-tony-best-arts",
+          "wrd-tdk-barbering-studios",
+          "wrd-because-of-money"
+        ]
+      }
     },
     {
       "id": "wri-ross-wrapped-in-pride",
