@@ -4,8 +4,8 @@
   "license": "CC BY-SA 4.0 / CC0 (see individual record sources)",
   "version": "v1",
   "collection": "crafts",
-  "count": 67,
-  "generatedAt": "2026-12-24T16:29:31.502Z",
+  "count": 74,
+  "generatedAt": "2026-12-24T17:45:34.858Z",
   "data": [
     {
       "id": "crf-asante-kente-weaving",
@@ -2318,7 +2318,14 @@
         "crf-kwame-akoto",
         "crf-hand-painted-film-posters",
         "crf-figurative-coffins",
-        "pln-kumasi"
+        "pln-kumasi",
+        "crf-nana-elvis-king-of-kings-art-works",
+        "crf-tony-best-arts",
+        "crf-unity-art-kumasi",
+        "crf-innate-art-service",
+        "crf-twins-arts-kwadaso",
+        "crf-ultimate-arts-asuoyeboa",
+        "crf-divine-art-tamoso"
       ],
       "sources": [
         {
@@ -2342,10 +2349,66 @@
         "related": [
           "crf-hand-painted-film-posters",
           "crf-kwame-akoto",
+          "crf-nana-elvis-king-of-kings-art-works",
+          "crf-tony-best-arts",
+          "crf-unity-art-kumasi",
+          "crf-innate-art-service",
+          "crf-twins-arts-kwadaso",
+          "crf-ultimate-arts-asuoyeboa",
+          "crf-divine-art-tamoso",
           "wrd-extra-o",
           "wrd-oginga-cut",
           "wrd-psalm-27-comm-and-barbering-salon",
-          "wrd-gods-gift-hair-plaiting-spot"
+          "wrd-gods-gift-hair-plaiting-spot",
+          "wrd-fa-ndase-ma-nyame",
+          "wrd-abotaryie",
+          "wrd-obra-safoa-ne-ahweyie",
+          "wrd-emmere-pa-beba",
+          "wrd-emfa-nni-agoro",
+          "wrd-this-life-no-one-is-first",
+          "wrd-anyan-ye-aboa",
+          "wrd-aware-bone",
+          "wrd-rejected-stone",
+          "wrd-kae-me-bre",
+          "wrd-nyame-akwan",
+          "wrd-nhyira-nka-dee-odidi-na-okae-ne-nua",
+          "wrd-nyame-ye-ahene-mu-hene",
+          "wrd-dont-worry-all-shall-be-well",
+          "wrd-good-wife",
+          "wrd-chance-shop-name",
+          "wrd-time-shop-name",
+          "wrd-adom-shop-name",
+          "wrd-your-blessing-is-in-the-hands-of-god",
+          "wrd-lets-worship-and-serve-god",
+          "wrd-still-strong",
+          "wrd-gift-of-god",
+          "wrd-arise-and-shine",
+          "wrd-ronaldo-shop-name",
+          "wrd-international-shop",
+          "wrd-god-with-us",
+          "wrd-which-one",
+          "wrd-encounter-beauty-salon",
+          "wrd-arise-and-build",
+          "wrd-copy-shop",
+          "wrd-the-graduate",
+          "wrd-prof-waakye-special",
+          "wrd-roommate-boutique",
+          "wrd-try-jesus",
+          "wrd-clap-for-jesus",
+          "wrd-by-his-grace-boutique",
+          "wrd-anointed-hands",
+          "wrd-nothing-but-prayer-electrical-company",
+          "wrd-dry-bones-shall-live-again-haircut",
+          "wrd-barbering-saloon",
+          "wrd-champion-usa-hair-cut",
+          "wrd-you-this-woman-you-get-aids",
+          "wrd-tdk-barbering-studios",
+          "wrd-obama-coiffure",
+          "wrd-coiffure-et-tresse-sainte-rita",
+          "wrd-i-must-stop-smoking",
+          "wrd-do-good",
+          "wrd-be-like-christ",
+          "wrd-sis-alareba-special-food"
         ]
       }
     },
@@ -3959,7 +4022,9 @@
       "linkedFrom": {
         "related": [
           "crf-sign-painting",
-          "crf-hand-painted-film-posters"
+          "crf-hand-painted-film-posters",
+          "wrd-champion-usa-hair-cut",
+          "wrd-i-must-stop-smoking"
         ]
       }
     },
@@ -4796,6 +4861,261 @@
         }
       ],
       "url": "https://ghanacommons.org/crafts/tamale/"
+    },
+    {
+      "id": "crf-nana-elvis-king-of-kings-art-works",
+      "catalogCode": "GH-CRF-068",
+      "name": "Nana Elvis King of Kings International Art Works",
+      "otherNames": [
+        "Nana Elvis King of Kings"
+      ],
+      "kind": "Maker",
+      "place": "Kumasi, Ashanti Region",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [],
+      "summary": "Nana Elvis King of Kings International Art Works was a sign painter's workshop in Kumasi whose signature, with the address P.O. Box 2242 Kumasi, is on a painted sign reading Because of Money in the Weltmuseum Wien. A barbershop sign in the same museum is signed Nana Elvis King of Kings, and both came to Vienna from the Grazer Kunstverein in Graz in 1991.",
+      "relatedIds": [
+        "crf-sign-painting",
+        "wrd-because-of-money",
+        "dir-weltmuseum-wien-ghana-signs",
+        "pln-kumasi"
+      ],
+      "sources": [
+        {
+          "title": "Because of Money",
+          "institution": "Weltmuseum Wien",
+          "url": "https://www.weltmuseumwien.at/en/objects/because-of-money-488831",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "Friseurschild (signed Nana Elvis King of Kings)",
+          "institution": "Weltmuseum Wien",
+          "url": "https://www.weltmuseumwien.at/en/objects/friseurschild-488821",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "url": "https://ghanacommons.org/crafts/nana-elvis-king-of-kings-art-works/",
+      "linkedFrom": {
+        "related": [
+          "crf-sign-painting",
+          "wrd-because-of-money"
+        ]
+      }
+    },
+    {
+      "id": "crf-tony-best-arts",
+      "catalogCode": "GH-CRF-069",
+      "name": "Tony-Best Arts",
+      "otherNames": [],
+      "kind": "Maker",
+      "era": "1991",
+      "place": "Kumasi, Ashanti Region",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [],
+      "summary": "Tony-Best Arts was a Kumasi sign painter who signed a barbershop sign of 1991 'By Tony-Best Arts P.O. Box 2342 Kumasi'. The painted wooden board went to the Weltmuseum Wien from the Grazer Kunstverein in Graz the same year, and the museum's record files it under Burkina Faso although the signature gives Kumasi.",
+      "relatedIds": [
+        "crf-sign-painting",
+        "dir-weltmuseum-wien-ghana-signs",
+        "pln-kumasi"
+      ],
+      "sources": [
+        {
+          "title": "Friseurschild (signed By Tony-Best Arts P.O. Box 2342 Kumasi)",
+          "institution": "Weltmuseum Wien",
+          "url": "https://www.weltmuseumwien.at/en/objects/friseurschild-488820",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "url": "https://ghanacommons.org/crafts/tony-best-arts/",
+      "linkedFrom": {
+        "related": [
+          "crf-sign-painting"
+        ]
+      }
+    },
+    {
+      "id": "crf-unity-art-kumasi",
+      "catalogCode": "GH-CRF-070",
+      "name": "Unity Art",
+      "otherNames": [],
+      "kind": "Maker",
+      "place": "Kumasi, Ashanti Region",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [],
+      "summary": "Unity Art is a Kumasi sign workshop whose barbershop signs reached the Indigo Arts Gallery in Philadelphia, among them a God's Time sign of the 1990s and the Ericus Extra 'O' sandwich-board sign.",
+      "relatedIds": [
+        "crf-sign-painting",
+        "wrd-gods-time-shop-name",
+        "wrd-extra-o",
+        "pln-kumasi"
+      ],
+      "sources": [
+        {
+          "title": "'God's Time' barbershop sign",
+          "institution": "Indigo Arts Gallery",
+          "url": "https://indigoarts.com/gods-time-barbershop-sign",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        },
+        {
+          "title": "ERICUS EXTRA 'O' sandwich-board style hairdresser sign",
+          "institution": "Indigo Arts Gallery",
+          "url": "https://indigoarts.com/ericus-extra-o-sandwich-board-style-hairdresser-sign",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "url": "https://ghanacommons.org/crafts/unity-art-kumasi/",
+      "linkedFrom": {
+        "related": [
+          "crf-sign-painting",
+          "wrd-gods-time-shop-name",
+          "wrd-extra-o"
+        ]
+      }
+    },
+    {
+      "id": "crf-innate-art-service",
+      "catalogCode": "GH-CRF-071",
+      "name": "Innate Art Service",
+      "otherNames": [],
+      "kind": "Maker",
+      "era": "1994",
+      "place": "Kaneshie Market, Accra, Greater Accra Region",
+      "regionIds": [
+        "reg-greater-accra"
+      ],
+      "peopleIds": [],
+      "summary": "Innate Art Service was a sign painter at Kaneshie Market in Accra who signed a two-panel hinged barbershop sign 'innate art service, Accra-94, Kaneshie'. The sign advertises the Oginga cut with two painted heads, a comb, a razor and scissors, and Louise Shaw bought it in Accra in 2003 for the Birmingham Museum of Art.",
+      "relatedIds": [
+        "crf-sign-painting",
+        "wrd-oginga-cut",
+        "plc-kaneshie-market",
+        "pln-kaneshie",
+        "pln-accra"
+      ],
+      "sources": [
+        {
+          "title": "Barbershop sign (Oginga cut)",
+          "institution": "Birmingham Museum of Art",
+          "url": "https://www.artsbma.org/collection/barbershop-sign-oginga-cut",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "url": "https://ghanacommons.org/crafts/innate-art-service/",
+      "linkedFrom": {
+        "related": [
+          "crf-sign-painting",
+          "wrd-oginga-cut"
+        ]
+      }
+    },
+    {
+      "id": "crf-twins-arts-kwadaso",
+      "catalogCode": "GH-CRF-072",
+      "name": "Twins Arts",
+      "otherNames": [],
+      "kind": "Maker",
+      "era": "About 2000",
+      "place": "Kwadaso, Kumasi, Ashanti Region",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [],
+      "summary": "Twins Arts was a sign workshop at Kwadaso in Kumasi that painted the framed hair sign Classic Rasta Hair Do about 2000, in oil on plywood.",
+      "relatedIds": [
+        "crf-sign-painting",
+        "wrd-classic-rasta-hair-do",
+        "pln-kwadaso",
+        "pln-kumasi"
+      ],
+      "sources": [
+        {
+          "title": "CLASSIC RASTA HAIR DO hair sign",
+          "institution": "Indigo Arts Gallery",
+          "url": "https://indigoarts.com/classic-rasta-hair-do-hair-sign",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "url": "https://ghanacommons.org/crafts/twins-arts-kwadaso/",
+      "linkedFrom": {
+        "related": [
+          "crf-sign-painting",
+          "wrd-classic-rasta-hair-do"
+        ]
+      }
+    },
+    {
+      "id": "crf-ultimate-arts-asuoyeboa",
+      "catalogCode": "GH-CRF-073",
+      "name": "Ultimate Arts",
+      "otherNames": [],
+      "kind": "Maker",
+      "era": "About 2000",
+      "place": "Asuoyeboa, Kumasi, Ashanti Region",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [],
+      "summary": "Ultimate Arts was a sign workshop at Asuoyeboa in Kumasi that painted the barber's sign Living Stone Barbering Centre about 2000, in oil on plywood in a wooden frame four feet wide.",
+      "relatedIds": [
+        "crf-sign-painting",
+        "wrd-living-stone-barbering-centre",
+        "pln-kumasi"
+      ],
+      "sources": [
+        {
+          "title": "LIVING STONE BARBERING CENTRE barber sign",
+          "institution": "Indigo Arts Gallery",
+          "url": "https://indigoarts.com/living-stone-barbering-centre-barber-sign",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "url": "https://ghanacommons.org/crafts/ultimate-arts-asuoyeboa/",
+      "linkedFrom": {
+        "related": [
+          "crf-sign-painting",
+          "wrd-living-stone-barbering-centre"
+        ]
+      }
+    },
+    {
+      "id": "crf-divine-art-tamoso",
+      "catalogCode": "GH-CRF-074",
+      "name": "Divine Art",
+      "otherNames": [],
+      "kind": "Maker",
+      "era": "About 2008",
+      "place": "Tamoso, Kumasi, Ashanti Region",
+      "regionIds": [
+        "reg-ashanti"
+      ],
+      "peopleIds": [],
+      "summary": "Divine Art was a sign workshop at Tamoso in Kumasi that painted the sandwich-board barber's sign Great Jah Barberi Shop about 2008.",
+      "relatedIds": [
+        "crf-sign-painting",
+        "wrd-great-jah-barberi-shop",
+        "pln-kumasi"
+      ],
+      "sources": [
+        {
+          "title": "GREAT JAH BARBERI SHOP sandwich-board style barber sign",
+          "institution": "Indigo Arts Gallery",
+          "url": "https://indigoarts.com/great-jah-barberi-shop-sandwich-board-style-barber-sign",
+          "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+        }
+      ],
+      "url": "https://ghanacommons.org/crafts/divine-art-tamoso/",
+      "linkedFrom": {
+        "related": [
+          "crf-sign-painting",
+          "wrd-great-jah-barberi-shop"
+        ]
+      }
     }
   ]
 }
