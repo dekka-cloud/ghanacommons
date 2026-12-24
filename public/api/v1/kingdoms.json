@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "kingdoms",
   "count": 201,
-  "generatedAt": "2026-12-24T17:19:19.403Z",
+  "generatedAt": "2026-12-24T18:37:07.445Z",
   "data": [
     {
       "id": "kng-bono-manso",
@@ -17675,7 +17675,8 @@
         "lng-akyem",
         "kng-akuapem",
         "kng-peki",
-        "lng-klogbi"
+        "lng-klogbi",
+        "his-poll-tax-1852"
       ],
       "sources": [
         {
@@ -17686,11 +17687,20 @@
           "year": "1915"
         }
       ],
+      "relations": [
+        {
+          "predicate": "sameAs",
+          "target": "his-poll-tax-1852"
+        }
+      ],
       "url": "https://ghanacommons.org/kingdoms/poll-tax-1852/",
       "linkedFrom": {
         "related": [
           "kng-maclean-treaty-1831",
           "his-income-tax-1943"
+        ],
+        "sameAs": [
+          "his-poll-tax-1852"
         ]
       }
     },

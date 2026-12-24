@@ -3,7 +3,7 @@
   "homepage": "https://ghanacommons.org",
   "license": "CC BY-SA 4.0 / CC0",
   "version": "v1",
-  "generatedAt": "2026-12-24T17:19:19.547Z",
+  "generatedAt": "2026-12-24T18:37:07.574Z",
   "collections": {
     "regions": [
       {
@@ -99681,8 +99681,8 @@
         "id": "plc-tongo-hills",
         "catalogCode": "GH-PLC-005",
         "name": "Tongo Hills and Tengzug Shrines",
-        "town": "Tongo / Tengzug",
-        "coordinates": "10.6772° N, 0.8186° W",
+        "town": "Tengzug, near Tongo, Talensi District",
+        "coordinates": "10.6667° N, 0.8167° W",
         "era": "Ancient to present",
         "category": "Sacred & Vernacular Architecture",
         "unescoStatus": "UNESCO Tentative List",
@@ -99692,18 +99692,26 @@
         "peopleIds": [
           "ppl-frafra"
         ],
-        "summary": "Granite hills rising above the Upper East savannah that hold the Tengzug earth shrines and Tallensi flat-roofed mud compounds built directly against rock formations.",
-        "architecturalNotes": "Terraced stone footpaths lead between balancing granite boulders and earthen courtyards.",
+        "summary": "A granite outcrop sixteen kilometres from Bolgatanga that is the sacred centre of the Talensi. The hills hold earth shrines (tongban) and ancestor shrines (ba'ar), the greatest of them Tonna'ab in the cliffs above Tengzug, and the Gologo and Boaram festivals are held here. British troops stormed the shrine in 1911 and again in 1915 and barred the Talensi from the hills, but by the 1920s Tonna'ab was thriving again, drawing pilgrims from as far as Asante. In the 1930s its \"shadow\" was carried south as Nana Tongo, and Meyer Fortes began his fieldwork among the Talensi here in 1934. Ghana's Museums and Monuments Board put the Tengzug Tallensi settlements on UNESCO's Tentative List in 2000.",
+        "architecturalNotes": "Most Talensi compounds stand among the boulders of the hills, round mud houses joined by walls and ringed by footpaths. In front of each is a shaded space that holds the ancestor shrines and is where people meet, and the cattle kraals, granaries and sacred groves sit around it.",
         "relatedIds": [
           "ppl-frafra",
           "plc-sirigu",
-          "lng-talni"
+          "lng-talni",
+          "cus-talensi-tonnaab",
+          "cus-akan-nana-tongo",
+          "pln-tongo",
+          "cus-talensi-marriage",
+          "fest-gologo",
+          "fest-boaram",
+          "wri-fortes-web-of-kinship"
         ],
         "sources": [
           {
-            "title": "Tengzug Tallensi Settlements",
+            "title": "Tenzug - Tallensi settlements",
             "institution": "UNESCO World Heritage Tentative List",
-            "url": "https://whc.unesco.org/en/tentativelists/1392/"
+            "url": "https://whc.unesco.org/en/tentativelists/1392/",
+            "year": "2000"
           }
         ]
       },
@@ -306019,7 +306027,8 @@
           "lng-akyem",
           "kng-akuapem",
           "kng-peki",
-          "lng-klogbi"
+          "lng-klogbi",
+          "his-poll-tax-1852"
         ],
         "sources": [
           {
@@ -306028,6 +306037,12 @@
             "url": "https://archive.org/details/cu31924088422948",
             "license": "Public domain",
             "year": "1915"
+          }
+        ],
+        "relations": [
+          {
+            "predicate": "sameAs",
+            "target": "his-poll-tax-1852"
           }
         ]
       },
@@ -353310,7 +353325,8 @@
           "plc-cape-coast",
           "his-british-gold-coast",
           "kng-oguaa",
-          "kng-asante"
+          "kng-asante",
+          "kng-poll-tax-1852"
         ],
         "sources": [
           {
@@ -353325,6 +353341,12 @@
             "url": "https://countrystudies.us/ghana/7.htm",
             "year": "1994",
             "license": "Public domain"
+          }
+        ],
+        "relations": [
+          {
+            "predicate": "sameAs",
+            "target": "kng-poll-tax-1852"
           }
         ]
       },
@@ -437316,8 +437338,15 @@
             "institution": "In Future of the tree, via ResearchGate (uploaded by Clifford Amoako)",
             "url": "https://www.researchgate.net/profile/Clifford-Amoako/publication/257927362_Historical_Development_Population_Growth_and_Present_Structure_of_Kumasi/links/00b495263264d86e73000000/Historical-Development-Population-Growth-and-Present-Structure-of-Kumasi.pdf",
             "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
+          },
+          {
+            "title": "OpenStreetMap, searched through Nominatim",
+            "institution": "OpenStreetMap contributors",
+            "url": "https://nominatim.openstreetmap.org/ui/search.html?q=Aboabo%2C+Ashanti%2C+Ghana",
+            "license": "ODbL 1.0"
           }
-        ]
+        ],
+        "coordinates": "6.6990° N, 1.5979° W"
       },
       {
         "id": "nbh-adum",
@@ -437607,8 +437636,15 @@
             "url": "https://www.cambridge.org/core/journals/africa/article/migration-networks-and-narratives-in-ghana-a-case-study-from-the-zongo/9FCC97519638B20A71185BE027B1508D",
             "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
             "year": "2018"
+          },
+          {
+            "title": "OpenStreetMap, searched through Nominatim",
+            "institution": "OpenStreetMap contributors",
+            "url": "https://nominatim.openstreetmap.org/ui/search.html?q=Moshie+Zongo%2C+Tamale",
+            "license": "ODbL 1.0"
           }
-        ]
+        ],
+        "coordinates": "9.4149° N, 0.8455° W"
       },
       {
         "id": "nbh-cape-coast-asafo-quarters",
@@ -455759,8 +455795,8 @@
         "id": "plc-tongo-hills",
         "catalogCode": "GH-PLC-005",
         "name": "Tongo Hills and Tengzug Shrines",
-        "town": "Tongo / Tengzug",
-        "coordinates": "10.6772° N, 0.8186° W",
+        "town": "Tengzug, near Tongo, Talensi District",
+        "coordinates": "10.6667° N, 0.8167° W",
         "era": "Ancient to present",
         "category": "Sacred & Vernacular Architecture",
         "unescoStatus": "UNESCO Tentative List",
@@ -455770,18 +455806,26 @@
         "peopleIds": [
           "ppl-frafra"
         ],
-        "summary": "Granite hills rising above the Upper East savannah that hold the Tengzug earth shrines and Tallensi flat-roofed mud compounds built directly against rock formations.",
-        "architecturalNotes": "Terraced stone footpaths lead between balancing granite boulders and earthen courtyards.",
+        "summary": "A granite outcrop sixteen kilometres from Bolgatanga that is the sacred centre of the Talensi. The hills hold earth shrines (tongban) and ancestor shrines (ba'ar), the greatest of them Tonna'ab in the cliffs above Tengzug, and the Gologo and Boaram festivals are held here. British troops stormed the shrine in 1911 and again in 1915 and barred the Talensi from the hills, but by the 1920s Tonna'ab was thriving again, drawing pilgrims from as far as Asante. In the 1930s its \"shadow\" was carried south as Nana Tongo, and Meyer Fortes began his fieldwork among the Talensi here in 1934. Ghana's Museums and Monuments Board put the Tengzug Tallensi settlements on UNESCO's Tentative List in 2000.",
+        "architecturalNotes": "Most Talensi compounds stand among the boulders of the hills, round mud houses joined by walls and ringed by footpaths. In front of each is a shaded space that holds the ancestor shrines and is where people meet, and the cattle kraals, granaries and sacred groves sit around it.",
         "relatedIds": [
           "ppl-frafra",
           "plc-sirigu",
-          "lng-talni"
+          "lng-talni",
+          "cus-talensi-tonnaab",
+          "cus-akan-nana-tongo",
+          "pln-tongo",
+          "cus-talensi-marriage",
+          "fest-gologo",
+          "fest-boaram",
+          "wri-fortes-web-of-kinship"
         ],
         "sources": [
           {
-            "title": "Tengzug Tallensi Settlements",
+            "title": "Tenzug - Tallensi settlements",
             "institution": "UNESCO World Heritage Tentative List",
-            "url": "https://whc.unesco.org/en/tentativelists/1392/"
+            "url": "https://whc.unesco.org/en/tentativelists/1392/",
+            "year": "2000"
           }
         ]
       },

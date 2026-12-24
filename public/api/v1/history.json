@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "history",
   "count": 277,
-  "generatedAt": "2026-12-24T17:19:19.443Z",
+  "generatedAt": "2026-12-24T18:37:07.483Z",
   "data": [
     {
       "id": "his-stone-age",
@@ -1198,7 +1198,8 @@
         "plc-cape-coast",
         "his-british-gold-coast",
         "kng-oguaa",
-        "kng-asante"
+        "kng-asante",
+        "kng-poll-tax-1852"
       ],
       "sources": [
         {
@@ -1215,12 +1216,21 @@
           "license": "Public domain"
         }
       ],
+      "relations": [
+        {
+          "predicate": "sameAs",
+          "target": "kng-poll-tax-1852"
+        }
+      ],
       "url": "https://ghanacommons.org/history/poll-tax-1852/",
       "linkedFrom": {
         "related": [
           "kng-maclean-treaty-1831",
           "his-legislative-council-1850",
           "nbh-osu"
+        ],
+        "sameAs": [
+          "kng-poll-tax-1852"
         ]
       }
     },
