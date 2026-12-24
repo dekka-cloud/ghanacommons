@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "customs",
   "count": 194,
-  "generatedAt": "2026-12-24T16:29:31.404Z",
+  "generatedAt": "2026-12-24T17:23:30.367Z",
   "data": [
     {
       "id": "cus-akan-abadinto",
@@ -6051,6 +6051,7 @@
       "url": "https://ghanacommons.org/customs/talensi-tonnaab/",
       "linkedFrom": {
         "related": [
+          "plc-tongo-hills",
           "wri-dawson-shrines-in-africa"
         ]
       }
@@ -6119,6 +6120,7 @@
       "url": "https://ghanacommons.org/customs/akan-nana-tongo/",
       "linkedFrom": {
         "related": [
+          "plc-tongo-hills",
           "mus-folk-music-of-ghana",
           "lif-jb-danquah"
         ]
@@ -9034,7 +9036,12 @@
           "year": "1932"
         }
       ],
-      "url": "https://ghanacommons.org/customs/talensi-marriage/"
+      "url": "https://ghanacommons.org/customs/talensi-marriage/",
+      "linkedFrom": {
+        "related": [
+          "plc-tongo-hills"
+        ]
+      }
     },
     {
       "id": "cus-nankani-marriage",
