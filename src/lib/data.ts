@@ -36,6 +36,7 @@ import diasporaRaw from "../../data/diaspora.json";
 import pressRaw from "../../data/press.json";
 
 import type {
+  Relation,
   Artifact,
   Custom,
   DirectoryResource,
@@ -148,6 +149,8 @@ export interface UnifiedEntry {
   regionIds: string[];
   peopleIds: string[];
   relatedIds: string[];
+  /** Typed links to other records, as the record states them. */
+  relations: Relation[];
   tags: string[];
   sources: Source[];
   raw:
@@ -173,7 +176,7 @@ const STAGE_WORDS: Record<Custom["stage"], string> = {
 };
 export const stageWord = (s: Custom["stage"]) => STAGE_WORDS[s];
 
-export const allEntries: UnifiedEntry[] = [
+const listed: Array<Omit<UnifiedEntry, "relations">> = [
   ...regions.map((r) => ({
     id: r.id,
     catalogCode: r.catalogCode,
@@ -402,6 +405,8 @@ export const allEntries: UnifiedEntry[] = [
   ),
 ];
 
+export const allEntries: UnifiedEntry[] = listed.map((e) => ({ ...e, relations: (e.raw as { relations?: Relation[] }).relations ?? [] }));
+
 const entryMap = new Map<string, UnifiedEntry>(allEntries.map((e) => [e.id, e]));
 
 export function getEntryById(id: string): UnifiedEntry | undefined {
@@ -419,7 +424,7 @@ export function getPeopleById(id: string): People | undefined {
 export function getConnectedEntries(entry: UnifiedEntry): UnifiedEntry[] {
   const connected = new Map<string, UnifiedEntry>();
 
-  for (const id of [...entry.relatedIds, ...entry.peopleIds, ...entry.regionIds]) {
+  for (const id of [...entry.relations.map((r) => r.target), ...entry.relatedIds, ...entry.peopleIds, ...entry.regionIds]) {
     if (id !== entry.id) {
       const target = entryMap.get(id);
       if (target) connected.set(target.id, target);
@@ -430,6 +435,7 @@ export function getConnectedEntries(entry: UnifiedEntry): UnifiedEntry[] {
     if (candidate.id === entry.id) continue;
     if (
       candidate.relatedIds.includes(entry.id) ||
+      candidate.relations.some((r) => r.target === entry.id) ||
       (entry.kind === "region" && candidate.regionIds.includes(entry.id)) ||
       (entry.kind === "people" && candidate.peopleIds.includes(entry.id))
     ) {

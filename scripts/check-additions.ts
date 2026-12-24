@@ -13,6 +13,7 @@ import {
   PlaceSchema, ProverbSchema, RecordingSchema, RegionSchema, RhythmSchema, StorySchema, WritingSchema,
   CustomSchema, SportSchema, TransportSchema, TopicSchema, TOPIC_KINDS,
 } from "../src/lib/schema";
+import { INFERRED } from "../src/lib/vocab";
 
 const DATA = path.join(process.cwd(), "data");
 const ADD = path.join(DATA, "additions");
@@ -74,6 +75,11 @@ for (const name of Object.keys(FILES)) {
     for (const x of (r.peopleIds as string[] | undefined) ?? []) if (!peopleIds.has(x)) fail(name, `${id}: unknown peopleId ${x}`);
     if (typeof r.peopleId === "string" && !peopleIds.has(r.peopleId)) fail(name, `${id}: unknown peopleId ${r.peopleId}`);
     for (const x of (r.relatedIds as string[] | undefined) ?? []) if (!ids.has(x) && !planned.includes(x)) fail(name, `${id}: unknown relatedId ${x}`);
+    for (const x of (r.relations as Array<{ predicate: string; target: string }> | undefined) ?? []) {
+      if (!ids.has(x.target) && !planned.includes(x.target)) fail(name, `${id}: relation ${x.predicate} names an unknown record ${x.target}`);
+      if (x.target === id) fail(name, `${id}: relation ${x.predicate} links to itself`);
+      if ((INFERRED as string[]).includes(x.predicate)) fail(name, `${id}: relation ${x.predicate} is given by the build; use relatedIds or regionIds`);
+    }
     if (name === "rhythms") {
       for (const t of (r.tracks as Array<{ instrument: string; steps: number[] }>) ?? [])
         if (t.steps.length !== Number(r.stepCount)) fail(name, `${id}: track ${t.instrument} has ${t.steps.length} steps, expected ${r.stepCount}`);
