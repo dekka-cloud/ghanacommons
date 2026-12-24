@@ -1405,3 +1405,27 @@ html.dark .api-ok { background: oklch(0.32 0.06 150); color: oklch(0.86 0.1 150)
 .years li::before { content: ""; position: absolute; left: calc(-1 * clamp(20px, 3vw, 40px) - 4px); top: 0.6em; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
 .years .year { font-size: 14px; color: var(--accent); font-variant-numeric: tabular-nums; }
 .years a { font-size: clamp(19px, 1.6vw, 24px); letter-spacing: -0.02em; }
+
+/* Music lineage: genres as bars on a time line, with a line from each genre to the ones that grew out of it. */
+.lineage { position: relative; margin-bottom: clamp(48px, 6vw, 88px); }
+.lineage > h2 { margin-bottom: 20px; }
+.lineage-scroll { overflow-x: auto; }
+.lineage svg { display: block; overflow: visible; }
+.lineage-tick { stroke: var(--line); stroke-width: 1; }
+.lineage-year { font-size: 13px; fill: var(--mute); font-variant-numeric: tabular-nums; }
+.lineage-hit { fill: transparent; cursor: pointer; }
+.lineage-row { outline: none; }
+.lineage-bar { fill: var(--faint); transition: fill 0.25s var(--out); }
+.lineage-name { font-size: 14px; fill: var(--dim); paint-order: stroke; stroke: var(--bg); stroke-width: 5px; stroke-linejoin: round; transition: fill 0.25s var(--out); }
+.lineage-row.is-lit .lineage-bar { fill: var(--ink); }
+.lineage-row.is-lit .lineage-name { fill: var(--ink); }
+.lineage-row.is-on .lineage-bar { fill: var(--accent); }
+.lineage-row.is-on .lineage-name { fill: var(--accent); }
+.lineage-row:focus-visible .lineage-hit { stroke: var(--ink); stroke-width: 2; }
+.lineage-edge { fill: none; stroke: var(--faint); stroke-width: 1.5; transition: stroke 0.25s var(--out); }
+.lineage-edge.soft { stroke: var(--line); stroke-width: 1; }
+.lineage-edge.on { stroke: var(--ink); }
+.lineage-edge.soft.on { stroke: var(--mute); }
+.lineage-caption { max-width: 68ch; margin-top: 16px; color: var(--mute); }
+.lineage-caption .t-ink { color: var(--ink); }
+@media (prefers-reduced-motion: reduce) { .lineage-bar, .lineage-name, .lineage-edge { transition: none; } }

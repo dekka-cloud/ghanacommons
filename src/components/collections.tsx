@@ -17,6 +17,7 @@ import { FestivalYear, Filtered, Fold, FoodAtlas, NameRules, NamesTool, Tabs, Pe
 import { Faceted } from "./Faceted";
 import { Gloss } from "./instruments";
 import { PageHead } from "./parts";
+import { Lineage, type LineageGenre } from "./Lineage";
 
 const bare = (s: string) => s.replace(/\s*\(.*\)$/, "");
 
@@ -1071,6 +1072,60 @@ function pinFirstInGroup<T extends { id: string }>(items: T[], pinned: string[],
     .map(({ t }) => t);
 }
 
+/** When a genre began and ended, read from its era, such as "Late 1960s to the 1980s" or "From 2013". */
+function genreSpan(era?: string): [number, number] | null {
+  // An era that only says what a genre is older than has no start to draw.
+  if (!era || /^older\b/i.test(era.trim())) return null;
+  const year = era.match(/(\d{4})/);
+  const start = year ? Number(year[1]) : startYear(era);
+  if (Number.isNaN(start)) return null;
+  const [head, tail] = era.split(/\bto\b/);
+  const nudge = (s: string) => (/\blate\b/i.test(s) ? 7 : /\bmid/i.test(s) ? 5 : 0);
+  const begin = start + (/\d0s/.test(head) ? nudge(head) : 0);
+  if (!tail) return [begin, /^(from|since|by)\b/i.test(era.trim()) || /\bto(day)?\b/i.test(era) ? 2026 : begin + 9];
+  if (/today|present/i.test(tail)) return [begin, 2026];
+  const n = tail.match(/(\d{4})(s)?/);
+  if (!n) return [begin, 2026];
+  return [begin, Number(n[1]) + (n[2] ? (/\bmid/i.test(tail) ? 5 : /\bearly\b/i.test(tail) ? 3 : 9) : 0)];
+}
+
+/** The genres that are linked by descent, ordered so that each one sits under the genre it grew out of. */
+function lineageGenres(): LineageGenre[] {
+  const genres = topics.music.filter((t) => t.kind === "Genre");
+  const ids = new Set(genres.map((t) => t.id));
+  const nameOf = new Map([...topics.music, ...topics.dance].map((t) => [t.id, t.name.replace(/\s*\(.*\)$/, "")]));
+  const rels = (t: Topic) => (t as Topic & { relations?: Array<{ predicate: string; target: string }> }).relations ?? [];
+  const nodes = genres.flatMap((t): LineageGenre[] => {
+    const span = genreSpan(t.era);
+    if (!span) return [];
+    const from = [...new Set(rels(t).filter((r) => (r.predicate === "derivedFrom" || r.predicate === "broader") && ids.has(r.target)).map((r) => r.target))];
+    const shapedBy = [...new Set(rels(t).filter((r) => r.predicate === "influencedBy" && !from.includes(r.target)).map((r) => nameOf.get(r.target)).filter((n): n is string => !!n))];
+    const influence = [...new Set(rels(t).filter((r) => r.predicate === "influencedBy" && ids.has(r.target) && !from.includes(r.target)).map((r) => r.target))];
+    return [{ id: t.id, name: t.name.replace(/\s*\(.*\)$/, ""), href: hrefFor(t.id), era: t.era!, start: span[0], end: span[1], from, influence, shapedBy }];
+  });
+  const by = new Map(nodes.map((n) => [n.id, n]));
+  for (const n of nodes) {
+    n.from = n.from.filter((p) => by.has(p));
+    n.influence = n.influence.filter((p) => by.has(p));
+  }
+  const linked = new Set(nodes.flatMap((n) => [...(n.from.length ? [n.id, ...n.from] : []), ...(n.influence.length ? [n.id, ...n.influence] : [])]));
+  const kept = nodes.filter((n) => linked.has(n.id));
+  // Depth first from the oldest roots, so a family stays together and each child follows its eldest parent.
+  const kids = new Map<string, LineageGenre[]>();
+  for (const n of kept) if (n.from.length || n.influence.length) {
+    const eldest = [...(n.from.length ? n.from : n.influence)].sort((a, b) => by.get(a)!.start - by.get(b)!.start)[0];
+    kids.set(eldest, [...(kids.get(eldest) ?? []), n]);
+  }
+  const out: LineageGenre[] = [];
+  const visit = (n: LineageGenre) => {
+    if (out.includes(n)) return;
+    out.push(n);
+    for (const c of (kids.get(n.id) ?? []).sort((a, b) => a.start - b.start)) visit(c);
+  };
+  kept.filter((n) => !n.from.length && !n.influence.length).sort((a, b) => a.start - b.start).forEach(visit);
+  return out;
+}
+
 function TopicIndex({ k }: { k: TopicKey }) {
   const pinned = TOPIC_LEAD[k] ?? [];
   const list =
@@ -1104,6 +1159,7 @@ function TopicIndex({ k }: { k: TopicKey }) {
             ))}
           </div>
         ) : null}
+        {k === "music" ? <Lineage genres={lineageGenres()} /> : null}
         <Filtered
           label={k === "lives" || k === "history" ? "Period" : k === "dance" || k === "games" ? "People" : "Kind"}
           all={groups.size > 1}

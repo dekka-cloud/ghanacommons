@@ -5,7 +5,7 @@
   "version": "v1",
   "collection": "music",
   "count": 386,
-  "generatedAt": "2026-12-24T17:23:30.391Z",
+  "generatedAt": "2026-12-24T18:37:07.404Z",
   "data": [
     {
       "id": "mus-palm-wine",
@@ -305,9 +305,6 @@
           "mus-palm-wine",
           "mus-concert-party",
           "mus-adaha",
-          "mus-afro-rock",
-          "mus-gospel",
-          "mus-afrobeats",
           "mus-reggae-dancehall",
           "mus-kwame-asare",
           "mus-et-mensah",
@@ -407,11 +404,14 @@
           "mus-guitar-band-highlife",
           "mus-burger-highlife"
         ],
-        "influencedBy": [
-          "mus-hiplife"
-        ],
         "derivedFrom": [
+          "mus-afro-rock",
           "mus-banku-music"
+        ],
+        "influencedBy": [
+          "mus-gospel",
+          "mus-hiplife",
+          "mus-afrobeats"
         ]
       }
     },
@@ -1007,7 +1007,6 @@
         "related": [
           "fest-afa-jazz-and-world-music",
           "mus-kwaa-mensah",
-          "mus-konkoma",
           "mus-nyakrom-brass-band",
           "mus-ghana-police-band",
           "mus-gold-coast-regiment-band",
@@ -1016,7 +1015,8 @@
           "wri-collins-burger-highlife-history"
         ],
         "derivedFrom": [
-          "mus-highlife"
+          "mus-highlife",
+          "mus-konkoma"
         ]
       }
     },
@@ -1237,6 +1237,12 @@
           "title": "Ebo Taylor, part 1: highlife and Afro-funk (Banning Eyre, Sean Barlow and Mark LeVine, 2013)",
           "institution": "Afropop Worldwide",
           "url": "https://afropop.org/articles/ebo-taylor-part-1-highlife-and-afro-funk"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "derivedFrom",
+          "target": "mus-highlife"
         }
       ],
       "url": "https://ghanacommons.org/music/afro-rock/",
@@ -1534,6 +1540,10 @@
         {
           "predicate": "performedBy",
           "target": "mus-yaw-sarpong"
+        },
+        {
+          "predicate": "influencedBy",
+          "target": "mus-highlife"
         }
       ],
       "url": "https://ghanacommons.org/music/gospel/",
@@ -1764,7 +1774,6 @@
           "mus-highlife",
           "mus-burger-highlife",
           "mus-azonto",
-          "mus-afrobeats",
           "mus-asakaa",
           "mus-reggae-dancehall",
           "mus-gyedu-blay-ambolley",
@@ -1796,7 +1805,6 @@
           "mus-okyeame-kwame",
           "mus-ko-jo-cue",
           "mus-16-years",
-          "mus-raglife",
           "mus-kofi-kinaata",
           "mus-kwesi-arthur",
           "mus-joey-b",
@@ -1846,6 +1854,8 @@
           "wri-phyfferoen-dagbon-hiplife"
         ],
         "influencedBy": [
+          "mus-afrobeats",
+          "mus-raglife",
           "mus-superjazzclub"
         ],
         "derivedFrom": [
@@ -1924,7 +1934,8 @@
         "mus-fuse-odg",
         "nbh-james-town",
         "nbh-chorkor",
-        "mus-gafacci"
+        "mus-gafacci",
+        "dnc-kpanlogo"
       ],
       "sources": [
         {
@@ -1941,19 +1952,27 @@
       "externalIds": {
         "wikidata": "Q4832826"
       },
+      "relations": [
+        {
+          "predicate": "influencedBy",
+          "target": "dnc-kpanlogo"
+        }
+      ],
       "url": "https://ghanacommons.org/music/azonto/",
       "linkedFrom": {
         "related": [
           "rec-sarkodie-u-go-kill-me",
           "rec-fuse-odg-antenna-2012",
           "mus-hiplife",
-          "mus-afrobeats",
           "mus-gasmilla",
           "mus-fuse-odg",
           "mus-killbeatz",
           "mus-gafacci",
           "dnc-kpanlogo",
           "wrd-azonto-word"
+        ],
+        "influencedBy": [
+          "mus-afrobeats"
         ]
       }
     },
@@ -2043,6 +2062,24 @@
           "title": "Shatta Wale",
           "institution": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Shatta_Wale"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influencedBy",
+          "target": "mus-hiplife"
+        },
+        {
+          "predicate": "influencedBy",
+          "target": "mus-azonto"
+        },
+        {
+          "predicate": "influencedBy",
+          "target": "mus-highlife"
+        },
+        {
+          "predicate": "influencedBy",
+          "target": "mus-reggae-dancehall"
         }
       ],
       "url": "https://ghanacommons.org/music/afrobeats/",
@@ -2192,7 +2229,8 @@
         "mus-city-boy",
         "mus-reggie-osei",
         "mus-jay-bahd",
-        "mus-akatafoc"
+        "mus-akatafoc",
+        "mus-ghanaian-hip-hop"
       ],
       "relations": [
         {
@@ -2202,6 +2240,10 @@
         {
           "predicate": "performedBy",
           "target": "mus-asakaa-boys"
+        },
+        {
+          "predicate": "broader",
+          "target": "mus-ghanaian-hip-hop"
         }
       ],
       "sources": [
@@ -2378,7 +2420,6 @@
           "rec-aporee-tutu-street-sound-system-2025",
           "mus-afro-rock",
           "mus-hiplife",
-          "mus-afrobeats",
           "mus-nana-ampadu",
           "mus-kojo-antwi",
           "mus-shatta-wale",
@@ -2389,7 +2430,6 @@
           "mus-anloga-junction",
           "mus-shasha-marley",
           "mus-epixode",
-          "mus-raglife",
           "mus-trigmatic",
           "mus-mzvee",
           "mus-northern-reggae",
@@ -2397,6 +2437,10 @@
           "mus-reign-shatta-wale",
           "mus-4x4",
           "wri-collins-burger-highlife-history"
+        ],
+        "influencedBy": [
+          "mus-afrobeats",
+          "mus-raglife"
         ]
       }
     },
@@ -11213,6 +11257,12 @@
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
         }
       ],
+      "relations": [
+        {
+          "predicate": "derivedFrom",
+          "target": "mus-adaha"
+        }
+      ],
       "url": "https://ghanacommons.org/music/konkoma/",
       "linkedFrom": {
         "related": [
@@ -11315,6 +11365,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
+      "relations": [
+        {
+          "predicate": "influencedBy",
+          "target": "mus-hiplife"
+        },
+        {
+          "predicate": "influencedBy",
+          "target": "mus-reggae-dancehall"
+        }
+      ],
       "url": "https://ghanacommons.org/music/raglife/",
       "linkedFrom": {
         "related": [
@@ -11380,10 +11440,10 @@
           "mus-rex-omar",
           "mus-amandzeba",
           "mus-akosua-agyapong",
-          "mus-native-funk-lords",
-          "mus-ghanaian-alte"
+          "mus-native-funk-lords"
         ],
         "influencedBy": [
+          "mus-ghanaian-alte",
           "mus-la-meme-gang"
         ]
       }
@@ -20092,10 +20152,10 @@
           "mus-hiplife",
           "mus-panji-anoff",
           "mus-talking-drums",
-          "mus-ghanaian-hip-hop",
-          "mus-ghanaian-alte"
+          "mus-ghanaian-hip-hop"
         ],
         "influencedBy": [
+          "mus-ghanaian-alte",
           "mus-la-meme-gang"
         ]
       }
@@ -20831,6 +20891,9 @@
       "linkedFrom": {
         "derivedFrom": [
           "mus-hiplife"
+        ],
+        "broader": [
+          "mus-asakaa"
         ],
         "related": [
           "mus-ghanaian-alte",
@@ -23219,6 +23282,16 @@
           "url": "http://www.thefader.com/2019/12/04/ghana-scene-profile-darovibes-amaarae-joey-lit",
           "license": "All rights reserved. Cited as a source; the facts are restated in our own words.",
           "year": "2019"
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "influencedBy",
+          "target": "mus-native-funk-lords"
+        },
+        {
+          "predicate": "influencedBy",
+          "target": "mus-nakorex"
         }
       ],
       "url": "https://ghanacommons.org/music/ghanaian-alte/",

@@ -6,9 +6,9 @@ import { notFound } from "next/navigation";
 import { rhythmViews } from "@/components/collections";
 import { RhythmExplorer } from "@/components/explorers";
 import { GhanaMap, Gloss, type PlaceKind } from "@/components/instruments";
-import { Connected, Facts, Glyph, JsonLd, Photo, Sources } from "@/components/parts";
+import { Connected, Facts, Glyph, JsonLd, Photo, Sources, TypedLinks } from "@/components/parts";
 import { Player } from "@/components/Player";
-import { allEntries, getConnectedEntries, getEntriesForRegion, marketDays, stageWord, type UnifiedEntry } from "@/lib/data";
+import { allEntries, getConnectedEntries, getEntriesForRegion, getTypedLinks, marketDays, stageWord, type UnifiedEntry } from "@/lib/data";
 import { project } from "@/lib/geo";
 import { photosOf, pictureFor, picturesOf } from "@/lib/media";
 import type { Artifact, Custom, Festival, Food, People, Place, Proverb, Recording, Region, Rhythm, Sport, Story, Topic, Transport } from "@/lib/schema";
@@ -618,7 +618,10 @@ export default async function RecordPage({ params }: { params: Params }) {
   const c = getCollection(collection);
   if (!e || !c) notFound();
 
-  const connected = e.kind === "region" ? getEntriesForRegion(e.id) : getConnectedEntries(e).filter((x) => x.kind !== "region");
+  const typed = e.kind === "region" ? [] : getTypedLinks(e);
+  const shown = new Set(typed.flatMap((g) => g.entries.map((x) => x.id)));
+  // A record listed under a typed link is not listed again among the connected records.
+  const connected = e.kind === "region" ? getEntriesForRegion(e.id) : getConnectedEntries(e).filter((x) => x.kind !== "region" && !shown.has(x.id));
   const photos = e.kind === "place" || e.kind === "sport" || e.kind === "festival" || isTopic(e.kind) ? photosOf(e.id) : [];
   const picture = photos[0] ?? pictureFor(e.id);
   const proverb = e.kind === "proverb" ? (e.raw as Proverb) : null;
@@ -750,6 +753,7 @@ export default async function RecordPage({ params }: { params: Params }) {
           </div>
         </section>
       )}
+      <TypedLinks groups={typed} />
       <Connected entries={connected} title={e.kind === "region" ? `In ${e.title.replace(/ Region$/, "")}` : "Connected records"} />
       <Sources sources={e.sources} />
     </article>
