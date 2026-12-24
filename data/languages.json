@@ -273,7 +273,11 @@
         "url": "https://en.wikipedia.org/wiki/Twi-Fante_language",
         "license": "CC BY-SA 4.0"
       }
-    ]
+    ],
+    "externalIds": {
+      "wikidata": "Q19261685",
+      "glottolog": "asan1239"
+    }
   },
   {
     "id": "lng-akuapem-twi",
@@ -386,7 +390,10 @@
         "url": "https://microdata.statsghana.gov.gh/index.php/catalog/110/data-dictionary/F9",
         "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
       }
-    ]
+    ],
+    "externalIds": {
+      "glottolog": "akua1239"
+    }
   },
   {
     "id": "lng-fante",
@@ -507,7 +514,12 @@
         "url": "https://microdata.statsghana.gov.gh/index.php/catalog/110/data-dictionary/F9",
         "license": "No licence stated. Credited to Ghana Statistical Service and used as fair use."
       }
-    ]
+    ],
+    "externalIds": {
+      "wikidata": "Q35570",
+      "iso639_3": "fat",
+      "glottolog": "fant1241"
+    }
   },
   {
     "id": "lng-bono",
@@ -709,7 +721,11 @@
         "url": "https://glottolog.org/resource/languoid/id/akan1250",
         "license": "CC BY 4.0"
       }
-    ]
+    ],
+    "externalIds": {
+      "wikidata": "Q122173465",
+      "glottolog": "kwaw1238"
+    }
   },
   {
     "id": "lng-wasa",
@@ -989,7 +1005,10 @@
         "url": "https://glottolog.org/resource/languoid/id/ewee1241",
         "license": "CC BY 4.0"
       }
-    ]
+    ],
+    "externalIds": {
+      "glottolog": "angl1262"
+    }
   },
   {
     "id": "lng-ho-ewe",
@@ -1374,7 +1393,10 @@
         "year": "1939",
         "license": "Public domain"
       }
-    ]
+    ],
+    "externalIds": {
+      "glottolog": "krob1243"
+    }
   },
   {
     "id": "lng-ada-dangme",
@@ -1419,7 +1441,10 @@
         "url": "https://en.wikipedia.org/wiki/Dangme_language",
         "license": "CC BY-SA 4.0"
       }
-    ]
+    ],
+    "externalIds": {
+      "glottolog": "adaa1238"
+    }
   },
   {
     "id": "lng-dagbani",
@@ -2994,7 +3019,8 @@
     ],
     "externalIds": {
       "iso639_3": "kdh",
-      "glottolog": "temm1241"
+      "glottolog": "temm1241",
+      "wikidata": "Q36531"
     }
   },
   {
@@ -3054,7 +3080,9 @@
     ],
     "externalIds": {
       "iso639_3": "kbp",
-      "glottolog": "kabi1261"
+      "glottolog": "kabi1261",
+      "wikidata": "Q35475",
+      "aat": "300443671"
     }
   },
   {
@@ -3162,7 +3190,11 @@
         "url": "https://en.wikipedia.org/wiki/Farefare_language",
         "license": "CC BY-SA 4.0"
       }
-    ]
+    ],
+    "externalIds": {
+      "wikidata": "Q25047888",
+      "glottolog": "taln1239"
+    }
   },
   {
     "id": "lng-nabit",
@@ -4465,7 +4497,8 @@
     ],
     "externalIds": {
       "iso639_3": "lob",
-      "glottolog": "lobi1245"
+      "glottolog": "lobi1245",
+      "wikidata": "Q35807"
     }
   },
   {
@@ -4607,7 +4640,10 @@
         "url": "https://en.wikipedia.org/wiki/Mpra_language",
         "license": "CC BY-SA 4.0"
       }
-    ]
+    ],
+    "externalIds": {
+      "wikidata": "Q25339844"
+    }
   },
   {
     "id": "lng-ntrapo",
@@ -4824,7 +4860,12 @@
         "url": "https://find.bible/bibles/FFMWBT/",
         "license": "All rights reserved. Cited as a source; the facts are restated in our own words."
       }
-    ]
+    ],
+    "externalIds": {
+      "wikidata": "Q3915322",
+      "iso639_3": "ffm",
+      "glottolog": "maas1239"
+    }
   },
   {
     "id": "lng-dyula",
@@ -4882,7 +4923,13 @@
         "url": "https://en.wikipedia.org/wiki/Ligbi_language",
         "license": "CC BY-SA 4.0"
       }
-    ]
+    ],
+    "externalIds": {
+      "wikidata": "Q32706",
+      "aat": "300388231",
+      "iso639_3": "dyu",
+      "glottolog": "dyul1238"
+    }
   },
   {
     "id": "lng-anufo",
@@ -5361,7 +5408,9 @@
       }
     ],
     "externalIds": {
-      "wikidata": "Q35867"
+      "wikidata": "Q35867",
+      "iso639_3": "nko",
+      "glottolog": "nkon1248"
     }
   },
   {
@@ -5974,7 +6023,8 @@
       }
     ],
     "externalIds": {
-      "wikidata": "Q7070884"
+      "wikidata": "Q7070884",
+      "glottolog": "nyan1316"
     }
   },
   {
@@ -6584,7 +6634,12 @@
         "url": "https://glottolog.org/resource/languoid/id/akeb1238",
         "license": "CC BY 4.0"
       }
-    ]
+    ],
+    "externalIds": {
+      "wikidata": "Q35026",
+      "iso639_3": "keu",
+      "glottolog": "akeb1238"
+    }
   },
   {
     "id": "lng-animere",
@@ -7317,7 +7372,10 @@
         "year": "1930",
         "license": "Public domain in the United States (published before 1931)"
       }
-    ]
+    ],
+    "externalIds": {
+      "wikidata": "Q384749"
+    }
   },
   {
     "id": "lng-ajami",
