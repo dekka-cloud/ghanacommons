@@ -421,7 +421,7 @@ export function FestivalYear({ months, buildMonth }: { months: Array<Array<{ nam
           </div>
         )}
         {months[on].length ? (
-          <Cap cap={5} noun="festivals" className="rows months-list" key={on}>
+          <Cap desk={6} noun="festivals" className="rows months-list" key={on}>
             {months[on].map((f, i) => (
               <Link key={f.href} href={f.href} className="row" style={{ "--i": i } as React.CSSProperties}>
                 <span className="c4 row-title">{f.name}</span>
