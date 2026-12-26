@@ -36,6 +36,10 @@ const ITEMS: Item[] = [
     a: ["Each record lists the books, museum catalogues, archives and websites it was written from, and you can follow all of them from the record's page. The object photographs come from museums that publish them openly, among them the Minneapolis Institute of Art, the Metropolitan Museum of Art, the Cleveland Museum of Art and the Rijksmuseum. The photographs of places come from Wikimedia Commons and the books in the reader come from the Internet Archive."],
   },
   {
+    q: "How is a record put together, and is it checked?",
+    a: ["Each record is written from the sources listed on it, and every fact in it is matched to at least one of those sources. No historian or other expert reviews a record before it goes in, so a record is only as good as its sources, and for anything that matters you should read them too."],
+  },
+  {
     q: "Does it cover all of Ghana?",
     a: ["It has records from all sixteen regions, but some peoples have many more records than others, because more has been published openly about them. Records for the peoples and towns that are thin here are the most useful thing you can send."],
   },

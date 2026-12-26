@@ -18,7 +18,8 @@
     "crawl": "tsx scripts/crawl-firecrawl.ts",
     "fetch:cc0": "tsx scripts/fetch-cc0-media.ts",
     "fetch:books": "tsx scripts/fetch-books.ts",
-    "indexnow": "tsx scripts/indexnow.ts"
+    "indexnow": "tsx scripts/indexnow.ts",
+    "lastmod": "tsx scripts/build-lastmod.ts"
   },
   "dependencies": {
     "@mapbox/tiny-sdf": "^2.3.0",
