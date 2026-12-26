@@ -12,7 +12,7 @@ const rad = (d: number) => (d * Math.PI) / 180;
 const n = (v: number) => Math.round(v * 10) / 10;
 
 type Arm = [number, number];
-type Who = { l?: Arm; r?: Arm; tint?: boolean; wrap?: boolean; hem?: number };
+type Who = { l?: Arm; r?: Arm; tint?: boolean; wrap?: boolean; hem?: number; floor?: number; stool?: boolean };
 
 /** An arm from a shoulder: the first angle sets the upper arm, the second the forearm, both from straight down, turned outward. */
 function arm(sx: number, sy: number, side: number, [a1, a2]: Arm, len: number): string {
@@ -37,7 +37,10 @@ function person(x: number, foot: number, h: number, o: Who = {}): Scene {
   return { ink, tint: o.tint ? `<path d="${body}"/>` : "" };
 }
 
-/** A seated figure: torso on a seat at `seat`, knees toward `face` (1 right, -1 left). */
+/**
+ * A seated figure: torso on a seat at `seat`, knees toward `face` (1 right, -1 left), feet on the floor at `o.floor`.
+ * Nobody sits on air, so the figure gets a carved stool under it unless the scene draws its own seat (`stool: false`).
+ */
 function seated(x: number, seat: number, h: number, face: number, o: Who = {}): Scene {
   const r = h * 0.1;
   const hy = seat - h * 0.62;
@@ -45,9 +48,17 @@ function seated(x: number, seat: number, h: number, face: number, o: Who = {}): 
   const w = h * 0.25;
   const knee = x + face * h * 0.26;
   const torso = `M${n(x - w / 2)} ${n(sy + 3)} C${n(x - w / 2 - 3)} ${n(sy + h * 0.2)} ${n(x - w / 2 - 4)} ${n(seat - 6)} ${n(x - w / 2 - 2)} ${n(seat)} L${n(x + w / 2 + 2)} ${n(seat)} C${n(x + w / 2 + 4)} ${n(seat - 6)} ${n(x + w / 2 + 3)} ${n(sy + h * 0.2)} ${n(x + w / 2)} ${n(sy + 3)} Q${n(x)} ${n(sy - 6)} ${n(x - w / 2)} ${n(sy + 3)} Z`;
-  const lap = `M${n(x - (face * w) / 2)} ${n(seat)} L${n(knee)} ${n(seat - 4)} L${n(knee + face * 2)} ${n(seat + h * 0.3)} M${n(knee - face * 8)} ${n(seat + h * 0.3)} L${n(knee + face * 6)} ${n(seat + h * 0.3)}`;
+  const floor = o.floor ?? 212;
+  const lap = `M${n(x - (face * w) / 2)} ${n(seat)} L${n(knee)} ${n(seat - 4)} L${n(knee + face * 2)} ${n(floor - 1)} M${n(knee - face * 8)} ${n(floor - 1)} L${n(knee + face * 6)} ${n(floor - 1)}`;
+  // An Akan stool: a seat that curves up at both ends, a carved centre post and a flat foot.
+  const sw = w / 2 + 2 + h * 0.04;
+  const cw = w * 0.16;
+  const stool =
+    o.stool === false
+      ? ""
+      : `<path d="M${n(x - sw)} ${n(seat - 3)} Q${n(x)} ${n(seat + 5)} ${n(x + sw)} ${n(seat - 3)} L${n(x + sw - 2)} ${n(seat + 3)} Q${n(x)} ${n(seat + 8)} ${n(x - sw + 2)} ${n(seat + 3)} Z" fill="${P}"/><path d="M${n(x - cw)} ${n(seat + 6)} C${n(x - cw * 2)} ${n((seat + floor) / 2)} ${n(x - cw * 2)} ${n((seat + floor) / 2)} ${n(x - cw)} ${n(floor - 4)} M${n(x + cw)} ${n(seat + 6)} C${n(x + cw * 2)} ${n((seat + floor) / 2)} ${n(x + cw * 2)} ${n((seat + floor) / 2)} ${n(x + cw)} ${n(floor - 4)}"/><path d="M${n(x - sw + 2)} ${n(floor - 4)} H${n(x + sw - 2)} V${n(floor)} H${n(x - sw + 2)} Z" fill="${P}"/>`;
   const wrap = o.wrap ? `<path d="M${n(x - r - 1)} ${n(hy - 1)} Q${n(x - r)} ${n(hy - r - 8)} ${n(x + 2)} ${n(hy - r - 7)} Q${n(x + r + 5)} ${n(hy - r - 4)} ${n(x + r + 1)} ${n(hy)}" fill="${P}"/>` : "";
-  const ink = `<path d="${lap}"/><path d="${torso}" fill="${o.tint ? "none" : P}"/><circle cx="${n(x)}" cy="${n(hy)}" r="${n(r)}" fill="${P}"/>${wrap}${o.l ? arm(x - w / 2 + 2, sy + 4, -1, o.l, h * 0.2) : ""}${o.r ? arm(x + w / 2 - 2, sy + 4, 1, o.r, h * 0.2) : ""}`;
+  const ink = `${stool}<path d="${lap}"/><path d="${torso}" fill="${o.tint ? "none" : P}"/><circle cx="${n(x)}" cy="${n(hy)}" r="${n(r)}" fill="${P}"/>${wrap}${o.l ? arm(x - w / 2 + 2, sy + 4, -1, o.l, h * 0.2) : ""}${o.r ? arm(x + w / 2 - 2, sy + 4, 1, o.r, h * 0.2) : ""}`;
   return { ink, tint: o.tint ? `<path d="${torso}"/>` : "" };
 }
 
@@ -92,8 +103,8 @@ export const SCENES: Record<string, () => Scene> = {
     join(
       tint(`<path d="M92 210 V120 A28 28 0 0 1 148 120 V210 Z"/>`),
       ink(`<path d="M20 210 V60 H220 V210"/><path d="M20 60 V48 H40 V60 M60 60 V48 H80 V60 M160 60 V48 H180 V60 M200 60 V48 H220 V60"/>`),
-      ink(`<path d="M92 210 V120 A28 28 0 0 1 148 120 V210"/><path d="M98 178 q6 -4 12 0 t12 0 t12 0 t10 0 M98 192 q6 -4 12 0 t12 0 t12 0 t10 0"/>`),
-      person(120, 210, 52, { l: [8, 4], r: [8, 4] }),
+      ink(`<path d="M92 210 V120 A28 28 0 0 1 148 120 V210"/><path d="M92 150 H148" stroke-width="1.6"/><path d="M96 160 q4 -3 8 0 M134 158 q4 -3 8 0 M100 174 q5 -3 10 0 M130 176 q5 -3 10 0 M94 196 H146"/>`),
+      person(120, 196, 46, { l: [8, 4], r: [8, 4] }),
       ink(`<path d="M40 100 h20 M40 140 h20 M180 100 h20 M180 140 h20"/>`),
       ground(210),
     ),
@@ -105,19 +116,20 @@ export const SCENES: Record<string, () => Scene> = {
       ink(`<path d="M30 84 Q96 30 162 84 Z"/><path d="M30 84 q11 10 22 0 t22 0 t22 0 t22 0 t22 0 t22 0"/><path d="M96 54 V212"/>`),
       seated(70, 168, 100, 1, { r: [40, 70], wrap: true }),
       ink(`<path d="M104 160 H158 V172 H104 Z" fill="${P}"/><path d="M110 160 q8 -16 16 0 M128 160 q8 -16 16 0 M146 160 q6 -12 10 0"/><path d="M112 172 V212 M150 172 V212"/>`),
-      person(196, 212, 124, { l: [150, 170], r: [150, 170], wrap: false }),
-      ink(`<path d="M176 92 Q196 104 216 92 Z" fill="${P}"/>`),
+      ink(`<path d="M178 76 q6 -12 12 0 q6 -14 12 0 q6 -12 12 0" fill="${P}"/><path d="M170 76 Q196 98 222 76 Z" fill="${P}"/><path d="M186 88 q10 -4 20 0"/>`),
+      person(196, 212, 124, { l: [162, 172], r: [162, 172], wrap: false }),
       ground(),
     ),
 
-  /* A trotro with its mate at the door and a slogan painted on the board above. */
+  /* A trotro with its mate leaning out of a window to call the stops, the driver at the wheel and a slogan on the board above. */
   transport: () =>
     join(
       tint(`<path d="M30 112 H196 Q214 112 216 136 V168 H30 Z"/>`),
       ink(`<path d="M24 104 H198 Q220 104 222 134 V172 H24 Z" fill="none"/><path d="M40 116 H78 V138 H40 Z M88 116 H126 V138 H88 Z M136 116 H174 V138 H136 Z M184 116 H206 Q214 118 214 138 H184 Z" fill="${P}"/>`),
       ink(`<path d="M34 84 H150 V104 H34 Z" fill="${P}"/>${text(42, 99, "God dey", 14)}`),
       ink(`<circle cx="62" cy="176" r="16" fill="${P}"/><circle cx="62" cy="176" r="5"/><circle cx="186" cy="176" r="16" fill="${P}"/><circle cx="186" cy="176" r="5"/>`),
-      person(130, 168, 58, { l: [150, 150], r: [60, 90] }),
+      ink(`<path d="M98 138 Q99 126 107 125 Q115 126 116 138" fill="${P}"/><circle cx="108" cy="116" r="7" fill="${P}"/><path d="M114 129 L124 146 L131 122"/><circle cx="131" cy="121" r="2.4" fill="currentColor"/><path d="M128 112 l2 -5 M134 113 l4 -4"/>`),
+      ink(`<circle cx="198" cy="125" r="5" fill="${P}"/><path d="M204 132 l6 4"/>`),
       ground(194),
     ),
 
@@ -154,11 +166,11 @@ export const SCENES: Record<string, () => Scene> = {
   customs: () =>
     join(
       tint(`<path d="M50 212 A70 70 0 0 1 190 212 Z"/>`),
-      person(120, 212, 150, { l: [150, 175], r: [150, 175], wrap: true }),
-      ink(`<path d="M106 34 Q120 20 134 34 Q136 46 120 48 Q104 46 106 34 Z" fill="${P}"/><circle cx="113" cy="34" r="5" fill="${P}"/>`),
+      ink(`<path d="M102 42 Q118 24 138 40 Q140 56 120 60 Q100 58 102 42 Z" fill="${P}"/><circle cx="111" cy="39" r="6" fill="${P}"/><path d="M118 48 Q126 44 134 48"/>`),
+      person(120, 212, 150, { l: [165, 199], r: [165, 199], wrap: true }),
       person(46, 212, 96, { r: [20, 40] }),
       person(196, 212, 84, { l: [10, 10], wrap: true }),
-      ink(`<path d="M120 12 v-6 M100 18 l-4 -5 M140 18 l4 -5"/>`),
+      ink(`<path d="M120 16 v-6 M98 22 l-4 -5 M142 22 l4 -5"/>`),
       ground(),
     ),
 
@@ -166,19 +178,19 @@ export const SCENES: Record<string, () => Scene> = {
   festivals: () =>
     join(
       tint(`<path d="M36 82 Q120 0 204 82 Z"/>`),
-      ink(`<path d="M36 82 Q120 0 204 82 Z"/><path d="M36 82 ${Array.from({ length: 8 }, () => "q10.5 14 21 0").join(" ")}"/><path d="M120 40 V22 M120 82 V128"/><circle cx="120" cy="16" r="6" fill="${P}"/>`),
+      ink(`<path d="M36 82 Q120 0 204 82 Z"/><path d="M36 82 ${Array.from({ length: 8 }, () => "q10.5 14 21 0").join(" ")}"/><path d="M120 40 V22 M120 82 V150"/><circle cx="120" cy="16" r="6" fill="${P}"/>`),
       person(92, 212, 112, { l: [130, 160], r: [60, 30], wrap: true }),
-      person(152, 212, 120, { l: [150, 170] }),
+      person(152, 212, 120, { l: [60, 190] }),
       ink(`<path d="M24 60 q-6 12 2 22 M216 60 q6 12 -2 22"/>`),
       ground(),
     ),
 
-  /* A child's name chalked on a slate, the day she was born beside it. */
+  /* A child's name chalked on a slate on its easel, the day she was born beside it. */
   names: () =>
     join(
       tint(`<rect x="40" y="56" width="160" height="104" rx="6"/>`),
       ink(`<rect x="34" y="50" width="172" height="116" rx="10" fill="none"/><rect x="44" y="60" width="152" height="96" rx="4" fill="none"/>${text(68, 104, "Akosua", 30, -3)}${text(72, 136, "born on a Sunday", 13, -3)}`),
-      ink(`<path d="M150 190 l28 -14 l6 8 l-28 14 z" fill="${P}"/>`),
+      ink(`<path d="M52 172 L40 214 M188 172 L200 214 M120 172 L128 214"/><path d="M30 166 H210 V173 H30 Z" fill="${P}"/><path d="M150 166 l24 -3 l0.6 -5 l-24 3 z" fill="${P}"/>`),
       ground(214),
     ),
 
@@ -228,7 +240,7 @@ export const SCENES: Record<string, () => Scene> = {
       tint(`<ellipse cx="80" cy="102" rx="26" ry="7"/><ellipse cx="160" cy="96" rx="24" ry="7"/>`),
       ink(`<path d="M54 102 L62 200 H98 L106 102" fill="${P}"/><ellipse cx="80" cy="102" rx="26" ry="7" fill="none"/><path d="M136 96 L142 200 H178 L184 96" fill="${P}"/><ellipse cx="160" cy="96" rx="24" ry="7" fill="none"/>${[70, 86].map((x) => `<path d="M${x} 110 L${x + 2} 196"/>`).join("")}`),
       person(120, 212, 140, { l: [150, 120], r: [150, 120] }),
-      ink(`<path d="M80 54 L98 62 M160 50 L142 60"/><path d="M60 40 q-6 -8 0 -16 M180 36 q6 -8 0 -16"/>`),
+      ink(`<path d="M68 74 Q74 58 90 60 L96 66 M172 74 Q166 56 150 56 L144 62"/><path d="M60 40 q-6 -8 0 -16 M180 36 q6 -8 0 -16"/>`),
       ground(),
     ),
 
@@ -237,7 +249,7 @@ export const SCENES: Record<string, () => Scene> = {
     join(
       tint(`<circle cx="92" cy="152" r="18"/><circle cx="116" cy="146" r="13"/>`),
       ink(`<path d="M186 212 V70"/><path d="M186 70 Q160 30 112 40 M186 70 Q210 36 236 50 M186 84 Q206 70 230 84 M186 70 Q176 44 150 30"/>`),
-      seated(70, 176, 132, 1, { l: [40, 70], r: [70, 100] }),
+      seated(70, 176, 132, 1, { l: [40, 70], r: [70, 100], stool: false }),
       ink(`<circle cx="92" cy="152" r="18" fill="none"/><circle cx="116" cy="146" r="13" fill="none"/><circle cx="102" cy="150" r="5" fill="currentColor"/><path d="M126 142 L176 116"/><path d="M174 110 l10 -4 l4 8 l-10 4 z" fill="${P}"/><path d="M56 176 V212 M88 176 V212 M50 176 H94"/>`),
       ink(`<path d="M204 130 q6 -6 0 -12 M214 136 q12 -14 0 -28"/>`),
       ground(),
@@ -268,9 +280,9 @@ export const SCENES: Record<string, () => Scene> = {
     join(
       tint(`<rect x="30" y="34" width="132" height="76"/>`),
       ink(`<rect x="24" y="28" width="144" height="88" fill="none"/>${text(36, 60, "Sure Cut", 20)}${text(36, 84, "Barbering Salon", 13)}<circle cx="138" cy="70" r="12" fill="${P}"/><path d="M128 66 q10 -12 20 0"/>`),
-      ink(`<path d="M182 212 L204 60 M214 212 L232 60"/>${[80, 110, 140, 170, 200].map((y) => `<path d="M${n(196 - (y - 60) * 0.0)} ${y} H${n(222)}"/>`).join("")}`),
-      person(196, 150, 96, { l: [130, 120] }),
-      ink(`<path d="M168 80 l-6 -2"/>`),
+      ink(`<path d="M182 212 L204 60 M214 212 L232 60"/>${[90, 120, 150, 180].map((y) => `<path d="M${n(182 + ((212 - y) * 22) / 152)} ${y} H${n(214 + ((212 - y) * 18) / 152)}"/>`).join("")}`),
+      person(206, 150, 92, { l: [130, 120] }),
+      ink(`<path d="M167 65 L152 71"/><path d="M152 71 l-4 2" stroke-width="4.5"/>`),
       ground(),
     ),
 
@@ -325,22 +337,22 @@ export const SCENES: Record<string, () => Scene> = {
       ground(),
     ),
 
-  /* A cloth being printed with a calabash stamp, the dye pot beside it. */
+  /* A cloth being printed: a hand lifts the calabash stamp, the dye pot beside it. */
   symbols: () =>
     join(
       tint(`${[52, 96, 140].map((x) => `<circle cx="${x}" cy="180" r="16"/>`).join("")}<ellipse cx="196" cy="182" rx="22" ry="8"/>`),
       ink(`<path d="M20 160 H170 V206 H20"/>${[52, 96, 140].map((x) => `<circle cx="${x}" cy="180" r="16" fill="none"/><circle cx="${x}" cy="180" r="9"/><circle cx="${x}" cy="180" r="3" fill="currentColor"/>`).join("")}`),
       ink(`<path d="M176 178 Q196 214 216 178" fill="${P}"/><ellipse cx="196" cy="178" rx="22" ry="8" fill="none"/>`),
       ink(`<path d="M128 110 Q150 96 172 110 Q150 124 128 110 Z" fill="${P}"/><path d="M140 104 L148 60 M152 104 L152 60 M164 104 L156 60"/><path d="M146 60 h12"/>`),
-      ink(`<path d="M150 46 v-6 M162 50 l4 -5"/>`),
+      ink(`<path d="M240 23 Q206 32 162 52 L167 64 Q208 46 240 39 Z" fill="${P}"/><path d="M150 56 Q152 48 160 50 Q168 54 166 62 Q162 68 154 66 Z" fill="${P}"/><path d="M152 62 q4 2 8 0"/><path d="M146 52 v-6 M138 56 l-4 -4"/>`),
     ),
 
   /* A girl reading on the floor, chin in her hand, feet in the air. */
   reading: () =>
     join(
-      tint(`<path d="M40 176 L70 164 L100 176 L70 186 Z"/>`),
-      ink(`<path d="M120 196 Q118 170 132 166 L188 172 Q200 176 198 196 Z" fill="${P}"/><path d="M190 178 L206 140 L222 132 M180 180 L194 146 L206 138"/><circle cx="114" cy="150" r="15" fill="${P}"/><path d="M128 172 L110 186 L104 168"/>`),
-      ink(`<path d="M40 176 L70 164 L100 176 L70 186 Z" fill="none"/><path d="M70 164 V186"/><path d="M46 178 L64 171 M76 171 L94 178"/>`),
+      tint(`<path d="M50 190 L72 180 L94 190 L72 198 Z"/>`),
+      ink(`<path d="M120 196 Q118 170 132 166 L188 172 Q200 176 198 196 Z" fill="${P}"/><path d="M190 178 L206 140 L222 132 M180 180 L194 146 L206 138"/><circle cx="114" cy="150" r="15" fill="${P}"/><path d="M128 172 L106 190 L92 188"/><circle cx="92" cy="188" r="2.6" fill="currentColor"/>`),
+      ink(`<path d="M50 190 L72 180 L94 190 L72 198 Z" fill="${P}"/><path d="M72 180 V198"/><path d="M56 190 L68 185 M76 185 L88 190"/>`),
       ink(`<path d="M40 70 L40 112 M24 92 h32 M28 76 l24 32 M52 76 l-24 32"/><circle cx="40" cy="92" r="7" fill="currentColor"/>${text(60, 74, "Ananse", 15, 6)}`),
       ground(198),
     ),
@@ -349,9 +361,9 @@ export const SCENES: Record<string, () => Scene> = {
   recordings: () =>
     join(
       tint(`<rect x="110" y="116" width="76" height="48" rx="8"/>`),
-      ink(`<rect x="104" y="110" width="88" height="56" rx="10" fill="none"/><circle cx="130" cy="138" r="13"/><path d="M152 128 H178 M152 138 H178 M152 148 H170"/><path d="M180 110 L204 62"/><path d="M96 166 H204"/>`),
+      ink(`<rect x="104" y="110" width="88" height="56" rx="10" fill="none"/><circle cx="130" cy="138" r="13"/><path d="M152 128 H178 M152 138 H178 M152 148 H170"/><path d="M180 110 L196 74"/><path d="M100 166 V70 H226 V166 M92 166 H232 M92 171 H232"/><path d="M163 70 V104"/>`),
       seated(52, 178, 120, 1, { r: [70, 120] }),
-      ink(`<path d="M206 128 q8 10 0 20 M216 120 q16 18 0 36"/>`),
+      ink(`<path d="M200 128 q8 10 0 20 M210 120 q14 18 0 36"/>`),
       ground(),
     ),
 
