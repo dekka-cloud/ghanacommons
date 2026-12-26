@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { z } from "zod";
+import { readLastmod } from "../src/lib/lastmod";
 import {
   ArtifactSchema,
   DirectoryResourceSchema,
@@ -72,6 +73,10 @@ for (const col of collections) {
 if (hasErrors) {
   process.exit(1);
 }
+
+// Records changed since data/lastmod.json was written go into the sitemap without a date until it is rewritten.
+const { stale } = readLastmod();
+if (stale.length) console.warn(`⚠ ${stale.length} records changed since data/lastmod.json was written; run npm run lastmod`);
 
 // Each subject collection keeps to its own prefix and kinds.
 for (const k of Object.keys(TOPIC_KINDS) as TopicKey[]) {
