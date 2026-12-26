@@ -17,6 +17,8 @@ import { FestivalYear, Filtered, Fold, FoodAtlas, NameRules, NamesTool, Tabs, Pe
 import { Faceted } from "./Faceted";
 import { Gloss } from "./instruments";
 import { PageHead } from "./parts";
+import { DiasporaGlobe } from "./DiasporaGlobe";
+import { globeSpots } from "@/lib/diaspora-globe";
 import { Lineage, type LineageGenre } from "./Lineage";
 
 const bare = (s: string) => s.replace(/\s*\(.*\)$/, "");
@@ -1145,7 +1147,8 @@ function TopicIndex({ k }: { k: TopicKey }) {
     <>
       <PageHead k={k}>{TOPIC_INTRO[k]}</PageHead>
       <div className="wrap" data-c={k}>
-        {lead.length >= 3 ? (
+        {k === "diaspora" ? <DiasporaGlobe {...globeSpots()} /> : null}
+        {k !== "diaspora" && lead.length >= 3 ? (
           <div className="faith-lead" style={{ marginBottom: "clamp(40px, 5vw, 72px)" }}>
             {lead.slice(0, 3).map(({ t, pic }) => (
               <Link key={t.id} href={hrefFor(t.id)} className="month-photo">

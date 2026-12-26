@@ -1429,3 +1429,45 @@ html.dark .api-ok { background: oklch(0.32 0.06 150); color: oklch(0.86 0.1 150)
 .lineage-caption { max-width: 68ch; margin-top: 16px; color: var(--mute); }
 .lineage-caption .t-ink { color: var(--ink); }
 @media (prefers-reduced-motion: reduce) { .lineage-bar, .lineage-name, .lineage-edge { transition: none; } }
+
+/* Diaspora globe: the world printed the way the footer drawings are, the land's colour a little out of register under
+   its pen outline, a line from Accra to every place abroad, and the chosen place drawn large beside it. */
+.globe { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 28px clamp(28px, 4vw, 72px); align-items: start; margin-bottom: clamp(48px, 6vw, 96px); }
+.globe-stage svg { display: block; width: 100%; height: auto; overflow: visible; cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.globe-stage svg.dragging { cursor: grabbing; }
+.globe-sea { fill: var(--bg); }
+.globe-rim { fill: none; stroke: var(--ink); stroke-width: 1.6; pointer-events: none; }
+.globe-print { transform: translate(-5px, 4px); pointer-events: none; }
+.globe-tint { fill: var(--accent); opacity: 0.2; }
+.globe-lit { fill: var(--accent); opacity: 0.42; }
+.globe-on { fill: var(--accent); opacity: 0.9; transition: opacity 0.3s var(--out); }
+.globe-grat { fill: none; stroke: var(--line); stroke-width: 0.7; pointer-events: none; }
+.globe-land { fill: none; stroke: var(--ink); stroke-width: 1.1; stroke-linejoin: round; pointer-events: none; }
+.globe-borders { fill: none; stroke: var(--ink); stroke-width: 0.5; opacity: 0.35; pointer-events: none; }
+.globe-arc { fill: none; stroke: var(--ink); stroke-width: 1; opacity: 0.4; stroke-linecap: round; pointer-events: none; }
+.globe-arc.on { stroke: var(--accent); stroke-width: 2.6; opacity: 1; stroke-dasharray: 1; animation: foot-draw 0.9s var(--out) both; }
+.globe-dot { cursor: pointer; }
+.globe-dot .hit { fill: transparent; }
+.globe-dot .d { fill: var(--accent); stroke: var(--bg); stroke-width: 2; transition: transform 0.25s var(--out); }
+.globe-dot.home .d { fill: var(--ink); }
+.globe-dot.on .d { transform: scale(1.5); }
+@media (hover: hover) { .globe-dot:hover .d { transform: scale(1.5); } }
+.globe-label { font-size: 17px; fill: var(--ink); paint-order: stroke; stroke: var(--bg); stroke-width: 6px; stroke-linejoin: round; pointer-events: none; }
+.globe-panel { position: sticky; top: 96px; display: grid; gap: 10px; align-content: start; }
+.globe-panel > h2 { margin-top: 4px; }
+.globe-art { margin: 0 0 4px; color: var(--ink); }
+.globe-art svg { display: block; width: min(100%, 300px); height: auto; aspect-ratio: 1; overflow: visible; }
+.globe-art .tint { fill: var(--accent); opacity: 0.92; transform: translate(-5px, 4px); animation: foot-print 0.9s var(--out) both; }
+.globe-art .ink { fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.globe-art .stroke { stroke-dasharray: 1; animation: foot-draw 1s var(--out) both; }
+.globe-art .c { animation: pen-fill 0.6s 0.2s var(--out) both; }
+@keyframes pen-fill { from { opacity: 0; } to { opacity: 1; } }
+/* The place the globe is showing gets a slow ring that widens from its dot. */
+.globe-dot .ring { fill: none; stroke: var(--accent); stroke-width: 2; opacity: 0; transform-box: fill-box; transform-origin: center; pointer-events: none; }
+.globe-dot.on .ring { animation: globe-ping 1.8s var(--out) infinite; }
+@keyframes globe-ping { from { opacity: 0.8; transform: scale(0.6); } to { opacity: 0; transform: scale(2.4); } }
+.globe-records { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 6px; }
+.globe-index { grid-column: 1 / -1; list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 20px; }
+@media (max-width: 860px) { .globe { grid-template-columns: 1fr; } .globe-panel { position: static; } .globe-art svg { width: min(100%, 260px); margin-inline: auto; } }
+@media (prefers-reduced-motion: reduce) { .globe-art .stroke, .globe-art .tint, .globe-art .c, .globe-arc.on, .globe-dot.on .ring { animation: none; } .globe-dot .d, .globe-on { transition: none; } }
+.globe-index .pick { font-size: 16px; line-height: 1.5; }

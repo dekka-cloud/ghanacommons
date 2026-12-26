@@ -6,31 +6,13 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { LINES } from "@/lib/art";
 import { SCENES } from "@/lib/footer-art";
 import { GROUPS } from "@/components/Nav";
+import { PenScene } from "@/components/PenScene";
 
 type Item = { key: string; title: string };
 
-/** A scene's two layers: the colour laid down a little out of register, then the pen line drawn on over it. */
 function Scene({ k }: { k: string }) {
   const scene = SCENES[k]?.();
-  if (!scene) return null;
-  const line = scene.ink.replace(/<(path|circle|rect|ellipse)(?![^>]*fill="currentColor")/g, '<$1 pathLength="1" class="stroke"');
-  return (
-    <svg key={k} viewBox="0 0 240 240" aria-hidden="true">
-      <defs>
-        <filter id="foot-pen">
-          <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="4" />
-          <feDisplacementMap in="SourceGraphic" scale="2.6" />
-        </filter>
-        <filter id="foot-grain">
-          <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="1" seed="2" result="n" />
-          <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.9 1.25" result="a" />
-          <feComposite in="SourceGraphic" in2="a" operator="in" />
-        </filter>
-      </defs>
-      <g className="tint" filter="url(#foot-grain)" dangerouslySetInnerHTML={{ __html: scene.tint }} />
-      <g className="ink" filter="url(#foot-pen)" dangerouslySetInnerHTML={{ __html: line }} />
-    </svg>
-  );
+  return scene ? <PenScene key={k} scene={scene} /> : null;
 }
 
 /**
