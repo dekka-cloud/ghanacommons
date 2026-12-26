@@ -78,12 +78,30 @@ function sameAs(sources: Source[], names: string[]): string[] {
   ];
 }
 
+/** A full calendar date, as Google's rich results ask for in an event's start or a video's upload. */
+const FULL_DATE = /^\d{4}-\d{2}-\d{2}$/;
+
+/**
+ * What a record that schema.org calls an event is in Wikidata's terms, for the ones that can't be marked as an
+ * Event: Google reads an Event as something with a day and a place to go to, and a festival that moves with the
+ * calendar, or a period of history, has neither.
+ */
+function eventKind(e: UnifiedEntry, type: string): string {
+  const kind = String((e.raw as { kind?: string }).kind ?? "");
+  if (e.kind === "festival") return "https://www.wikidata.org/wiki/Q132241";
+  if (kind === "Period") return "https://www.wikidata.org/wiki/Q11514315";
+  if (type === "SportsEvent") return "https://www.wikidata.org/wiki/Q16510064";
+  return "https://www.wikidata.org/wiki/Q13418847";
+}
+
 export function recordLd(e: UnifiedEntry, opts: { name: string; description: string; url: string; collectionTitle: string; collectionUrl: string; image?: string; connected: UnifiedEntry[]; regions: Array<{ id: string; name: string }> }) {
   const raw = e.raw as { otherNames?: string[]; coordinates?: string; era?: string; place?: string; date?: string; catalogCode?: string; externalIds?: ExternalIds };
-  const type = schemaType(e);
-  const isPlace = PLACE_TYPES.has(type);
+  const schema = schemaType(e);
+  const isPlace = PLACE_TYPES.has(schema);
   const geo = raw.coordinates ? parseCoordinates(raw.coordinates) : null;
-  const year = (raw.date ?? raw.era ?? "").match(/\b(1[0-9]{3}|20[0-9]{2})\b/)?.[1];
+  // An event is marked as one only when it happened on a known day in a known part of Ghana.
+  const isEvent = /Event$/.test(schema) && FULL_DATE.test(raw.date ?? "") && opts.regions.length > 0;
+  const type = /Event$/.test(schema) && !isEvent ? "Thing" : schema;
   const sources = (e.sources ?? []) as Source[];
   const names = [opts.name, e.title, ...(raw.otherNames ?? [])];
   // Wikipedia titles a language or a people with the word after the name, as in "Ewe language" or "Ga people".
@@ -94,6 +112,7 @@ export function recordLd(e: UnifiedEntry, opts: { name: string; description: str
     "@type": type,
     // schema.org has no type for a people, so the record says it is an ethnic group in Wikidata's terms.
     ...(e.kind === "people" ? { additionalType: "https://www.wikidata.org/wiki/Q41710" } : {}),
+    ...(/Event$/.test(schema) && !isEvent ? { additionalType: eventKind(e, schema) } : {}),
     "@id": `${opts.url}#record`,
     name: opts.name,
     ...(raw.otherNames?.length ? { alternateName: raw.otherNames } : {}),
@@ -104,8 +123,16 @@ export function recordLd(e: UnifiedEntry, opts: { name: string; description: str
     ...(same.length ? { sameAs: same } : {}),
     ...(isPlace && geo ? { geo: { "@type": "GeoCoordinates", latitude: geo.lat, longitude: geo.lon } } : {}),
     ...(isPlace && opts.regions.length ? { containedInPlace: opts.regions.map((r) => ({ "@type": "AdministrativeArea", name: r.name, url: pageUrl(r.id) })) } : {}),
-    ...(/Event$/.test(type) && year ? { startDate: year } : {}),
-    ...(/Event$/.test(type) && (raw.place || opts.regions.length) ? { location: { "@type": "Place", name: raw.place ?? opts.regions.map((r) => r.name).join(", ") } } : {}),
+    ...(isEvent
+      ? {
+          startDate: raw.date,
+          location: {
+            "@type": "Place",
+            name: raw.place ?? opts.regions.map((r) => r.name).join(", "),
+            address: { "@type": "PostalAddress", ...(raw.place ? { addressLocality: raw.place } : {}), addressRegion: opts.regions[0].name, addressCountry: "GH" },
+          },
+        }
+      : {}),
     ...(type === "DefinedTerm" ? { inDefinedTermSet: { "@type": "DefinedTermSet", name: `${opts.collectionTitle}, Ghana Commons`, url: opts.collectionUrl } } : {}),
   };
   return {
@@ -117,10 +144,41 @@ export function recordLd(e: UnifiedEntry, opts: { name: string; description: str
     isPartOf: { "@type": "CollectionPage", name: `${opts.collectionTitle}, Ghana Commons`, url: opts.collectionUrl, isPartOf: { "@id": `${SITE.url}/#site` } },
     mainEntity: thing,
     // The records this one links to and is linked from, so a program can follow them without parsing the page.
-    mentions: opts.connected.slice(0, 60).map((x) => ({ "@type": schemaType(x), name: x.title.replace(/\s*\(.*\)$/, ""), url: pageUrl(x.id) })),
+    // Each one points at the record on its own page by its @id, with no type of its own here, so that search engines
+    // don't read sixty half-described events, datasets and videos into every page.
+    mentions: opts.connected.slice(0, 60).map((x) => {
+      const url = pageUrl(x.id);
+      return { "@id": url.includes("#") ? url : `${url}#record`, name: x.title.replace(/\s*\(.*\)$/, ""), url };
+    }),
     ...(sources.length ? { citation: sources.map((s) => ({ "@type": "CreativeWork", name: s.title ?? s.institution, ...(s.url ? { url: s.url } : {}), ...(s.institution ? { publisher: { "@type": "Organization", name: s.institution } } : {}), ...(s.license ? { license: s.license } : {}) })) } : {}),
     encoding: { "@type": "MediaObject", encodingFormat: "text/markdown", contentUrl: opts.url.replace(/\/$/, ".md") },
     license: "https://creativecommons.org/licenses/by-sa/4.0/",
     publisher: { "@type": "Organization", name: "Dekka", url: "https://dekka.cloud" },
   };
+}
+
+type Video = { medium?: string; date?: string; mediaUrl?: string; embedUrl?: string; canEmbed?: boolean };
+
+/** A still for a video, from the service that holds it: YouTube and the Internet Archive publish one, and Wikimedia Commons renders one from the film. */
+export function videoThumbnail(r: Video): string | undefined {
+  const yt = r.embedUrl?.match(/youtube(?:-nocookie)?\.com\/embed\/([\w-]{11})/)?.[1];
+  if (yt) return `https://i.ytimg.com/vi/${yt}/hqdefault.jpg`;
+  const ia = (r.embedUrl ?? r.mediaUrl)?.match(/archive\.org\/(?:embed|download|details)\/([^/?#]+)/)?.[1];
+  if (ia) return `https://archive.org/services/img/${ia}`;
+  const commons = r.mediaUrl?.match(/^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/([0-9a-f]\/[0-9a-f]{2})\/([^/]+)$/);
+  // Commons redirects this to a still no wider than the film itself.
+  if (commons) return `https://commons.wikimedia.org/wiki/Special:FilePath/${commons[2]}?width=640`;
+  return undefined;
+}
+
+/**
+ * The schema.org type of a recording page. Google counts a VideoObject only with a still and the day it was first
+ * published, so a film that plays here but has only a year, or no still, is described as a MediaObject.
+ */
+export function recordingType(r: Video, still?: string): { type: string; thumbnailUrl?: string; uploadDate?: string } {
+  if (r.medium !== "video") return { type: "AudioObject" };
+  const plays = Boolean(r.mediaUrl || (r.canEmbed && r.embedUrl));
+  const thumbnailUrl = videoThumbnail(r) ?? still;
+  if (plays && thumbnailUrl && FULL_DATE.test(r.date ?? "")) return { type: "VideoObject", thumbnailUrl, uploadDate: r.date };
+  return { type: "MediaObject", ...(thumbnailUrl ? { thumbnailUrl } : {}) };
 }

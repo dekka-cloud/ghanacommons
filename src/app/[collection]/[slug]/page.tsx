@@ -16,7 +16,7 @@ import { TOPIC_KINDS } from "@/lib/schema";
 
 const isTopic = (k: string) => k in TOPIC_KINDS;
 import { collectionFor, entryFor, shareCard, getCollection, hrefFor, langCode, MONTHS, parseCoordinates, peopleName, plainCase, regionName, SITE, slugOf } from "@/lib/site";
-import { recordLd } from "@/lib/structured";
+import { recordingType, recordLd } from "@/lib/structured";
 import { dateWords, formulas, minutes, paragraphs } from "@/lib/tales";
 import { glossOf, mapRegions, placeKind, sentenceList } from "@/lib/view";
 
@@ -648,7 +648,10 @@ export default async function RecordPage({ params }: { params: Params }) {
         data={
           recording
             ? {
-                "@type": recording.medium === "video" ? "VideoObject" : "AudioObject",
+                ...(() => {
+                  const { type, thumbnailUrl, uploadDate } = recordingType(recording, picture ? (picture.src.startsWith("http") ? picture.src : `${SITE.url}${picture.src}`) : undefined);
+                  return { "@type": type, ...(thumbnailUrl ? { thumbnailUrl } : {}), ...(uploadDate ? { uploadDate } : {}) };
+                })(),
                 ...(recording.mediaUrl ? { contentUrl: recording.mediaUrl } : {}),
                 ...(recording.embedUrl && recording.canEmbed ? { embedUrl: recording.embedUrl } : {}),
                 sourceOrganization: { "@type": "Organization", name: recording.holder },
