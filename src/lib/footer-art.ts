@@ -7,12 +7,12 @@
 
 export type Scene = { ink: string; tint: string };
 
-const P = "var(--bg)";
-const rad = (d: number) => (d * Math.PI) / 180;
-const n = (v: number) => Math.round(v * 10) / 10;
+export const P = "var(--bg)";
+export const rad = (d: number) => (d * Math.PI) / 180;
+export const n = (v: number) => Math.round(v * 10) / 10;
 
-type Arm = [number, number];
-type Who = { l?: Arm; r?: Arm; tint?: boolean; wrap?: boolean; hem?: number; floor?: number; stool?: boolean };
+export type Arm = [number, number];
+export type Who = { l?: Arm; r?: Arm; tint?: boolean; wrap?: boolean; hem?: number; floor?: number; stool?: boolean };
 
 /** An arm from a shoulder: the first angle sets the upper arm, the second the forearm, both from straight down, turned outward. */
 function arm(sx: number, sy: number, side: number, [a1, a2]: Arm, len: number): string {
@@ -24,7 +24,7 @@ function arm(sx: number, sy: number, side: number, [a1, a2]: Arm, len: number): 
 }
 
 /** A standing figure in a cloth that falls to the ground, feet at `foot`, `h` tall. */
-function person(x: number, foot: number, h: number, o: Who = {}): Scene {
+export function person(x: number, foot: number, h: number, o: Who = {}): Scene {
   const r = h * 0.095;
   const hy = foot - h + r;
   const sy = hy + r + h * 0.07;
@@ -41,7 +41,7 @@ function person(x: number, foot: number, h: number, o: Who = {}): Scene {
  * A seated figure: torso on a seat at `seat`, knees toward `face` (1 right, -1 left), feet on the floor at `o.floor`.
  * Nobody sits on air, so the figure gets a carved stool under it unless the scene draws its own seat (`stool: false`).
  */
-function seated(x: number, seat: number, h: number, face: number, o: Who = {}): Scene {
+export function seated(x: number, seat: number, h: number, face: number, o: Who = {}): Scene {
   const r = h * 0.1;
   const hy = seat - h * 0.62;
   const sy = hy + r + h * 0.07;
@@ -62,11 +62,11 @@ function seated(x: number, seat: number, h: number, face: number, o: Who = {}): 
   return { ink, tint: o.tint ? `<path d="${torso}"/>` : "" };
 }
 
-const join = (...s: Scene[]): Scene => ({ ink: s.map((x) => x.ink).join(""), tint: s.map((x) => x.tint).join("") });
-const ink = (s: string): Scene => ({ ink: s, tint: "" });
-const tint = (s: string): Scene => ({ ink: "", tint: s });
-const ground = (y = 212, a = 14, b = 226) => ink(`<path d="M${a} ${y} H${b}"/>`);
-const text = (x: number, y: number, s: string, size = 15, rot = 0) => `<text x="${x}" y="${y}" font-size="${size}" fill="currentColor" stroke="none" transform="rotate(${rot} ${x} ${y})" style="font-family:'Shantell Sans',sans-serif">${s}</text>`;
+export const join = (...s: Scene[]): Scene => ({ ink: s.map((x) => x.ink).join(""), tint: s.map((x) => x.tint).join("") });
+export const ink = (s: string): Scene => ({ ink: s, tint: "" });
+export const tint = (s: string): Scene => ({ ink: "", tint: s });
+export const ground = (y = 212, a = 14, b = 226) => ink(`<path d="M${a} ${y} H${b}"/>`);
+export const text = (x: number, y: number, s: string, size = 15, rot = 0) => `<text x="${x}" y="${y}" font-size="${size}" fill="currentColor" stroke="none" transform="rotate(${rot} ${x} ${y})" style="font-family:'Shantell Sans',sans-serif">${s}</text>`;
 
 export const SCENES: Record<string, () => Scene> = {
   /* Two people meet and their handshake ends in a snap of the fingers. */
