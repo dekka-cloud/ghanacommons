@@ -50,7 +50,7 @@ for (const e of allEntries as UnifiedEntry[]) add(e as never, collectionFor(e));
 for (const w of writings) add({ ...w, summary: w.summary ?? "", regionIds: w.regionIds ?? [], peopleIds: w.peopleIds ?? [], relatedIds: w.relatedIds ?? [], sources: (w as { sources?: Source[] }).sources ?? [], raw: w } as never, "reading");
 
 for (const n of naming) {
-  const names = [n.male, n.female].filter(Boolean).join(" and ");
+  const names = [n.male, n.female, n.unisex].filter(Boolean).join(" and ");
   add({ id: n.id, title: `${names} (${n.tradition})`, summary: [n.trigger ? `${n.tradition} name for ${n.trigger}.` : "", n.meaning, n.notes].filter(Boolean).join(" "), regionIds: [], peopleIds: n.peopleId ? [n.peopleId] : [], relatedIds: [], sources: (n.sources ?? []) as Source[], raw: n } as never, "names");
 }
 for (const d of directory) add({ ...d, title: d.name, summary: d.summary ?? "", regionIds: [], peopleIds: [], relatedIds: [], sources: [], raw: d } as never, "archives");
