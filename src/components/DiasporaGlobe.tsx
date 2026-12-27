@@ -224,73 +224,76 @@ export function DiasporaGlobe({ abroad, ghana }: { abroad: GlobeSpotView[]; ghan
 
   return (
     <div className="globe" data-c="diaspora">
-      <div className="globe-stage" onPointerEnter={() => (hold.current.pointer = true)} onPointerLeave={() => (hold.current.pointer = false)}>
-        <svg
-          ref={svg}
-          viewBox={`0 0 ${S} ${S}`}
-          role="img"
-          aria-label={`A globe with a line from Accra to each of the ${abroad.length} places abroad in the diaspora collection`}
-          onPointerDown={onDown}
-          onPointerMove={onMove}
-          onPointerUp={onUp}
-          onPointerCancel={onUp}
-        >
-          <circle className="globe-sea" cx={S / 2} cy={S / 2} r={R} />
-          <g className="globe-print">
-            <path className="globe-tint" ref={(e) => void (layer.current.tint = e)} />
-            <path className="globe-lit" ref={(e) => void (layer.current.lit = e)} />
-            <path className="globe-on" ref={(e) => void (layer.current.on = e)} />
-          </g>
-          <path className="globe-grat" ref={(e) => void (layer.current.grat = e)} />
-          <path className="globe-land" ref={(e) => void (layer.current.land = e)} />
-          <path className="globe-borders" ref={(e) => void (layer.current.borders = e)} />
-          {abroad.map((s) => (
-            <path key={`${s.key}-${active === s.key}`} className={`globe-arc${active === s.key ? " on" : ""}`} pathLength={1} ref={(e) => void (arcs.current[s.key] = e)} />
-          ))}
-          {spots.map((s) => (
-            <g
-              key={s.key}
-              className={`globe-dot${s.key === "ghana" ? " home" : ""}${active === s.key ? " on" : ""}`}
-              ref={(e) => void (dots.current[s.key] = e)}
-              onPointerEnter={(e) => e.pointerType === "mouse" && pick(s.key)}
-              onClick={(e) => open(s, (e.nativeEvent as PointerEvent).pointerType === "mouse")}
-            >
-              <circle className="hit" r={16} />
-              <circle className="ring" r={8} />
-              <circle className="d" r={s.key === "ghana" ? 7 : Math.min(9, 3.6 + Math.sqrt(s.records.length) * 1.5)} />
+      {/* The panel sticks only within this grid, so a long list of records never slides over the place names below. */}
+      <div className="globe-grid">
+        <div className="globe-stage" onPointerEnter={() => (hold.current.pointer = true)} onPointerLeave={() => (hold.current.pointer = false)}>
+          <svg
+            ref={svg}
+            viewBox={`0 0 ${S} ${S}`}
+            role="img"
+            aria-label={`A globe with a line from Accra to each of the ${abroad.length} places abroad in the diaspora collection`}
+            onPointerDown={onDown}
+            onPointerMove={onMove}
+            onPointerUp={onUp}
+            onPointerCancel={onUp}
+          >
+            <circle className="globe-sea" cx={S / 2} cy={S / 2} r={R} />
+            <g className="globe-print">
+              <path className="globe-tint" ref={(e) => void (layer.current.tint = e)} />
+              <path className="globe-lit" ref={(e) => void (layer.current.lit = e)} />
+              <path className="globe-on" ref={(e) => void (layer.current.on = e)} />
             </g>
-          ))}
-          <text className="globe-label" ref={label}>
-            {active ? shown.name : ""}
-          </text>
-          <circle className="globe-rim" cx={S / 2} cy={S / 2} r={R} />
-        </svg>
-      </div>
+            <path className="globe-grat" ref={(e) => void (layer.current.grat = e)} />
+            <path className="globe-land" ref={(e) => void (layer.current.land = e)} />
+            <path className="globe-borders" ref={(e) => void (layer.current.borders = e)} />
+            {abroad.map((s) => (
+              <path key={`${s.key}-${active === s.key}`} className={`globe-arc${active === s.key ? " on" : ""}`} pathLength={1} ref={(e) => void (arcs.current[s.key] = e)} />
+            ))}
+            {spots.map((s) => (
+              <g
+                key={s.key}
+                className={`globe-dot${s.key === "ghana" ? " home" : ""}${active === s.key ? " on" : ""}`}
+                ref={(e) => void (dots.current[s.key] = e)}
+                onPointerEnter={(e) => e.pointerType === "mouse" && pick(s.key)}
+                onClick={(e) => open(s, (e.nativeEvent as PointerEvent).pointerType === "mouse")}
+              >
+                <circle className="hit" r={16} />
+                <circle className="ring" r={8} />
+                <circle className="d" r={s.key === "ghana" ? 7 : Math.min(9, 3.6 + Math.sqrt(s.records.length) * 1.5)} />
+              </g>
+            ))}
+            <text className="globe-label" ref={label}>
+              {active ? shown.name : ""}
+            </text>
+            <circle className="globe-rim" cx={S / 2} cy={S / 2} r={R} />
+          </svg>
+        </div>
 
-      <div className="globe-panel" aria-live={chosen ? "polite" : "off"} ref={panel}>
-        {scene ? (
-          <figure className="globe-art" data-c="diaspora">
-            <PenScene key={shown.key} scene={scene} />
-          </figure>
-        ) : null}
-        <h2 className="t-h2">{shown.name}</h2>
-        <p className="t-small t-mute">
-          {shown.key === "ghana"
-            ? `${shown.records.length} records of people who came to Ghana and of what happened here.`
-            : `${shown.country}, ${shown.records.length === 1 ? "one record" : `${shown.records.length} records`}.`}
-        </p>
-        {lead && shown.key !== "ghana" ? <p className="t-body">{lead.line}</p> : null}
-        <ul className="globe-records">
-          {list.map((r) => (
-            <li key={r.id}>
-              <Link className="link" href={r.href}>
-                {r.name}
-              </Link>
-              {r.era ? <span className="t-small t-mute"> {r.era.split(";")[0]}</span> : null}
-            </li>
-          ))}
-        </ul>
-        {shown.key === "ghana" ? <p className="t-small t-mute">The other {shown.records.length - list.length} are in the list below.</p> : null}
+        <div className="globe-panel" aria-live={chosen ? "polite" : "off"} ref={panel}>
+          {scene ? (
+            <figure className="globe-art" data-c="diaspora">
+              <PenScene key={shown.key} scene={scene} />
+            </figure>
+          ) : null}
+          <h2 className="t-h2">{shown.name}</h2>
+          <p className="t-small t-mute">
+            {shown.key === "ghana"
+              ? `${shown.records.length} records of people who came to Ghana and of what happened here.`
+              : `${shown.country}, ${shown.records.length === 1 ? "one record" : `${shown.records.length} records`}.`}
+          </p>
+          {lead && shown.key !== "ghana" ? <p className="t-body">{lead.line}</p> : null}
+          <ul className="globe-records">
+            {list.map((r) => (
+              <li key={r.id}>
+                <Link className="link" href={r.href}>
+                  {r.name}
+                </Link>
+                {r.era ? <span className="t-small t-mute"> {r.era.split(";")[0]}</span> : null}
+              </li>
+            ))}
+          </ul>
+          {shown.key === "ghana" ? <p className="t-small t-mute">The other {shown.records.length - list.length} are in the list below.</p> : null}
+        </div>
       </div>
 
       <ul className="globe-index" aria-label="Places on the globe">
