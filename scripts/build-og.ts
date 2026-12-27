@@ -9,19 +9,15 @@
 import fs from "node:fs";
 import path from "node:path";
 import { ImageResponse } from "next/og";
-import { festivals, rhythms } from "../src/lib/data";
-import { still, surface, swell, type Voice } from "../src/lib/wave";
 import { GEO } from "../src/lib/geo";
-import { petals } from "../src/lib/wheel";
-import { collections, symbols } from "../src/lib/site";
-import { tourPins } from "../src/lib/view";
-import { PLACE_KINDS } from "../src/components/instruments";
+import { collections } from "../src/lib/site";
 import { geoDistance, geoGraticule10, geoOrthographic, geoPath } from "d3-geo";
 import { feature } from "topojson-client";
 import type { GeometryCollection, Topology } from "topojson-specification";
 import world from "world-atlas/countries-110m.json";
 import { ACCRA, GLOBE_PLACES } from "../src/lib/diaspora-globe";
 import { LINES } from "../src/lib/art";
+import { GHANA_MARK } from "../src/lib/mark";
 import { drawing } from "./og-art";
 
 const OUT = path.join(process.cwd(), "public", "og");
@@ -63,27 +59,6 @@ const svg = (w: number, hgt: number, viewBox: string, ...kids: Child[]) => h("sv
 
 /* ------------------------------------------------------------------ marks */
 
-/** A rhythm as water: one ribbon for each part, swelling where it strikes, with the first part of the cycle in the collection colour as if it were playing. */
-function wave(tracks: Array<{ steps: number[]; role: Voice }>, accent: string, w: number, hgt: number, played = 0.42): Node {
-  const cut = f(w * played);
-  const shapes = tracks.map((t, i) => still(surface(swell(t.steps, t.role, 90), i + 1, 3.2, 0.5, played), w, hgt));
-  const layer = (fill: string, clip: string) =>
-    shapes.flatMap((s) => [
-      h("path", { d: s.body, fill, fillOpacity: 0.09, clipPath: clip }),
-      ...s.lines.map((d, k) => h("path", { d, fill: "none", stroke: fill, strokeWidth: 1.6, strokeOpacity: k > 1 ? 0.22 : 0.6, clipPath: clip })),
-    ]);
-  return svg(
-    w,
-    hgt,
-    `0 0 ${w} ${hgt}`,
-    h("clipPath", { id: "played" }, h("rect", { x: 0, y: 0, width: cut, height: hgt })),
-    h("clipPath", { id: "rest" }, h("rect", { x: cut, y: 0, width: f(w - cut), height: hgt })),
-    ...layer(INK, "url(#rest)"),
-    ...layer(accent, "url(#played)"),
-  );
-}
-
-/** The outline of the country with no borders inside it. */
 function outline(): Node {
   const hgt = 400;
   const w = f((GEO.width / GEO.height) * hgt);
@@ -97,25 +72,10 @@ function outline(): Node {
   );
 }
 
-function map(accent: string, opts: { on?: string; pins?: boolean }): Node {
-  const hgt = 410;
-  const w = f((GEO.width / GEO.height) * hgt);
-  const kids: Child[] = Object.entries(GEO.regions).map(([id, shape]) =>
-    h("path", { d: shape.d, fill: id === opts.on ? accent : "none", stroke: opts.pins ? "#a9a9a5" : INK, strokeWidth: opts.pins ? 2 : 2.4, strokeLinejoin: "round" })
-  );
-  if (opts.pins)
-    tourPins.forEach((p, i) => {
-      const lit = p.id === "plc-larabanga" || (i === 0 && !tourPins.some((x) => x.id === "plc-larabanga"));
-      const size = lit ? 5 : 3.3;
-      kids.push(h("path", { d: PLACE_KINDS[p.kind].d, fillRule: "evenodd", fill: lit ? accent : INK, transform: `translate(${f(p.x - 12 * size)} ${f(p.y - 21 * size)}) scale(${size})` }));
-    });
-  return svg(w, hgt, GEO.viewBox, ...kids);
-}
-
 /** The globe from the diaspora page: the land in ink, and a line in the collection colour from Accra to each place abroad. */
 function globe(accent: string): Node {
-  const size = 420;
-  const r = 196;
+  const size = 380;
+  const r = 178;
   const centre: [number, number] = [-24, 22];
   const proj = geoOrthographic().scale(r).translate([size / 2, size / 2]).rotate([-centre[0], -centre[1]]).clipAngle(90).precision(0.4);
   const path = geoPath(proj);
@@ -140,58 +100,50 @@ function globe(accent: string): Node {
 }
 
 /** A bar chart of the year, with the fullest month in the collection colour. */
-function yearBars(accent: string): Node {
-  const counts = Array.from({ length: 12 }, (_, m) => festivals.filter((x) => x.months.includes(m + 1)).length);
-  const peak = counts.indexOf(Math.max(...counts));
-  const half = 200;
-  return h(
-    "svg",
-    { width: 400, height: 400, viewBox: `${-half} ${-half} ${half * 2} ${half * 2}` },
-    petals(counts).map((p) => h("path", { d: p.d, fill: p.month === peak ? accent : "#d3d3cf" }))
-  );
-}
-
-function glyph(): Node | null {
-  const gye = symbols.find((s) => /gye-nyame/.test(s.id) && s.svgMarkup) ?? symbols.find((s) => s.svgMarkup && /currentColor/.test(s.svgMarkup));
-  if (!gye?.svgMarkup) return null;
-  const viewBox = gye.svgMarkup.match(/viewBox=['"]([^'"]+)['"]/)?.[1] ?? "0 0 24 24";
-  const paths = Array.from(gye.svgMarkup.matchAll(/<path[^>]*\sd=['"]([^'"]+)['"][^>]*>/g)).map((m) => h("path", { d: m[1], fill: INK, fillRule: /evenodd/.test(m[0]) ? "evenodd" : "nonzero" }));
-  return paths.length ? svg(380, 380, viewBox, ...paths) : null;
-}
-
 /* ------------------------------------------------------------------ cards */
 
 /** One line under each title, short enough to read in a feed. */
 
-function card(title: string, line: string, mark: Node | null): Node {
+/** The wordmark as it stands in the site's header: the outline of Ghana, then the name with "Ghana" in the heavier weight. */
+function wordmark(): Node {
   return h(
     "div",
-    { style: { display: "flex", flexDirection: "column", justifyContent: "space-between", width: W, height: H, padding: PAD, background: PAPER, color: INK, fontFamily: "Onest" } },
-    h("div", { style: { display: "flex", fontSize: 30, fontWeight: 600, letterSpacing: -0.5 } }, "Ghana Commons"),
-    h(
-      "div",
-      { style: { display: "flex", alignItems: "flex-end", justifyContent: "space-between" } },
-      h(
-        "div",
-        { style: { display: "flex", flexDirection: "column", maxWidth: 600 } },
-        h("div", { style: { display: "flex", fontSize: 112, letterSpacing: -5, lineHeight: 1 } }, title),
-        h("div", { style: { display: "flex", fontSize: 30, letterSpacing: -0.4, lineHeight: 1.3, color: MUTE, marginTop: 28 } }, line)
-      ),
-      mark
-    )
+    { style: { display: "flex", alignItems: "center", fontSize: 26, letterSpacing: -0.6 } },
+    h("svg", { width: 20, height: 29, viewBox: "-20 -20 727 1040", xmlns: "http://www.w3.org/2000/svg", style: { marginRight: 12 } }, h("path", { d: GHANA_MARK, fill: INK, stroke: INK, strokeWidth: 16, strokeLinejoin: "round" })),
+    h("span", { style: { fontWeight: 600 } }, "Ghana"),
+    h("span", { style: { marginLeft: 7 } }, "Commons")
   );
 }
 
-const rhythm = (id: string) => rhythms.find((r) => r.id === id) ?? rhythms[0];
-const agbadza = rhythm("rhy-agbadza");
+/** Every drawing is set at the same size, so the cards read as one set. */
+const ART_SIZE = 420;
 
-/** The collections whose card shows one of the site's own drawings: the map, the rhythm, the year, a symbol. */
+/** The title's size: as large as the card allows, smaller only when its longest word would not fit the column. */
+const titleSize = (title: string) => Math.min(100, Math.floor(600 / (Math.max(...title.split(" ").map((w) => w.length)) * 0.53)));
+
+/**
+ * Every card is laid out the same way: the wordmark in the top corner, the title and its line set low on the left,
+ * and the drawing centred in a square on the right. Nothing else is on the card.
+ */
+function card(title: string, line: string, mark: Node | null): Node {
+  const size = titleSize(title);
+  return h(
+    "div",
+    { style: { display: "flex", position: "relative", width: W, height: H, background: PAPER, color: INK, fontFamily: "Onest" } },
+    h("div", { style: { display: "flex", position: "absolute", left: PAD, top: PAD } }, wordmark()),
+    h(
+      "div",
+      { style: { display: "flex", flexDirection: "column", position: "absolute", left: PAD, bottom: PAD, width: 640 } },
+      h("div", { style: { display: "flex", fontSize: size, letterSpacing: -0.045 * size, lineHeight: 1 } }, title),
+      h("div", { style: { display: "flex", fontSize: 28, letterSpacing: -0.3, lineHeight: 1.36, color: MUTE, marginTop: 24, maxWidth: 560 } }, line)
+    ),
+    mark ? h("div", { style: { display: "flex", position: "absolute", right: PAD - 16, top: 0, width: 420, height: H, alignItems: "center", justifyContent: "center" } }, mark) : null
+  );
+}
+
+
+/** The collections whose card shows one of the site's own maps in place of a drawing. */
 const MARKS: Record<string, (accent: string) => Node | null> = {
-  regions: (a) => map(a, { on: "reg-ashanti" }),
-  places: (a) => map(a, { pins: true }),
-  rhythms: (a) => wave(agbadza.tracks, a, 440, 240),
-  festivals: (a) => yearBars(a),
-  symbols: () => glyph(),
   diaspora: (a) => globe(a),
 };
 
@@ -209,21 +161,17 @@ async function main() {
     "home",
     h(
       "div",
-      { style: { display: "flex", flexDirection: "column", justifyContent: "space-between", width: W, height: H, padding: PAD, background: PAPER, color: INK, fontFamily: "Onest" } },
-      h("div", { style: { display: "flex", fontSize: 30, fontWeight: 600, letterSpacing: -0.5 } }, "Ghana Commons"),
-      h(
-        "div",
-        { style: { display: "flex", alignItems: "flex-end", justifyContent: "space-between" } },
-        h("div", { style: { display: "flex", fontSize: 92, letterSpacing: -4.1, lineHeight: 1.02, maxWidth: 700, marginBottom: -8 } }, "An open library of Ghanaian culture"),
-        outline()
-      )
+      { style: { display: "flex", position: "relative", width: W, height: H, background: PAPER, color: INK, fontFamily: "Onest" } },
+      h("div", { style: { display: "flex", position: "absolute", left: PAD, top: PAD } }, wordmark()),
+      h("div", { style: { display: "flex", position: "absolute", left: PAD, bottom: PAD - 8, width: 680, fontSize: 84, letterSpacing: -3.6, lineHeight: 1.04 } }, "An open library of Ghanaian culture"),
+      h("div", { style: { display: "flex", position: "absolute", right: PAD, top: 0, height: H, alignItems: "center" } }, outline())
     )
   );
 
   for (const c of collections) {
-    const accent = c.key === "symbols" ? INK : hueHex(c.hue);
-    const art = drawing(c.key, accent, 400);
-    const mark = MARKS[c.key]?.(accent) ?? (art ? h("img", { src: art, width: 400, height: 400 }) : null);
+    const accent = hueHex(c.hue);
+    const art = drawing(c.key, accent, ART_SIZE);
+    const mark = MARKS[c.key]?.(accent) ?? (art ? h("img", { src: art, width: ART_SIZE, height: ART_SIZE }) : null);
     const line = LINES[c.key];
     if (!line) throw new Error(`No share card line for ${c.key}`);
     await write(c.key, card(c.title, line, mark));
