@@ -57,7 +57,7 @@ export const GLOBE_SCENES: Record<string, () => Scene> = {
       ink(
         [[108, 130], [134, 156], [160, 182], [186, 208]]
           .map(([x0, x1]) => shape(`M${x0} 136 H${x0 + 20} V154 H${x0} Z`, P, 1.6) + shape(`M${x1 - 22} 168 H${x1 - 2} V186 H${x1 - 22} Z`, P, 1.6))
-          .join("") + shape("M108 168 H130 V176 H108 Z", INK, 1.2) + lettering(119, 174.4, "36 Peckham", 5.4, WHITE, "middle") + shape("M108 178 H128 V188 H108 Z", P, 1.6),
+          .join("") + shape("M106 165 H132 V177 H106 Z", INK, 1.2) + lettering(119, 170.6, "36", 5, WHITE, "middle") + lettering(119, 175.6, "Peckham", 4.6, WHITE, "middle") + shape("M108 178 H128 V188 H108 Z", P, 1.6),
       ),
       ink(`${circle(146, 149, 4.6)}${headwear(146, 149, 4.6, "wrap", { kind: "kente", s: 1.4 }).front}`),
       ink(`${wheel(124, 204, 11)}${wheel(200, 204, 11)}`),
