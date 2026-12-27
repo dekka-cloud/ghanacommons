@@ -5,15 +5,18 @@ import { FestivalYear, NamesTool, RhythmExplorer } from "@/components/explorers"
 import { Hero } from "@/components/Hero";
 import { objectPictures } from "@/lib/media";
 import { collections, hrefFor, totalRecords } from "@/lib/site";
-import { heroRecordings, heroStories } from "@/lib/tales";
+import { heroRecordings, heroSamples, heroStories } from "@/lib/tales";
 import { dayNames, heroData, monthFestivals, shortTown } from "@/lib/view";
+
+// The collections that have a plate of their own at the top of the page; the rest show a few of their records.
+const PLATES = new Set(["regions", "peoples", "names", "rhythms", "festivals", "proverbs", "symbols", "places", "archives", "reading", "stories", "recordings", "objects"]);
 
 export default function Home() {
   const hero = heroData();
   const shown = ["1969.266", "1990.22", "1961.399", "1935.306", "1962.244", "1975.157"].flatMap((n) => objectPictures.filter((o) => o.src.includes(n)));
   return (
     <>
-      <Hero data={{ ...hero, stories: heroStories(), recordings: heroRecordings(), total: totalRecords, collections: collections.map((c) => ({ key: c.key, title: c.title, count: c.count })) }} />
+      <Hero data={{ ...hero, stories: heroStories(), recordings: heroRecordings(), samples: heroSamples(collections.map((c) => c.key).filter((k) => !PLATES.has(k))), total: totalRecords, collections: collections.map((c) => ({ key: c.key, title: c.title, count: c.count })) }} />
 
       <section className="wrap section" data-c="rhythms">
         <div className="section-head">

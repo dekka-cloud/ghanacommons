@@ -65,6 +65,8 @@ export interface HeroData {
   reading: Spine[];
   stories: Array<{ id: string; href: string; title: string; line: string; from: string }>;
   recordings: Array<{ id: string; href: string; title: string; year: string; line: string }>;
+  /** A few records from each collection without a plate of its own. */
+  samples: Record<string, Array<{ id: string; href: string; title: string; line: string; pic?: Picture }>>;
 }
 
 function Frame({ children, cap, side }: { children: ReactNode; cap: ReactNode; side?: ReactNode }) {
@@ -517,6 +519,41 @@ function RecordingsPlate({ data }: { data: HeroData }) {
   );
 }
 
+/** One of a collection's own records: its photograph when it has one, otherwise its first sentence set large. */
+function SamplePlate({ items }: { items: HeroData["samples"][string] }) {
+  const [i, setI] = useState(0);
+  const r = items[i];
+  return (
+    <Frame
+      cap={
+        <>
+          <b>
+            <Link href={r.href}>{r.title}</Link>
+          </b>
+          {r.pic ? (
+            <>
+              {" "}
+              {r.line} <Credit pic={r.pic} />
+            </>
+          ) : null}
+        </>
+      }
+      side={<Stepper index={i} count={items.length} onStep={setI} noun="record" />}
+    >
+      {r.pic ? (
+        <Tilt>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img key={r.pic.src} src={r.pic.src} srcSet={srcSet(r.pic.src, r.pic.width)} sizes="(max-width: 900px) 80vw, 40vw" width={r.pic.width} height={r.pic.height} alt={r.pic.alt} className="tilt" style={{ maxHeight: "92%", maxWidth: "88%", objectFit: "contain" }} decoding="async" />
+        </Tilt>
+      ) : (
+        <p key={r.id} className="plate-big plate-tale">
+          {r.line}
+        </p>
+      )}
+    </Frame>
+  );
+}
+
 function Plate({ k, data, today }: { k: string; data: HeroData; today: { day: number; month: number; fest: number; bell: number } }) {
   switch (k) {
     case "regions":
@@ -543,8 +580,10 @@ function Plate({ k, data, today }: { k: string; data: HeroData; today: { day: nu
       return data.stories.length ? <StoriesPlate data={data} /> : <ObjectsPlate data={data} />;
     case "recordings":
       return data.recordings.length ? <RecordingsPlate data={data} /> : <ObjectsPlate data={data} />;
-    default:
+    case "objects":
       return <ObjectsPlate data={data} />;
+    default:
+      return data.samples[k]?.length ? <SamplePlate items={data.samples[k]} /> : <ObjectsPlate data={data} />;
   }
 }
 

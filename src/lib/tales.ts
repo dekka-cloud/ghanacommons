@@ -1,7 +1,8 @@
 /** How stories and recordings are worded and grouped on their pages. */
-import { peoples, recordings, stories } from "./data";
+import { getEntryById, peoples, recordings, stories } from "./data";
+import { photosOf, pictureFor, type Picture } from "./media";
 import type { Recording, Story } from "./schema";
-import { hrefFor, peopleName } from "./site";
+import { entriesIn, hrefFor, peopleName, views, type CollectionKey } from "./site";
 import { BRANCHES, branchOf, sentenceList } from "./view";
 
 const PLURAL: Record<string, string> = {
@@ -130,4 +131,29 @@ export function heroRecordings(): Array<{ id: string; href: string; title: strin
     .filter((_, i) => i % step === 0)
     .slice(0, 12)
     .map((r) => ({ id: r.id, href: hrefFor(r.id), title: r.title, year: String(yearOf(r.date)), line: `${r.medium === "video" ? "Film" : "Sound"}${r.place ? `, ${r.place}` : ""}. ${r.holder}.` }));
+}
+
+/**
+ * A few records from each collection that has no picture of its own at the top of the home page, so the picture
+ * changes with the name under the playhead. Records with a photograph come first.
+ */
+export function heroSamples(keys: string[]): Record<string, Array<{ id: string; href: string; title: string; line: string; pic?: Picture }>> {
+  const out: Record<string, Array<{ id: string; href: string; title: string; line: string; pic?: Picture }>> = {};
+  for (const key of keys) {
+    const ids = key in views ? views[key as keyof typeof views] : entriesIn(key as CollectionKey).map((e) => e.id);
+    const records = ids.map((id) => getEntryById(id)).filter((e): e is NonNullable<typeof e> => Boolean(e?.summary));
+    const withPic = records.map((e) => ({ e, pic: photosOf(e.id)[0] ?? pictureFor(e.id) }));
+    const picked = [...withPic.filter((r) => r.pic), ...withPic.filter((r) => !r.pic)].slice(0, 4);
+    if (!picked.length) continue;
+    out[key] = picked.map(({ e, pic }) => ({
+      id: e.id,
+      href: hrefFor(e.id),
+      title: e.title.replace(/\s*\(.*\)$/, ""),
+      // The summary's first sentence, which is what a caption has room for.
+      line: (e.summary.match(/^.+?[.!?](?=\s|$)/)?.[0] ?? e.summary).slice(0, 200),
+      // Only what the plate shows: the picture itself and its credit.
+      ...(pic ? { pic: { src: pic.src, width: pic.width, height: pic.height, alt: pic.alt, title: pic.title, detail: pic.detail, credit: pic.credit, license: pic.license, source: pic.source } } : {}),
+    }));
+  }
+  return out;
 }
