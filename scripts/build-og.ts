@@ -16,6 +16,11 @@ import { petals } from "../src/lib/wheel";
 import { collections, symbols } from "../src/lib/site";
 import { tourPins } from "../src/lib/view";
 import { PLACE_KINDS } from "../src/components/instruments";
+import { geoDistance, geoGraticule10, geoOrthographic, geoPath } from "d3-geo";
+import { feature } from "topojson-client";
+import type { GeometryCollection, Topology } from "topojson-specification";
+import world from "world-atlas/countries-110m.json";
+import { ACCRA, GLOBE_PLACES } from "../src/lib/diaspora-globe";
 import { LINES } from "../src/lib/art";
 import { drawing } from "./og-art";
 
@@ -107,6 +112,33 @@ function map(accent: string, opts: { on?: string; pins?: boolean }): Node {
   return svg(w, hgt, GEO.viewBox, ...kids);
 }
 
+/** The globe from the diaspora page: the land in ink, and a line in the collection colour from Accra to each place abroad. */
+function globe(accent: string): Node {
+  const size = 420;
+  const r = 196;
+  const centre: [number, number] = [-24, 22];
+  const proj = geoOrthographic().scale(r).translate([size / 2, size / 2]).rotate([-centre[0], -centre[1]]).clipAngle(90).precision(0.4);
+  const path = geoPath(proj);
+  const topo = world as unknown as Topology<{ land: GeometryCollection }>;
+  const land = feature(topo, topo.objects.land);
+  const seen = (lon: number, lat: number) => geoDistance([lon, lat], centre) < Math.PI / 2 - 0.05;
+  const kids: Child[] = [
+    h("circle", { cx: size / 2, cy: size / 2, r, fill: PAPER }),
+    h("path", { d: path(geoGraticule10()) ?? "", fill: "none", stroke: "#d3d3cf", strokeWidth: 1 }),
+    h("path", { d: path(land) ?? "", fill: "none", stroke: INK, strokeWidth: 1.8, strokeLinejoin: "round" }),
+  ];
+  for (const p of GLOBE_PLACES) kids.push(h("path", { d: path({ type: "LineString", coordinates: [[ACCRA.lon, ACCRA.lat], [p.lon, p.lat]] }) ?? "", fill: "none", stroke: accent, strokeWidth: 2.2, strokeLinecap: "round" }));
+  for (const p of GLOBE_PLACES) {
+    if (!seen(p.lon, p.lat)) continue;
+    const [x, y] = proj([p.lon, p.lat]) ?? [0, 0];
+    kids.push(h("circle", { cx: f(x), cy: f(y), r: 5.5, fill: accent, stroke: PAPER, strokeWidth: 2 }));
+  }
+  const [ax, ay] = proj([ACCRA.lon, ACCRA.lat]) ?? [0, 0];
+  kids.push(h("circle", { cx: f(ax), cy: f(ay), r: 8, fill: INK, stroke: PAPER, strokeWidth: 2.5 }));
+  kids.push(h("circle", { cx: size / 2, cy: size / 2, r, fill: "none", stroke: INK, strokeWidth: 2.4 }));
+  return svg(size, size, `0 0 ${size} ${size}`, ...kids);
+}
+
 /** A bar chart of the year, with the fullest month in the collection colour. */
 function yearBars(accent: string): Node {
   const counts = Array.from({ length: 12 }, (_, m) => festivals.filter((x) => x.months.includes(m + 1)).length);
@@ -160,6 +192,7 @@ const MARKS: Record<string, (accent: string) => Node | null> = {
   rhythms: (a) => wave(agbadza.tracks, a, 440, 240),
   festivals: (a) => yearBars(a),
   symbols: () => glyph(),
+  diaspora: (a) => globe(a),
 };
 
 async function main() {
