@@ -72,13 +72,6 @@ function outline(): Node {
   );
 }
 
-function map(accent: string, on: string): Node {
-  const hgt = 360;
-  const w = f((GEO.width / GEO.height) * hgt);
-  const kids: Child[] = Object.entries(GEO.regions).map(([id, shape]) => h("path", { d: shape.d, fill: id === on ? accent : "none", stroke: INK, strokeWidth: 2, strokeLinejoin: "round" }));
-  return svg(w, hgt, GEO.viewBox, ...kids);
-}
-
 /** The globe from the diaspora page: the land in ink, and a line in the collection colour from Accra to each place abroad. */
 function globe(accent: string): Node {
   const size = 380;
@@ -123,7 +116,7 @@ function wordmark(): Node {
 }
 
 /** Every drawing is set at the same size, so the cards read as one set. */
-const ART_SIZE = 360;
+const ART_SIZE = 420;
 
 /** The title's size: as large as the card allows, smaller only when its longest word would not fit the column. */
 const titleSize = (title: string) => Math.min(100, Math.floor(600 / (Math.max(...title.split(" ").map((w) => w.length)) * 0.53)));
@@ -151,7 +144,6 @@ function card(title: string, line: string, mark: Node | null): Node {
 
 /** The collections whose card shows one of the site's own maps in place of a drawing. */
 const MARKS: Record<string, (accent: string) => Node | null> = {
-  regions: (a) => map(a, "reg-ashanti"),
   diaspora: (a) => globe(a),
 };
 
